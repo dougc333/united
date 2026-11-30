@@ -1,0 +1,591 @@
+{
+ "document_id": "NM-Pharmacy-Direct-Reimbursement-Form",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NM-Pharmacy-Direct-Reimbursement-Form.pdf",
+ "status": "draft-unreviewed",
+ "pages": 6,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "© 2022 Optum, Inc. All rights reserved. WF8091886-N 09/22",
+    "UnitedHealthcare Community Plan of New Mexico is a product of UnitedHealthcare Insurance Company. Such services are funded in part with the State of New Mexico."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Prescription drug program",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "Medicaid Direct Member Reimbursement Form",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Use this form to get refunded if you paid retail cost for yo",
+     16
+    ],
+    [
+     "heading",
+     4,
+     "You can submit this form for any of these reasons:",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• You’re a new member and didn’t have your prescription ID c",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Your pharmacy couldn’t find your information in the pharma",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• You were discharged from an inpatient facility after servi",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Your primary insurance has already paid for the attached p",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• You had an emergency outside of where you live and didn’t ",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "Read carefully before mailing your completed form.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• You must include the original prescription label receipt(s",
+     20
+    ],
+    [
+     "item",
+     1,
+     "• Submitting this form doesn’t guarantee that you will get p",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Claims will be subject to limitations, exclusions and othe",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• Any refund or mailings will be sent to the primary plan me",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• The claim(s) will be returned if the form is not completed",
+     18
+    ],
+    [
+     "heading",
+     4,
+     "Your receipt(s) must have the following information:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Pharmacy name",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Drug name, strength and quantity",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Prescribing doctor’s name",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Prescription number and date filled",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• The amount the member paid for the prescription(s)",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• If we can’t read your receipts, your payment could be dela",
+     19
+    ],
+    [
+     "heading",
+     4,
+     "Mail the completed form and receipt(s) to:",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Optum Rx P.O. Box 650334 Dallas, TX 75265-0334",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Questions?",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Call the toll-free Member Services number on your member ID ",
+     11
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "© 2022 Optum, Inc. All rights reserved. WF8091886-N 09/22"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Member information (Please print)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Health plan (insurance) name Member ID Date of birth",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Last name, First name, MI",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Mailing address",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Prescribing doctor’s name Prescribing doctor’s phone number",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Reason for request (At least one reason must be selected)",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "□I’m a new member and didn’t have my prescription ID card.",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "□My pharmacy couldn’t find my information in the pharmacy sy",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "□I was discharged from an inpatient facility after service h",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "□I had an emergency outside of where I live and didn’t have ",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "□My primary insurance has already paid for the attached pres",
+     16
+    ],
+    [
+     "heading",
+     4,
+     "Coordination of Benefits",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Only fill out this section if your primary insurance has alr",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Primary health plan/Insurance company",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Primary member name (Last name, First name, MI)",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Primary member ID",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Date",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "By signing this form I’m confirming that:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• The member for whom this claim is made is covered by this ",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• This prescription is only for the named member.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• The claims I submitted for payment aren’t eligible for pay",
+     20
+    ],
+    [
+     "item",
+     2,
+     "• I authorize the release of all information for this claim ",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Signature",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Date",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "SIGN",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Please keep a copy of this form and receipts for your record",
+     12
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "http://www.hhs.gov/ocr/oﬃce/ﬁle/index.html",
+    "CSNM15MC4002373_001"
+   ],
+   "watermark": [],
+   "links": [
+    "http://www.hhs.gov/ocr/office/file/index.html",
+    "https://ocrportal.hhs.gov/ocr/portal/lobby.jsf",
+    "mailto:UHC_Civil_Rights@uhc.com"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan complies with applicable Fed",
+     50
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan:",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Provides free aids and services to people with disabilitie",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "– Qualiﬁed sign language interpreters",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "– Written information in other formats (large print, audio, ",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Provides free language services to people whose primary la",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "– Qualiﬁed interpreters",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "– Information written in other languages",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "If you need these services, contact UnitedHealthcare Communi",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "If you feel that UnitedHealthcare Community Plan has failed ",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "Civil Rights Coordinator UnitedHealthcare Civil Rights Griev",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "UHC_Civil_Rights@uhc.com",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "You can also ﬁle a civil rights complaint with the U.S. Depa",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "Mail: U.S. Dept. of Health and Human Services 200 Independen",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Phone: Toll-free 1-800-368-1019, 1-800-537-7697 (TDD)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Complaint forms are available at",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "http://www.hhs.gov/ocr/oﬃce/ﬁle/index.html"
+   ],
+   "watermark": [],
+   "links": [
+    "http://www.hhs.gov/ocr/office/file/index.html",
+    "https://ocrportal.hhs.gov/ocr/portal/lobby.jsf",
+    "mailto:UHC_Civil_Rights@uhc.com"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan cumple con los requisitos ﬁj",
+     56
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan:",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Provee asistencia y servicios gratuitos de ayuda para las ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "– Intérpretes caliﬁcados en el lenguaje de señas",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "– Información por escrito en diferentes formatos (letras de ",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• Provee servicios gratuitos con diversos idiomas para perso",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "– Intérpretes caliﬁcados",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "– Información impresa en diversos idiomas",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Si usted necesita estos servicios, por favor llame gratuitam",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "Si usted piensa que UnitedHealthcare Community Plan no le ha",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "Civil Rights Coordinator UnitedHealthcare Civil Rights Griev",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "UHC_Civil_Rights@uhc.com",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Usted también puede presentar una queja acerca de sus derech",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "Correo: U.S. Dept. of Health and Human Services 200 Independ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Teléfono: Gratuitamente al 1-800-368-1019, 1-800-537-7697 (T",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Formularios para quejas se encuentran disponibles en",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": []
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": []
+  }
+ ]
+}

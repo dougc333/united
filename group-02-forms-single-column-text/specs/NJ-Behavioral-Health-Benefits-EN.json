@@ -1,0 +1,93 @@
+{
+ "document_id": "NJ-Behavioral-Health-Benefits-EN",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NJ-Behavioral-Health-Benefits-EN.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Behavioral Health Beneﬁts",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Starting January 1, 2025, UnitedHealthcare will provide outp",
+     35
+    ],
+    [
+     "heading",
+     4,
+     "Mental Health services",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Mental health therapy/counseling",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Mental health partial hospitalization",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Mental health partial care",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Mental health outpatient hospital or clinic services",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Substance Use Disorder (SUD) services",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Substance use disorder therapy/counseling",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Substance use disorder intensive outpatient",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Substance use disorder detoxiﬁcation/ambulatory withdrawal",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Substance use disorder partial care",
+     6
+    ]
+   ]
+  }
+ ]
+}

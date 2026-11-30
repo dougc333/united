@@ -1,0 +1,521 @@
+{
+ "document_id": "IN-Drug-Reimbursement-Form-ES",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/dmr/IN-Drug-Reimbursement-Form-ES.pdf",
+ "status": "draft-unreviewed",
+ "pages": 4,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "CS_IN17372_MCD / MRACS17372RX",
+    "Página 1"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "FORMULARIO DE REEMBOLSO DIRECTO PARA MIEMBROS DE MEDICAID DE",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Use este formulario para obtener un reembolso si pagó el cos",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Puede enviar este formulario por cualquiera de estos motivos",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Es un nuevo miembro y no tiene su tarjeta de ID.",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Su farmacia no pudo encontrar su información en el sistema",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Fue dado de alta de un centro para pacientes hospitalizado",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• Su seguro primario ya ha pagado la receta adjunta (Coordin",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Usted tuvo una emergencia fuera del lugar donde vive y no ",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "Lea atentamente antes de enviar por correo su formulario com",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Usted debe incluir los recibos originales de las etiquetas",
+     28
+    ],
+    [
+     "item",
+     1,
+     "• El envío de este formulario no garantiza que usted recibir",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Su reclamo puede cambiar debido a las pautas de su plan.",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Cualquier reembolso o correspondencia se enviará al miembr",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Los reclamos se devolverán si el formulario no está comple",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Sus recibos deberán incluir la siguiente información:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Nombre de la farmacia",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Nombre del medicamento, concentración y cantidad",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Nombre del médico que receta",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Número de la receta y fecha en que se surtió",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• La cantidad que el miembro pagó por las recetas",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Si no podemos leer sus recibos, su pago podría demorarse, o ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Envíe el formulario completado y los recibos a: OptumRx P.O.",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene preguntas? Llame al número gratuito de Servicio al Cl",
+     20
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "CS_IN17372_MCD / MRACS17372RX",
+    "Página 2"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Información del miembro (en letra de imprenta)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Nombre del plan de salud (seguro) ID del miembro Fecha de na",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Nombre: Appelido Inicial Segundo",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Dirección postal",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Nombre del médico que receta Número de teléfono del médico q",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Motivo de la solicitud (debe seleccionar al menos un motivo)",
+     105
+    ],
+    [
+     "paragraph",
+     0,
+     "Coordinación de los Beneficios Solo complete esta sección si",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Fecha ID del miembro primario",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Plan de salud primario/compañía de seguros",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Nombre del miembro primario: Apellido Inicial Segundo",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Al firmar este formulario confirmo que:",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• El miembro para el que se hace el reclamo está cubierto po",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• Esta receta es solo para el miembro mencionado.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Los reclamos que envié para el pago no cumplen los requisi",
+     26
+    ],
+    [
+     "item",
+     1,
+     "• Autorizo la divulgación de toda la información relativa a ",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "Firma ________________________________________ Fecha _______",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Conserve una copia de este formulario y de los recibos en su",
+     14
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "CSIN20MC4852853_000"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Los servicios por contrato se financian bajo contrato con el",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Si usted piensa que ha sido tratado injustamente por razones",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Civil Rights Coordinator UnitedHealthcare Civil Rights Griev",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "UHC_Civil_Rights@uhc.com",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Usted tiene que enviar la queja dentro de los 60 días de la ",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "Si usted necesita ayuda con su queja, por favor llame al 1-8",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Usted también puede presentar una queja con el Departamento ",
+     18
+    ],
+    [
+     "heading",
+     4,
+     "Internet:",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "https://ocrportal.hhs.gov/ocr/portal/lobby.jsf",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Los formularios para las quejas se encuentran disponibles en",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Teléfono: Llamada gratuita, 1-800-368-1019, 1-800-537-7697 (",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Correo: U.S. Department of Health and Human Services 200 Ind",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Si necesita ayuda para presentar su queja, por favor llame a",
+     18
+    ],
+    [
+     "heading",
+     2,
+     "Se proporcionan servicios para ayudarle a comunicarse con",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "nosotros, tales como otros idiomas o letra grande, sin costo",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "los miembros. O bien, puede solicitar un intérprete. Para pe",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "ayuda, por favor llame a Servicios para Miembros del 1-800-8",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "TTY 711, de 8 a.m. a 8 p.m. EST, de lunes a viernes.",
+     13
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "ATTENTION: If you speak English language assistance services",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "ATENCIÓN: Si habla español (Spanish), tiene a su disposición",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "注意：如果您說中文 (Chinese)，您可獲得免費語言協助服務。請致電",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "1-800-832-4643，聽障專線 (TTY) 711。",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "HINWEIS: Wenn du Deutsch (German) sprichst, stehen dir koste",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Attention: Vann du Pennsylvania Deitsh (Pennsylvania Dutch) ",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "သတိိမူူရန္္- သင္္သည္္ ျမူန္္မူာ (Burmese) စကာျࠩျပာာတိတိ္လွ််",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     ")، فتتوفر لك خدمات المساعدة اللغوية مجاناً. اتصل على الرقمAr",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "참고: 한국어(Korean)를 구사하시는 경우, 통역 서비스를 무료로 이용하실 수 있습니다.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "1-800-832-4643(TTY는 711)번으로 문의하십시오.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "LƯU Ý: Nếu quý vị nói tiếng Việt (Vietnamese), chúng tôi có ",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "ATTENTION : si vous parlez français (French), vous pouvez ob",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "注意：日本語 (Japanese) をお話しになる場合は、言語支援サービスを無料でご利用い",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "ただけます。電話番号 1-800-832-4643、または TTY 711 までご連絡ください。",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "LET OP: Als u Nederlands (Dutch) spreekt, kunt u gratis gebr",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "ATENSYON: Kung nagsasalita ka ng Tagalog (Tagalog), may maga",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "ВНИМАНИЕ: Если Вы говорите по-русски (Russian), Вы можете бе",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "ਸਾਵਧਾਨ: ਜੇ ਤੁਸੀਂ ਪੰਜਾਬੀ (Punjabi) ਬੋਲਦੇ ਹੋ ਤਾਂ ਭਾਸ਼ਾ ਸਹਾਇਤਾ ਸ",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "ध्यान दें: यदद आप हिंदी (Hindi) बोलते िैं, तो आपके ललए दनःशु",
+     23
+    ]
+   ]
+  }
+ ]
+}

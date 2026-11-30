@@ -1,0 +1,2896 @@
+{
+ "document_id": "reform-rxdc-external-faq",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthReform/PDF/Provisions/reform-rxdc-external-faq.pdf",
+ "status": "draft-unreviewed",
+ "pages": 21,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "advisors on how to respond to this situation. The materials and discussion topics do not constitute a binding obligation of UnitedHealthcare with respect",
+    "to any matter discussed herein. Please note, in addition to federal law, states may have additional or differing requirements. Some of our products and",
+    "networks have different features and as a result different guidelines and protocols are applicable to them. Please contact your UnitedHealthcare",
+    "account representative for additional details. Last updated 12/31/25"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Consolidated Appropriations Act, 2021 (CAA) Reporting on Pha",
+     26
+    ],
+    [
+     "heading",
+     2,
+     "Pharmacy Benefits and Drug Costs Reporting – Prescription",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "Drug Data Collection (RxDC) FAQ",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "HINT: If you click on ‘View’ and then on “Navigation Pane” y",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "The deadline for submission of RxDC to CMS is 6/1/2026 for R",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare (UHC) designed a UHC Request for Informatio",
+     67
+    ],
+    [
+     "heading",
+     4,
+     "Please note:",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• For customers following the standard process, there is no ",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• When UHC is noted, it includes UHC, Surest, and Level Fund",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "About the UHC RFI tool:",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• RFI tool will be available February 1, 2026, and will clos",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• Data is required for fully insured (FI), level funded, and",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Customers, even those no longer with UnitedHealthcare, who",
+     21
+    ],
+    [
+     "item",
+     1,
+     "• The UHC RFI tool is integrated with employer and broker po",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Either the customer or the broker may submit information i",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• The UHC RFI tool in the portal allows the customer/broker/",
+     27
+    ],
+    [
+     "item",
+     1,
+     "• The customer or broker may check their status real time an",
+     39
+    ],
+    [
+     "item",
+     1,
+     "• If a customer has plans on both portals, they can access t",
+     89
+    ],
+    [
+     "heading",
+     4,
+     "Data Submission:",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Data and narratives are submitted for data UnitedHealthcar",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• P2 ─ Group Health Plan List",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• D1 ─ Premium and Life Years",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "UNITEDHEALTHCARE PROPRIETARY AND CONFIDENTIAL UnitedHealthca",
+     36
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "note, in addition to federal law, states may have additional or differing requirements. Some of our products and networks have different features and as a result",
+    "different guidelines and protocols are applicable to them. Please contact your UnitedHealthcare account representative for additional details. Last updated",
+    "12/31/25",
+    "2"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "• D2 ─ Spending by Category (where appropriate)",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• D3 ─ D8 ─ Pharmacy data required for OptumRx integrated PB",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Outside PBMs, including OptumRx direct:",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• For customers who use other PBM including OptumRx direct (",
+     32
+    ],
+    [
+     "heading",
+     4,
+     "ASO customers who want to self-report some or all data",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Although not recommended, should a customer prefer to submit",
+     48
+    ],
+    [
+     "heading",
+     4,
+     "When should the customer complete the UHC RFI?",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "If a customer submits all data directly to CMS, and requests",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "However, for partial data requests, the customers must compl",
+     29
+    ],
+    [
+     "heading",
+     3,
+     "RFI",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Option Self-Report Options Required?",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "1 D1: Premium and Life years ONLY No",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "2 D1: Premium and Life Years AND No D2: Spending by Category",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "3 D1: Premium and Life Years AND No D3-D8: Prescription Drug",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "4 D3-D8: Prescription Drug Filings ONLY Yes",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "What is the due date to notify UHC/UMR that my customer is s",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "ASO customers that plan to submit all data must contact thei",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "What is the due date to submit directly to CMS if my custome",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "June 1, 2026, for the 2025 reference year.",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "UNITEDHEALTHCARE PROPRIETARY AND CONFIDENTIAL UnitedHealthca",
+     65
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "note, in addition to federal law, states may have additional or differing requirements. Some of our products and networks have different features and as a result",
+    "different guidelines and protocols are applicable to them. Please contact your UnitedHealthcare account representative for additional details. Last updated",
+    "12/31/25",
+    "3"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "What is the requirement for customers that want to use the A",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "It is important for the customer selecting this approach to ",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• UnitedHealthcare will provide the customer with the data w",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• The customer will need to submit the entire report directl",
+     57
+    ],
+    [
+     "paragraph",
+     0,
+     "What is the requirement for customers that want to use the A",
+     25
+    ],
+    [
+     "item",
+     1,
+     "• UnitedHealthcare will provide them with the data we have i",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• For partial data requests, the customer may still need to ",
+     33
+    ],
+    [
+     "heading",
+     3,
+     "RFI",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Option Self-Report Options Required?",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "1 D1: Premium and Life years ONLY No",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "2 D1: Premium and Life Years AND No D2: Spending by Category",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "3 D1: Premium and Life Years AND No D3-D8: Prescription Drug",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "4 D3-D8: Prescription Drug Filings ONLY Yes",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "If a customer states they are submitting their data directly",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "No.",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Most Common Questions for the UHC RFI Tool",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "What information is available to support the RxDC process?",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Please note, the links to these documents will be updated by",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "UNITEDHEALTHCARE PROPRIETARY AND CONFIDENTIAL UnitedHealthca",
+     65
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "note, in addition to federal law, states may have additional or differing requirements. Some of our products and networks have different features and as a result",
+    "different guidelines and protocols are applicable to them. Please contact your UnitedHealthcare account representative for additional details. Last updated",
+    "12/31/25",
+    "4"
+   ],
+   "watermark": [],
+   "links": [
+    "https://www.uhc.com/united-for-reform/health-reform-provisions/pharmacy-benefits-and-cost-reporting"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "The following resources are available on the uhc.com RxDC Pa",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Brainshark Tutorial - external",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• UnitedHealthcare’s CAA Pharmacy Benefits and Costs FAQ – e",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• UnitedHealthcare Pharmacy Benefits and Costs Guide - exter",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• RxDC RFI Worksheet - external",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "As a customer, how do I report a technical RFI issue?",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Send an email to: CAA RxDC Tech Support (caa_rxdc_tech_suppo",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• Employer Group Name",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Group Policy Number(s)",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Description of issue and screenshot of error",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "To sign in to complete the RFI, what access must a customer ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Anyone at the employer group with eligibility access to eSer",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "For the broker, they must be listed as the agent or broker o",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "Why can’t the broker see their customers profile in the RFI ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "The brokers must have the group in their profile to see in t",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Not seeing a customer’s profile may be because they are not ",
+     46
+    ],
+    [
+     "heading",
+     4,
+     "Why is the customer seeing duplicate RFIs on the RFI tool?",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "If there are duplicates, check the funding type first.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "1. If they are the same funding type, the customer should ju",
+     22
+    ],
+    [
+     "item",
+     1,
+     "2. When there are two funding types, the customer must compl",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "What if the customer logs in and sees an incorrect name with",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Send an email to: CAA RxDC Tech Support (caa_rxdc_tech_suppo",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "What if the customer logs in and sees the correct name and p",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "If the EIN is incorrect, complete the RFI.",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Then follow the standard process to correct the EIN.",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• If the EIN is corrected prior to Dec. 31, 2025, it should ",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "UNITEDHEALTHCARE PROPRIETARY AND CONFIDENTIAL UnitedHealthca",
+     65
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "note, in addition to federal law, states may have additional or differing requirements. Some of our products and networks have different features and as a result",
+    "different guidelines and protocols are applicable to them. Please contact your UnitedHealthcare account representative for additional details. Last updated",
+    "12/31/25",
+    "5"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "If a customer provided data to us to do the complete submiss",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Yes. Data may change from year to year, so we will collect i",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "A termed group can still access the portal. They may need to",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "How can I check if my group completed the RFI?",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "There is a new report the broker may get from their UHC acco",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "If the group or broker made an error inputting information i",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• The error can be corrected by logging back into the UHC RF",
+     27
+    ],
+    [
+     "item",
+     1,
+     "• This is available until the RFI closes, March 31, 2026.",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "Why didn’t my customer receive the communication?",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• If a customer didn’t receive the communications, they shou",
+     17
+    ],
+    [
+     "heading",
+     4,
+     "Should the premium include dental, pharmacy and vision if it",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Yes.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "If any standalone specialty products are not integrated with",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "What is the process if a UMR customer did not receive a UMR ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "They should reach out to their UMR account representative.",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Refer to the section in the FAQs specific to UMR approach.",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "If a customer is new as of 1/1/26, do they need to complete ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Not with UHC. The customer should work with their prior carr",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "UNITEDHEALTHCARE PROPRIETARY AND CONFIDENTIAL UnitedHealthca",
+     65
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "note, in addition to federal law, states may have additional or differing requirements. Some of our products and networks have different features and as a result",
+    "different guidelines and protocols are applicable to them. Please contact your UnitedHealthcare account representative for additional details. Last updated",
+    "12/31/25",
+    "6"
+   ],
+   "watermark": [],
+   "links": [
+    "https://regtap.cms.gov/reg_librarye.php?i=3860"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Things to remember",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "As the pharmacy benefits and costs reporting submission dead",
+     24
+    ],
+    [
+     "item",
+     1,
+     "1. UnitedHealthcare will update the collection of data to su",
+     18
+    ],
+    [
+     "item",
+     1,
+     "2. UnitedHealthcare submits Pharmacy Benefits & Costs Report",
+     24
+    ],
+    [
+     "item",
+     1,
+     "3. UnitedHealthcare submits the RxDC report directly to CMS ",
+     30
+    ],
+    [
+     "item",
+     2,
+     "• Standard approach (all ASO, Level Funded and fully insured",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "o UHC customers will be requested to complete an UHC RFI on ",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "o UMR customers will receive a UMR RFI beginning on February",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "o Customers that do not complete the UHC or UMR RFI will nee",
+     32
+    ],
+    [
+     "item",
+     2,
+     "• Alternative approach (ASO only): the customer may request ",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "Note: Customers who use an outside PBM (Pharmacy Benefits Ma",
+     28
+    ],
+    [
+     "item",
+     1,
+     "4. UMR customers will receive the UMR RFI via email starting",
+     23
+    ],
+    [
+     "item",
+     1,
+     "5. Fully insured: UnitedHealthcare is responsible to submit ",
+     69
+    ],
+    [
+     "paragraph",
+     0,
+     "UNITEDHEALTHCARE PROPRIETARY AND CONFIDENTIAL UnitedHealthca",
+     65
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "note, in addition to federal law, states may have additional or differing requirements. Some of our products and networks have different features and as a result",
+    "different guidelines and protocols are applicable to them. Please contact your UnitedHealthcare account representative for additional details. Last updated",
+    "12/31/25",
+    "7"
+   ],
+   "watermark": [],
+   "links": [
+    "https://regtap.cms.gov/reg_librarye.php?i=3860",
+    "https://www.uhc.com/content/dam/uhcdotcom/en/HealthReform/PDF/Provisions/reform-CAA-Rx-external-UHC-ASO-approach-CAA-Rx-reporting-guide.pdf"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "6. Self-funded (ASO): Customers must provide the information",
+     31
+    ],
+    [
+     "item",
+     1,
+     "7. UnitedHealthcare does not provide the customer or broker ",
+     17
+    ],
+    [
+     "item",
+     1,
+     "8. All data files submitted are in the aggregate as defined ",
+     13
+    ],
+    [
+     "item",
+     1,
+     "9. UnitedHealthcare submits the appropriate narrative for ea",
+     11
+    ],
+    [
+     "item",
+     1,
+     "10. Each data file submission requires a corresponding plan ",
+     12
+    ],
+    [
+     "item",
+     1,
+     "11. UnitedHealthcare produces the P2 using information from ",
+     14
+    ],
+    [
+     "item",
+     2,
+     "• UHC reconciles the Group Health Plan Name based on the Pla",
+     19
+    ],
+    [
+     "item",
+     2,
+     "• Group Health Plan Number requires a unique plan identifica",
+     11
+    ],
+    [
+     "item",
+     2,
+     "• UHC uses the EIN from our system as the unique plan identi",
+     14
+    ],
+    [
+     "item",
+     2,
+     "• For companies that use multiple EINs, UHC will use the pri",
+     19
+    ],
+    [
+     "item",
+     1,
+     "12. UHC is unable to incorporate external data or update dat",
+     26
+    ],
+    [
+     "item",
+     1,
+     "13. For ASO groups that choose to submit the data directly t",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Important: Signing up for access to the CMS submission porta",
+     70
+    ],
+    [
+     "heading",
+     4,
+     "What should a customer do if they have questions on how to c",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Refer to the CMS site for the Pharmacy Benefits and Costs re",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "If a group moved from the Prime platform to Cirrus, does it ",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "If it is the same funding arrangement, it does not matter. I",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "UNITEDHEALTHCARE PROPRIETARY AND CONFIDENTIAL UnitedHealthca",
+     65
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "note, in addition to federal law, states may have additional or differing requirements. Some of our products and networks have different features and as a result",
+    "different guidelines and protocols are applicable to them. Please contact your UnitedHealthcare account representative for additional details. Last updated",
+    "12/31/25",
+    "8"
+   ],
+   "watermark": [],
+   "links": [
+    "https://regtap.cms.gov/reg_librarye.php?i=3860"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "If a group changed their Employer Group Name, should they us",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "They should use the name that was in place at the end of the",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "If an employer has union and non-union under one policy, is ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Yes.",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Rx Reporting Overview of Regulation",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "What are the reporting benefits and cost requirements?",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Section 204 of Division BB, Title II (Section 204) of the Co",
+     62
+    ],
+    [
+     "paragraph",
+     0,
+     "In addition, the Director of the Office of Personnel Managem",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "CMS instructions for submitting data are on the CMS site.",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "How is the reporting organized? Is there a required standard",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Data is reported by reference year.",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• The data that will be reported June 1, 2026, will be for t",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• This information must be aggregated at the state/market le",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• The guidance provides uniform standards and data definitio",
+     26
+    ],
+    [
+     "item",
+     1,
+     "• These uniform standards for submitting data are designed t",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "What is being reported regarding prescription drug rebates, ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "The total fee must be reported. Fees are not required to be ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Reporting includes the following in the total fee:",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Renumeration received by and on behalf of entities providi",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "UNITEDHEALTHCARE PROPRIETARY AND CONFIDENTIAL UnitedHealthca",
+     65
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "note, in addition to federal law, states may have additional or differing requirements. Some of our products and networks have different features and as a result",
+    "different guidelines and protocols are applicable to them. Please contact your UnitedHealthcare account representative for additional details. Last updated",
+    "12/31/25",
+    "9"
+   ],
+   "watermark": [],
+   "links": [
+    "https://regtap.cms.gov/reg_librarye.php?i=3860"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "• Discounts, chargebacks, or rebates.",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Cash discounts, free goods contingent on purchase agreemen",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Upfront payments, coupons, goods in kind.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Free or reduced-price services, grants, or other price con",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Bona fide service fees paid by a drug manufacturer to the ",
+     61
+    ],
+    [
+     "paragraph",
+     0,
+     "Refer to CMS instructions, Section 9.",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "What is the deadline for submitting the report directly to C",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "The deadline is annually on June 1, subsequent to the refere",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "Example: The RxDC report for the 2025 reference year, which ",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Customers that are partial year for the reference year are i",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Customers that are new after December 31 of the reference ye",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Refer to CMS instructions, Section 1.2, for additional detai",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "If a business is acquired during the year by another busines",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "The acquiring entity.",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "How does data have to be organized for reporting?",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Data is submitted separately by market -",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Fully insured small group, large group.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Self-funded small group, large group",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Federal Employees Health Benefits",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Mixed funded plans report based on type of coverage (e.g., s",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "The insurer or group health plan reports as follows:",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "UNITEDHEALTHCARE PROPRIETARY AND CONFIDENTIAL UnitedHealthca",
+     65
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "note, in addition to federal law, states may have additional or differing requirements. Some of our products and networks have different features and as a result",
+    "different guidelines and protocols are applicable to them. Please contact your UnitedHealthcare account representative for additional details. Last updated",
+    "12/31/25",
+    "10"
+   ],
+   "watermark": [],
+   "links": [
+    "https://regtap.cms.gov/reg_librarye.php?i=3860"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "• Insured group business is reported for the state where the",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• Self-funded group business is reported for the state where",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• Health coverage provided through a group trust or MEWA is ",
+     42
+    ],
+    [
+     "heading",
+     4,
+     "Can different entities report data for a group health plan?",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Yes. A group health plan may have separate entities report d",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "Does the aggregation state equal the situs state or states w",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "For self-funded plans, the aggregation state is the state wh",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "For fully insured plans, the aggregation state is the state ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "For more details, refer to CMS Instructions, Section 5.4.",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "What if a member's plan is sitused in one state, but service",
+     23
+    ],
+    [
+     "item",
+     1,
+     "• Self-funded plans: The aggregation state is the state wher",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• Fully insured plans: The aggregation state is the state wh",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• For more details, refer to CMS Instructions, Section 5.4.",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "Would a mailed or 90-day pharmacy script be considered one s",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "A 90-day script is one script.",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Scope of the RxDC Reporting",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "To whom does the reporting of pharmacy benefits and costs ap",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "The reporting requirement applies to:",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• Health insurance issuers offering group coverage.",
+     7
+    ],
+    [
+     "item",
+     2,
+     "• Fully insured and self-funded group health plans, includin",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "4 Employer and union sponsored group plans.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "UNITEDHEALTHCARE PROPRIETARY AND CONFIDENTIAL UnitedHealthca",
+     65
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "note, in addition to federal law, states may have additional or differing requirements. Some of our products and networks have different features and as a result",
+    "different guidelines and protocols are applicable to them. Please contact your UnitedHealthcare account representative for additional details. Last updated",
+    "12/31/25",
+    "11"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "4 Non-federal governmental plans, such as plans sponsored by",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "4 Church plans that are subject to the Internal Revenue Code",
+     11
+    ],
+    [
+     "item",
+     2,
+     "• FEHB plans",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Health insurance issuers offering individual market covera",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "4 Exchanges",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "4 Student health plans",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "4 Plans sold exclusively outside of the Exchanges",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "4 Individual coverage issued through an association",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Out of Scope",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "The reporting requirement does NOT apply to:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Account-based plans, such as health reimbursement arrangem",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Employee Assistance Programs (EAP).",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Except benefits including but not limited to short-term li",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Hospital or other fixed indemnity insurance.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Disease-specific insurance.",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Non-commercial plans such as Medicare Advantage and Prescr",
+     26
+    ],
+    [
+     "item",
+     1,
+     "• Retiree only plans with more than 1 active employee.",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "What is a retiree only plan?",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "A retiree only plan is a group health plan with no more than",
+     36
+    ],
+    [
+     "heading",
+     4,
+     "Does the Pharmacy Benefits and Costs reporting apply to reti",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Retiree plans are in scope if they have more than one active",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare will include all customer data in the polic",
+     19
+    ],
+    [
+     "item",
+     2,
+     "• Member counts may include retiree data submission.",
+     8
+    ],
+    [
+     "item",
+     2,
+     "• Premium data is averaged across the entire policy.",
+     9
+    ],
+    [
+     "item",
+     2,
+     "• Note: if the retiree only plan rolls under a master policy",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "UNITEDHEALTHCARE PROPRIETARY AND CONFIDENTIAL UnitedHealthca",
+     65
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "note, in addition to federal law, states may have additional or differing requirements. Some of our products and networks have different features and as a result",
+    "different guidelines and protocols are applicable to them. Please contact your UnitedHealthcare account representative for additional details. Last updated",
+    "12/31/25",
+    "12"
+   ],
+   "watermark": [],
+   "links": [
+    "https://regtap.cms.gov/reg_librarye.php?i=3860"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Does pharmacy benefits and costs include COBRA membership-co",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "We do not include COBRA in the counts.",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Does cost sharing assistance a drug manufacturer provides to",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "To the extent these amounts impact total annual spending by ",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Does the number of enrollees include all members/enrollees e",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Yes. The count is based on the number of plan participants c",
+     23
+    ],
+    [
+     "heading",
+     4,
+     "Are customer networks included in the data submitted?",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "We will include all data requested, including CSP (for examp",
+     18
+    ],
+    [
+     "heading",
+     4,
+     "UnitedHealthcare Approach to RxDC Reporting June 1",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Will UnitedHealthcare take in and submit other vendor data?",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "No, UnitedHealthcare will only submit data for plans adminis",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Does UnitedHealthcare sign a contractual agreement regarding",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare does not have to sign a separate contractua",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "The Parties agree to comply with all applicable federal, sta",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Refer to the CMS instructions, Section 1.1, Compliance with ",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "In what format will UnitedHealthcare provide the data direct",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "In the required csv format",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "If a customer wishes to streamline the P2 health plan number",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "UNITEDHEALTHCARE PROPRIETARY AND CONFIDENTIAL UnitedHealthca",
+     65
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "note, in addition to federal law, states may have additional or differing requirements. Some of our products and networks have different features and as a result",
+    "different guidelines and protocols are applicable to them. Please contact your UnitedHealthcare account representative for additional details. Last updated",
+    "12/31/25",
+    "13"
+   ],
+   "watermark": [],
+   "links": [
+    "https://regtap.cms.gov/reg_librarye.php?i=3860"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "No. UnitedHealthcare is unable to accept any customization o",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "How will UHC aggregate and submit the D2?",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• If this is a fully insured plan - it’s aggregated at the i",
+     20
+    ],
+    [
+     "item",
+     1,
+     "• If this is a self-funded plan it’s aggregated at TPA level",
+     17
+    ],
+    [
+     "heading",
+     4,
+     "What communications are sent to customers reminding them to ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare sends communications through the Connect el",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare representatives may also send the RxDC RFI ",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "The customer accepts the risk for data elements not provided",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "CMS instructions for submitting data are on the CMS site.",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "What is UnitedHealthcare’s approach to supporting RxDC repor",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Under the Consolidated Appropriations Act (CAA), health insu",
+     77
+    ],
+    [
+     "paragraph",
+     0,
+     "The UnitedHealthcare approach for customers:",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Standard approach (all ASO, Level Funded and fully insured g",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare will submit the P2 (group health plan), D1 ",
+     32
+    ],
+    [
+     "item",
+     1,
+     "• For customers with OptumRx integrated PBM, UnitedHealthcar",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• For customers that use any other PBM, including OptumRx Di",
+     25
+    ],
+    [
+     "item",
+     1,
+     "• There is no fee for customers that use the standard approa",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "UNITEDHEALTHCARE PROPRIETARY AND CONFIDENTIAL UnitedHealthca",
+     65
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "note, in addition to federal law, states may have additional or differing requirements. Some of our products and networks have different features and as a result",
+    "different guidelines and protocols are applicable to them. Please contact your UnitedHealthcare account representative for additional details. Last updated",
+    "12/31/25",
+    "14"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Annually, UnitedHealthcare will collect data from each custo",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "If the UHC RFI or UMR RFI response is not completed by March",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare will send a reminder message to the custome",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Alternative approach (ASO / Level Funded only): The customer",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "Note: Customers that use an outside Pharmacy Benefits Manage",
+     28
+    ],
+    [
+     "heading",
+     4,
+     "Can fully insured and Level Funded self-report directly to C",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Fully insured and Level Funded groups cannot self-report. Un",
+     39
+    ],
+    [
+     "heading",
+     4,
+     "What are ASO UnitedHealthcare legal entities EINs?",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Legal Entity EIN United HealthCare Services, Inc. 41-1289245",
+     23
+    ],
+    [
+     "heading",
+     4,
+     "If the customer has an EIN that is changing, what should the",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "If the customer has changed the EIN for any reason, they sho",
+     57
+    ],
+    [
+     "heading",
+     4,
+     "What should be used for Group Health Plan Name?",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "UNITEDHEALTHCARE PROPRIETARY AND CONFIDENTIAL UnitedHealthca",
+     65
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "note, in addition to federal law, states may have additional or differing requirements. Some of our products and networks have different features and as a result",
+    "different guidelines and protocols are applicable to them. Please contact your UnitedHealthcare account representative for additional details. Last updated",
+    "12/31/25",
+    "15"
+   ],
+   "watermark": [],
+   "links": [
+    "https://regtap.cms.gov/reg_librarye.php?i=3860"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Group health plan name (GHPN) is the employee plan name unde",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "When submitting information or providing UHC with informatio",
+     64
+    ],
+    [
+     "paragraph",
+     0,
+     "For customers with direct or carve out OptumRx, will UnitedH",
+     22
+    ],
+    [
+     "heading",
+     4,
+     "Rx Data Reporting Calculation",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "How do the reports require insurers and health plans to repo",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "The premium must be reported by average monthly premium, by ",
+     27
+    ],
+    [
+     "item",
+     1,
+     "1. Average monthly premium:",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Paid by employers on behalf of members/enrollees; and",
+     9
+    ],
+    [
+     "item",
+     2,
+     "• Paid by members/enrollees.",
+     4
+    ],
+    [
+     "item",
+     1,
+     "2. Premiums impacted by rebates, fees, and any remuneration ",
+     25
+    ],
+    [
+     "item",
+     2,
+     "• Amounts paid for each therapeutic class of drug, and",
+     10
+    ],
+    [
+     "item",
+     2,
+     "• Amounts paid for each of the 25 drugs that yielded the hig",
+     19
+    ],
+    [
+     "item",
+     1,
+     "3. Any reduction in premiums and OOP costs associated with r",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Refer to CMS instructions, section 6.1, for definitions of “",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "What should be included as part of the 2025 reference year f",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Average Monthly Premium Paid (AMPP) Member/Employer should r",
+     23
+    ],
+    [
+     "heading",
+     4,
+     "What is a reference year?",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "UNITEDHEALTHCARE PROPRIETARY AND CONFIDENTIAL UnitedHealthca",
+     65
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "note, in addition to federal law, states may have additional or differing requirements. Some of our products and networks have different features and as a result",
+    "different guidelines and protocols are applicable to them. Please contact your UnitedHealthcare account representative for additional details. Last updated",
+    "12/31/25",
+    "16"
+   ],
+   "watermark": [],
+   "links": [
+    "https://regtap.cms.gov/reg_librarye.php?i=3860"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "The Pharmacy Benefits and Costs report for 2025 reference ye",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "Refer to CMS instructions, Section 1.2.",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "How are the reports submitted for non-calendar year plans?",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Both calendar year plans January 1, 2025, to December 31, 20",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "For the P2 filing, calendar year plans will be reflected by ",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "For the ‘D’ filings, both calendar year and non-calendar yea",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "If a plan decides to self-submit, then they should go to the",
+     20
+    ],
+    [
+     "heading",
+     4,
+     "What should be included in the average monthly premium paid ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "The following should be included in the associated premium a",
+     19
+    ],
+    [
+     "item",
+     1,
+     "1. Pharmacy, Dental, Vision, Behavioral provided by a UHC co",
+     16
+    ],
+    [
+     "item",
+     1,
+     "2. Stop Loss policy underwritten by a UHC company.",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "What should NOT BE INCLUDED in the average monthly premium p",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "The following should be EXCLUDED from the associated premium",
+     34
+    ],
+    [
+     "item",
+     1,
+     "1. Pharmacy, Dental, Vision, and Behavioral that is not inte",
+     20
+    ],
+    [
+     "item",
+     1,
+     "2. Stop Loss policy not underwritten by a UHC company.",
+     10
+    ],
+    [
+     "item",
+     1,
+     "3. Additional Medical Plans with a company other than UHC.",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "What is considered “wellness” under the Rx Reporting require",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "For the purposes of the RxDC report, wellness services are d",
+     21
+    ],
+    [
+     "item",
+     2,
+     "• If a wellness service is billed on a claim, include it in ",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "UNITEDHEALTHCARE PROPRIETARY AND CONFIDENTIAL UnitedHealthca",
+     65
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "note, in addition to federal law, states may have additional or differing requirements. Some of our products and networks have different features and as a result",
+    "different guidelines and protocols are applicable to them. Please contact your UnitedHealthcare account representative for additional details. Last updated",
+    "12/31/25",
+    "17"
+   ],
+   "watermark": [],
+   "links": [
+    "https://regtap.cms.gov/reg_librarye.php?i=3860"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     2,
+     "• If a wellness service is not billed on a claim or is not a",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "Go to CMS instructions, Section 7.2.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Does cost sharing assistance a drug manufacturer provides to",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "To the extent these amounts impact total annual spending by ",
+     30
+    ],
+    [
+     "heading",
+     4,
+     "What is total annual spending based on?",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "The total spend is based on claims incurred as defined under",
+     20
+    ],
+    [
+     "item",
+     1,
+     "• Spending excludes certain MLR reporting adjustments to inc",
+     24
+    ],
+    [
+     "item",
+     1,
+     "• Spending is net of any drug rebates, fees or other renumer",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• The calculation is based on claims incurred paid through M",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "For more details about Hospital and Medical spend (excluding",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "For more details about PBM spend, refer to CMS instructions,",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "What count of members (enrollees, beneficiaries) is required",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• For the P2 the number of plan participants covered on 12/3",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• For D1, the average number of members during the reference",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• June 1, 2026, submission is for the 2025 reference year.",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "How is monthly premium calculated?",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Average monthly premium paid by members:",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Calculate the average monthly premium (or premium equivale",
+     45
+    ],
+    [
+     "item",
+     1,
+     "• Fully insured and self-funded must be calculated and repor",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Average monthly premium paid by employer:",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Calculate the average monthly premium (or premium equivale",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "UNITEDHEALTHCARE PROPRIETARY AND CONFIDENTIAL UnitedHealthca",
+     65
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "note, in addition to federal law, states may have additional or differing requirements. Some of our products and networks have different features and as a result",
+    "different guidelines and protocols are applicable to them. Please contact your UnitedHealthcare account representative for additional details. Last updated",
+    "12/31/25",
+    "18"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "during the reference year and dividing by 12. Divide by 12 e",
+     24
+    ],
+    [
+     "item",
+     1,
+     "• Fully insured and self-funded must be calculated and repor",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "What does the member premium include?",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Include:",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• Premium insured by UHC or premium equivalents administered",
+     21
+    ],
+    [
+     "item",
+     1,
+     "• Member payments for COBRA coverage, including the 2% admin",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Spousal and tobacco surcharges if applicable.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Exclude:",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• Premium or premium equivalents paid by employers or other ",
+     16
+    ],
+    [
+     "heading",
+     4,
+     "What does the employer premium include?",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Include:",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• Premium or premium equivalents paid by employers and other",
+     26
+    ],
+    [
+     "item",
+     1,
+     "• Premium or premium equivalents paid by group trust, associ",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Exclude:",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• Premium or premium equivalents paid by members.",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "How should customers calculate the total monthly premium pai",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "An example is shown below for the full calendar year. If the",
+     59
+    ],
+    [
+     "heading",
+     4,
+     "Average Month Calculation -- Example: Full Calendar Year",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "UNITEDHEALTHCARE PROPRIETARY AND CONFIDENTIAL UnitedHealthca",
+     65
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "note, in addition to federal law, states may have additional or differing requirements. Some of our products and networks have different features and as a result",
+    "different guidelines and protocols are applicable to them. Please contact your UnitedHealthcare account representative for additional details. Last updated",
+    "12/31/25",
+    "19"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Total Premium (or premium equivalents)",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "&'()*+,* &'()*+,*",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "&'()*+,* 1.23\",-/04 &3'#",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "!-.+-/0",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "!\"#$%",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "5\"#*+-%'36*\"6*.-.+-/07 58\"$'37",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "!\"#$\"%F '('''''''''''''''''''''''''''''''''')*+,)' '('''''''",
+     54
+    ],
+    [
+     "heading",
+     3,
+     "CM-/'E-*!\"#$%3,*",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "9****************************",
+     1
+    ],
+    [
+     "heading",
+     3,
+     "@<;>BH4= 9*************************",
+     2
+    ],
+    [
+     "heading",
+     3,
+     ":I<=BBH?? 9*************************",
+     2
+    ],
+    [
+     "heading",
+     3,
+     "44<;4>H4=",
+     1
+    ],
+    [
+     "heading",
+     3,
+     "&/-.(F.*&'()G",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "In this example:",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Employer has a medical policy with UHC for full calendar y",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Coverage period - 1/1/25 – 12/31/25",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Calendar period – 1/1/25 – 12/31/25",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Employer paid portion is 70% of the total plan premium (or",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• Divide by 12 even if the coverage was not in effect for th",
+     21
+    ],
+    [
+     "item",
+     1,
+     "• Average Monthly Premium Paid by Members = Total A divided ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Calculation: $82,167 / 12 = $6,847.29 Amount to populate RFI",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Average Monthly Premium Paid by Employers = Total B divide",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Calculation: $191,724 / 12 = $15,977.00 Amount to populate R",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Notes:",
+     1
+    ],
+    [
+     "item",
+     2,
+     "• For self-funded plans, this is total plan costs minus prem",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "UNITEDHEALTHCARE PROPRIETARY AND CONFIDENTIAL UnitedHealthca",
+     65
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "note, in addition to federal law, states may have additional or differing requirements. Some of our products and networks have different features and as a result",
+    "different guidelines and protocols are applicable to them. Please contact your UnitedHealthcare account representative for additional details. Last updated",
+    "12/31/25",
+    "20"
+   ],
+   "watermark": [],
+   "links": [
+    "https://www.uhc.com/united-for-reform/health-reform-provisions/pharmacy-benefits-and-cost-reporting",
+    "mailto:healthcarereform@umr.com"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     2,
+     "• Based on most recent CMS instructions.",
+     7
+    ],
+    [
+     "item",
+     2,
+     "• For RFIs containing multiple policies all policies should ",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "UMR Approach for Data Collection and RxDC Reporting",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "What is UMR’s approach for RxDC data collection? UMR Account",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "When will UMR’s RFI be ready for customer distribution? Febr",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "How will UMR’s customers data be collected from the RFI? (fo",
+     24
+    ],
+    [
+     "item",
+     1,
+     "• The UMR RFI will be emailed to UMR customers from their SA",
+     20
+    ],
+    [
+     "item",
+     1,
+     "• The UMR RFI must be completed by March 31, 2026",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Where does Account Management go for questions regarding UMR",
+     23
+    ],
+    [
+     "heading",
+     4,
+     "What does “majority” of the Group Health Plan’s benefits mea",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Until further clarification by CMS, the term “majority” is i",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "If UMR administers the claims for a separate Optum Behaviora",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "If the claims data is stored in UMR’s system, the data will ",
+     21
+    ],
+    [
+     "heading",
+     4,
+     "RxDC Resources",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The following resources are available on the uhc.com RxDC Pa",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Brainshark Tutorial – external",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• UnitedHealthcare’s CAA Pharmacy Benefits and Costs FAQ – e",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• UnitedHealthcare Pharmacy Benefits and Costs Guide - exter",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• RxDC RFI Worksheet - external",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "UNITEDHEALTHCARE PROPRIETARY AND CONFIDENTIAL UnitedHealthca",
+     65
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "note, in addition to federal law, states may have additional or differing requirements. Some of our products and networks have different features and as a result",
+    "different guidelines and protocols are applicable to them. Please contact your UnitedHealthcare account representative for additional details. Last updated",
+    "12/31/25",
+    "21"
+   ],
+   "watermark": [],
+   "links": [
+    "https://regtap.cms.gov/RxDCFAQ",
+    "https://regtap.cms.gov/reg_librarye.php?i=3860",
+    "https://regtap.cms.gov/reg_librarye.php?i=4337",
+    "https://regtap.cms.gov/rxdc.php",
+    "https://uhgazure.sharepoint.com/sites/drs/Connect",
+    "https://www.brainshark.com/uhc/vu?pi=zJ4zg2ZTszgdiyz0",
+    "https://www.cms.gov/cciio/programs-and-initiatives/other-insurance-protections/prescription-drug-data-collection",
+    "https://www.cms.gov/marketplace/about/oversight/other-insurance-protections/prescription-drug-data-collection-rxdc",
+    "https://www.uhc.com/content/dam/uhcdotcom/en/HealthReform/PDF/Provisions/reform-CAA-Rx-external-UHC-ASO-approach-CAA-Rx-reporting-guide.pdf",
+    "https://www.uhc.com/content/dam/uhcdotcom/en/HealthReform/PDF/Provisions/reform-caa-external-rxdc-data-collection-survey-worksheet.pdf",
+    "mailto:CMS_FEPS@cms.hhs.gov"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Where can customers find more information about Pharmacy Ben",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Go to the CMS website at https://www.cms.gov/cciio/programs-",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Customers may sign up for email announcements and register f",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "If a customer is unable to locate an answer to their questio",
+     26
+    ],
+    [
+     "item",
+     2,
+     "• Remember to include “RxDC” in the body of the email for fa",
+     14
+    ],
+    [
+     "item",
+     2,
+     "• Generally, a response is provided on the same day and a fu",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "What are the links to CMS for training, instructions, and ot",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• CMS Reporting Instructions",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• CMS Training Resource Library",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• CMS RxDC FAQS",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• CMS RxDC Home page",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "UnitedHealthcare resource support:",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Pharmacy benefits and costs guide",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• UHC RxDC Worksheet",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Data Resource Connect",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Brainshark Video (covers how to complete RFI to provide da",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "UNITEDHEALTHCARE PROPRIETARY AND CONFIDENTIAL UnitedHealthca",
+     65
+    ]
+   ]
+  }
+ ]
+}

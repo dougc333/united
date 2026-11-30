@@ -1,0 +1,580 @@
+{
+ "document_id": "NJ-Notice_Privacy_Practices_EN",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NJ-Notice_Privacy_Practices_EN.pdf",
+ "status": "draft-unreviewed",
+ "pages": 5,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "1",
+    "© 2019 UnitedHealthCare Services, Inc.",
+    "CSEX19MC4415606_000"
+   ],
+   "watermark": [],
+   "links": [
+    "http://www.uhccommunityplan.com",
+    "http://www.uhccommunityplan.com/non-discrimination-notice.html"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Non-Discrimination and Language Assistance Notices",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "HEALTH PLAN NOTICES OF PRIVACY PRACTICES",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "THIS NOTICE SAYS HOW YOUR MEDICAL INFORMATION MAY BE USED. I",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "ACCESS THIS INFORMATION. READ IT CAREFULLY.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Effective January 1, 2019.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "By law, we1 must protect the privacy of your health informat",
+     21
+    ],
+    [
+     "item",
+     1,
+     "• How we may use your HI.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• When we can share your HI with others.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• What rights you have to access your HI.",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "By law, we must follow the terms of this notice.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "HI is information about your health or health care services.",
+     91
+    ],
+    [
+     "paragraph",
+     0,
+     "How We Use or Share Your Information We must use and share y",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• You or your legal representative.",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Government agencies.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "We have the right to use and share your HI for certain purpo",
+     38
+    ],
+    [
+     "item",
+     1,
+     "• For Payment. We may use or share your HI to process premiu",
+     21
+    ],
+    [
+     "item",
+     1,
+     "• For Treatment or Managing Care. We may share your HI with ",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• For Health Care Operations. We may suggest a disease manag",
+     22
+    ],
+    [
+     "item",
+     1,
+     "• To Tell You about Health Programs or Products. We may tell",
+     26
+    ],
+    [
+     "item",
+     1,
+     "• For Plan Sponsors. We may give enrollment, disenrollment, ",
+     27
+    ],
+    [
+     "item",
+     1,
+     "• For Underwriting Purposes. We may use your HI to make unde",
+     23
+    ],
+    [
+     "item",
+     1,
+     "• For Reminders on Benefits or Care. We may use your HI to s",
+     23
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "We may use or share your HI as follows.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• As Required by Law.",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• To Persons Involved With Your Care. This may be to a famil",
+     60
+    ],
+    [
+     "item",
+     1,
+     "• For Public Health Activities. This may be to prevent disea",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• For Reporting Abuse, Neglect or Domestic Violence. We may ",
+     30
+    ],
+    [
+     "item",
+     1,
+     "• For Health Oversight Activities to an agency allowed by th",
+     27
+    ],
+    [
+     "item",
+     1,
+     "• For Judicial or Administrative Proceedings. To answer a co",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• For Law Enforcement. To find a missing person or report a ",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• For Threats to Health or Safety. This may be to public hea",
+     25
+    ],
+    [
+     "item",
+     1,
+     "• For Government Functions. This may be for military and vet",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• For Workers’ Compensation. To comply with labor laws.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• For Research. To study disease or disability.",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• To Give Information on Decedents. This may be to a coroner",
+     36
+    ],
+    [
+     "item",
+     1,
+     "• For Organ Transplant. To help get, store or transplant org",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• To Correctional Institutions or Law Enforcement. For perso",
+     16
+    ],
+    [
+     "item",
+     2,
+     "(2) to protect your health and the health of others; and (3)",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• To Our Business Associates if needed to give you services.",
+     34
+    ],
+    [
+     "item",
+     1,
+     "• Other Restrictions. Federal and state laws may further lim",
+     24
+    ],
+    [
+     "item",
+     2,
+     "1. Alcohol and Substance Abuse",
+     5
+    ],
+    [
+     "item",
+     2,
+     "2. Biometric Information",
+     3
+    ],
+    [
+     "item",
+     2,
+     "3. Child or Adult Abuse or Neglect, including Sexual Assault",
+     10
+    ],
+    [
+     "item",
+     2,
+     "4. Communicable Diseases",
+     3
+    ],
+    [
+     "item",
+     2,
+     "5. Genetic Information",
+     3
+    ],
+    [
+     "item",
+     2,
+     "6. HIV/AIDS",
+     2
+    ],
+    [
+     "item",
+     2,
+     "7. Mental Health",
+     3
+    ],
+    [
+     "item",
+     2,
+     "8. Minors’ Information",
+     3
+    ],
+    [
+     "item",
+     2,
+     "9. Prescriptions",
+     2
+    ],
+    [
+     "item",
+     2,
+     "10. Reproductive Health",
+     3
+    ],
+    [
+     "item",
+     2,
+     "11. Sexually Transmitted Diseases",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "3"
+   ],
+   "watermark": [],
+   "links": [
+    "http://www.uhccommunityplan.com"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "We will only use your HI as described here or with your writ",
+     84
+    ],
+    [
+     "paragraph",
+     0,
+     "Your Rights You have the following rights.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• To ask us to limit use or sharing for treatment, payment, ",
+     51
+    ],
+    [
+     "item",
+     1,
+     "• To ask to get confidential communications in a different w",
+     55
+    ],
+    [
+     "item",
+     1,
+     "• To see or get a copy of certain HI. You must ask in writin",
+     72
+    ],
+    [
+     "item",
+     1,
+     "• To ask to amend. If you think your HI is wrong or incomple",
+     52
+    ],
+    [
+     "item",
+     1,
+     "• To get an accounting of HI shared in the six years prior t",
+     64
+    ],
+    [
+     "item",
+     1,
+     "• To get a paper copy of this notice. You may ask for a pape",
+     29
+    ],
+    [
+     "heading",
+     4,
+     "Using Your Rights",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• To Contact your Health Plan. Call the phone number on your",
+     28
+    ],
+    [
+     "item",
+     1,
+     "• To Submit a Written Request. Mail to:",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Privacy Office MN017-E300 P.O. Box 1459 Min",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• To File a Complaint. If you think your privacy rights have",
+     23
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "4"
+   ],
+   "watermark": [],
+   "links": [
+    "https://www.uhc.com/privacy/entities-fn-v2-en"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "You may also notify the Secretary of the U.S. Department of ",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "1 This Medical Information Notice of Privacy Practices appli",
+     228
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "5"
+   ],
+   "watermark": [],
+   "links": [
+    "https://www.uhc.com/privacy/entities-fn-v2-en"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Financial Information Privacy Notice",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "THIS NOTICE SAYS HOW YOUR FINANCIAL INFORMATION MAY BE USED ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "REVIEW IT CAREFULLY.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Effective January 1, 2019.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "We2 protect your “personal financial information” (“FI”). FI",
+     19
+    ],
+    [
+     "heading",
+     4,
+     "Information We Collect",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• We get FI from your applications or forms. This may be nam",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• We get FI from your transactions with us or others. This m",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Sharing of FI We will only share FI as permitted by law.",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "We may share your FI to run our business. We may share your ",
+     26
+    ],
+    [
+     "item",
+     1,
+     "• We may share your FI to process transactions.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• We may share your FI to maintain your account(s).",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• We may share your FI to respond to court orders and legal ",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• We may share your FI with companies that prepare our marke",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Confidentiality and Security We limit employee and service p",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Questions About This Notice Please call the toll-free member",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "2 For purposes of this Financial Information Privacy Notice,",
+     250
+    ]
+   ]
+  }
+ ]
+}

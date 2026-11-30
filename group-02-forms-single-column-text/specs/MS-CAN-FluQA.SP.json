@@ -1,0 +1,291 @@
+{
+ "document_id": "MS-CAN-FluQA.SP",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/MS-CAN-FluQA.SP.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 4,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Preguntas y respuestas acerca de la gripe y la vacuna",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "antigripal",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "¿Dónde puedo vacunarme contra la gripe estacional?",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Llame o visite a su médico y pídale una cita para vacunarse.",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "¿Qué pasa si mi médico no tiene vacunas antigripales?",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Su médico puede proporcionarle el número de teléfono del Dep",
+     32
+    ],
+    [
+     "heading",
+     4,
+     "¿Quiénes deben vacunarse contra la gripe estacional?",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Los Centros para el Control y la Prevención de Enfermedades ",
+     25
+    ],
+    [
+     "item",
+     1,
+     "1. Niños de 6 meses en adelante hasta los 19 años.",
+     11
+    ],
+    [
+     "item",
+     1,
+     "2. Mujeres embarazadas.",
+     3
+    ],
+    [
+     "item",
+     1,
+     "3. Adultos de más de 50 años de edad.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "4. Los CDC también recomiendan que las personas de 65 años d",
+     40
+    ],
+    [
+     "item",
+     1,
+     "5. Personas de cualquier edad con problemas de salud a largo",
+     12
+    ],
+    [
+     "item",
+     1,
+     "6. Personas que viven en hogares para ancianos y en centros ",
+     16
+    ],
+    [
+     "item",
+     1,
+     "7. Personas que atienden o que conviven con personas que cor",
+     23
+    ],
+    [
+     "item",
+     3,
+     "a. trabajadores en el área de salud;",
+     7
+    ],
+    [
+     "item",
+     3,
+     "b. contactos domésticos de personas que corren un alto riesg",
+     18
+    ],
+    [
+     "item",
+     3,
+     "c. contactos domésticos y cuidadores fuera del hogar de niño",
+     22
+    ],
+    [
+     "item",
+     1,
+     "8. Los indios nativos estadounidenses y los nativos de Alask",
+     24
+    ],
+    [
+     "item",
+     1,
+     "9. Las personas que tienen un peso perjudicial para la salud",
+     18
+    ],
+    [
+     "heading",
+     4,
+     "NO debe vacunarse contra la gripe estacional este año si ust",
+     11
+    ],
+    [
+     "item",
+     2,
+     " es alérgico a los huevos de gallina.",
+     8
+    ],
+    [
+     "item",
+     2,
+     " tiene un historial de Síndrome de Guillain-Barré (GBS).",
+     9
+    ],
+    [
+     "item",
+     2,
+     " se enfermó gravemente luego de recibir una vacuna antigrip",
+     10
+    ],
+    [
+     "item",
+     2,
+     " está enfermo con fiebre. No debe vacunarse contra la gripe",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://www.cdc.gov/flu/"
+   ],
+   "column_regions": 0,
+   "images": 10,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "¿Tiene la vacuna antigripal algún efecto secundario?",
+     7
+    ],
+    [
+     "item",
+     2,
+     " Hable con su médico acerca de los efectos secundarios.",
+     10
+    ],
+    [
+     "item",
+     2,
+     " La vacuna antigripal está hecha de un virus que ya no se e",
+     28
+    ],
+    [
+     "item",
+     2,
+     " Menos de una de cada tres personas sentirán dolor alrededo",
+     23
+    ],
+    [
+     "item",
+     2,
+     " No es común tener fiebre, dolores ni molestias. Las reacci",
+     16
+    ],
+    [
+     "item",
+     2,
+     " Estudios recientes han demostrado que la vacuna antigripal",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "¿Cuáles son las vacunas antigripales cubiertas por UnitedHea",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Para la temporada de gripe 2012-2013, UnitedHealthcare única",
+     58
+    ],
+    [
+     "heading",
+     4,
+     "¿Qué debo pagar?",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Si recibe la vacuna antigripal de un proveedor de atención m",
+     40
+    ],
+    [
+     "heading",
+     4,
+     "¿Qué puedo hacer para no contraer la gripe?",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Aquí le brindamos unos consejos para ayudarle a usted y a su",
+     17
+    ],
+    [
+     "item",
+     1,
+     " Evite el contacto cercano con personas que estén enfermas.",
+     10
+    ],
+    [
+     "item",
+     1,
+     " Quédese en su casa cuando esté enfermo y manténgase alejad",
+     21
+    ],
+    [
+     "item",
+     1,
+     " Al toser o estornudar, cúbrase la nariz y la boca con un p",
+     27
+    ],
+    [
+     "item",
+     1,
+     " No se toque los ojos, la nariz ni la boca. Los gérmenes se",
+     35
+    ],
+    [
+     "item",
+     1,
+     " Mantenga las manos limpias lavándoselas a menudo con agua ",
+     17
+    ],
+    [
+     "heading",
+     4,
+     "Para obtener más información, consulte http://www.cdc.gov/fl",
+     6
+    ]
+   ]
+  }
+ ]
+}

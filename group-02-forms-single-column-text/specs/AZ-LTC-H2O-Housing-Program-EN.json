@@ -1,0 +1,60 @@
+{
+ "document_id": "AZ-LTC-H2O-Housing-Program-EN",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/linkshealthinformation/AZ-LTC-H2O-Housing-Program-EN.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://community.solari-inc.org/h2o/",
+    "https://www.azahcccs.gov/Resources/Federal/HousingWaiverRequest.html"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "AHCCCS Housing and Health Opportunities (H2O) Program",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Starting on October 1, 2024, the AHCCCS Housing and Health O",
+     50
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan works with behavioral health",
+     54
+    ],
+    [
+     "paragraph",
+     0,
+     "To learn more about the H2O program please visit:",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• AHCCCS Housing and Health Opportunities (H2O) Demonstratio",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• H2O - Solari Community Support Network (solari-inc.org)",
+     8
+    ]
+   ]
+  }
+ ]
+}

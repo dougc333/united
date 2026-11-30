@@ -1,0 +1,260 @@
+{
+ "document_id": "Flu-FAQs-EN",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/Flu-FAQs-EN.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "See the next page to learn more"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Questions and Answers about",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "the Flu and the Flu Shot",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Where can I get the seasonal flu shot?",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Call or visit your doctor to make an appointment to get your",
+     29
+    ],
+    [
+     "heading",
+     4,
+     "What if my doctor doesn’t have any flu shots?",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "If you need help getting a flu shot, call the member service",
+     32
+    ],
+    [
+     "heading",
+     4,
+     "Who should get the seasonal flu shot?",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "The CDC recommends that everyone 6 months of age and older g",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "It’s especially important for people who are at high risk of",
+     36
+    ],
+    [
+     "item",
+     1,
+     "• Adults 65 years and older. The CDC also says that people 6",
+     39
+    ],
+    [
+     "item",
+     1,
+     "• Pregnant women.",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Young children under 2 years old.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Those with specific health conditions.",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "People should NOT get the seasonal flu shot:",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Children under 6 months of age.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• People with severe allergies to any ingredient in the vacc",
+     29
+    ],
+    [
+     "item",
+     1,
+     "• Talk to your doctor about if the flu vaccine is right for ",
+     14
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "© 2020 United HealthCare Services, Inc. All rights reserved.",
+    "100-CST31939 12/20"
+   ],
+   "watermark": [],
+   "links": [
+    "https://cdc.gov/flu"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Questions and Answers about",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "the Flu and the Flu Shot",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Does the flu shot have any side effects?",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Talk to your doctor about side effects.",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• The flu shot is made from a virus that is no longer active",
+     25
+    ],
+    [
+     "item",
+     1,
+     "• Less than one out of three people will feel sore around th",
+     20
+    ],
+    [
+     "item",
+     1,
+     "• The flu shot may cause mild side effects like fever, body ",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "What do I have to pay?",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Flu shots at in-network provider offices, pharmacies and cli",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "Remember to bring your member ID card when you visit network",
+     18
+    ],
+    [
+     "heading",
+     4,
+     "What can I do to keep from getting the flu?",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Here are some tips to help you and your family from getting ",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• If you’re feeling sick, stay home.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Wash your hands throughout the day, especially after you’v",
+     21
+    ],
+    [
+     "item",
+     1,
+     "• Avoid close contact with others and maintain a physical di",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• Wear a cloth mask to cover your mouth and nose when you’re",
+     25
+    ],
+    [
+     "item",
+     1,
+     "• Clean frequently touched surfaces daily, like doorknobs, t",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• When coughing or sneezing, cover your mouth and nose with ",
+     22
+    ],
+    [
+     "item",
+     1,
+     "• Keep your hands clean by washing them often with soap and ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "For more information, go to cdc.gov/flu",
+     6
+    ]
+   ]
+  }
+ ]
+}

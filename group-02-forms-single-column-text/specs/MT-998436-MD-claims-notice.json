@@ -1,0 +1,71 @@
+{
+ "document_id": "MT-998436-MD-claims-notice",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/MT-998436-MD-claims-notice.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "MT 998436 1/16 16-1089 © 2016 United HealthCare Services, Inc."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Claims Submission Notice",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "for Maryland Plan Members",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "If you use our network of providers, you should not have to ",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Forms and supporting documents can be sent by mail or by fax",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Medical Claims",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare P.O. Box 740800 Atlanta, GA 30374-0800 Fax:",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "Dental Claims",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare P.O. Box 30567 Salt Lake City, UT 84130-056",
+     11
+    ]
+   ]
+  }
+ ]
+}

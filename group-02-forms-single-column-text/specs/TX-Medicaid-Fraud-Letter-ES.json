@@ -1,0 +1,115 @@
+{
+ "document_id": "TX-Medicaid-Fraud-Letter-ES",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TX-Medicaid-Fraud-Letter-ES.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "P.O. Box 13247 • Austin, Texas 78711-3247 • 512-424-6500 • hhs.texas.gov/es"
+   ],
+   "watermark": [],
+   "links": [
+    "https://oig.hhsc.texas.gov/"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Estimados miembros:",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Una de las prioridades del estado de Texas es ofrecer servic",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "La mayoría de las personas que trabajan en el campo de la sa",
+     44
+    ],
+    [
+     "paragraph",
+     0,
+     "No sugiriendo que alguno de sus proveedores de atención médi",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "Estos son algunos ejemplos de acciones que van en contra de ",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Un ayudante le ofrece parte de su remuneración a cambio de",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• Un empleado en el campo de la atención médica recibe un pa",
+     23
+    ],
+    [
+     "item",
+     1,
+     "• Un miembro se cambia de una agencia de servicios de salud ",
+     22
+    ],
+    [
+     "item",
+     1,
+     "• Un ayudante personal lo presiona a usted o a otras persona",
+     27
+    ],
+    [
+     "item",
+     1,
+     "• Una persona con Medicaid se ofrece a registrar las horas t",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Si tiene conocimiento de alguno de estos problemas, llame a ",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "Trate de proporcionar tanta información como sea posible, co",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "También puede pedir a sus familiares que denuncien estos pro",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "Eliminar el fraude contra Medicaid permitirá que todas las p",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Muchas gracias por su ayuda.",
+     5
+    ]
+   ]
+  }
+ ]
+}

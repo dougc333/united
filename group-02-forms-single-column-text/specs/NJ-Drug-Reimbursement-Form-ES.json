@@ -1,0 +1,292 @@
+{
+ "document_id": "NJ-Drug-Reimbursement-Form-ES",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/dmr/NJ-Drug-Reimbursement-Form-ES.pdf",
+ "status": "draft-unreviewed",
+ "pages": 3,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "082-17-15",
+    "MRACS2609RX_NJ"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "FORMULARIO DE REEMBOLSO DIRECTO PARA MIEMBROS DE MEDICAID DE",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Use este formulario para obtener un reembolso si pagó el cos",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Puede enviar este formulario por cualquiera de estos motivos",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Es un nuevo miembro y no tiene su tarjeta de ID.",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Su farmacia no pudo encontrar su información en el sistema",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Fue dado de alta de un centro para pacientes hospitalizado",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• Su seguro primario ya ha pagado la receta adjunta (Coordin",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Usted tuvo una emergencia fuera del lugar donde vive y no ",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "Lea atentamente antes de enviar por correo su formulario com",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Usted debe incluir los recibos originales de las etiquetas",
+     28
+    ],
+    [
+     "item",
+     1,
+     "• El envío de este formulario no garantiza que usted recibir",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Su reclamo puede cambiar debido a las pautas de su plan.",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Cualquier reembolso o correspondencia se enviará al miembr",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Los reclamos se devolverán si el formulario no está comple",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Sus recibos deberán incluir la siguiente información:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Nombre de la farmacia",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Nombre del medicamento, concentración y cantidad",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Nombre del médico que receta",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Número de la receta y fecha en que se surtió",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• La cantidad que el miembro pagó por las recetas",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Si no podemos leer sus recibos, su pago podría demorarse, o ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Envíe el formulario completado y los recibos a: OptumRx P.O.",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene preguntas? Llame al número gratuito del Departamento ",
+     22
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Conserve una copia de este formulario y de los recibos en su archivo personal."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Información del miembro (en letra de imprenta) Nombre del pl",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "Motivo de la solicitud (debe seleccionar al menos un motivo)",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     " Soy un nuevo miembro y no tenía mi tarjeta de ID para rece",
+     95
+    ],
+    [
+     "paragraph",
+     0,
+     "Coordinación de los Beneficios Solo complete esta sección si",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Plan de salud primario/compañía de seguros _________________",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Nombre del miembro primario (Apellido, Nombre, Inicial segun",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "ID del miembro primario __________________________ Fecha ___",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Al firmar este formulario confirmo que:",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• El miembro para el que se hace el reclamo está cubierto po",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• Esta receta es solo para el miembro mencionado.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Los reclamos que envié para el pago no cumplen los requisi",
+     26
+    ],
+    [
+     "item",
+     1,
+     "• Autorizo la divulgación de toda la información relativa a ",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "Firma ________________________________________ Fecha _______",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare does not discriminate on the basis of race,",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "We provide free services to help you communicate with us, su",
+     55
+    ],
+    [
+     "paragraph",
+     0,
+     "ATENCIÓN: si habla español, tiene a su disposición servicios",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "注意：如果您使用繁體中文，您可以免費獲得語言援助服務。請致電 1-800-941-4647,",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "TTY 711。",
+     2
+    ]
+   ]
+  }
+ ]
+}

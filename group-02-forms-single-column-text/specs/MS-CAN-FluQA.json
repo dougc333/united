@@ -1,0 +1,279 @@
+{
+ "document_id": "MS-CAN-FluQA",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/MS-CAN-FluQA.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 6,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Questions and Answers about the Flu and the Flu Shot",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "Where can I get the seasonal flu shot?",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Call or visit your doctor to make an appointment to get your",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "What if my doctor doesn’t have any flu shots?",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Your doctor can give you the local Health Department phone n",
+     41
+    ],
+    [
+     "heading",
+     4,
+     "Who should get the seasonal flu shot?",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "The Centers for Disease Control and Prevention (CDC) says th",
+     21
+    ],
+    [
+     "item",
+     1,
+     "1. Children age 6 months up to their 19th birthday.",
+     10
+    ],
+    [
+     "item",
+     1,
+     "2. Pregnant women.",
+     3
+    ],
+    [
+     "item",
+     1,
+     "3. People 50 years of age and older.",
+     8
+    ],
+    [
+     "item",
+     1,
+     "4. The CDC also says that people 65 years of age and older s",
+     34
+    ],
+    [
+     "item",
+     1,
+     "5. People of any age with long-term health problems.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "6. People who live in nursing homes and other long-term care",
+     12
+    ],
+    [
+     "item",
+     1,
+     "7. People who live with or care for those at high risk for c",
+     18
+    ],
+    [
+     "item",
+     3,
+     "a. Health care workers;",
+     4
+    ],
+    [
+     "item",
+     3,
+     "b. Household contacts of persons at high risk for complicati",
+     14
+    ],
+    [
+     "item",
+     3,
+     "c. Household contacts and out-of-home caregivers of children",
+     21
+    ],
+    [
+     "item",
+     3,
+     "d. People who have an unhealthy weight (see your doctor for ",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "You should NOT get the seasonal flu shot this year if…",
+     11
+    ],
+    [
+     "item",
+     2,
+     " You are allergic to chicken eggs.",
+     7
+    ],
+    [
+     "item",
+     2,
+     " You have a history of Guillain-Barré Syndrome (GBS).",
+     9
+    ],
+    [
+     "item",
+     2,
+     " You became very sick after a flu shot.",
+     9
+    ],
+    [
+     "item",
+     2,
+     " You have a sickness with a fever. You should not get a flu",
+     20
+    ],
+    [
+     "heading",
+     4,
+     "Does the flu shot have any side effects?",
+     8
+    ],
+    [
+     "item",
+     2,
+     " Talk to your doctor about side effects.",
+     8
+    ],
+    [
+     "item",
+     2,
+     " The flu shot is made from a virus that is no longer active",
+     25
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://www.cdc.gov/flu/"
+   ],
+   "column_regions": 0,
+   "images": 8,
+   "blocks": [
+    [
+     "item",
+     2,
+     " Less than one out of three people will feel sore around th",
+     20
+    ],
+    [
+     "item",
+     2,
+     " Fever, aches and pains are not common and more severe reac",
+     14
+    ],
+    [
+     "item",
+     2,
+     " Recent studies have shown that the flu shot does not incre",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "What flu shots are covered by UnitedHealthcare?",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "For the 2012-2013 flu season, UnitedHealthcare only covers t",
+     41
+    ],
+    [
+     "heading",
+     4,
+     "What do I have to pay?",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "If you get your flu shot from a UnitedHealthcare doctor or h",
+     35
+    ],
+    [
+     "heading",
+     4,
+     "What can I do to keep from getting the flu?",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Here are some tips to help you and your family from getting ",
+     14
+    ],
+    [
+     "item",
+     1,
+     " Avoid close contact with people who are sick.",
+     9
+    ],
+    [
+     "item",
+     1,
+     " Stay home when you are sick and stay away from others to p",
+     19
+    ],
+    [
+     "item",
+     1,
+     " Cover your mouth and nose with a tissue when coughing or s",
+     22
+    ],
+    [
+     "item",
+     1,
+     " Do not touch your eyes, nose or mouth. Germs can spread wh",
+     30
+    ],
+    [
+     "item",
+     1,
+     " Keep your hands clean by washing them often with soap and ",
+     18
+    ],
+    [
+     "heading",
+     4,
+     "For more information, go to http://www.cdc.gov/flu/",
+     6
+    ]
+   ]
+  }
+ ]
+}

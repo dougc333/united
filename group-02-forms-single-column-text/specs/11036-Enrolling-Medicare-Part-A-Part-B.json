@@ -1,0 +1,2303 @@
+{
+ "document_id": "11036-Enrolling-Medicare-Part-A-Part-B",
+ "source": "pdfs/www.medicare.gov/Pubs/pdf/11036-Enrolling-Medicare-Part-A-Part-B.pdf",
+ "status": "draft-unreviewed",
+ "pages": 36,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 5,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "CENTERS for MEDICARE & MEDICAID SERVICES",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Enrolling in Medicare Part A & Part B",
+     8
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://www.medicare.gov"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "The information in this booklet describes the Medicare Progr",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "“Enrolling in Medicare Part A & Part B” isn’t a legal docume",
+     26
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "3",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "Contents",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "5 Section 1—The Medicare Program",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "5 What’s Medicare?",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "5 Medicare has different parts",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "5 Medicare Part A (Hospital Insurance)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "6 Medicare Part B (Medical Insurance)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "9 Can I get Part B if I don’t have Part A?",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "9 How do I know if I have Part A or Part B?",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "10 Medicare Part C (also known as Medicare Advantage)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "10 Medicare Part D (prescription drug coverage)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "10 For more information",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "11 Section 2—Part A & Part B Enrollment",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "11 When can I sign up?",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "13 Getting Part A and Part B automatically",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "17 Signing up for Part A and Part B",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "19 Turning 65 and you or your spouse is still working",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "21 Medicare and End-Stage Renal Disease (ESRD)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "24 Retiree coverage",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "24 Can I still get Medicare at 65?",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "26 Veterans’ benefits",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "26 I have Health Insurance Marketplace coverage",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "27 I have coverage through a health savings account (HSA)",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "28 Living outside the U. S.",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "29 Section 3—For More Information",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "29 Where to get more information",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "29 Medicare publications",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "31 Section 4—Definitions",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "4",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "to get free Part A for up to 8 ½ years after you return to work.)"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "5",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "Section 1—The Medicare Program",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "What’s Medicare?",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare is health insurance for: ■■People 65 or older ■■Und",
+     32
+    ],
+    [
+     "heading",
+     2,
+     "Medicare has different parts",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Medicare Part A (Hospital Insurance)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Words in",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Part A helps cover your inpatient care in hospitals. Part A ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "coverage in critical access hospitals and skilled nursing fa",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "custodial or long‑term care). It also covers hospice care an",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "health care. You must meet certain conditions to get these b",
+     74
+    ],
+    [
+     "paragraph",
+     0,
+     "How much does Part A coverage cost? You usually don’t pay a ",
+     94
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "6 Section 1—The Medicare Program",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "In 2018, people who have to buy Part A pay premiums up to $4",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "What’s a Part A late enrollment penalty? If you get Part A f",
+     108
+    ],
+    [
+     "paragraph",
+     0,
+     "Usually, you don’t have to pay a penalty if you meet certain",
+     37
+    ],
+    [
+     "heading",
+     2,
+     "Medicare Part B (Medical Insurance)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Part B helps cover medically necessary services like doctors",
+     109
+    ],
+    [
+     "paragraph",
+     0,
+     "Important: In most cases, if you don’t sign up for Part B wh",
+     63
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Section 1—The Medicare Program 7",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Most people will pay the standard premium amount. However, i",
+     35
+    ],
+    [
+     "heading",
+     4,
+     "If your yearly income in 2016 was",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "File individual File joint tax File married & You pay",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "tax return",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "$85,000 or less",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "above $85,000 up to $107,000",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "above $107,000 up to $133,500",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "return separate tax each return month (in 2018)",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "$170,000 or less $85,000 or less $134.00",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "above $170,000 Not applicable $187.50 up to $214,000",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "above $214,000 Not applicable $267.90 up to $267,000",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "above $133,500 above $267,000 Not applicable $348.30 up to $",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "above $160,000 above $320,000 above $85,000 $428.60",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "If you have questions about your Part B premium, call Social",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "What’s a Part B late enrollment penalty? In most cases, if y",
+     109
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "8 Section 1—The Medicare Program",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "How can I pay my Part B premium? If you get Social Security,",
+     70
+    ],
+    [
+     "item",
+     1,
+     "1. Mail your premium payments to: Medicare Premium Collectio",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "If you get a bill from the RRB, mail your premium payments t",
+     24
+    ],
+    [
+     "item",
+     1,
+     "2. Pay by credit card. To do this, complete the bottom porti",
+     27
+    ],
+    [
+     "item",
+     1,
+     "3. Sign up for Medicare Easy Pay, a free service that automa",
+     37
+    ],
+    [
+     "item",
+     1,
+     "4. Make an online bill payment. Ask your bank if it allows c",
+     74
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Section 1—The Medicare Program 9",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "If you have questions about your premiums or need to change ",
+     48
+    ],
+    [
+     "heading",
+     2,
+     "Can I get Part B if I don’t have Part A?",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "If you aren’t eligible for free Part A, you can buy Part B w",
+     67
+    ],
+    [
+     "heading",
+     2,
+     "How do I know if I have Part A or Part B?",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "If you’re not sure if you have Part A or Part B, look on you",
+     57
+    ],
+    [
+     "paragraph",
+     0,
+     "You can also call or visit your local Social Security office",
+     47
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://www.medicare.gov",
+    "http://www.medicare.gov/publications"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "10 Section 1—The Medicare Program",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "Medicare Part C (also known as Medicare",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "Advantage)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare Advantage Plans (like HMOs or PPOs) provide your Pa",
+     69
+    ],
+    [
+     "heading",
+     2,
+     "Medicare Part D (prescription drug",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "coverage)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare prescription drug coverage is available to everyone",
+     96
+    ],
+    [
+     "paragraph",
+     0,
+     "For more information, look at your “Medicare & You” handbook",
+     18
+    ],
+    [
+     "heading",
+     2,
+     "For more information",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "■■Visit Medicare.gov ■■Call 1-800-MEDICARE (1‑800‑633‑4227).",
+     22
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "11",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "Section 2—Part A & Part B Enrollment",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "When can I sign up?",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "There are 3 times you can sign up for Medicare:",
+     10
+    ],
+    [
+     "item",
+     1,
+     "1. Initial Enrollment Period—If you’re eligible for Medicare",
+     131
+    ],
+    [
+     "paragraph",
+     0,
+     "Important: In most cases, if you don’t sign up for Part B wh",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "3 months 2 months 1 month The month 1 month 2 months 3 month",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "before before before the month the month the month you turn ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Sign up early to avoid a delay in coverage. To get Part A (i",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "you turn after after after you turn 65 you turn 65 you turn ",
+     14
+    ],
+    [
+     "heading",
+     2,
+     "65",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "If you wait until the last 4 months of your Initial Enrollme",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "turn 65.",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "12 Section 2—Signing up for Part A and Part B",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "If you sign up for Part A (if you have to buy it) and/or Par",
+     161
+    ],
+    [
+     "paragraph",
+     0,
+     "If you enroll in Part A (if you have to buy it) and/or Part ",
+     37
+    ],
+    [
+     "heading",
+     4,
+     "If you enroll in this month of your Your coverage starts:",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "initial enrollment period:",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "The month you turn 65",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "1 month after you turn 65",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "2 months after you turn 65",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "3 months after you turn 65",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "1 month after enrollment",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "2 months after enrollment",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "3 months after enrollment",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "3 months after enrollment",
+     4
+    ],
+    [
+     "item",
+     1,
+     "2. Special Enrollment Period—Once your Initial Enrollment Pe",
+     103
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "In this package, you’ll get your Medicare card."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Section 2—Signing up for Part A and Part B 13",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "If you enroll during a Special Enrollment Period, your Medic",
+     52
+    ],
+    [
+     "paragraph",
+     0,
+     "blue are based on current employment. You’re not eligible fo",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "defined Enrollment Period when that coverage ends. This Spec",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "on pages Period also doesn’t apply if you have one of these:",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "31–33. ■■End-Stage Renal Disease (ESRD) ■■Veterans Affairs a",
+     13
+    ],
+    [
+     "item",
+     1,
+     "3. General Enrollment Period—If you don’t sign up for Part A",
+     88
+    ],
+    [
+     "paragraph",
+     0,
+     "If you sign up during these months: Your coverage will begin",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "January",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "February",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "July 1",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "March",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Getting Part A and Part B automatically",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "What if I’m already getting benefits from Social Security or",
+     90
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "14 Section 2—Signing up for Part A and Part B",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Read the “Welcome to Medicare” booklet in this package caref",
+     16
+    ],
+    [
+     "item",
+     1,
+     "1. If you want to keep Part B",
+     8
+    ],
+    [
+     "item",
+     1,
+     "2. If you keep Part B, how you want to get your Medicare cov",
+     14
+    ],
+    [
+     "item",
+     1,
+     "3. If you want or need Medicare prescription drug coverage",
+     10
+    ],
+    [
+     "item",
+     1,
+     "4. If you want to buy a Medicare Supplement Insurance (Medig",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "If you don’t want Part B, follow the instructions that come ",
+     143
+    ],
+    [
+     "paragraph",
+     0,
+     "What if I’m under 65 and disabled? If you’re eligible for Me",
+     73
+    ],
+    [
+     "paragraph",
+     0,
+     "Read the Welcome booklet in this package carefully since you",
+     14
+    ],
+    [
+     "item",
+     1,
+     "1. If you want to keep Part B",
+     8
+    ],
+    [
+     "item",
+     1,
+     "2. If you keep Part B, how you want to get your Medicare cov",
+     14
+    ],
+    [
+     "item",
+     1,
+     "3. If you want or need Medicare prescription drug coverage",
+     10
+    ],
+    [
+     "item",
+     1,
+     "4. If you want to buy Medicare Supplement Insurance (Medigap",
+     11
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Section 2—Signing up for Part A and Part B 15",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "If you don’t want Part B, follow the instructions that come ",
+     64
+    ],
+    [
+     "paragraph",
+     0,
+     "What if I have ALS (Amyotrophic Lateral Sclerosis, also call",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "I’m under 65, get disability benefits, and I’m covered under",
+     110
+    ],
+    [
+     "paragraph",
+     0,
+     "I’m disabled and have Part A only. Can I get Part B when I t",
+     58
+    ],
+    [
+     "paragraph",
+     0,
+     "If you’re not getting disability benefits and Medicare when ",
+     34
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://www.socialsecurity.gov"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "16 Section 2—Signing up for Part A and Part B",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "I’m under 65 and disabled. I’d like to go back to work. Can ",
+     62
+    ],
+    [
+     "paragraph",
+     0,
+     "For more information about Medicare coverage for working peo",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "I’m under 65 and have Part A due to a disability. I also hav",
+     106
+    ],
+    [
+     "paragraph",
+     0,
+     "If this applies to you, you can sign up for Part B: Words in",
+     71
+    ],
+    [
+     "paragraph",
+     0,
+     "Note: If you’re still working and plan to keep your employer",
+     32
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Section 2—Signing up for Part A and Part B 17",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "When I first became eligible for Medicare because of a disab",
+     97
+    ],
+    [
+     "paragraph",
+     0,
+     "My spouse is disabled and has been getting Supplemental Secu",
+     55
+    ],
+    [
+     "paragraph",
+     0,
+     "Should I notify Medicare when my spouse and I stop working? ",
+     50
+    ],
+    [
+     "heading",
+     2,
+     "Signing up for Part A and Part B",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "What if I’m close to 65, but not getting Social Security or ",
+     70
+    ],
+    [
+     "paragraph",
+     0,
+     "Be sure to sign up for Part B during your Initial Enrollment",
+     31
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "18 Section 2—Signing up for Part A and Part B",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Important: If you’re not getting Social Security benefits, M",
+     63
+    ],
+    [
+     "paragraph",
+     0,
+     "What if I missed my Initial Enrollment Period or am older th",
+     102
+    ],
+    [
+     "paragraph",
+     0,
+     "If you’re covered under your or your spouse’s group health p",
+     75
+    ],
+    [
+     "paragraph",
+     0,
+     "Important: In most cases, if you don’t sign up for Part B wh",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "I only worked a short time. Do I have to enroll in Part A? N",
+     104
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://www.medicare.gov/publications"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Section 2—Signing up for Part A and Part B 19",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "Turning 65 and you or your spouse is still",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "working",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "I’m still working and have health coverage from my employer.",
+     151
+    ],
+    [
+     "paragraph",
+     0,
+     "Note: If you’re still working and plan to keep your employer",
+     92
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://www.medicare.gov/publications"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "20 Section 2—Signing up for Part A and Part B",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "I currently have Part B but I (or my spouse) have returned t",
+     162
+    ],
+    [
+     "paragraph",
+     0,
+     "My spouse has never worked and will turn 65 before I do. Can",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "If you’ve worked at least 10 years in Medicare-covered emplo",
+     81
+    ],
+    [
+     "paragraph",
+     0,
+     "I’ll be 65 next month and I’ve only worked for a few years. ",
+     91
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://www.medicare.gov/publications"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Section 2—Signing up for Part A and Part B 21",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "Medicare and End-Stage Renal Disease",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "(ESRD)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Am I eligible for Medicare if I have ESRD? Yes, you can get ",
+     96
+    ],
+    [
+     "paragraph",
+     0,
+     "You must also file an application and meet any waiting perio",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Note: Call Social Security at 1‑800‑772‑1213 for more inform",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "How do I sign up for Medicare if I have ESRD? If you’re elig",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "Note: If you’re already enrolled in Medicare based on age or",
+     83
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "22 Section 2—Signing up for Part A and Part B",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "When does my Medicare coverage begin if I enroll in Medicare",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "If you’re eligible for Medicare and have employer group heal",
+     76
+    ],
+    [
+     "paragraph",
+     0,
+     "In some cases, your Medicare coverage can start earlier. For",
+     40
+    ],
+    [
+     "heading",
+     4,
+     "Will my Medicare coverage end if I have ESRD?",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "If you have Medicare only because of kidney failure, your Me",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "Your Medicare coverage will resume if one of these applies t",
+     49
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://www.medicare.gov",
+    "http://www.medicare.gov/publications",
+    "http://www.rrb.gov",
+    "http://www.socialsecurity.gov",
+    "https://shiptacenter.org"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Section 2—Signing up for Part A and Part B 23",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Can I sign up for Part B if I’m over 65 (or disabled), only ",
+     87
+    ],
+    [
+     "paragraph",
+     0,
+     "I’m over 65 (or disabled). I’m paying a late enrollment pena",
+     80
+    ],
+    [
+     "paragraph",
+     0,
+     "Where can I get more information about ESRD? For more inform",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "You can also call your local End-Stage Renal Disease Network",
+     52
+    ],
+    [
+     "paragraph",
+     0,
+     "For more information about disability benefits, visit social",
+     33
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "coverage."
+   ],
+   "watermark": [],
+   "links": [
+    "http://www.socialsecurity.gov"
+   ],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "24 Section 2—Signing up for Part A and Part B",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "Retiree coverage",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "What’s my full retirement age? Full retirement age is the ag",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "If you were born...",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "1937 or earlier 1938–1959",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "1960 or later",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Your full retirement age is...",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "65 65 and 2 months—66 and 10 months. It depends on the year ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Note: If you retire between 62 and your full retirement age,",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "getting Social Security benefits before your full retirement",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "benefits are reduced. defined on pages To find your exact fu",
+     38
+    ],
+    [
+     "heading",
+     2,
+     "Can I still get Medicare at 65?",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Yes, you’re still eligible for Medicare starting at 65, no m",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "If you or your spouse worked and paid Medicare taxes for at ",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "When you first become eligible for Part A, you have a seven-",
+     50
+    ],
+    [
+     "paragraph",
+     0,
+     "Important: If you don’t enroll in Part B when you’re first e",
+     43
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://www.medicare.gov",
+    "http://www.opm.gov"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Section 2—Signing up for Part A and Part B 25",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Will I be eligible for Medicare if I retire at 62? No. You c",
+     51
+    ],
+    [
+     "paragraph",
+     0,
+     "Can I have Medicare and retiree coverage? Yes. When you beco",
+     99
+    ],
+    [
+     "paragraph",
+     0,
+     "If you aren’t sure how your plan works with Medicare, get a ",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "I’m a retired Federal employee with a Federal Employees Heal",
+     122
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "26 Section 2—Signing up for Part A and Part B",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "Veterans’ benefits",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "This is health coverage for veterans and people who have ser",
+     73
+    ],
+    [
+     "heading",
+     2,
+     "I have Health Insurance Marketplace coverage",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "The Health Insurance Marketplace is generally for people who",
+     61
+    ],
+    [
+     "paragraph",
+     0,
+     "The Affordable Care Act requires most people to have health ",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "If you have a Marketplace plan, consider these things when d",
+     109
+    ],
+    [
+     "paragraph",
+     0,
+     "If you enrolled in a Marketplace plan before you were eligib",
+     32
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Section 2—Signing up for Part A and Part B 27",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "I have coverage through a health savings",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "account (HSA)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "What happens to my HSA when I sign up for Medicare? You can’",
+     96
+    ],
+    [
+     "paragraph",
+     0,
+     "Premium-free Part A coverage begins 6 months back from the d",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "To avoid a tax penalty, you should stop contributing to your",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "You can only enroll in Part B at certain times. If you have ",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Words in your spouse’s current employment, you may be eligib",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "blue are Enrollment Period to enroll in Part B later without",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "defined late enrollment penalty. If you qualify, you can wai",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "on pages Medicare until you (or your spouse) stop working or",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "31–33. employer group health plan coverage based on that emp",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "You can withdraw money from your HSA after you enroll in Med",
+     24
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "28 Section 2—Signing up for Part A and Part B",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "Living outside the U. S.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "I live outside the U. S., and I don’t have Part B. Can I get",
+     91
+    ],
+    [
+     "paragraph",
+     0,
+     "Situation #2: If you live outside of the U.S., you’re over 6",
+     61
+    ],
+    [
+     "paragraph",
+     0,
+     "Situation #3: If you’re a U. S. citizen, you’re over 65, you",
+     54
+    ],
+    [
+     "item",
+     1,
+     "U. S. to establish your new residence. You won’t have to pay",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Although you may be able to enroll, in most cases, you won’t",
+     85
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://www.medicare.gov",
+    "http://www.medicare.gov/publications",
+    "http://www.socialsecurity.gov"
+   ],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Section #—Name of Section 29",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "Section 3—For More Information",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Where to get more information",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Enrolling in Medicare: ■■Visit socialsecurity.gov ■■Call Soc",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Note: You may also be able to apply for retirement, spouses’",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Questions about Medicare: ■■Visit Medicare.gov ■■Call 1-800-",
+     13
+    ],
+    [
+     "heading",
+     2,
+     "Medicare publications",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "To read, print, or download copies of booklets, brochures, o",
+     50
+    ],
+    [
+     "paragraph",
+     0,
+     "Words in copy mailed to you. You can also call 1-800-MEDICAR",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "blue are (1‑800‑633‑4227) and say “Publications” to find out",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "defined copy can be mailed to you. TTY users can call 1-877-",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "on pages Some publications are also available as podcasts th",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "31–33. download and listen to.",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "30",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Notes",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "31",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "Section 4—Definitions",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "ALS—Amyotrophic lateral sclerosis, also known as Lou Gehrig’",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Creditable prescription drug coverage—Prescription drug cove",
+     62
+    ],
+    [
+     "paragraph",
+     0,
+     "Critical access hospital (CAH)—A small facility that provide",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "End-Stage Renal Disease (ESRD)—Permanent kidney failure that",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Extra Help—A Medicare program to help people with limited in",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Group health plan—In general, a health plan offered by an em",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Home health care—Health care services and supplies a doctor ",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "Hospice—A special way of caring for people who are terminall",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "Large group health plan—In general, a group health plan that",
+     25
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "32 Section 4—Definitions",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid—A joint federal and state program that helps with m",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "Medically necessary—Health care services or supplies needed ",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare Advantage Plan (Part C)—A type of Medicare health p",
+     84
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare Part A (Hospital Insurance)—Part A covers inpatient",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare Part B (Medical Insurance)—Part B covers certain do",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare prescription drug coverage (Part D)—Optional benefi",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "Medigap Open Enrollment Period—A one-time-only, 6-month peri",
+     73
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Section 4—Definitions 33",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "33",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Medigap policy—Medicare Supplement Insurance sold by private",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Premium—The periodic payment to Medicare, an insurance compa",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Preventive services—Health care to prevent illness or detect",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "Skilled nursing facility (SNF)— A nursing facility with the ",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "State Health Insurance Assistance Program (SHIP)—A state pro",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "State Survey Agency—A state agency that oversees health care",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "Supplemental Security Income (SSI)—A monthly benefit paid by",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "TTY—A TTY (teletypewriter) is a communication device used by",
+     49
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "34",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Notes",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Washington, D.C. 20201"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Notice of Availability of Auxiliary Aids & Services",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "We’re committed to making our programs, benefits, services, ",
+     84
+    ],
+    [
+     "paragraph",
+     0,
+     "Relay service — TTY users can call 1-877-486-2048.",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Accessible formats — This product is available in accessible",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "To request other Medicare publications in accessible formats",
+     34
+    ],
+    [
+     "item",
+     1,
+     "• Call 1-844-ALT-FORM (1-844-258-3676). TTY users can call 1",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Send a fax to 1-844-530-3676.",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Send an email to AltFormatRequest@cms.hhs.gov.",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Send a letter to: Centers for Medicare & Medicaid Services",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "Note: Your request for a CMS publication should include your",
+     50
+    ],
+    [
+     "heading",
+     4,
+     "Nondiscrimination Notice",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The Centers for Medicare & Medicaid Services (CMS) doesn’t e",
+     65
+    ],
+    [
+     "item",
+     1,
+     "• Calling 1‑800‑368‑1019. TTY users can call 1‑800‑537‑7697.",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Visiting hhs.gov/ocr/civilrights/complaints.",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Writing: Office for Civil Rights U.S. Department of Health",
+     21
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "U.S. DEPARTMENT OF",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "HEALTH AND HUMAN SERVICES",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Centers for Medicare & Medicaid Services 7500 Security Blvd.",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "This booklet is available in Spanish. To get your copy, call",
+     40
+    ]
+   ]
+  }
+ ]
+}

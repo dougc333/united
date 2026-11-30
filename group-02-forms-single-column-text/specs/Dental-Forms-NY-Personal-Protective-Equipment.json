@@ -1,0 +1,36 @@
+{
+ "document_id": "Dental-Forms-NY-Personal-Protective-Equipment",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/Dental-Forms-NY-Personal-Protective-Equipment.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://www.dfs.ny.gov/industry_guidance/circular_letters/cl2020_14",
+    "mailto:DentalPPE@prod.exelaonline.com"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "The New York State Department of Financial Services (DFS) re",
+     70
+    ],
+    [
+     "paragraph",
+     0,
+     "If you have been charged for PPE by an in-network provider, ",
+     44
+    ]
+   ]
+  }
+ ]
+}

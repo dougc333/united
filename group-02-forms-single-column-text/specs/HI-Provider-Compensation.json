@@ -1,0 +1,39 @@
+{
+ "document_id": "HI-Provider-Compensation",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/HI-Provider-Compensation.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Information on Provider Compensation Incentive Programs for ",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan Hawai`i follows the State’s ",
+     53
+    ],
+    [
+     "paragraph",
+     0,
+     "providercompensationincentiveprogram.pdf 03012019",
+     2
+    ]
+   ]
+  }
+ ]
+}

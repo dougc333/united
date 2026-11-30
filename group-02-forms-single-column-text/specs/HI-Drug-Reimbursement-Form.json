@@ -1,0 +1,627 @@
+{
+ "document_id": "HI-Drug-Reimbursement-Form",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/dmr/HI-Drug-Reimbursement-Form.pdf",
+ "status": "draft-unreviewed",
+ "pages": 5,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "©2021 Optum, Inc. All rights reserved."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 5,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Prescription Drug Program",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Medicaid Direct Member Reimbursement Form",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Use this form to get refunded if you paid retail cost for yo",
+     16
+    ],
+    [
+     "heading",
+     4,
+     "You can submit this form for any of these reasons:",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• You’re a new member and didn’t have your prescription ID c",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Your pharmacy couldn’t find your information in the pharma",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• You were discharged from an inpatient facility after servi",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Your primary insurance has already paid for the attached p",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• You had an emergency outside of where you live and didn’t ",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "Read carefully before mailing your completed form.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• You must include the original prescription label receipt(s",
+     20
+    ],
+    [
+     "item",
+     1,
+     "• Submitting this form doesn’t guarantee that you will get p",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Claims will be subject to limitations, exclusions and othe",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• Any refund or mailings will be sent to the primary plan me",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• The claim(s) will be returned if the form is not completed",
+     18
+    ],
+    [
+     "heading",
+     4,
+     "Your receipt(s) must have the following information:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Pharmacy name",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Drug name, strength and quantity",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Prescribing doctor’s name",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Prescription number and date filled",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• The amount the member paid for the prescription(s)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "If we can’t read your receipts, your payment could be delaye",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Mail the completed form and receipt(s) to: OptumRx P.O. Box ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Questions? Call the toll-free Member Services number on your",
+     12
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Please keep a copy of this form and receipts for your records.",
+    "©2019 Optum, Inc. All rights reserved."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Member information (Please print)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Health plan (insurance) name Member ID Date of birth",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Last name, First name, MI",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Mailing address",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Prescribing doctor’s name Prescribing doctor’s phone number",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Reason for request (At least one reason must be selected)",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     " I’m a new member and didn’t have my prescription ID card.",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     " My pharmacy couldn’t find my information in the pharmacy s",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     " I was discharged from an inpatient facility after service ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     " I had an emergency outside of where I live and didn’t have",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     " My primary insurance has already paid for the attached pre",
+     17
+    ],
+    [
+     "heading",
+     4,
+     "Coordination of Benefits",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Only fill out this section if your primary insurance has alr",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Primary health plan/Insurance company",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Primary member name (Last name, First name, MI)",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Primary member ID",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Date",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "By signing this form I’m confirming that:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• The member for whom this claim is made is covered by this ",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• This prescription is only for the named member.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• The claims I submitted for payment aren’t eligible for pay",
+     20
+    ],
+    [
+     "item",
+     1,
+     "• I authorize the release of all information for this claim ",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Signature",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Date",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "CSHI25MD0279336_000"
+   ],
+   "watermark": [],
+   "links": [
+    "http://www.hhs.gov/ocr/office/file/index.html",
+    "https://ocrportal.hhs.gov/ocr/portal/lobby.jsf",
+    "https://www.optum.com/en/language-assistance-nondiscrimination.html",
+    "https://www.uhc.com/nondiscrimination-med",
+    "mailto:Optum_Civil_Rights@Optum.com",
+    "mailto:UHC_Civil_Rights@uhc.com"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Notice of nondiscrimination",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Our Companies comply with applicable civil rights laws and d",
+     44
+    ],
+    [
+     "heading",
+     2,
+     "We provide free aids and services to help you",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "communicate with us. You can ask for interpreters and/or",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "for communications in other languages or formats such as",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "large print. We also provide reasonable modifications such",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "as audio and braille for persons with disabilities.",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "If you need these services, call the toll-free number",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "1-888-980-8728, TTY 711.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "If you believe that we failed to provide these services or d",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "to the Civil Rights Coordinator:",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Civil Rights Coordinator UnitedHealthcare Civil Rights Griev",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Optum Civil Rights Coordinator 1 Optum Circle Eden Prairie, ",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "Optum_Civil_Rights@Optum.com",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "UHC_Civil_Rights@uhc.com",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "If you need help filing a complaint, call the toll-free numb",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "You can also file a civil rights complaint with the U.S. Dep",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Online: https://ocrportal.hhs.gov/ocr/portal/lobby.jsf",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Phone: 1-800-368-1019, 800-537-7697 (TDD)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Mail: U.S. Department of Health and Human Services 200 Indep",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Complaint forms are available at: http://www.hhs.gov/ocr/off",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "This notice is available at: https://www.uhc.com/nondiscrimi",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Notice of availability of language assistance services and a",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "ATTENTION: Free language assistance services and free commun",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "注意：如果您說中文 (Traditional Chinese)，免費語言協助服務和其他格式（例如大字版、輔 助工具）的免",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "请注意：如果您说中文(Simplified Chinese)，我们将为您提供免费的语言协助服务，以及免费 的其他格式（如",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "KŌJELLA: Ñe kwōj kenono Kajin Majol (Marshallese), ewōr jiba",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "ESINESIN: Ika pwun en mei fosun Chuuk (Chuukese), mei wor an",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "MO LE SILAFIA: Afai e te tautala i le gagana Samoa (Samoan),",
+     56
+    ],
+    [
+     "paragraph",
+     0,
+     "HOʻOLOHE: Inā ʻōlelo Hawaiʻi ʻoe (Hawaiian), loaʻa iā ʻoe nā",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "ATENCIÓN: Si habla español (Spanish), tiene acceso a servici",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "PAKAAMMO: No agsasaoka iti Ilocano, sidadaan a magun-odmo da",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "ATENSYON: Kung nagsasalita ka ng Tagalog, may makukuha kang ",
+     43
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "注意：日本語 (Japanese)を話される場合は、無料の言語支援サービスや、大きな活字などの 他の形式での無料コミュニ",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "FAKATOKANGA’I ANGE: ‘Okapau ‘oku ke lea Faka-Tonga (Tongan),",
+     82
+    ],
+    [
+     "paragraph",
+     0,
+     "참고: 귀하가 한국어(Korean)를 구사하시는 경우 무료 언어 지원 서비스와 다른 형식(예: 큰",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "활자체 및 보조 기구)의 무료 커뮤니케이션을 이용하실 수 있습니다. 가입자 서비스에 1-800-",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "980-8728, TTY 711번으로 전화하십시오.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "CHÚ Ý: Nếu quý vị nói tiếng Việt (Vietnamese), quý vị sẽ đượ",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "ngữ miễn phí và các định dạng thông tin miễn phí khác như bả",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "trợ phụ trợ. Vui lòng gọi cho dịch vụ hội viên theo số 1-800",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "ເຊີີນຊາບ: ຖ້າທ່ານເວົ້າ ພາສາລາວ (Lao) ພວກເຮົາມີບໍລິການຊ່ວຍເຫຼ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "PANAWAGAN: Kung mosulti ka og Bisaya (Visayan), libre nga se",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "โปรดnราบ: หากคุณพูดภาษาไทย (Thai) คุณมีสิทธิได้รับความช่วยเห",
+     12
+    ]
+   ]
+  }
+ ]
+}

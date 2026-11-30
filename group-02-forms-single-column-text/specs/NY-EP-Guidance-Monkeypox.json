@@ -1,0 +1,59 @@
+{
+ "document_id": "NY-EP-Guidance-Monkeypox",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-EP-Guidance-Monkeypox.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://www.governor.ny.gov/executive-order/no-20-declaring-disaster-state-new-york"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Clarification: Essential Plan Guidance related to cost shari",
+     17
+    ],
+    [
+     "heading",
+     4,
+     "August 19, 2022",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Effective July 29, 2022, and for the duration of the declare",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "While vaccines are in limited supply and awaiting broader ap",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "Additionally, this guidance applies to Essential Plans only.",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "1 Exec. Order No. 20, available at https://www.governor.ny.g",
+     12
+    ]
+   ]
+  }
+ ]
+}

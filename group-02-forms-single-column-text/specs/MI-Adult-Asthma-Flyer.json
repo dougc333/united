@@ -1,0 +1,245 @@
+{
+ "document_id": "MI-Adult-Asthma-Flyer",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/linkshealthinformation/MI-Adult-Asthma-Flyer.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Asthma in adults",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Make an appointment with your primary care provider (PCP) to",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "If you have asthma, you’ll always have it, even when you don",
+     31
+    ],
+    [
+     "heading",
+     4,
+     "See your PCP, it’s important",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Asthma can be managed with a PCP’s help.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• You can talk to your PCP about your health.",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Together, you can start or update your care plan.",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "This visit is covered by UnitedHealthcare",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• See your in-network PCP for this visit.",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Your PCP is the main provider you see for most of your car",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Remember to bring your member ID card to the visit.",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "Get help with your appointment",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• From scheduling your next checkup appointment to finding a",
+     28
+    ],
+    [
+     "item",
+     1,
+     "• Call Member Services at 1-800-903-5253 TTY 711, Monday – F",
+     24
+    ],
+    [
+     "heading",
+     4,
+     "What to expect at the visit",
+     6
+    ],
+    [
+     "item",
+     1,
+     "1. Your PCP will go over your Asthma Action Plan to make sur",
+     31
+    ],
+    [
+     "item",
+     1,
+     "2. Bring your asthma medicines to your appointment. Be sure ",
+     19
+    ],
+    [
+     "item",
+     1,
+     "3. During the visit, tell your PCP about any other health co",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "See the back side to learn more",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "CDC.gov",
+    "© 2021 United HealthCare Services, Inc. All rights reserved.",
+    "CST32012_<state> 4/21"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Asthma in adults",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Other important steps for your health",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Know the triggers that make your asthma symptoms worse.",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Keep track of any asthma attacks. This can help you spot p",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• Keep your Asthma Action Plan handy. Share it with people c",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "More ways we can help",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Preventive care. Routine health tests, a seasonal flu shot",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• Need a ride? We provide rides to and from medical visits.",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "myuhc.com/CommunityPlan",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare does not discriminate on the basis of race,",
+     21
+    ],
+    [
+     "heading",
+     2,
+     "We provide free services to help you communicate with us. Su",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "as, letters in other languages or large print. Or, you can a",
+     14
+    ],
+    [
+     "heading",
+     2,
+     "interpreter. To ask for help, please call the toll-free memb",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "number listed on your health plan member ID card, TTY 711,",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "8:30 a.m.–5:30 p.m., Monday–Friday.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "ATENCIÓN: si habla español, hay servicios de asistencia de i",
+     28
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "document_id": "VA-Drug-Reimbursement-Form-ES",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/dmr/VA-Drug-Reimbursement-Form-ES.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "<MRACS2609RX_VA>"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "FORMULARIO DE REEMBOLSO DIRECTO PARA MIEMBROS DE MEDICAID DE",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Use este formulario para obtener un reembolso si pagó el cos",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Puede enviar este formulario por cualquiera de estos motivos",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Es un miembro nuevo y no tiene su tarjeta de ID para recet",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Su farmacia no pudo encontrar su información en el sistema",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Fue dado de alta de un centro para pacientes hospitalizado",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• Su seguro primario ya ha pagado la receta adjunta (Coordin",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Usted tuvo una emergencia fuera del lugar donde vive y no ",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Lea atentamente antes de enviar por correo su formulario com",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Usted debe incluir los recibos originales con el detalle d",
+     29
+    ],
+    [
+     "item",
+     1,
+     "• El envío de este formulario no garantiza que usted recibir",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Los reclamos estarán sujetos a las limitaciones, exclusion",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• Cualquier reembolso o correspondencia se enviará al miembr",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Los reclamos se devolverán si el formulario no está comple",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Sus recibos deberán incluir la siguiente información:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Nombre de la farmacia",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Nombre del medicamento, concentración y cantidad",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Nombre del médico que receta",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Número de la receta y fecha en que se surtió",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• La cantidad que el miembro pagó por las recetas",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Si no podemos leer sus recibos, su pago podría demorarse, o ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Envíe el formulario completado y los recibos a: OptumRx P.O.",
+     15
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "07/2018"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "¿Tiene preguntas? Llame al número gratuito del Departamento ",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Información del miembro (en letra de imprenta) Nombre del pl",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "Motivo de la solicitud (debe seleccionar al menos un motivo)",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     " Soy un miembro nuevo y no tenía mi tarjeta de ID para rece",
+     95
+    ],
+    [
+     "paragraph",
+     0,
+     "Coordinación de los Beneficios Solo complete esta sección si",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Plan de salud primario/compañía de seguros _________________",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Nombre del miembro primario (Apellido, Nombre, Inicial del 2",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "ID del miembro primario _________________________ Fecha ____",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Al firmar este formulario confirmo que:",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• El miembro para el que se hace el reclamo está cubierto po",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• Esta receta es solo para el miembro mencionado.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Los reclamos que envié para el pago no cumplen los requisi",
+     27
+    ],
+    [
+     "item",
+     1,
+     "• Autorizo la divulgación de toda la información relativa a ",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "Firma ________________________________________ Fecha _______",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "UHVA18MP4294500_000",
+     1
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1192 @@
+{
+ "document_id": "KY-BH-Scorecard-User-Guide",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/KY-BH-Scorecard-User-Guide.pdf",
+ "status": "draft-unreviewed",
+ "pages": 10,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Behavioral Health and Substance Use Disorder",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Service Outcomes Scorecard: User Guide",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Version 2.0 Release (May 2026)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Behavioral Health and Substance Use Disorder Scorecard: User",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Contents",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Background .................................................",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Disclaimer..................................................",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Accessing Scorecard Dashboard...............................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Scorecard Features .........................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "About Scores ...............................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Quality Outcome Measure Domains & Metrics ..................",
+     8
+    ],
+    [
+     "item",
+     1,
+     "1. Mortality ...............................................",
+     4
+    ],
+    [
+     "item",
+     1,
+     "2. Emergency Department (ED) Utilization for Substance Use D",
+     12
+    ],
+    [
+     "item",
+     1,
+     "3. Emergency Department (ED) Utilization for Mental Health (",
+     11
+    ],
+    [
+     "item",
+     1,
+     "4. Incarceration ...........................................",
+     4
+    ],
+    [
+     "item",
+     1,
+     "5. Overdose ................................................",
+     4
+    ],
+    [
+     "item",
+     1,
+     "6. Inpatient Stay for Substance Use Disorder (SUD) .........",
+     10
+    ],
+    [
+     "item",
+     1,
+     "7. Inpatient stay for Mental Health (MH) ...................",
+     9
+    ],
+    [
+     "item",
+     1,
+     "8. Childhood Metabolic Monitoring ..........................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Reporting Technical Issues .................................",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Technical Addendum .........................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Simplified Scoring Demonstrations ..........................",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Demonstration: Obtaining Scores by Provider Organization ...",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Demonstration: Obtaining Scores by Provider Organization: Ta",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Behavioral Health and Substance Use Disorder Scorecard: User",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://apps.legislature.ky.gov/record/25rs/hb695.html",
+    "https://behavioral-health-substance-use-disorder-provider-scorecard.ky.gov/"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Background",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "In accordance with Kentucky House Bill 695 § 22 (2025), the ",
+     144
+    ],
+    [
+     "paragraph",
+     0,
+     "Notes: 1 Certified Community Behavioral Health Clinics (CCBH",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "Disclaimer",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "The data in this application is being provided pursuant HB 6",
+     36
+    ],
+    [
+     "heading",
+     2,
+     "Accessing Scorecard Dashboard",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "The score can be accessed directly using this link or at the",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "https://behavioral-health-substance-use-disorder-provider-sc",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Scorecard Features",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The interactive scorecard dashboard allows users to review c",
+     50
+    ],
+    [
+     "heading",
+     3,
+     "HIGHLIGHTED FEATURES",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Customizable Scoring Weight individual metric importance bas",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Performance Over Time Track provider performance across time",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Comparisons Compare individual providers against other provi",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Behavioral Health and Substance Use Disorder Scorecard: User",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "About Scores",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Scores shown on the Scorecard are scaled from 0 to 5, with 5",
+     184
+    ],
+    [
+     "paragraph",
+     0,
+     "The scoring approach is outlined as follows: First, all metr",
+     173
+    ],
+    [
+     "heading",
+     4,
+     "Important Notes",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Users can customize metric-specific importance values usin",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "Behavioral Health and Substance Use Disorder Scorecard: User",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Quality Outcome Measure Domains & Metrics",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Note: as of Version 2.0 release",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "1. Mortality",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Favored directionality: Decrease",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Defined by the presence of a date of death within certain am",
+     41
+    ],
+    [
+     "item",
+     1,
+     "2. Emergency Department (ED) Utilization for Substance Use D",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Favored directionality: Decrease",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Defined by the presence of an emergency department claim wit",
+     49
+    ],
+    [
+     "item",
+     1,
+     "3. Emergency Department (ED) Utilization for Mental Health (",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Favored directionality: Decrease",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Defined by the presence of an emergency department claim wit",
+     49
+    ],
+    [
+     "heading",
+     4,
+     "4. Incarceration",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Favored directionality: Decrease",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Defined as the presence of an incarceration date within cert",
+     40
+    ],
+    [
+     "heading",
+     4,
+     "5. Overdose",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Favored directionality: Decrease",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Defined by the presence of claim for an overdose within cert",
+     41
+    ],
+    [
+     "heading",
+     4,
+     "6. Inpatient Stay for Substance Use Disorder (SUD)",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Favored directionality: Decrease",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Defined by the presence of an inpatient claim with a substan",
+     48
+    ],
+    [
+     "heading",
+     4,
+     "7. Inpatient stay for Mental Health (MH)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Favored directionality: Decrease",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Defined by the presence of an inpatient claim with a substan",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "[Continued next page]",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Behavioral Health and Substance Use Disorder Scorecard: User",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "mailto:OHDAAnalyticsRequest@ky.gov"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "8. Childhood Metabolic Monitoring",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Favored directionality: Increase",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Defined by the presence of metabolic testing claims for both",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "Notes: 1 Event Date: Inpatient or outpatient behavioral heal",
+     15
+    ],
+    [
+     "item",
+     2,
+     "(1) Inpatient: date of discharge or last date of service rec",
+     13
+    ],
+    [
+     "item",
+     2,
+     "(2) Outpatient: last recorded date of service recorded over ",
+     24
+    ],
+    [
+     "heading",
+     2,
+     "Reporting Technical Issues",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "To report technical issues experienced while using the Score",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "Technical Addendum",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Scoring Methodology",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "All composite scores shown in the scorecard were derived acr",
+     58
+    ],
+    [
+     "item",
+     1,
+     "1. True rate (𝑟𝑖𝑗𝑞 ) for a given primary metric i, provider ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "+ |) over the 𝑉𝑞𝑇𝑂𝑇𝐴𝐿 total",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "computed from the count (or cardinality) of positive observa",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "count (cardinality) of observations (|𝑉𝑖𝑗𝑞|), where 𝑉𝑖𝑗𝑞 is ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "+ = {𝑥 : 𝑥 𝑖𝑠 𝑝𝑜𝑠𝑖𝑡𝑖𝑣𝑒}",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑉𝑖𝑗𝑞",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Commented [JM1]: Notes here are hard to follow...probably ea",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Commented [PP2R1]: Does this rearranging of spacing help?",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Commented [KO3]: Suggested reformulation where the hierarchi",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "Commented [KO4R3]: May need to double-check any formatting s",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "+ |",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑟𝑖𝑗𝑞 = |𝑉 𝑖𝑗𝑞 |𝑉 𝑖𝑗𝑞|",
+     6
+    ],
+    [
+     "item",
+     1,
+     "2. Scaled rate (𝑟𝑖𝑗𝑞𝑠𝑐𝑎𝑙𝑒𝑑) derives from true rate direction",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "primary aggregate using the min-max method whereas decrease-",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "inverse min-max method. Let 𝑅𝑖𝑗𝑞 = {𝑟1, … , 𝑟𝑛} be the set o",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "+ ) are",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "type j, and secondary aggregate q. Then increase-favored met",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "defined as:",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "+ (𝑟𝑖𝑗𝑞−max(𝑅𝑖𝑗𝑞))",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑟𝑖𝑗𝑞𝑠𝑐𝑎𝑙𝑒𝑑 =",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "max(𝑅𝑖𝑗𝑞) − min(𝑅𝑖𝑗𝑞)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "− ) is defined as:",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "And the decrease-favored metric scaled rate (𝑟𝑖𝑗𝑞𝑠𝑐𝑎𝑙𝑒𝑑",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "− (max(𝑅𝑖𝑗𝑞) − 𝑟𝑖𝑗𝑞)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑟𝑖𝑗𝑞𝑠𝑐𝑎𝑙𝑒𝑑 =",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "max(𝑅𝑖𝑗𝑞) −min(𝑅𝑖𝑗𝑞)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Behavioral Health and Substance Use Disorder Scorecard: User",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "𝜔 )derives from the product of scaled rate and weight (ω) de",
+     12
+    ],
+    [
+     "item",
+     1,
+     "3. Weighted scaled rate (𝑟𝑖𝑗𝑞𝑠𝑐𝑎𝑙𝑒𝑑",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "from metric-specific importance values (𝐼𝑖) over the sum of ",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "importance values > 5 increase a metric’s influence on the c",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "decrease influence. The metric-specific weight and weighted ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "computed as: 𝐼𝑖 𝜔𝑖 = ∑ 𝑖 ∈ 𝐼 𝐼𝑖",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "𝜔",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑟𝑖𝑗𝑞𝑠𝑐𝑎𝑙𝑒𝑑 = 𝑟𝑖𝑗𝑞𝑠𝑐𝑎𝑙𝑒𝑑 × 𝜔𝑖",
+     5
+    ],
+    [
+     "item",
+     1,
+     "4. Composite score (𝑆𝑗𝑞) is derived from the sum of weighted",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "maximum possible score of 5 to yield a final, reshaped value",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "𝜔",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑆𝑗𝑞= 5 ∑ 𝑖 ∈𝐼 𝑟𝑖𝑗𝑞𝑠𝑐𝑎𝑙𝑒𝑑",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Behavioral Health and Substance Use Disorder Scorecard: User",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Simplified Scoring Demonstrations",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Simplified, fictitious examples illustrating implemented sco",
+     38
+    ],
+    [
+     "heading",
+     4,
+     "Demonstration: Obtaining Scores by Provider Organization",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "GOAL:",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Obtain composite scores for all individual provider organiza",
+     28
+    ],
+    [
+     "heading",
+     2,
+     "PRIMARY AGGREGATE(S):",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "metrics (𝑖∈𝐼)",
+     2
+    ],
+    [
+     "item",
+     1,
+     "(1) Incarcerated within 7 days of event date (decrease-favor",
+     9
+    ],
+    [
+     "item",
+     1,
+     "(2) Mortality within 7 days of event date (decrease-favored)",
+     9
+    ],
+    [
+     "item",
+     1,
+     "(3) Overdose within 7 days of event date (decrease-favored)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "provider type (j ∈J)",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(1) Behavioral Health Service Organization (BHSO)",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "SECONDARY (TARGET LEVEL) AGGREGATE(S):",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "provider organization (k ∈K = Qk)",
+     6
+    ],
+    [
+     "item",
+     1,
+     "- A, B, C, & D",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "IMPORTANCE VALUE SCHEDULE (INCLUDING ALTERNATES):",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Set Name Description",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Imortality Ioverdose Iincarcerated Σii",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Default All metric importance values equal (uniform importan",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Alternate A Mortality highest importance, overdose lowest im",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Alternate B Mortality lowest importance, overdose highest im",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Alternate C Mortality lowest importance, overdose moderate i",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "[Demonstration Results Summarized Next Page]",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Behavioral Health and Substance Use Disorder Scorecard: User",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [
+    "BHSO"
+   ],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Demonstration: Obtaining Scores by Provider Organization: Ta",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Default Importance Score Schedule (All Metric Importance Val",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "min max sum wtd. prov. prov. pos. tot. true scaled imp. comp",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "+ 𝑽𝒊𝒋𝒌",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑻𝑶𝑻𝑨𝑳 𝑹𝒊𝒋𝒌 𝑹𝒊𝒋",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑴𝑰𝑵 𝑹𝒊𝒋",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑴𝑨𝑿 𝑹𝒊𝒋𝒌𝒔𝒄𝒂𝒍𝒆𝒅 𝑰𝒊 𝜮𝑰𝒊 𝝎𝒊 𝑹𝒊𝒋𝒌𝒔𝒄𝒂𝒍𝒆𝒅",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "𝝎 𝜮𝒌=𝟏",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "j k i 𝑽𝒊𝒋𝒌",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "𝒌 𝑹𝒊𝒋𝒌𝒔𝒄𝒂𝒍𝒆𝒅",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "𝝎",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Incarcerated 7 days 38 224 0.17 0.17 0.89 1.00 5 0.33 0.33 A",
+     105
+    ],
+    [
+     "paragraph",
+     0,
+     "Overdose 7 days 17 150 0.11 0.09 0.88 0.97 5 0.33 0.32 Incar",
+     51
+    ],
+    [
+     "paragraph",
+     0,
+     "Using Alternate Importance Score Schedule(s) 1",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "(rank) (rank) (rank) (rank) comp. comp. comp. comp. score sc",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Alternate A Alternate B Alternate C",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "𝝎 𝑺𝒌",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "𝝎",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑺𝒌",
+     1
+    ],
+    [
+     "item",
+     1,
+     "(2) 3.33 ▼ (4) 1.88 (2) 4.69 (2) 4.69",
+     9
+    ],
+    [
+     "item",
+     1,
+     "(3) 3.27 ▲ (2) 4.62 ▼ (4) 1.81 (3) 3.31",
+     10
+    ],
+    [
+     "item",
+     1,
+     "(4) 2.92 ▲ (3) 2.75 ▲ (3) 3.27 (4) 1.76",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "(1) 4.79 (1) 4.77 (1) 4.79 (1) 4.88",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "Notes:",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "* Synthesized data used for demonstrative purposes only. Ref",
+     19
+    ],
+    [
+     "heading",
+     2,
+     "information regarding formulaic calculations.",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "1 Simulated composite scores shown are derived from alternat",
+     19
+    ],
+    [
+     "heading",
+     2,
+     "the default schedule shown, where ▲ denotes higher rank resu",
+     16
+    ],
+    [
+     "heading",
+     2,
+     "Related Note(s): Upstream calculations of alternate importan",
+     16
+    ],
+    [
+     "heading",
+     2,
+     "Alternates” in previous section for more information.",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "Behavioral Health and Substance Use Disorder Scorecard: User",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "[END OF DOCUMENT]",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Behavioral Health and Substance Use Disorder Scorecard: User",
+     16
+    ]
+   ]
+  }
+ ]
+}

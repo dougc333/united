@@ -1,0 +1,533 @@
+{
+ "document_id": "IN-Drug-Reimbursement-Form-EN",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/dmr/IN-Drug-Reimbursement-Form-EN.pdf",
+ "status": "draft-unreviewed",
+ "pages": 4,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "CS_IN17372_MCD / MRACS17372RX",
+    "Page 1"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "PRESCRIPTION DRUG PROGRAM MEDICAID DIRECT MEMBER REIMBURSEME",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Use this form to get refunded if you paid retail cost for yo",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "You can submit this form for any of these reasons:",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• You’re a new member and don’t have your ID card.",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Your pharmacy couldn’t find your information in the pharma",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• You were discharged from an inpatient facility after servi",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Your primary insurance has already paid for the attached p",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• You had an emergency outside of where you live and didn’t ",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "Read carefully before mailing your completed form.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• You must include the original prescription label receipt(s",
+     20
+    ],
+    [
+     "item",
+     1,
+     "• Submitting this form doesn’t guarantee that you will get p",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Your claim may be changed due to your plan guidelines.",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Any refund or mailings will be sent to the primary plan me",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• The claim(s) will be returned if the form is not completed",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Your receipt(s) must have the following information:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Pharmacy name",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Drug name, strength and quantity",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Prescribing doctor’s name",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Prescription number and date filled",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• The amount the member paid for the prescription(s)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "If we can’t read your receipts, your payment could be delaye",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Mail the completed form and receipt(s) to: OptumRx P.O. Box ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Questions? Call the toll-free Member Services number on your",
+     12
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "CS_IN17372_MCD / MRACS17372RX",
+    "Page 2"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Member Information (please print)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Health Plan name Member ID Date of Birth",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Last name",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "First name Middle Initial",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Mailing address City, State ZIP code",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Prescribing doctor’s name Prescribing doctor’s phone number",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Reason for request (At least one reason must be selected)  ",
+     89
+    ],
+    [
+     "paragraph",
+     0,
+     "Coordination of Benefits Only fill out this section if your ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Today’s date Primary member ID #",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Primary health plan",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Primary member: Last name First name Middle Initial",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "By signing this form I’m confirming that:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• The member for whom this claim is made is covered by this ",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• This prescription is only for the named member.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• The claims I submitted for payment aren’t eligible for pay",
+     20
+    ],
+    [
+     "item",
+     1,
+     "• I authorize the release of all information for this claim ",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "SIGN",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Signature ____________________________________________ Date ",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Please keep a copy of this form and receipts for your record",
+     12
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "CSIN20MC4852852_000"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Contract services are funded under contract with the State o",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "If you think you were treated unfairly because of your sex, ",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "Civil Rights Coordinator UnitedHealthcare Civil Rights Griev",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "UHC_Civil_Rights@uhc.com",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "You must send the complaint within 60 calendar days of when ",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "If you need help with your complaint, please call Member Ser",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "You can also file a complaint with the U.S. Dept. of Health ",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "Online:",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "https://ocrportal.hhs.gov/ocr/portal/lobby.jsf",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Complaint forms are available at http://www.hhs.gov/ocr/offi",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Phone: Toll-free 1-800-368-1019, 1-800-537-7697 (TDD)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Mail: U.S. Dept. of Health and Human Services 200 Independen",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "If you need help with your complaint, please call Member Ser",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "Services to help you communicate with us are provided at no",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "cost to members, such as other languages or large print. Or,",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "you can ask for an interpreter. To ask for help, please call",
+     13
+    ],
+    [
+     "heading",
+     2,
+     "Services at 1-800-832-4643, TTY 711, 8 a.m. – 8 p.m. EST,",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "Monday – Friday.",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "ATTENTION: If you speak English language assistance services",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "ATENCIÓN: Si habla español (Spanish), tiene a su disposición",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "注意：如果您說中文 (Chinese)，您可獲得免費語言協助服務。請致電",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "1-800-832-4643，聽障專線 (TTY) 711。",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "HINWEIS: Wenn du Deutsch (German) sprichst, stehen dir koste",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Attention: Vann du Pennsylvania Deitsh (Pennsylvania Dutch) ",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "သတိိမူူရန္္- သင္္သည္္ ျမူန္္မူာ (Burmese) စကာျࠩျပာာတိတိ္လွ််",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     ")، فتتوفر لك خدمات المساعدة اللغوية مجاناً. اتصل على الرقمAr",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "참고: 한국어(Korean)를 구사하시는 경우, 통역 서비스를 무료로 이용하실 수 있습니다.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "1-800-832-4643(TTY는 711)번으로 문의하십시오.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "LƯU Ý: Nếu quý vị nói tiếng Việt (Vietnamese), chúng tôi có ",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "ATTENTION : si vous parlez français (French), vous pouvez ob",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "注意：日本語 (Japanese) をお話しになる場合は、言語支援サービスを無料でご利用い",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "ただけます。電話番号 1-800-832-4643、または TTY 711 までご連絡ください。",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "LET OP: Als u Nederlands (Dutch) spreekt, kunt u gratis gebr",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "ATENSYON: Kung nagsasalita ka ng Tagalog (Tagalog), may maga",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "ВНИМАНИЕ: Если Вы говорите по-русски (Russian), Вы можете бе",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "ਸਾਵਧਾਨ: ਜੇ ਤੁਸੀਂ ਪੰਜਾਬੀ (Punjabi) ਬੋਲਦੇ ਹੋ ਤਾਂ ਭਾਸ਼ਾ ਸਹਾਇਤਾ ਸ",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "ध्यान दें: यदद आप हिंदी (Hindi) बोलते िैं, तो आपके ललए दनःशु",
+     23
+    ]
+   ]
+  }
+ ]
+}
