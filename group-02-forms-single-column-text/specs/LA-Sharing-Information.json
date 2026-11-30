@@ -1,0 +1,360 @@
+{
+ "document_id": "LA-Sharing-Information",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/LA-Sharing-Information.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://www.uhccommunityplan.com/la/medicaid/healthy-louisiana#collapse-1410808169"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Healthy Louisiana Plan",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Sharing Your Information",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "The Interoperability and Patient Access rule (CMS-9115-F) wa",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare & Medicaid Services (CMS). The rule makes it easier",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "data. For example, using your smart phone app to find out ab",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "shared data is found with certain insurance plans.",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Apps can get information starting from 2016. The year apps c",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "when you enrolled in your current plan. Why share data betwe",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "apps? It helps everyone work together to improve patient car",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "costs, too.",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Member Education",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Third-party app guide",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Protect your health information. This is information about y",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Your privacy is important. Third-party apps may collect your",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "app is not ours. The app is not working for us. Make sure yo",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "policies. Choose apps with strong privacy and security.",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "You should know:",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• What health information the app will collect",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• What other information the app will collect",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• If your identity will be stored",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• If and how the app will use your information",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• If and how the app will share your information",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Why and with whom the app will share your information",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• If the app will sell your information",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• If and how the app will let you know about changes to its ",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• If and how you can limit the app’s use of your information",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• If and how the app protects your information",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• How using this app could affect others, such as your famil",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• If and how you can see your information and correct any mi",
+     13
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://ocrportal.hhs.gov/ocr/smartscreen/main.jsf",
+    "https://reportfraud.ftc.gov/#/?pid=A"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "• How to send complaints to the app",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• How to delete your account or information",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• If and how you can stop the app from seeing or using your ",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• If and how the app will let you know if there is a securit",
+     16
+    ],
+    [
+     "heading",
+     4,
+     "Sensitive health information",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "You must first allow us to give apps sensitive health inform",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Substance use disorder",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• HIV/AIDS",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Psychotherapy",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Reproductive health",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Communicable disease",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Other sensitive health information",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "We will not release this information to apps without your pe",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "Privacy protections",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The Health Insurance Portability and Accountability Act (HIP",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "health information. It limits how it is stored and shared.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "It protects information in apps that are from health plans o",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "It does not protect information in apps that are not from he",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "All apps are subject to the Federal Trade Commission (FTC) A",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "acts. An example is if an app shares your information after ",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "Complaints",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "If you believe an app has improperly used your information:",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• You can file a complaint with the Health and Human Service",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "complaint portal.",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• You can file a complaint with the FTC. Use the FTC complai",
+     14
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "document_id": "TX-Medicaid-Fraud-Letter-EN",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TX-Medicaid-Fraud-Letter-EN.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://oig.hhsc.texas.gov/"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Dear Members:",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Providing you with quality health care services through the ",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "Most of the people who work in health care are hard-working ",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "We are not implying any of your healthcare providers have do",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "Here are examples of activities that are against the law:",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• If an attendant offers to share his/her paycheck with you ",
+     21
+    ],
+    [
+     "item",
+     1,
+     "• If any health care personnel gets paid for services that w",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• If a member transfers from one home health agency to anoth",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• If an attendant bullies you or others who have Medicaid so",
+     20
+    ],
+    [
+     "item",
+     1,
+     "• If a person who has Medicaid offers to clock in or out for",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "If you know of any of these types of problems, please call t",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Please try to provide as much information as you can, like n",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "You can tell a family member to report these problems too. R",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Stopping fraud in Medicaid will ensure all those in the prog",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Thank you for your help.",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "P.O. Box 13247 • Austin, Texas 78711-3247 • 512-424-6500 • h",
+     11
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "document_id": "RI-The-CAHPS-Survey",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/RI-The-CAHPS-Survey.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "The CAHPS Survey",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "At UnitedHealthcare, we care about your health. Our goal is ",
+     128
+    ]
+   ]
+  }
+ ]
+}

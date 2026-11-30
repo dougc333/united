@@ -1,0 +1,35 @@
+{
+ "document_id": "2011-SocialSecurityNumberPrivacy-NJ",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-SocialSecurityNumberPrivacy-NJ.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://www.unitedhealthgroup.com/main/Default.aspx"
+   ],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Social Security Number Protection Policy of UnitedHealth Gro",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Protecting personal information is important to UnitedHealth",
+     78
+    ]
+   ]
+  }
+ ]
+}

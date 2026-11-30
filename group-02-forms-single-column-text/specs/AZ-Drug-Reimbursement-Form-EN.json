@@ -1,0 +1,339 @@
+{
+ "document_id": "AZ-Drug-Reimbursement-Form-EN",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/dmr/AZ-Drug-Reimbursement-Form-EN.pdf",
+ "status": "draft-unreviewed",
+ "pages": 3,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "©2019 Optum, Inc. All rights reserved. WF1478997-AZ_102019",
+    "MRACS2609RX_AZ"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Prescription Drug Program",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Medicaid Direct Member Reimbursement Form",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Use this form to get refunded if you paid retail cost for yo",
+     16
+    ],
+    [
+     "heading",
+     4,
+     "You can submit this form for any of these reasons:",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• You’re a new member and didn’t have your prescription ID c",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Your pharmacy couldn’t find your information in the pharma",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• You were discharged from an inpatient facility after servi",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Your primary insurance has already paid for the attached p",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• You had an emergency outside of where you live and didn’t ",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "Read carefully before mailing your completed form.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• You must include the original prescription label receipt(s",
+     20
+    ],
+    [
+     "item",
+     1,
+     "• Submitting this form doesn’t guarantee that you will get p",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Claims will be subject to limitations, exclusions and othe",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• Any refund or mailings will be sent to the primary plan me",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• The claim(s) will be returned if the form is not completed",
+     18
+    ],
+    [
+     "heading",
+     4,
+     "Your receipt(s) must have the following information:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Pharmacy name",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Drug name, strength and quantity",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Prescribing doctor’s name",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Prescription number and date filled",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• The amount the member paid for the prescription(s)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "If we can’t read your receipts, your payment could be delaye",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Mail the completed form and receipt(s) to: OptumRx P.O. Box ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Questions? Call the toll-free Member Services number on your",
+     12
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "©2019 Optum, Inc. All rights reserved. WF1478997-AZ_102019"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Member information (Please print)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Health plan (insurance) name Member ID Date of birth",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Last name, First name, MI",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Mailing address",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Prescribing doctor’s name Prescribing doctor’s phone number",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Reason for request (At least one reason must be selected)",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "I’m a new member and didn’t have my prescription ID card.",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "My pharmacy couldn’t find my information in the pharmacy sys",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "I was discharged from an inpatient facility after service ho",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "I had an emergency outside of where I live and didn’t have m",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "My primary insurance has already paid for the attached presc",
+     16
+    ],
+    [
+     "heading",
+     4,
+     "Coordination of Benefits",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Only fill out this section if your primary insurance has alr",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Primary health plan/Insurance company",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Primary member name (Last name, First name, MI)",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Primary member ID",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Date",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "By signing this form I’m confirming that:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• The member for whom this claim is made is covered by this ",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• This prescription is only for the named member.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• The claims I submitted for payment aren’t eligible for pay",
+     20
+    ],
+    [
+     "item",
+     1,
+     "• I authorize the release of all information for this claim ",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Signature",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Date",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Please keep a copy of this form and receipts for your record",
+     12
+    ]
+   ]
+  },
+  {
+   "needs_ocr": true,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": []
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "document_id": "TN-NurseLine",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TN-NurseLine.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "NurseLineSM",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "1-877-440-9407, TTY 711. 24 hours a day, 7 days a week.",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "NurseLineSM is one more way UnitedHealthcare connects you to",
+     49
+    ],
+    [
+     "paragraph",
+     0,
+     "Get Answers to Your Questions: Getting the best health care ",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "Choose How to Treat Your Illness: If you or a family member ",
+     33
+    ],
+    [
+     "item",
+     1,
+     " \"I've just been told my child has asthma. Will he be able ",
+     20
+    ],
+    [
+     "item",
+     1,
+     " \"The doctor says I have prostate cancer. Tell me what to e",
+     13
+    ],
+    [
+     "item",
+     1,
+     " \"I have pain in my lower back. What causes it, and what ca",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "NurseLineSM wants to help you learn all you can about the he",
+     44
+    ],
+    [
+     "paragraph",
+     0,
+     "Get Guidance to Outside Help When Needed: Some health care p",
+     30
+    ],
+    [
+     "item",
+     1,
+     " \"My baby keeps rubbing her ear and crying. She feels so ho",
+     17
+    ],
+    [
+     "item",
+     1,
+     " \"I was stung by a bee. How should I pull the stinger out?\"",
+     14
+    ],
+    [
+     "item",
+     1,
+     " \"I get one cold after another. What can I do to prevent th",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "The nurses can provide information to help you take care of ",
+     61
+    ],
+    [
+     "heading",
+     4,
+     "www.UHCCommunityPlan.com",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://www.uhccommunityplan.com"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Be Prepared for Your Visit or Call with Your Doctor: Before ",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "You can call NurseLineSM when your doctor's office is closed",
+     32
+    ],
+    [
+     "heading",
+     4,
+     "www.UHCCommunityPlan.com",
+     1
+    ]
+   ]
+  }
+ ]
+}

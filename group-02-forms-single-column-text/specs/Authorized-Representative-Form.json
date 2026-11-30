@@ -1,0 +1,305 @@
+{
+ "document_id": "Authorized-Representative-Form",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/Authorized-Representative-Form.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "MRACS2320OT"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Authorization for Release of Health Information",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Please keep a copy of this form for your records.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Member’s personal information",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Full Name __________________________________________________",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Member/Subscriber ID _______________________ Date of Birth _",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Address ____________________________________________________",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "City ____________________________ State ________ ZIP Code __",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "I understand and agree that:",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• This authorization is voluntary.",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• My health information may be from third parties. This may ",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "o Medical records o Pharmacy o Dental records o Vision care ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "o Substance abuse care o HIV/AIDS o Psychotherapy o Reproduc",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• I may not be denied treatment or payment for health care i",
+     35
+    ],
+    [
+     "item",
+     1,
+     "• My health information may be shared by the recipient. If t",
+     30
+    ],
+    [
+     "item",
+     1,
+     "• This permission will expire one year from the date I sign ",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "Who may get and share my information I give permission for U",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "____________________________________________________________",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "____________________________________________________________",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "MRACS2320OT"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Type of information to be shared (check one of the boxes)  ",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "information:",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• Medical records",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Pharmacy",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Dental records",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Vision care",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Mental health",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Substance abuse care",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• HIV/AIDS",
+     2
+    ],
+    [
+     "item",
+     2,
+     "• Psychotherapy",
+     2
+    ],
+    [
+     "item",
+     2,
+     "• Reproductive care",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Communicable disease",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     " I authorize only the disclosure of the following informati",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "____________________________________________________________",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Purpose of disclosure (check one of the boxes)  My health i",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "____________________________________________________________",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Signature",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "_______________________________________ ____________________",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Signature of Member Date",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "____________________________________________ _______________",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Personal representative If you are a guardian or court appoi",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "Personal Representative’s Name _____________________________",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Address ____________________________________________________",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "City ____________________________ State ________ ZIP Code __",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Phone Number _______________________________________________",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "____________________________________________ _______________",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "(For residents of California and Georgia only) I understand ",
+     35
+    ]
+   ]
+  }
+ ]
+}

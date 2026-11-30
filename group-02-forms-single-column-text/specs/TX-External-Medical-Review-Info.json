@@ -1,0 +1,141 @@
+{
+ "document_id": "TX-External-Medical-Review-Info",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TX-External-Medical-Review-Info.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "EXTERNAL MEDICAL REVIEW INFORMATION",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Can a Member ask for an External Medical Review?",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "If a Member, as a member of the health plan, disagrees with ",
+     161
+    ],
+    [
+     "item",
+     1,
+     "• Fill out the ‘State Fair Hearing and External Medical Revi",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Attn: Fair Hearings Coordinator",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "14141 Southwest Freeway, Suite 500",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Sugar Land, TX 77478",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Fax: 1-855-322-0672",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "or call UnitedHealthcare by using the address or fax number ",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• Call UnitedHealthcare at 1-800-288-2160",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Email UnitedHealthcare at uhctx_fairhearings_appeals@uhc.c",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "If the Member asks for an External Medical Review within 10 ",
+     90
+    ],
+    [
+     "paragraph",
+     0,
+     "The Member may withdraw the Member’s request for an External",
+     60
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "mailto:EMR_Intake_Team@hhsc.state.tx.us"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Determinations based on functional necessity or medical nece",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "Once the External Medical Review decision is received, the M",
+     67
+    ],
+    [
+     "paragraph",
+     0,
+     "If the Member continues with a State Fair Hearing and the St",
+     51
+    ],
+    [
+     "paragraph",
+     0,
+     "Can I ask for an emergency External Medical Review? If you b",
+     89
+    ]
+   ]
+  }
+ ]
+}

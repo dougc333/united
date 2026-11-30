@@ -1,0 +1,153 @@
+{
+ "document_id": "2011-CitizenshipDocumentsRequiredEnglish",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-CitizenshipDocumentsRequiredEnglish.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://www.ahcccs.state.az.us/Members/citizenship.asp",
+    "http://www.ckfwi.org/documents/DHFS_memo_to_verify_citizenship_re_Medicaid.pdf",
+    "http://www.dhmh.state.md.us/html/hotissues_citizen.htm",
+    "http://www.dpw.state.pa.us/general/aboutdpw/dpworganization/omap/maacinfo/maacsubcommitteesmtgminutes/003674888.htm",
+    "http://www.hhs.state.tx.us/medicaid/content.html"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Required Documents to Prove Citizenship",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "There are new laws that may require you to show proof of cit",
+     27
+    ],
+    [
+     "heading",
+     4,
+     "Proof of Citizenship",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• U.S. Passport",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Certificate of Naturalization",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Certificate of US Citizenship",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "OR",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Any one of these:",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• U.S. Birth Certificate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Certificate of Birth Abroad",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• U.S. Citizen ID Card",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Report of Birth Abroad (of a U.S. Citizen)",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "Plus",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• Additional Personal ID with Photo (e.g., Driver’s License)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Please check below for further information from your state:",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Arizona: http://www.ahcccs.state.az.us/Members/citizenship.a",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Maryland: http://www.dhmh.state.md.us/html/hotissues_citizen",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Pennsylvania: http://www.dpw.state.pa.us/general/aboutdpw/dp",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Texas: http://www.hhs.state.tx.us/medicaid/content.html",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Wisconsin: http://www.ckfwi.org/documents/DHFS_memo_to_verif",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "As more specific information becomes available on citizenshi",
+     25
+    ]
+   ]
+  }
+ ]
+}

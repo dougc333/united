@@ -1,0 +1,355 @@
+{
+ "document_id": "CoverageRedeterminationForm",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/CoverageRedeterminationForm.pdf",
+ "status": "draft-unreviewed",
+ "pages": 3,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://www.uhc.com/communityplan"
+   ],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Request for Redetermination of Medicare Prescription Drug De",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan denied your request for cove",
+     34
+    ],
+    [
+     "item",
+     1,
+     "• You may ask for an appeal within 65 days of the date of ou",
+     23
+    ],
+    [
+     "item",
+     1,
+     "• You can also file an appeal through our website at www.UHC",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Expedited appeal requests can be made by phone at 1-855-40",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Your prescriber can ask for an appeal on your behalf. If you",
+     50
+    ],
+    [
+     "heading",
+     4,
+     "Plan enrollee information",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Enrollee name: _____________________________________________",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Member ID Number:________________________ Date of birth (MM/",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Mailing address: ___________________________________________",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "City, State, ZIP code: _____________________________________",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Phone: _____________________________________________________",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Prescription & prescriber information",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Name of drug you asked for: ________________________________",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Strength/quantity/dose: ____________________________________",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Prescriber name: ___________________________________________",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Office address: ____________________________________________",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "City, State, ZIP code: _____________________________________",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Office phone:________________________________ Office fax:___",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Office contact person: _____________________________________",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Did you already purchase this drug? Yes No",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "If YES:",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Date purchased:__________________________ Amount paid:______",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Pharmacy name: _____________________________________________",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Pharmacy phone number: _____________________________________",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Do you need an expedited (fast) decision?",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Check this box if you believe you need a decision within 72 ",
+     27
+    ],
+    [
+     "item",
+     1,
+     "• If you or your prescriber believe that waiting 7 days for ",
+     35
+    ],
+    [
+     "item",
+     1,
+     "• If your prescriber indicates that waiting 7 days could ser",
+     44
+    ],
+    [
+     "item",
+     1,
+     "• If you don’t get your prescriber's support for an expedite",
+     21
+    ],
+    [
+     "heading",
+     4,
+     "Explain why you think this drug should be covered",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Attach any additional information you think may help your ",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• Include a copy of the Notice of Denial of Medicare Prescri",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Your prescriber will need to explain why you can’t meet ou",
+     28
+    ],
+    [
+     "item",
+     1,
+     "• Other information we should consider: ____________________",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "____________________________________________________________",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Representative information",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Complete this section ONLY if the person making this request",
+     61
+    ],
+    [
+     "paragraph",
+     0,
+     "Representative name: _______________________________________",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Relationship to enrollee: __________________________________",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Street address: ____________________________________________",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "City, State, ZIP code: _____________________________________",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Phone: _____________________________________________________",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Sign & submit this form",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Signature of person requesting the appeal (the enrollee, pre",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "Signature: _________________________________________________",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Fax or mail your completed form and any supporting informati",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "Address: Fax Number:",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Standard appeal fax: 1-866-308-6294",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Appeals and Grievances Department Expedited appeal fax: 1-86",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "P.O. Box 6106, MS CA 120-0368",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Cypress, CA 90630",
+     3
+    ]
+   ]
+  }
+ ]
+}

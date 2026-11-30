@@ -1,0 +1,39 @@
+{
+ "document_id": "HI-Annual-Member-Surveys",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/HI-Annual-Member-Surveys.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     3,
+     "ANNUAL MEMBER SURVEYS",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "We conduct annual member surveys to better help us understan",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "annualmembersurveys rev 07302019",
+     3
+    ]
+   ]
+  }
+ ]
+}

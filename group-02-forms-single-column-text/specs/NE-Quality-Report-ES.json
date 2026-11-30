@@ -1,0 +1,564 @@
+{
+ "document_id": "NE-Quality-Report-ES",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NE-Quality-Report-ES.pdf",
+ "status": "draft-unreviewed",
+ "pages": 6,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "© 2026 United HealthCare Services, Inc. Todos los derechos reservados."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Programa de",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Mejoramiento de la",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Calidad",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "© 2026 United HealthCare Services, Inc. Todos los derechos reservados",
+    "2"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Evaluación de Calidad del Programa",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan of Nebraska cuenta con un pr",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "Algunos de nuestros objetivos se centran en mejorar la canti",
+     82
+    ],
+    [
+     "paragraph",
+     0,
+     "También encuestamos a nuestros miembros cada año. Queremos s",
+     25
+    ],
+    [
+     "heading",
+     1,
+     "Proyectos de Mejora del Desempeño (PIP)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "UHC trabaja en proyectos para brindar un mejor cuidado a nue",
+     39
+    ],
+    [
+     "item",
+     1,
+     "• Aumento de las tasas de detección de clamidia en mujeres s",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "activas de 16 a 24 años",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "o Nuestro objetivo es implementar intervenciones específicas",
+     45
+    ],
+    [
+     "item",
+     1,
+     "• Finalización de la Evaluación de Riesgos para la Salud (HR",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "embarazadas",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "o Nuestro objetivo es implementar intervenciones específicas",
+     90
+    ],
+    [
+     "paragraph",
+     0,
+     "* Los datos de referencia se recopilaron en 2024. Las interv",
+     24
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "© 2026 United HealthCare Services, Inc. All Rights Reserved",
+    "5"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Conjunto de Información y Datos sobre la",
+     7
+    ],
+    [
+     "heading",
+     1,
+     "Efectividad del Cuidado de la Salud",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "(HEDIS®)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Promedio Descripción de la medida HEDIS MY2023 MY2024 nacion",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Evitación del tratamiento con antibióticos para 64.87% 58.99",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Atención de seguimiento para niños a quienes se les recetó m",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Influenza, total 23.22% 22.22% 17.16",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Antieumocócica, 66 años Estado de vacunación en 72.47% 80.11",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "o más adultos (AIS-E) Td/Tdap, total 55.44% 56.84% 43.76",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Herpes zóster-Total 21.81% 25.44% 14.01",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Manejo del tratamiento con antidepresivos (AMM) - Solo 47.79",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Proporción de uso de medicamentos para el asma (tasa 72.75% ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Monitoreo metabólico para niños y adolescentes que 30.50% 30",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Detección del cáncer de mama (BCS-E) 62.28% 63.15% 55.81",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Control de la presión arterial (<140/90) en pacientes con 79",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Control de la presión arterial alta (CBP) 72.51% 74.45% 66.6",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Detección del cáncer del cuello uterino (CCS) 54.99% 61.07% ",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Detección de clamidia en mujeres (tasa total) (CHL) 31.84% 3",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Estado de vacunación infantil (Combinación 10) (CIS) 48.18% ",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Pruebas adecuadas para niños con faringitis (CWP) 79.54% 80.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Evaluación del estado glucémico para pacientes con 63.02% 67",
+     15
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "© 2026 United HealthCare Services, Inc. All Rights Reserved",
+    "5"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Inmunizaciones para adolescentes (Combinación 2) 35.52% 35.0",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Evaluación de la salud renal para pacientes con 31.26% 44.87",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Uso de estudios por imágenes para el dolor lumbar-Total 70.1",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Manejo farmacológico de la Broncodilatador 85.16% 84.63% 82.",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "(Ambas tasas) (PCE) sistémico",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Tratamiento farmacológico para el trastorno por consumo 31.1",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Estado de inmunización prenatal- Tasa combinada 25.67% 24.81",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Adherencia a medicamentos antipsicóticos en personas 75.08% ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Adherencia al tratamiento con 78.46% 78.19% 71.47 Tratamient",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "estatinas 80% pacientes con enfermedad Recibieron",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "cardiovascular (SPC) tratamiento con 84.97% 85.21% 79.73 est",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Pacientes con diabetes-Adherencia 72.85% 73.42% 69.01 al tra",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "Percentil del IMC 70.56% 75.18% 80.87",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Evaluación del peso y Asesoramiento 55.96% 69.34% 70.94 ases",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Asesoramiento adolescentes (WCC)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "sobre actividad 52.07% 66.42% 67.50 física",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Visitas preventivas para niños y adolescentes (WCV) 49.09% 5",
+     10
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "© 2026 United HealthCare Services, Inc. All Rights Reserved",
+    "5"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "(Total)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Visitas preventivas para niños Primeros 15 meses 66.40% 67.0",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "de vida (W30)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Puntualidad del Cuidado prenatal y posparto 86.37% 90.75% 84",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "cuidado prenatal (PPC) Atención posparto 81.51% 88.81% 80.76",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Detección del cáncer colorrectal (Tasa total) (COL-E) 49.59%",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "* MY = Año de Medición; indica el año en que se recibieron l",
+     15
+    ],
+    [
+     "heading",
+     1,
+     "Evaluación del Consumidor de los",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "Proveedores y Sistemas de Cuidado de la",
+     7
+    ],
+    [
+     "heading",
+     1,
+     "Salud (CAHPS®)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Resultados de las medidas de la Evaluación del Consumidor de",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "Promedio nacional de control de Medida de la encuesta 2024 2",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Cómo obtener el cuidado necesario 86.76% 86.66% 82.03",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Acceso rápido al cuidado 86.40% 85.09% 81.54",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Qué tan bien se comunican los médicos 93.64% 95.45% 93.35",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicio al Cliente 84.54% 90.70% 89.27",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Coordinación del cuidado de la salud 86.05% 85.84% 85.93",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Calificación del cuidado de la salud 80.74% 80.22% 76.47",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Calificación del médico personal 85.80% 86.73% 84.53",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Calificación del especialista 84.69% 83.05% 83.07",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Calificación del plan de salud 80.50% 79.62% 77.64",
+     8
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "© 2026 United HealthCare Services, Inc. All Rights Reserved",
+    "5"
+   ],
+   "watermark": [],
+   "links": [
+    "https://reportcards.ncqa.org/health-plan/Hp_2_1_001G000001uwsYgIAI_307"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Acreditación del Comité Nacional de",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "Control de Calidad (NCQA®)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan of Nebraska (UHCCP NE) ha co",
+     128
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare of the Midlands, Inc. (UnitedHealthcare Com",
+     16
+    ]
+   ]
+  }
+ ]
+}

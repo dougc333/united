@@ -1,0 +1,122 @@
+{
+ "document_id": "1095-B-paper-request-form",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/1095-B-paper-request-form.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "mailto:UHCHCR1095B@prod.exelaonline.com",
+    "mailto:UHCSTUDENTRESOURCES1095B@prod.exelaonline.com",
+    "mailto:UHCUHONE1095B@prod.exelaonline.com",
+    "mailto:UHOXFORD1095B@prod.exelaonline.com"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Federal tax filings – Request for Paper Copy of 1095-B Obtai",
+     24
+    ],
+    [
+     "item",
+     1,
+     "1. Self-service: Log into your member website and download i",
+     12
+    ],
+    [
+     "item",
+     1,
+     "2. Call customer service at the number on your ID card or ot",
+     15
+    ],
+    [
+     "item",
+     1,
+     "3. Download this page, complete all the fields marked with a",
+     35
+    ],
+    [
+     "heading",
+     4,
+     "Request for Paper Copy of 1095- B",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "*First and Last Name:____________________________________",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "*Policy/Group Number (from your subscriber ID card):________",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "*Subscriber/Member/Policyholder ID Number (from your medical",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "*Street Address:____________________________________________",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "*City/State/ZIP:____________________________________________",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "*(Due to HIPAA, if your address has changed in the last year",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Place an X next to your insurance provider and use the e-mai",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "☐ United Healthcare (e-mail to UHCHCR1095B@prod.exelaonline.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "☐ Oxford (e-mail to UHOXFORD1095B@prod.exelaonline.com)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "☐ UHC Student Resources (e-mail to UHCSTUDENTRESOURCES1095B@",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "☐ UnitedHealthOne (e-mail to UHCUHONE1095B@prod.exelaonline.",
+     5
+    ]
+   ]
+  }
+ ]
+}

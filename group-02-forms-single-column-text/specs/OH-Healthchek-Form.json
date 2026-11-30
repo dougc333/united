@@ -1,0 +1,451 @@
+{
+ "document_id": "OH-Healthchek-Form",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/OH-Healthchek-Form.pdf",
+ "status": "draft-unreviewed",
+ "pages": 4,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "CSOH25MD0272732_000"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Ohio Department of Medicaid",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Healthchek and pregnancy related services information sheet ",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Healthchek – Check it out!",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Did you know Ohio’s Medicaid program include Healthchek serv",
+     69
+    ],
+    [
+     "heading",
+     4,
+     "Screening services",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Doctors want children to have well-child check-ups (exams or",
+     28
+    ],
+    [
+     "item",
+     1,
+     "• Physical exams",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Vision exams",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Dental exams",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Hearing exams • Developmental screenings",
+     6
+    ],
+    [
+     "item",
+     2,
+     "• Nutrition screenings • Immunizations, if needed",
+     7
+    ],
+    [
+     "item",
+     2,
+     "• Mental health screenings",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Mothers should have prenatal exams and children should have ",
+     53
+    ],
+    [
+     "heading",
+     4,
+     "Treatment services",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "If the doctor finds a problem during a check-up, the doctor ",
+     72
+    ],
+    [
+     "heading",
+     4,
+     "Support services",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The names, addresses, and phone numbers of Healthchek Coordi",
+     77
+    ],
+    [
+     "paragraph",
+     0,
+     "You can ask your Healthchek Coordinator to make referrals fo",
+     71
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Ohio Department of Medicaid",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Healthchek and pregnancy related services information sheet ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Please fill out the following information in order to help u",
+     88
+    ],
+    [
+     "heading",
+     4,
+     "Your information",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "First Name",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Last Name",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Case Number",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Street Address, Apt. No.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "City",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "State Zip Code County Date of Birth",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Email",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Telephone Number",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Your child’s information — Only fill out for children enroll",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Child’s Name",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "SSN or Medicaid Billing No.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Child’s Name",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "SSN or Medicaid Billing No.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Child’s Name",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "SSN or Medicaid Billing No.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Child’s Name",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "SSN or Medicaid Billing No.",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Healthchek screening services",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Healthchek covers medical exams, immunizations (shots), heal",
+     115
+    ],
+    [
+     "paragraph",
+     0,
+     "Community Plan would like to receive.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "☐ A comprehensive medical exam ☐ A vision (eye) exam ☐ A den",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "☐ A hearing exam ☐ A mental health exam ☐ A specialist exam:",
+     14
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "If Yes, what services: ________________________"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Healthchek treatment services and transportation to health c",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Healthchek covers tests and treatment services to treat prob",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "Your Healthchek Coordinator can help you make medical, denta",
+     53
+    ],
+    [
+     "paragraph",
+     0,
+     "Community Plan would like to receive.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "☐ A list of doctors ☐ A list of dentists ☐ A list of other h",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "☐ Referrals to Help Me Grow ☐ Referrals to the Bureau for Ch",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "dental appointments",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Please fill out the following information for you and your c",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Do you or your child have any problems that need attention o",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "more about this.",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Other information about your child’s history",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "My child has been tested for lead poisoning ☐ Yes My child’s",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "☐ No ☐ Don’t know ☐ No ☐ Don’t know ☐ No ☐ Don’t know",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "Support services",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Your Healthchek Coordinator can also give you information ab",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "Would you like more information about other support services",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "☐ Women, Infants and Children (WIC) ☐ Food assistance ☐ Heat",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "If known, give the date(s) the baby is due: Month __________",
+     52
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Acknowledgement",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "I have been given information about Healthchek. I understand",
+     44
+    ],
+    [
+     "paragraph",
+     0,
+     "Signature",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Date",
+     1
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "document_id": "2011-CitizenshipDocumentsRequiredRussian",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-CitizenshipDocumentsRequiredRussian.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://www.ahcccs.state.az.us/Members/citizenship.asp",
+    "http://www.ckfwi.org/documents/DHFS_memo_to_verify_citizenship_re_Medicaid.pdf",
+    "http://www.dhmh.state.md.us/html/hotissues_citizen.htm",
+    "http://www.dpw.state.pa.us/general/aboutdpw/dpworganization/omap/maacinfo/maacsubcommitteesmtgminutes/003674888.htm",
+    "http://www.hhs.state.tx.us/medicaid/content.html"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Документы, которые должны быть представлены в качестве подтв",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Согласно недавно введенному законодательству при продлении с",
+     25
+    ],
+    [
+     "heading",
+     4,
+     "Документ, подтверждающий статус гражданина США",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Паспорт гражданина США",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Свидетельство о натурализации",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Свидетельство о гражданстве США",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "либо",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "один из следующих документов",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Свидетельство о рождении в США",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Свидетельство о рождении за рубежом",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Удостоверение личности гражданина США",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Справка о рождении за рубежом (гражданина США) а также",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• еще одно удостоверение личности с фотографией (например, в",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Дополнительную информацию о правилах, действующих в конкретн",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Аризона – http://www.ahcccs.state.az.us/Members/citizenship.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Мериленд – http://www.dhmh.state.md.us/html/hotissues_citize",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Пенсильвания – http://www.dpw.state.pa.us/general/aboutdpw/d",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Техас – http://www.hhs.state.tx.us/medicaid/content.html",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Висконсин – http://www.ckfwi.org/documents/DHFS_memo_to_veri",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "По мере появления более полной информации, касающейся требов",
+     29
+    ]
+   ]
+  }
+ ]
+}
