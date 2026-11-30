@@ -1,0 +1,4122 @@
+{
+ "schema": "qc-result/1",
+ "group": "group-01-pre-sale-material",
+ "generated_at": "2026-11-30T21:00:51+00:00",
+ "base_built_at": "2026-11-30T20:58:51+00:00",
+ "harness": {
+  "file": "src/harness_text.py",
+  "sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+  "pymupdf": "1.28.2",
+  "python": "3.13.14"
+ },
+ "summary": {
+  "documents": 52,
+  "pages": 1303,
+  "approvable_pages": 1274,
+  "approved_pages": 0,
+  "documents_approved": 0,
+  "documents_partially_approved": 0,
+  "documents_pending": 52,
+  "harness_pass": 52
+ },
+ "documents": [
+  {
+   "document_id": "3303_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/3303_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/3303_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "5f4744aa833d4c7a11267996be674e7a9d6cbb4769e88b381bf67409c717b9c4",
+    "source_bytes": 1368895,
+    "source_modified": "2026-09-20T23:58:25+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe Acrobat Pro (32-bit) 23.1.20143",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20230721095733-04'00'",
+     "modDate": "D:20230721112442-04'00'",
+     "title": ""
+    },
+    "pages": 25,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/3303_Pre-Sale.json",
+     "sha256": "1ad58c6cd83dadf8da30a64f08fd818c7313bc91e466d41d13279e91ab3598a4",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/3303_Pre-Sale.html",
+     "sha256": "3a4268482ced1986d416e1e862e09601827158e27f37fb0ceaedf05a72a87e26"
+    },
+    "processed_at": "2026-11-30T20:58:39+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 526,
+    "images": 9,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 25,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "3306_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/3306_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/3306_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "19f3e8751d46fc837eb8beebcd5f52db5a946187da308a7ea825b9c9c5f8b040",
+    "source_bytes": 1211690,
+    "source_modified": "2026-09-20T23:58:24+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe Acrobat Pro (32-bit) 23.1.20143",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20230721101036-04'00'",
+     "modDate": "D:20230721112720-04'00'",
+     "title": ""
+    },
+    "pages": 19,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/3306_Pre-Sale.json",
+     "sha256": "330c28d6bc260fe0d83cef61aab31a883339efbf0a54b2bdb74909d7d3292d44",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/3306_Pre-Sale.html",
+     "sha256": "e5f91fda6648b3a2f68ca0b8e6d065b4a01d17c26c57ea06864fb96bc94b6181"
+    },
+    "processed_at": "2026-11-30T20:58:40+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 387,
+    "images": 5,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 19,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "3309_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/3309_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/3309_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "7a3b77011fbfd5c0050538ed7ee57e7d36d800f005c33151387653a0a661bd58",
+    "source_bytes": 1188047,
+    "source_modified": "2026-09-20T23:58:24+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe Acrobat Pro (32-bit) 23.1.20143",
+     "creator": "Adobe Acrobat Pro (32-bit) 23.1.20143",
+     "creationDate": "D:20230721101329-04'00'",
+     "modDate": "D:20230721112914-04'00'",
+     "title": ""
+    },
+    "pages": 16,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/3309_Pre-Sale.json",
+     "sha256": "c9b8b468651ec562ccc54527c129682a0304cae707122fb55cecf05057e140af",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/3309_Pre-Sale.html",
+     "sha256": "4eb67e5d150b4ce22b5cd552b692ed2f33f8e2a6a4c5102484d1f917f60f7e0a"
+    },
+    "processed_at": "2026-11-30T20:58:38+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 361,
+    "images": 5,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 16,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "4003v1_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4003v1_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4003v1_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "e15b4833da38c4bf238bc55add04de0a5868c636da572c29a7008ee475d184c3",
+    "source_bytes": 2191048,
+    "source_modified": "2026-09-20T23:58:24+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220718184520-04'00'",
+     "modDate": "D:20220727082302-04'00'",
+     "title": ""
+    },
+    "pages": 50,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/4003v1_Pre-Sale.json",
+     "sha256": "11b10b90e877ccaa0ddfb19f7c41d27243f82ef655097167243137b0afd590ea",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/4003v1_Pre-Sale.html",
+     "sha256": "7635315be920da5134a162510b28f8bbec7c31aafb7a36015a8b41e4c9ef9178"
+    },
+    "processed_at": "2026-11-30T20:58:41+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 982,
+    "images": 6,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 50,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "4003v2_Pre-sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4003v2_Pre-sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4003v2_Pre-sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "d0e88f56fed9fdc32348c0198bdc0abba50dd3e1a1154495f15680a0552da467",
+    "source_bytes": 1397461,
+    "source_modified": "2026-09-20T23:58:26+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe Acrobat Pro DC (32-bit) 22.1.20117",
+     "creator": "Adobe Acrobat Pro DC (32-bit) 22.1.20117",
+     "creationDate": "D:20230203124406-05'00'",
+     "modDate": "D:20230203124622-05'00'",
+     "title": ""
+    },
+    "pages": 25,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/4003v2_Pre-sale.json",
+     "sha256": "c2bd6294fcae6a3658de4ca006099c84a1ef828998a205764d7ec4c19be2e9d9",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/4003v2_Pre-sale.html",
+     "sha256": "97ff0fcb08e52c28b11ee5cc6d160e1d3d9bc93b2038d3721a8420d88deef4fe"
+    },
+    "processed_at": "2026-11-30T20:58:39+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 542,
+    "images": 5,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 25,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "4006v1_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4006v1_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4006v1_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "954e313bd10b203edef23125536aab69267abd4f9f89539d12f70267d2187bdc",
+    "source_bytes": 1226062,
+    "source_modified": "2026-09-20T23:58:25+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220718184822-04'00'",
+     "modDate": "D:20220727075600-04'00'",
+     "title": ""
+    },
+    "pages": 46,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/4006v1_Pre-Sale.json",
+     "sha256": "e7cda3d78bf8eb66a5089bb46e1a73d6c221f33090840acee5a05e2acf2970f1",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/4006v1_Pre-Sale.html",
+     "sha256": "36203610d2ba84883f92023d52887f52223e8ab1e99d779cdb9ac1ae7d3e54d1"
+    },
+    "processed_at": "2026-11-30T20:58:41+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 848,
+    "images": 6,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 46,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "4006v2_Pre-sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4006v2_Pre-sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4006v2_Pre-sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "7e5e03119f1f129d21ed0355d97392627493f6ffb7ef57c438e08c7198506ad4",
+    "source_bytes": 1305017,
+    "source_modified": "2026-09-20T23:58:24+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe Acrobat Pro DC (32-bit) 22.1.20117",
+     "creator": "Adobe Acrobat Pro DC (32-bit) 22.1.20117",
+     "creationDate": "D:20230203125126-05'00'",
+     "modDate": "D:20230203125319-05'00'",
+     "title": ""
+    },
+    "pages": 21,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/4006v2_Pre-sale.json",
+     "sha256": "4529aae06a4477be9bea08a7d94714b800ed147525164d06cd691173d1a511e9",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/4006v2_Pre-sale.html",
+     "sha256": "1e91b130a60465483d1ba0476f0d88a9b1f6bc3a08c40f20428dfa4f9a5b5484"
+    },
+    "processed_at": "2026-11-30T20:58:38+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 419,
+    "images": 5,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 21,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "4009v1_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4009v1_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4009v1_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "4348588bcdd8014b24bc69bbcc5108b514fffd5cc77cb0c48d1fbab87845194f",
+    "source_bytes": 1210422,
+    "source_modified": "2026-09-20T23:58:24+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220718185223-04'00'",
+     "modDate": "D:20220727075617-04'00'",
+     "title": ""
+    },
+    "pages": 44,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/4009v1_Pre-Sale.json",
+     "sha256": "21d4a0f9a8e0fa2bdeaed143bc22c2b4e61ca064e742284d72fc0effdc2ecb48",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/4009v1_Pre-Sale.html",
+     "sha256": "9efed89b1d2dda0533a974f2f8d368d5db0b8471c38ab5421e985da371408249"
+    },
+    "processed_at": "2026-11-30T20:58:40+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 828,
+    "images": 6,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 44,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "4009v2_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4009v2_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4009v2_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "2793f93edf95b5cfb82a2ab42f8329489b31c8a12fcfa256cc02d817924a9f35",
+    "source_bytes": 1266883,
+    "source_modified": "2026-09-20T23:58:29+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe Acrobat Pro DC (32-bit) 22.1.20117",
+     "creator": "Adobe Acrobat Pro DC (32-bit) 22.1.20117",
+     "creationDate": "D:20230206124747-05'00'",
+     "modDate": "D:20230206125138-05'00'",
+     "title": ""
+    },
+    "pages": 18,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/4009v2_Pre-Sale.json",
+     "sha256": "b766fe6c0bdd09d298722e176d33fdd545f16a9c001d9f320b0eb299b9a1de68",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/4009v2_Pre-Sale.html",
+     "sha256": "423e314765acc0e0d5a8d9cf7e84e1997b79b38312ebc84902faae7b9b80fadb"
+    },
+    "processed_at": "2026-11-30T20:58:38+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 394,
+    "images": 5,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 18,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "5003_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5003_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5003_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "ccfd125d5443aab3ef214edd2fd67ce89e2b7127544b636a77a4dc7df777acc3",
+    "source_bytes": 1111044,
+    "source_modified": "2026-09-20T23:58:29+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220718194106-04'00'",
+     "modDate": "D:20220727075657-04'00'",
+     "title": ""
+    },
+    "pages": 30,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/5003_Pre-Sale.json",
+     "sha256": "87709a651deda75c42f7f29a88e6a8fe193867767f689422b9c70466b03866cb",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/5003_Pre-Sale.html",
+     "sha256": "edbe13a5a8cad83ccf2dc70d2c61c5f4145763c9017ca96f615eceb4d5758997"
+    },
+    "processed_at": "2026-11-30T20:58:40+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 610,
+    "images": 12,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 30,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "5006_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5006_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5006_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "798e0b43970718734522a8dbec3338af570e03bdf03f7720abb429a64f14c905",
+    "source_bytes": 1066788,
+    "source_modified": "2026-09-20T23:58:30+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220718194635-04'00'",
+     "modDate": "D:20220727075709-04'00'",
+     "title": ""
+    },
+    "pages": 23,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/5006_Pre-Sale.json",
+     "sha256": "733322aa05cddb0be65bcc49e7783a08e6e1039ecdc3bc14a855a2f3f1988e55",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/5006_Pre-Sale.html",
+     "sha256": "58ad93399401c660eb7160d5a77cb69e150c18bacd3d6bf04c25a15785b776e6"
+    },
+    "processed_at": "2026-11-30T20:58:38+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 468,
+    "images": 8,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 23,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "5009_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5009_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5009_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "67a3e427bc3bf00d60cc02b40446ca302f024da2bcda6524818158e0302176ec",
+    "source_bytes": 1046757,
+    "source_modified": "2026-09-20T23:58:30+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220725104438-04'00'",
+     "modDate": "D:20220727075728-04'00'",
+     "title": ""
+    },
+    "pages": 22,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/5009_Pre-Sale.json",
+     "sha256": "f90f79341d67b426b470175fe166327c19b702c40b2dae286a20b3e8006f3462",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/5009_Pre-Sale.html",
+     "sha256": "6324f0ebf19af0279eef4d06bacca8f1b5dac259276031150ada4325b16b78a8"
+    },
+    "processed_at": "2026-11-30T20:58:39+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 439,
+    "images": 8,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 22,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "6003_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/6003_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/6003_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "5618ff0fbe158f937061f54edafd8569be49398d30001a1761f20217f5a35147",
+    "source_bytes": 1105655,
+    "source_modified": "2026-09-20T23:58:29+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220718203806-04'00'",
+     "modDate": "D:20220727075755-04'00'",
+     "title": ""
+    },
+    "pages": 30,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/6003_Pre-Sale.json",
+     "sha256": "baa4a412c77c7b10b5f65b59146665415e4c933c6713e65ac4dd3659f2acb1b0",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/6003_Pre-Sale.html",
+     "sha256": "c0381a3cd792eb7d6cc11c8279bfec975109f461c43f94f9acb35fd11d50af85"
+    },
+    "processed_at": "2026-11-30T20:58:39+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 649,
+    "images": 8,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 30,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "6006_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/6006_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/6006_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "3467d3402bf95b063777238316a0145fb372f0a09c05da0469bcdb8ed466ab3f",
+    "source_bytes": 1065036,
+    "source_modified": "2026-09-20T23:58:29+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220718204509-04'00'",
+     "modDate": "D:20220727075805-04'00'",
+     "title": ""
+    },
+    "pages": 25,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/6006_Pre-Sale.json",
+     "sha256": "f3ecd6e68e2576e1e28ed682304b11ebb1d7aaf702fc0b35a03ed7c260a5a251",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/6006_Pre-Sale.html",
+     "sha256": "4a3d59ab7a2f473df825190058ebcee19f1f10a688fcf062b6163b7b9fc1deee"
+    },
+    "processed_at": "2026-11-30T20:58:40+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 525,
+    "images": 8,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 25,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "6009_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/6009_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/6009_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "2ca35cff3d4be30e47cebbb04af9c22aa4c5fa1857bbb46373d37805fd2a3360",
+    "source_bytes": 1028664,
+    "source_modified": "2026-09-20T23:58:27+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220718204848-04'00'",
+     "modDate": "D:20220727075819-04'00'",
+     "title": ""
+    },
+    "pages": 24,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/6009_Pre-Sale.json",
+     "sha256": "30507fd5d0cafc1e5ce80478d94a5bf2785db4089d4a4f0152f65506b31549df",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/6009_Pre-Sale.html",
+     "sha256": "c72b8ce6e220e9eb2789ff592c941d01d18de2280d1455050f0162c6d4ca15e8"
+    },
+    "processed_at": "2026-11-30T20:58:38+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 488,
+    "images": 8,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 24,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "7003_Pre-sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/7003_Pre-sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/7003_Pre-sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "137ee219fc48220af213946b70d4c52b9912709539962c9da0d1aea14dca4be0",
+    "source_bytes": 3830982,
+    "source_modified": "2026-09-20T23:58:37+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe Acrobat Pro DC (32-bit) 22.1.20117",
+     "creator": "Adobe Acrobat Pro DC (32-bit) 22.1.20117",
+     "creationDate": "D:20230209151101-05'00'",
+     "modDate": "D:20230209151335-05'00'",
+     "title": ""
+    },
+    "pages": 36,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/7003_Pre-sale.json",
+     "sha256": "416a794fc1da841906f0301ca6d73cf092bc1774c26e98ce113e9e304c590828",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/7003_Pre-sale.html",
+     "sha256": "be55050612b770c2a5282e7a9c8d5b4a93ab2e52aed4edfb9caee56b8d36c752"
+    },
+    "processed_at": "2026-11-30T20:58:41+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 672,
+    "images": 9,
+    "ocr_pages": [
+     19,
+     20,
+     21
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 33,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "pages_without_html_needing_ocr": [
+     19,
+     20,
+     21
+    ],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "7006_Pre-sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/7006_Pre-sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/7006_Pre-sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "cc1f9fa9261925d0577417ae024c157ec0fa04578f9bbbae74472aec5806153e",
+    "source_bytes": 1832333,
+    "source_modified": "2026-09-20T23:58:29+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe Acrobat Pro DC (32-bit) 22.1.20117",
+     "creator": "Adobe Acrobat Pro DC (32-bit) 22.1.20117",
+     "creationDate": "D:20230209082328-05'00'",
+     "modDate": "D:20230209082831-05'00'",
+     "title": ""
+    },
+    "pages": 29,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/7006_Pre-sale.json",
+     "sha256": "833c2fcf1bd75d167b6ba6ad04e41631edda41b0b493bc319837523c8aa40aa1",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/7006_Pre-sale.html",
+     "sha256": "6b45a433d7ee57ca3a325faec5eb0ec5a81dd0427c3b9c5d73331892941039c0"
+    },
+    "processed_at": "2026-11-30T20:58:41+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 585,
+    "images": 9,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 29,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "7009_Pre-sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/7009_Pre-sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/7009_Pre-sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "39052ae13ecb4a3d2160136d3bd1f084e688db1aea178f3f3201864a24aacc34",
+    "source_bytes": 2958662,
+    "source_modified": "2026-09-20T23:58:34+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe Acrobat Pro DC (32-bit) 22.1.20117",
+     "creator": "Adobe Acrobat Pro DC (32-bit) 22.1.20117",
+     "creationDate": "D:20230209152838-05'00'",
+     "modDate": "D:20230209153142-05'00'",
+     "title": ""
+    },
+    "pages": 27,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/7009_Pre-sale.json",
+     "sha256": "a21991d9499e2013c61fe82e26e5d42ae7d558ae10b4253db196b348608e937b",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/7009_Pre-sale.html",
+     "sha256": "c5ec2751271385ca6752efcae24e938f756a8ac70bd70999e78e111471bb0b02"
+    },
+    "processed_at": "2026-11-30T20:58:43+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 504,
+    "images": 7,
+    "ocr_pages": [
+     15,
+     16
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 25,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
+    ],
+    "pages_without_html_needing_ocr": [
+     15,
+     16
+    ],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9003_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9003_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9003_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "d6c319d1d768fbdfb938e03e59913c6265f08b8f12e83002e8d8e431d898d1cb",
+    "source_bytes": 1113841,
+    "source_modified": "2026-09-20T23:58:31+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220725123927-04'00'",
+     "modDate": "D:20220727080338-04'00'",
+     "title": ""
+    },
+    "pages": 28,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9003_Pre-Sale.json",
+     "sha256": "fbdf879c97513ad3bbd11457a8e1eecc5c4f33c8f28a61b4033d71faef63fcea",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9003_Pre-Sale.html",
+     "sha256": "fe59b600c634c470f7b5f512581f0c8382ed95f78ef2e85340ef5985055aebb4"
+    },
+    "processed_at": "2026-11-30T20:58:41+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 557,
+    "images": 11,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 28,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9006_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9006_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9006_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "b2905f3f4d2ba4804161398f339aa68c9e75752d75e1cf53d6e847a5e4b3ed99",
+    "source_bytes": 1050759,
+    "source_modified": "2026-09-20T23:58:32+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220725124821-04'00'",
+     "modDate": "D:20220727080357-04'00'",
+     "title": ""
+    },
+    "pages": 21,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9006_Pre-Sale.json",
+     "sha256": "e86ba788ce6032e35bcc71438634d7830454e0ab667263dd9f215b440b17d307",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9006_Pre-Sale.html",
+     "sha256": "a32232d8a2405686a0c9efcd680aa4440d1bf4dd685ea086d6c6a7cd8465bca7"
+    },
+    "processed_at": "2026-11-30T20:58:42+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 417,
+    "images": 7,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 21,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9009_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9009_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9009_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "36297a3d80c6ea3b4c955b0bb2241b6f33bb8d686bc81a8ab6c2d3dcf2708f21",
+    "source_bytes": 1035706,
+    "source_modified": "2026-09-20T23:58:33+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220725125346-04'00'",
+     "modDate": "D:20220727080410-04'00'",
+     "title": ""
+    },
+    "pages": 20,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9009_Pre-Sale.json",
+     "sha256": "31f849975a8d16064dda0a119ee150a0b7ac77dfe7b42e9e2658fec63b3e9bc2",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9009_Pre-Sale.html",
+     "sha256": "fe7dfc8b50a992b0eb16781242c453d24f891fef2f55b9d1720536c27431b529"
+    },
+    "processed_at": "2026-11-30T20:58:41+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 392,
+    "images": 7,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 20,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9103_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9103_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9103_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "3ed9303cc8d815edcf781c33149c7cbd1fa10a3721eab35b9e21eac049cb7e2b",
+    "source_bytes": 1020522,
+    "source_modified": "2026-09-20T23:58:34+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220725134136-04'00'",
+     "modDate": "D:20220727080455-04'00'",
+     "title": ""
+    },
+    "pages": 22,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9103_Pre-Sale.json",
+     "sha256": "e713a12962abe92caf3e3ad400def5b7a272a24da037ccf55a64dc41923af90e",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9103_Pre-Sale.html",
+     "sha256": "2f0b835e2651d7204ebe9e05f23342d9470a84d2164376de79ccc0420d1222a1"
+    },
+    "processed_at": "2026-11-30T20:58:42+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 509,
+    "images": 3,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 22,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9106_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9106_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9106_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "30487abfc6c6389eab5dbf88b0d01c8fd25ed09a5daa7b84f619c368bf348c97",
+    "source_bytes": 982342,
+    "source_modified": "2026-09-20T23:58:32+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220725135023-04'00'",
+     "modDate": "D:20220727080507-04'00'",
+     "title": ""
+    },
+    "pages": 18,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9106_Pre-Sale.json",
+     "sha256": "fd3938f3f2205bd77e5048e4ce2abb3093032d820deb4d591a357c30c5e404e2",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9106_Pre-Sale.html",
+     "sha256": "601f45c7055003e8bf2894d7a4f9ebfa3ad1964dc86e1cb6cdcfd3c0a2b8a697"
+    },
+    "processed_at": "2026-11-30T20:58:41+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 382,
+    "images": 3,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 18,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9109_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9109_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9109_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "658482c403f47ccdaaacc7e2fcf742ff4367e8cf79c374d3a92ff0fea4a62545",
+    "source_bytes": 961646,
+    "source_modified": "2026-09-20T23:58:33+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220725135523-04'00'",
+     "modDate": "D:20220727080521-04'00'",
+     "title": ""
+    },
+    "pages": 16,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9109_Pre-Sale.json",
+     "sha256": "8499a0a8c0b1bf8688ddafa34d16fbfbb1b08e71c0960a721f0d1ade277771b1",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9109_Pre-Sale.html",
+     "sha256": "322b7408297cdfcda7ff03c2cc379f2be638045ac9c9a73327e1a9933f16c265"
+    },
+    "processed_at": "2026-11-30T20:58:42+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 355,
+    "images": 3,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 16,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9203_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9203_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9203_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "fb4161db24731aef681d935e5b28ea6b0576342f9e338904e1c1e2ff83f83b50",
+    "source_bytes": 1174388,
+    "source_modified": "2026-09-20T23:58:35+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220725150710-04'00'",
+     "modDate": "D:20220727080550-04'00'",
+     "title": ""
+    },
+    "pages": 42,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9203_Pre-Sale.json",
+     "sha256": "c398bcf135811a13dc89b40ab91017fcc156a57977ace47123f2e4751f3880f6",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9203_Pre-Sale.html",
+     "sha256": "6e3ea0ae88e677d6357aa3b0f1e893611c6281be8d7b84416685e5de60b8a4c9"
+    },
+    "processed_at": "2026-11-30T20:58:43+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 853,
+    "images": 9,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 42,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9206_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9206_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9206_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "5429a03f438038daf30c848c5ca65fa1ac162ee5e8f79ef79c234c6b9ac395e6",
+    "source_bytes": 1133289,
+    "source_modified": "2026-09-20T23:58:34+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220725151457-04'00'",
+     "modDate": "D:20220727080603-04'00'",
+     "title": ""
+    },
+    "pages": 37,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9206_Pre-Sale.json",
+     "sha256": "a3ca5a1225e3fd89f9f4fa035bec735297364066c924af6a873ba82006c4021a",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9206_Pre-Sale.html",
+     "sha256": "68c762c9f577a43f55517196e7b956dc3741ef1eb0b36f5c093046a995dd967a"
+    },
+    "processed_at": "2026-11-30T20:58:45+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 727,
+    "images": 9,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 37,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9209_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9209_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9209_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "442c6c8648697f7bfbbfa93868a7bc068280e93003784d97c9d8bc52c6ffffde",
+    "source_bytes": 1104170,
+    "source_modified": "2026-09-20T23:58:37+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220725152843-04'00'",
+     "modDate": "D:20220727080616-04'00'",
+     "title": ""
+    },
+    "pages": 35,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9209_Pre-Sale.json",
+     "sha256": "5d388b367f3a19a1b4f6da4cdf9f983cabfc3e79297b4c3dc431386ccb290038",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9209_Pre-Sale.html",
+     "sha256": "01e1322d333fcf3a0384111519945d8b30d66d6d8c3e03a217cce865df189e78"
+    },
+    "processed_at": "2026-11-30T20:58:42+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 688,
+    "images": 9,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 35,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9303_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9303_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9303_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "a0afb18fc99f7cfef900401a2e1525aa360f32d39c62223903fc51f950f56358",
+    "source_bytes": 1021101,
+    "source_modified": "2026-09-20T23:58:34+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220726080218-04'00'",
+     "modDate": "D:20220727080829-04'00'",
+     "title": ""
+    },
+    "pages": 22,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9303_Pre-Sale.json",
+     "sha256": "be1988a4d8c9115b1cca56f932fb31ed5acfb0cd02f6d09686ae7e8a210a62f0",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9303_Pre-Sale.html",
+     "sha256": "d761ba5b38116afd3636be26b94088f16a96e8c0be75d84720b4bb6bd9109be8"
+    },
+    "processed_at": "2026-11-30T20:58:44+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 510,
+    "images": 3,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 22,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9306_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9306_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9306_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "e66ef464ddb7f11d17a2f49f2dbffe7f8013973082df583677e9202e5c41f6ae",
+    "source_bytes": 983988,
+    "source_modified": "2026-09-20T23:58:37+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220726080545-04'00'",
+     "modDate": "D:20220727080843-04'00'",
+     "title": ""
+    },
+    "pages": 18,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9306_Pre-Sale.json",
+     "sha256": "1694ccfeb6e4f182d2941f1682ab28283d7360a45c53862d565dbcb64f9baa74",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9306_Pre-Sale.html",
+     "sha256": "1cd21184d942e43f9c2c88c9e2c340582adc2a9a9eb62c44479e7e7fe574ebc3"
+    },
+    "processed_at": "2026-11-30T20:58:42+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 384,
+    "images": 3,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 18,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9309_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9309_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9309_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "5e64dc0019cbea9d33e26ca3cd01ef3bb887e83028006adc1324c61c88572193",
+    "source_bytes": 962099,
+    "source_modified": "2026-09-20T23:58:36+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220726081231-04'00'",
+     "modDate": "D:20220727080859-04'00'",
+     "title": ""
+    },
+    "pages": 16,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9309_Pre-Sale.json",
+     "sha256": "f7a1800f1b8b42abccccc9bbe11302dbbffbc84e9ac779c259e777b5741f67ad",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9309_Pre-Sale.html",
+     "sha256": "bbcca18bf93c5f795559cfa051425c37298a5ed1d80a28d8618bdca23ea28be5"
+    },
+    "processed_at": "2026-11-30T20:58:43+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 359,
+    "images": 3,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 16,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9403_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9403_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9403_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "56d9d350a4b62c0219e394d24442960357eb9d409666393b666a92fc29d4c82f",
+    "source_bytes": 1068511,
+    "source_modified": "2026-09-20T23:58:35+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220726095614-04'00'",
+     "modDate": "D:20220727081749-04'00'",
+     "title": ""
+    },
+    "pages": 26,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9403_Pre-Sale.json",
+     "sha256": "51b651cd3e4b95eace1fb939f49cd56f5544784448c42032cdbbae44bc031753",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9403_Pre-Sale.html",
+     "sha256": "589d9db05fc8d43fc0fb9f1e50b03b8b5d5895367e4fc8314a17128c97553029"
+    },
+    "processed_at": "2026-11-30T20:58:43+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 537,
+    "images": 11,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 26,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9406_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9406_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9406_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "0cd361d2f26311aabc8b4d50bf3f25bdb75c68dca0f58afbb21c42fb4424abf3",
+    "source_bytes": 1025614,
+    "source_modified": "2026-09-20T23:58:38+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220726100218-04'00'",
+     "modDate": "D:20220727081800-04'00'",
+     "title": ""
+    },
+    "pages": 19,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9406_Pre-Sale.json",
+     "sha256": "8e9c769f9ec94a295df9bd0e1d810ec5e0a78fd9af08b2937758f86788e1e2b5",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9406_Pre-Sale.html",
+     "sha256": "10c2220e7bce434107aaa49e2fcb09e6df299473e5e3ada726baaa6469c14618"
+    },
+    "processed_at": "2026-11-30T20:58:44+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 394,
+    "images": 7,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 19,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9409_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9409_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9409_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "6779bedd9f854c4988b815cdd328cbe80cc884862018a3883f845e26fd60a3dd",
+    "source_bytes": 1006797,
+    "source_modified": "2026-09-20T23:58:37+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220726100834-04'00'",
+     "modDate": "D:20220727081814-04'00'",
+     "title": ""
+    },
+    "pages": 18,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9409_Pre-Sale.json",
+     "sha256": "d64aeb240407eff957b04f87774f25f9f9146234c87f9fd59c83124b86cef1b9",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9409_Pre-Sale.html",
+     "sha256": "fa0f0eb532b05e27c75bf55822aa48ffbc7f6b705741b00260fa379e3405d6d8"
+    },
+    "processed_at": "2026-11-30T20:58:43+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 370,
+    "images": 7,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 18,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9503_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9503_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9503_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "64a9b18a7d48c636a8e185ff399159f6b359988784f69eae2095d0960f1d6723",
+    "source_bytes": 1085358,
+    "source_modified": "2026-09-20T23:58:38+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220726124631-04'00'",
+     "modDate": "D:20220727081852-04'00'",
+     "title": ""
+    },
+    "pages": 30,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9503_Pre-Sale.json",
+     "sha256": "c4aaf566b96728deb8fb9d9d714dab7253e7f929e8f158919af120de7404a120",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9503_Pre-Sale.html",
+     "sha256": "c8aaa5a572d31fc3dfea6fbc9c5f57cfb6e26984d942530f0f471af255b38eb7"
+    },
+    "processed_at": "2026-11-30T20:58:45+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 654,
+    "images": 7,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 30,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9506_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9506_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9506_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "eba43564179801b9ae1e3db7b542688783f24b8386a04a5f2e2b56753d536350",
+    "source_bytes": 1048317,
+    "source_modified": "2026-09-20T23:58:38+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220726125346-04'00'",
+     "modDate": "D:20220727081905-04'00'",
+     "title": ""
+    },
+    "pages": 26,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9506_Pre-Sale.json",
+     "sha256": "45c98c20a1c9e77bfa5d1a655127547270c24277031f86ec9ff4aa846260c788",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9506_Pre-Sale.html",
+     "sha256": "31c10444b0c35d5c5c7c8aaf3f05f18d28d0510f240757a6931785fd0f040388"
+    },
+    "processed_at": "2026-11-30T20:58:44+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 526,
+    "images": 7,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 26,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9509_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9509_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9509_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "d72d92662759d44c1115c898c1f7050b64272e88e7929e53cd6cf048e0c2fb8f",
+    "source_bytes": 1021855,
+    "source_modified": "2026-09-20T23:58:38+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220726131438-04'00'",
+     "modDate": "D:20220727081940-04'00'",
+     "title": ""
+    },
+    "pages": 24,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9509_Pre-Sale.json",
+     "sha256": "d0564198cdf8a505596a18fb97e41eb58c3d3b50bd88cfee6112095b2e135585",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9509_Pre-Sale.html",
+     "sha256": "a6f138071a99dd60fec6ac2948bca5ad3a9dc64759dc9df4e8ff30ca169482d7"
+    },
+    "processed_at": "2026-11-30T20:58:45+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 494,
+    "images": 7,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 24,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9603_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9603_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9603_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "94eee2d1ea70a412ace9b4cbeeb6db402c53c5ac529149392cf2012b655dc385",
+    "source_bytes": 1038969,
+    "source_modified": "2026-09-20T23:58:39+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220719152107-04'00'",
+     "modDate": "D:20220727082003-04'00'",
+     "title": ""
+    },
+    "pages": 25,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9603_Pre-Sale.json",
+     "sha256": "ca060508ab9546a0117b10e653a7b5aeab070c1ae0717b7aa0dc266af6373f8e",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9603_Pre-Sale.html",
+     "sha256": "03f8e0410025625c72f264c9031aa6d2bc2cb6e97e1f770583a8531c4663a857"
+    },
+    "processed_at": "2026-11-30T20:58:44+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 540,
+    "images": 5,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 25,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9606_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9606_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9606_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "f5b3a9f849e7eeaf67ddd41d82e597f5f8696a3605b8ad8655c829c5c626c148",
+    "source_bytes": 1002281,
+    "source_modified": "2026-09-20T23:58:40+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220719152358-04'00'",
+     "modDate": "D:20220727082017-04'00'",
+     "title": ""
+    },
+    "pages": 21,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9606_Pre-Sale.json",
+     "sha256": "0ab42ea5e18cac1fb7bea14937a3e93a352d1f2f4c19e054605eecdcc0eb4290",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9606_Pre-Sale.html",
+     "sha256": "6ae7a249b04741689aebcc26107ffe17120b8673049c017465a2de615b1093f5"
+    },
+    "processed_at": "2026-11-30T20:58:45+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 406,
+    "images": 5,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 21,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9609_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9609_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9609_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "87f99093fef536779a55ac1833b3c1c144f4c87e3067d76d11a9eab15db384a0",
+    "source_bytes": 979406,
+    "source_modified": "2026-09-20T23:58:40+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220719152625-04'00'",
+     "modDate": "D:20220727082032-04'00'",
+     "title": ""
+    },
+    "pages": 19,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9609_Pre-Sale.json",
+     "sha256": "bb63fad2685868ef12717f3d5a5ea0f4782b5d0bc475ba9ea4b5ac7cfc6bdbd7",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9609_Pre-Sale.html",
+     "sha256": "1ecefe3bead72552fb9a29135e939a0925e7b847d6199434fa803dee2107b462"
+    },
+    "processed_at": "2026-11-30T20:58:44+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 384,
+    "images": 5,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 19,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9703_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9703_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9703_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "90968bf8da3b33b562726094159d5c9f83cdd0dccc396175d936594ab3010723",
+    "source_bytes": 1102052,
+    "source_modified": "2026-09-20T23:58:39+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220726144343-04'00'",
+     "modDate": "D:20220727082057-04'00'",
+     "title": ""
+    },
+    "pages": 28,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9703_Pre-Sale.json",
+     "sha256": "94e181f6e96891afc6daf6fa92e34301f9283210621ba4ba5456cfbe1932ca52",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9703_Pre-Sale.html",
+     "sha256": "bc4cb9228d0db2c5e38f107c565502eaf8d53d30a244eb2c1207f96474555172"
+    },
+    "processed_at": "2026-11-30T20:58:46+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 567,
+    "images": 11,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 28,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9706_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9706_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9706_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "e0f457d028438e5103128b1130a09c0ad3dc6430eb26680ec057cbe0006fc335",
+    "source_bytes": 1058473,
+    "source_modified": "2026-09-20T23:58:40+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220726145034-04'00'",
+     "modDate": "D:20220727082108-04'00'",
+     "title": ""
+    },
+    "pages": 21,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9706_Pre-Sale.json",
+     "sha256": "fb541de10fa7ff5a725ff5bcab56e890bbfe2668cbd2ed6cdcd9746f38f1ef8c",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9706_Pre-Sale.html",
+     "sha256": "454e8992bb47b024860f63f1d29c2e9a711077fdc829d7ac85e74e2df266ca3c"
+    },
+    "processed_at": "2026-11-30T20:58:45+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 423,
+    "images": 7,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 21,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9709_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9709_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9709_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "ca20d2bf18880c052713f21f4eb13a398be7ddc78cfdeb98593554309a42eeb0",
+    "source_bytes": 1037942,
+    "source_modified": "2026-09-20T23:58:41+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220726145616-04'00'",
+     "modDate": "D:20220727082120-04'00'",
+     "title": ""
+    },
+    "pages": 20,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9709_Pre-Sale.json",
+     "sha256": "6f4e91ceeccc2d19cd338ecac42535af1b65d7824927dcbf502c4b2eab02bded",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9709_Pre-Sale.html",
+     "sha256": "a1c41b1291f96d8725ff85f748b2463d306853576716c2b691a3e6964a8786f9"
+    },
+    "processed_at": "2026-11-30T20:58:46+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 395,
+    "images": 7,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 20,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9803_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9803_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9803_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "f1629a8ce8cc3f085b27d84dc678f58c21ad444d100ce4e3e72bdc741f0ac8f5",
+    "source_bytes": 1212239,
+    "source_modified": "2026-09-20T23:58:41+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220907135400-04'00'",
+     "modDate": "D:20220907135546-04'00'",
+     "title": ""
+    },
+    "pages": 23,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9803_Pre-Sale.json",
+     "sha256": "e07188636dc861a821d87396fa29f9c1d3a77fe905698fb71d10da421e8e4172",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9803_Pre-Sale.html",
+     "sha256": "d6eebb8b3c46240bc6c425eaa88134470be6e0c292573a2633373dd35a6d4fc8"
+    },
+    "processed_at": "2026-11-30T20:58:45+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 517,
+    "images": 3,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 23,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9806_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9806_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9806_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "68afde83e1befaa9ef89af8d80822a66e0af16622df9526d51dc9a9358ad5c30",
+    "source_bytes": 1142026,
+    "source_modified": "2026-09-20T23:58:42+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220907135751-04'00'",
+     "modDate": "D:20220907140223-04'00'",
+     "title": ""
+    },
+    "pages": 19,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9806_Pre-Sale.json",
+     "sha256": "e73177bd96e10195583e420e7e85b0c4c2f80534f8c2641b03a4195c44f1d532",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9806_Pre-Sale.html",
+     "sha256": "07bc0cf27edf2b52ca5d8315867ef78d90293a48b7843efa0c3df0d745f2102a"
+    },
+    "processed_at": "2026-11-30T20:58:46+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 394,
+    "images": 3,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 19,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9809_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9809_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9809_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "020522332cbd090ec288e98c320daa60e88d799743fe09457d117631e0632df2",
+    "source_bytes": 1222044,
+    "source_modified": "2026-09-20T23:58:41+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 22.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20220907100334-04'00'",
+     "modDate": "D:20220907101343-04'00'",
+     "title": ""
+    },
+    "pages": 17,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9809_Pre-Sale.json",
+     "sha256": "e2d1bff20dd90066ad4437dfde4912d9826f4cac24b499ae5e1d247746b08ec8",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9809_Pre-Sale.html",
+     "sha256": "6d63c70fb8ad32e9ea947412f5fe9ee13b435556ca1c8678067a3ac262907c58"
+    },
+    "processed_at": "2026-11-30T20:58:45+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 368,
+    "images": 3,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 17,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9903_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9903_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9903_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "73a612c3d51f66ddc552b7a842251e80de6a43cdacf22b5e85921fff3be12b9b",
+    "source_bytes": 3204691,
+    "source_modified": "2026-09-20T23:58:45+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe Acrobat Pro DC (32-bit) 22.1.20117",
+     "creator": "Adobe Acrobat Pro DC (32-bit) 22.1.20117",
+     "creationDate": "D:20230203103722-05'00'",
+     "modDate": "D:20230207093958-05'00'",
+     "title": ""
+    },
+    "pages": 31,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9903_Pre-Sale.json",
+     "sha256": "6ef6e556743f6c46accfe8f0b7c484a435ed71191073691ae98080ed578e9846",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9903_Pre-Sale.html",
+     "sha256": "fade4d636d927b0c4bca9bf18c4de146f91fb99cf6eb8958e6432301f361576b"
+    },
+    "processed_at": "2026-11-30T20:58:49+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 480,
+    "images": 6,
+    "ocr_pages": [
+     20,
+     21,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 22,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     22,
+     30,
+     31
+    ],
+    "pages_without_html_needing_ocr": [
+     20,
+     21,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29
+    ],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9906_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9906_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9906_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "0ed5be01838956da7ceaeb5d3f43899881ad1001bda3630ad4498a6164f4ba67",
+    "source_bytes": 3012719,
+    "source_modified": "2026-09-20T23:58:45+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe Acrobat Pro DC (32-bit) 22.1.20117",
+     "creator": "Adobe Acrobat Pro DC (32-bit) 22.1.20117",
+     "creationDate": "D:20230203110512-05'00'",
+     "modDate": "D:20230207095019-05'00'",
+     "title": ""
+    },
+    "pages": 26,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9906_Pre-Sale.json",
+     "sha256": "e518a2e775791caa91d4e269269d57f4d66168315ba7ca849f05f3a791309b21",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9906_Pre-Sale.html",
+     "sha256": "162cd08af2218aebad41515a1cdeb30ffdef2c36cc20cb2731db0675778f6b80"
+    },
+    "processed_at": "2026-11-30T20:58:49+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 349,
+    "images": 6,
+    "ocr_pages": [
+     15,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 17,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     17,
+     25,
+     26
+    ],
+    "pages_without_html_needing_ocr": [
+     15,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "9909_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9909_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9909_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "3814b132360302cb1fda2f6b4347597ca4ecca98429d649b7528a557e81089b2",
+    "source_bytes": 2582210,
+    "source_modified": "2026-09-20T23:58:45+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe Acrobat Pro DC (32-bit) 22.1.20117",
+     "creator": "Adobe Acrobat Pro DC (32-bit) 22.1.20117",
+     "creationDate": "D:20230206123640-05'00'",
+     "modDate": "D:20230207095846-05'00'",
+     "title": ""
+    },
+    "pages": 23,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/9909_Pre-Sale.json",
+     "sha256": "dcbced628d80e855c036b8df00f70b63e43a2fdfba022777ff0b8be542788f03",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/9909_Pre-Sale.html",
+     "sha256": "95ad93c6105c3306cd82088e94c9ccc9d63f7a23933a0792852eedccb51c2cac"
+    },
+    "processed_at": "2026-11-30T20:58:51+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 371,
+    "images": 5,
+    "ocr_pages": [
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 17,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     22,
+     23
+    ],
+    "pages_without_html_needing_ocr": [
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "INBND03_DTC_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/INBND03_DTC_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/INBND03_DTC_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "758995b72f2b0f1bbf1f5f8495e95726364e2b71934dd0480bed611de05b0a11",
+    "source_bytes": 1277835,
+    "source_modified": "2026-09-20T23:58:44+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 25.1.213",
+     "creator": "Acrobat PDFMaker 25 for Word",
+     "creationDate": "D:20260212071353-06'00'",
+     "modDate": "D:20260212071920-06'00'",
+     "title": ""
+    },
+    "pages": 23,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/INBND03_DTC_Pre-Sale.json",
+     "sha256": "7b14e4cb7f82d259ccc6e037279929e15f8d372e61980a2a9749af93fb1f7115",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/INBND03_DTC_Pre-Sale.html",
+     "sha256": "234be4f9587417aa81e6351f5cec9eb47798d53f4a5d5b39e2c22f8cdfca8b8c"
+    },
+    "processed_at": "2026-11-30T20:58:47+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 448,
+    "images": 1,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 23,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "INBND06_DTC_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/INBND06_DTC_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/INBND06_DTC_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "1bca8ba938bf57801f780ea59d861bb0b701212d7c9464c3d3788fc7f25a3df3",
+    "source_bytes": 1176994,
+    "source_modified": "2026-09-20T23:58:44+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 25.1.213",
+     "creator": "Acrobat PDFMaker 25 for Word",
+     "creationDate": "D:20260212074104-06'00'",
+     "modDate": "D:20260212074553-06'00'",
+     "title": ""
+    },
+    "pages": 18,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/INBND06_DTC_Pre-Sale.json",
+     "sha256": "9174cfc8580d7602bc135d1cdb0f976778995a4a496dadf99162fdf857c5e3d0",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/INBND06_DTC_Pre-Sale.html",
+     "sha256": "f352aa3bd8f02eea363f5ac4ca85987da42e30e98bacd8a68ec15e40aa92772f"
+    },
+    "processed_at": "2026-11-30T20:58:48+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 322,
+    "images": 1,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 18,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "TRANS03_DTC_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/TRANS03_DTC_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/TRANS03_DTC_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "ba55380c8bbcacb5cb0d09aa996d6d4c8f16f7d0608888052b26be99ae39feeb",
+    "source_bytes": 1303856,
+    "source_modified": "2026-09-20T23:58:43+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 25.1.213",
+     "creator": "Acrobat PDFMaker 25 for Word",
+     "creationDate": "D:20260212091922-06'00'",
+     "modDate": "D:20260212092323-06'00'",
+     "title": ""
+    },
+    "pages": 23,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/TRANS03_DTC_Pre-Sale.json",
+     "sha256": "f3490717a992582f128584e61edc86c2dfb46f1bf7742aaa04b937c7f1bf4d17",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/TRANS03_DTC_Pre-Sale.html",
+     "sha256": "4a7fabec25d7f6db4adc83e4da66906a47a4e5bd28f47e9ffd2b82038fcbbdf6"
+    },
+    "processed_at": "2026-11-30T20:58:47+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 448,
+    "images": 1,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 23,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  },
+  {
+   "document_id": "TRANS06_DTC_Pre-Sale",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/TRANS06_DTC_Pre-Sale.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/TRANS06_DTC_Pre-Sale.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "f054f6bd36998e34176e4b335b178b3f7be6331ee2ee1ff390b8dce62ef8c14a",
+    "source_bytes": 1203255,
+    "source_modified": "2026-09-20T23:58:43+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 25.1.213",
+     "creator": "Acrobat PDFMaker 25 for Word",
+     "creationDate": "D:20260212093052-06'00'",
+     "modDate": "D:20260212093358-06'00'",
+     "title": ""
+    },
+    "pages": 18,
+    "harness_sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
+    "spec": {
+     "file": "specs/TRANS06_DTC_Pre-Sale.json",
+     "sha256": "1afd0c9197ec21b427a804fd14cbf149a581eb2b1b6b0729406086f64081f131",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/TRANS06_DTC_Pre-Sale.html",
+     "sha256": "3e50ca4c0daedc574731f7013264afb3cd8d5fa38b6d5e3dd49bd5e0db88a66a"
+    },
+    "processed_at": "2026-11-30T20:58:48+00:00"
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 323,
+    "images": 1,
+    "ocr_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 18,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": []
+   }
+  }
+ ]
+}
