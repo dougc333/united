@@ -22,6 +22,8 @@ import multiprocessing as mp
 import re
 import statistics
 import sys
+import time
+from datetime import datetime, timezone
 from collections import Counter
 from pathlib import Path
 
@@ -298,16 +300,23 @@ def stem(pdf: Path) -> str:
 
 
 def run_pdf(pdf: Path, write: bool = True) -> dict:
-    """Render, draft spec if missing, check; returns a summary record."""
+    """Render, draft spec if missing, check; returns a summary record (including processing time)."""
+    t0, c0 = time.perf_counter(), time.process_time()
     doc, pages = process(pdf)
+    t_parse = time.perf_counter() - t0
     asset_rel = f"{stem(pdf)}_assets"
     bodies, fids, errs = [], [], []
     sp_path = SPECS / f"{stem(pdf)}.json"
     drafted = False
+    t_fid = 0.0
+    t1 = time.perf_counter()
     for pno, page, data in pages:
         body = render_body(page, pno, data, (OUT / "html" / asset_rel) if write else None, asset_rel)
         bodies.append(body)
+        t2 = time.perf_counter()
         fids.append(fidelity(page, data, body))
+        t_fid += time.perf_counter() - t2
+    t_render = time.perf_counter() - t1 - t_fid
     if write:
         (OUT / "html").mkdir(parents=True, exist_ok=True)
         (OUT / "html" / f"{stem(pdf)}.html").write_text(doc_html(stem(pdf), bodies))
@@ -319,13 +328,20 @@ def run_pdf(pdf: Path, write: bool = True) -> dict:
                 "min_order_ratio": MIN_ORDER, "page_specs": [page_spec(d) for _, _, d in pages]},
                 indent=1, ensure_ascii=False))
             drafted = True
+    t3 = time.perf_counter()
     spec = json.loads(sp_path.read_text()) if sp_path.exists() else None
     if spec and spec["pages"] != len(pages):
         errs.append(f"page count {len(pages)} != spec {spec['pages']}")
     for (pno, page, data), f in zip(pages, fids):
         e = check_page(spec["page_specs"][pno - 1], data, f) if spec and pno <= len(spec["page_specs"]) else ["no spec"]
         errs += [f"p{pno}: {x}" for x in e]
-    rec = {"pdf": str(pdf.relative_to(ROOT)), "stem": stem(pdf), "pages": len(pages), "errors": errs, "drafted": drafted,
+    t_check = time.perf_counter() - t3 + t_fid
+    wall = time.perf_counter() - t0
+    rec = {"timing": {"wall_s": round(wall, 3), "cpu_s": round(time.process_time() - c0, 3), "parse_s": round(t_parse, 3),
+                      "render_s": round(t_render, 3), "check_s": round(t_check, 3), "pages": len(pages),
+                      "s_per_page": round(wall / max(len(pages), 1), 4),
+                      "recorded_at": datetime.now(timezone.utc).isoformat(timespec="seconds")},
+           "pdf": str(pdf.relative_to(ROOT)), "stem": stem(pdf), "pages": len(pages), "errors": errs, "drafted": drafted,
            "min_recall": min(f["recall"] for f in fids), "min_precision": min(f["precision"] for f in fids),
            "min_order": min(f["order"] for f in fids), "fids": fids,
            "blocks": sum(len(d["blocks"]) for _, _, d in pages), "ocr_pages": [n for n, _, d in pages if d["needs_ocr"]],
@@ -338,6 +354,29 @@ def _job(rel: str) -> dict:
     return run_pdf(ROOT / rel)
 
 
+def write_timing(recs: list[dict], workers: int, run_wall: float) -> None:
+    """processing-times.csv = latest run, one row per document; processing-times.jsonl = one line appended per run.
+
+    Times are per document, measured inside the worker process, so with several workers they include contention
+    for CPU and disk. cpu_s is the worker's CPU time for that document and is less affected by contention."""
+    import csv
+    cols = ["document_id", "source", "pages", "wall_s", "cpu_s", "parse_s", "render_s", "check_s", "s_per_page", "recorded_at"]
+    with open(BASE / "processing-times.csv", "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(cols)
+        for r in sorted(recs, key=lambda r: r["stem"]):
+            t = r["timing"]
+            w.writerow([r["stem"], r["pdf"], t["pages"], t["wall_s"], t["cpu_s"], t["parse_s"], t["render_s"],
+                        t["check_s"], t["s_per_page"], t["recorded_at"]])
+    walls = sorted(r["timing"]["wall_s"] for r in recs)
+    run = {"run_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "documents": len(recs), "workers": workers,
+           "run_wall_s": round(run_wall, 2), "sum_doc_wall_s": round(sum(walls), 2),
+           "median_doc_wall_s": walls[len(walls) // 2], "max_doc_wall_s": walls[-1],
+           "documents_detail": {r["stem"]: r["timing"] for r in recs}}
+    with open(BASE / "processing-times.jsonl", "a") as f:
+        f.write(json.dumps(run) + "\n")
+
+
 def files() -> list[str]:
     return [l.strip() for l in (BASE / "files.txt").read_text().splitlines() if l.strip()]
 
@@ -345,8 +384,10 @@ def files() -> list[str]:
 def main() -> int:
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "all":
-        with mp.Pool(8) as pool:
+        workers, t_all = 8, time.perf_counter()
+        with mp.Pool(workers) as pool:
             recs = pool.map(_job, files())
+        write_timing(recs, workers, time.perf_counter() - t_all)
         bad = 0
         for r in recs:
             ok = not r["errors"]
@@ -357,7 +398,9 @@ def main() -> int:
                   f"{'  OCR pages: ' + str(r['ocr_pages']) if r['ocr_pages'] else ''}")
             for e in r["errors"][:3]:
                 print("      ", e[:200])
-        print(f"\n{len(recs) - bad}/{len(recs)} PDFs pass; {sum(r['pages'] for r in recs)} pages")
+        slow = sorted(recs, key=lambda r: -r["timing"]["wall_s"])[:3]
+        print(f"\n{len(recs) - bad}/{len(recs)} PDFs pass; {sum(r['pages'] for r in recs)} pages; per-document times in "
+              f"processing-times.csv (slowest: " + ", ".join(f"{r['stem'][:28]} {r['timing']['wall_s']}s" for r in slow) + ")")
         return 1 if bad else 0
     if cmd in ("render", "check", "spec-draft") and len(sys.argv) > 2:
         pdf = Path(sys.argv[2])
