@@ -1,0 +1,138 @@
+{
+ "document_id": "MI-DentalVirtual-Flyer",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-DentalVirtual-Flyer.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "UHC23043-10/10/2022"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "24/7 virtual dental visits",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Dental care when and where you need it",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Did you know you can see a dentist anytime, without going to",
+     40
+    ],
+    [
+     "item",
+     1,
+     "• Pain in your mouth",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Broken or sensitive teeth",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Gum swelling and bleeding",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Orthodontia needs (like fixing crooked teeth or bite probl",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Getting care options, a second opinion and more",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "Dental care delivered how you want it",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Your plan includes 2 virtual dental visits per year at no ex",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "If your dentist offers secure virtual visits, you can use yo",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "Sign up today",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Register online at uhccommunity.dialcare.com",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Or call 1-844-712-1154",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "© 2022 United HealthCare Services, Inc. All Rights Reserved.",
+    "958-CST35317 10/22"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare does not discriminate based on race, color,",
+     118
+    ],
+    [
+     "paragraph",
+     0,
+     "注意：如果您使用繁體中文，您可以免費獲得語言援助 服務。請致電",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "1-866-292-0359，TTY 711。",
+     2
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,584 @@
+{
+ "document_id": "New_Member_Welcome_Brochure",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/New_Member_Welcome_Brochure.pdf",
+ "status": "draft-unreviewed",
+ "pages": 4,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Plan Management | Flexible Spending Account",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Managing your health care costs with an FSA",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "A guide to using your flexible spending account (FSA)",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://irs.gov"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "A way to save on health care services",
+     8
+    ],
+    [
+     "heading",
+     1,
+     "and medical expenses",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "An FSA is an account to help you pay for covered health serv",
+     58
+    ],
+    [
+     "paragraph",
+     0,
+     "The IRS decides which expenses can be paid from an FSA and r",
+     40
+    ],
+    [
+     "heading",
+     2,
+     "FSA eligible expenses",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Medical services and treatments Dependent child care expense",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Acupuncture • Babysitter (work-related, in your home",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Ambulance or someone else’s home)",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Blood sugar test kits for diabetics • Before- and after-sc",
+     12
+    ],
+    [
+     "item",
+     2,
+     "• Nursery school",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Chiropractor",
+     2
+    ],
+    [
+     "item",
+     2,
+     "• Preschool",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Dental treatments including X-rays, cleanings, fillings, b",
+     27
+    ],
+    [
+     "item",
+     1,
+     "• Doctor’s office visits and procedures",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Drug addiction treatment Dependent elder care expenses",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Fertility treatment • Adult daycare center",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Hospital services • Custodial elder care",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Insulin (work-related)",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Laser eye surgery • Elder care (in your home",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Non-cosmetic surgery or someone else’s)",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Physical therapy • Senior daycare",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Smoking cessation programs",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Speech therapy",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "FSA ineligible expenses",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Common expenses Dependent child care expenses",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Baby bottles and cups • Dance lessons",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Cosmetics • Field trips",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Cotton swabs • Meals, food or snacks",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Dental floss • Medical care",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Deodorants • School tuition",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Over-the-counter medicines and drugs",
+     4
+    ],
+    [
+     "item",
+     3,
+     "• Acne medicine",
+     3
+    ],
+    [
+     "item",
+     3,
+     "• Allergy and sinus medicine",
+     5
+    ],
+    [
+     "item",
+     3,
+     "• Eye drops",
+     3
+    ],
+    [
+     "item",
+     3,
+     "• Lice treatments",
+     3
+    ],
+    [
+     "item",
+     3,
+     "• Motion-sickness medicines",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Dependent elder care expenses",
+     4
+    ],
+    [
+     "item",
+     3,
+     "• Day nursing care",
+     4
+    ],
+    [
+     "item",
+     3,
+     "• Medical care",
+     3
+    ],
+    [
+     "item",
+     3,
+     "• Nursing home care",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Tutoring",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Mouthwash",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Shampoo and conditioner",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Skin care",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "These are not complete lists of eligible and ineligible expe",
+     26
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com"
+   ],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Frequently asked questions",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "When can I use the money in my FSA?",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Your entire health care FSA amount is available the first da",
+     53
+    ],
+    [
+     "paragraph",
+     0,
+     "If there is unused money in my FSA at the end of the year, w",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Your plan may allow you to carry over some or all of your",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Can I use this year’s FSA dollars to pay for expenses I had ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "No. The IRS only allows you to use the money for services an",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "What happens if I submit a claim for an amount greater than ",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "For health care FSA: You can be reimbursed up to the entire ",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "balance into the next plan year. See your FSA plan documents",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "to determine if your balance will carry over or not.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Can I change my election or stop contributing money into my ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Federal regulations state that once you have made your elect",
+     44
+    ],
+    [
+     "paragraph",
+     0,
+     "How do I get reimbursed from my FSA? How long does it take?",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "The time it takes to be reimbursed depends on which option i",
+     56
+    ],
+    [
+     "paragraph",
+     0,
+     "Automatic payment (if it applies): We will automatically pay",
+     65
+    ],
+    [
+     "paragraph",
+     0,
+     "Online claims: Claims submitted online at myuhc.com® will ty",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Paper claims: If you complete and mail in a paper claim form",
+     35
+    ],
+    [
+     "heading",
+     4,
+     "How do I know an FSA claim has been processed?",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "For dependent care FSA: If your dependent care FSA balance i",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "Can I transfer money from a health care FSA to a dependent c",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "No. IRS regulations require that a health care FSA and depen",
+     20
+    ],
+    [
+     "heading",
+     4,
+     "Can I use a dependent care FSA for elder care?",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Yes. You can use the FSA for eligible elder care expenses so",
+     86
+    ],
+    [
+     "paragraph",
+     0,
+     "If someone cares for my children in my home, do these expens",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "You can include wages paid to a babysitter in or outside you",
+     101
+    ],
+    [
+     "paragraph",
+     0,
+     "Once your claim has been received, you can view the status o",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "A flexible spending account is not insurance.",
+    "Insurance coverage provided by or through UnitedHealthcare Insurance Company or its affiliates.",
+    "Administrative services provided by United HealthCare Services, Inc. or their affiliates.",
+    "B2C EI20438562.1 12/22 © 2022 United HealthCare Services, Inc. All Rights Reserved. 22-1949439-E"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Make the most of your FSA",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Everything you need to manage your FSA is available at myuhc",
+     27
+    ],
+    [
+     "heading",
+     4,
+     "Submit your expenses (claims) online Most expenses may be pa",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Your claims are processed in 3 days or less, which can mean ",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "and receipts for different members of the family all at once",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "Turn on direct deposit to get your money faster",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "With direct deposit, there’s no waiting for a reimbursement ",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "pay up front for any eligible expenses, we will automaticall",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Tax savings and eligible expenses at your fingertips",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Use the FSA Tax Savings Calculator on myuhc.com to estimate ",
+     21
+    ],
+    [
+     "heading",
+     1,
+     "Get started Go to myuhc.com > Register Now or call the phone",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "*Automatic payment will not work for out-of-network services",
+     36
+    ]
+   ]
+  }
+ ]
+}

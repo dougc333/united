@@ -1,0 +1,554 @@
+{
+ "schema": "qc-result/1",
+ "group": "group-25-guides-how-to-graphic-heavy",
+ "generated_at": "2026-12-01T14:40:20+00:00",
+ "base_built_at": "2026-12-01T14:40:20+00:00",
+ "harness": {
+  "file": "src/harness_text.py",
+  "sha256": "475b58266ebf74f2d83eacedbecba965b76ddf24ccdee9d0dbf2768a32bb7320",
+  "pymupdf": "1.28.2",
+  "python": "3.12.13"
+ },
+ "summary": {
+  "documents": 6,
+  "pages": 37,
+  "approvable_pages": 37,
+  "approved_pages": 0,
+  "documents_approved": 0,
+  "documents_partially_approved": 0,
+  "documents_pending": 6,
+  "harness_pass": 6,
+  "flags_total": 0,
+  "flags_open": 0,
+  "documents_with_open_flags": 0
+ },
+ "documents": [
+  {
+   "document_id": "caregiver-burnout-guide",
+   "source": "pdfs/www.ama-assn.org/sites/ama-assn.org/files/corp/media-browser/public/public-health/caregiver-burnout-guide.pdf",
+   "provenance": {
+    "source_url": "https://www.ama-assn.org/sites/ama-assn.org/files/corp/media-browser/public/public-health/caregiver-burnout-guide.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "b99e4ffba53ca71a77fd0f26cc05d77ac826d9f03feb092a4fa91bfa18f6859e",
+    "source_bytes": 202712,
+    "source_modified": "2026-09-20T22:47:20+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 15.0",
+     "creator": "Adobe InDesign CC 13.0 (Macintosh)",
+     "creationDate": "D:20180323142745-05'00'",
+     "modDate": "D:20180424142201-05'00'",
+     "title": "Caring for the Caregiver"
+    },
+    "pages": 3,
+    "harness_sha256": "475b58266ebf74f2d83eacedbecba965b76ddf24ccdee9d0dbf2768a32bb7320",
+    "spec": {
+     "file": "specs/caregiver-burnout-guide.json",
+     "sha256": "176a84f27e916c51f3c3fe07fdfc724c9233604b3e39e2999840f4dadb0e717a",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/caregiver-burnout-guide.html",
+     "sha256": "878f8dc78d0894dc8e2eba770612606edf5ee9ac7dc1bb9f700c8ce39c84abb0"
+    },
+    "processed_at": "2026-12-01T14:40:04+00:00",
+    "processing_time": {
+     "wall_s": 1.392,
+     "cpu_s": 1.356,
+     "parse_s": 0.553,
+     "render_s": 0.772,
+     "check_s": 0.065,
+     "pages": 3,
+     "s_per_page": 0.4641,
+     "recorded_at": "2026-12-01T14:39:52+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 87,
+    "images": 10,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 3,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "iesnp-care-advantage-guide",
+   "source": "pdfs/www.optum.com/content/dam/o4-dam/resources/pdfs/guides/iesnp-care-advantage-guide.pdf",
+   "provenance": {
+    "source_url": "https://www.optum.com/content/dam/o4-dam/resources/pdfs/guides/iesnp-care-advantage-guide.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "9849dff2fac52ec4ccf32ee821c3f91e2026f13026e40560db84c962ba5fbade",
+    "source_bytes": 3635142,
+    "source_modified": "2026-09-20T22:48:32+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.0 (Windows)",
+     "creationDate": "D:20260917160422Z",
+     "modDate": "D:20260917160425Z",
+     "title": "229052D-062025_IESNP%20PY2026%20Care%20Advantage%20Guide_8.5x11"
+    },
+    "pages": 12,
+    "harness_sha256": "475b58266ebf74f2d83eacedbecba965b76ddf24ccdee9d0dbf2768a32bb7320",
+    "spec": {
+     "file": "specs/iesnp-care-advantage-guide.json",
+     "sha256": "85249ce5911ea40e6bb13205a5b1051fae5dbcfdce65d5601caf668361af4701",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/iesnp-care-advantage-guide.html",
+     "sha256": "3cc4d0e59b4df06f062f26f79ebd8ee920d00c06964e02d774fd0b486c046617"
+    },
+    "processed_at": "2026-12-01T14:40:08+00:00",
+    "processing_time": {
+     "wall_s": 1.035,
+     "cpu_s": 1.002,
+     "parse_s": 0.554,
+     "render_s": 0.259,
+     "check_s": 0.221,
+     "pages": 12,
+     "s_per_page": 0.0863,
+     "recorded_at": "2026-12-01T14:39:48+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 125,
+    "images": 3,
+    "ocr_pages": [],
+    "blank_pages": [
+     2
+    ],
+    "rtl_pages": [],
+    "two_column_pages": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 12,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "OH-OHRise-QuickReferenceGuide-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/OH-OHRise-QuickReferenceGuide-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/OH-OHRise-QuickReferenceGuide-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "f7cc1ad1f7c33c61b6c83fe97f6cd689c3567f1d4eb8e2811f86431feb76bcaf",
+    "source_bytes": 4920580,
+    "source_modified": "2026-09-20T22:35:12+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe Acrobat Pro (32-bit) 23.6.20380",
+     "creator": "Adobe Acrobat Pro (32-bit) 23.6.20380",
+     "creationDate": "D:20231127115549-07'00'",
+     "modDate": "D:20231128074952-07'00'",
+     "title": ""
+    },
+    "pages": 16,
+    "harness_sha256": "475b58266ebf74f2d83eacedbecba965b76ddf24ccdee9d0dbf2768a32bb7320",
+    "spec": {
+     "file": "specs/OH-OHRise-QuickReferenceGuide-EN.json",
+     "sha256": "48d3b365d95abbd6d62a9445ce5a51e94809ceb928734c90e5cb46609eee20e2",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/OH-OHRise-QuickReferenceGuide-EN.html",
+     "sha256": "db00b0bdd97117ee263cc026729b799447790a83307fe20a2c316158769d026c"
+    },
+    "processed_at": "2026-12-01T14:40:07+00:00",
+    "processing_time": {
+     "wall_s": 3.918,
+     "cpu_s": 3.827,
+     "parse_s": 2.466,
+     "render_s": 1.259,
+     "check_s": 0.191,
+     "pages": 16,
+     "s_per_page": 0.2449,
+     "recorded_at": "2026-12-01T14:39:52+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.997,
+    "min_word_precision": 0.997,
+    "min_word_order": 0.9524,
+    "blocks": 326,
+    "images": 7,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     14,
+     15
+    ],
+    "two_column_pages": [
+     2,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "character_metric_pages": [
+     14,
+     15
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 16,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "Health-Tip-Back-for-Health",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Back-for-Health.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Back-for-Health.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "cbb0360fa8845e6661cbb2de5d7926172ba0b3c6c11a355354b31dbcfb96dea5",
+    "source_bytes": 284140,
+    "source_modified": "2026-09-20T22:46:34+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.0 (Macintosh)",
+     "creationDate": "D:20260622144335-05'00'",
+     "modDate": "D:20260828074727-07'00'",
+     "title": "Health tip: Back for health"
+    },
+    "pages": 2,
+    "harness_sha256": "475b58266ebf74f2d83eacedbecba965b76ddf24ccdee9d0dbf2768a32bb7320",
+    "spec": {
+     "file": "specs/Health-Tip-Back-for-Health.json",
+     "sha256": "c594cab4aff6ea5338995f54ee92c3a2f3c7f98051020b61860ac45ef6be7525",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/Health-Tip-Back-for-Health.html",
+     "sha256": "71ae421f849c765eeebc126e3d877100dfc8278978cf8fe95d24dc516cf707f9"
+    },
+    "processed_at": "2026-12-01T14:39:59+00:00",
+    "processing_time": {
+     "wall_s": 0.225,
+     "cpu_s": 0.215,
+     "parse_s": 0.115,
+     "render_s": 0.059,
+     "check_s": 0.05,
+     "pages": 2,
+     "s_per_page": 0.1126,
+     "recorded_at": "2026-12-01T14:39:51+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9901,
+    "min_word_precision": 0.9869,
+    "min_word_order": 0.997,
+    "blocks": 49,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 2,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "Health-Tip-Healthier-eating-on-the-go",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Healthier-eating-on-the-go.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Healthier-eating-on-the-go.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "b2f1bc1e62603958fa3ca6419e86cb720925a428a61fff381d23a50de5d30614",
+    "source_bytes": 430276,
+    "source_modified": "2026-09-20T22:46:37+00:00",
+    "pdf_metadata": {
+     "producer": "CrawfordTech PDF/UA Driver Version 5.7 64 Bit Build ID 8261 on November 27, 2024 at 20:00:25",
+     "creator": "PRO HLCAPI",
+     "creationDate": "D:20251215115224-08'00'",
+     "modDate": "D:20251215115224-08'00'",
+     "title": "Health tip: Healthier eating on the go"
+    },
+    "pages": 2,
+    "harness_sha256": "475b58266ebf74f2d83eacedbecba965b76ddf24ccdee9d0dbf2768a32bb7320",
+    "spec": {
+     "file": "specs/Health-Tip-Healthier-eating-on-the-go.json",
+     "sha256": "01947e0d349db78d550b50df63dacd74f1467af63d3dfc8967519109610aa559",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/Health-Tip-Healthier-eating-on-the-go.html",
+     "sha256": "2122ee5d666de8053f2dff3f4cbdc62b6e0a3d3bdd92d99cc39d62405cdad6a4"
+    },
+    "processed_at": "2026-12-01T14:40:00+00:00",
+    "processing_time": {
+     "wall_s": 0.304,
+     "cpu_s": 0.277,
+     "parse_s": 0.155,
+     "render_s": 0.073,
+     "check_s": 0.074,
+     "pages": 2,
+     "s_per_page": 0.152,
+     "recorded_at": "2026-12-01T14:39:40+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9967,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 46,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 2,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "Health-Tip-Healthy-Pregnancy-SP",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Healthy-Pregnancy-SP.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Healthy-Pregnancy-SP.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "ca7fb3a748f411793934abaff8defe7fb69348fd21a5abf0361d70e009bf7ca5",
+    "source_bytes": 470754,
+    "source_modified": "2026-09-20T22:46:37+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.0 (Windows)",
+     "creationDate": "D:20241122145731-03'00'",
+     "modDate": "D:20250102134304-08'00'",
+     "title": "Consejo de salud: Embarazo saludable"
+    },
+    "pages": 2,
+    "harness_sha256": "475b58266ebf74f2d83eacedbecba965b76ddf24ccdee9d0dbf2768a32bb7320",
+    "spec": {
+     "file": "specs/Health-Tip-Healthy-Pregnancy-SP.json",
+     "sha256": "10a76ec3dac7eec4f07cccc6f854344ca6dc79cf6b18ca94bfdf5a5a08bb9f7f",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/Health-Tip-Healthy-Pregnancy-SP.html",
+     "sha256": "9b546242c9e474de3503f2eb82c5badee098d26e1965055127ca05d01c262707"
+    },
+    "processed_at": "2026-12-01T14:40:08+00:00",
+    "processing_time": {
+     "wall_s": 0.777,
+     "cpu_s": 0.684,
+     "parse_s": 0.391,
+     "render_s": 0.27,
+     "check_s": 0.115,
+     "pages": 2,
+     "s_per_page": 0.3887,
+     "recorded_at": "2026-12-01T14:39:45+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9803,
+    "min_word_precision": 0.9886,
+    "min_word_order": 0.992,
+    "blocks": 45,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 2,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  }
+ ]
+}

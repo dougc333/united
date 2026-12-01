@@ -1,0 +1,206 @@
+{
+ "document_id": "Employee-Navigator-flier",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/Employee-Navigator-flier.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "1 Source: Employee Navigator 1/1/2023.",
+    "Health plan coverage provided by or through a UnitedHealthcare company. Insurance coverage provided by or through UnitedHealthcare Insurance Company or its affiliates. Administrative services provided by",
+    "United HealthCare Services, Inc. or their affiliates.",
+    "B2B EI221719550.1 3/23 © 2023 United HealthCare Services, Inc. All Rights Reserved. 23-2088557-A"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Medical and specialty benefits",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "management made easier",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Brokers can use the UnitedHealthcare Plan API* to simplify t",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "plan setup process in Employee Navigator, making it faster a",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "easier to move your clients online — at no additional cost.",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "Employee Navigator is designed to help:",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Fully automate the benefit enrollment process, making it e",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "– Enroll new hires, review eligibility for all employees, an",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "– Manage contribution levels",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "– Streamline review, acknowledgment and storage of important",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "– Generate custom reports, including ACA reporting",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Reduce enrollment and billing issues",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Save time and reduce workloads for you and your clients",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "Included plans",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Medical • Short Term Disability",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Dental • Long Term Disability",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Vision • Accident Protection",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Life • Critical Illness Protection",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Supplemental Life • Hospital Indemnity",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Plan Management | Employee Navigator",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "3k",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "brokers",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "60k",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "employers",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "rely on Employee",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Navigator for benefits",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "administration1",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "To learn more, contact your UnitedHealthcare representative",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Not for Consumer Use.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "*API support will be rolled out incrementally across UnitedH",
+     13
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "document_id": "MO-HealthNet-Handbook-Addendum-EN",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/MO-HealthNet-Handbook-Addendum-EN.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "UHC26075-12/01/2025",
+    "CSMO24MD0363849_000"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "You can ask for help with care or disease services anytime. ",
+     38
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "document_id": "NY-Medicaid-Handbook-Dental-Insert-EN",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/NY-Medicaid-Handbook-Dental-Insert-EN.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "CSNY23MD0165675_000"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Important information",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Your member handbook has been changed to include additional ",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "Dental services",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Starting January 31, 2024, UnitedHealthcare Community Plan w",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "In addition, replacement dentures and implants will only nee",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "To learn more about these services, call Member Services at ",
+     13
+    ]
+   ]
+  }
+ ]
+}
