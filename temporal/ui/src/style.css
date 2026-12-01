@@ -4,3 +4,15 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:6px 8px;
 .bar{display:flex;height:8px;background:#e3e6ea;border-radius:4px;overflow:hidden}.ok{background:#2da44e}.bad{background:#cf222e}
 .pill{padding:1px 8px;border-radius:10px;background:#e3e6ea;font-size:12px}.RUNNING{background:#ddf4ff}.COMPLETED{background:#dafbe1}.FAILED{background:#ffebe9}
 .mono{font-family:ui-monospace,monospace;font-size:12px}.dim{color:#6e7781}.warn{color:#cf222e}pre{background:#f6f8fa;padding:12px;overflow:auto}
+
+.rv{display:flex;gap:16px;height:calc(100vh - 80px)}.rv aside{width:300px;display:flex;flex-direction:column;gap:6px;flex:none}.rv main{flex:1;min-width:0;overflow:auto}
+.rv input,.rv select{padding:4px;font:inherit}.row{display:flex;gap:6px}.list{overflow:auto;flex:1;border:1px solid #e3e6ea}
+.item{display:flex;gap:6px;align-items:center;padding:4px 6px;cursor:pointer;font-size:12px;border-bottom:1px solid #f0f2f4}.item.sel{background:#ddf4ff}.item .name{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:4px;background:#2da44e;flex:none}.dot.fail{background:#cf222e}.bar2{display:flex;gap:8px;align-items:center;margin:6px 0}.push{flex:1}
+.strip{display:flex;flex-wrap:wrap;gap:2px;max-height:70px;overflow:auto}.pgb{min-width:28px;padding:1px 4px;font-size:11px}.pgb.ok{background:#dafbe1}.pgb.stale{background:#fff8c5}.pgb.ocr{background:#eee;color:#999}.pgb.cur{outline:2px solid #1b1f24}
+.cols2{display:flex;gap:10px;height:calc(100vh - 260px);min-height:400px}.cols2>*{flex:1;min-width:0;border:1px solid #d0d7de}.cols2 img{object-fit:contain;object-position:top;overflow:auto}.cols2 iframe{background:#fff}
+button.on{background:#2da44e;color:#fff}
+
+.imgscroll{overflow:auto;position:relative}.imgwrap{position:relative;line-height:0;user-select:none}.imgwrap img{width:100%;height:auto;display:block}.imgwrap.drawing{cursor:crosshair}
+.fbox{position:absolute;border:2px solid #cf222e;background:rgba(207,34,46,.12);box-sizing:border-box}.fbox.sel{border-color:#0969da;background:rgba(9,105,218,.15)}.fbox.res{border-style:dashed;opacity:.5}
+.flags{margin:4px 0;display:flex;flex-direction:column;gap:4px}.flagrow{display:flex;gap:8px;align-items:center;padding:4px;border:1px solid #e3e6ea}.flagrow.sel{border-color:#0969da}.flagrow .note{flex:1;padding:3px}

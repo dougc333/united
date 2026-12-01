@@ -1,6 +1,7 @@
 import React, {useEffect, useState} from 'react'
 import {createRoot} from 'react-dom/client'
 import './style.css'
+import Review from './Review.jsx'
 
 const get = (u) => fetch(u).then(r => r.json())
 const post = (u) => fetch(u, {method: 'POST'}).then(async r => { if (!r.ok) alert((await r.json()).detail); return r })
@@ -60,7 +61,7 @@ function Schema() {
 
 function App() {
   const [tab, setTab] = useState('categories')
-  const tabs = {categories: Categories, queues: Queues, workflows: Workflows, schema: Schema}
+  const tabs = {categories: Categories, review: Review, queues: Queues, workflows: Workflows, schema: Schema}
   const T = tabs[tab]
   return <div><header><h1>United document workflows</h1>
     <nav>{Object.keys(tabs).map(k => <button key={k} className={k === tab ? 'on' : ''} onClick={() => setTab(k)}>{k}</button>)}

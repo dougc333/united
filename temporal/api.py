@@ -1,12 +1,16 @@
 """API + static server for the workflow dashboard: uvicorn api:app --app-dir temporal --port 8780
 (serves ui/dist when built). Reads workflow status from the shared Temporal server; start/pause/resume go through it too."""
+import json
+import re
 import socket
 import subprocess
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from fastapi import FastAPI, HTTPException
+from fastapi import Body, FastAPI, HTTPException
+from fastapi.responses import FileResponse, HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from temporalio.api.enums.v1 import TaskQueueType
 from temporalio.api.taskqueue.v1 import TaskQueue
@@ -164,6 +168,140 @@ async def signal(group: str, action: str):
         raise HTTPException(404)
     await (await client()).get_workflow_handle(f"united-{group}").signal(action)
     return {"ok": True}
+
+
+# ---------------------------------------------------------------- review (QC approval pages)
+_ROWS: dict = {}
+
+
+def _grp(group: str):
+    if group not in {c["id"] for c in C.categories()}:
+        raise HTTPException(404, "unknown category")
+    qc, br, ht = C.load_group(group)
+    if not qc.BASE_CACHE.exists():
+        raise HTTPException(409, "no QC results yet: run the category workflow first")
+    return qc, br, ht
+
+
+def _doc(qc, stem: str) -> dict:
+    base = json.loads(qc.BASE_CACHE.read_text())
+    d = next((d for d in base["documents"] if d["document_id"] == stem), None)
+    if not d:
+        raise HTTPException(404, "unknown document")
+    return d, base["harness"]
+
+
+def _flags(qc, stem: str) -> list:
+    return qc.load_flags(stem) if hasattr(qc, "load_flags") else []     # group 1's older qc.py has no flag support
+
+
+def _page_size(ht, rows: dict, pno: int, row_cache: dict) -> tuple:
+    r = rows.get(pno)
+    if r and len(r) >= 5:
+        return r[3], r[4]
+    return 0, 0
+
+
+def _rows(ht, group: str, stem: str) -> dict:
+    f = ht.OUT / "qc" / f"{stem}.review.json"
+    key = (group, stem, f.stat().st_mtime)
+    if key not in _ROWS:
+        _ROWS.clear()
+        _ROWS[key] = {r[0]: r for r in json.loads(f.read_text())["rows"]}
+    return _ROWS[key]
+
+
+@app.get("/api/review/{group}/docs")
+async def review_docs(group: str):
+    qc, br, ht = _grp(group)
+    out = []
+    for d in json.loads(qc.BASE_CACHE.read_text())["documents"]:
+        a = qc.approval_summary(d, qc.load_approval(d["document_id"]))
+        h = d["harness_result"]
+        out.append({"id": d["document_id"], "pages": d["provenance"]["pages"], "harness": h["status"], "errors": len(h["errors"]),
+                    "ocr_pages": len(d["ocr_pages"]), "approvable": a["approvable_pages"], "approved": a["approved_pages"],
+                    "stale": len(a["stale_pages"]), "status": a["status"],
+                    "open_flags": sum(not f["resolved"] for f in _flags(qc, d["document_id"]))})
+    return out
+
+
+@app.get("/api/review/{group}/docs/{stem}")
+async def review_doc(group: str, stem: str):
+    qc, br, ht = _grp(group)
+    d, _ = _doc(qc, stem)
+    appr = qc.load_approval(stem)["pages"]
+    pages, rows = [], _rows(ht, group, stem)
+    for pno in range(1, d["provenance"]["pages"] + 1):
+        h = d["page_hashes"].get(str(pno))
+        a = appr.get(str(pno))
+        pages.append({"page": pno, "hash": h, "pw": _page_size(ht, rows, pno, {})[0], "ph": _page_size(ht, rows, pno, {})[1], "ocr": h is None, "approved": bool(a and h and a["hash"] == h),
+                      "stale": bool(a and h and a["hash"] != h), "approved_at": a and a.get("approved_at"), "reviewer": a and a.get("reviewer")})
+    return {"id": stem, "source": d["source"], "harness_result": d["harness_result"], "pages": pages, "flags": _flags(qc, stem),
+            "flags_supported": hasattr(qc, "save_flags") and bool(pages and pages[0]["pw"])}
+
+
+@app.get("/api/review/{group}/docs/{stem}/pages/{pno}/image")
+async def review_image(group: str, stem: str, pno: int):
+    qc, br, ht = _grp(group)
+    _doc(qc, stem)
+    f = ht.OUT / "pages" / stem / f"page-{pno}.jpg"
+    if not f.exists():
+        raise HTTPException(404)
+    return FileResponse(f, media_type="image/jpeg")
+
+
+@app.get("/api/review/{group}/docs/{stem}/pages/{pno}/html", response_class=HTMLResponse)
+async def review_html(group: str, stem: str, pno: int):
+    """The extracted HTML for one page, as a standalone document (the React app shows it in an iframe)."""
+    qc, br, ht = _grp(group)
+    _doc(qc, stem)
+    row = _rows(ht, group, stem).get(pno)
+    if not row:
+        raise HTTPException(404)
+    css = br.CSS + ".fp{padding:12px}body{background:#fff}"
+    return (f'<!doctype html><html><head><meta charset="utf-8"><base href="/api/review/{group}/assets/"><style>{css}</style></head>'
+            f'<body><div class="fp">{row[1]}</div></body></html>')
+
+
+@app.get("/api/review/{group}/assets/{path:path}")
+async def review_asset(group: str, path: str):
+    qc, br, ht = _grp(group)
+    f = (ht.OUT / "html" / path).resolve()
+    if (ht.OUT / "html").resolve() not in f.parents or not f.is_file():
+        raise HTTPException(404)
+    return FileResponse(f)
+
+
+@app.post("/api/review/{group}/docs/{stem}/approve")
+async def review_approve(group: str, stem: str, body: dict = Body(...)):
+    """body: {pages: [int] | "all", approve: bool, reviewer: str}. Approval is bound to the page's current HTML hash."""
+    qc, br, ht = _grp(group)
+    d, harness = _doc(qc, stem)
+    hashes = d["page_hashes"]
+    want = [int(p) for p in hashes] if body.get("pages") == "all" else [int(p) for p in body.get("pages", [])]
+    pages = dict(qc.load_approval(stem)["pages"])
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    for p in want:
+        if str(p) not in hashes:
+            continue
+        if body.get("approve"):
+            pages[str(p)] = {"hash": hashes[str(p)], "approved_at": now, "reviewer": (body.get("reviewer") or None)}
+        else:
+            pages.pop(str(p), None)
+    qc.save_approval(stem, pages, d, harness)
+    return {"summary": qc.refresh()["summary"]}
+
+
+@app.post("/api/review/{group}/docs/{stem}/flags")
+async def review_flags(group: str, stem: str, body: dict = Body(...)):
+    """body: {flags: [{id, page, bbox_pdf:[x0,y0,x1,y1] in PDF points (top-left origin), type, note, resolved, created_at,
+    reviewer, html_hash}]}: the document's whole flag list, saved to flags/<stem>.flags.json like the old review page."""
+    qc, br, ht = _grp(group)
+    if not hasattr(qc, "save_flags"):
+        raise HTTPException(501, "this group's qc.py predates flag support")
+    d, harness = _doc(qc, stem)
+    qc.save_flags(stem, body.get("flags", []), d, harness)
+    return {"summary": qc.refresh()["summary"], "flags": _flags(qc, stem)}
 
 
 ui = Path(__file__).parent / "ui" / "dist"
