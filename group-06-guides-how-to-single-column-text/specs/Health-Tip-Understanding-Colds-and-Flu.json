@@ -1,0 +1,353 @@
+{
+ "document_id": "Health-Tip-Understanding-Colds-and-Flu",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Understanding-Colds-and-Flu.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "continued"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare | Health Tip",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Health tip: Understanding colds and flu",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Did you know?",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Common colds are the leading cause for children missing sc",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• During an average flu season about 8% of the U.S. populati",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• The flu can be spread to others from 6 feet away.3",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• The best way to prevent the flu is to get vaccinated annua",
+     13
+    ],
+    [
+     "heading",
+     2,
+     "Is it a cold or the flu?",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "The common cold and the flu are both upper respiratory infec",
+     49
+    ],
+    [
+     "paragraph",
+     0,
+     "While a common cold can be caused by more than 200 viruses (",
+     44
+    ],
+    [
+     "heading",
+     2,
+     "Cold relief4",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "There is no cure for the common cold. To help you feel bette",
+     62
+    ],
+    [
+     "item",
+     2,
+     "• Get plenty of rest",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• Drink lots of fluids such as water and clear liquids. This",
+     20
+    ],
+    [
+     "item",
+     2,
+     "• Know that over the counter (OTC) medications may help with",
+     69
+    ],
+    [
+     "heading",
+     2,
+     "Cold facts4",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Colds are usually milder than the flu.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "People with colds are more likely to have a runny or stuffy ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Symptoms usually include sneezing, nasal congestion, sore th",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Symptoms usually last for 7 to 10 days and may last up to 2 ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Colds usually do not result in serious health problems such ",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "Flu facts5",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The flu is a contagious respiratory illness caused by the in",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Flu viruses are most common during the fall and winter.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Symptoms of the flu are worse than the common cold and may i",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Fever, body aches, extreme tiredness, and dry cough are more",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "The best way to prevent the flu is to get vaccinated annuall",
+     12
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "8. Centers for Disease Control and Prevention, Healthy Habits to Help Prevent Flu, https://www.cdc.gov/flu/prevent/actions-prevent-flu.htm, accessed September 2022.",
+    "The information provided in this flier is for general informational purposes only and is not intended nor should be construed as medical advice. Individuals should consult an appropriate medical professional to",
+    "determine what may be right for them.",
+    "B2C M57238-P 9/22 © 2022 United HealthCare Services, Inc. All Rights Reserved."
+   ],
+   "watermark": [],
+   "links": [
+    "https://www.cdc.gov/dotw/common-cold",
+    "https://www.cdc.gov/features/rhinoviruses",
+    "https://www.cdc.gov/flu/about/disease/spread.htm",
+    "https://www.cdc.gov/flu/about/keyfacts.html",
+    "https://www.cdc.gov/flu/prevent/actions-prevent-flu.htm",
+    "https://www.cdc.gov/flu/symptoms/symptoms.htm?CDC_AA_refVal=https%3A%2F%2Fwww.cdc",
+    "https://www.cdc.gov/flu/symptoms/testing.htm",
+    "https://www.cdc.gov/flu/treatment/index.html"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "How will I know if I have the flu?6",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "There are tests available to diagnose the flu. The most comm",
+     102
+    ],
+    [
+     "paragraph",
+     0,
+     "It is possible to have the flu, as well as other respiratory",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Some of the symptoms of flu and COVID-19 are similar, which ",
+     42
+    ],
+    [
+     "heading",
+     2,
+     "When treating the flu:7",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Get plenty of rest.",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• Drink a lot of fluids like water, broth, sport drinks or e",
+     18
+    ],
+    [
+     "item",
+     2,
+     "• Use a humidifier to help make breathing easier.",
+     9
+    ],
+    [
+     "item",
+     2,
+     "• The use of over the counter medications may relieve some f",
+     20
+    ],
+    [
+     "item",
+     2,
+     "• Know that antiviral medications can reduce the duration of",
+     37
+    ],
+    [
+     "item",
+     2,
+     "• Follow up with your health care provider if you experience",
+     21
+    ],
+    [
+     "heading",
+     2,
+     "Preventive measures may reduce your risk of developing the f",
+     10
+    ],
+    [
+     "item",
+     2,
+     "• Protect yourself and others by staying away from people wh",
+     26
+    ],
+    [
+     "item",
+     2,
+     "• Wash your hands. Hand washing is the most protective way t",
+     49
+    ],
+    [
+     "item",
+     2,
+     "• Live a healthier lifestyle by eating healthier, exercising",
+     17
+    ],
+    [
+     "item",
+     2,
+     "• Get the annual flu vaccine. The flu vaccine may reduce flu",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Sources:",
+     1
+    ],
+    [
+     "item",
+     1,
+     "1. Centers for Disease Control and Prevention, Common Cold, ",
+     13
+    ],
+    [
+     "item",
+     1,
+     "2. Centers for Disease Control and Prevention, About Flu, ht",
+     13
+    ],
+    [
+     "item",
+     1,
+     "3. Centers for Disease Control and Prevention, How Flu Sprea",
+     14
+    ],
+    [
+     "item",
+     1,
+     "4. Centers for Disease Control and Prevention, Common Colds:",
+     17
+    ],
+    [
+     "item",
+     1,
+     "5. Centers for Disease Control and Prevention, Flu Symptoms ",
+     16
+    ],
+    [
+     "item",
+     1,
+     "6. Centers for Disease Control and Prevention, Diagnosing Fl",
+     13
+    ],
+    [
+     "item",
+     1,
+     "7. Centers for Disease Control and Prevention, Flu Treatment",
+     13
+    ]
+   ]
+  }
+ ]
+}

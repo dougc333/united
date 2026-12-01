@@ -1,0 +1,762 @@
+{
+ "document_id": "OBM-Employer-Admin-Guide",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/OBM-Employer-Admin-Guide.pdf",
+ "status": "draft-unreviewed",
+ "pages": 8,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Plan Management | Health Plans",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "Oxford Benefit",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Management",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "A guide to administering UnitedHealthcare Specialty Benefit ",
+     8
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Table of Contents",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "3",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Welcome",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "4",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Understanding your OBM administration and billing Monthly bi",
+     8
+    ],
+    [
+     "heading",
+     1,
+     "5",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Enrollment and eligibility information Eligibility requireme",
+     16
+    ],
+    [
+     "heading",
+     1,
+     "6",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Requests for additions and terminations of coverage Life ins",
+     15
+    ],
+    [
+     "heading",
+     1,
+     "7",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "How to access benefits online The personalized OBM member ID",
+     11
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "3"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Welcome",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Thank you for selecting Oxford Benefit Management® (OBM), yo",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "Dental plans (non-contributory or voluntary)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Vision plans (non-contributory or voluntary)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Life plans (employee only or voluntary only)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "It is important to note that OBM services will be billed and",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "If you have any questions, please contact Group Services at ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "We appreciate your business and value our relationship with ",
+     10
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "4"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Understanding your OBM",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "administration and billing",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "A third-party administrator (TPA) provides certain billing a",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "The TPA is responsible for:",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Eligibility and enrollment functions",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Direct billing and collection of premiums",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Creation and distribution of group and member welcome kits",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Payment of commissions to brokers and general agents",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Maintaining our Online Member Maintenance tool",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "Monthly billing",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "On or around the 15th of each month, you’ll receive a single",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "If you have Oxford1 or UnitedHealthcare medical coverage, it",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "1 Online, using E-Bill: ww2.e-billexpress.com/ebpp/OBM/ E-Bi",
+     40
+    ],
+    [
+     "heading",
+     4,
+     "2 By mail. You can send payments to:",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Oxford Benefit Management PO Box 568 West Long Branch, NJ 07",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "Important",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Payment is due and should be received by the first of the mo",
+     52
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "5"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Enrollment and eligibility information",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Eligibility requirements",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "All newly hired eligible employees should be given the oppor",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "Any employee and/or dependent who applies for OBM benefits m",
+     40
+    ],
+    [
+     "heading",
+     2,
+     "Evidence of insurability",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "If you’ve elected the optional life insurance product with y",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "Effective dates of coverage",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Effective dates of coverage can only be on the first of the ",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "1 Visit uhc.com/obm",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2 Select “OBM for Employers”",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "3 The Member Enrollment form is included within the Employer",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Please follow your own company eligibility policies for when",
+     25
+    ],
+    [
+     "heading",
+     2,
+     "Online Member Maintenance",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "You and your broker (if applicable) have the ability to perf",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "To access Online Member Maintenance, go to uhc.com/obm, clic",
+     52
+    ],
+    [
+     "paragraph",
+     0,
+     "The first time you log in to this tool and agree to the “Onl",
+     82
+    ],
+    [
+     "paragraph",
+     0,
+     "Please help ensure that all required fields are completed wh",
+     36
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "6"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Requests for additions and terminations of coverage",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "All additions and terminations of eligibility must be made o",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "Note: All termination requests are effective on the last bus",
+     68
+    ],
+    [
+     "paragraph",
+     0,
+     "Additions and terminations can be made online using the Onli",
+     21
+    ],
+    [
+     "heading",
+     2,
+     "Life insurance beneficiary designation",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Basic employee life insurance is included with all OBM plans",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "Important: Employees who are not actively at work may be at ",
+     51
+    ],
+    [
+     "heading",
+     2,
+     "Life insurance conversion privileges",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Employees may convert all or part of their group term life i",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "1 The employee’s coverage ends as a result of termination of",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "2 The employee ceases to be eligible for the insurance; or",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "3 All or part of the group insurance amount is lost due to a",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Written application and the first premium payment for the co",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "Note: If an employee is disabled before age 60, they should ",
+     49
+    ],
+    [
+     "heading",
+     4,
+     "How to apply for a conversion policy",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "1 Employees should call Life Customer Service at 1-888-299-2",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "2 Employees may either fax the completed form to 1-800-980-0",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "3 If an employee decides to apply for a conversion policy af",
+     27
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "7"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "How to access benefits online",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "The OBM website is the easiest way to find out more about yo",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "1 Visit uhc.com/obm",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2 Select “OBM for Employers”",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "3 From this page, you can find everything you need",
+     10
+    ],
+    [
+     "item",
+     2,
+     "• Perform member level transactions through “Online Member M",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "– Add members (subscribers and dependents) – Change member i",
+     17
+    ],
+    [
+     "item",
+     2,
+     "• Use the “Helpful Links” section for convenient links to:",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "– Dental service locations – Vision service locations",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "The personalized OBM member ID card",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Your employees can use their personalized OBM member ID card",
+     52
+    ],
+    [
+     "heading",
+     4,
+     "Front of card: Back of card:",
+     6
+    ],
+    [
+     "item",
+     1,
+     "1. OBM logo 1. Product logo",
+     6
+    ],
+    [
+     "item",
+     1,
+     "2. Employee name 2. Claims information",
+     6
+    ],
+    [
+     "item",
+     1,
+     "3. Type of plan 3. Disclaimer",
+     6
+    ],
+    [
+     "item",
+     1,
+     "4. Member ID number",
+     4
+    ],
+    [
+     "item",
+     1,
+     "5. OBM Member Services",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "OBM group services",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "If you have any questions about your OBM plan, you can call ",
+     27
+    ],
+    [
+     "item",
+     3,
+     "• Monthly invoices",
+     3
+    ],
+    [
+     "item",
+     3,
+     "• Renewals",
+     2
+    ],
+    [
+     "item",
+     3,
+     "• Eligibility updates",
+     3
+    ],
+    [
+     "item",
+     3,
+     "• Online Member Maintenance",
+     4
+    ],
+    [
+     "item",
+     3,
+     "• Any other questions you may have about your OBM benefits",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "phone number",
+     2
+    ],
+    [
+     "item",
+     1,
+     "6. Website address",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Oxford Benefit Management",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Employee Name Plan: OBM Premier Specialty Option Member ID: ",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Member/Provider Services: 800-521-9845 www.oxfordbenefitmana",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "It is the provider’s responsibility to verify eligibility be",
+     52
+    ],
+    [
+     "paragraph",
+     0,
+     "By use of this card, I hereby consent to the release of any ",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "This plan is underwritten by UnitedHealthcare Insurance Comp",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "ID card images for illustrative purposes.",
+     6
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "(05/03) et al. In New York, the Life Insurance product is provided on Form LASD-POL-LIFE NY (05/03). UnitedHealthcare Insurance Company is located in Hartford, CT, and Unimerica Life Insurance Company of New",
+    "York in New York, NY. Participation requirements for Life Insurance may be different than those stated. These policies may include exclusions, limitations, reductions of benefits, and terms under which the policy may be",
+    "continued in force or discontinued. For costs and complete details of the coverage, call or write your insurance agent or the company.",
+    "B2B 9314315.3 5/22 © 2022 United HealthCare Services, Inc. All Rights Reserved. 22-1485100 10820 R5"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "1 Oxford HMO products are underwritten by Oxford Health Plan",
+     281
+    ]
+   ]
+  }
+ ]
+}
