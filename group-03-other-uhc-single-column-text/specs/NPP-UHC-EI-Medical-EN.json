@@ -1,0 +1,899 @@
+{
+ "document_id": "NPP-UHC-EI-Medical-EN",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/npp/NPP-UHC-EI-Medical-EN.pdf",
+ "status": "draft-unreviewed",
+ "pages": 11,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "1"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     3,
+     "HEALTH PLAN NOTICE OF PRIVACY PRACTICES",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "THIS NOTICE DESCRIBES HOW MEDICAL INFORMATION ABOUT YOU MAY ",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "USED AND DISCLOSED AND HOW YOU CAN GET ACCESS TO THIS INFORM",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "PLEASE REVIEW IT CAREFULLY.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Effective February 1, 2026",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "We1 are required by law to protect the privacy of your healt",
+     70
+    ],
+    [
+     "paragraph",
+     0,
+     "The terms “information” or “health information” in this noti",
+     69
+    ],
+    [
+     "paragraph",
+     0,
+     "We have the right to change our privacy practices and the te",
+     118
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealth Group collects and maintains oral, written, and",
+     61
+    ],
+    [
+     "heading",
+     4,
+     "How We Collect, Use, and Disclose Information",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "We collect, use, and disclose your health information to pro",
+     12
+    ],
+    [
+     "item",
+     1,
+     " To you or someone who has the legal right to act for you (",
+     29
+    ],
+    [
+     "item",
+     1,
+     " To the Secretary of the Department of Health and Human Ser",
+     22
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "We may collect, use, and disclose health information for you",
+     33
+    ],
+    [
+     "item",
+     1,
+     " For Payment of premiums owed to us, to determine your heal",
+     59
+    ],
+    [
+     "item",
+     1,
+     " For Treatment, including to aid in your treatment or the c",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "For Health Care Operations as necessary to operate and manag",
+     68
+    ],
+    [
+     "item",
+     1,
+     " To Provide You Information on Health-Related Programs or P",
+     29
+    ],
+    [
+     "item",
+     1,
+     " For Plan Sponsors, if your coverage is through an employer",
+     66
+    ],
+    [
+     "item",
+     1,
+     " For Underwriting Purposes; however, we will not use or dis",
+     68
+    ],
+    [
+     "item",
+     1,
+     " For Reminders, we may collect, use, and disclose health in",
+     32
+    ],
+    [
+     "item",
+     1,
+     " For Communications to You about treatment, payment, or hea",
+     22
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "3"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "We may collect, use, and disclose your health information fo",
+     21
+    ],
+    [
+     "item",
+     1,
+     " As Required by Law to follow the laws that apply to us.",
+     13
+    ],
+    [
+     "item",
+     1,
+     " To Persons Involved with Your Care or who help pay for you",
+     124
+    ],
+    [
+     "item",
+     1,
+     " For Public Health Activities such as reporting or preventi",
+     53
+    ],
+    [
+     "item",
+     1,
+     " For Reporting Victims of Abuse, Neglect, or Domestic Viole",
+     30
+    ],
+    [
+     "item",
+     1,
+     " For Health Oversight Activities to a health oversight agen",
+     25
+    ],
+    [
+     "item",
+     1,
+     " For Judicial or Administrative Proceedings such as in resp",
+     18
+    ],
+    [
+     "item",
+     1,
+     " For Law Enforcement Purposes to a law enforcement official",
+     26
+    ],
+    [
+     "item",
+     1,
+     " To Avoid a Serious Threat to Health or Safety to you, anot",
+     40
+    ],
+    [
+     "item",
+     1,
+     " For Specialized Government Functions such as military and ",
+     25
+    ],
+    [
+     "item",
+     1,
+     " For Workers’ Compensation as authorized by, or to the exte",
+     25
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "4"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     " For Research Purposes such as research related to the eval",
+     40
+    ],
+    [
+     "item",
+     1,
+     " To Provide Information Regarding Decedents to a coroner or",
+     44
+    ],
+    [
+     "item",
+     1,
+     " For Organ Donation Purposes to entities that handle procur",
+     23
+    ],
+    [
+     "item",
+     1,
+     " To Correctional Institutions or Law Enforcement Officials ",
+     65
+    ],
+    [
+     "item",
+     1,
+     " To Business Associates that perform functions or services ",
+     43
+    ],
+    [
+     "item",
+     1,
+     " Additional Restrictions on Use and Disclosure. Some federa",
+     29
+    ],
+    [
+     "item",
+     2,
+     "1. Alcohol and Substance Use Disorder",
+     6
+    ],
+    [
+     "item",
+     2,
+     "2. Biometric",
+     2
+    ],
+    [
+     "item",
+     2,
+     "3. Child or Adult Abuse or Neglect, including Sexual Assault",
+     10
+    ],
+    [
+     "item",
+     2,
+     "4. Communicable Diseases",
+     3
+    ],
+    [
+     "item",
+     2,
+     "5. Genetic",
+     2
+    ],
+    [
+     "item",
+     2,
+     "6. HIV/AIDS",
+     2
+    ],
+    [
+     "item",
+     2,
+     "7. Mental Health",
+     3
+    ],
+    [
+     "item",
+     2,
+     "8. Minors",
+     2
+    ],
+    [
+     "item",
+     2,
+     "9. Prescriptions",
+     2
+    ],
+    [
+     "item",
+     2,
+     "10. Reproductive or Sexual Health",
+     5
+    ],
+    [
+     "item",
+     2,
+     "11. Sexually Transmitted Diseases",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "We follow the more stringent and protective law, where it ap",
+     96
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "5"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Portability and Accountability Act of 1996 (HIPAA). In no ev",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "Except for uses and disclosures described in this notice, we",
+     143
+    ],
+    [
+     "heading",
+     4,
+     "What Are Your Rights",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "You have the following rights with respect to your health in",
+     11
+    ],
+    [
+     "item",
+     1,
+     " You have the right to ask to restrict our uses or disclosu",
+     111
+    ],
+    [
+     "item",
+     1,
+     " You have the right to ask to receive confidential communic",
+     99
+    ],
+    [
+     "item",
+     1,
+     " You have the right to request to see and obtain a copy of ",
+     98
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "6"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "your request. If we deny your request, you may have the righ",
+     26
+    ],
+    [
+     "item",
+     1,
+     " You have the right to ask to amend certain health informat",
+     98
+    ],
+    [
+     "item",
+     1,
+     " You have the right to request an accounting of certain dis",
+     86
+    ],
+    [
+     "item",
+     1,
+     " You have the right to a paper copy of this notice at any t",
+     53
+    ],
+    [
+     "item",
+     1,
+     " In certain states, you may have the right to request that ",
+     114
+    ],
+    [
+     "heading",
+     4,
+     "Exercising Your Rights",
+     3
+    ],
+    [
+     "item",
+     1,
+     " Contacting your Health Plan. If you have any questions abo",
+     51
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "7"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Submitting a Written Request. To exercise any of your rights",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Customer Service - Privacy Unit PO Box 7408",
+     12
+    ],
+    [
+     "item",
+     1,
+     " Filing a Complaint or Grievance. If you believe your priva",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "You may also notify the Secretary of the U.S. Department of ",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "1This Health Plan Notice of Privacy Practices applies to the",
+     20
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "8"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Financial Information Privacy Notice",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "THIS NOTICE DESCRIBES HOW FINANCIAL INFORMATION ABOUT YOU MA",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "USED AND DISCLOSED. PLEASE REVIEW IT CAREFULLY.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Effective February 1, 2026",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "We2 are committed to maintaining the confidentiality of your",
+     61
+    ],
+    [
+     "heading",
+     4,
+     "Information We Collect",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Depending upon the product or service you have with us, we m",
+     22
+    ],
+    [
+     "item",
+     1,
+     " Information we receive from you on applications or other f",
+     22
+    ],
+    [
+     "item",
+     1,
+     " Information about your transactions with us, our affiliate",
+     19
+    ],
+    [
+     "item",
+     1,
+     " Information from a consumer reporting agency.",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Disclosure of Information",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "We do not disclose personal financial information about our ",
+     61
+    ],
+    [
+     "item",
+     1,
+     " To our corporate affiliates, which include financial servi",
+     21
+    ],
+    [
+     "item",
+     1,
+     " To nonaffiliated companies for our everyday business purpo",
+     27
+    ],
+    [
+     "item",
+     1,
+     " To nonaffiliated companies that perform services for us, i",
+     16
+    ],
+    [
+     "heading",
+     4,
+     "Confidentiality and Security",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "We maintain physical, electronic, and procedural safeguards,",
+     48
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "9"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Questions About this Notice",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "If you have any questions about this notice, please call the",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "2 For a current list of health plans subject to this notice ",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "Notice of Availability of Language Assistance Services and",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "Alternative Formats",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "ATTENTION: Free language assistance services and free commun",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "ATENCIÓN: Si habla español (Spanish), hay servicios de asist",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "請注意：如果您說中文 (Chinese)，我們免費為您提供語言協助服務。請致電：1-866-",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "633-2446。",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "XIN LƯU Ý: Nếu quý vị nói tiếng Việt (Vietnamese), quý vị sẽ",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "알림: 한국어(Korean)를 사용하시는 경우 언어 지원 서비스를 무료로 이용하실 수",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "있습니다. 1-866-633-2446 번으로 전화하십시오.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "PAUNAWA: Kung nagsasalita ka ng Tagalog (Tagalog), may makuk",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "ВНИМАНИЕ: бесплатные услуги перевода доступны для людей, чей",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "1-866-633-2446 بـ اﻷتصال الرجاء .لك متاحة المجانية اللغوية ا",
+     13
+    ],
+    [
+     "heading",
+     4,
+     "Arabic",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "تتحدث كنت إذا :تنبيه العربية )",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "ATANSYON: Si w pale Kreyòl ayisyen (Haitian Creole), ou kapa",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "ATTENTION : Si vous parlez français (French), des services d",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "10"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "UWAGA: Jeżeli mówisz po polsku (Polish), udostępniliśmy darm",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "ATENÇÃO: Se você fala português (Portuguese), contate o serv",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "ATTENZIONE: in caso la lingua parlata sia l’italiano (Italia",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "ACHTUNG: Falls Sie Deutsch (German) sprechen, stehen Ihnen k",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "注意事項：日本語 (Japanese) を話される場合、無料の言語支援サービスをご利用いただけ ます。1-866-633",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     ".است، خدمات امداد زبانی به طور رايگان در اختيار شما می باشد ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Farsi فارسی ) توجه: اگر زبان شما .تماس بگيريد 1-866-633-2446",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "कृपा Úयान दɅ: यǑद आप Ǒहंदȣ (Hindi) भाषी हɇ तो आपके ͧ लए भाषा",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "CEEB TOOM: Yog koj hais Lus Hmoob (Hmong), muaj kev pab txha",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "ចំɮប់ˢរមʢណ៍ៈ េប̶សិនអʅកនិʩយʟˏែខʢរ(Cambodian-Mon-Khmer)េសʼជំនួ",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "គឺʤនសំʲប់អʅក។ សូមទូរស័ពɻ េɾេលខ 1-866-633-2446។",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "PAKDAAR: Nu saritaem ti Ilocano (Ilocano), ti serbisyo para ",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "DÍÍ BAA'ÁKONÍNÍZIN: Diné (Navajo) bizaad bee yániłti'go, saa",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "OGOW: Haddii aad ku hadasho Soomaali (Somali), adeegyada taa",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "ΠΡΟΣΟΧΗ : Αν μιλάτε Ελληνικά (Greek), υπάρχει δωρεάν βοήθεια",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "իયાન આપો: જો તમે ગુજરાતી (Gujarati) બોલતા હો તો આપને ભાષાકીય",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "કૃપા કરી 1-866-633-2446 પર કોલ કરો.",
+     6
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "11"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "УВАГА: Якщо ви розмовляєте українською мовою (Ukrainian), у ",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "AADACHT: Wann du Deitsch Schwetze (Pennsylvanian Dutch) kann",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "FAAALIGA: Afai e te tautala Faa-Samoa (Samoan), o loo avanoa",
+     24
+    ]
+   ]
+  }
+ ]
+}

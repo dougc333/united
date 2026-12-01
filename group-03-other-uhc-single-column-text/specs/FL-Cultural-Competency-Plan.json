@@ -1,0 +1,1945 @@
+{
+ "document_id": "FL-Cultural-Competency-Plan",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL-Cultural-Competency-Plan.pdf",
+ "status": "draft-unreviewed",
+ "pages": 16,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "1",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "CULTURAL COMPETENCY PLAN",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "2016 – 2017",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Florida Long Term Care",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Florida MMA Comprehensive Plan",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Florida Healthy Kids",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Revised 15MAR2016",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "UHCCP-FL CCP 2016",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "2",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Table of Contents",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare’s Health Equity Services Program ..........",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "The Importance of Cultural Sensitivity in Supporting Members",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Health Programming Based Upon Race, Ethnicity, Language (REL",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Cultural Competency Training ...............................",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Understanding Cultural Competency & American's with Disabili",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Provider Training ..........................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Clinical Care Management Training ..........................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Experience and Effective Strategies to Address Disparities .",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Experience and Strategies to Address Geographical Disparitie",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Experience and Strategies to Educate and Support Providers .",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Member Materials ...........................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Translation/Interpreter Services ...........................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Individuals with Disabilities……………………………………………………………………10",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Tracking/Monitoring Tools ..................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Health Literacy ............................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Community Outreach .........................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Monitoring Member Satisfaction .............................",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Cultural Competency Plan ...................................",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "UHCCP-FL CCP 2016",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "3",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan - Florida (UHCCP-FL) has a c",
+     88
+    ],
+    [
+     "paragraph",
+     0,
+     "The purpose of the UHCCP-FL CCP is to make certain that the ",
+     58
+    ],
+    [
+     "paragraph",
+     0,
+     "The Plan, by extension as the tenants of the CCP, will ensur",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan – Florida’s (UHCCP-FL) CCP i",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "The mission of our Health Equity Services Program is to coll",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     " Support infrastructure and process developments to",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "identify, track and reduce health disparities to improve the",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     " Embrace diversity by creating a continuum of",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "culturally sensitive initiatives that promote health and pre",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Cultural Competence in health care describes the ability to ",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Specific efforts to acknowledge and support the impact cultu",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     " Analytics: Integrating member Age, Gender, Address, Race/E",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "with clinical data to identify any disparities in care that ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     " Cultural Competence: Providing clinical and non-clinical C",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "to staff to create an awareness of the unique needs of membe",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "UHCCP-FL CCP 2016",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "4",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     " Outreach: Customizing member materials and engagement stra",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "unique cultural needs and gaps in care.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     " Providers: Fostering culturally competent care by our cont",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "There are several drivers that are critical factors in our c",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     " Better opportunities to meet the needs of our increasingly",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     " Increase collaborative opportunities with state partners t",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "their population",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     " Proactively meet current and anticipated regulatory requir",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "accreditation agency requirements of recommendations",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     " Amplify our other efforts to effectively collect and use r",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "to improve health equity",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "We currently provide health care to a more culturally and li",
+     31
+    ],
+    [
+     "heading",
+     4,
+     "UnitedHealthcare’s Health Equity Services Program",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "According to the U.S. Census Bureau, minorities are now roug",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "Our enterprise-wide Health Equity Services program improves ",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "Culturally and linguistically appropriate programs and servi",
+     49
+    ],
+    [
+     "heading",
+     4,
+     "The Importance of Cultural Sensitivity in Supporting Members",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Cultural sensitivity is a vital part of realizing our goal o",
+     110
+    ],
+    [
+     "paragraph",
+     0,
+     "UHCCP-FL CCP 2016",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "5",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Cultural norms, values, beliefs, customs, histories and beha",
+     54
+    ],
+    [
+     "heading",
+     4,
+     "Health Programming Based Upon Race, Ethnicity, Language (REL",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Studies show that racial and ethnic minorities often receive",
+     95
+    ],
+    [
+     "paragraph",
+     0,
+     "We have the capability to collect REL information directly f",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "We track the number of incoming calls to the Member Services",
+     96
+    ],
+    [
+     "heading",
+     4,
+     "Cultural Competency Training",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "We train our staff to improve understanding of and sensitivi",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "Consistent with existing Florida program guidelines, each ne",
+     115
+    ],
+    [
+     "paragraph",
+     0,
+     "UHCCP-FL CCP 2016",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "6",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Staff training related to cultural competency sensitizes our",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     " Use of the member’s primary language",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     " Cultural awareness and understanding of health disparities",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "groups",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     " Cultural beliefs related to health, illness, medical care ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     " The need to treat each person with dignity and respect",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     " How to avoid stereotypes",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     " Communication protocols for members with limited English p",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     " Characteristics of and barriers facing individuals with sp",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     " Cultural sensitivity training through LearnSource",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "LearnSource is an online educational system with numerous up",
+     49
+    ],
+    [
+     "heading",
+     4,
+     "Understanding Cultural Competency and the Americans with Dis",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan – Florida’s (UHCCP-FL) is co",
+     55
+    ],
+    [
+     "paragraph",
+     0,
+     "UHCCP-FL CCP 2016",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "7",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Cultural Competency",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "What is Cultural Competency?",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Cultural competence is a set of behaviors, attitudes and pol",
+     17
+    ],
+    [
+     "item",
+     1,
+     " Culture refers to patterns of human behavior that include ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "communications, actions, customs, beliefs, values and instit",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "or social groups.",
+     3
+    ],
+    [
+     "item",
+     1,
+     " Competence is the capacity to function effectively as an i",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "the context of the cultural beliefs, behaviors and needs pre",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "communities.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Why is Cultural Competency Important? Health care services t",
+     30
+    ],
+    [
+     "heading",
+     4,
+     "Care Provider Requirements",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "As part of their UnitedHealthcare Community Plan – Florida’s",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "Culture and language may influence:",
+     5
+    ],
+    [
+     "item",
+     1,
+     " Health, healing and wellness belief systems",
+     7
+    ],
+    [
+     "item",
+     1,
+     " How illness and disease ‒ and their causes ‒ are perceived",
+     12
+    ],
+    [
+     "item",
+     1,
+     " Behaviors of members who are seeking health care and their",
+     15
+    ],
+    [
+     "item",
+     1,
+     " Delivery of services by care providers",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Care providers should be willing and able to make distinctio",
+     31
+    ],
+    [
+     "heading",
+     4,
+     "Promoting Cultural Competency",
+     3
+    ],
+    [
+     "item",
+     1,
+     " Support health literacy: Communicate clearly, slow down th",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "use simple words to explain the situation.",
+     7
+    ],
+    [
+     "item",
+     1,
+     " Value diversity: Consider the members’ cultural beliefs in",
+     13
+    ],
+    [
+     "item",
+     1,
+     " Conduct a cultural self-assessment of your practice.",
+     8
+    ],
+    [
+     "item",
+     1,
+     " Be conscious of the dynamics when people from different cu",
+     12
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://www.uhccommunityplan.com/?show=1"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "8",
+     1
+    ],
+    [
+     "item",
+     1,
+     " Institutionalize cultural knowledge among your staff by ma",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "policies and practices.",
+     3
+    ],
+    [
+     "item",
+     1,
+     " Adapt service delivery to help meet the diverse needs of p",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Americans with Disability Act (ADA)",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "What is the ADA?",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "The ADA is a federal civil rights law for people with disabi",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "The ADA helps remove barriers that may prevent qualified ind",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Why is the ADA Important? Research has shown that when archi",
+     44
+    ],
+    [
+     "heading",
+     4,
+     "Care Provider Requirements",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan and our care providers must ",
+     13
+    ],
+    [
+     "item",
+     1,
+     " Delivering services that accommodate the needs of members.",
+     9
+    ],
+    [
+     "item",
+     1,
+     " Demonstrating compliance with the ADA by conducting an ind",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "review of facilities for both physical and programmatic acce",
+     9
+    ],
+    [
+     "item",
+     1,
+     " Reasonably accommodating members and ensuring that program",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "accessible to an individual with disabilities as they are to",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "whether through written policies and procedures or by removi",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "for individuals with disabilities.",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "UnitedHealthcare Community Plan Resources",
+     4
+    ],
+    [
+     "item",
+     1,
+     " Language Interpretation Line (available for some health pl",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "service for translation needs.",
+     4
+    ],
+    [
+     "item",
+     1,
+     " Cultural Competency Library: Access Cultural Competency re",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "UHCCommunityPlan.com > For Health Care Professionals > selec",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Competency Library",
+     2
+    ],
+    [
+     "item",
+     1,
+     " Cultural Competency and Americans with Disabilities Act Ca",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "ask your Physician Advocate for details.",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "External Resources",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://minorityhealth.hhs.gov/Assets/pdf/Checked/HC-LSIG.pdf",
+    "http://minorityhealth.hhs.gov/omh/browse.aspx?lvl=2&lvlid=34",
+    "http://www.ada.gov/",
+    "http://www.ahrq.gov/health-care-information/topics/topic-cultural-competence.html",
+    "http://www.ahrq.gov/professionals/quality-patient-safety/quality-resources/tools/literacy/index.html",
+    "http://www.diversitypreparedness.org/",
+    "http://www.uhc.com/provider",
+    "http://www2a.cdc.gov/TCEOnline/registration/detailpage.asp?res_id=2074",
+    "https://www.thinkculturalhealth.hhs.gov/"
+   ],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "9",
+     1
+    ],
+    [
+     "item",
+     1,
+     " Agency for Healthcare Research and Quality (AHRQ) o Health",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Professionals > Quality & Patient Safety > Quality Measure T",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Tools & Resources o AHRQ Cultural and Linguistic Competency:",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "information/topics/topic-cultural-competence.html",
+     1
+    ],
+    [
+     "item",
+     1,
+     " Americans with Disability Act: ada.gov",
+     6
+    ],
+    [
+     "item",
+     1,
+     " Centers for Disease Control and Prevention: o Health Liter",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "www2a.cdc.gov/TCEOnline/registration/detailpage.asp?res_id=2",
+     1
+    ],
+    [
+     "item",
+     1,
+     " National Resource Center on Advancing Emergency Preparedne",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Communities: diversitypreparedness.org",
+     2
+    ],
+    [
+     "item",
+     1,
+     " Think Cultural Health: thinkculturalhealth.hhs.gov",
+     5
+    ],
+    [
+     "item",
+     1,
+     " U.S. Department of Health and Human Services Office of Min",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "minorityhealth.hhs.gov > Cultural Competency > Center for Li",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Competency in Health Care o A Patient-Centered Guide to Impl",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Organizations: minorityhealth.hhs.gov/Assets/pdf/Checked/HC-",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Provider Training",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "We provide ongoing training through United Healthcare Online",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "other health care professionals (http://www.uhc.com/provider",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "ongoing education regarding the Cultural Competency Plan thr",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "http://www.uhc.com/provider website, the Provider Administra",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "provider training. Our provider education efforts focus on e",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "understand the potential for racial, ethnic, socioeconomic, ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "access and use of services. Our staff recruiting and provide",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "driven by membership and member’s language and cultural need",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Florida MMA Provider PCA16839.ppt Manual.pdf",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "We develop various programs, tools and processes to address ",
+     39
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "10",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     " Proactively identifying minority providers to support mino",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "initiatives.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     " Ongoing provider education about cultural competency.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Additionally, cultural competency training is posted to our ",
+     86
+    ],
+    [
+     "heading",
+     4,
+     "Clinical Care Management Training",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Cultural sensitivity is at the heart of serving our members,",
+     53
+    ],
+    [
+     "paragraph",
+     0,
+     "Our clinical and care management staff is trained in cross-c",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     " Cultural sensitivity trainings and tools that foster the d",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "cultural communication skills and help build trust with dive",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     " Data are integrated into our care management system to hel",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "linguistically appropriate questions and effectively communi",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     " Visibility to this information helps our nurses ask more a",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "in more relevant problem solving.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     " Our goal is to offer a cultural sensitivity training progr",
+     13
+    ],
+    [
+     "item",
+     1,
+     " Practical: Applicable to specific job scenarios.",
+     7
+    ],
+    [
+     "item",
+     1,
+     " Sustainable: Does not require significant internal resourc",
+     10
+    ],
+    [
+     "item",
+     1,
+     " Adaptable: Easily tailored to meet needs of various employ",
+     11
+    ],
+    [
+     "item",
+     1,
+     " Measurable: Provides us with the ability to assess integra",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "effectiveness of training.",
+     3
+    ],
+    [
+     "item",
+     1,
+     " Cost-Effective: Represents a significant value-add relativ",
+     9
+    ],
+    [
+     "item",
+     1,
+     " Market Differentiating: Provides us with a distinct asset ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "lead healthier lives.",
+     3
+    ],
+    [
+     "item",
+     1,
+     " Applicable: Offers employees resources and tools to suppor",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "diverse membership and provider network.",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "11",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Experience and Effective Strategies to Address Disparities",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Racial and ethnic minorities, people with disabilities, resi",
+     44
+    ],
+    [
+     "paragraph",
+     0,
+     "Continued, regular analysis of our Florida’s membership and ",
+     69
+    ],
+    [
+     "paragraph",
+     0,
+     "To make sure we are addressing health disparities, we analyz",
+     130
+    ],
+    [
+     "heading",
+     4,
+     "Experience and Strategies to Address Geographical Disparitie",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Beginning with a member-centric approach, our commitment to ",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Strategy to Address Racial and Ethnic Disparities",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Demographic and Clinical Analytics",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Member Services Center",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Recruiting Diverse Staff",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Training Clinical/Non-clinical Staff",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Program Names",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "We review/analyze member age, gender, address, race/ethnicit",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Our approach to improving member care is local and community",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "We actively recruit employees who represent the ethnic and c",
+     85
+    ],
+    [
+     "paragraph",
+     0,
+     "Ongoing staff training addresses the cultural and linguistic",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "including:",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Strategy to Address Racial and Ethnic Disparities",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Member Communications",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Assisting Members with Limited English Proficiency",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "12",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Program Names",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Use of the member’s first language Cultural awareness and un",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Cultural beliefs related to health, illness, medical care an",
+     65
+    ],
+    [
+     "paragraph",
+     0,
+     "We customize member materials and engagement strategies base",
+     49
+    ],
+    [
+     "paragraph",
+     0,
+     "Delivering a consistent member experience as part of our “on",
+     101
+    ],
+    [
+     "paragraph",
+     0,
+     "Assisting Members Who Are Hearing We use the 711 National Te",
+     83
+    ],
+    [
+     "paragraph",
+     0,
+     "Braille or large print for sight-impaired individuals",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Experience and Strategies to Educate and Support Providers",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "When we contract with providers, our goal is to establish a ",
+     64
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://www.uhc.com/provider"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Strategy to Address Racial and Ethnic Disparities",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "PCP Recruiting",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Provider Training",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Maintaining Provider Diversity and Supporting Providers",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Foreign Language Translation Services",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "13",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Program Names",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "We recruit a diverse array of providers to the network to ca",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "We provide ongoing provider training through an online porta",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "We offer assistance in locating interpreters for providers e",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "Providers are contractually bound to provide appropriate ass",
+     29
+    ],
+    [
+     "heading",
+     4,
+     "Member Materials",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "We fulfill special requests from members for written informa",
+     84
+    ],
+    [
+     "paragraph",
+     0,
+     "We verify that vital documents and written materials provide",
+     21
+    ],
+    [
+     "heading",
+     4,
+     "Translation/Interpreter Services",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "We are committed to supporting the vision of Healthy People ",
+     122
+    ],
+    [
+     "paragraph",
+     0,
+     "We do offer no cost interpreter services to members for medi",
+     28
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://www.uhccommunityplan.com/"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "14",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Individuals with Disabilities",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "We fulfill special requests from members for written informa",
+     57
+    ],
+    [
+     "paragraph",
+     0,
+     "We also translate member educational materials and Televox m",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "Providers identify members who have potential language issue",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Telephone system applications were established to provide me",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     " Member Handbook",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     " PCPs provide assistance to members that might have limited",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "skills and sets up a call to Language Line",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     " Member Services Center: MMA 888-716-8787; FHK 888-216-0015",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "(hearing impaired 711)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     " Public website: www.UHCCommunityPlan.com",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Tracking/Monitoring Tools",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Data on service areas are used in the analysis of culturally",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "We track the number of incoming calls to the Member Services",
+     77
+    ],
+    [
+     "heading",
+     4,
+     "Health Literacy",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The Institute of Medicine defines health literacy as follows",
+     37
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "15",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "We take seriously our role in providing our members with the",
+     90
+    ],
+    [
+     "paragraph",
+     0,
+     " Health Risk Assessments",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     " Care Management Programs",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     " Member Outreach",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     " Flu Shot Outreach",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     " Online Education and Information",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     " Quarterly Member Newsletters",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     " Community-Specific Outreach Education",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Community Outreach",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "We identify marketing representatives who speak the language",
+     49
+    ],
+    [
+     "heading",
+     4,
+     "Monitoring Member Satisfaction",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "We employ a broad diversity of communication channels to edu",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "To validate that we are reaching members and providing the i",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "they want, we monitor member satisfaction through a number o",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "annual member satisfaction survey and (2) continuous monitor",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "complaint/grievance data.",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Cultural Competency Plan",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "The Cultural Competency Plan is one of the most important el",
+     92
+    ],
+    [
+     "paragraph",
+     0,
+     "Our local leadership team, led by Michael Lawton, is account",
+     56
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "16",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "delivery of care to members in many ways, using personal hig",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "The purpose of the cultural competency plan is to make certa",
+     66
+    ],
+    [
+     "paragraph",
+     0,
+     "The objectives of the cultural competency plan are to:",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     " Identify members that have potential cultural or linguisti",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "communication methods or care managements approaches may be ",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     " Use educational materials that are culturally sensitive to",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "primary language",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     " Ascertain that the appropriate processes and tools are ava",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "communication and language barriers that may exist in the po",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     " Educate providers to recognize the culturally-diverse need",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "acknowledge the value of the diverse cultural and linguistic",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "_______________________________",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Date: May 3, 2016 Michael Lawton, President and CEO Quality ",
+     18
+    ]
+   ]
+  }
+ ]
+}

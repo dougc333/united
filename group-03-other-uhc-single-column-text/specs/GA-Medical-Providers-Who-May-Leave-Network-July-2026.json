@@ -1,0 +1,47 @@
+{
+ "document_id": "GA-Medical-Providers-Who-May-Leave-Network-July-2026",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/GA-Medical-Providers-Who-May-Leave-Network-July-2026.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Revised: 7/1/2026"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Potential Provider Terminations in the State of Georgia",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "The following providers may end their participation in your ",
+     16
+    ],
+    [
+     "heading",
+     4,
+     "Provider Name Potential Termination Date",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "East Georgia Medical Center August 15, 2026",
+     7
+    ]
+   ]
+  }
+ ]
+}

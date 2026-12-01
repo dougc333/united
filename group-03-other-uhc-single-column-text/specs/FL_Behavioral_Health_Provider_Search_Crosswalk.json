@@ -1,0 +1,151 @@
+{
+ "document_id": "FL_Behavioral_Health_Provider_Search_Crosswalk",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/FL_Behavioral_Health_Provider_Search_Crosswalk.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Behavioral Health Provider Crosswalk",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Use this crosswalk to help you locate the behavioral health ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Psychiatry: To Search for a provider who offers Psychiatry S",
+     34
+    ],
+    [
+     "item",
+     1,
+     " Select Medicaid Only Clinician and State of FL Search then",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "Psychologist: To Search for a provider who offers Psychologi",
+     15
+    ],
+    [
+     "item",
+     1,
+     " Select Medicaid Only Clinician and State of FL Search then",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "Masters Level Clinicians including: Licensed Clinical Social",
+     46
+    ],
+    [
+     "item",
+     1,
+     " Select Medicaid Only Clinician and State of FL Search then",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "Community Behavioral Health Services: To search for a provid",
+     47
+    ],
+    [
+     "item",
+     1,
+     " Select Medicaid Only Clinician and State of FL Search then",
+     48
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Behavioral Health Provider Crosswalk Assessment – Mental Hea",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Targeted Case Management Services: To search for a provider ",
+     16
+    ],
+    [
+     "item",
+     1,
+     " Select Medicaid Only Clinician and State of FL Search then",
+     51
+    ],
+    [
+     "paragraph",
+     0,
+     "Substance Abuse: To search for a provider who offers service",
+     31
+    ],
+    [
+     "item",
+     1,
+     " Select Medicaid Only Clinician and State of FL Search then",
+     65
+    ],
+    [
+     "paragraph",
+     0,
+     "Facility Based Services: To search for a facility for inpati",
+     23
+    ],
+    [
+     "item",
+     1,
+     " Select the link for facility based search",
+     8
+    ],
+    [
+     "item",
+     1,
+     " Enter Either Facility Name OR City, State and Radius OR Zi",
+     14
+    ],
+    [
+     "item",
+     1,
+     " Narrow the search to yield appropriate results by selectin",
+     25
+    ],
+    [
+     "item",
+     1,
+     " Select specialty criteria from the drop down listing provi",
+     12
+    ]
+   ]
+  }
+ ]
+}

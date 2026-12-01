@@ -1,0 +1,267 @@
+{
+ "document_id": "FHIRLayerEXchange-ReleaseNotes-3.18",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/FHIRLayerEXchange-ReleaseNotes-3.18.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://flex.optum.com/portal/homepage"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "FHIR Layer EXchange (FLEX) Release Notes",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Release #: 3.18",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Release Date: April 23, 2025",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "__________",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "What’s New with this Release",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "A. Access Management",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "The FLEX Portal UI and backend services are transitioning fr",
+     45
+    ],
+    [
+     "item",
+     1,
+     "1) UI Path Update: The \"portal\" part of the domain will now ",
+     21
+    ],
+    [
+     "item",
+     1,
+     "2) Backend Path Update: The \"portalapi\" part of the domain i",
+     20
+    ],
+    [
+     "item",
+     1,
+     "3) Admin, Vendor and Member portal can be accessed internall",
+     14
+    ],
+    [
+     "item",
+     1,
+     "4) All the redirect URLs that were being used for authorizat",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "1. Admin Portal",
+     3
+    ],
+    [
+     "item",
+     2,
+     "a. FLEX has been updated with path-based routing. Please use",
+     25
+    ],
+    [
+     "heading",
+     4,
+     "2. Vendor Portal",
+     3
+    ],
+    [
+     "item",
+     2,
+     "a. FLEX has been updated with path-based routing. Please use",
+     25
+    ],
+    [
+     "heading",
+     4,
+     "3. Member Portal",
+     3
+    ],
+    [
+     "item",
+     2,
+     "a. FLEX has been updated with path-based routing. Please use",
+     25
+    ],
+    [
+     "heading",
+     4,
+     "4. Authorization/Authentication",
+     2
+    ],
+    [
+     "item",
+     2,
+     "a. No new enhancements for this release",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "B. Framework",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "1. FLEX Server",
+     3
+    ],
+    [
+     "item",
+     2,
+     "a. No new enhancements for this release.",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "C. Patient Access APIs",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "1. Eligibility",
+     2
+    ],
+    [
+     "item",
+     2,
+     "a. The eligibility criteria for DSNP plans have been enhance",
+     47
+    ],
+    [
+     "heading",
+     4,
+     "2. Claims",
+     2
+    ],
+    [
+     "item",
+     2,
+     "a. No new enhancements for this release.",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "3. Clinical",
+     2
+    ],
+    [
+     "item",
+     2,
+     "a. No new enhancements for this release.",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "4. Formulary (Plan/Member)",
+     3
+    ],
+    [
+     "item",
+     2,
+     "a. No new enhancements for this release.",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "D. Public Directory APIs",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "1. Provider Directory",
+     3
+    ],
+    [
+     "item",
+     2,
+     "a. No new enhancements for this release.",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "2. Formulary Directory",
+     3
+    ],
+    [
+     "item",
+     2,
+     "a. No new enhancements for this release. .",
+     8
+    ],
+    [
+     "heading",
+     1,
+     "Defect Fixes in this Release",
+     5
+    ],
+    [
+     "item",
+     1,
+     "1. Various Provider Directory defects were addressed in this",
+     10
+    ],
+    [
+     "item",
+     1,
+     "2. Addressed problems with large volume claim members in ret",
+     17
+    ]
+   ]
+  }
+ ]
+}

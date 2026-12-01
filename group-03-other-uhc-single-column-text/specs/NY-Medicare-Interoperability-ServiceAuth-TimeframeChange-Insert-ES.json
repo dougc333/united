@@ -1,0 +1,59 @@
+{
+ "document_id": "NY-Medicare-Interoperability-ServiceAuth-TimeframeChange-Insert-ES",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/NY-Medicare-Interoperability-ServiceAuth-TimeframeChange-Insert-ES.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "CSNY26MD0375430_000"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Cambios en los plazos de autorización de servicios",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Vigente a partir del 1.º de abril de 2026",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "Se modificó la Guía para Miembros para incluir información a",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "Autorización de servicio",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Plazos especiales para otras solicitudes:",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Si solicita servicios de rehabilitación para pacientes hos",
+     53
+    ]
+   ]
+  }
+ ]
+}

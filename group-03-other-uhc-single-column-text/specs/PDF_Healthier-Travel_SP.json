@@ -1,0 +1,185 @@
+{
+ "document_id": "PDF_Healthier-Travel_SP",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/PDF_Healthier-Travel_SP.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "continúa"
+   ],
+   "watermark": [],
+   "links": [
+    "http://travel.state.gov"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Consejo de salud:",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "Viaje más saludable",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Antes de viajar1, Consulta la parte inferior de la página 2 ",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• Programe una cita con su proveedor de cuidado primario (pr",
+     31
+    ],
+    [
+     "item",
+     1,
+     "• Asegúrese de estar al día con sus vacunas de rutina, inclu",
+     29
+    ],
+    [
+     "item",
+     1,
+     "• Considere el seguro de viaje si su seguro de salud no cubr",
+     48
+    ],
+    [
+     "item",
+     1,
+     "• Verifique los avisos de viaje para conocer los riesgos de ",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "Empaque de manera inteligente. Es una buena idea llevar un k",
+     125
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare | Consejo de Salud",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Los Centros para el Control y la Prevención de Enfermedades ",
+     55
+    ],
+    [
+     "paragraph",
+     0,
+     "con agua del grifo.1, Consulta la parte inferior de la págin",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• Lávese las manos regularmente. Si no hay agua y jabón disp",
+     42
+    ],
+    [
+     "item",
+     1,
+     "• Asegúrese de beber mucha agua para evitar la deshidratació",
+     23
+    ],
+    [
+     "item",
+     1,
+     "• Elija alimentos que hayan sido completamente cocinados y s",
+     34
+    ],
+    [
+     "item",
+     1,
+     "• Descanse adecuadamente para mantenerse saludable y sentirs",
+     35
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Consultado en junio de 2024.",
+    "6/24 © 2024 United HealthCare Services, Inc. Todos los derechos reservados. M57233-HH"
+   ],
+   "watermark": [],
+   "links": [
+    "https://www.mayoclinic.org/diseases-conditions/jet-lag/symptoms-causes/syc-20374027",
+    "https://wwwnc.cdc.gov/travel/page/survival-guide"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Consejos para reducir el desfase horario2, Consulta la parte",
+     17
+    ],
+    [
+     "item",
+     2,
+     "• Llegue temprano. Intente llegar a su destino 1 o 2 días an",
+     27
+    ],
+    [
+     "item",
+     2,
+     "• Duerma bien al menos unas cuantas noches antes de su viaje",
+     27
+    ],
+    [
+     "item",
+     2,
+     "• Adáptese a la hora local no durmiendo hasta la noche local",
+     34
+    ],
+    [
+     "item",
+     2,
+     "• Coma comidas pequeñas para evitar problemas estomacales. A",
+     17
+    ],
+    [
+     "item",
+     2,
+     "• Hidrátese con mucha agua antes, durante y después de su vu",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "Fuentes:",
+     1
+    ],
+    [
+     "item",
+     1,
+     "1. Centros para el Control y la Prevención de Enfermedades. ",
+     17
+    ],
+    [
+     "item",
+     1,
+     "2. Clínica Mayo. https://www.mayoclinic.org/diseases-conditi",
+     5
+    ]
+   ]
+  }
+ ]
+}
