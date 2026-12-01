@@ -1,6 +1,7 @@
 """Temporal workflows: one CategoryWorkflow per group, one AllCategoriesWorkflow that runs several as child workflows.
 
-CategoryWorkflow(group)  -> activities: list_files, process_pdf (one per PDF, 2 attempts), finalize
+CategoryWorkflow(group)  -> activities: list_files, process_pdf (one per PDF, 2 attempts); then child QCWorkflow
+QCWorkflow(group)        -> activities: qc_doc (one per PDF), qc_aggregate; query state {phase, total, done}
   query  state    -> {group, phase, total, done, passed, failed, pages, failures[<=20], started_at}
   signal pause / resume
 AllCategoriesWorkflow(groups) -> child CategoryWorkflow per group (id united-<group>); query state -> per-group phase
@@ -12,7 +13,7 @@ from temporalio import workflow
 from temporalio.common import RetryPolicy
 
 with workflow.unsafe.imports_passed_through():
-    from activities import finalize, list_files, process_pdf
+    from activities import list_files, process_pdf, qc_aggregate, qc_doc
 
 PARALLEL = 8
 
@@ -58,10 +59,40 @@ class CategoryWorkflow:
                 if not r["ok"] and len(s["failures"]) < 20:
                     s["failures"].append({"stem": r["stem"], "error": r.get("error", "")})
         await asyncio.gather(*(one(r) for r in files))
-        s["phase"] = "finalizing"
-        summary = await workflow.execute_activity(finalize, group, start_to_close_timeout=timedelta(minutes=30))
+        s["phase"] = "qc"
+        summary = await workflow.execute_child_workflow(QCWorkflow.run, group, id=f"united-qc-{group}")
         s["phase"] = "done"
         return {**s, "qc": summary}
+
+
+@workflow.defn
+class QCWorkflow:
+    """Quality-control step for one category: runs after CategoryWorkflow (as its child), also startable by itself."""
+    def __init__(self) -> None:
+        self.s = {"group": "", "phase": "starting", "total": 0, "done": 0}
+
+    @workflow.query
+    def state(self) -> dict:
+        return self.s
+
+    @workflow.run
+    async def run(self, group: str) -> dict:
+        s = self.s
+        s["group"] = group
+        files = await workflow.execute_activity(list_files, group, start_to_close_timeout=timedelta(minutes=1))
+        s["total"], s["phase"] = len(files), "per-document"
+        sem = asyncio.Semaphore(PARALLEL)
+
+        async def one(rel: str) -> None:
+            async with sem:
+                await workflow.execute_activity(qc_doc, args=[group, rel], start_to_close_timeout=timedelta(minutes=30),
+                                                retry_policy=RetryPolicy(maximum_attempts=2))
+                s["done"] += 1
+        await asyncio.gather(*(one(r) for r in files))
+        s["phase"] = "aggregating"
+        summary = await workflow.execute_activity(qc_aggregate, group, start_to_close_timeout=timedelta(minutes=30))
+        s["phase"] = "done"
+        return summary
 
 
 @workflow.defn

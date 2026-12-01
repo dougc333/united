@@ -15,7 +15,7 @@ from temporalio.client import Client, WorkflowExecutionStatus
 from temporalio.service import RPCError
 
 import categories as C
-from workflows import AllCategoriesWorkflow, CategoryWorkflow
+from workflows import AllCategoriesWorkflow, CategoryWorkflow, QCWorkflow
 
 app = FastAPI()
 _client: Client | None = None
@@ -24,6 +24,10 @@ KNOWN_QUEUES = [C.QUEUE, "united-group05", "sec-document-tools"]
 SCHEMA = {
     "task_queue": C.QUEUE,
     "workflows": [
+        {"name": "QCWorkflow", "id": "united-qc-<group folder>", "input": {"group": "str"}, "started_by": "CategoryWorkflow (child) or POST /api/categories/<group>/qc",
+         "queries": {"state": "{group, phase, total, done}"}, "phases": ["starting", "per-document", "aggregating", "done"],
+         "activities": ["qc_doc(group, rel) -> stem  (reuses out/temporal/<stem>.json; writes out/qc/<stem>.qc.json + .review.json)",
+                        "qc_aggregate(group) -> qc summary  (processing-times.*, qc-result.json, src/review.html)"]},
         {"name": "CategoryWorkflow", "id": "united-<group folder>", "input": {"group": "str: group folder name"},
          "queries": {"state": "{group, phase, total, done, passed, failed, pages, failures[<=20], started_at}"},
          "signals": ["pause", "resume"], "phases": ["starting", "processing", "finalizing", "done"],
@@ -116,7 +120,8 @@ async def categories():
     out = []
     for cat in C.categories():
         status, state = await live_state(f"united-{cat['id']}")
-        out.append({**cat, "workflow_status": status, "state": state, "qc": C.read_qc(cat["id"]),
+        qc_status, qc_state = await live_state(f"united-qc-{cat['id']}")
+        out.append({**cat, "workflow_status": status, "state": state, "qc": C.read_qc(cat["id"]), "qc_workflow": {"status": qc_status, "state": qc_state if isinstance(qc_state, dict) and "phase" in qc_state else None},
                     "review_url": f"http://127.0.0.1:{cat['review_port']}/src/review.html" if listening(cat["review_port"]) else None})
     return out
 
@@ -131,6 +136,18 @@ async def start(group: str):
     except Exception as e:  # noqa: BLE001 - e.g. already running
         raise HTTPException(409, str(e)[:200])
     return {"started": f"united-{group}"}
+
+
+@app.post("/api/categories/{group}/qc")
+async def start_qc(group: str):
+    """Run only the QC workflow (needs a previous category run: out/temporal/ results)."""
+    if group not in {c["id"] for c in C.categories()}:
+        raise HTTPException(404, "unknown category")
+    try:
+        await (await client()).start_workflow(QCWorkflow.run, group, id=f"united-qc-{group}", task_queue=C.QUEUE)
+    except Exception as e:  # noqa: BLE001
+        raise HTTPException(409, str(e)[:200])
+    return {"started": f"united-qc-{group}"}
 
 
 @app.post("/api/start-all")
