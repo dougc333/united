@@ -69,22 +69,28 @@ document.querySelectorAll('details.doc').forEach(d=>{
   try{if(localStorage.getItem(old)==='approved'){d.querySelectorAll('.cols[data-key]').forEach(r=>store[r.dataset.key]=stamp(r));localStorage.removeItem(old);saveLocal();}}catch{}
 });
 let queued=new Set(),timer=null;
+// stems whose approvals are not yet on the server; kept in localStorage so a refresh or crash cannot lose them
+const DIRTY_KEY=STORE_KEY+':dirty';
+let dirty=new Set();try{dirty=new Set(JSON.parse(localStorage.getItem(DIRTY_KEY)||'[]'));}catch{}
+const saveDirty=()=>{try{localStorage.setItem(DIRTY_KEY,JSON.stringify([...dirty]));}catch{}};
+const pagesOf=s=>{const pages={};for(const [k,v] of Object.entries(store))if(stemOf(k)===s)pages[k.split('/')[1]]={hash:v.h,approved_at:v.at,reviewer:v.by};return pages;};
 function sync(stems){
   saveLocal();
   if(!SERVER){notice.textContent='Saved in this browser only. Run python src/serve_review.py and open the address it prints to write JSON files.';return;}
-  stems.forEach(s=>queued.add(s));clearTimeout(timer);timer=setTimeout(flush,250);
+  stems.forEach(s=>{queued.add(s);dirty.add(s);});saveDirty();clearTimeout(timer);timer=setTimeout(flush,150);
 }
-async function flush(){
-  const stems=[...queued];queued=new Set();let n=0,fail=0;
-  for(const s of stems){
-    const pages={};
-    for(const [k,v] of Object.entries(store))if(stemOf(k)===s)pages[k.split('/')[1]]={hash:v.h,approved_at:v.at,reviewer:v.by};
-    try{const r=await fetch('/api/approvals/'+encodeURIComponent(s),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({pages})});
-        if(!r.ok)throw new Error(r.status);n++;}catch(e){fail++;}
-  }
-  notice.textContent=fail?'SAVE FAILED for '+fail+' document(s); approvals are still in this browser.':
+async function flush(keepalive=false){
+  const stems=[...queued];queued=new Set();
+  const res=await Promise.all(stems.map(async s=>{
+    try{const r=await fetch('/api/approvals/'+encodeURIComponent(s),{method:'POST',keepalive,headers:{'Content-Type':'application/json'},body:JSON.stringify({pages:pagesOf(s)})});
+        if(!r.ok)throw new Error(r.status);dirty.delete(s);return 1;}catch(e){return 0;}
+  }));
+  saveDirty();const n=res.filter(Boolean).length,fail=res.length-n;
+  notice.textContent=fail?'SAVE FAILED for '+fail+' document(s); they stay marked unsaved and are retried when the page reloads.':
     'Saved '+n+' approval file'+(n===1?'':'s')+' and qc-result.json.';
 }
+// a refresh right after a click must not drop the click: send what is queued before the page goes away
+addEventListener('pagehide',()=>{if(queued.size)flush(true);});
 function paint(){
   let ok=0;
   rows().forEach(r=>{
@@ -130,8 +136,11 @@ document.querySelector('label.imp').addEventListener('click',()=>document.getEle
   if(SERVER){
     try{
       const j=await (await fetch('/api/approvals',{cache:'no-store'})).json();
-      store={};for(const [s,pages] of Object.entries(j))for(const [p,a] of Object.entries(pages))store[s+'/'+p]={h:a.hash,at:a.approved_at,by:a.reviewer};
+      // the server's copy wins for every document that has no unsaved changes here; unsaved ones are kept and re-sent
+      for(const k of Object.keys(store))if(!dirty.has(stemOf(k)))delete store[k];
+      for(const [s,pages] of Object.entries(j))if(!dirty.has(s))for(const [p,a] of Object.entries(pages))store[s+'/'+p]={h:a.hash,at:a.approved_at,by:a.reviewer};
       saveLocal();notice.textContent='Approvals load from and save to approvals/*.approval.json.';
+      if(dirty.size){dirty.forEach(x=>queued.add(x));notice.textContent='Re-sending '+dirty.size+' document(s) with unsaved approvals…';flush();}
     }catch{notice.textContent='Could not read approvals from the server; showing the copy kept in this browser.';}
   }else notice.textContent='Opened as a file: approvals stay in this browser. Use serve_review.py to save JSON files.';
   paint();
