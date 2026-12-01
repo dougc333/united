@@ -1,0 +1,496 @@
+{
+ "document_id": "HRA_Qualified_Expense_List_Flier",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/HRA_Qualified_Expense_List_Flier.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "continued"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Plan Management | HRA Eligible Expenses",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "How to use your health",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "reimbursement account",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Here are examples of medical services, treatments and over-t",
+     12
+    ],
+    [
+     "heading",
+     2,
+     "can purchase using your health reimbursement account (HRA). ",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "vision, dental or pharmacy expenses. Please check your plan ",
+     13
+    ],
+    [
+     "heading",
+     2,
+     "Medical services and treatments",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Acupuncture • Eyeglasses and vision exams",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Ambulance • Fertility treatment",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Artificial limbs • Hearing aids and batteries",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Artificial teeth • Hospital services",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Blood sugar test kits for diabetics • Inpatient alcoholism",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Breast pumps and lactation supplies • Insulin",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Chiropractor • Laboratory fees",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Contact lenses • Laser eye surgery",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Dental treatments including X-rays, • OTC medications if c",
+     30
+    ],
+    [
+     "item",
+     1,
+     "• Doctor’s office visits and procedures",
+     6
+    ],
+    [
+     "item",
+     2,
+     "• Physical therapy",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Drug addiction treatment",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Prescriptions",
+     2
+    ],
+    [
+     "item",
+     3,
+     "• Psychiatric care if the expense is for mental health care ",
+     20
+    ],
+    [
+     "item",
+     3,
+     "• Special education services — recommended by a doctor — for",
+     13
+    ],
+    [
+     "item",
+     3,
+     "• Speech therapy",
+     3
+    ],
+    [
+     "item",
+     3,
+     "• Stop-smoking programs (including nicotine gum or patches, ",
+     10
+    ],
+    [
+     "item",
+     3,
+     "• Surgery, excluding cosmetic surgery",
+     5
+    ],
+    [
+     "item",
+     3,
+     "• Vasectomy",
+     2
+    ],
+    [
+     "item",
+     3,
+     "• Weight-loss program, if it’s a treatment for a specific di",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "OTC medications",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Acne medicine",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Aids for indigestion",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Allergy and sinus medicine",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Antidiarrheal medicine",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Baby rash ointment",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Cold and flu medicine",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Eye drops",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Feminine antifungal or",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Hemorrhoid treatment",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Laxatives or stool softeners",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• Lice treatments",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Motion sickness medicines",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Nasal sprays or drops",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• Ointments for cuts, burns or rashes",
+     7
+    ],
+    [
+     "item",
+     2,
+     "• Pain relievers",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Sleep aids",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "anti-itch products",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "insurance. HRAs are administered by OptumHealth Financial Services and are subject to eligibility and restrictions.",
+    "This communication is not intended as legal or tax advice. Please contact a competent legal or tax professional for personal advice on eligibility, tax treatment, and restrictions. Federal and state laws and regulations",
+    "are subject to change.",
+    "B2C EI21645003.1 1/22 © 2022 United HealthCare Services, Inc. All Rights Reserved. 22-1308268"
+   ],
+   "watermark": [],
+   "links": [
+    "http://irs.gov"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "OTC supplies that may be eligible for HRA reimbursement",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Bandages, adhesive and elastic • Menstrual products",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Braces and supports • Ostomy products",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Catheters • Personal protective equipment (PPE) — personal",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Condoms equipment, such as masks, hand",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Contact lens solution and supplies",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "sanitizer and sanitizing wipes, for the",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Crutches primary purpose of preventing the spread of the C",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Denture adhesives 2019 (COVID-19 PPE)",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Diagnostic tests and monitors",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• Pregnancy tests",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "(such as blood glucose monitors)",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• Reading glasses",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Elastic bandages and wraps",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• Walkers, wheelchairs and canes",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• First-aid supplies",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Common services and expenses not eligible",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "for HRA reimbursement",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Aromatherapy • Hair regrowth",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Baby bottles and cups • Low-calorie foods",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Baby oil • Mouthwash",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Baby wipes • Petroleum jelly",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Breast enhancements • Shampoo and conditioner",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Cosmetics • Skin care",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Cotton swabs • Spa salts",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Dental floss • Sun-tanning products",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Deodorants • Toothbrushes",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Note",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Not all HRAs will cover OTC expenses. Please check plan docu",
+     14
+    ],
+    [
+     "heading",
+     1,
+     "Learn more For a complete list of eligible expenses, see you",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Insurance coverage provided by or through UnitedHealthcare I",
+     50
+    ]
+   ]
+  }
+ ]
+}

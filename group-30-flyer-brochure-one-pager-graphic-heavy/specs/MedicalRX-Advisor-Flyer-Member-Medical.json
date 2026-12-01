@@ -1,0 +1,97 @@
+{
+ "document_id": "MedicalRX-Advisor-Flyer-Member-Medical",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/MedicalRX-Advisor-Flyer-Member-Medical.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "MedicalRx Advisor is a subsidiary of UnitedHealth Group.",
+    "Insurance coverage provided by or through UnitedHealthcare Insurance Company or its affiliates. Administrative services provided by United HealthCare Services, Inc. or their affiliates.",
+    "B2C EI243650782.0 11/24 © 2024 United HealthCare Services, Inc. All Rights Reserved. 24-3634070-C"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Pharmacy | Specialty Pharmacy",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "MedicalRx Advisor",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Reducing your out-of-pocket",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "costs for specialty medications",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "The specialty medication market is constantly evolving, prov",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "MedicalRx Advisor™ is here to help you navigate those progra",
+     23
+    ],
+    [
+     "heading",
+     1,
+     "What you’ll get with MedicalRx Advisor",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Enrollment guidance – A MedicalRx Advisor Patient Advocate",
+     31
+    ],
+    [
+     "item",
+     1,
+     "• Reduced out-of-pocket costs – Once you’re enrolled, a Medi",
+     49
+    ],
+    [
+     "item",
+     1,
+     "• Ongoing support – Reach out to a MedicalRx Advisor Patient",
+     21
+    ],
+    [
+     "heading",
+     1,
+     "Learn more",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Enroll in MedicalRx Advisor or talk to a Patient Advocate by",
+     18
+    ]
+   ]
+  }
+ ]
+}

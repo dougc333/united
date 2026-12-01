@@ -1,0 +1,504 @@
+{
+ "document_id": "NJ-Housing-Supports-Member-Handbook-EN",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/NJ-Housing-Supports-Member-Handbook-EN.pdf",
+ "status": "draft-unreviewed",
+ "pages": 5,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "CSNJ25MD0323661_000"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "NJ Medicaid Housing Supports Program",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "What is the Housing Supports Program?",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Beginning in 2025, NJ FamilyCare/Medicaid will pay for some ",
+     81
+    ],
+    [
+     "heading",
+     4,
+     "What services will be provided?",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Pre-tenancy services (Housing case management to assist wi",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "– Develop an individualized housing support plan to help mem",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "– Assist with the housing search and application process",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "– Provide connections to resources aiding with housing costs",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Tenancy sustaining services (Housing case management to as",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "– Maintain an individualized housing support plan to help me",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "– Assist with lease renewals and housing certification proce",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "– Connect the member to financial resources and social servi",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "– Assist in addressing circumstances and/or behaviors that m",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "– Assist in resolving disputes with landlords",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "• Move-in supports (Housing case management to assist with s",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "– Pay for the setup of the new housing unit, to address need",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "– Can include application fees, security deposit, purchasing",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "– Pay for the move and supporting the details of the move",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "– Can include moving expenses, furniture, household items, p",
+     23
+    ],
+    [
+     "item",
+     1,
+     "• Residential modification and remediation services (Housing",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "– Provide remediation services including air filtration devi",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "– Modify home environment to promote greater independence (e",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "– Provide medically necessary heating and cooling services",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "– Can include services necessary for the individual’s health",
+     21
+    ],
+    [
+     "heading",
+     4,
+     "What services will NOT be provided?",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Ongoing payment for rent or mortgage, ongoing payment for ",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Funding for housing production",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Provision of or payment for housing vouchers",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "Criteria to be eligible for Housing Supports services includ",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Enrolled with an MCO and Medicaid eligible",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Meet at least one of the social-risk criteria",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "– Homeless, defined as an individual who lacks a fixed, regu",
+     63
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "– At-risk of homelessness, defined as an individual or famil",
+     55
+    ],
+    [
+     "paragraph",
+     0,
+     "– Individuals at risk of institutionalization (qualifying in",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "– Individuals transitioning from an institution to the commu",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "– Individuals released from correctional facilities within t",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Meet at least one of the clinical-risk criteria",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "– Has one or more chronic health conditions (e.g. diabetes, ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "– Has a mental health condition that is impacting the abilit",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "– Has a substance use disorder who is in need of substance u",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "– Pregnancy an individual who is currently pregnant or an in",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "– Has a complex medical health condition caused by an intell",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "– Is an individual experiencing intimate partner violence, d",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "– Requires assistance with 1 or more activities of daily liv",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "– Is an individual with repeated emergency department use or",
+     31
+    ],
+    [
+     "item",
+     1,
+     "• To learn more about the program and whether you qualify, p",
+     27
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://www.uhc.com/communityplan/new-jersey/plans/medicaid/familycare/find-a-provider-or-pharmacy#collapse-1021131584",
+    "mailto:NJ_HousingSpecialist@uhc.com"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Who will provide these services?",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Organizations that have the expertise to deliver the pre-ten",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Housing providers including shelters and permanent support",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Community-based organizations",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Social-service agencies",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Case management organizations",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Organizations that have the expertise to deliver the residen",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Home contractors",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Organizations that have the expertise to deliver the move-in",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Housing providers and home contractors as listed in previo",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "If interested in using a preferred provider for any of the a",
+     106
+    ],
+    [
+     "heading",
+     4,
+     "How to access these services?",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "There are several pathways in which a member can access the ",
+     57
+    ],
+    [
+     "paragraph",
+     0,
+     "If members are not eligible for Housing Supports services bu",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "If members are eligible for Housing Supports services, they ",
+     97
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://camdenhealth.org/official-hsp-documents/",
+    "https://www.uhc.com/communityplan/new-jersey/plans/medicaid/familycare/find-a-provider-or-pharmacy#collapse-1021131584",
+    "mailto:Elmia_Walker@uhc.com",
+    "mailto:Hilary_Delany@uhc.com",
+    "mailto:NJ_HousingSpecialist@uhc.com"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Key contacts:",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Housing Supports Program: Phone: 1-800-941-4647 Email: NJ_Ho",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Housing Supports Director: Hilary Delany, Hilary_Delany@uhc.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Housing Supports Manager: Elmia Walker, Elmia_Walker@uhc.com",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "DMAHS’s website for link to assessments: https://camdenhealt",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "MCO Member Services line: 1-800-941-4647",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan Provider Directory website: ",
+     19
+    ],
+    [
+     "heading",
+     4,
+     "Housing benefits grid:",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Service/ Members NJ NJ NJ NJ Benefit in DDD, FamilyCare Fami",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Housing Covered by UnitedHealthcare Community Plan (All plan",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Covers pre-tenancy services, tenancy sustaining services, ho",
+     19
+    ]
+   ]
+  }
+ ]
+}

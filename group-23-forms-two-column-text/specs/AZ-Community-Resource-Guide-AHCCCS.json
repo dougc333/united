@@ -1,0 +1,2890 @@
+{
+ "document_id": "AZ-Community-Resource-Guide-AHCCCS",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/linkshealthinformation/AZ-Community-Resource-Guide-AHCCCS.pdf",
+ "status": "draft-unreviewed",
+ "pages": 22,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Arizona Community Resource Guide",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Connecting members to services close to home",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "1"
+   ],
+   "watermark": [],
+   "links": [
+    "https://988lifeline.org/",
+    "mailto:advocate.oifa%40uhc.com%20?subject="
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare® Community Plan is committed to helping our",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "Important information for providers UnitedHealthcare Communi",
+     60
+    ],
+    [
+     "paragraph",
+     0,
+     "Important information for members This community guide is pr",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "copy to your home.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Important UnitedHealthcare Community Plan numbers",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Member Services For help to find a doctor, make an appointme",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "24-Hour NurseLine Speak to a registered nurse anytime 24/7. ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Office of Individual and Family Affairs (OIFA) Helps members",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Call Member Services at 1-800-348-4058, TTY 711 and ask to s",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Crisis Services Mobile crisis intervention and facility-base",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "National Suicide and Crisis Hotline Call or text 988 988life",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Crisis hotlines by county Arizona Statewide Crisis Hotline: ",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Maricopa County: 1-602-222-9444 or 1-800-631-1314",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Cochise, Graham, Greenlee, La Paz, Pima, Pinal, Santa Cruz a",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Apache, Coconino, Gila, Mohave, Navajo and Yavapai Counties:",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Gila River and Ak-Chin Indian Communities: 1-800-259-3449",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Salt River Pima Maricopa Indian Community: 1-855-331-6432",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Tohono O’odham Nation: 1-844-423-8759",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Table of contents",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Behavioral health...........................................",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Caregiver support...........................................",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Children and adolescents....................................",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Domestic violence...........................................",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Eating disorders............................................",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Education...................................................",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Financial assistance........................................",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Food........................................................",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "General community resources.................................",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Grief, loss and funeral support.............................",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Health, wellness and dental.................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Housing.....................................................",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Jobs and training...........................................",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "LGBTQ+......................................................",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Special needs...............................................",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Stop smoking................................................",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Substance abuse.............................................",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Suicide.....................................................",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Technology assistance.......................................",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Transportation..............................................",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Tribal Resources............................................",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Veterans....................................................",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Department of Veteran’s Affairs.............................",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "3"
+   ],
+   "watermark": [],
+   "links": [
+    "https://allthrive365.org/",
+    "https://apal.arizona.edu/",
+    "https://coda.org/",
+    "https://mhanational.org/ntal-health",
+    "https://psichapters.com/az/",
+    "https://www.dbsalliance.org/",
+    "https://www.familyinvolvementcenter.org/",
+    "https://www.samhsa.gov/mental-health"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Behavioral health",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "AZ Chapter of Postpartum Support International (PSI) Postpar",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "Arizona Pediatrics Access Line (APAL) Arizona PAL (APAL) hel",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "All Thrive 365 AllThrive 365 helps people with serious menta",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "Co-Dependents Anonymous A fellowship of men and women with a",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Crisis lines 24/7 help with mental or emotional issues. Nort",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Central Arizona 1-800-631-1314, TTY 711",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Southern Arizona 1-866-495-6735, TTY 711",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Depression and Bipolar Support Alliance 312-642-0049 dbsalli",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Family Involvement Center (FIC) FIC provides peer support an",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "Phoenix Office 5333 N 7th St., Ste. A-100, Phoenix, AZ 85014",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Prescott Valley Office 8766 E State Rte. 69, Ste. G Prescott",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Flagstaff Office 5200 E Cortland Blvd. Ste. A16 Flagstaff, A",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Tucson Office 220 E Speedway Blvd, Tucson, AZ 85705 520-404-",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "MentalHealth.gov mentalhealth.gov",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Mental Health America Dedicated to helping those living with",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "MIKID Takes a family-centered approach to serve the behavior",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Phoenix Corporate Office 7816 N. 19th Ave., Phoenix, AZ 8502",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Casa Grande Office 901 E. Cottonwood Ln., Casa Grande, AZ 85",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Yuma Office 2891 S. Pacific Ave., Yuma, AZ 85365 1-928-344-1",
+     10
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "4"
+   ],
+   "watermark": [],
+   "links": [
+    "http://www.ptsdalliance.org/",
+    "https://azahcccs.gov/AHCCCS/HealthcareAdvocacy/OIFA.html",
+    "https://azahcccs.gov/OHR",
+    "https://mchb.hrsa.gov/programs-impact/national-maternal-mental-health-hotline",
+    "https://ptsd.va.gov/",
+    "https://www.mikid.org/",
+    "https://www.nami.org/",
+    "https://www.nimh.nih.gov/",
+    "https://www.samhsa.gov/",
+    "mailto:OHRts%40azahcccs.gov?subject=",
+    "mailto:OIFA%40azahcccs.gov?subject="
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Tucson Office 925 East Bilby Rd., Tucson, AZ 85706 1-520-882",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Nogales Office 1777 N. Frank Reed Rd., Nogales, AZ 85621 1-5",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Kingman Office 2615 E. Beverly Ave., Kingman, AZ 86409 1-928",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Bullhead City Office 810 Gemstone #3, Bullhead City, AZ 8644",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Sierra Vista 365 E. Short Street,Sierra Vista, AZ 85635 1-52",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Office of Individual and Family Affairs (OIFA) Promoting rec",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "AHCCCS OIFA OIFA@azahcccs.gov azahcccs.gov/AHCCCS/ Healthcar",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "AHCCCS Office of Human Rights OHR provides education and adv",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "PTSD Alliance An association to help those with post-traumat",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "National Alliance on Mental Illness (NAMI) If you or someone",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "National Center for PTSD-VA The world’s leading research and",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "National Institute of Mental Health The lead federal agency ",
+     17
+    ],
+    [
+     "heading",
+     4,
+     "National Maternal Mental Health Hotline",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "24/7, free, confidential hotline for pregnant and new moms i",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Substance Abuse and Mental Health Services Administration (S",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Warm Line A confidential telephone service. Staffed by peopl",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "Central Arizona Crisis Response Network 1-602-347-1100 10 a.",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "NAZCARE 1-888-404-5530 4:30 p.m.–10:30 p.m., Mon.–Thurs. 3 p",
+     10
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "5"
+   ],
+   "watermark": [],
+   "links": [
+    "http://stopbullying.gov",
+    "https://4-h.org/",
+    "https://addpc.az.gov/",
+    "https://bbbsaz.org/",
+    "https://centerondisability.org",
+    "https://cyberbullying.org/",
+    "https://duetaz.org/",
+    "https://nationalgangcenter.ojp.gov/",
+    "https://safetosleep.nichd.nih.gov/",
+    "https://www.aarp.org/caregiving/",
+    "https://www.girlscouts.org/",
+    "https://www.phoenix.gov/administration/departments/fire/community-outreach/immunications-vaccinations.html",
+    "https://www.scouting.org/"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Southern Arizona HOPE, Inc. Pima County: 1-520-770-9909",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "All other Southern AZ counties: 1-844-733-9912 8 a.m.–10 p.m",
+     13
+    ],
+    [
+     "heading",
+     2,
+     "Caregiver support",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "AARP’s resource page offering caregiver support information ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Arizona Developmental Disabilities Planning Council Webinars",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Center on Disability Offers free webinars and online courses",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Duet Partners in Health & Aging 10000 N. 31st Ave., Ste. D20",
+     29
+    ],
+    [
+     "heading",
+     2,
+     "Children and adolescents",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Positive youth development programs:",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "4-H 4-h.org",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Big Brothers Big Sisters/Big Mentors 1-602-264-9254 bbbsaz.o",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Birth to Five Helpline The Birth to Five Helpline is a no co",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "toddlers and preschoolers. 1-877-705-KIDS (5437)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Fussy Baby Program The Fussy Baby program is a component of ",
+     49
+    ],
+    [
+     "paragraph",
+     0,
+     "Scouting America 1-602-955-7747 scouting.org",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Girl Scouts of America 1-800-352-6133 Southern Arizona: 1-80",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "Programs to help stop bullying:",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Cyber Bullying cyberbullying.org",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "National Gang Center nationalgangcenter.ojp.gov",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Phoenix Fire Department – Baby Shots Program The PFD Baby Sh",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "Safe To Sleep Safe to Sleep educates parents and caregivers ",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "Stop Bullying stopbullying.gov",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Strong Families AZ Strong Families AZ connects Arizona famil",
+     17
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "6"
+   ],
+   "watermark": [],
+   "links": [
+    "http://online.rainn.org",
+    "https://211arizona.org",
+    "https://acesdv.org/",
+    "https://cplc.org/es/programs/domestic-violence",
+    "https://des.az.gov/domestic-violence",
+    "https://firrp.org/",
+    "https://rainn.org/",
+    "https://strongfamiliesaz.com/",
+    "https://www.allianceforeatingdisorders.com/",
+    "https://www.ccs-soaz.org//",
+    "https://www.nationaleatingdisorders.org/",
+    "https://www.standffov.org/",
+    "https://www.thehotline.org/",
+    "https://www.womenshelters.org/",
+    "mailto:mesa%40immigranthope.org?subject="
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Pregnant women, expecting parents and families with children",
+     22
+    ],
+    [
+     "heading",
+     2,
+     "Domestic violence",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "24-Hour Domestic Violence Hotline 1-800-799-SAFE (1-800-799-",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "AZ Coalition to End Sexual and Domestic Violence Local hotli",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Arizona Department of Economic Security Mobile and community",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Catholic Community Services of Southern Arizona 268 W. Adams",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Chicanos Por La Causa De Colores Domestic violence shelter f",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Florence Immigrant & Refugee Rights Project Offers free lega",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "firrp.org",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Immigrant Hope 1818 E. Southern Avenue, Ste. 4A, Mesa, AZ 85",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "2-1-1- Housing Crisis Hotline Dial 2-1-1 (if you’re in Arizo",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "RAINN (Rape, Abuse & Incest National Network) 24/7 Hotline: ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "STAND! For Families Free of Violence 1-888-215-5555 standffo",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Women’s Shelters Directory womenshelters.org",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Eating disorders",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Alliance for Eating Disorders Awareness 1-866-662-1235 allia",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "National Eating Disorders Association nationaleatingdisorder",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "Education",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Arizona Early Intervention Program (AZEIP) 1789 West Jeffers",
+     44
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "7"
+   ],
+   "watermark": [],
+   "links": [
+    "chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://www.azed.gov/sites/default/files/media/AZHSA-Statewide-Recruitment-Flyer.pdf",
+    "http://azheadstart.org/",
+    "https://chadd.org/",
+    "https://childparentcenters.org/",
+    "https://des.az.gov/azeip",
+    "https://des.az.gov/ca",
+    "https://www.catholiccharitiesaz.org/",
+    "https://www.childcrisisaz.org/",
+    "https://www.pgccs.org/",
+    "https://www.phoenix.gov/administration/departments/humanservices/programs-services/early-education-head-start.html",
+    "https://www.raisingarizonakids.com/",
+    "mailto:admin%40azheadstart.org?subject="
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "des.az.gov/azeip",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Children and Adults with ADD (CHADD) 1-866-200-8098, Mon.–Fr",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Child Crisis Arizona Child Crisis Arizona provides emergency",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "Child Parent Centers, Inc. (CPC) Child-Parent Centers help y",
+     62
+    ],
+    [
+     "paragraph",
+     0,
+     "Pinal Gila Community Child Services Pinal Gila Community Chi",
+     51
+    ],
+    [
+     "paragraph",
+     0,
+     "Raising Arizona Kids 932 South Hunters Run Show Low, AZ 8590",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Head Start programs promote school readiness. For infants, t",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Arizona Head Start Association AZHSA helps young kids and th",
+     66
+    ],
+    [
+     "paragraph",
+     0,
+     "Department of Education Head Start flyer azed.gov/sites/defa",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Catholic Charities Westside Head Start Call your closest are",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Avondale, Buckeye, Goodyear, Tonopah: 1-602-287-6199",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Glendale: 1-623-934-3657",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "South Avondale/Cashion, Tolleson, Peoria, Surprise/El Mirage",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "catholiccharitiesaz.org",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "City of Phoenix Head Start Program 200 W. Washington St., 17",
+     18
+    ],
+    [
+     "heading",
+     2,
+     "Financial assistance",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Arizona Department of Economic Security Apply for cash assis",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Catholic Social Service of Yavapai County 1-928-778-2531",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "City of Phoenix Human Resources Department",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "1-602-495-5700",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "8"
+   ],
+   "watermark": [],
+   "links": [
+    "https://advancecommunity.org",
+    "https://ampleharvest.org/find-food/",
+    "https://azfoodbanks.org/get-food/",
+    "https://cahra.org/",
+    "https://havenchurchjerome.com",
+    "https://hotfood.org/",
+    "https://icstucson.org",
+    "https://www.asteraz.org/services/meals.html",
+    "https://www.communityfoodbank.org/",
+    "https://www.feedingamerica.org/need-help-find-food",
+    "https://www.marketonthemove.org",
+    "mailto:info%40azfoodbanks.org?subject="
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Coconino County Community Services 1-928-679-7453",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Community Action Human Resources Agency (CAHRA) Pinal County",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "cahra.org/",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Gila County Community Action Program Main Office Globe/Miami",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Northern Arizona Council of Governments (NACOG) Serving Apac",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Southeastern Arizona Community Action Program",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Cochise, Graham and Greenlee and Santa Cruz: 1-800-293-1144",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Western Arizona Council of Governments",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "La Paz: 1-928-669-0185",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Yuma: 1-928-782-1886",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Mohave: 1-928-753-6247",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Food",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Advance Community 1911 W Earll Dr, Phoenix, AZ 85015 602-252",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "Ample Harvest Food Pantry Locator ampleharvest.org/find-food",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Arizona Food Bank Network Made up of 5 regional food banks a",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "azfoodbanks.org/get-food/",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Community Food Bank of Southern Arizona 3003 S. Country Club",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Feeding America 1-800-771-2303 www.feedingamerica.org/need-h",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Flagstaff Family Food Center Provides emergency food support",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Gila Community Food Bank 317 Hackney Ave, Globe, AZ 85501 1-",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Haven United Methodist Church Food Pantry 597 Main Street, J",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Interfaith Community Services Food resources icstucson.org",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Market on the Move 623-374-2559 Market on the Move is a mobi",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "Meals on Wheels 45 West University Drive, Mesa, AZ 85201 480",
+     33
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "9"
+   ],
+   "watermark": [],
+   "links": [
+    "http://seago.org/",
+    "https://211arizona.org/",
+    "https://caaging.org/",
+    "https://daltcs.navajo-nsn.gov/",
+    "https://des.az.gov/na",
+    "https://itcaonline.com/",
+    "https://nacog.org/aaa/",
+    "https://nourishphx.org/",
+    "https://pcoa.org/",
+    "https://peachspantry.org",
+    "https://tucsonfoodshare.org",
+    "https://wacog.com/",
+    "https://www.aaaphx.org/",
+    "https://www.azdhs.gov/",
+    "https://www.manzanitaoutreach.org/",
+    "https://www.stmarysfoodbank.org/"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Manzanita Outreach – Yavapai Only 3605 Zalesky Rd., Cottonwo",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Nourish PHX 501 S. 9th Ave., Phoenix, AZ 85007 Helps with fo",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Peach’s Pantry, Inc Food Support 4469 E. Commerce Dr. Suite ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "St. Mary’s Food Bank 2831 N. 31st Ave., Phoenix, AZ 85009 He",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "Supplemental Nutrition Assistance Program (SNAP) Health-e-Ar",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Tucson Food Share No need to prove income or provide any kin",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "2500 N. Stone Tucson, AZ 85705 520-222-9242 tucsonfoodshare.",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "General community resources",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2-1-1 Arizona A hotline and web-based directory to help conn",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "211arizona.org",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Alzheimer’s Association | Alzheimer’s Disease & Dementia Hel",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "150 North 18th Ave., Phoenix, AZ 85007 For individuals with ",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "Area Agency on Aging by county",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Maricopa County: 1-602-264-2255 Helpline: 1-602-264-4357 aaa",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Pima County: 1-520-790-0504 Helpline: 1-520-790-7262 pcoa.or",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Yavapai, Coconino, Navajo, Apache Counties: 1-877-521-3500 n",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Mohave County: 1-928-753-6247",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "La Paz and Yuma Counties: 1-928-217-7137 wacog.com",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Pinal and Gila Counties: 1-800-293-9393 or 1-520-836-2758 pg",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Cochise, Graham, Greenlee, Santa Cruz Counties: 1-520-432-25",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Division of Aging & Long Term Care Support 1-928-871-6869 da",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Inter-Tribal Council of Arizona 1-602-258-4822 itcaonline.co",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Dial 2-1-1",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "10"
+   ],
+   "watermark": [],
+   "links": [
+    "https://az.db101.org/",
+    "https://azpetproject.org/",
+    "https://cplc.org/",
+    "https://dfsphoenix.org/",
+    "https://eagleswingsofgrace.org/",
+    "https://goyff.az.gov/humantrafficking/resources",
+    "https://referralhelp.org/",
+    "https://www.optum.com/en/care/locations/arizona/optum-arizona/community-centers.html#locations"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "AZDHS Birth to Five Helpline A free service open to all Ariz",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "AZ Pet Project 3905 N 7th Avenue #7611, Phoenix, AZ 85011 60",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "Chicanos Por La Causa 1112 E. Buckeye Rd., Phoenix, AZ 85034",
+     27
+    ],
+    [
+     "heading",
+     4,
+     "City of Phoenix Family Services Centers",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "John F. Long Family Services Center 3454 N. 51st Ave., Phoen",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Sunnyslope Family Services Center 914 W. Hatcher Rd., Phoeni",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Travis L. Williams Family Services Center 4732 S. Central Av",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Disability Benefits 101 1-866-304-9675 az.db101.org",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Dress for Success 3110 N. Central Ave., Suite D-200, Phoenix",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "Eagles Wings of Grace Eagles Wings of Grace provides women w",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "interview outfits and work attire so they may secure and mai",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Human Trafficking Arizona Tip Line 1-877-4AZ-TIPS (429-8477)",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Optum Community Centers Chandler 985 W. Chandler Heights Rd.",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Deer Valley 20414 N. 27th Ave., #100, Phoenix, AZ 85027 1-62",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "East Mesa 6005 E. Southern Ave., Mesa, AZ 85206 1-866-458-90",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Goodyear 1981 N. Pebble Creek Parkway, Ste. 8 Goodyear, AZ 8",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "1-888-203-8310",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Surprise 15800 N. Litchfield Rd., Ste. 115 Surprise, AZ 8537",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Tucson 4780 E. Grant Rd., Tucson, AZ 85712 1-877-549-8813 op",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Peer & Family Referral Center Serves people who are recoveri",
+     30
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "11"
+   ],
+   "watermark": [],
+   "links": [
+    "https://afsp.org/",
+    "https://azdaars.getcare.com/consumer/",
+    "https://azlibrary.gov/",
+    "https://carsonsvillage.org/contact-us/",
+    "https://grasphelp.org/",
+    "https://pet-loss.net/",
+    "https://thetearsfoundation.org/",
+    "https://www.azdhs.gov/prevention/nutrition-physical-activity/breastfeeding/index.php",
+    "https://www.azdhs.gov/prevention/womens-childrens-health/cyshcn/index.php",
+    "https://www.bgcaz.org/parsons-dental-clinic/",
+    "https://www.brighterwaydental.org/",
+    "https://www.compassionatefriends.org/find-support/chapters/chapter-locator/",
+    "https://www.griefshare.org/",
+    "https://www.healthearizonaplus.gov/Login/Default",
+    "https://www.pomc.org/"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Public Libraries Access to computers, Wi-Fi and more. Some l",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "Senior Help Line 24/7: 1-602-264-4357",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "Grief, loss and funeral support",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "American Foundation for Suicide Prevention 1-888-333-AFSP (1",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Carson’s Village Assists families in navigating through task",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "The Compassionate Friends Support after the loss of a child,",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Grief Recovery After a Substance Passing (GRASP) Support for",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Grief SHARE You don’t have to go through the grieving proces",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Parents of Murdered Children For the families and friends of",
+     18
+    ],
+    [
+     "heading",
+     4,
+     "The Pet Loss Support Page",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "The TEARS Foundation Helps ease the financial burden for fam",
+     28
+    ],
+    [
+     "heading",
+     2,
+     "Health, wellness and dental",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Arizona Department of Health Services Breastfeeding Hotline ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "AZ Links Offers help and information on aging and disability",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Boys & Girls Clubs – Bob & Renee Parsons Children’s Dental C",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Health-e-Arizona PLUS Arizona residents can apply online for",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Keys to Change- Brighter Way Dental 230 S. 12th Ave., Phoeni",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Office for Children and Youth with Special Health Care Needs",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "pet-loss.net",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "12"
+   ],
+   "watermark": [],
+   "links": [
+    "https://azhousingcoalition.org/404-error/",
+    "https://housing.az.gov/general-public/homeless-assistance-agencies",
+    "https://stvincentdepaul.net/get-help/dental-care",
+    "https://turnanewleaf.org/",
+    "https://www.azdhs.gov/prevention/azwic/",
+    "https://www.azdhs.gov/search/index.php?q=reduced+fee+and+community+dental+clinics",
+    "https://www.cassaz.org/",
+    "https://www.childcrisisaz.org/",
+    "https://www.hud.gov/states/arizona#Affordable"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Reduced Fee and Community Dental Clinics View the list of co",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "St. Vincent De Paul Free Dental Clinic Phoenix 420 W. Watkin",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "WIC Arizona Serves women, infants and children (WIC). 1-800-",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "Housing",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "A New Leaf 868 E. University Dr., Mesa, AZ 85203 Support for",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Arizona Department of Housing 1110 W. Washington, #280, Phoe",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "Arizona Housing Coalition 1495 E Osborn Rd., Phoenix, AZ 850",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Arizona Public Housing Authorities There are 24 Public Housi",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "programs that provide subsidies to units of particular housi",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Central Arizona Shelter Services (CASS) Central Arizona Shel",
+     119
+    ],
+    [
+     "paragraph",
+     0,
+     "Child Crisis Arizona Child Crisis Arizona provides emergency",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "childcrisisaz.org/",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Coordinated Entry Anyone who is homeless or at risk of homel",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "Arizona Balance of State CoC The Arizona Department of Housi",
+     12
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "13"
+   ],
+   "watermark": [],
+   "links": [
+    "https://arizonaatwork.com/",
+    "https://azmag.gov/Programs/Homelessness/Continuum-of-Care",
+    "https://des.az.gov/services/employment/job-seekers",
+    "https://housing.az.gov/programs/homeless-special-needs",
+    "https://housingsearch.az.gov/index.html",
+    "https://maricopahousing.org/services-2/#rentalassistanceprograms",
+    "https://tpch.net/",
+    "https://www.ged.com/",
+    "https://www.goodwill.org/",
+    "https://www.homelessshelterdirectory.org/foodbanks/city/az-tucson.html",
+    "https://www.hud.gov/helping-americans",
+    "https://www.salvationarmyphoenix.org/",
+    "https://www.shelterlist.com/",
+    "https://www.umom.org/"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "lead agency for the Continuum of Care for the 13 non-metro c",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Phoenix/Mesa/Maricopa County Regional CoC Supports more than",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Tucson/Pima County CoC A group made up of community and fait",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Housing Search AZ.gov List and search Arizona housing to fit",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "Homeless Shelters Directory https://www.homelessshelterdirec",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "HUD Resource Locator Search for subsidized apartments, publi",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Maricopa Association of Governments 302 N. First Ave., Ste. ",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "Salvation Army Family Services 2707 E. Van Buren St., Phoeni",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "1-602-267-4100 salvationarmyphoenix.org",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "ShelterList.com Search online for local homeless resources i",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Tucson Pima Collaboration to End Homelessness A coalition of",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "UMOM New Day Centers 3333 E. Van Buren St., Phoenix, AZ 8500",
+     23
+    ],
+    [
+     "heading",
+     2,
+     "Jobs and training",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Arizona@Work A statewide workforce development network that ",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "Arizona Department of Economic Security For job seekers: des",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "GED Information and Testing Study, practice and take the GED",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Goodwill 1-800-Goodwill (1-800-466-3945) goodwill.org",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "14"
+   ],
+   "watermark": [],
+   "links": [
+    "https://autismsociety.org/",
+    "https://des.az.gov/services/employment/unemployment-individual",
+    "https://onenten.org/",
+    "https://pflag.org/",
+    "https://phoenixpride.org/",
+    "https://sonorancenter.arizona.edu/",
+    "https://translifeline.org/",
+    "https://www.acdhh.org/",
+    "https://www.autismspeaks.org/",
+    "https://www.azautism.org/",
+    "https://www.phoenixpubliclibrary.org/phxworks",
+    "https://www.thetrevorproject.org/"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "PHX Works Burton Barr Central Library 1221 N. Central Ave., ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Ocotillo Library 102 W. Southern Ave., Phoenix, AZ 85041 602",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "The PHXWorks initiative at both Phoenix Public Library & Oco",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "Unemployment Insurance Benefits des.az.gov/services/employme",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "LGBTQ+",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "one•n•ten 1101 N. Central Ave #202, Phoenix, AZ 85004 Serves",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "Phoenix Pride Promotes unity, visibility and self-esteem thr",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "PFLAG Provides support for parents and friends of lesbians a",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Trans Lifeline All operators are transgender.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "translifeline.org",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "The Trevor Project Specializes in gay and lesbian youth suic",
+     13
+    ],
+    [
+     "heading",
+     2,
+     "Special needs",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Resources to help those with developmental and intellectual ",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "The University of Arizona Sonoran Center for Excellence in D",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "The UA Sonoran Center for Excellence in Disabilities helps i",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "Arizona Autism Coalition Arizona Autism Coalition helps impr",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "Arizona Commission for the Deaf and Hard of Hearing (ACDHH) ",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "Autism Society of America 1-800-3AUTISM (1-800-328-8476) aut",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Autism Speaks 1-888-288-4762 En Español: 1-888-772-9050 auti",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "1-877-565-8860",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "15"
+   ],
+   "watermark": [],
+   "links": [
+    "https://adultchildren.org/",
+    "https://autismcenter.org/",
+    "https://azahcccs.gov/AHCCCS/Initiatives/CareCoordination/CRS.html",
+    "https://azahcccs.gov/Members/BehavioralHealthServices/%20OpioidUseDisorderAndTreatment/Locating_Treatment.html",
+    "https://azahcccs.gov/Members/BehavioralHealthServices/OpioidUseDisorderAndTreatment/Locating_Treatment.html",
+    "https://encirclefamilies.org/",
+    "https://quitnow.net/",
+    "https://specialolympicsarizona.org",
+    "https://thearc.org/",
+    "https://ucp.org/",
+    "https://www.azdhs.gov/prevention/chronic-disease/tobacco-free-az/index.php",
+    "https://www.especialneeds.com/",
+    "https://www.goodwill.org/",
+    "https://www.usa.gov/disability-services"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Children’s Rehabilitative Services AHCCCS members who have q",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Federal Disability Resource Guide usa.gov/disability-service",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Goodwill 1-800-GOODWILL (1-800-466-3945) goodwill.org",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Encircle Families (formerly Raising Special Kids) Strengthen",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "Tucson: 1-520-441-4007",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Yuma: 1-928-444-8803",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "encirclefamilies.org",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Southwest Autism Research & Resource Center 1-602-340-8717 a",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Special Needs Directory This resource is also helpful for fi",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Special Olympics of Arizona 1-602-230-1200 specialolympicsar",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "The ARC 1-800-433-5255 thearc.org",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "United Cerebral Palsy Association 1-800-872-5827 ucp.org",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Stop smoking",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "AshLine Arizona Tobacco Cessation. 24/7 Helpline: 1-800-556-",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Tobacco Free Arizona Making sure Arizonans know help is here",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Quit for Life 1-866-784-8454 TTY 711 quitnow.net",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "Substance abuse",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "AHCCCS Arizona has 4 Access Point locations that provide opi",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "CODAC Health, Recovery and Wellness 380 E. Ft. Lowell Rd., T",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Community Bridges, East Valley Addiction Recovery Center 560",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Community Medical Services 2301 W Northern Ave., Phoenix, AZ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Intensive Treatment Systems 4136 N 75th Ave, #116, Phoenix, ",
+     16
+    ],
+    [
+     "heading",
+     4,
+     "Adult Children of Alcoholics",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "1-310-534-1815 adultchildren.org",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "16"
+   ],
+   "watermark": [],
+   "links": [
+    "http://azdhs.gov/opioid/naloxone/index.php\r",
+    "http://jacobshopeaz.org/",
+    "http://phoenix.gov/administration/departments/health/substance-use-help/narcan-kits.html\r",
+    "https://988lifeline.org/",
+    "https://al-anon.org/",
+    "https://familiesanonymous.org/",
+    "https://hushabyenursery.org/",
+    "https://lafronteraaz-empact.org/",
+    "https://marijuana-anonymous.org/",
+    "https://sprc.org/",
+    "https://www.aa.org/find-aa",
+    "https://www.azspc.org/",
+    "https://www.crisistextline.org/",
+    "https://www.narcotics.com/na-meetings/arizona/",
+    "https://www.samhsa.gov/"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Al-Anon/Alateen Al-Anon is a support group for people who ar",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Alcoholics Anonymous (AA) 1-800-839-1686 aa.org/find-aa",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "AZDHS Opiod Prevention Naloxone (Narcan) is available at no ",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "azdhs.gov/opioid/naloxone/index.php",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Connections Health Solutions For resources that provide pers",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Phoenix: 1-602-416-7600",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Tucson: 1-520-301-2400",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Families Anonymous 1-800-736-9805 familiesanonymous.org",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Healthy PHX The City of Phoenix offers no-cost Narcan Kits f",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "phoenix.gov/administration/departments/ health/substance-use",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Hushabye Nursery 3003 E. McDowell Rd., Phoenix, AZ 85008 480",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Jacob’s Hope 1150 N. Country Club Dr, Unit 12, Mesa, AZ 8520",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "through withdrawal. They give short‑term care to these babie",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Marijuana Anonymous 1-800-766-6779 marijuana-anonymous.org",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Narcotics Anonymous (NA) 1-800-861-9372 narcotics.com/na-mee",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Substance Abuse and Mental Health Services Administration (S",
+     13
+    ],
+    [
+     "heading",
+     2,
+     "Suicide",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "AZ Suicide Prevention Coalition Helping reduce suicidal acts",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Crisis Text Line Text HOME to 741741 to connect with a crisi",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "EMPACT 1-800-273-8255 lafronteraaz-empact.org/",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "National Suicide and Crisis Hotline Call or text 988 988life",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "National Suicide Prevention Lifeline Online chat is also ava",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Suicide Prevention Resource Center Call or text 988 sprc.org",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Teen Lifeline 1-602-248-TEEN (1-602-248-8336) or",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "17"
+   ],
+   "watermark": [],
+   "links": [
+    "https://atarizona.com/",
+    "https://aztap.org/",
+    "https://des.az.gov/services/disabilities/developmental-disabilities/community-resources/transportation",
+    "https://eldercare.acl.gov/home",
+    "https://nacainc.org",
+    "https://teenlifeline.org/",
+    "https://valleymetro.org/",
+    "https://www.dol.gov/agencies/odep/program-areas/employment-supports/transportation",
+    "https://www.nadtc.org/",
+    "https://www.nativeconnections.org",
+    "https://www.televeda.com/",
+    "https://www.uhc.com/communityplan/arizona",
+    "https://yellowribbon.org/"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "1-800-248-TEEN (1-800-248-8336) teenlifeline.org",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Yellow Ribbon Suicide Prevention Program Call or text 988 ye",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "Technology assistance",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "ATAZ (Assistive Technology Arizona) 3100 E. Roosevelt St., P",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "AZ TAP (Arizona Technology Access Program) 2400 N. Central A",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "Televeda 1 N. 1st St., #603, Phoenix, AZ 85004 Education on ",
+     32
+    ],
+    [
+     "heading",
+     2,
+     "Transportation",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Most area agencies provide some type of transportation for p",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "AHCCCS – Non-Emergency Medical Transportation (NEMT) For Med",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan Call Member Services at 1-80",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Arizona Department of Economic Security Community resources ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Disability.gov – Guide to Transportation dol.gov/agencies/od",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Eldercare Locator 1-800-677-1116 eldercare.acl.gov",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "National Aging and Disability Transportation Center nadtc.or",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Valley Metro Provides service and transportation options for",
+     12
+    ],
+    [
+     "heading",
+     2,
+     "Tribal Resources",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Native Americans For Community Action (NACA) Native American",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Native American Connections (NAC) Native American Connection",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Native Health Native Health offers culturally sensitive medi",
+     20
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "18"
+   ],
+   "watermark": [],
+   "links": [
+    "https://dvs.az.gov/",
+    "https://phxindcenter.org",
+    "https://strongheartshelpline.org",
+    "https://www.amvets.org/",
+    "https://www.azed.gov/oie",
+    "https://www.legion.org/",
+    "https://www.nativedisabilitylaw.org",
+    "https://www.nativehealthphoenix.org",
+    "https://www.ticenter.org",
+    "https://www.twospiritcenter.org"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "others facing barriers to care in Metro Phoenix. 602-279-526",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Phoenix Indian Center The Phoenix Indian Center is a ‘gatewa",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "Tucson Indian Center The Tucson Indian Center (TIC) serves N",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "StrongHearts Native Helpline 24/7 safe, confidential and ano",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Tribal Warm Line The Tribal Warm Line is a free, confidentia",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "Arizona Department of Education - Office of Indian Education",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Two-Spirit & Native LGBTQ+ Center for Equity The Two Spirit ",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "Native American Disability Law Center The Native American Di",
+     35
+    ],
+    [
+     "heading",
+     2,
+     "Veterans",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "American Legion The American Legion is a veteran’s organizat",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "American Veterans (AMVETS) AMVETS is open to and fighting fo",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "Arizona Department of Veterans’ Services (ADVS) Provides hel",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "www.azed.gov/oie",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "19"
+   ],
+   "watermark": [],
+   "links": [
+    "https://arizonavmlc.org",
+    "https://azmam.org",
+    "https://benefits.va.gov/benefits/",
+    "https://connectveterans.org/bcaz/",
+    "https://dvs.az.gov/phoenix-veteran-home",
+    "https://dvs.az.gov/services/arizona-state-veteran-homes/asvh-flagstaff",
+    "https://homebase.org",
+    "https://pva.org/",
+    "https://soldiersbestfriend.org/",
+    "https://vvcazvets.org",
+    "https://www.dav.org/"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Arizona State Veteran Home Skilled nursing facility for vete",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Flagstaff 2100 N Gemini Rd, Flagstaff, AZ 86004 1-602-255-33",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "ASD Vets asdveterans.com ASD Vets empowers veterans and thei",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Be Connected/Arizona Coalition for Military Families Connect",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Disabled American Veterans 3333 N. Central Ave., Ste. 053, P",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "Hire Heroes USA hireheroesusa.org Hire Heroes USA is a natio",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "Home Base 550 N 3rd St Phoenix, AZ 85004 1-480-328-5145 Home",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "and military families to heal the invisible wounds of war. h",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Military Assistance Mission 1428 E Northern Ave. Phoenix, AZ",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "Paralyzed Veterans of America Veteran Service Organization d",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Soldiers Best Friend 14505 N 75th Ave Peoria, AZ 85381 1-623",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "Valors Veteran Community 1001 E 8th St, Unit 3004, Tempe, AZ",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "VA Benefits To find out about transition, disability and com",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Veterans Medical Leadership Council arizonavmlc.org",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "20"
+   ],
+   "watermark": [],
+   "links": [
+    "http://caregiver.va.gov",
+    "https://communitybridgesinc.org/",
+    "https://manahouseaz.org/",
+    "https://vetcenter.va.gov/",
+    "https://vva.org/",
+    "https://www.rallypointaz.org",
+    "https://www.va.gov/",
+    "https://www.va.gov/HOMELESS/CRRC.asp",
+    "https://www.va.gov/phoenix-health-care/",
+    "https://www.va.gov/southern-arizona-health-care/locations/tucson-va-medical-center/",
+    "https://www.woundedwarriorproject.org/"
+   ],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "The Veterans Medical Leadership Council is a Phoenix‑based n",
+     44
+    ],
+    [
+     "paragraph",
+     0,
+     "Veterans Rally Point Phoenix- 618 South Madison Drive Tempe,",
+     47
+    ],
+    [
+     "heading",
+     4,
+     "Vietnam Veterans of America",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Department of Veteran’s Affairs",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Community Resource & Referral Centers (CRRCs) For help with ",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "VA Medical Centers Phoenix- 650 E. Indian School Rd, Phoenix",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Tucson- 3601 S 6th Ave, Tucson, AZ 85723 1-520-792-1450 va.g",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "VA Caregiver Support",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "1-855-260-3274 VVA’s goals are to promote and support Vietna",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "veterans, to create a new identity for this generation of ve",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Wounded Warrior Project 1-877-TEAM-WWP (1-877-832-6997) woun",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Homeless resources",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Catholic Charities MANA (Marines, Army, Navy, Airforce) Hous",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Community Bridges For help with finding housing, alcohol or ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "VA Vet Centers Community-based counseling centers to make a ",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Veterans Administration Benefits: 1-800-827-1000 Health Care",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "1-877-931-9142 communitybridgesaz.org",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "© 2026 United HealthCare Services, Inc. All Rights Reserved.",
+    "919-CSG21616784_Q2_ACC 7/26"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Notes",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Under Titles VI and VII of the Civil Rights Act of 1964 (Tit",
+     223
+    ],
+    [
+     "paragraph",
+     0,
+     "We provide no cost aids and services to help you communicate",
+     59
+    ],
+    [
+     "paragraph",
+     0,
+     "CSAZ25MD0357975_000",
+     1
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,541 @@
+{
+ "document_id": "reform-umr-caa-prescription-drug-data-collection-survey-worksheet",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthReform/PDF/Provisions/reform-umr-caa-prescription-drug-data-collection-survey-worksheet.pdf",
+ "status": "draft-unreviewed",
+ "pages": 3,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "©2024 United HealthCare Services, Inc. UMC0253 0124",
+    "No part of this document may be reproduced without permission."
+   ],
+   "watermark": [],
+   "links": [
+    "https://www.cms.gov/marketplace/about/oversight/other-insurance-protections/prescription-drug-data-collection-rxdc",
+    "mailto:noreply@qemailserver.com"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "CAA Prescription Drug Data Collection (RxDC) Reporting UMR S",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "*** CMS released updated RxDC instructions, which resulted i",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "changes to this worksheet. Please use this revised version a",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "02/24***",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Under the Consolidated Appropriations Act (CAA), health insu",
+     81
+    ],
+    [
+     "paragraph",
+     0,
+     "Each year UMR will be submitting the P2, D1 and D2 files (an",
+     48
+    ],
+    [
+     "item",
+     1,
+     "■ For any other PBM, including Optum Rx direct, customers wi",
+     21
+    ],
+    [
+     "item",
+     1,
+     "■ For customers who UMR does not pay Stop Loss premiums on y",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "vendor for submission of stop loss premium data.",
+     8
+    ],
+    [
+     "item",
+     1,
+     "■ Customers who have both UMR and UHC or Surest administered",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "plans and an RFI for UHC or Surest plans.",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Annually we will be collecting data from you so we can compl",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "Below are the data points we will ask you to enter into the ",
+     94
+    ],
+    [
+     "heading",
+     4,
+     "General Information",
+     2
+    ],
+    [
+     "item",
+     1,
+     "1. Name of person completing the survey:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "2. Email of person completing the survey:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "3. Person’s role with the company (e.g., HR rep, Benefit Coo",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Employer/Plan Information Your Group Name and Group Number w",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Premium Information – responses based upon plans(s)/membersh",
+     13
+    ],
+    [
+     "item",
+     1,
+     "1. What is the Average Monthly Premium (or Premium Equivalen",
+     16
+    ],
+    [
+     "item",
+     2,
+     "■ Calculate the average monthly premium (or premium equivale",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "premium equivalents) paid by members during the reference ye",
+     13
+    ],
+    [
+     "item",
+     2,
+     "■ You should divide by 12 even if the coverage was not in ef",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "©2024 United HealthCare Services, Inc. UMC0253 0124",
+    "No part of this document may be reproduced without permission."
+   ],
+   "watermark": [],
+   "links": [
+    "https://www.cms.gov/marketplace/about/oversight/other-insurance-protections/prescription-drug-data-collection-rxdc"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "item",
+     3,
+     "■ Include:",
+     2
+    ],
+    [
+     "item",
+     4,
+     "• Premium or premium equivalents paid by members for medical",
+     13
+    ],
+    [
+     "item",
+     4,
+     "• Member payments for COBRA coverage, including the 2% admin",
+     11
+    ],
+    [
+     "item",
+     4,
+     "• Spousal and tobacco surcharges.",
+     5
+    ],
+    [
+     "item",
+     3,
+     "■ Exclude:",
+     2
+    ],
+    [
+     "item",
+     4,
+     "• Premium or premium equivalents paid by employers or other ",
+     25
+    ],
+    [
+     "item",
+     3,
+     "■ If members do not pay a premium, enter zero (0.00) here.",
+     12
+    ],
+    [
+     "item",
+     3,
+     "■ Reference the CMS Reporting Instructions, beginning on pag",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "Please see examples below",
+     4
+    ],
+    [
+     "item",
+     2,
+     "2. What is the Average Monthly Premium (or Premium Equivalen",
+     20
+    ],
+    [
+     "item",
+     3,
+     "■ Calculate the average monthly premium (or premium equivale",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "premium equivalents) paid by the employer on behalf of membe",
+     18
+    ],
+    [
+     "item",
+     3,
+     "■ You should divide by 12 even if the coverage was not in ef",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "reference year.",
+     2
+    ],
+    [
+     "item",
+     3,
+     "■ Include:",
+     2
+    ],
+    [
+     "item",
+     4,
+     "• Premium or premium equivalents paid by employers and other",
+     23
+    ],
+    [
+     "item",
+     4,
+     "• Premium or premium equivalents paid by group trust, associ",
+     23
+    ],
+    [
+     "item",
+     3,
+     "■ Exclude:",
+     2
+    ],
+    [
+     "item",
+     4,
+     "• Premium or premium equivalents paid by members. These amou",
+     17
+    ],
+    [
+     "item",
+     3,
+     "■ Reference the CMS Reporting Instructions, beginning on pag",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "Please see examples below",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Other information – This question is to assist with understa",
+     32
+    ],
+    [
+     "item",
+     1,
+     "3. Does UMR administer the “majority” of the Group Health Pl",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "o Select Yes or No",
+     5
+    ],
+    [
+     "item",
+     3,
+     "■ Until further clarification by CMS, the term “majority” is",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "bulk of the health plan’s benefits.",
+     6
+    ],
+    [
+     "item",
+     3,
+     "■ For example, a policy administered by UMR containing Medic",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "by a non-affiliated UnitedHealth Group (UHG) organization. (",
+     11
+    ],
+    [
+     "item",
+     3,
+     "■ Reference the CMS Reporting Instructions, beginning on pag",
+     10
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "©2024 United HealthCare Services, Inc. UMC0253 0124",
+    "No part of this document may be reproduced without permission."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 3,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Once you’ve gathered all information in this worksheet, plea",
+     18
+    ],
+    [
+     "heading",
+     1,
+     "emailed. Please remember that data elements not provided via",
+     20
+    ],
+    [
+     "heading",
+     1,
+     "CMS by the health plan, the external vendor or another repor",
+     12
+    ],
+    [
+     "heading",
+     1,
+     "Average Monthly Premium Calculation Examples",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "EXAMPLE 1: 1/1 Effective ; Full Calendar Year",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Total Premium (or premium equivalents) Paid by Paid by Paid ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Month (on behalf of members) (Total) In this example:",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "January $ 5,675 $ 13,243 $ 18,918 February $ 6,426 $ 14,994 ",
+     95
+    ],
+    [
+     "heading",
+     4,
+     "Avg Mthly $",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "6,847.29 $",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "15,977.00 $",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "22,824.29",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "•Employer has a medical policy with UMR for the full calenda",
+     59
+    ],
+    [
+     "paragraph",
+     0,
+     "•Average Monthly Premium Paid by Members = Total A divided b",
+     46
+    ],
+    [
+     "heading",
+     4,
+     "Premium Paid:",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "EXAMPLE 2: Mid-Year Trm or Non-Renewal",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Total Premium (or premium equivalents) Paid by Paid by Paid ",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Notes: 1 This is total plan costs minus premiums paid by mem",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "In this example:",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "January $ 5,675 $ 13,243 $ 18,918 February $ 6,426 $ 14,994 ",
+     64
+    ],
+    [
+     "heading",
+     4,
+     "Avg Mthly $",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "3,239.99 $",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "7,559.99 $",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "10,799.98",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "•Employer is with UMR through 6/30/23 •Coverage period: 7/1/",
+     50
+    ],
+    [
+     "paragraph",
+     0,
+     "•Average Monthly Premium Paid by Members = Total A divided b",
+     46
+    ],
+    [
+     "heading",
+     4,
+     "Premium Paid:",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Notes: 1This is total plan costs minus premiums paid by memb",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "Based on Reference Year 2023 instructions.",
+     6
+    ]
+   ]
+  }
+ ]
+}

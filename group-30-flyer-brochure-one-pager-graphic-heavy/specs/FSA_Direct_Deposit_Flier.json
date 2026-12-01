@@ -1,0 +1,136 @@
+{
+ "document_id": "FSA_Direct_Deposit_Flier",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/FSA_Direct_Deposit_Flier.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "This communication is not intended as legal or tax advice.",
+    "Insurance coverage provided by or through UnitedHealthcare Insurance Company or its affiliates. Administrative services provided by",
+    "United HealthCare Services, Inc. or their affiliates. Health Plan coverage provided by or through a UnitedHealthcare company.",
+    "B2C EI20438563.0 3/21 © 2021 United HealthCare Services, Inc. All Rights Reserved. 20-438567-D"
+   ],
+   "watermark": [],
+   "links": [
+    "https://myuhc.com"
+   ],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Plan Management | Flexible Spending Account",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "With direct deposit, your FSA money",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "could be in the bank by now",
+     7
+    ],
+    [
+     "heading",
+     1,
+     "Get reimbursed for health and",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "dependent care expenses sooner",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "When you turn on direct deposit, your flexible spending acco",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "* savings account. Direct deposit may help you save 3–5 days",
+     37
+    ],
+    [
+     "heading",
+     2,
+     "With direct deposit, you can also count on:",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Secure and automatic receipt of reimbursement checks",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Fewer envelopes to open and fewer trips to the bank to cas",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• Seeing your transaction history at myuhc.com",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Plus, when you choose to sign up for direct deposit, you are",
+     29
+    ],
+    [
+     "heading",
+     2,
+     "Signing up is quick",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Go to myuhc.com > Account Settings",
+     7
+    ],
+    [
+     "item",
+     2,
+     "• Select Direct Deposit for Claim Reimbursement",
+     7
+    ],
+    [
+     "item",
+     2,
+     "• Select the accounts you want to enroll in direct deposit a",
+     16
+    ],
+    [
+     "heading",
+     2,
+     "Visit myuhc.com to sign up for direct deposit",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "*Check your benefit plan documents to learn how your FSA is ",
+     16
+    ]
+   ]
+  }
+ ]
+}
