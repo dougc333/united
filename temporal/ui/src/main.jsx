@@ -26,7 +26,9 @@ function Categories() {
         <td><span className={'pill ' + (c.workflow_status || 'none')}>{c.workflow_status || 'not run'}</span> {s.phase}</td>
         <td style={{minWidth: 160}}>{s.total ? <><Bar done={s.done} total={s.total} failed={s.failed} /> {s.done}/{s.total}</> : '—'}</td>
         <td>{s.total ? `${s.passed} / ${s.failed}` : (c.qc.harness_pass != null ? `${c.qc.harness_pass} pass (last build)` : '—')}</td>
-        <td>{c.qc.approved_pages != null ? `${c.qc.approved_pages}/${c.qc.approvable_pages} pages` : '—'}</td>
+        <td>{c.qc.approved_pages != null ? `${c.qc.approved_pages}/${c.qc.approvable_pages} pages` : '—'}
+          <div>{c.review_url ? <a href={c.review_url} target="_blank">open review</a>
+            : <button onClick={() => post(`/api/categories/${c.id}/review`).then(r => r.ok && r.json().then(j => setTimeout(() => window.open(j.url), 1500)))}>start review</button>}</div></td>
         <td>{live ? <><button onClick={() => post(`/api/categories/${c.id}/pause`)}>pause</button> <button onClick={() => post(`/api/categories/${c.id}/resume`)}>resume</button></>
             : <button onClick={() => post(`/api/categories/${c.id}/start`)}>run</button>}
           {' '}<a href={UI + 'united-' + c.id} target="_blank">temporal</a>
