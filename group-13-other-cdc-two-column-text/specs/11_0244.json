@@ -1,0 +1,2113 @@
+{
+ "document_id": "11_0244",
+ "source": "pdfs/www.cdc.gov/pcd/issues/2012/pdf/11_0244.pdf",
+ "status": "draft-unreviewed",
+ "pages": 12,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Diabetes was defined by self-reported diagnosis or glycohemoglobin of 6.5% or higher. Multivariable logistic regression"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Medscape CME Activity - CDC - Preventing Chronic Disease: Vo",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "CME ACTIVITY",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Prevalence of Self-Reported Sleep Problems Among",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "People With Diabetes in the United States, 2005-2008",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Laura Plantinga, ScM; Madhu N. Rao, MD; Dean Schillinger, MD",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Suggested citation for this article: Plantinga L, Rao MN, Sc",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "http://dx.doi.org/10.5888/pcd9.110244 .",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "MEDSCAPE CME",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Medscape, LLC is pleased to provide online continuing medica",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "This activity has been planned and implemented in accordance",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "Medscape, LLC designates this Journal-based CME activity for",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "All other clinicians completing this activity will be issued",
+     53
+    ],
+    [
+     "paragraph",
+     0,
+     "Release date: March 22, 2012; Expiration date: March 22, 201",
+     10
+    ],
+    [
+     "heading",
+     1,
+     "Learning Objectives",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Upon completion of this activity, participants will be able ",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Describe the overall prevalence of sleep problems",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "among persons with diabetes as based on 2005-2008",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "NHANES data.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Describe factors modifying the prevalence of sleep",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "problems among persons with diabetes as based on",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "2005-2008 NHANES data.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Describe the prevalence of specific sleep problems",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "among persons with diabetes as based on 2005-2008",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "NHANES data.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "CME EDITOR Nancy Saltmarsh, Editor, Preventing Chronic Disea",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "CME AUTHOR Laurie Barclay, MD. Freelance writer and reviewer",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "AUTHORS Disclosures: Laura Plantinga, ScM; Madhu N. Rao, MD;",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "PEER REVIEWED",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Abstract",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Introduction Sleep problems, including insomnia, apnea, and ",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "Methods We examined self-reported sleep problems in 9,848 ad",
+     32
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Medscape CME Activity - CDC - Preventing Chronic Disease: Vo",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "with US population-based weighting was used to obtain adjust",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "Results Sleep problems were common (>90% for any problem; 10",
+     83
+    ],
+    [
+     "paragraph",
+     0,
+     "Conclusion Diabetes is associated with a higher risk of slee",
+     60
+    ],
+    [
+     "heading",
+     1,
+     "Introduction",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "One-third of US adults report inadequate sleep (1). Sleep pr",
+     56
+    ],
+    [
+     "paragraph",
+     0,
+     "Both diabetes (8) and sleep problems (5) are highly correlat",
+     113
+    ],
+    [
+     "paragraph",
+     0,
+     "Although there are more than 80 recognized sleep disorders (",
+     104
+    ],
+    [
+     "heading",
+     1,
+     "Methods",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Study design",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "NHANES is conducted by the Centers for Disease Control and P",
+     103
+    ],
+    [
+     "paragraph",
+     0,
+     "Measurements",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Questionnaire",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Interviewers administered a questionnaire pertaining to slee",
+     114
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Medscape CME Activity - CDC - Preventing Chronic Disease: Vo",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Examination and laboratory measurements",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Laboratory personnel performed glycohemoglobin measurements ",
+     64
+    ],
+    [
+     "paragraph",
+     0,
+     "Definitions",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Sleep problems",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "We used inadequate sleep, sleep deprivation, daytime sleepin",
+     125
+    ],
+    [
+     "paragraph",
+     0,
+     "Diabetes",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "We defined diabetes by self-report (answer of yes to the que",
+     70
+    ],
+    [
+     "paragraph",
+     0,
+     "Other definitions",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "We defined self-reported diseases by answers of yes to the q",
+     125
+    ],
+    [
+     "paragraph",
+     0,
+     "Statistical analysis",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "We compared selected characteristics for participants with a",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "2",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "variables and t tests for continuous variables. We calculate",
+     74
+    ],
+    [
+     "paragraph",
+     0,
+     "Box. Definition and Measurement of Sleep Problems, NHANES, 2",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Problem Questionnaire Possible Definition Item",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "a Responses",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Inadequate How much Any <7 h sleep sleep do you number of us",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Severe How long does Any ≤5 min sleep it usually take number",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "Frequent In the past daytime month, how Never, sleepiness of",
+     58
+    ],
+    [
+     "paragraph",
+     0,
+     "Apnea In the past 12 Never, months, how rarely (1-2 often di",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Have you ever Yes, no been told by a doctor or other",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "health",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Medscape CME Activity - CDC - Preventing Chronic Disease: Vo",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "version 10.0 (StataCorp LP, College Station, Texas) to accou",
+     18
+    ],
+    [
+     "heading",
+     1,
+     "Results",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Characteristics of US population by",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "diabetes status",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Participants with diabetes were older and more likely to be ",
+     70
+    ],
+    [
+     "heading",
+     2,
+     "Prevalence of sleep problems",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall, 93% of the adult US population reported at least 1 ",
+     76
+    ],
+    [
+     "paragraph",
+     0,
+     "professional that you have a sleep disorder?",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "What was the Sleep sleep disorder? apnea, insomnia, restless",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Nocturia",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "b During the past Any ≥2",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "30 days, how number episodes/ many times with upper night pe",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "Leg In the past Never, symptoms month, how rarely (1 often d",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "month, how often did you almost have leg always (16- cramps ",
+     44
+    ],
+    [
+     "paragraph",
+     0,
+     "What was the Sleep sleep disorder? apnea, insomnia, restless",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Abbreviation: NHANES, National Health and Nutrition Examinat",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "a Adapted by NHANES from the Sleep Heart Study Sleep",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Habits Questionnaire.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "b From kidney conditions – urology questionnaire of",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "NHANES.",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Medscape CME Activity - CDC - Preventing Chronic Disease: Vo",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure. Number of reported sleep problems by diabetes status",
+     58
+    ],
+    [
+     "paragraph",
+     0,
+     "2",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "tabular version of this figure is also available.]",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Association of sleep problems with diabetes",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Diabetes was associated with increased odds of inadequate sl",
+     78
+    ],
+    [
+     "paragraph",
+     0,
+     "Sensitivity analyses examining the association of sleep prob",
+     111
+    ],
+    [
+     "paragraph",
+     0,
+     "Furthermore, the associations of diabetes with sleep problem",
+     144
+    ],
+    [
+     "paragraph",
+     0,
+     "Stratified analyses showed that the association of sleep apn",
+     104
+    ],
+    [
+     "heading",
+     1,
+     "Discussion",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "We found that sleep problems are highly prevalent in the Uni",
+     35
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Medscape CME Activity - CDC - Preventing Chronic Disease: Vo",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "sleepiness, apnea, leg symptoms, and nocturia were all more ",
+     65
+    ],
+    [
+     "paragraph",
+     0,
+     "The association of diabetes with sleep apnea, which was inde",
+     150
+    ],
+    [
+     "paragraph",
+     0,
+     "Although we have shown that diabetes is independently associ",
+     192
+    ],
+    [
+     "paragraph",
+     0,
+     "Other limitations of note include the self-report of sleep p",
+     109
+    ],
+    [
+     "paragraph",
+     0,
+     "However, our study also augments previous research on diabet",
+     85
+    ],
+    [
+     "paragraph",
+     0,
+     "In conclusion, people with diabetes are more likely to have ",
+     138
+    ],
+    [
+     "heading",
+     1,
+     "Acknowledgments",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "We thank the participants and staff of the NHANES survey and",
+     39
+    ],
+    [
+     "heading",
+     1,
+     "Author Information",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Corresponding Author: Laura Plantinga, ScM, Department of Ep",
+     47
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Medscape CME Activity - CDC - Preventing Chronic Disease: Vo",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Vulnerable Populations, San Francisco General Hospital, San ",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Author Affiliations: Madhu N. Rao, University of California,",
+     34
+    ],
+    [
+     "heading",
+     1,
+     "References",
+     1
+    ],
+    [
+     "item",
+     7,
+     "1. Colten HR, Altevogt BM. Sleep disorders and sleep depriva",
+     21
+    ],
+    [
+     "item",
+     6,
+     "2. Ayas NT, White DP, Manson JE, Stampfer MJ, Speizer FE, Ma",
+     31
+    ],
+    [
+     "item",
+     6,
+     "3. Strine TW, Chapman DP. Associations of frequent sleep ins",
+     21
+    ],
+    [
+     "item",
+     6,
+     "4. Connor J, Norton R, Ameratunga S, Robinson E, Civil I, Du",
+     32
+    ],
+    [
+     "item",
+     6,
+     "5. Verster JC, Pandi-Perumal SR, Streiner D. Sleep and quali",
+     20
+    ],
+    [
+     "item",
+     6,
+     "6. Skaer TL, Sclar DA. Economic implications of sleep disord",
+     12
+    ],
+    [
+     "item",
+     6,
+     "7. Young T, Evans L, Finn L, Palta M. Estimation of the clin",
+     26
+    ],
+    [
+     "item",
+     5,
+     "8. Laiteerapong N, Karter AJ, Liu JY, Moffet HH, Sudore R, S",
+     31
+    ],
+    [
+     "item",
+     6,
+     "9. American Academy of Sleep Medicine. The international cla",
+     24
+    ],
+    [
+     "item",
+     2,
+     "10. Rasche K, Keller T, Tautz B, Hader C, Hergenc G, Antosie",
+     29
+    ],
+    [
+     "item",
+     4,
+     "11. O’Connor GT, Lind BK, Lee ET, Nieto FJ, Redline S, Samet",
+     32
+    ],
+    [
+     "item",
+     3,
+     "12. Weaver TE, Laizner AM, Evans LK, Maislin G, Chugh DK, Ly",
+     29
+    ],
+    [
+     "item",
+     3,
+     "13. Plantinga LC, Lee K, Stevens L, Saran R, Yee J, Gillespi",
+     33
+    ],
+    [
+     "item",
+     3,
+     "14. Kroenke K, Spitzer RL, Williams JB. The PHQ-9: validity ",
+     21
+    ],
+    [
+     "item",
+     3,
+     "15. National Sleep Foundation. How much sleep do we really n",
+     17
+    ],
+    [
+     "item",
+     3,
+     "16. Dement WC, Vaughn C. The promise of sleep: a pioneer in ",
+     35
+    ],
+    [
+     "item",
+     3,
+     "17. American Diabetes Association. Standards of medical care",
+     17
+    ],
+    [
+     "item",
+     2,
+     "18. Selvin E, Manzi J, Stevens LA, Van Lente F, Lacher DA, L",
+     36
+    ],
+    [
+     "item",
+     3,
+     "19. Cuellar NG, Ratcliffe SJ. Restless legs syndrome in type",
+     19
+    ],
+    [
+     "item",
+     1,
+     "20. Ancoli-Israel S, Bliwise DL, Norgaard JP. The effect of ",
+     17
+    ],
+    [
+     "item",
+     3,
+     "21. Roth T, Bogan RK, Culpepper L, Doghramji K, Doghramji P,",
+     34
+    ],
+    [
+     "item",
+     1,
+     "22. Spiegel K, Tasali E, Penev P, Van Cauter E. Brief commun",
+     36
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Medscape CME Activity - CDC - Preventing Chronic Disease: Vo",
+     17
+    ],
+    [
+     "item",
+     1,
+     "23. Gottlieb DJ, Punjabi NM, Newman AB, Resnick HE, Redline ",
+     30
+    ],
+    [
+     "item",
+     1,
+     "24. Borel AL, Benhamou PY, Baguet JP, Halimi S, Levy P, Mall",
+     35
+    ],
+    [
+     "item",
+     2,
+     "25. Van Cauter E, Spiegel K. Sleep as a mediator of the rela",
+     25
+    ],
+    [
+     "heading",
+     1,
+     "Tables",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Table 1. Characteristics of the US Adult Population, Overall",
+     12
+    ],
+    [
+     "heading",
+     2,
+     "Status, NHANES, 2005-2008",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Characteristic",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Mean age, y (95% CI)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Sex",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Male",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Female",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "c",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Race/ethnicity",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Non-Hispanic white",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Non-Hispanic black",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Mexican American",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Education",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "<High school",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "≥High school",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Annual household income, $",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "<20,000",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "20,000-44,999",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "45,000-74,999",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "≥75,000",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Health insurance",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Not insured",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Insured",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Smoking",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Every day",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Sometimes/not at all",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Mean body mass index, kg/m",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "(95% CI)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Depression",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Symptomatic by PHQ-9",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Diabetes Status, % (95% CI)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "a No Diabetes (n = Diabetes (n = P",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Total % (95% CI) (N",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "= 9,848) 8,424) 1,424) Value b",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Demographics",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "46.7 (45.8-47.5) 45.5 (44.7-46.4) 58.9 (57.7-60.1) <.001",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "48.0 (47.1-48.9) 47.9 (47.0-49.0) 48.5 (44.8-52.2) .77 52.0 ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "71.4 (66.5-75.8) 72.4 (67.7-76.6) 62.6 (54.2-70.3)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "10.7 (8.3-13.7) 9.9 (7.6-12.8) 17.7 (13.6-22.8) <.001",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "8.2 (6.5-10.2) 8.1 (6.5-10.1) 8.8 (6.5-11.8)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Socioeconomic status",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "18.9 (16.8-21.2) 17.7 (15.6-20.0) 29.1 (26.0-32.5) <.001 81.",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "15.4 (13.9-17.1) 14.6 (13.1-16.2) 22.8 (19.5-26.4)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "27.8 (25.4-30.2) 27.1 (24.6-29.7) 33.8 (30.2-37.5) <.001 24.",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "32.6 (29.5-35.9) 33.8 (30.5-37.2) 22.3 (19.1-25.9)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "19.0 (16.9-21.2) 19.6 (17.6-21.9) 12.8 (10.4-15.7) <.001 81.",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Clinical status",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "19.8 (17.8-21.9) 20.3 (18.1-22.6) 15.8 (13.3-18.7) .01 80.2 ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "28.5 (28.3-28.8) 28.1 (27.7-28.3) 32.9 (32.3-33.5) <.001",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "5.1 (4.5-5.9) 4.9 (4.2-5.7) 7.2 (5.4-9.4) .02",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Medscape CME Activity - CDC - Preventing Chronic Disease: Vo",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Not symptomatic by PHQ-9 94.9 (94.1-95.6) 95.1 (94.3-95.8) 9",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "d",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Hypertension",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Yes 41.8 (39.8-43.8) 38.4 (36.4-40.5) 71.8 (68.8-74.6) <.001",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Cardiovascular disease e",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Yes",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "8.7 (7.8-9.6) 6.5 (5.8-7.4) 27.2 (24.0-30.7) <.001 No 91.3 (",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Albuminuria status",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "UACR ≥30 mg/g 8.0 (7.2-8.8) 6.1 (5.5-6.9) 23.6 (20.6-26.8) <",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Reduced kidney function",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2 8.3 (7.2-9.5) 7.0 (5.9-8.3) 19.5 (16.9-22.4)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "eGFR <60 mL/min/1.73 m",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "<.001 eGFR ≥60 mL/min/1.73 m",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "2 91.7 (90.5-92.8) 93.0 (91.7-94.1) 80.5 (77.6-83.1)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Mean alcoholic intake, no. of 3.8 (3.5-4.1) 4.0 (3.7-4.4) 2.",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Diuretic use",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Yes",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "6.0 (5.3-6.7) 5.4 (4.7-6.1) 11.3 (9.7-13.2) <.001 No 94.0 (9",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Abbreviations: NHANES, National Health and Nutrition Examina",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "a",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Values are percentages except where indicated by the word “m",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "b",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Calculated by using χ tests for categorical variables and an",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "2",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "c",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Other race/ethnicity category (including other Hispanic, Asi",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "d",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Self-reported or measured blood pressure ≥140/90 mm Hg.",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "e Self-reported.",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Table 2. Prevalence of Selected Sleep Problems Among US Adul",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "2005-2008",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Problem",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Any problem",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "92.6",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Leg symptoms",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "41.1",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Inadequate sleep",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "37.0",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Severe sleep deprivation",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "28.7",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Nocturia",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "24.5",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Frequent daytime sleepiness",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "18.6",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Frequent sleeping pill use",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "9.1",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Apnea",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "8.9",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Abbreviation: NHANES, National Health and Nutrition Examinat",
+     8
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Medscape CME Activity - CDC - Preventing Chronic Disease: Vo",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "Table 3. Odds of Sleep Problems for People With Diabetes, NH",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "a,b",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Problem",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "OR (95% CI) vs No Diabetes",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Inadequate sleep",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Unadjusted",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "1.33 (1.16-1.52)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Adjusted",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "1.16 (0.97-1.38)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Severe sleep deprivation",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Unadjusted",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "1.05 (0.86-1.28)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Adjusted",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "1.09 (0.84-1.42)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Frequent daytime sleepiness",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Unadjusted",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "1.38 (1.15-1.65)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Adjusted",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "1.26 (0.98-1.63)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Frequent sleeping pill use",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Unadjusted",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "1.60 (1.20-2.12)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Adjusted",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "1.26 (0.95-1.68)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Leg symptoms",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Unadjusted",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "1.68 (1.43-1.99)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Adjusted",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "1.40 (1.12-1.78)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Sleep apnea",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Unadjusted",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2.49 (2.01-3.08)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Adjusted",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "1.45 (1.06-1.98)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Nocturia",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Unadjusted",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2.91 (2.41-3.51)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Adjusted",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "1.51 (1.22-1.87)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Abbreviations: NHANES, National Health and Nutrition Examina",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "a",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "See Box in Methods for definitions.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "b",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Data were adjusted for age, sex, race/ethnicity, body mass i",
+     22
+    ],
+    [
+     "heading",
+     1,
+     "Post-Test Information",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "To obtain credit, you should first read the journal article.",
+     256
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Medscape CME Activity - CDC - Preventing Chronic Disease: Vo",
+     17
+    ],
+    [
+     "heading",
+     1,
+     "Post-Test Questions",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Article Title: Prevalence of Self-Reported Sleep Problems Am",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "CME Questions",
+     2
+    ],
+    [
+     "item",
+     2,
+     "1. On the basis of the study of 2005-2008 NHANES data by Dr.",
+     36
+    ],
+    [
+     "item",
+     4,
+     "A. About half of persons in the survey reported having any s",
+     13
+    ],
+    [
+     "item",
+     4,
+     "B. Among persons with diabetes, the mean number of sleep pro",
+     14
+    ],
+    [
+     "item",
+     4,
+     "C. The study proves that diabetes causes sleep problems.",
+     9
+    ],
+    [
+     "item",
+     3,
+     "D. People with diabetes are more likely to have sleep proble",
+     23
+    ],
+    [
+     "item",
+     1,
+     "2. On the basis of the study of 2005-2008 NHANES data by Dr.",
+     37
+    ],
+    [
+     "item",
+     4,
+     "A. Adjustment for conditions that could contribute to poor s",
+     19
+    ],
+    [
+     "item",
+     4,
+     "B. The observed associations between sleep problems and diab",
+     14
+    ],
+    [
+     "item",
+     4,
+     "C. The observed associations between sleep problems and diab",
+     16
+    ],
+    [
+     "item",
+     3,
+     "D. Duration of diabetes was positively associated with incre",
+     14
+    ],
+    [
+     "item",
+     1,
+     "3. Your patient is a 56-year-old man with type 2 diabetes. O",
+     43
+    ],
+    [
+     "item",
+     4,
+     "A. Adjusted risk for restless legs symptoms is increased by ",
+     17
+    ],
+    [
+     "item",
+     4,
+     "B. He is at increased risk for frequent sleeping pill use co",
+     16
+    ],
+    [
+     "item",
+     4,
+     "C. He is at increased risk for severe sleep deprivation comp",
+     15
+    ],
+    [
+     "item",
+     3,
+     "D. After adjustment for diuretic use, risk for nocturia is n",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Evaluation",
+     1
+    ],
+    [
+     "item",
+     2,
+     "1. The activity supported the learning objectives.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Strongly Disagree",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Strongly Agree",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "1 2 3 4 5",
+     5
+    ],
+    [
+     "item",
+     2,
+     "2. The material was organized clearly for learning to occur.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Strongly Disagree",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Strongly Agree",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "1 2 3 4 5",
+     5
+    ],
+    [
+     "item",
+     2,
+     "3. The content learned from this activity will impact my pra",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Strongly Disagree",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Strongly Agree",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "1 2 3 4 5",
+     5
+    ],
+    [
+     "item",
+     2,
+     "4. The activity was presented objectively and free of commer",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Strongly Disagree",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Strongly Agree",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "1 2 3 4 5",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "For Questions About This Article Contact pcdeditor@cdc.gov P",
+     30
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Medscape CME Activity - CDC - Preventing Chronic Disease: Vo",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Centers for Disease Control and Prevention 1600 Clifton Rd. ",
+     28
+    ]
+   ]
+  }
+ ]
+}

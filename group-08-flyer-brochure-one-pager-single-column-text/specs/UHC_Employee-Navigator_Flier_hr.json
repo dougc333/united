@@ -1,0 +1,228 @@
+{
+ "document_id": "UHC_Employee-Navigator_Flier_hr",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/UHC_Employee-Navigator_Flier_hr.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "*API support will be rolled out incrementally across UnitedHealthcare products, platforms and segments.",
+    "continued"
+   ],
+   "watermark": [],
+   "links": [
+    "http://employeenavigator.zendesk.com",
+    "https://www.uhc.com/content/dam/uhcdotcom/en/Employers/PDF/packaged-savings-2-99-employer-flier.pdf"
+   ],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Plan Management | Benefit Ecosystem",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "Discover the benefits of automation",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Benefit Ecosystem™ and Employee Navigator p",
+     29
+    ],
+    [
+     "heading",
+     1,
+     "Powerful solution, improved experience",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Get ahead of open enrollment by taking advantage of data exc",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "In addition, you can use the UnitedHealthcare Policy APIs* t",
+     30
+    ],
+    [
+     "heading",
+     2,
+     "The UnitedHealthcare Benefit Ecosystem and",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "Employee Navigator connection is designed to help:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Fully automate the benefit enrollment process",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Reduce enrollment and billing issues",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Save time and reduce workloads for you and your clients",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "Increase value and provide savings with ancillary benefits",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Packaged Savings® provides ongoing administration credits",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "Compatibility information",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "For product and platform compatibility with data exchange an",
+     17
+    ],
+    [
+     "heading",
+     1,
+     "2,800",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "hours saved per year",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "on manual changes when brokers digitize enrollment with Empl",
+     12
+    ],
+    [
+     "heading",
+     1,
+     "Included plans",
+     2
+    ],
+    [
+     "item",
+     2,
+     "• Medical",
+     2
+    ],
+    [
+     "item",
+     2,
+     "• Dental",
+     2
+    ],
+    [
+     "item",
+     2,
+     "• Vision",
+     2
+    ],
+    [
+     "item",
+     2,
+     "• Basic life*",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Supplemental life*",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Short-term disability*",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Long-term disability*",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "*PRIME and FACETS only",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Learn more Contact your UnitedHealthcare representative",
+     6
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Health plan coverage provided by or through a UnitedHealthcare company. Insurance coverage provided by or through UnitedHealthcare Insurance Company or its affiliates.",
+    "Administrative services provided by United HealthCare Services, Inc. or their affiliates, and UnitedHealthcare Service LLC in NY. Stop-loss insurance is underwritten by UnitedHealthcare Insurance Company or their",
+    "affiliates, including UnitedHealthcare Life Insurance Company in NJ, and UnitedHealthcare Insurance Company of New York in NY.",
+    "B2B EI232542850.1 2/24 © 2024 United HealthCare Services, Inc. All Rights Reserved. 24-2991436"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "NOT FOR CONSUMER USE.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "NOT FOR USE IN NEW YORK.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "1 Employee Navigator, Jan. 1, 2023. Numbers are for a midsiz",
+     427
+    ]
+   ]
+  }
+ ]
+}

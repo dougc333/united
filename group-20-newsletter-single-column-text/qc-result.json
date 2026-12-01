@@ -1,0 +1,5507 @@
+{
+ "schema": "qc-result/1",
+ "group": "group-20-newsletter-single-column-text",
+ "generated_at": "2026-12-01T07:00:08+00:00",
+ "base_built_at": "2026-12-01T07:00:08+00:00",
+ "harness": {
+  "file": "src/harness_text.py",
+  "sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+  "pymupdf": "1.28.2",
+  "python": "3.12.13"
+ },
+ "summary": {
+  "documents": 60,
+  "pages": 423,
+  "approvable_pages": 423,
+  "approved_pages": 0,
+  "documents_approved": 0,
+  "documents_partially_approved": 0,
+  "documents_pending": 60,
+  "harness_pass": 60,
+  "flags_total": 0,
+  "flags_open": 0,
+  "documents_with_open_flags": 0
+ },
+ "documents": [
+  {
+   "document_id": "MD-Quality-Our-Business-Member-Newsletter",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/MD-Quality-Our-Business-Member-Newsletter.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/MD-Quality-Our-Business-Member-Newsletter.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "8c4b4c188c8b37ba9d2c08a18538bfbfde22d9aaec31bb8e8387735bfde26c5a",
+    "source_bytes": 97668,
+    "source_modified": "2026-09-20T22:27:58+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 24.3.144",
+     "creator": "Acrobat PDFMaker 24 for Word",
+     "creationDate": "D:20250102132048-06'00'",
+     "modDate": "D:20250102132050-06'00'",
+     "title": ""
+    },
+    "pages": 1,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/MD-Quality-Our-Business-Member-Newsletter.json",
+     "sha256": "59507d9dadf4277515d8d91ff771d4ae6f931933c7720ef243f6f5ab6f85daab",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MD-Quality-Our-Business-Member-Newsletter.html",
+     "sha256": "e838eb187c76e512a581c8e48343a698e7aa093b5612235a7f5b8a507e3ed161"
+    },
+    "processed_at": "2026-12-01T06:58:20+00:00",
+    "processing_time": {
+     "wall_s": 0.017,
+     "cpu_s": 0.016,
+     "parse_s": 0.009,
+     "render_s": 0.0,
+     "check_s": 0.007,
+     "pages": 1,
+     "s_per_page": 0.0173,
+     "recorded_at": "2026-12-01T06:56:46+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 10,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 1,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "KS-CHIP-Newsletter-Fall-2017-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2017/fall/KS-CHIP-Newsletter-Fall-2017-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2017/fall/KS-CHIP-Newsletter-Fall-2017-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "cb62f1b70a094ebb406c055c4adb5f614c804738c40a593a726576688b3e33a4",
+    "source_bytes": 505612,
+    "source_modified": "2026-09-20T22:25:31+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 15.0",
+     "creator": "Adobe InDesign CC 2017 (Macintosh)",
+     "creationDate": "D:20171115110921-06'00'",
+     "modDate": "D:20201112163712Z",
+     "title": ""
+    },
+    "pages": 4,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/KS-CHIP-Newsletter-Fall-2017-ES.json",
+     "sha256": "23b249fc45c5bd77b2bff260b4107eccf1944c0100d0283c65e02f37e3957b6c",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/KS-CHIP-Newsletter-Fall-2017-ES.html",
+     "sha256": "42281c57b99e78608006f4acd0e0d227c7388958b653002c650b685ad84b99e8"
+    },
+    "processed_at": "2026-12-01T06:58:22+00:00",
+    "processing_time": {
+     "wall_s": 0.294,
+     "cpu_s": 0.235,
+     "parse_s": 0.12,
+     "render_s": 0.118,
+     "check_s": 0.054,
+     "pages": 4,
+     "s_per_page": 0.0734,
+     "recorded_at": "2026-12-01T06:56:48+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 84,
+    "images": 9,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 4,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "KS-Medicaid-Newsletter-Summer-2017-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2017/summer/KS-Medicaid-Newsletter-Summer-2017-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2017/summer/KS-Medicaid-Newsletter-Summer-2017-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "a1ed3f6394bf4ee5be6eda36e6be540873b13cd7b52fd0e3bc37ada731e83395",
+    "source_bytes": 382424,
+    "source_modified": "2026-09-20T22:25:37+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 15.0",
+     "creator": "Adobe InDesign CC 2017 (Macintosh)",
+     "creationDate": "D:20170619132326-05'00'",
+     "modDate": "D:20201112163514Z",
+     "title": ""
+    },
+    "pages": 4,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/KS-Medicaid-Newsletter-Summer-2017-ES.json",
+     "sha256": "6b2f1cc6312a778bf44425bd019d05ac5311ecda92ba688c08b0f97bee0f4964",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/KS-Medicaid-Newsletter-Summer-2017-ES.html",
+     "sha256": "7de0e54d291a2fde2bb08712637cbb4f6845499cde93b5e301ebac66ff7a27eb"
+    },
+    "processed_at": "2026-12-01T06:58:43+00:00",
+    "processing_time": {
+     "wall_s": 0.243,
+     "cpu_s": 0.222,
+     "parse_s": 0.061,
+     "render_s": 0.132,
+     "check_s": 0.049,
+     "pages": 4,
+     "s_per_page": 0.0607,
+     "recorded_at": "2026-12-01T06:56:48+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 90,
+    "images": 11,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 4,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "KS-Senior-Newsletter-Summer-2017-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2017/summer/KS-Senior-Newsletter-Summer-2017-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2017/summer/KS-Senior-Newsletter-Summer-2017-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "4e8592b323a99228f56d55d5a44c4eb2d44791d9065413e72ff1b20d2ce7afef",
+    "source_bytes": 484651,
+    "source_modified": "2026-09-20T22:25:37+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 15.0",
+     "creator": "Adobe InDesign CC 2017 (Macintosh)",
+     "creationDate": "D:20170619132321-05'00'",
+     "modDate": "D:20201112163542Z",
+     "title": ""
+    },
+    "pages": 4,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/KS-Senior-Newsletter-Summer-2017-ES.json",
+     "sha256": "781a211bafdfd2922fc3f81fc0e3f533d16a0d866d0ceb07241e9bf7bcefe992",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/KS-Senior-Newsletter-Summer-2017-ES.html",
+     "sha256": "92986d622a6d5c4e66b1fcdcc7937f6f4d83e9c9cb2719c939c6c74b34841f85"
+    },
+    "processed_at": "2026-12-01T06:58:20+00:00",
+    "processing_time": {
+     "wall_s": 0.233,
+     "cpu_s": 0.23,
+     "parse_s": 0.048,
+     "render_s": 0.139,
+     "check_s": 0.045,
+     "pages": 4,
+     "s_per_page": 0.0583,
+     "recorded_at": "2026-12-01T06:56:47+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 87,
+    "images": 12,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 4,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "KS-CHIP-Newsletter-Winter-2019-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2019/Winter/KS-CHIP-Newsletter-Winter-2019-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2019/Winter/KS-CHIP-Newsletter-Winter-2019-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "876d1f14a6867ec3d4749d51376a1148ca8b431196c13cb31686f7e2c94713e8",
+    "source_bytes": 316386,
+    "source_modified": "2026-09-20T22:25:41+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 15.0",
+     "creator": "Adobe InDesign CC 13.1 (Macintosh)",
+     "creationDate": "D:20190109165346-06'00'",
+     "modDate": "D:20201112164142Z",
+     "title": ""
+    },
+    "pages": 6,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/KS-CHIP-Newsletter-Winter-2019-ES.json",
+     "sha256": "573eeeae98906de7a98720434c992eb94c212e02827010304d7e790f5f510164",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/KS-CHIP-Newsletter-Winter-2019-ES.html",
+     "sha256": "6efc6586b4ebcb275c1686a65cfac3b4bfec82be2c2cf1107e7118a903a0ac23"
+    },
+    "processed_at": "2026-12-01T06:58:44+00:00",
+    "processing_time": {
+     "wall_s": 0.317,
+     "cpu_s": 0.3,
+     "parse_s": 0.088,
+     "render_s": 0.156,
+     "check_s": 0.071,
+     "pages": 6,
+     "s_per_page": 0.0528,
+     "recorded_at": "2026-12-01T06:56:48+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 137,
+    "images": 15,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 6,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "KS-Senior-Newsletter-Winter-2019-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2019/Winter/KS-Senior-Newsletter-Winter-2019-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2019/Winter/KS-Senior-Newsletter-Winter-2019-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "83d7c7e442be6685070c812f5ebb0c1837f2f2515fe9bd6ac2e275a1164c95f4",
+    "source_bytes": 323511,
+    "source_modified": "2026-09-20T22:25:42+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 15.0",
+     "creator": "Adobe InDesign CC 13.1 (Macintosh)",
+     "creationDate": "D:20190109164548-06'00'",
+     "modDate": "D:20201112164139Z",
+     "title": ""
+    },
+    "pages": 6,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/KS-Senior-Newsletter-Winter-2019-ES.json",
+     "sha256": "a37cf41678e5b32b982e9c9b4f01917868845ea11999998a7663c42986e02782",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/KS-Senior-Newsletter-Winter-2019-ES.html",
+     "sha256": "ca7a987ad6167f960e18a60670e6e9b9c71ec62c83b85eaa72623b1747c45c33"
+    },
+    "processed_at": "2026-12-01T06:58:33+00:00",
+    "processing_time": {
+     "wall_s": 0.367,
+     "cpu_s": 0.335,
+     "parse_s": 0.089,
+     "render_s": 0.193,
+     "check_s": 0.083,
+     "pages": 6,
+     "s_per_page": 0.0612,
+     "recorded_at": "2026-12-01T06:56:40+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 118,
+    "images": 13,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 6,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "KS-Medicaid-Newsletter-Spring-2019-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2019/spring/KS-Medicaid-Newsletter-Spring-2019-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2019/spring/KS-Medicaid-Newsletter-Spring-2019-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "d33883f6e1f857c0d73d8be85bed0a116fadfe4ec063e1f8f668f819830799e2",
+    "source_bytes": 323292,
+    "source_modified": "2026-09-20T22:25:44+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 15.0",
+     "creator": "Adobe InDesign CC 13.1 (Macintosh)",
+     "creationDate": "D:20190308101523-06'00'",
+     "modDate": "D:20201112164214Z",
+     "title": ""
+    },
+    "pages": 6,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/KS-Medicaid-Newsletter-Spring-2019-ES.json",
+     "sha256": "e3e0d80e81274f1884b52cafcf5ddccbff7d09f554f06bdefe32238abd3d3006",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/KS-Medicaid-Newsletter-Spring-2019-ES.html",
+     "sha256": "0a1ab3f4bf31ce20f41ab81c163f8d75dae37ee70e0e5b7f04e83e3f26c34bf0"
+    },
+    "processed_at": "2026-12-01T06:58:31+00:00",
+    "processing_time": {
+     "wall_s": 0.28,
+     "cpu_s": 0.268,
+     "parse_s": 0.079,
+     "render_s": 0.12,
+     "check_s": 0.08,
+     "pages": 6,
+     "s_per_page": 0.0467,
+     "recorded_at": "2026-12-01T06:56:49+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 117,
+    "images": 5,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 6,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "KS-Senior-Newsletter-Spring-2019-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2019/spring/KS-Senior-Newsletter-Spring-2019-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2019/spring/KS-Senior-Newsletter-Spring-2019-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "fac2cd6d14bcd0b8033154e6b2056b8ef578f8f9188bb843186d0c19c15c95e1",
+    "source_bytes": 323286,
+    "source_modified": "2026-09-20T22:25:43+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 15.0",
+     "creator": "Adobe InDesign CC 13.1 (Macintosh)",
+     "creationDate": "D:20190308105504-06'00'",
+     "modDate": "D:20201112164222Z",
+     "title": ""
+    },
+    "pages": 6,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/KS-Senior-Newsletter-Spring-2019-ES.json",
+     "sha256": "ca8f5c7bc036a7e8d8fd731ba72ee37b273922b436ef57750c26f26d5bf35139",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/KS-Senior-Newsletter-Spring-2019-ES.html",
+     "sha256": "73875deb22518445b6bc004f4e1e825a33fb4e8061278297c3a8a00396326db9"
+    },
+    "processed_at": "2026-12-01T06:58:23+00:00",
+    "processing_time": {
+     "wall_s": 0.291,
+     "cpu_s": 0.262,
+     "parse_s": 0.088,
+     "render_s": 0.122,
+     "check_s": 0.08,
+     "pages": 6,
+     "s_per_page": 0.0486,
+     "recorded_at": "2026-12-01T06:56:47+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 117,
+    "images": 5,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 6,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "KS-CHIP-Newsletter-Spring-2020-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2020/spring/KS-CHIP-Newsletter-Spring-2020-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2020/spring/KS-CHIP-Newsletter-Spring-2020-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "e0861e1f2321838146e1dda6fa67f28baf71d9a79f6c94d7cd89edc0e496390c",
+    "source_bytes": 886252,
+    "source_modified": "2026-09-20T22:25:45+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe Acrobat Pro 2017 17.11.30156",
+     "creator": "Adobe InDesign CC 13.1 (Macintosh)",
+     "creationDate": "D:20200513151356-05'00'",
+     "modDate": "D:20201112164722Z",
+     "title": ""
+    },
+    "pages": 9,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/KS-CHIP-Newsletter-Spring-2020-ES.json",
+     "sha256": "ca3b4f61a3f2f10dbb166e7e83e5f314370254463fbcfa53bff3ec7c879812f8",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/KS-CHIP-Newsletter-Spring-2020-ES.html",
+     "sha256": "a9356c67efaf652da943b1718a4966864679a83c5c93cf2f23d9d85a971a4f33"
+    },
+    "processed_at": "2026-12-01T06:58:32+00:00",
+    "processing_time": {
+     "wall_s": 1.109,
+     "cpu_s": 1.034,
+     "parse_s": 0.523,
+     "render_s": 0.443,
+     "check_s": 0.141,
+     "pages": 9,
+     "s_per_page": 0.1232,
+     "recorded_at": "2026-12-01T06:56:49+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9943,
+    "min_word_precision": 0.9943,
+    "min_word_order": 1.0,
+    "blocks": 134,
+    "images": 10,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "KS-Senior-Newsletter-Spring-2020-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2020/spring/KS-Senior-Newsletter-Spring-2020-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2020/spring/KS-Senior-Newsletter-Spring-2020-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "d932b775d71c0642825468bbf7c6be1e2e9844fb19453d9bd4556f1f4bdbd23d",
+    "source_bytes": 886387,
+    "source_modified": "2026-09-20T22:25:46+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe Acrobat Pro 2017 17.11.30156",
+     "creator": "Adobe InDesign CC 13.1 (Macintosh)",
+     "creationDate": "D:20200513151220-05'00'",
+     "modDate": "D:20201112164700Z",
+     "title": ""
+    },
+    "pages": 9,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/KS-Senior-Newsletter-Spring-2020-ES.json",
+     "sha256": "34088975812125b45673a49463a2d78d4b636e9f492641bae2d031e53f1703fd",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/KS-Senior-Newsletter-Spring-2020-ES.html",
+     "sha256": "f1e5be8455cee7176454a1af7a466c03e4c56124a532f9d5dde00b3523d9746d"
+    },
+    "processed_at": "2026-12-01T06:58:57+00:00",
+    "processing_time": {
+     "wall_s": 1.118,
+     "cpu_s": 1.008,
+     "parse_s": 0.572,
+     "render_s": 0.436,
+     "check_s": 0.108,
+     "pages": 9,
+     "s_per_page": 0.1242,
+     "recorded_at": "2026-12-01T06:56:52+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9943,
+    "min_word_precision": 0.9943,
+    "min_word_order": 1.0,
+    "blocks": 134,
+    "images": 10,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "KS-CHIP-Newsletter-Winter-2020-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2020/winter/KS-CHIP-Newsletter-Winter-2020-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2020/winter/KS-CHIP-Newsletter-Winter-2020-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "3528ba137a8b61c60d5bf4b587f3396ae6cc2d8676478d205e3089b830f1f980",
+    "source_bytes": 322106,
+    "source_modified": "2026-09-20T22:25:47+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 15.0",
+     "creator": "Adobe InDesign 14.0 (Macintosh)",
+     "creationDate": "D:20191211135028-06'00'",
+     "modDate": "D:20201112164551Z",
+     "title": ""
+    },
+    "pages": 5,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/KS-CHIP-Newsletter-Winter-2020-ES.json",
+     "sha256": "82b5fbd59ee28f0fa046ed58e5773f1fe18a3c7ea832fb2bd6ebcffbfb0405cf",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/KS-CHIP-Newsletter-Winter-2020-ES.html",
+     "sha256": "14487f72bf09d6f7d9a218ac5e9e04d192786699c87dfc24d822d1eccf9f3b15"
+    },
+    "processed_at": "2026-12-01T06:58:58+00:00",
+    "processing_time": {
+     "wall_s": 0.36,
+     "cpu_s": 0.332,
+     "parse_s": 0.074,
+     "render_s": 0.221,
+     "check_s": 0.064,
+     "pages": 5,
+     "s_per_page": 0.0719,
+     "recorded_at": "2026-12-01T06:56:53+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 109,
+    "images": 28,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 5,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "KS-CHIP-Newsletter-Fall-2021-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2021/fall/KS-CHIP-Newsletter-Fall-2021-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2021/fall/KS-CHIP-Newsletter-Fall-2021-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "c3cccdd550ed101f37370a3523ba65bcf339311b73ba90e8c966e61cbf7c5331",
+    "source_bytes": 1255454,
+    "source_modified": "2026-09-20T22:25:49+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0",
+     "creator": "Adobe InDesign 16.4 (Macintosh)",
+     "creationDate": "D:20211019094238-05'00'",
+     "modDate": "D:20211019094238-05'00'",
+     "title": ""
+    },
+    "pages": 6,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/KS-CHIP-Newsletter-Fall-2021-ES.json",
+     "sha256": "b1209b1118a9c277ce8b504e8f2cefbdb06ec576606032737379acd667d57c92",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/KS-CHIP-Newsletter-Fall-2021-ES.html",
+     "sha256": "8414f04b0b2016babffb0f52e82d5c4f827e291e215137cfa2d7807f28e7e8bd"
+    },
+    "processed_at": "2026-12-01T06:59:01+00:00",
+    "processing_time": {
+     "wall_s": 0.711,
+     "cpu_s": 0.663,
+     "parse_s": 0.305,
+     "render_s": 0.28,
+     "check_s": 0.125,
+     "pages": 6,
+     "s_per_page": 0.1185,
+     "recorded_at": "2026-12-01T06:57:03+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.99,
+    "min_word_order": 1.0,
+    "blocks": 91,
+    "images": 8,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     6
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": [
+     6
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 6,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "KS-Senior-Newsletter-Fall-2021-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2021/fall/KS-Senior-Newsletter-Fall-2021-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2021/fall/KS-Senior-Newsletter-Fall-2021-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "8f59e228a3b714559b2c5b9af7efbf50cdc52842311d88f71ba2051f1b29e47d",
+    "source_bytes": 911427,
+    "source_modified": "2026-09-20T22:25:50+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0",
+     "creator": "Adobe InDesign 16.4 (Macintosh)",
+     "creationDate": "D:20211019094254-05'00'",
+     "modDate": "D:20211019094254-05'00'",
+     "title": ""
+    },
+    "pages": 6,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/KS-Senior-Newsletter-Fall-2021-ES.json",
+     "sha256": "ecdb36e64ba88eee26468f9a9fffc3d1b30ffaface78c0bc292f9f260137478e",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/KS-Senior-Newsletter-Fall-2021-ES.html",
+     "sha256": "7779d2cfd5045955f059fa5d4979399bcc9f864ea88d391bee89521db0ce1779"
+    },
+    "processed_at": "2026-12-01T06:59:11+00:00",
+    "processing_time": {
+     "wall_s": 0.654,
+     "cpu_s": 0.635,
+     "parse_s": 0.277,
+     "render_s": 0.278,
+     "check_s": 0.098,
+     "pages": 6,
+     "s_per_page": 0.109,
+     "recorded_at": "2026-12-01T06:57:04+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.99,
+    "min_word_order": 1.0,
+    "blocks": 86,
+    "images": 6,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     6
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": [
+     6
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 6,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "AZ-ABD-Newsletter-Fall-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/AZ-ABD-Newsletter-Fall-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/AZ-ABD-Newsletter-Fall-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "811529c09b1bbe11ddec9e78fca39ef5c6e7cce229d655e69d45a920f38e333a",
+    "source_bytes": 926206,
+    "source_modified": "2026-09-20T22:18:45+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.7",
+     "creator": "Adobe InDesign 17.4 (Macintosh)",
+     "creationDate": "D:20221123105430-06'00'",
+     "modDate": "D:20221123105430-06'00'",
+     "title": ""
+    },
+    "pages": 5,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/AZ-ABD-Newsletter-Fall-2022-ES.json",
+     "sha256": "deafa1107e1a7702c3dc0a88af7c96c7e77b8a47f8a2bce9c37c17ba729dae04",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/AZ-ABD-Newsletter-Fall-2022-ES.html",
+     "sha256": "bc55e7aa55ed31b34b2a776afffb442e7df817b533c9ee4f0325e9744c223b97"
+    },
+    "processed_at": "2026-12-01T06:58:34+00:00",
+    "processing_time": {
+     "wall_s": 0.776,
+     "cpu_s": 0.724,
+     "parse_s": 0.344,
+     "render_s": 0.337,
+     "check_s": 0.095,
+     "pages": 5,
+     "s_per_page": 0.1553,
+     "recorded_at": "2026-12-01T06:56:54+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 84,
+    "images": 4,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 5,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MO-Medicaid-Newsletter-Fall-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/MO-Medicaid-Newsletter-Fall-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/MO-Medicaid-Newsletter-Fall-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "18b6f1874f175fcb3137c279dc859a409c61318a58780aa74b3abf0091472afa",
+    "source_bytes": 1123844,
+    "source_modified": "2026-09-20T22:29:56+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.7",
+     "creator": "Adobe InDesign 17.4 (Macintosh)",
+     "creationDate": "D:20221110133043-06'00'",
+     "modDate": "D:20221110133043-06'00'",
+     "title": ""
+    },
+    "pages": 8,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/MO-Medicaid-Newsletter-Fall-2022-ES.json",
+     "sha256": "93dcf2140926fac68e831b33be738a3dc40377441aa089e6b9151a9438df103f",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MO-Medicaid-Newsletter-Fall-2022-ES.html",
+     "sha256": "579e69ab6dfc3d1675e43319b1754533ebceb93acbed54c74cbb84b93180864a"
+    },
+    "processed_at": "2026-12-01T06:58:41+00:00",
+    "processing_time": {
+     "wall_s": 1.003,
+     "cpu_s": 0.962,
+     "parse_s": 0.41,
+     "render_s": 0.49,
+     "check_s": 0.101,
+     "pages": 8,
+     "s_per_page": 0.1253,
+     "recorded_at": "2026-12-01T06:57:06+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9985,
+    "min_word_order": 1.0,
+    "blocks": 119,
+    "images": 11,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     6,
+     7
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     4
+    ],
+    "character_metric_pages": [
+     6,
+     7
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 8,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MO-AMC-Medicaid-Newsletter-Spring-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/spring/MO-AMC-Medicaid-Newsletter-Spring-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/spring/MO-AMC-Medicaid-Newsletter-Spring-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "ade9cfd38ccbb64599dfec5b0628bcf3515f67649da38306eb2752cef48457d2",
+    "source_bytes": 1811232,
+    "source_modified": "2026-09-20T22:29:57+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0",
+     "creator": "Adobe InDesign 16.4 (Macintosh)",
+     "creationDate": "D:20220325131956-05'00'",
+     "modDate": "D:20220325131956-05'00'",
+     "title": ""
+    },
+    "pages": 10,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/MO-AMC-Medicaid-Newsletter-Spring-2022-ES.json",
+     "sha256": "41dec891b7e00142f5ecb4c45ebadcec1f74e551b9a95009b28f1a197afeeafb",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MO-AMC-Medicaid-Newsletter-Spring-2022-ES.html",
+     "sha256": "ffdc389fb1c96fbe2cca1e3c8a77c5720a4500dd289e43e00d19be93f93d86c1"
+    },
+    "processed_at": "2026-12-01T06:58:42+00:00",
+    "processing_time": {
+     "wall_s": 1.308,
+     "cpu_s": 1.243,
+     "parse_s": 0.561,
+     "render_s": 0.517,
+     "check_s": 0.229,
+     "pages": 10,
+     "s_per_page": 0.1308,
+     "recorded_at": "2026-12-01T06:57:07+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9985,
+    "min_word_order": 1.0,
+    "blocks": 154,
+    "images": 13,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     8,
+     9
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     4,
+     5,
+     6
+    ],
+    "character_metric_pages": [
+     8,
+     9
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 10,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "AZ-ABD-Newsletter-Summer-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/AZ-ABD-Newsletter-Summer-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/AZ-ABD-Newsletter-Summer-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "135448ff871cf26b2a050986813c029afacd8741d5a67010b60c44045dcd1fdb",
+    "source_bytes": 1324023,
+    "source_modified": "2026-09-20T22:18:48+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.7",
+     "creator": "Adobe InDesign 17.3 (Macintosh)",
+     "creationDate": "D:20220719103915-05'00'",
+     "modDate": "D:20220719103915-05'00'",
+     "title": ""
+    },
+    "pages": 7,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/AZ-ABD-Newsletter-Summer-2022-ES.json",
+     "sha256": "e1f4234fe318fc3bf45a6fd732af5f7055c09f2292ffa268ce4af95a91482f0e",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/AZ-ABD-Newsletter-Summer-2022-ES.html",
+     "sha256": "277b93cb0ce31770633a9560b91e3ffa72aaa0fa7203712a15fba9504c8574c0"
+    },
+    "processed_at": "2026-12-01T06:58:50+00:00",
+    "processing_time": {
+     "wall_s": 1.33,
+     "cpu_s": 1.236,
+     "parse_s": 0.611,
+     "render_s": 0.574,
+     "check_s": 0.144,
+     "pages": 7,
+     "s_per_page": 0.1901,
+     "recorded_at": "2026-12-01T06:57:03+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9957,
+    "min_word_order": 1.0,
+    "blocks": 105,
+    "images": 3,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 7,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "KS-CHIP-Newsletter-Summer-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/KS-CHIP-Newsletter-Summer-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/KS-CHIP-Newsletter-Summer-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "58361526dfa13909fc383bacba3111f18517707727e0caa0ce44e4cbaa6ff9dc",
+    "source_bytes": 2049741,
+    "source_modified": "2026-09-20T22:26:04+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.7",
+     "creator": "Adobe InDesign 17.3 (Macintosh)",
+     "creationDate": "D:20220629124446-05'00'",
+     "modDate": "D:20220629124446-05'00'",
+     "title": ""
+    },
+    "pages": 6,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/KS-CHIP-Newsletter-Summer-2022-ES.json",
+     "sha256": "eca7be77fc42470a77a2d057a2d06736c81e1c22ac0e221e7446ea1e4665e93c",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/KS-CHIP-Newsletter-Summer-2022-ES.html",
+     "sha256": "893dd511bb8d39c8dba36fa53da28d679b699a88401078d02cf829819529d06a"
+    },
+    "processed_at": "2026-12-01T06:58:52+00:00",
+    "processing_time": {
+     "wall_s": 1.367,
+     "cpu_s": 1.274,
+     "parse_s": 0.59,
+     "render_s": 0.604,
+     "check_s": 0.172,
+     "pages": 6,
+     "s_per_page": 0.2279,
+     "recorded_at": "2026-12-01T06:57:08+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9899,
+    "min_word_order": 1.0,
+    "blocks": 88,
+    "images": 5,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     6
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": [
+     6
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 6,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "KS-Senior-Newsletter-Summer-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/KS-Senior-Newsletter-Summer-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/KS-Senior-Newsletter-Summer-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "20874bc78366e9e8d5e20d0405a82fcef426d522dad4d39d12ae67321bbaed6c",
+    "source_bytes": 1409423,
+    "source_modified": "2026-09-20T22:26:04+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.7",
+     "creator": "Adobe InDesign 17.3 (Macintosh)",
+     "creationDate": "D:20220629124230-05'00'",
+     "modDate": "D:20220629124230-05'00'",
+     "title": ""
+    },
+    "pages": 6,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/KS-Senior-Newsletter-Summer-2022-ES.json",
+     "sha256": "b4160a660bd825060f34847e0771916f3d0e4f6dd8031e18752aa3cd24648ce7",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/KS-Senior-Newsletter-Summer-2022-ES.html",
+     "sha256": "c87f068318ed6bf11b0b2598d9b9c94cccbf6508490b9032c9f4bf00df5e0804"
+    },
+    "processed_at": "2026-12-01T06:58:45+00:00",
+    "processing_time": {
+     "wall_s": 0.731,
+     "cpu_s": 0.716,
+     "parse_s": 0.314,
+     "render_s": 0.301,
+     "check_s": 0.114,
+     "pages": 6,
+     "s_per_page": 0.1218,
+     "recorded_at": "2026-12-01T06:57:10+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9899,
+    "min_word_order": 1.0,
+    "blocks": 86,
+    "images": 6,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     6
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": [
+     6
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 6,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "KY-Medicaid-Newsletter-Summer-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/KY-Medicaid-Newsletter-Summer-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/KY-Medicaid-Newsletter-Summer-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "60142094e813ecc6ca6a198c3829dc5e0a83b11b7195849be35df77547075862",
+    "source_bytes": 1904017,
+    "source_modified": "2026-09-20T22:26:43+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.7",
+     "creator": "Adobe InDesign 17.3 (Macintosh)",
+     "creationDate": "D:20220621132024-05'00'",
+     "modDate": "D:20220622135054-05'00'",
+     "title": ""
+    },
+    "pages": 7,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/KY-Medicaid-Newsletter-Summer-2022-ES.json",
+     "sha256": "a2717a6e5d02884b86dc801255dcd0755f0d6c038a0fa8f7fd9b18283f2597db",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/KY-Medicaid-Newsletter-Summer-2022-ES.html",
+     "sha256": "f4c9402d8daf03c5cc3c35b902c15c8dd02f3275574efe803744586e07b18f1c"
+    },
+    "processed_at": "2026-12-01T06:58:46+00:00",
+    "processing_time": {
+     "wall_s": 1.343,
+     "cpu_s": 1.287,
+     "parse_s": 0.652,
+     "render_s": 0.517,
+     "check_s": 0.172,
+     "pages": 7,
+     "s_per_page": 0.1919,
+     "recorded_at": "2026-12-01T06:57:14+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9885,
+    "min_word_precision": 0.9913,
+    "min_word_order": 0.9989,
+    "blocks": 91,
+    "images": 3,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     5
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 7,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MD-Medicaid-Newsletter-Summer-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/MD-Medicaid-Newsletter-Summer-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/MD-Medicaid-Newsletter-Summer-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "10437eb48bb0f03cccf9d7c183bde866dbae8950a5125f853d847a882b1a4671",
+    "source_bytes": 1841721,
+    "source_modified": "2026-09-20T22:28:04+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.7",
+     "creator": "Adobe InDesign 17.4 (Macintosh)",
+     "creationDate": "D:20220927090148-05'00'",
+     "modDate": "D:20220928125937-05'00'",
+     "title": ""
+    },
+    "pages": 5,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/MD-Medicaid-Newsletter-Summer-2022-ES.json",
+     "sha256": "a4e8bfdd95e5d67e10a4084162d28d444a06808896cb0ef43c7355619cc8bc87",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MD-Medicaid-Newsletter-Summer-2022-ES.html",
+     "sha256": "c007184c9205fb2943cd1e98aca409044ee67981cb4c5e3cdd789b91a250fb65"
+    },
+    "processed_at": "2026-12-01T06:59:24+00:00",
+    "processing_time": {
+     "wall_s": 1.144,
+     "cpu_s": 1.07,
+     "parse_s": 0.481,
+     "render_s": 0.49,
+     "check_s": 0.169,
+     "pages": 5,
+     "s_per_page": 0.2288,
+     "recorded_at": "2026-12-01T06:57:31+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9956,
+    "min_word_order": 1.0,
+    "blocks": 63,
+    "images": 4,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     5
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": [
+     5
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 5,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MO-AMC-Medicaid-Newsletter-Summer-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/MO-AMC-Medicaid-Newsletter-Summer-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/MO-AMC-Medicaid-Newsletter-Summer-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "6113df119cdc8d44e7c61cb32b9663f3c48112196bcf20d10e716590cf28b978",
+    "source_bytes": 1425013,
+    "source_modified": "2026-09-20T22:29:58+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.7",
+     "creator": "Adobe InDesign 17.3 (Macintosh)",
+     "creationDate": "D:20220719104356-05'00'",
+     "modDate": "D:20220719104356-05'00'",
+     "title": ""
+    },
+    "pages": 4,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/MO-AMC-Medicaid-Newsletter-Summer-2022-ES.json",
+     "sha256": "95a749c8f3e754d5e52d0420d1dc1fa6daf95d207cd4e11ce37ebadc28820366",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MO-AMC-Medicaid-Newsletter-Summer-2022-ES.html",
+     "sha256": "96981ca78ea74dfde246f0e095c2e5089141a91b7510446f17a9cc90e852a42d"
+    },
+    "processed_at": "2026-12-01T06:58:55+00:00",
+    "processing_time": {
+     "wall_s": 1.15,
+     "cpu_s": 1.106,
+     "parse_s": 0.512,
+     "render_s": 0.523,
+     "check_s": 0.114,
+     "pages": 4,
+     "s_per_page": 0.2876,
+     "recorded_at": "2026-12-01T06:57:32+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 52,
+    "images": 5,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 4,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "NJ-ABD-Newsletter-Summer-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/NJ-ABD-Newsletter-Summer-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/NJ-ABD-Newsletter-Summer-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "9a6d7ea3ad9a69a15ed6bbbb63933759400bf5018210de80c4b0f7821c3f611b",
+    "source_bytes": 2177708,
+    "source_modified": "2026-09-20T22:31:22+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.7",
+     "creator": "Adobe InDesign 17.3 (Macintosh)",
+     "creationDate": "D:20220719104514-05'00'",
+     "modDate": "D:20220719104514-05'00'",
+     "title": ""
+    },
+    "pages": 6,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/NJ-ABD-Newsletter-Summer-2022-ES.json",
+     "sha256": "cacaaaa59641b1f811f2fd068897df39b827a86d68272f21c86afed29c040492",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/NJ-ABD-Newsletter-Summer-2022-ES.html",
+     "sha256": "23f56a6f31fee0f2a41bc9300871550ad1eecbc44c5174517231327bdd29720f"
+    },
+    "processed_at": "2026-12-01T06:59:08+00:00",
+    "processing_time": {
+     "wall_s": 1.176,
+     "cpu_s": 1.073,
+     "parse_s": 0.518,
+     "render_s": 0.449,
+     "check_s": 0.208,
+     "pages": 6,
+     "s_per_page": 0.1961,
+     "recorded_at": "2026-12-01T06:57:23+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9873,
+    "min_word_precision": 0.9936,
+    "min_word_order": 1.0,
+    "blocks": 92,
+    "images": 3,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     6
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 6,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "NY-Medicaid-Newsletter-Summer-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/NY-Medicaid-Newsletter-Summer-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/NY-Medicaid-Newsletter-Summer-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "3ca21831822fedbd0a28c1da03c982671b37d9bc3a0d19abac90334d4856df1f",
+    "source_bytes": 2140800,
+    "source_modified": "2026-09-20T22:32:28+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.7",
+     "creator": "Adobe InDesign 17.3 (Macintosh)",
+     "creationDate": "D:20220629124746-05'00'",
+     "modDate": "D:20220629124746-05'00'",
+     "title": ""
+    },
+    "pages": 6,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/NY-Medicaid-Newsletter-Summer-2022-ES.json",
+     "sha256": "c13ae313e8ae230c64e303c712183b51e7794d279b3052d607b1576318c91ed9",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/NY-Medicaid-Newsletter-Summer-2022-ES.html",
+     "sha256": "2b9782f1f34c8f78eed042c11bd753290ab0400b8aba3162b148bf24e4c164a4"
+    },
+    "processed_at": "2026-12-01T06:58:55+00:00",
+    "processing_time": {
+     "wall_s": 1.323,
+     "cpu_s": 1.246,
+     "parse_s": 0.614,
+     "render_s": 0.532,
+     "check_s": 0.176,
+     "pages": 6,
+     "s_per_page": 0.2205,
+     "recorded_at": "2026-12-01T06:57:36+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9969,
+    "min_word_order": 1.0,
+    "blocks": 83,
+    "images": 4,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     6
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": [
+     6
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 6,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "OH-Medicaid-Newsletter-Summer-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/OH-Medicaid-Newsletter-Summer-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/OH-Medicaid-Newsletter-Summer-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "283fd7970c35db98ee08f821eee41763c907d0cd6d7b26b6808c327b871afe44",
+    "source_bytes": 1917461,
+    "source_modified": "2026-09-20T22:35:14+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.7",
+     "creator": "Adobe InDesign 17.3 (Macintosh)",
+     "creationDate": "D:20220719104546-05'00'",
+     "modDate": "D:20220719104546-05'00'",
+     "title": ""
+    },
+    "pages": 6,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/OH-Medicaid-Newsletter-Summer-2022-ES.json",
+     "sha256": "b6d3de87e0a011ba1d82c6155e2befbfb8a22f98a970deb2cdbee56c6814e506",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/OH-Medicaid-Newsletter-Summer-2022-ES.html",
+     "sha256": "d61d884c029c34604e5db772c89fc45edb6eb35e04a7890c05b5c2c63eb45182"
+    },
+    "processed_at": "2026-12-01T06:59:34+00:00",
+    "processing_time": {
+     "wall_s": 1.32,
+     "cpu_s": 1.242,
+     "parse_s": 0.585,
+     "render_s": 0.53,
+     "check_s": 0.199,
+     "pages": 6,
+     "s_per_page": 0.22,
+     "recorded_at": "2026-12-01T06:57:33+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9853,
+    "min_word_precision": 0.9911,
+    "min_word_order": 1.0,
+    "blocks": 95,
+    "images": 3,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     6
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 6,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "TX-ABD-Newsletter-Summer-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/TX-ABD-Newsletter-Summer-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/TX-ABD-Newsletter-Summer-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "9d1efab73ffe98f317e458f1559847b041f96ad2820b2c0b74b7e57f1f506731",
+    "source_bytes": 1445522,
+    "source_modified": "2026-09-20T22:39:50+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.7",
+     "creator": "Adobe InDesign 17.3 (Macintosh)",
+     "creationDate": "D:20220629124823-05'00'",
+     "modDate": "D:20220629124823-05'00'",
+     "title": ""
+    },
+    "pages": 7,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/TX-ABD-Newsletter-Summer-2022-ES.json",
+     "sha256": "ca44935781f6808cde229af93d25db5cf387d763aaa3371863a938d9618cc250",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/TX-ABD-Newsletter-Summer-2022-ES.html",
+     "sha256": "65876674d705ce03348a4501b3af572e01b98a2095486b79774e533ae2fe9291"
+    },
+    "processed_at": "2026-12-01T06:58:59+00:00",
+    "processing_time": {
+     "wall_s": 0.872,
+     "cpu_s": 0.836,
+     "parse_s": 0.381,
+     "render_s": 0.336,
+     "check_s": 0.153,
+     "pages": 7,
+     "s_per_page": 0.1245,
+     "recorded_at": "2026-12-01T06:57:26+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9857,
+    "min_word_precision": 0.9857,
+    "min_word_order": 1.0,
+    "blocks": 88,
+    "images": 5,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     6,
+     7
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 7,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "TX-Medicaid-Newsletter-Summer-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/TX-Medicaid-Newsletter-Summer-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/TX-Medicaid-Newsletter-Summer-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "29dde69f480f33a1adc327c816fec18f69127e3e564f535a6a9cb6ab98494040",
+    "source_bytes": 2038362,
+    "source_modified": "2026-09-20T22:39:11+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.7",
+     "creator": "Adobe InDesign 17.3 (Macintosh)",
+     "creationDate": "D:20220629124923-05'00'",
+     "modDate": "D:20220629124923-05'00'",
+     "title": ""
+    },
+    "pages": 7,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/TX-Medicaid-Newsletter-Summer-2022-ES.json",
+     "sha256": "1d91e85f40112663e59f06620de84aa66ccf21b404921960528ac5218301dcf6",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/TX-Medicaid-Newsletter-Summer-2022-ES.html",
+     "sha256": "f02ae454f32099e3080703aaa046a5ee17d4f74748d3e6157138f34a7c7696ee"
+    },
+    "processed_at": "2026-12-01T06:59:00+00:00",
+    "processing_time": {
+     "wall_s": 1.438,
+     "cpu_s": 1.363,
+     "parse_s": 0.683,
+     "render_s": 0.581,
+     "check_s": 0.172,
+     "pages": 7,
+     "s_per_page": 0.2055,
+     "recorded_at": "2026-12-01T06:57:35+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9857,
+    "min_word_precision": 0.9857,
+    "min_word_order": 1.0,
+    "blocks": 87,
+    "images": 4,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     6,
+     7
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 7,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "WA-Medicaid-Newsletter-Summer-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/WA-Medicaid-Newsletter-Summer-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/WA-Medicaid-Newsletter-Summer-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "1d263e5a6521810ca52279ff92914c18b0edd6baf4d20d2ae5039a02b23984d6",
+    "source_bytes": 1960061,
+    "source_modified": "2026-09-20T22:42:31+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.7",
+     "creator": "Adobe InDesign 17.3 (Macintosh)",
+     "creationDate": "D:20220719104751-05'00'",
+     "modDate": "D:20220719104751-05'00'",
+     "title": ""
+    },
+    "pages": 7,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/WA-Medicaid-Newsletter-Summer-2022-ES.json",
+     "sha256": "6502373881e619f460162c30a5406c864a0147d6aae7fc9740e50ee19299ef9f",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/WA-Medicaid-Newsletter-Summer-2022-ES.html",
+     "sha256": "20441aa945c844dd6b9782b3b5a7a03754c6021c4d1ef14508248b5ce74d59e2"
+    },
+    "processed_at": "2026-12-01T06:59:00+00:00",
+    "processing_time": {
+     "wall_s": 1.401,
+     "cpu_s": 1.284,
+     "parse_s": 0.596,
+     "render_s": 0.583,
+     "check_s": 0.22,
+     "pages": 7,
+     "s_per_page": 0.2001,
+     "recorded_at": "2026-12-01T06:57:28+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 109,
+    "images": 5,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     7
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": [
+     7
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 7,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "WI-Medicaid-Newsletter-Summer-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/WI-Medicaid-Newsletter-Summer-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/WI-Medicaid-Newsletter-Summer-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "d85389e78ffcc2d79d75ebaf9c6d4bd220f24160272d9db86574b06713f59ff0",
+    "source_bytes": 1820200,
+    "source_modified": "2026-09-20T22:45:17+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.7",
+     "creator": "Adobe InDesign 17.3 (Macintosh)",
+     "creationDate": "D:20220810134412-05'00'",
+     "modDate": "D:20220810134412-05'00'",
+     "title": ""
+    },
+    "pages": 6,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/WI-Medicaid-Newsletter-Summer-2022-ES.json",
+     "sha256": "abcb662f6836689b44684ee352de220c5b1d17e3b67a89b43e391dbceb13a766",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/WI-Medicaid-Newsletter-Summer-2022-ES.html",
+     "sha256": "a977e15981a4efa1b0aa09594d2e11c4c5741be63097ecf5cb6b586e0d46602c"
+    },
+    "processed_at": "2026-12-01T06:59:10+00:00",
+    "processing_time": {
+     "wall_s": 1.383,
+     "cpu_s": 1.314,
+     "parse_s": 0.627,
+     "render_s": 0.57,
+     "check_s": 0.184,
+     "pages": 6,
+     "s_per_page": 0.2306,
+     "recorded_at": "2026-12-01T06:57:34+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.9808,
+    "blocks": 79,
+    "images": 4,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 6,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "AZ-Medicaid-Newsletter-Winter-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/AZ-Medicaid-Newsletter-Winter-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/AZ-Medicaid-Newsletter-Winter-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "fb3f682e943fe7871326fecfc5002a28518b8faa809df88ec5bfc70bb39fcd2c",
+    "source_bytes": 2202879,
+    "source_modified": "2026-09-20T22:18:21+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0",
+     "creator": "Adobe InDesign 16.4 (Macintosh)",
+     "creationDate": "D:20220324141003-05'00'",
+     "modDate": "D:20220324141003-05'00'",
+     "title": ""
+    },
+    "pages": 9,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/AZ-Medicaid-Newsletter-Winter-2022-ES.json",
+     "sha256": "3178dfd1b2e5069f521afd37b1b0cd672ddf47bc10048f2ae2b5d41854fcd1df",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/AZ-Medicaid-Newsletter-Winter-2022-ES.html",
+     "sha256": "2be1a8091e43f1f7f4c9b4106536e045ad511ba1b8ff8e9e7810d14c896ca30d"
+    },
+    "processed_at": "2026-12-01T06:59:38+00:00",
+    "processing_time": {
+     "wall_s": 1.421,
+     "cpu_s": 1.334,
+     "parse_s": 0.572,
+     "render_s": 0.548,
+     "check_s": 0.299,
+     "pages": 9,
+     "s_per_page": 0.1579,
+     "recorded_at": "2026-12-01T06:57:46+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 133,
+    "images": 9,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MO-AMC-Medicaid-Newsletter-Winter-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/MO-AMC-Medicaid-Newsletter-Winter-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/MO-AMC-Medicaid-Newsletter-Winter-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "b50d196ba44f8c912c51f409b4337783efd91aa2661a277b7dd152b3c0ede9b3",
+    "source_bytes": 2310425,
+    "source_modified": "2026-09-20T22:29:59+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0",
+     "creator": "Adobe InDesign 16.4 (Macintosh)",
+     "creationDate": "D:20220103162330-06'00'",
+     "modDate": "D:20220103162330-06'00'",
+     "title": ""
+    },
+    "pages": 8,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/MO-AMC-Medicaid-Newsletter-Winter-2022-ES.json",
+     "sha256": "1276162bf915cacf659eb1bf7aee2a999a75ff65e8fcb9041a239b256489a8a8",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MO-AMC-Medicaid-Newsletter-Winter-2022-ES.html",
+     "sha256": "9023beebba8731093e6b47ea962dafb7bcac1d50517037be235530c89c0173bb"
+    },
+    "processed_at": "2026-12-01T06:59:39+00:00",
+    "processing_time": {
+     "wall_s": 1.176,
+     "cpu_s": 1.131,
+     "parse_s": 0.504,
+     "render_s": 0.434,
+     "check_s": 0.237,
+     "pages": 8,
+     "s_per_page": 0.147,
+     "recorded_at": "2026-12-01T06:57:52+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9985,
+    "min_word_order": 1.0,
+    "blocks": 118,
+    "images": 10,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     6,
+     7
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": [
+     6,
+     7
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 8,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MS-CHIP-Newsletter-Winter-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/MS-CHIP-Newsletter-Winter-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/MS-CHIP-Newsletter-Winter-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "00907216548a9244ce70708a9a3d4ff98ca7b4d5429b98c41f6943d82de955b6",
+    "source_bytes": 1798207,
+    "source_modified": "2026-09-20T22:29:31+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0",
+     "creator": "Adobe InDesign 16.4 (Macintosh)",
+     "creationDate": "D:20220103162751-06'00'",
+     "modDate": "D:20220103162752-06'00'",
+     "title": ""
+    },
+    "pages": 7,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/MS-CHIP-Newsletter-Winter-2022-ES.json",
+     "sha256": "961237c79686d8632c6a4fcc181392426d006ede012e1c84cb5af69de4b0b500",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MS-CHIP-Newsletter-Winter-2022-ES.html",
+     "sha256": "920b2102eda1b36b286755c44b9f049c1c7dced5ddbfa4fd35d5ad50db9fc5b0"
+    },
+    "processed_at": "2026-12-01T06:59:06+00:00",
+    "processing_time": {
+     "wall_s": 1.199,
+     "cpu_s": 1.163,
+     "parse_s": 0.536,
+     "render_s": 0.461,
+     "check_s": 0.201,
+     "pages": 7,
+     "s_per_page": 0.1713,
+     "recorded_at": "2026-12-01T06:57:42+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9992,
+    "min_word_order": 1.0,
+    "blocks": 101,
+    "images": 3,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     6
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": [
+     6
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 7,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MS-Medicaid-Newsletter-Winter-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/MS-Medicaid-Newsletter-Winter-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/MS-Medicaid-Newsletter-Winter-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "a7dd0f27bd8a0062c18751ddc34b5783d7484d6f993acde939dbe0b0d9730e94",
+    "source_bytes": 1862345,
+    "source_modified": "2026-09-20T22:29:32+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0",
+     "creator": "Adobe InDesign 16.4 (Macintosh)",
+     "creationDate": "D:20220103162656-06'00'",
+     "modDate": "D:20220103162656-06'00'",
+     "title": ""
+    },
+    "pages": 7,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/MS-Medicaid-Newsletter-Winter-2022-ES.json",
+     "sha256": "fe3f95315dea3d6c6aaea34bb59ee99fb143f35eab85bfc34d0d9eda7c06bf38",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MS-Medicaid-Newsletter-Winter-2022-ES.html",
+     "sha256": "fcce0959adeede49e4296f258259368fe065df90ed17d741c94d4c6c9a0a7f8d"
+    },
+    "processed_at": "2026-12-01T06:59:14+00:00",
+    "processing_time": {
+     "wall_s": 1.092,
+     "cpu_s": 1.04,
+     "parse_s": 0.45,
+     "render_s": 0.419,
+     "check_s": 0.222,
+     "pages": 7,
+     "s_per_page": 0.156,
+     "recorded_at": "2026-12-01T06:57:43+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9992,
+    "min_word_order": 1.0,
+    "blocks": 98,
+    "images": 5,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     6
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": [
+     6
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 7,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "NJ-Medicaid-Newsletter-Winter-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/NJ-Medicaid-Newsletter-Winter-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/NJ-Medicaid-Newsletter-Winter-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "3869f8b7998ae02fb5ac617c9c76f0b7071f2806c284f5c31651f5a764c52f97",
+    "source_bytes": 460183,
+    "source_modified": "2026-09-20T22:31:21+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0",
+     "creator": "Adobe InDesign 16.4 (Macintosh)",
+     "creationDate": "D:20220103162940-06'00'",
+     "modDate": "D:20220103162941-06'00'",
+     "title": ""
+    },
+    "pages": 6,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/NJ-Medicaid-Newsletter-Winter-2022-ES.json",
+     "sha256": "f25f82bb140fc66e8cf5cb49c61dd4795306f2e851354953237602c05ff516d5",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/NJ-Medicaid-Newsletter-Winter-2022-ES.html",
+     "sha256": "ea9c9b03eada54bd6cdaa2be5872648ba523b81072477d2aa221b7cba549e2f4"
+    },
+    "processed_at": "2026-12-01T06:59:09+00:00",
+    "processing_time": {
+     "wall_s": 0.621,
+     "cpu_s": 0.599,
+     "parse_s": 0.268,
+     "render_s": 0.271,
+     "check_s": 0.08,
+     "pages": 6,
+     "s_per_page": 0.1034,
+     "recorded_at": "2026-12-01T06:57:45+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9873,
+    "min_word_precision": 0.9936,
+    "min_word_order": 1.0,
+    "blocks": 96,
+    "images": 4,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     6
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 6,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "PA-Medicaid-Newsletter-Winter-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/PA-Medicaid-Newsletter-Winter-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/PA-Medicaid-Newsletter-Winter-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "5acb0e948ca232af89f621c168f49b502942f260a0bea1c2210982a94b4c93e8",
+    "source_bytes": 1648679,
+    "source_modified": "2026-09-20T22:35:56+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0",
+     "creator": "Adobe InDesign 16.4 (Macintosh)",
+     "creationDate": "D:20220415161012-05'00'",
+     "modDate": "D:20220415161012-05'00'",
+     "title": ""
+    },
+    "pages": 5,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/PA-Medicaid-Newsletter-Winter-2022-ES.json",
+     "sha256": "99a74774aa02f3cb3179d61e9e17a4f6eb98a415ef6977cc2b5d9e1f433b77d1",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/PA-Medicaid-Newsletter-Winter-2022-ES.html",
+     "sha256": "8d83dc3cfffbc824bab71e236250c7d39b66c5ac58c70442a5c935a83dee1602"
+    },
+    "processed_at": "2026-12-01T06:59:18+00:00",
+    "processing_time": {
+     "wall_s": 1.07,
+     "cpu_s": 0.957,
+     "parse_s": 0.432,
+     "render_s": 0.45,
+     "check_s": 0.186,
+     "pages": 5,
+     "s_per_page": 0.214,
+     "recorded_at": "2026-12-01T06:57:55+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 80,
+    "images": 5,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 5,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "RI-Medicaid-Newsletter-Winter-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/RI-Medicaid-Newsletter-Winter-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/RI-Medicaid-Newsletter-Winter-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "0e8b42e9bdce30f330f053964a0c137f10ee29e77d16baae26bafd90781300a2",
+    "source_bytes": 2118061,
+    "source_modified": "2026-09-20T22:36:21+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0",
+     "creator": "Adobe InDesign 16.4 (Macintosh)",
+     "creationDate": "D:20220103163057-06'00'",
+     "modDate": "D:20220103163057-06'00'",
+     "title": ""
+    },
+    "pages": 6,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/RI-Medicaid-Newsletter-Winter-2022-ES.json",
+     "sha256": "bf497147fae2ce92a9e142d1ee690af56dc29ce2f8cb380fe0e208c0eaf8ae02",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/RI-Medicaid-Newsletter-Winter-2022-ES.html",
+     "sha256": "2e5e3d72d613c80304313915769c5d860c0901115f41f5b25e1fa196dbf2dd6d"
+    },
+    "processed_at": "2026-12-01T06:59:50+00:00",
+    "processing_time": {
+     "wall_s": 1.125,
+     "cpu_s": 1.093,
+     "parse_s": 0.443,
+     "render_s": 0.451,
+     "check_s": 0.229,
+     "pages": 6,
+     "s_per_page": 0.1875,
+     "recorded_at": "2026-12-01T06:57:56+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9991,
+    "min_word_order": 1.0,
+    "blocks": 99,
+    "images": 8,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     6
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": [
+     6
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 6,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "TX-Medicaid-Newsletter-Winter-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/TX-Medicaid-Newsletter-Winter-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/TX-Medicaid-Newsletter-Winter-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "fa00116de88113585724f7d4e494d99aa7c16dbfe965c841c86a9ee748abc37c",
+    "source_bytes": 2324964,
+    "source_modified": "2026-09-20T22:39:12+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0",
+     "creator": "Adobe InDesign 16.4 (Macintosh)",
+     "creationDate": "D:20220103163204-06'00'",
+     "modDate": "D:20220103163204-06'00'",
+     "title": ""
+    },
+    "pages": 7,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/TX-Medicaid-Newsletter-Winter-2022-ES.json",
+     "sha256": "e05bcee39ae4127fa9fa0b54f69a94a995e8ae679ede09dbdc43d4d645158b58",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/TX-Medicaid-Newsletter-Winter-2022-ES.html",
+     "sha256": "f36a94339de23b66274ed86436037f14a7ca39d921170d3bc45b3400412a0bda"
+    },
+    "processed_at": "2026-12-01T06:59:19+00:00",
+    "processing_time": {
+     "wall_s": 1.165,
+     "cpu_s": 1.091,
+     "parse_s": 0.481,
+     "render_s": 0.418,
+     "check_s": 0.265,
+     "pages": 7,
+     "s_per_page": 0.1665,
+     "recorded_at": "2026-12-01T06:57:38+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9857,
+    "min_word_precision": 0.9857,
+    "min_word_order": 1.0,
+    "blocks": 91,
+    "images": 5,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     6,
+     7
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 7,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "VA-ABD-Newsletter-Winter-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/VA-ABD-Newsletter-Winter-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/VA-ABD-Newsletter-Winter-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "72c117cfea1ba56c959e33aa5442ef26b0b7ee37eae2542ccd332d15fa129333",
+    "source_bytes": 2065393,
+    "source_modified": "2026-09-20T22:40:40+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0",
+     "creator": "Adobe InDesign 16.4 (Macintosh)",
+     "creationDate": "D:20220126154043-06'00'",
+     "modDate": "D:20220126154043-06'00'",
+     "title": ""
+    },
+    "pages": 8,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/VA-ABD-Newsletter-Winter-2022-ES.json",
+     "sha256": "f38652ce90cf18941720a7bb730130991ce854eb457dc1776a858c4e791bcf88",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/VA-ABD-Newsletter-Winter-2022-ES.html",
+     "sha256": "0615edfc8dbb5b5fe31d1cc60775655c2b09ed0c2cda8cb777d0932a81cb4066"
+    },
+    "processed_at": "2026-12-01T06:59:52+00:00",
+    "processing_time": {
+     "wall_s": 1.051,
+     "cpu_s": 0.991,
+     "parse_s": 0.436,
+     "render_s": 0.404,
+     "check_s": 0.21,
+     "pages": 8,
+     "s_per_page": 0.1314,
+     "recorded_at": "2026-12-01T06:57:48+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.98,
+    "min_word_order": 0.992,
+    "blocks": 114,
+    "images": 7,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     6,
+     7
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": [
+     6,
+     7
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 8,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "WA-Medicaid-Newsletter-Winter-2022-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/WA-Medicaid-Newsletter-Winter-2022-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/WA-Medicaid-Newsletter-Winter-2022-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "f3adacf62a6c46ea8314ad631babf028c0ab48b703268eb9868cc6d7a1816bfa",
+    "source_bytes": 2306447,
+    "source_modified": "2026-09-20T22:42:32+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0",
+     "creator": "Adobe InDesign 16.4 (Macintosh)",
+     "creationDate": "D:20220103163221-06'00'",
+     "modDate": "D:20220103163221-06'00'",
+     "title": ""
+    },
+    "pages": 7,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/WA-Medicaid-Newsletter-Winter-2022-ES.json",
+     "sha256": "164ee83971d1291f40010ade16b4d3c4d4ab15cade201076cd3423939e5a7bc5",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/WA-Medicaid-Newsletter-Winter-2022-ES.html",
+     "sha256": "e9a1bf14bc5ccaf848525441bcc9a59104fb68abf19ca14c3aecf3fd26d3c980"
+    },
+    "processed_at": "2026-12-01T06:59:27+00:00",
+    "processing_time": {
+     "wall_s": 1.485,
+     "cpu_s": 1.393,
+     "parse_s": 0.669,
+     "render_s": 0.563,
+     "check_s": 0.252,
+     "pages": 7,
+     "s_per_page": 0.2122,
+     "recorded_at": "2026-12-01T06:58:02+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 111,
+    "images": 7,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     7
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": [
+     7
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 7,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "AZ-ABD-Newsletter-Spring-2023-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/AZ-ABD-Newsletter-Spring-2023-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/AZ-ABD-Newsletter-Spring-2023-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "52aa6539268f3e4ee80c4dbdd9cf63b50608711c50f115b8206673382fc096b7",
+    "source_bytes": 2165672,
+    "source_modified": "2026-09-20T22:18:57+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 18.2 (Macintosh)",
+     "creationDate": "D:20230407151305-05'00'",
+     "modDate": "D:20230407151305-05'00'",
+     "title": ""
+    },
+    "pages": 9,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/AZ-ABD-Newsletter-Spring-2023-ES.json",
+     "sha256": "c40840a6e6bfd22d4bbb10221bc695e30ff83bdf355f985d6d0baeb0efbcaadf",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/AZ-ABD-Newsletter-Spring-2023-ES.html",
+     "sha256": "6381dff51b02b3bddd3420ebd668adaf50ed0ed9aa2ec0789d9dced145c5d065"
+    },
+    "processed_at": "2026-12-01T06:59:21+00:00",
+    "processing_time": {
+     "wall_s": 1.581,
+     "cpu_s": 1.51,
+     "parse_s": 0.673,
+     "render_s": 0.684,
+     "check_s": 0.223,
+     "pages": 9,
+     "s_per_page": 0.1756,
+     "recorded_at": "2026-12-01T06:57:44+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 141,
+    "images": 7,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "FL-Medicaid-Newsletter-Spring-2023-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/FL-Medicaid-Newsletter-Spring-2023-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/FL-Medicaid-Newsletter-Spring-2023-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "f3cc3c8095a03ecdc6fd2eca89bda497204f932e6632c9d6eb08541d36de7049",
+    "source_bytes": 1848125,
+    "source_modified": "2026-09-20T22:21:30+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 18.2 (Macintosh)",
+     "creationDate": "D:20230427153946-05'00'",
+     "modDate": "D:20230427153946-05'00'",
+     "title": ""
+    },
+    "pages": 9,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/FL-Medicaid-Newsletter-Spring-2023-ES.json",
+     "sha256": "ce15dd1caddd761e92da6560d43e16f0d298d24f7c8ea7dd67807807010ff236",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/FL-Medicaid-Newsletter-Spring-2023-ES.html",
+     "sha256": "ffd503ebee5c949e2b683764ec8eea70748446c113565db57186d6873739d967"
+    },
+    "processed_at": "2026-12-01T06:59:31+00:00",
+    "processing_time": {
+     "wall_s": 1.783,
+     "cpu_s": 1.688,
+     "parse_s": 0.78,
+     "render_s": 0.819,
+     "check_s": 0.183,
+     "pages": 9,
+     "s_per_page": 0.1981,
+     "recorded_at": "2026-12-01T06:57:58+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 142,
+    "images": 7,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MO-Medicaid-Newsletter-Spring-2023-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/MO-Medicaid-Newsletter-Spring-2023-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/MO-Medicaid-Newsletter-Spring-2023-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "3968ace333dda27fe78c567329c758e7b6ea45846e20ea0ab1cf85bad5b4af6c",
+    "source_bytes": 1858980,
+    "source_modified": "2026-09-20T22:30:01+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 18.2 (Macintosh)",
+     "creationDate": "D:20230519102822-05'00'",
+     "modDate": "D:20230519102822-05'00'",
+     "title": ""
+    },
+    "pages": 10,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/MO-Medicaid-Newsletter-Spring-2023-ES.json",
+     "sha256": "b418db6cfe106a2d3dfa290762fd38f45cd8f51ecac5c0f043a0037258213efe",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MO-Medicaid-Newsletter-Spring-2023-ES.html",
+     "sha256": "b9c7618699f221f580281a7f5f924dbc7779180ae1e69fe0f01e797d02fbd213"
+    },
+    "processed_at": "2026-12-01T06:59:32+00:00",
+    "processing_time": {
+     "wall_s": 1.326,
+     "cpu_s": 1.254,
+     "parse_s": 0.609,
+     "render_s": 0.531,
+     "check_s": 0.185,
+     "pages": 10,
+     "s_per_page": 0.1326,
+     "recorded_at": "2026-12-01T06:57:58+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9985,
+    "min_word_order": 1.0,
+    "blocks": 168,
+    "images": 9,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     8,
+     9
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "character_metric_pages": [
+     8,
+     9
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 10,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MS-CHIP-Newsletter-Spring-2023-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/MS-CHIP-Newsletter-Spring-2023-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/MS-CHIP-Newsletter-Spring-2023-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "2e4bbe03479082e1edcbd20b7d76c8c1c63fa5553766623237b719edb208468f",
+    "source_bytes": 1199581,
+    "source_modified": "2026-09-20T22:29:33+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 18.2 (Macintosh)",
+     "creationDate": "D:20230519102041-05'00'",
+     "modDate": "D:20230519102041-05'00'",
+     "title": ""
+    },
+    "pages": 9,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/MS-CHIP-Newsletter-Spring-2023-ES.json",
+     "sha256": "3e18792f5078f2f934411ce431dfff991f49b6fc43d85ec5359990273788f627",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MS-CHIP-Newsletter-Spring-2023-ES.html",
+     "sha256": "b0b814c02335f9cd8b41c0786a149f1a1e8565297720ed7b27fda949581385f0"
+    },
+    "processed_at": "2026-12-01T06:59:36+00:00",
+    "processing_time": {
+     "wall_s": 1.144,
+     "cpu_s": 1.106,
+     "parse_s": 0.508,
+     "render_s": 0.485,
+     "check_s": 0.149,
+     "pages": 9,
+     "s_per_page": 0.1271,
+     "recorded_at": "2026-12-01T06:57:48+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9992,
+    "min_word_order": 1.0,
+    "blocks": 136,
+    "images": 4,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     8
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "character_metric_pages": [
+     8
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MS-Medicaid-Newsletter-Spring-2023-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/MS-Medicaid-Newsletter-Spring-2023-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/MS-Medicaid-Newsletter-Spring-2023-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "6bdaa716f8eff0822c209819e9e5a2b4775443a52a92192d1ec065022f6e86c4",
+    "source_bytes": 1761831,
+    "source_modified": "2026-09-20T22:29:35+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 18.2 (Macintosh)",
+     "creationDate": "D:20230519101935-05'00'",
+     "modDate": "D:20230519101935-05'00'",
+     "title": ""
+    },
+    "pages": 9,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/MS-Medicaid-Newsletter-Spring-2023-ES.json",
+     "sha256": "593256c2e638bbd4822cd5f7a4290b8a80260ec5704d6e96e6d997c470c6d671",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MS-Medicaid-Newsletter-Spring-2023-ES.html",
+     "sha256": "9793cb32e2901ecf35e6d309ce974882e0ecc1abca55b108b45b7875478cbd02"
+    },
+    "processed_at": "2026-12-01T07:00:01+00:00",
+    "processing_time": {
+     "wall_s": 1.348,
+     "cpu_s": 1.268,
+     "parse_s": 0.641,
+     "render_s": 0.53,
+     "check_s": 0.175,
+     "pages": 9,
+     "s_per_page": 0.1498,
+     "recorded_at": "2026-12-01T06:57:56+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9992,
+    "min_word_order": 1.0,
+    "blocks": 133,
+    "images": 3,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     8
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "character_metric_pages": [
+     8
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "NY-Medicaid-Newsletter-Spring-2023-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/NY-Medicaid-Newsletter-Spring-2023-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/NY-Medicaid-Newsletter-Spring-2023-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "ff7080f7bcb80e39fd6030601752db91cbbb999ef751d2364f24539b8ef55bfb",
+    "source_bytes": 2070493,
+    "source_modified": "2026-09-20T22:32:37+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.7",
+     "creator": "Adobe InDesign 17.4 (Macintosh)",
+     "creationDate": "D:20230519102307-05'00'",
+     "modDate": "D:20230519102307-05'00'",
+     "title": ""
+    },
+    "pages": 8,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/NY-Medicaid-Newsletter-Spring-2023-ES.json",
+     "sha256": "843ef1b8a1f37073612f235fabae8d0cd0c00eff8a938c0b49a46697bf5b5e26",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/NY-Medicaid-Newsletter-Spring-2023-ES.html",
+     "sha256": "aad3c4e4b78c4275e84b4caf0be67312111e19cbdcb704faa6966e4c75bf3530"
+    },
+    "processed_at": "2026-12-01T06:59:42+00:00",
+    "processing_time": {
+     "wall_s": 1.508,
+     "cpu_s": 1.371,
+     "parse_s": 0.642,
+     "render_s": 0.629,
+     "check_s": 0.236,
+     "pages": 8,
+     "s_per_page": 0.1885,
+     "recorded_at": "2026-12-01T06:57:55+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9969,
+    "min_word_order": 1.0,
+    "blocks": 117,
+    "images": 5,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     8
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "character_metric_pages": [
+     8
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 8,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "RI-Medicaid-Newsletter-Spring-2023-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/RI-Medicaid-Newsletter-Spring-2023-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/RI-Medicaid-Newsletter-Spring-2023-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "df2aab602ebb27f3847960a93f61cf2ced12411a1e291731e14ed477d3805a87",
+    "source_bytes": 1770326,
+    "source_modified": "2026-09-20T22:36:20+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.7",
+     "creator": "Adobe InDesign 17.4 (Macintosh)",
+     "creationDate": "D:20230519102444-05'00'",
+     "modDate": "D:20230519102444-05'00'",
+     "title": ""
+    },
+    "pages": 8,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/RI-Medicaid-Newsletter-Spring-2023-ES.json",
+     "sha256": "dd06da31c82c92cb33a6bccfffd8048751416250e897d3286373cd8c6bb96e03",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/RI-Medicaid-Newsletter-Spring-2023-ES.html",
+     "sha256": "b4c6b7ae176e30d65a8ac98283f42a77dbd110ceb6a903e02eb0cf915d53da22"
+    },
+    "processed_at": "2026-12-01T06:59:37+00:00",
+    "processing_time": {
+     "wall_s": 1.371,
+     "cpu_s": 1.293,
+     "parse_s": 0.569,
+     "render_s": 0.59,
+     "check_s": 0.211,
+     "pages": 8,
+     "s_per_page": 0.1714,
+     "recorded_at": "2026-12-01T06:58:01+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9991,
+    "min_word_order": 1.0,
+    "blocks": 133,
+    "images": 6,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     8
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "character_metric_pages": [
+     8
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 8,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "TX-Medicaid-Newsletter-Spring-2023-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/TX-Medicaid-Newsletter-Spring-2023-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/TX-Medicaid-Newsletter-Spring-2023-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "2cb689b850a37ac22855ab093ed6b0773d425be3e264218785a10e1dd720db3d",
+    "source_bytes": 1874989,
+    "source_modified": "2026-09-20T22:39:12+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.7",
+     "creator": "Adobe InDesign 17.4 (Macintosh)",
+     "creationDate": "D:20230406154607-05'00'",
+     "modDate": "D:20230518202646-05'00'",
+     "title": ""
+    },
+    "pages": 9,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/TX-Medicaid-Newsletter-Spring-2023-ES.json",
+     "sha256": "0da0ab713ac601ab7c9043bf2721437c0606476c7cdfc0206e8bcc145706411a",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/TX-Medicaid-Newsletter-Spring-2023-ES.html",
+     "sha256": "c9c3d2db2bf9962da077e821e7a08587a2578ec5b5dc3142971192bd69229bb1"
+    },
+    "processed_at": "2026-12-01T06:59:40+00:00",
+    "processing_time": {
+     "wall_s": 1.492,
+     "cpu_s": 1.371,
+     "parse_s": 0.67,
+     "render_s": 0.578,
+     "check_s": 0.243,
+     "pages": 9,
+     "s_per_page": 0.1658,
+     "recorded_at": "2026-12-01T06:58:02+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9857,
+    "min_word_precision": 0.9857,
+    "min_word_order": 1.0,
+    "blocks": 124,
+    "images": 4,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     8,
+     9
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "VA-Medicaid-Newsletter-Spring-2023-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/VA-Medicaid-Newsletter-Spring-2023-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/VA-Medicaid-Newsletter-Spring-2023-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "4cbb8a1883f1d905bbaab1516d9dd4cf06248ea6c4d2a02fe433abf21d5d2b50",
+    "source_bytes": 1909410,
+    "source_modified": "2026-09-20T22:40:41+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 18.2 (Macintosh)",
+     "creationDate": "D:20230524144302-05'00'",
+     "modDate": "D:20230524145110-05'00'",
+     "title": ""
+    },
+    "pages": 10,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/VA-Medicaid-Newsletter-Spring-2023-ES.json",
+     "sha256": "7d6c5dc542b3aee96f1de4a4e6b64902a1b47eff38a73f66e2e9a33c13830b2f",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/VA-Medicaid-Newsletter-Spring-2023-ES.html",
+     "sha256": "b113c3d7abacb0332d3b99321004109d52ce331dbb40cc7e30f2b4796c7d98d7"
+    },
+    "processed_at": "2026-12-01T07:00:04+00:00",
+    "processing_time": {
+     "wall_s": 1.588,
+     "cpu_s": 1.455,
+     "parse_s": 0.686,
+     "render_s": 0.699,
+     "check_s": 0.202,
+     "pages": 10,
+     "s_per_page": 0.1588,
+     "recorded_at": "2026-12-01T06:58:04+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9841,
+    "min_word_order": 0.992,
+    "blocks": 161,
+    "images": 6,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     8,
+     9
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "character_metric_pages": [
+     8,
+     9
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 10,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "WA-Medicaid-Newsletter-Spring-2023-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/WA-Medicaid-Newsletter-Spring-2023-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/WA-Medicaid-Newsletter-Spring-2023-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "cc552f3e9296c061aca2d7b345fc9f819aaa5c5b26454de38aa0e1e4d1443413",
+    "source_bytes": 2505691,
+    "source_modified": "2026-09-20T22:42:39+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.7",
+     "creator": "Adobe InDesign 17.4 (Macintosh)",
+     "creationDate": "D:20230329100647-05'00'",
+     "modDate": "D:20230329100647-05'00'",
+     "title": ""
+    },
+    "pages": 9,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/WA-Medicaid-Newsletter-Spring-2023-ES.json",
+     "sha256": "1f9366402b1d590301cb1c09c130c84b96413f0cc18fc0cd49dc512505bd1a4a",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/WA-Medicaid-Newsletter-Spring-2023-ES.html",
+     "sha256": "c85a3cff38c2d6a11f5b6b8a39277feef8c26228631bd253e7fe95c731299dc7"
+    },
+    "processed_at": "2026-12-01T06:59:47+00:00",
+    "processing_time": {
+     "wall_s": 1.654,
+     "cpu_s": 1.618,
+     "parse_s": 0.75,
+     "render_s": 0.667,
+     "check_s": 0.236,
+     "pages": 9,
+     "s_per_page": 0.1838,
+     "recorded_at": "2026-12-01T06:58:05+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9922,
+    "min_word_precision": 0.9961,
+    "min_word_order": 1.0,
+    "blocks": 175,
+    "images": 4,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     5
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "AZ-ABD-Newsletter-Summer-2023-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/summer/AZ-ABD-Newsletter-Summer-2023-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/summer/AZ-ABD-Newsletter-Summer-2023-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "4d3f1304b04efc24bb70e285291e08574c6975fb19f5e8fc87714206a73b9ab9",
+    "source_bytes": 571160,
+    "source_modified": "2026-09-20T22:18:59+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 18.5 (Macintosh)",
+     "creationDate": "D:20231017160342-05'00'",
+     "modDate": "D:20231017160342-05'00'",
+     "title": ""
+    },
+    "pages": 5,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/AZ-ABD-Newsletter-Summer-2023-ES.json",
+     "sha256": "0e4d24880d181b2b0badf5a19ad4ded654e9c362ee1d13166ff48c4299828501",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/AZ-ABD-Newsletter-Summer-2023-ES.html",
+     "sha256": "5554c66a2161d09cf33d9f9a81b5376378b406bc71004e39866ea01288b7ae63"
+    },
+    "processed_at": "2026-12-01T06:59:41+00:00",
+    "processing_time": {
+     "wall_s": 0.586,
+     "cpu_s": 0.574,
+     "parse_s": 0.241,
+     "render_s": 0.268,
+     "check_s": 0.075,
+     "pages": 5,
+     "s_per_page": 0.1172,
+     "recorded_at": "2026-12-01T06:58:08+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 89,
+    "images": 5,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 5,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "AZ-Medicaid-Newsletter-Summer-2023-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/summer/AZ-Medicaid-Newsletter-Summer-2023-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/summer/AZ-Medicaid-Newsletter-Summer-2023-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "634b304132469d6b9ec3d2e017dfe5dee6ff7a62de019b51bd4b162bb765c805",
+    "source_bytes": 560765,
+    "source_modified": "2026-09-20T22:18:23+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 18.5 (Macintosh)",
+     "creationDate": "D:20231017160327-05'00'",
+     "modDate": "D:20231017160327-05'00'",
+     "title": ""
+    },
+    "pages": 5,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/AZ-Medicaid-Newsletter-Summer-2023-ES.json",
+     "sha256": "e4a707d606689cfc83fd0b7e68588f2a24bed3a4305fcc377b569063a42899be",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/AZ-Medicaid-Newsletter-Summer-2023-ES.html",
+     "sha256": "b6470c7c4daabf84fd6c7f8ceec9faecb5d7caee25cd1639dddd004f3b5c25e0"
+    },
+    "processed_at": "2026-12-01T06:59:42+00:00",
+    "processing_time": {
+     "wall_s": 0.615,
+     "cpu_s": 0.592,
+     "parse_s": 0.261,
+     "render_s": 0.269,
+     "check_s": 0.084,
+     "pages": 5,
+     "s_per_page": 0.123,
+     "recorded_at": "2026-12-01T06:58:05+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 89,
+    "images": 5,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 5,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MO-Medicaid-Newsletter-Summer-2023-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/summer/MO-Medicaid-Newsletter-Summer-2023-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/summer/MO-Medicaid-Newsletter-Summer-2023-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "415fa539e990b8519152b91f823d10fb2a1eccbe2a79ebece215178bb9d7177f",
+    "source_bytes": 1286560,
+    "source_modified": "2026-09-20T22:30:01+00:00",
+    "pdf_metadata": {
+     "producer": "iLovePDF",
+     "creator": "",
+     "creationDate": "",
+     "modDate": "D:20230828191934Z",
+     "title": ""
+    },
+    "pages": 8,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/MO-Medicaid-Newsletter-Summer-2023-ES.json",
+     "sha256": "3ea9daf3dd2d07d4da058f7ec7a64813babe014b46aee9487ea603772be98370",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MO-Medicaid-Newsletter-Summer-2023-ES.html",
+     "sha256": "2349965e8fc23a17992460f9449c00c281a9b716e7f4aa0a444c513af0915493"
+    },
+    "processed_at": "2026-12-01T07:00:05+00:00",
+    "processing_time": {
+     "wall_s": 0.758,
+     "cpu_s": 0.735,
+     "parse_s": 0.319,
+     "render_s": 0.307,
+     "check_s": 0.131,
+     "pages": 8,
+     "s_per_page": 0.0948,
+     "recorded_at": "2026-12-01T06:58:09+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9985,
+    "min_word_order": 1.0,
+    "blocks": 121,
+    "images": 9,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     6,
+     7
+    ],
+    "two_column_pages": [
+     1,
+     3,
+     4
+    ],
+    "character_metric_pages": [
+     6,
+     7
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 8,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "NJ-Medicaid-Newsletter-Summer-2023-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/summer/NJ-Medicaid-Newsletter-Summer-2023-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/summer/NJ-Medicaid-Newsletter-Summer-2023-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "574d9797385b61d0bc06c426bf0039e97e7e5bf45cfd910ef1a2480d545a2918",
+    "source_bytes": 1799660,
+    "source_modified": "2026-09-20T22:31:24+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 18.5 (Macintosh)",
+     "creationDate": "D:20231024142011-05'00'",
+     "modDate": "D:20231024142011-05'00'",
+     "title": ""
+    },
+    "pages": 8,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/NJ-Medicaid-Newsletter-Summer-2023-ES.json",
+     "sha256": "4310afaf3db6f19edd6afa8462c057733f7fb36c26df6f5bbd97e313b596aa2b",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/NJ-Medicaid-Newsletter-Summer-2023-ES.html",
+     "sha256": "ef557bed9598cbb207ab6b467c22be921bff753e1233a34dd4e4336f32158b16"
+    },
+    "processed_at": "2026-12-01T06:59:52+00:00",
+    "processing_time": {
+     "wall_s": 0.756,
+     "cpu_s": 0.695,
+     "parse_s": 0.252,
+     "render_s": 0.275,
+     "check_s": 0.227,
+     "pages": 8,
+     "s_per_page": 0.0945,
+     "recorded_at": "2026-12-01T06:58:11+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9873,
+    "min_word_precision": 0.9936,
+    "min_word_order": 1.0,
+    "blocks": 128,
+    "images": 6,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     8
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 8,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "KS-ABD-Newsletter-Spring-2024-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/KS-ABD-Newsletter-Spring-2024-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/KS-ABD-Newsletter-Spring-2024-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "bc2747a9c87cb1ba4e2edd8735cea667d42bce610e19e2f3352ec112bf59adc5",
+    "source_bytes": 1746126,
+    "source_modified": "2026-09-20T22:26:20+00:00",
+    "pdf_metadata": {
+     "producer": "iLovePDF",
+     "creator": "",
+     "creationDate": "",
+     "modDate": "D:20240307193330Z",
+     "title": ""
+    },
+    "pages": 8,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/KS-ABD-Newsletter-Spring-2024-ES.json",
+     "sha256": "2326d64b82ed7fd03aaa915e59004d16b6255eae528e595fb60bce4c97e976d2",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/KS-ABD-Newsletter-Spring-2024-ES.html",
+     "sha256": "fcd8ccc6eb91201c9204b4e06cb384252f24d59720cb2a9b0080c61f32711902"
+    },
+    "processed_at": "2026-12-01T06:59:53+00:00",
+    "processing_time": {
+     "wall_s": 1.317,
+     "cpu_s": 1.265,
+     "parse_s": 0.567,
+     "render_s": 0.559,
+     "check_s": 0.181,
+     "pages": 8,
+     "s_per_page": 0.1646,
+     "recorded_at": "2026-12-01T06:58:13+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9899,
+    "min_word_order": 1.0,
+    "blocks": 121,
+    "images": 5,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     8
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "character_metric_pages": [
+     8
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 8,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "KS-CHIP-Newsletter-Spring-2024-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/KS-CHIP-Newsletter-Spring-2024-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/KS-CHIP-Newsletter-Spring-2024-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "8ae65d6719f022794ba973e38024b71c42be92763d69170f3e35236048285297",
+    "source_bytes": 1767507,
+    "source_modified": "2026-09-20T22:26:19+00:00",
+    "pdf_metadata": {
+     "producer": "iLovePDF",
+     "creator": "",
+     "creationDate": "",
+     "modDate": "D:20240307193211Z",
+     "title": ""
+    },
+    "pages": 8,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/KS-CHIP-Newsletter-Spring-2024-ES.json",
+     "sha256": "d0f743843450af075aa865f225e1dda883a8ce17c7b08acd44c3bb4d7fed4bb9",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/KS-CHIP-Newsletter-Spring-2024-ES.html",
+     "sha256": "52c395a27a1facca2aa8bee8d38bbb6c0a34f179f495e3c09190bc3784efc877"
+    },
+    "processed_at": "2026-12-01T06:59:52+00:00",
+    "processing_time": {
+     "wall_s": 1.339,
+     "cpu_s": 1.258,
+     "parse_s": 0.572,
+     "render_s": 0.595,
+     "check_s": 0.17,
+     "pages": 8,
+     "s_per_page": 0.1674,
+     "recorded_at": "2026-12-01T06:58:07+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9899,
+    "min_word_order": 1.0,
+    "blocks": 120,
+    "images": 5,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     8
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "character_metric_pages": [
+     8
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 8,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MO-Medicaid-Newsletter-Spring-2024-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/MO-Medicaid-Newsletter-Spring-2024-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/MO-Medicaid-Newsletter-Spring-2024-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "cfb36b48a46dba39da3c6a2ba81738013e690c337cb1aea9dda9654ccdc2f181",
+    "source_bytes": 1685614,
+    "source_modified": "2026-09-20T22:30:03+00:00",
+    "pdf_metadata": {
+     "producer": "iLovePDF",
+     "creator": "",
+     "creationDate": "D:20240315153513-05'00'",
+     "modDate": "D:20240315153513-05'00'",
+     "title": ""
+    },
+    "pages": 10,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/MO-Medicaid-Newsletter-Spring-2024-ES.json",
+     "sha256": "8b2433631e56926e5d02b0d2ca236afe27654b7193a1ae525ca8731e8396b8d1",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MO-Medicaid-Newsletter-Spring-2024-ES.html",
+     "sha256": "d52607498a11b11cffbe0593bfbcc6184c94ea733265f227e42291c5ebbdb303"
+    },
+    "processed_at": "2026-12-01T06:59:54+00:00",
+    "processing_time": {
+     "wall_s": 1.298,
+     "cpu_s": 1.247,
+     "parse_s": 0.583,
+     "render_s": 0.532,
+     "check_s": 0.181,
+     "pages": 10,
+     "s_per_page": 0.1298,
+     "recorded_at": "2026-12-01T06:58:13+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9985,
+    "min_word_order": 1.0,
+    "blocks": 143,
+    "images": 9,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     8,
+     9
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "character_metric_pages": [
+     8,
+     9
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 10,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "RI-Medicaid-Newsletter-Spring-2024-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/RI-Medicaid-Newsletter-Spring-2024-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/RI-Medicaid-Newsletter-Spring-2024-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "493e1cdd3759337d2b746a9afcc4382c05dc2b6b6367387d1f4dda46479e1320",
+    "source_bytes": 1692339,
+    "source_modified": "2026-09-20T22:36:24+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.2 (Macintosh)",
+     "creationDate": "D:20240312151659-05'00'",
+     "modDate": "D:20240312151659-05'00'",
+     "title": ""
+    },
+    "pages": 8,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/RI-Medicaid-Newsletter-Spring-2024-ES.json",
+     "sha256": "f704634f178248e123a37f26a8e2d16305dbffb5a9b61723b32d0897cfed611c",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/RI-Medicaid-Newsletter-Spring-2024-ES.html",
+     "sha256": "ea3562d86368c3336fbe2775a7cf9b1b264643a9943af12690ab6f3ea33beda5"
+    },
+    "processed_at": "2026-12-01T07:00:06+00:00",
+    "processing_time": {
+     "wall_s": 1.224,
+     "cpu_s": 1.119,
+     "parse_s": 0.546,
+     "render_s": 0.501,
+     "check_s": 0.176,
+     "pages": 8,
+     "s_per_page": 0.153,
+     "recorded_at": "2026-12-01T06:58:14+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9991,
+    "min_word_order": 1.0,
+    "blocks": 128,
+    "images": 6,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     8
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "character_metric_pages": [
+     8
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 8,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "TX-ABD-Newsletter-Spring-2024-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/TX-ABD-Newsletter-Spring-2024-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/TX-ABD-Newsletter-Spring-2024-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "372d66d10f9e82adb9a6f591dbf9ccdb36a24c6da12dc533995011edbc9efa12",
+    "source_bytes": 1705865,
+    "source_modified": "2026-09-20T22:39:56+00:00",
+    "pdf_metadata": {
+     "producer": "iLovePDF",
+     "creator": "",
+     "creationDate": "",
+     "modDate": "D:20240307192904Z",
+     "title": ""
+    },
+    "pages": 9,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/TX-ABD-Newsletter-Spring-2024-ES.json",
+     "sha256": "de47d497df7001eb61f69b97d899d1f5cf7b3a85a0c0ec6a3210377fc152387f",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/TX-ABD-Newsletter-Spring-2024-ES.html",
+     "sha256": "8426b28e7ced63673bcb09653fc39cc3bc6374b4b65c04dfffc763d57c3a6a00"
+    },
+    "processed_at": "2026-12-01T06:59:56+00:00",
+    "processing_time": {
+     "wall_s": 1.236,
+     "cpu_s": 1.126,
+     "parse_s": 0.576,
+     "render_s": 0.477,
+     "check_s": 0.182,
+     "pages": 9,
+     "s_per_page": 0.1374,
+     "recorded_at": "2026-12-01T06:58:14+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9857,
+    "min_word_precision": 0.9857,
+    "min_word_order": 1.0,
+    "blocks": 122,
+    "images": 4,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     8,
+     9
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MO-Medicaid-Newsletter-Winter-2024-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/winter/MO-Medicaid-Newsletter-Winter-2024-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/winter/MO-Medicaid-Newsletter-Winter-2024-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "b1a44c7cfcf722298b7cdc03809b6a68e33bd7cad1207db932ccf6cec79407b7",
+    "source_bytes": 1432121,
+    "source_modified": "2026-09-20T22:30:04+00:00",
+    "pdf_metadata": {
+     "producer": "iLovePDF",
+     "creator": "",
+     "creationDate": "",
+     "modDate": "D:20240108190629Z",
+     "title": ""
+    },
+    "pages": 8,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/MO-Medicaid-Newsletter-Winter-2024-ES.json",
+     "sha256": "942c03b7cba4f8f6f4aae62882ce33d21064ebbc255d68590c0933cd9d795dbe",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MO-Medicaid-Newsletter-Winter-2024-ES.html",
+     "sha256": "096fd9f6969bf995d1bd4ed6fed216b43893acb381202cc442376aa3c7bafacf"
+    },
+    "processed_at": "2026-12-01T06:59:56+00:00",
+    "processing_time": {
+     "wall_s": 0.94,
+     "cpu_s": 0.893,
+     "parse_s": 0.4,
+     "render_s": 0.378,
+     "check_s": 0.16,
+     "pages": 8,
+     "s_per_page": 0.1174,
+     "recorded_at": "2026-12-01T06:58:09+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9985,
+    "min_word_order": 1.0,
+    "blocks": 124,
+    "images": 10,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     6,
+     7
+    ],
+    "two_column_pages": [
+     1,
+     3,
+     4
+    ],
+    "character_metric_pages": [
+     6,
+     7
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 8,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "HI-Medicaid-Newsletter-Winter-2026-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/winter/HI-Medicaid-Newsletter-Winter-2026-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/winter/HI-Medicaid-Newsletter-Winter-2026-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "b19812dea9004ebe9ff3545e65ecc87f6bc4cce0eef0ddaf0d3d99808c05759a",
+    "source_bytes": 3711708,
+    "source_modified": "2026-09-20T22:23:47+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.4 (Macintosh)",
+     "creationDate": "D:20251226081448-06'00'",
+     "modDate": "D:20260304111352-06'00'",
+     "title": ""
+    },
+    "pages": 11,
+    "harness_sha256": "e34d6ac8601bf4bb8a98536e4b4c8c0b8ca4b1f6f2e5b5c37330a4a7a99e03dd",
+    "spec": {
+     "file": "specs/HI-Medicaid-Newsletter-Winter-2026-EN.json",
+     "sha256": "cfaaddc4552087dc7bf1efff411a811dd6a391e3f4bb23b495890b16c6a8eff2",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/HI-Medicaid-Newsletter-Winter-2026-EN.html",
+     "sha256": "aa72e7bb14845413badc1ad8a8c3c55bade06cdd161988300249a242dcfe7123"
+    },
+    "processed_at": "2026-12-01T07:00:07+00:00",
+    "processing_time": {
+     "wall_s": 1.589,
+     "cpu_s": 1.53,
+     "parse_s": 0.643,
+     "render_s": 0.686,
+     "check_s": 0.258,
+     "pages": 11,
+     "s_per_page": 0.1444,
+     "recorded_at": "2026-12-01T06:58:11+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.9793,
+    "blocks": 156,
+    "images": 4,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     9
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 11,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,1317 @@
+{
+ "document_id": "2024-01-22-BixbyNHeLP-Cost-Benefit-Analysis-of-Doula-Care",
+ "source": "pdfs/healthlaw.org/wp-content/uploads/2024/01/2024-01-22-BixbyNHeLP-Cost-Benefit-Analysis-of-Doula-Care.pdf",
+ "status": "draft-unreviewed",
+ "pages": 16,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "A Cost-Benefit Analysis of Doula Care from a Public Health Framework",
+    "1"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Bixby Center for Global Reproductive Health",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "January 2024 National Health Law Program",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "A Cost-Benefit Analysis of",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Doula Care from a Public",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "Health Framework",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "By Ariel Eastburn, Erin Hubbard, and Ashley Mitchell",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Table of Contents",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Prologue: Access to Doula Care in the U.S. and the Disparate",
+     19
+    ],
+    [
+     "heading",
+     4,
+     "Introduction _______________________________________________",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Scope and Rationale ________________________________________",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Definitions ________________________________________________",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "The Cost of Maternal and Infant Mortality and Morbidity ____",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "Cost Savings _______________________________________________",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Cesarean Births ____________________________________________",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Preterm Birth – Infant Hospitalization Costs _______________",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "The Health Benefits of Doulas ______________________________",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Recommendations/Conclusions ________________________________",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Want More Information? _____________________________________",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Methods & Data for Cost Savings Calculations (Appendix) ____",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Cost-Saving Calculations ___________________________________",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Data Sources _______________________________________________",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "About the Authors __________________________________________",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "A Cost-Benefit Analysis of Doula Care from a Public Health Framework",
+    "2"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "January 2024 National Health Law Program",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Bixby Center for Global Reproductive Health",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Prologue: Access to Doula Care in the U.S. and the Disparate",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "In various parts of the country, people experience pregnanci",
+     87
+    ],
+    [
+     "paragraph",
+     0,
+     "People who are able to access doula support starting early i",
+     85
+    ],
+    [
+     "paragraph",
+     0,
+     "Unfortunately, many individuals face insurmountable financia",
+     93
+    ],
+    [
+     "paragraph",
+     0,
+     "These anecdotes highlight some of the health costs and benef",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "1 Note: we use the terms “pregnant people” and “birthing peo",
+     47
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "A Cost-Benefit Analysis of Doula Care from a Public Health Framework",
+    "3"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "January 2024 National Health Law Program",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Bixby Center for Global Reproductive Health",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "rates for doulas vary by state and region, generally out-of-",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "An individual’s identity, geographic location, or income sho",
+     97
+    ],
+    [
+     "paragraph",
+     0,
+     "This analysis utilizes public health and Reproductive Justic",
+     121
+    ],
+    [
+     "paragraph",
+     0,
+     "Reproductive Justice (RJ) is the human right to control our ",
+     123
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "A Cost-Benefit Analysis of Doula Care from a Public Health Framework",
+    "4"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "January 2024 National Health Law Program",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Bixby Center for Global Reproductive Health",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Introduction",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Scope and Rationale",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "The maternal health crisis continues to worsen in the United",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "In recent years, to help address the growing crisis, advocat",
+     88
+    ],
+    [
+     "paragraph",
+     0,
+     "Doula care represents a promising way to address this crisis",
+     82
+    ],
+    [
+     "paragraph",
+     0,
+     "This resource is a broad cost-benefit analysis of Medicaid r",
+     80
+    ],
+    [
+     "paragraph",
+     0,
+     "Definitions",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "We crafted our analysis with the following definitions in mi",
+     10
+    ],
+    [
+     "item",
+     1,
+     "● Accessibility: a quality of access to health care that inc",
+     51
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "A Cost-Benefit Analysis of Doula Care from a Public Health Framework",
+    "5"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "January 2024 National Health Law Program",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Bixby Center for Global Reproductive Health",
+     6
+    ],
+    [
+     "item",
+     1,
+     "● Doula: a trained professional who provides physical, emoti",
+     78
+    ],
+    [
+     "item",
+     1,
+     "● Maternal morbidity: any health condition attributed to and",
+     27
+    ],
+    [
+     "item",
+     1,
+     "● Maternal mortality: death of a birthing parent from compli",
+     25
+    ],
+    [
+     "item",
+     1,
+     "● Perinatal: the time before and after the birth of a child,",
+     21
+    ],
+    [
+     "item",
+     1,
+     "● Postpartum: up to one year following the end of pregnancy.",
+     11
+    ],
+    [
+     "item",
+     1,
+     "● Reproductive Justice: Reproductive Justice (RJ) means the ",
+     59
+    ],
+    [
+     "heading",
+     4,
+     "The Cost of Maternal and Infant Mortality and Morbidity",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Maternal and infant mortality and morbidity have significant",
+     70
+    ],
+    [
+     "paragraph",
+     0,
+     "Maternal and infant mortality and morbidity disproportionate",
+     109
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "A Cost-Benefit Analysis of Doula Care from a Public Health Framework",
+    "6"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "January 2024 National Health Law Program",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Bixby Center for Global Reproductive Health",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "The table below from a 2021 report by the Commonwealth Fund ",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Cost due to morbidity Total cost (0-5 years after childbirth",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Productivity losses $6.6 billion",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Cesarean delivery $895 million",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Increased peripartum stay $350 million",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Social service use $239 million",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Suicide $153 million Maternal mortality $30.8 million Stroke",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "$1 million",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Child outcomes",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Preterm birth $13.7 billion Developmental disorders $6.5 bil",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Fetal malformations** $995 million",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Injury",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$250 million",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Emergency department visits $189 million",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Hypoglycemia -$121.9 million***",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Asthma $106 million",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Poor fetal growth $104 million",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Suboptimal breastfeeding $76 million Cardiovascular conditio",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Sudden infant death syndrome $12.5 million Missed well-child",
+     126
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "A Cost-Benefit Analysis of Doula Care from a Public Health Framework",
+    "7"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "January 2024 National Health Law Program",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Bixby Center for Global Reproductive Health",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "The totals above likely underestimate the true costs, as the",
+     111
+    ],
+    [
+     "paragraph",
+     0,
+     "Despite spending more on health care, the U.S. leads in nega",
+     91
+    ],
+    [
+     "paragraph",
+     0,
+     "Strategies to reduce mortality and morbidity must include pr",
+     61
+    ],
+    [
+     "heading",
+     4,
+     "Cost Savings",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Doula support is a well-researched and evidence-based pathwa",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "While we can estimate savings for these two outcomes, there ",
+     120
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "A Cost-Benefit Analysis of Doula Care from a Public Health Framework",
+    "8"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "January 2024 National Health Law Program",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Bixby Center for Global Reproductive Health",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "almost universal breastfeeding initiation rates at 97.9% as ",
+     105
+    ],
+    [
+     "paragraph",
+     0,
+     "To calculate cost savings estimates in this section, we used",
+     84
+    ],
+    [
+     "paragraph",
+     0,
+     "Cesarean Births",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Cesarean births are an important medical intervention that c",
+     157
+    ],
+    [
+     "heading",
+     4,
+     "United States, 2021 Medicaid Private Insurance",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "% of total births 41.0% 51.7% Number of births 1,502,360 1,8",
+     22
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "A Cost-Benefit Analysis of Doula Care from a Public Health Framework",
+    "9"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "January 2024 National Health Law Program",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Bixby Center for Global Reproductive Health",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Estimated cesarean births preventable 188,080 237,165 with d",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Preterm Birth – Infant Hospitalization Costs",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Preterm birth occurs when a baby is born before 37 weeks of ",
+     182
+    ],
+    [
+     "paragraph",
+     0,
+     "United States, 2021 Medicaid Number of births 1,502,360 Rate",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Number of preterm births 157,598",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Number of preventable preterm births 38,139 with doula suppo",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Average cost per preterm birth $43,858 hospitalization",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Estimated savings per birth (avoided $41,964 preterm birth)",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Estimated savings per year (avoided $1,600,464,996 preterm b",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "The Health Benefits of Doulas",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "A Cost-Benefit Analysis of Doula Care from a Public Health Framework",
+    "10"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Bixby Center for Global Reproductive Health",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "January 2024 National Health Law Program",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Beyond cost savings, the broader health benefits of doulas a",
+     25
+    ],
+    [
+     "item",
+     1,
+     "● a 15% improvement in the likelihood of having a spontaneou",
+     13
+    ],
+    [
+     "item",
+     1,
+     "● a 40% reduction in the likelihood of cesarean births;",
+     10
+    ],
+    [
+     "item",
+     1,
+     "● a more than 20% reduction in the odds of preterm birth;",
+     12
+    ],
+    [
+     "item",
+     1,
+     "● a 10% reduction in the use of pain medications during labo",
+     12
+    ],
+    [
+     "item",
+     1,
+     "● an average 41 minute reduction in total labor time;",
+     10
+    ],
+    [
+     "item",
+     1,
+     "● a four-fold reduction in babies with a low birth weight;",
+     11
+    ],
+    [
+     "item",
+     1,
+     "● a two-fold reduction in birth complication involving birth",
+     13
+    ],
+    [
+     "item",
+     1,
+     "● a 35% reduction in the likelihood of having a negative bir",
+     13
+    ],
+    [
+     "item",
+     1,
+     "● a nearly 65% reduction in the odds of experiencing postpar",
+     15
+    ],
+    [
+     "item",
+     1,
+     "● a 20% improvement in the likelihood of breastfeeding initi",
+     37
+    ],
+    [
+     "heading",
+     4,
+     "Figure 1. Benefits of doulas across the pregnancy and birth ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Doula care has also proven to be particularly valuable among",
+     13
+    ],
+    [
+     "item",
+     1,
+     "● One study in New York found that Black patients with doula",
+     33
+    ],
+    [
+     "item",
+     1,
+     "● A study in North Carolina among mostly Black mothers found",
+     26
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "A Cost-Benefit Analysis of Doula Care from a Public Health Framework",
+    "11"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "January 2024 National Health Law Program",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Bixby Center for Global Reproductive Health",
+     6
+    ],
+    [
+     "item",
+     1,
+     "● One qualitative study from a community doula program for B",
+     44
+    ],
+    [
+     "paragraph",
+     0,
+     "Black pregnant people and other pregnant people of color can",
+     184
+    ],
+    [
+     "paragraph",
+     0,
+     "Though a growing body of literature documents several statis",
+     181
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "A Cost-Benefit Analysis of Doula Care from a Public Health Framework",
+    "12"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "January 2024 National Health Law Program",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Bixby Center for Global Reproductive Health",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Recommendations/Conclusions",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Given the many evidence-based benefits and cost-savings asso",
+     48
+    ],
+    [
+     "item",
+     1,
+     "● States with Medicaid reimbursement for doulas should evalu",
+     48
+    ],
+    [
+     "item",
+     1,
+     "● Policy Administrators and Implementing Groups should work ",
+     32
+    ],
+    [
+     "item",
+     1,
+     "● States without Medicaid reimbursement should prioritize ra",
+     56
+    ],
+    [
+     "item",
+     1,
+     "● Private insurers and employers should follow the lead of e",
+     58
+    ],
+    [
+     "item",
+     1,
+     "● Medical providers should understand the role and value of ",
+     24
+    ],
+    [
+     "item",
+     1,
+     "● Funders and philanthropists should prioritize community-ba",
+     49
+    ],
+    [
+     "item",
+     1,
+     "● Doula organizations should continue to advocate and levera",
+     25
+    ],
+    [
+     "item",
+     1,
+     "● Researchers should collaborate with doulas on shared resea",
+     30
+    ],
+    [
+     "item",
+     1,
+     "● Individuals should strive to understand current evidence t",
+     43
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "A Cost-Benefit Analysis of Doula Care from a Public Health Framework",
+    "13"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "January 2024 National Health Law Program",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Bixby Center for Global Reproductive Health",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Want More Information?",
+     3
+    ],
+    [
+     "item",
+     1,
+     "● Doula Medicaid Project by National Health Law Program",
+     9
+    ],
+    [
+     "item",
+     1,
+     "● Doulas in Medicaid: Case Study Findings by Medicaid and CH",
+     17
+    ],
+    [
+     "item",
+     1,
+     "● Doula Medicaid Storybook by HealthConnect One (April 2023)",
+     9
+    ],
+    [
+     "item",
+     1,
+     "● Getting Doulas Paid: Advancing Community-Based Doula Model",
+     25
+    ],
+    [
+     "item",
+     1,
+     "● Doula Care and Maternal Health: An Evidence Review by Offi",
+     23
+    ],
+    [
+     "item",
+     1,
+     "● Improving Our Maternity Care Now Through Doula Support by ",
+     31
+    ],
+    [
+     "item",
+     1,
+     "● Advancing Birth Justice: Community-Based Doula Models as a",
+     30
+    ],
+    [
+     "heading",
+     4,
+     "Methods & Data for Cost Savings Calculations (Appendix)",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Cost-Saving Calculations",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "In this report, you can find an outline of cost-savings calc",
+     65
+    ],
+    [
+     "paragraph",
+     0,
+     "To calculate the cost savings for cesarean births prevented ",
+     77
+    ],
+    [
+     "item",
+     1,
+     "● Number of cesareans: Multiply the total number of births f",
+     28
+    ],
+    [
+     "item",
+     1,
+     "● Estimated savings per birth: Multiply the average addition",
+     44
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "A Cost-Benefit Analysis of Doula Care from a Public Health Framework",
+    "14"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "January 2024 National Health Law Program",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Bixby Center for Global Reproductive Health",
+     6
+    ],
+    [
+     "item",
+     1,
+     "● Estimated savings per year: Multiply the estimated savings",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "To calculate the cost savings for Medicaid preterm births pr",
+     69
+    ],
+    [
+     "item",
+     1,
+     "● Number of preterm births: Multiply the total number of bir",
+     22
+    ],
+    [
+     "item",
+     1,
+     "● Number preventable preterm births with doula support: Mult",
+     28
+    ],
+    [
+     "item",
+     1,
+     "● Total savings from preterm infant hospitalizations: Multip",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Data Sources",
+     2
+    ],
+    [
+     "item",
+     1,
+     "● CDC: Percentage of Preterm Births by State",
+     8
+    ],
+    [
+     "item",
+     1,
+     "● CDC: Cesarean Delivery Rate by State",
+     7
+    ],
+    [
+     "item",
+     1,
+     "● National Vital Statistics System (NVSS) Birth Data o Propo",
+     36
+    ],
+    [
+     "item",
+     1,
+     "● Report: The Cost of Having a Baby in the United States fro",
+     38
+    ],
+    [
+     "item",
+     1,
+     "● Study: Characteristics and health care utilization of othe",
+     94
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "A Cost-Benefit Analysis of Doula Care from a Public Health Framework",
+    "15"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "January 2024 National Health Law Program",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Bixby Center for Global Reproductive Health",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "About the Authors",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "This report was written in collaboration between members of ",
+     46
+    ],
+    [
+     "item",
+     1,
+     " Ariel Eastburn McCormick, MA (she/her) is a Research Coord",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Program on Reproductive Health and the Environment (PRHE) an",
+     20
+    ],
+    [
+     "item",
+     1,
+     " Erin Hubbard, MPH (she/her) is a Senior Research Coordinat",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "and Reproductive Equity (SHARE) program in UC Berkeley Schoo",
+     12
+    ],
+    [
+     "item",
+     1,
+     " Ashley Mitchell, PhDc, MPH, CPE (she/her) is a Research Da",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Global Action in Nursing (GAIN) and a Co-director of the Glo",
+     21
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "A Cost-Benefit Analysis of Doula Care from a Public Health Framework",
+    "16"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 5,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Bixby Center for Global Reproductive Health",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "January 2024 National Health Law Program",
+     6
+    ]
+   ]
+  }
+ ]
+}

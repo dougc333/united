@@ -1,0 +1,129 @@
+{
+ "document_id": "uhc-fsa-only-registration-flier",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/uhc-fsa-only-registration-flier.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Insurance coverage provided by or through UnitedHealthcare Insurance Company or its affiliates. Administrative services provided by",
+    "United HealthCare Services, Inc. or their affiliates.",
+    "B2B EI211247378.2 6/26 © 2026 United HealthCare Services, Inc. All Rights Reserved. 26-6126650-E"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com"
+   ],
+   "column_regions": 0,
+   "images": 4,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Register to get",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "the most out of",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "your FSA",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Members with UnitedHealthcare flexible spending account (FSA",
+     20
+    ],
+    [
+     "heading",
+     1,
+     "Here’s how to register:",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "1 Go to the UnitedHealthcare® app or myuhc.com > Register",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "2 Fill out the required fields:",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Choose the Health Plan ID option",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Enter your Social Security number for your Member ID",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Enter your employer’s FSA or health reimbursement account",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Scan this code",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "(HRA) <Policy Number/Group ID> (only needed to register)",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "to visit the",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "3 Continue to create a HealthSafe ID® and password UnitedHea",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "4 Log in and take a look at your account information",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "Questions?",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Call 1-800-791-9361",
+     2
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "document_id": "MD-Quality-Our-Business-Member-Newsletter",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/MD-Quality-Our-Business-Member-Newsletter.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Member Newsletter",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Quality is Our Business",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Because you and your health are important to us, United Heal",
+     104
+    ],
+    [
+     "paragraph",
+     0,
+     "Additionally, we use an outside contracted vendor to assist ",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "In 2025, UHC will focus on specific preventive health areas:",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Well Care Visits for children and adolescents",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Immunizations for Adolescents",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Breast and Cervical Cancer Screening",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Timeliness of Prenatal Care and Postpartum Care Visits",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "UnitedHealthcare = Helping People Live Healthier Lives",
+     7
+    ]
+   ]
+  }
+ ]
+}

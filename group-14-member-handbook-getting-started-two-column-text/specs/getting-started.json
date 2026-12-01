@@ -1,0 +1,3837 @@
+{
+ "document_id": "getting-started",
+ "source": "pdfs/www.uhc.com/medicare/content/dam/MRD/documents/medicare-education/en/getting-started.pdf",
+ "status": "draft-unreviewed",
+ "pages": 32,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "1"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Getting started",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "with Medicare",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare Made Clear® is brought to you by UnitedHealthcare",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2",
+    "2"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "We’re here to help",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "You have important decisions to make when you become eligibl",
+     41
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "3"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Medicare",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "Overview",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "What is Medicare? 4",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Coverage options 5",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Quick tips 6",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "Coverage",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "and Costs",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare Part A: 8 Hospital insurance",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare Part B: 10 Medical insurance",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare Part C: 12",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Enrollment",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Enrolling in Medicare 20",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Changing your coverage 22",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Understanding your needs 24",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Resources",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Help with Medicare costs 25",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Frequently asked questions 26",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Contact list 28",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare worksheets and checklists 30",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Medicare Advantage",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare Part D: 14 Prescription drug coverage",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare Supplement insurance: Medigap 16",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Coverage combinations: Your options 18",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "4",
+    "4"
+   ],
+   "watermark": [],
+   "links": [
+    "http://ssa.gov"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "What is Medicare?",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Medicare is a federal program that offers health insurance",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "to American citizens and other eligible individuals based on",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "age, disability or a qualifying medical condition. Medicare",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "is individual insurance and doesn’t cover spouses or",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "dependents.",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "Who can get Medicare?",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "U.S. citizens and legal residents",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Legal residents must live in the U.S. for at least 5 years i",
+     24
+    ],
+    [
+     "heading",
+     2,
+     "You must also meet one of",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "the following requirements:",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Age 65 or older",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Younger than 65 with a qualifying disability",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Any age with a diagnosis of end-stage renal disease or ALS",
+     12
+    ],
+    [
+     "heading",
+     2,
+     "Eligible with a disability?",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Your Medicare eligibility begins after 24 months of receivin",
+     13
+    ],
+    [
+     "heading",
+     1,
+     "How do you enroll?",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "If you are receiving Social Security or Railroad Retirement ",
+     50
+    ],
+    [
+     "paragraph",
+     0,
+     "Go to ssa.gov to enroll online, or call or visit your local ",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "Medicare is not",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Medicaid",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid is a program that helps pay health care costs for p",
+     17
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "5"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Medicare coverage options",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Original Medicare (Parts A & B) is provided by the federal g",
+     41
+    ],
+    [
+     "heading",
+     4,
+     "Step one",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "First, you need to enroll in Original Medicare",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Provided by the federal government",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Part A",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Part B",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Helps pay for hospital Helps pay for doctor stays and inpati",
+     16
+    ],
+    [
+     "heading",
+     4,
+     "Step two",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Now, you can look at additional coverage options",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Offered by private insurance companies",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Option 1",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Medicare Part D plan",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Helps pay for prescription drugs",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "And, you can add:",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare Supplement insurance (Medigap)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Helps pay some out-of- pocket costs not paid by Original Med",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "Option 2",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare Advantage plan (Part C)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Combines Original Medicare Part A & Part B coverage in one p",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Usually includes Part D prescription drug coverage",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "May offer additional benefits like vision and",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "dental coverage",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "6",
+    "6"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Medicare quick tips",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "1",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "There are two ways to get Medicare coverage",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Original Medicare (Parts A & B). Part A is hospital covera",
+     56
+    ],
+    [
+     "item",
+     1,
+     "• Medicare Advantage (Part C). These plans combine your Part",
+     41
+    ],
+    [
+     "heading",
+     1,
+     "2",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "There are two ways to get drug coverage",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• You may add a standalone Part D prescription drug plan to ",
+     28
+    ],
+    [
+     "heading",
+     1,
+     "3",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Original Medicare doesn’t cover everything",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Original Medicare (Parts A & B) doesn’t cover everything t",
+     43
+    ],
+    [
+     "heading",
+     1,
+     "4",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Location affects your coverage choices",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Medicare Advantage plans and prescription drug plans vary ",
+     40
+    ],
+    [
+     "heading",
+     1,
+     "5",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Calculate all your Medicare costs",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• You are responsible for monthly premiums plus additional o",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• Your costs will vary based on the Medicare coverage you ch",
+     30
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "7"
+   ],
+   "watermark": [],
+   "links": [
+    "http://medicare.gov"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "6",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Protection from high out-of-pocket costs is available",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Medicare Advantage plans put a cap on your out-of-pocket c",
+     56
+    ],
+    [
+     "item",
+     1,
+     "• Medicare Supplement insurance plans help pay some out-of-p",
+     45
+    ],
+    [
+     "item",
+     1,
+     "• Both Medicare Advantage and Medicare Supplement insurance ",
+     32
+    ],
+    [
+     "heading",
+     1,
+     "7",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Timing matters when you first enroll",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Your Initial Enrollment Period (IEP) is your first chance ",
+     43
+    ],
+    [
+     "item",
+     1,
+     "• You may qualify to delay Medicare enrollment if you have c",
+     48
+    ],
+    [
+     "item",
+     1,
+     "• If you enroll after your Initial Enrollment Period or Spec",
+     27
+    ],
+    [
+     "heading",
+     1,
+     "8",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "You may be able to enroll or make changes at other times",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Medicare offers a General Enrollment Period (GEP) every ye",
+     25
+    ],
+    [
+     "item",
+     1,
+     "• Medicare provides Special Enrollment Periods (SEP) for qua",
+     32
+    ],
+    [
+     "item",
+     1,
+     "• The Medicare Advantage Open Enrollment Period (MA OEP) is ",
+     40
+    ],
+    [
+     "item",
+     1,
+     "• The Medicare Annual Enrollment Period (AEP) happens every ",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "*Some states may have additional Open Enrollment rights unde",
+     23
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "8",
+    "8",
+    "8",
+    "8"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Part A covers",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "hospital stays",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "and most of the",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "inpatient services",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Medicare",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Coverage includes:",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• A semi-private room",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Part A",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Hospital meals",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Skilled nursing services",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Care in special units, such as intensive care",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Drugs, medical supplies and medical equipment used during ",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Lab tests, X-rays and medical equipment as an inpatient",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Operating room and recovery room services",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Some blood transfusions in a hospital or skilled nursing f",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Inpatient or outpatient rehabilitation services after a qu",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Part-time, skilled care for the homebound after a qualifie",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Hospice care for the terminally ill, including medications",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "You cannot be denied Part A coverage",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "You may go to any qualified health care provider in the Unit",
+     24
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "9"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Part A costs in 2026",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "Premium",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "$0 Per month",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "If you or your spouse have made payroll contributions to Soc",
+     32
+    ],
+    [
+     "heading",
+     2,
+     "$565 Per month",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Your premium may be higher if you don’t sign up for Medicare",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "Deductible",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "For each benefit period, you have to pay a Part A deductible",
+     49
+    ],
+    [
+     "paragraph",
+     0,
+     "You pay only one deductible each benefit period, even if you",
+     24
+    ],
+    [
+     "heading",
+     1,
+     "$1,736",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Per benefit",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "period",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Coinsurance",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Home hospice patients may pay a small coinsurance amount for",
+     20
+    ],
+    [
+     "heading",
+     2,
+     "Copay",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "There is no copay for hospital stays up to 60 days in one be",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Copays for longer stays may include",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "$434",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Per day for days",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "61–90",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "$868",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Per day for up to 60",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "lifetime reserve days",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Copays for skilled nursing facility stays are:",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "$0 For days 1–20",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "$217",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Per day for days",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "21–100",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Lifetime reserve days may not be used to extend coverage in ",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "Penalty",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "People who pay a premium (most don’t) could pay an additiona",
+     31
+    ],
+    [
+     "heading",
+     4,
+     "Part A coverage and costs are based on benefit periods",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "A benefit period begins the day you’re admitted to the hospi",
+     23
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "10",
+    "10",
+    "10 10"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Medicare",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "Part B",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Not all providers offer virtual care. Some services may have",
+     43
+    ],
+    [
+     "heading",
+     1,
+     "Part B covers",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "care at a clinic or",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "at a hospital as",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "an outpatient",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Coverage includes:",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Doctor visits, including in the hospital",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Annual Wellness Visit",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Ambulatory Surgery Center (ASC) services",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Ambulance and emergency room services",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Skilled nursing services",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Preventive services, like flu shots or mammograms",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Clinical laboratory services, like blood and urine tests",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• X-rays, MRIs, CT scans, EKGs and some other diagnostic tes",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Some health programs, like smoking cessation, obesity coun",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Physical therapy, occupational therapy and speech-language",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Diabetes screenings, diabetes education and certain diabet",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Mental health care",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Durable medical equipment for use at home, like wheelchair",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Telehealth visits",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "You cannot be denied Part B coverage",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "You may go to any doctor or qualified health care provider i",
+     26
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "11"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Part B costs in 2026",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "Premium",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Part B charges a monthly premium. that is either deducted fr",
+     47
+    ],
+    [
+     "heading",
+     1,
+     "$202.90 –",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "$689.90",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Part B may charge a premium penalty if you don’t sign up whe",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "You could pay an additional 10% of the premium amount for ea",
+     32
+    ],
+    [
+     "heading",
+     2,
+     "Per month",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Part B premium is deducted from your monthly Social Security",
+     18
+    ],
+    [
+     "heading",
+     2,
+     "Deductible",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "You have to pay a deductible before Part B starts paying a s",
+     21
+    ],
+    [
+     "heading",
+     2,
+     "$283 For the year",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Coinsurance",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "You generally pay 20% of the Medicare-approved amount for th",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "12",
+    "12",
+    "12 12"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Medicare Advantage",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "(Part C) plans",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "combine Part A",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "and Part B benefits",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Medicare",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Medicare Advantage plans",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "are offered by private",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Part C",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "insurance companies",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "approved by Medicare. In",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "addition to Part A and Part B",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "benefits, many plans offer:",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Part D prescription drug coverage",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Hearing exams or hearing aids",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Routine dental care: Dental exams, cleanings, X-rays",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Eye exams, eyeglasses or contact lenses",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Wellness benefits such as gym memberships",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Benefits vary by plan and could include other extra benefits",
+     22
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "13"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Medicare Advantage",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "plan costs vary by",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "plan provider",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Medicare Advantage plans",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "are often premium free",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Some plans may charge premiums, deductibles, copays or coins",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "You will continue to pay your Part B premium directly to Med",
+     56
+    ],
+    [
+     "heading",
+     2,
+     "Medicare Advantage",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "plans also have",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "built-in financial",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "protection called",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "the out-of-pocket",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "maximum",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "This puts a cap on your Part A and B out-of-pocket costs. Th",
+     33
+    ],
+    [
+     "heading",
+     4,
+     "$9,250 Per year",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "There are six different types of Medicare Advantage plans",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "HMO, POS, PPO and SNP plans are coordinated care plans and t",
+     28
+    ],
+    [
+     "heading",
+     1,
+     "1",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "4",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Health Maintenance Private-Fee-For-Service",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Organization plans (HMO) plans (PFFS)",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "2 Point of Service plans (POS) 5 Special Needs Plans (SNP)",
+     11
+    ],
+    [
+     "heading",
+     1,
+     "3",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "6",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Preferred Provider Medical Savings Account",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Organization plans (PPO) plans (MSA)",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "14",
+    "14",
+    "14 14"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Medicare Part D plans",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "provide coverage for",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "prescriptions and",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "some vaccines",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Medicare",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "You can get drug coverage with a standalone Part D plan or a",
+     21
+    ],
+    [
+     "heading",
+     1,
+     "Part D",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Part D plans are offered by private insurance companies appr",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "Every Part D plan has a drug list or formulary that shows al",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Most formularies categorize drugs into tiers based on how mu",
+     21
+    ],
+    [
+     "heading",
+     2,
+     "Coverage includes:",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Drugs most commonly prescribed for Medicare beneficiaries as",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Specific brand name drugs and generic drugs included in the ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Most commercially available vaccines not covered by Medicare",
+     10
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "15"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Part D costs in 2026",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "You may pay a monthly premium, a deductible, copay and coins",
+     26
+    ],
+    [
+     "item",
+     1,
+     "• Standalone Part D plans charge a premium, and the amount w",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• Some plans may charge a deductible and others don’t. The 2",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• A copay is generally required each time you fill a prescri",
+     21
+    ],
+    [
+     "item",
+     1,
+     "• Some plans may also set coinsurance rates for certain drug",
+     14
+    ],
+    [
+     "heading",
+     2,
+     "Part D coverage has three cost stages",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "You may not go through all the stages. People who take few p",
+     40
+    ],
+    [
+     "heading",
+     2,
+     "Annual Deductible",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "You pay for your drugs until you reach your plan’s deductibl",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "If your plan doesn’t have a deductible, your coverage starts",
+     16
+    ],
+    [
+     "heading",
+     2,
+     "Catastrophic",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Initial Coverage",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Coverage",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "You pay a copay You pay nothing or coinsurance, and out of p",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "You stay in this stage once you, and others on You stay in t",
+     31
+    ],
+    [
+     "heading",
+     2,
+     "Penalty",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "You could pay an additional 1% of the average Part D plan pr",
+     34
+    ],
+    [
+     "heading",
+     2,
+     "To learn more about the Medicare Inflation Reduction Act (IR",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "visit medicareira.com",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "A note to veterans",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "People who have benefits through the Veterans Affairs may be",
+     36
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "16",
+    "16",
+    "16",
+    "16"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Medigap plans can",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "help pay some of the",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "out-of-pocket costs",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "not paid by",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "Parts A & B",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Medicare",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "All Medigap plans include",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Supplement full or partial coverage for:",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Part A hospital coinsurance",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "Insurance • Part B coinsurance or copays",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Cost of blood transfusions (first 3 pints)",
+     8
+    ],
+    [
+     "heading",
+     1,
+     "(Medigap)",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• Costs for 365 extra hospital days",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Hospice care coinsurance",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Some may also help pay for:",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Part A deductible",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Part B deductible*",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Foreign travel emergency care up to plan limits",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Part A skilled nursing facility care coinsurance",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "When to enroll",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "You can request enrollment in a Medigap plan at any time, bu",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "** Not available to those newly eligible for Part A in 2020 ",
+     26
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "17"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Medigap plans are offered",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "by private insurance",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "companies but are",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "standardized by the",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "federal government.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Each plan is labeled with a letter, and all plans with the s",
+     28
+    ],
+    [
+     "heading",
+     2,
+     "Some Medigap insurers",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "offer value-added services",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Medigap insurers may make value- added services available ei",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Some things that are offered may include:",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Discounts on vision, hearing, or dental services",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "24-hour nurse phone lines",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Medigap costs",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Premium",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Medigap plans set their own premiums, though as a general ru",
+     42
+    ],
+    [
+     "heading",
+     2,
+     "Different plans will pay",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "differently for various",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "health care services and",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "items",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "The level of coverage and what you will pay varies by plan.",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Some plans split certain costs with you up to a set limit. O",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "Free or discounted gym memberships",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "18",
+    "18"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Medicare isn’t one-size-fits-all",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "You can combine different Medicare parts and plans to get th",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Your combination options depend on whether you get Medicare ",
+     27
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "19"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Original Medicare",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "You may add a standalone Part D plan, a Medicare Supplement ",
+     23
+    ],
+    [
+     "heading",
+     4,
+     "Part A Part B",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "+",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Part A Part B Part D",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "+",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Part A Part B Medigap",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "+ +",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Part A Part B Part D Medigap",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "Medicare Advantage",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "You may choose to get your Part A and Part B benefits throug",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Many plans come with built-in prescription drug coverage. Yo",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "A Medicare Advantage plan without drug coverage",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Part C",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "A Medicare Advantage plan with built-in drug coverage",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Part C Part D",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "A Medicare Advantage plan with a standalone drug plan added*",
+     10
+    ],
+    [
+     "heading",
+     1,
+     "+",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Part C Part D",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "*Only applies to certain plans.",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "20",
+    "20"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "There are different times",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "you can enroll in Medicare",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "IEP Your Initial Enrollment Period (IEP) is 7 months long",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "For those who become eligible due to age, it includes your 6",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "You may enroll in Medicare Part A, Part B or both. You may a",
+     69
+    ],
+    [
+     "paragraph",
+     0,
+     "You may apply at other times, but you could be denied covera",
+     33
+    ],
+    [
+     "heading",
+     4,
+     "The month you turn 65 years old",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "1 2 3 4 5 6 7",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "3 months before 65 3 months after",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Are you eligible for Medicare due to disability? Your 7-mont",
+     30
+    ],
+    [
+     "heading",
+     2,
+     "The General Enrollment Period (GEP) is for those",
+     8
+    ],
+    [
+     "heading",
+     1,
+     "GEP",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "who did not sign up around their 65th birthday",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "The GEP happens every year from January 1 to March 31, with ",
+     57
+    ],
+    [
+     "paragraph",
+     0,
+     "Jan. Feb. Mar. Apr. May Jun. Jul. Aug. Sep. Oct. Nov. Dec.",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Part A and Part B Part C and Part D",
+     10
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "21"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Medicare provides a Special Enrollment Period",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "SEP (SEP) for enrolling after retiring or losing your",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "employer coverage",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "You may qualify for a Special Enrollment Period (SEP) to enr",
+     64
+    ],
+    [
+     "paragraph",
+     0,
+     "You will have 8 months to enroll in Part A and Part B and on",
+     23
+    ],
+    [
+     "heading",
+     4,
+     "The last month of employment or employee health coverage",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "0 1 2 3 4 5 6 7 8",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "Part C and Part D Part A and Part B",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "Additional things to note when working past 65:",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• If your employer has 20+ employees, you may be able to del",
+     32
+    ],
+    [
+     "item",
+     1,
+     "• If you have a health savings account (HSA), be aware that ",
+     29
+    ],
+    [
+     "item",
+     1,
+     "• If you delay, you will need to provide written proof of yo",
+     21
+    ],
+    [
+     "item",
+     2,
+     "• Check with your employer’s benefits administrator to learn",
+     14
+    ],
+    [
+     "item",
+     2,
+     "• Check that the employer doesn’t require covered spouses to",
+     24
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "22",
+    "22"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "When you can change your coverage",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "AEP The Medicare Annual Enrollment Period (AEP)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "During this time you may join, switch or drop a Medicare Adv",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "Jan. Feb. Mar. Apr. May Jun. Jul. Aug. Sep. Oct. Nov. Dec.",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Medicare Annual Enrollment Period (October 15 – December 7)",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "A Special Enrollment Period (SEP) due",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "SEP",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "to a qualifying life event",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Generally, you have 2 full months after the month of a quali",
+     56
+    ],
+    [
+     "paragraph",
+     0,
+     "The month you have a qualifying event",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "0 1 2",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Special Enrollment Period",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "COBRA coverage.",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "The Medicare Advantage Open",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "MA OEP",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Enrollment Period (MA OEP)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "If you’re enrolled in a Medicare Advantage plan on January 1",
+     56
+    ],
+    [
+     "paragraph",
+     0,
+     "Jan. Feb. Mar. Apr. May Jun. Jul. Aug. Sep. Oct. Nov. Dec.",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Medicare Advantage Open Enrollment Period (January 1 – March",
+     10
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "23"
+   ],
+   "watermark": [],
+   "links": [
+    "http://ssa.gov"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "How to enroll",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Part A Part B",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Original Medicare (Parts A & B)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Original Medicare is provided by the federal government. You",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "Enroll online at ssa.gov, by phone 1-800-772-1213 (TTY 1-800",
+     16
+    ],
+    [
+     "heading",
+     4,
+     "Part C Part D Medigap",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "Part C, Part D and Medigap plans",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "These plans are only offered by private insurance companies.",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Remember to review each plan carefully. Different providers ",
+     14
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "24",
+    "24"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "1",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Generally, how often do",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "you visit the doctor?",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "What prescription",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "2 medications do you take?",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "How often?",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Answering",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Do you have any major",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "3 health conditions that you",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "these questions",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "can help you",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "need special care for?",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "feel more",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "confident What did you pay",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "out-of-pocket for health",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "4 care in the last 12 months?",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "choosing a plan",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "What did you pay for prescription drugs?",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Do you want coverage for",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "5 dental, vision, hearing care",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "services or items?",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "6",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Do you need help paying",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "for Medicare?",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "25"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Need help paying for Medicare?",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "You may qualify for help if you have a low income and few as",
+     69
+    ],
+    [
+     "heading",
+     2,
+     "Medicaid",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid is a joint federal and state health insurance progr",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "If you qualify for both Medicare and Medicaid, you are “dual",
+     41
+    ],
+    [
+     "heading",
+     2,
+     "Extra Help",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "A program specifically designed to help qualified beneficiar",
+     30
+    ],
+    [
+     "heading",
+     2,
+     "Medicare Savings Programs",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare Savings Programs help pay some or all Part A and Pa",
+     41
+    ],
+    [
+     "heading",
+     2,
+     "Program of All-Inclusive Care for the Elderly (PACE)",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "PACE provides the care and services covered by Medicare and ",
+     58
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "26",
+    "26"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Frequently asked questions",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "What happens if my doctor",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "leaves my Medicare Advantage",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "plan’s network?",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Your plan will notify you if your doctor leaves the plan’s n",
+     42
+    ],
+    [
+     "heading",
+     2,
+     "How do I know if I’ll be able",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "to see my same doctor when",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "I’m on Medicare?",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Many doctors accept Medicare. Ask your doctor to be sure. If",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "you’re researching.",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "27"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "I can’t afford to pay for Medicare",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "— not even the Part B premium.",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "Where can I get help?",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "You may be able to get help paying Medicare premiums and oth",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "See page 25 for a list of resources.",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "Do I have to enroll myself",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "in Medicare?",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "It depends. If you are receiving Social Security or Railroad",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "Then, if you decide you want a Medicare Advantage (Part C) p",
+     34
+    ],
+    [
+     "heading",
+     2,
+     "How can I get dental and vision",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "coverage with Medicare?",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Original Medicare (Parts A & B) doesn’t cover routine dental",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "See page 12 for more information about Medicare Advantage pl",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "What happens to my spouse’s",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "health coverage when I retire",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "and go on Medicare?",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Your spouse may need to find other coverage if he or she is ",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "Your spouse could also buy individual coverage through the M",
+     40
+    ],
+    [
+     "heading",
+     2,
+     "What happens to my Medicare",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "coverage if I move?",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "It depends on the kind of Medicare coverage you have.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "If you have a Medicare Advantage (Part C) or Part D prescrip",
+     71
+    ],
+    [
+     "paragraph",
+     0,
+     "If you have Original Medicare (or a Medicare Supplement insu",
+     34
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "28",
+    "28"
+   ],
+   "watermark": [],
+   "links": [
+    "http://aarp.org",
+    "http://eldercare.acl.gov",
+    "http://medicaid.gov",
+    "http://medicare.gov",
+    "http://nhpco.org",
+    "http://shiphelp.org",
+    "http://ssa.gov/benefits/medicare"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Here’s a list of helpful contacts",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Medicare Helpline",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Call for questions about Medicare and detailed information a",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "1-800-MEDICARE (1-800-633-4227), TTY 1-877-486-2048 (24 hour",
+     12
+    ],
+    [
+     "heading",
+     2,
+     "medicare.gov",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "The Medicare website provides information and offers online ",
+     25
+    ],
+    [
+     "heading",
+     2,
+     "Social Security",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Administration",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Get answers to questions about Medicare eligibility and enro",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "1-800-772-1213, TTY 1-800-325-0778 ssa.gov/benefits/medicare",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "State Health Insurance",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Assistance Program (SHIP)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Your State Health Insurance Assistance Program offers free c",
+     28
+    ],
+    [
+     "heading",
+     4,
+     "shiphelp.org",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "medicaid.gov",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid provides health coverage to millions of Americans, ",
+     30
+    ],
+    [
+     "heading",
+     2,
+     "Administration on Aging",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Discover local, state and community- based organizations tha",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "1-800-677-1116, TTY 711 eldercare.acl.gov",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "National Hospice and",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Palliative Care Organization",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Learn about hospice care and hospice programs where you live",
+     27
+    ],
+    [
+     "heading",
+     4,
+     "nhpco.org",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Your current health plan",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Your health plan’s customer service center should be able to",
+     26
+    ],
+    [
+     "heading",
+     2,
+     "aarp.org",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "AARP® provides information about Medicare, as well as other ",
+     18
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "29"
+   ],
+   "watermark": [],
+   "links": [
+    "http://getmedicareresources.com."
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Medicare worksheets and checklists",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Below are some helpful resources from Medicare Made Clear® t",
+     21
+    ],
+    [
+     "heading",
+     2,
+     "Medicare Plan Finder",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Worksheet",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Use this simple chart to compare Medicare plans side-by-side",
+     20
+    ],
+    [
+     "heading",
+     2,
+     "Medicare Plan Review",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Worksheet",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Use this worksheet to see how well your current Medicare cov",
+     29
+    ],
+    [
+     "heading",
+     2,
+     "Working Past 65 Quick Tips",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Use this guide for important tips and quick answers to some ",
+     22
+    ],
+    [
+     "heading",
+     2,
+     "Annual Enrollment Period",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "(AEP) Checklist",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Use this checklist to help you prepare for the Medicare Annu",
+     19
+    ],
+    [
+     "heading",
+     2,
+     "Initial Enrollment Period (IEP)",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Checklist",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Get a head start on understanding your Medicare coverage opt",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "You can download these checklists and worksheets at getmedic",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "30",
+    "30",
+    "30 30"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Plan finder",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "worksheet",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Complete a column",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "for each plan you’re",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "considering.",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "In the top section,",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "check off which",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "benefits each",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "plan provides.",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "In the bottom section,",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "fill in the cost for each",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "item. You can get",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "coverage and cost",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "information from plan",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "web sites or materials.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Insurance company",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Name of plan",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Type of plan",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Compare coverage",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Current physician",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Current prescriptions",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Vision services",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Hearing services",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Dental services",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Nurse phone line",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Fitness benefit",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Chiropractic care",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Transportation",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Podiatry care",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Compare costs",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Original Medicare costs",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Monthly plan premium",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Emergency costs",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Estimated monthly copays/coinsurance",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Annual medical deductible",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Annual out-of-pocket maximum",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Annual prescription drug deductible",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Estimated monthly prescription drug costs",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "31"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Plan 1 Plan 2 Plan 3",
+     6
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "32",
+    "32"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Scan the QR code above to hear 8 Medicare",
+     9
+    ],
+    [
+     "heading",
+     1,
+     "Quick Tips designed to help you get started",
+     8
+    ],
+    [
+     "heading",
+     1,
+     "on your Medicare journey",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Want to learn more?",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Visit medicaremadeclear.com",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "How to scan a QR code:",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Step 1: Open your smartphone camera app Step 2: Point your c",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare Made Clear® is brought to you by UnitedHealthcare",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "© 2026 United HealthCare Services, Inc. All Rights Reserved.",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "Plans are insured through UnitedHealthcare Insurance Company",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "Y0066_26GettingStartedGuide_C",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "P3449800",
+     1
+    ]
+   ]
+  }
+ ]
+}

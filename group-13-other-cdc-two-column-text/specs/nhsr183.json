@@ -1,0 +1,1425 @@
+{
+ "document_id": "nhsr183",
+ "source": "pdfs/www.cdc.gov/nchs/data/nhsr/nhsr183.pdf",
+ "status": "draft-unreviewed",
+ "pages": 14,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "NCHS reports can be downloaded from: https://www.cdc.gov/nchs/products/index.htm."
+   ],
+   "watermark": [],
+   "links": [
+    "https://www.cdc.gov/nchs/products/index.htm"
+   ],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "National Health Statistics Reports",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Number 183  April 18, 2023",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "Dietary Supplement Use in the United States:",
+     7
+    ],
+    [
+     "heading",
+     1,
+     "National Health and Nutrition Examination Survey,",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "2017–March 2020",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "by Suruchi Mishra, National Center for Health Statistics; Ja",
+     40
+    ],
+    [
+     "heading",
+     2,
+     "Abstract",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Background―Dietary supplement (DS) use can contribute substa",
+     223
+    ],
+    [
+     "heading",
+     2,
+     "Introduction",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "The Dietary Supplement Health and Education Act defines a di",
+     116
+    ],
+    [
+     "paragraph",
+     0,
+     "D use, while 18.5% of adults reported vitamin D use. Among a",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "vitamin D, most reported using an MVM and vitamin D daily. C",
+     54
+    ],
+    [
+     "paragraph",
+     0,
+     "Keywords: multiple dietary supplements • multivitamin-minera",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "intake of some nutrients above the Tolerable Upper Intake Le",
+     68
+    ],
+    [
+     "paragraph",
+     0,
+     "U.S. DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Centers for Disease Control and Prevention National Center f",
+     11
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "during the in-home interview. NHANES",
+    "Asian and White youth, and for youth",
+    "participants showed their prescription and"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Page 2",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "more DSs (9). Given the widespread use of DSs among the U.S.",
+     107
+    ],
+    [
+     "heading",
+     2,
+     "Methods",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "NHANES is a series of cross- sectional surveys designed to p",
+     125
+    ],
+    [
+     "paragraph",
+     0,
+     "National Health Statistics Reports  Number 183  April 18, ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "nonprescription DSs and nonprescription Statistical analysis",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "interviewers recorded the DS name, any DS use, number of DSs",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "manufacturer, and address from the use of MVMs and vitamin D",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "container label and collected information United States were",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "on DS use duration, frequency of use demographic characteris",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "in the past 30 days, and amount usually differences between ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "taken on those days. Detailed information using a univariate",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "on the NHANES DS collection protocol for linear and quadrati",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "is published elsewhere (13). MVMs were evaluated using ortho",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "classified as DS products containing for ordered covariates.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "three or more vitamins and one or more reported were statist",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "minerals. Vitamin D products were the p < 0.05 significance ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "classified as standalone single nutrient errors were estimat",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "DSs containing vitamin D as the only linearization to accoun",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "nutrient. Frequency of DS use in the past sampling design, a",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "30 days was categorized as 1–7, 8–29, intervals were calcula",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "or 30 days. Based on the differences in methodology proposed",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "sample size, the number of DSs reported Graubard (15). Inter",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "was categorized as none, one, or two or were used for all an",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "more for youth and none, one, two, three, for unequal probab",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "or four or more for adults. and nonresponse (16). The reliab",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Covariates National Center for Health Statistics data",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "presentation standards for proportions",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Prevalence estimates were calculated (17). Estimates that di",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "by sex, age (under 12 months, 12 to standards were noted. St",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "under 24 months, and 2–5, 6–11, 12–19, were conducted using ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "20–39, 40–59, and 60 years and over Windows version 9.4 (SAS",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "including total youth under 20 years and Inc., Cary, N.C.) (",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "all adults aged 20 and over), race and version 11.0 (RTI Int",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Hispanic-origin groups for which data Triangle Park, N.C.) (",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "were reliable (Asian, Black, Hispanic, and non-Hispanic Whit",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "Results",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "130% of the federal poverty level, 130% to less than 350%, a",
+     138
+    ],
+    [
+     "paragraph",
+     0,
+     "The unweighted NHANES interview",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "level for those aged 0–19 years was",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "response rate during 2017–March 2020",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "not provided for the 2017–March 2020",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "was 51.0% (57.2% for children and",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "prepandemic public-use data due to",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "adolescents aged 0–19 years and 47.5%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "possible disclosure risks, so estimates by",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "for adults aged 20 and over) (11,12).",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "education level were not calculated for children and adolesc",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "DS use",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "DS use information was obtained",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Prevalence of DS use",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "During 2017–March 2020, among children and adolescents aged ",
+     51
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Asian and White people compared with",
+    "DSs among children under 12 months",
+    "but not all differences were statistically",
+    "Black and Hispanic people, although the",
+    "and those 12 to less than 24 months were",
+    "significant. Use of four or more DSs was"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 3,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "National Health Statistics Reports  Number 183  April 18, ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Page 3",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Table A. Prevalence of dietary supplement use among children",
+     17
+    ],
+    [
+     "heading",
+     4,
+     "United States, 2017–March 2020",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "All Male Female",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Percent (95% Percent (95% Percent (95% Characteristic Sample",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Total . . . . . . . . . . . . . . . . . . . . . . . . . . . ",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "Age group Under 12 months . . . . . . . . . . . . . . . . . ",
+     157
+    ],
+    [
+     "paragraph",
+     0,
+     "Race and Hispanic origin3 Hispanic . . . . . . . . . . . . .",
+     116
+    ],
+    [
+     "paragraph",
+     0,
+     "Family income relative to federal poverty level7 Less than 1",
+     93
+    ],
+    [
+     "paragraph",
+     0,
+     "1Significantly different from males. 2Significant quadratic ",
+     71
+    ],
+    [
+     "paragraph",
+     0,
+     "SOURCE: National Center for Health Statistics, National Heal",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "at higher income levels (130% to less observed difference be",
+     73
+    ],
+    [
+     "heading",
+     4,
+     "Number of DSs used",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "youth reported DS use compared with Black and Hispanic youth",
+     141
+    ],
+    [
+     "paragraph",
+     0,
+     "unreliable and underpowered (did not have a sufficiently lar",
+     117
+    ],
+    [
+     "paragraph",
+     0,
+     "origin, income, and education level subgroups. DS use increa",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "aged 0–19 years, use of one DS increased lowest among White ",
+     78
+    ],
+    [
+     "paragraph",
+     0,
+     "among males, DS use was highest among where it increased fro",
+     51
+    ],
+    [
+     "paragraph",
+     0,
+     "adults was significant. The use of two, three, or four or mo",
+     28
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "higher among females than males for all"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Page 4",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "National Health Statistics Reports  Number 183  April 18, ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Table B. Prevalence of dietary supplement use among adults a",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "All Men Women",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Percent (95% Percent (95% Percent (95% Characteristic Sample",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Total . . . . . . . . . . . . . . . . . . . . . . . . . . . ",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "Age group 20–39 . . . . . . . . . . . . . . . . . . . . . . ",
+     107
+    ],
+    [
+     "paragraph",
+     0,
+     "Race and Hispanic origin3 Hispanic . . . . . . . . . . . . .",
+     116
+    ],
+    [
+     "paragraph",
+     0,
+     "Family income relative to federal poverty level7 Less than 1",
+     93
+    ],
+    [
+     "paragraph",
+     0,
+     "Education level9 Less than high school. . . . . . . . . . . ",
+     105
+    ],
+    [
+     "paragraph",
+     0,
+     "1Significantly different from males. 2Significant linear tre",
+     83
+    ],
+    [
+     "paragraph",
+     0,
+     "SOURCE: National Center for Health Statistics, National Heal",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "also higher in Asian adults compared with age groups except ",
+     40
+    ],
+    [
+     "heading",
+     4,
+     "Frequency of MVM and",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "As reported in previous studies based on earlier NHANES data",
+     27
+    ],
+    [
+     "heading",
+     4,
+     "vitamin D supplement use",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "During 2017–March 2020, 23.5% of youth and 31.5% of adults r",
+     70
+    ],
+    [
+     "heading",
+     2,
+     "Discussion",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "During 2017–March 2020, about one-third of children and adol",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "than males for all age (except for children of adults used M",
+     235
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "National Health Statistics Reports  Number 183  April 18, ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Page 5",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 1. Number of dietary supplements used by children, ad",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 2. Number of dietary supplements used by children and",
+     21
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Page 6",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "National Health Statistics Reports  Number 183  April 18, ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 3. Number of dietary supplements used by children and",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 4. Number of dietary supplements used by children and",
+     23
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "National Health Statistics Reports  Number 183  April 18, ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Page 7",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 5. Number of dietary supplements used by adults aged ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 6. Number of dietary supplements used by adults aged ",
+     21
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Page 8",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "National Health Statistics Reports  Number 183  April 18, ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 7. Number of dietary supplements used by adults aged ",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 8. Number of dietary supplements used by adults aged ",
+     22
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "National Health Statistics Reports  Number 183  April 18, ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Page 9",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 9. Percentage of children and adolescents aged 0–19 y",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 10. Frequency of multivitamin-mineral and vitamin D u",
+     34
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "is associated with increased",
+    "guidelines. National Center for",
+    "nu10091212."
+   ],
+   "watermark": [],
+   "links": [
+    "https://aspe.hhs.gov/prior-hhs-poverty-guidelines-and-federal-register-references",
+    "https://doi.org/10.1001/jama.2016.14403",
+    "https://doi.org/10.1001/jamapediatrics.2018.1008",
+    "https://doi.org/10.15585/mmwr.mm6943a1",
+    "https://doi.org/10.15620/cdc:101131",
+    "https://doi.org/10.3390/nu10091212",
+    "https://doi.org/10.3945/jn.117.255984",
+    "https://dx.doi.org/10.15620/cdc:115434",
+    "https://ods.od.nih.gov/HealthInformation/nutrientrecommendations.aspx",
+    "https://wwwn.cdc.gov/nchs/nhanes/Default.aspx"
+   ],
+   "column_regions": 3,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Page 10",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "intake, and consumption of multiple DSs simultaneously may e",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "National Health Statistics Reports  Number 183  April 18, ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "micronutrient intakes and biomarkers Health Statistics. Vita",
+     55
+    ],
+    [
+     "paragraph",
+     0,
+     "intakes. 4. National Institutes of Health, This report has c",
+     209
+    ],
+    [
+     "paragraph",
+     0,
+     "Examination Survey 2017–March 2020 prepandemic data files— D",
+     31
+    ],
+    [
+     "item",
+     3,
+     "13. National Center for Health Statistics. NHANES 2017–March",
+     19
+    ],
+    [
+     "item",
+     3,
+     "14. U.S. Department of Health and Human Services. Prior HHS ",
+     22
+    ],
+    [
+     "item",
+     3,
+     "15. Korn EL, Graubard BI. Confidence intervals for proportio",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "about potential bias (31).",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Conclusion",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "In 2017–March 2020, just over one in three U.S. youth and th",
+     61
+    ],
+    [
+     "heading",
+     2,
+     "References",
+     1
+    ],
+    [
+     "item",
+     1,
+     "1. Dietary Supplement Health and Education Act of 1994. Pub ",
+     14
+    ],
+    [
+     "item",
+     1,
+     "2. Nutrition Business Journal. Supplement business report 20",
+     9
+    ],
+    [
+     "item",
+     1,
+     "3. Wallace TC, Frankenfeld CL, Frei B, Shah AV, Yu CR, van K",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "399. Hyattsville, MD: National Center estimated from survey ",
+     26
+    ],
+    [
+     "item",
+     2,
+     "8. Stierman B, Mishra S, Gahche JJ, Mohadjer LK, Fakhouri TH",
+     64
+    ],
+    [
+     "item",
+     2,
+     "9. Gahche JJ, Bailey RL, Potischman Beresovsky V, Carroll M,",
+     59
+    ],
+    [
+     "item",
+     2,
+     "10. National Center for Health Statistics. 18. SAS Institute",
+     54
+    ],
+    [
+     "item",
+     2,
+     "11. Akinbami LJ, Chen TC, Davy al. Dietary supplement use am",
+     56
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://doi.org/10.1001/archpedi.161.10.978",
+    "https://doi.org/10.1080/03670244.2012.706000",
+    "https://doi.org/10.1093/jn/nxy269",
+    "https://doi.org/10.1542/peds.2008-1862",
+    "https://doi.org/10.1542/peds.2010-2576",
+    "https://doi.org/10.3390/nu10081114",
+    "https://doi.org/10.3390/nu9080849",
+    "https://doi.org/10.3390/nu9121325",
+    "https://www.dietaryguidelines.gov/sites/default/files/2020-12/Dietary_Guidelines_for_Americans_2020-2025.pdf"
+   ],
+   "column_regions": 4,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "National Health Statistics Reports  Number 183  April 18, ",
+     13
+    ],
+    [
+     "item",
+     1,
+     "21. Cowan AE, Jun S, Gahche JJ, Tooze JA, Dwyer JT, Eicher-M",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "126(5):1040–50. 2010. DOI: https:// doi.org/10.1542/peds.201",
+     5
+    ],
+    [
+     "item",
+     2,
+     "29. Wagner CL, Greer FR, American Academy of Pediatrics Sect",
+     28
+    ],
+    [
+     "item",
+     1,
+     "22. Picciano MF, Dwyer JT, Radimer KL, children, and adolesc",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Wilson DH, Fisher KD, Thomas PR, et al. Dietary supplement u",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "122(5):1142–52. 2008. DOI: https:// doi.org/10.1542/peds.200",
+     5
+    ],
+    [
+     "item",
+     2,
+     "30. Blumberg JB, Frei BB, Fulgoni VL, Weaver CM, Zeisel SH. ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Pediatr Adolesc Med 161(10):978–85. 2007. DOI: https://doi.o",
+     8
+    ],
+    [
+     "item",
+     1,
+     "23. Gahche JJ, Herrick KA, Potischman N, Bailey RL, Ahluwali",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "of frequency of multi-vitamin/ multi-mineral supplement inta",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "infants and toddlers aged < 24 months 31. Fakhouri THI, Mart",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "in the United States, NHANES 2007–2014. J Nutr 149(2):314–22",
+     13
+    ],
+    [
+     "item",
+     1,
+     "24. Kennedy ET, Luo H, Houser RF. Dietary supplement use pat",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "Akinbami LJ, Ogden CL, Paulose- Ram R, et al. An investigati",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "g/10.1080/03670244.2012.706000.",
+     1
+    ],
+    [
+     "item",
+     1,
+     "25. Blumberg JB, Frei B, Fulgoni VL, Weaver CM, Zeisel SH. C",
+     28
+    ],
+    [
+     "item",
+     1,
+     "26. Bailey RL, Fulgoni VL 3rd, Keast DR, Dwyer JT. Examinati",
+     27
+    ],
+    [
+     "item",
+     1,
+     "27. U.S. Department of Agriculture and U.S. Department of He",
+     27
+    ],
+    [
+     "item",
+     1,
+     "28. Baker RD, Greer FR, American Academy of Pediatrics Commi",
+     31
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Page 12 National Health Statistics Reports  Number 183  Ap",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Table 1. Number of dietary supplements used among children a",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Characteristic Sample size None One Two or more",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Percent (95% confidence interval)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Total . . . . . . . . . . . . . . . . . . . . . . . . 6,324 ",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "Age group Under 12 months . . . . . . . . . . . . . . 573 17",
+     132
+    ],
+    [
+     "paragraph",
+     0,
+     "Race and Hispanic origin Hispanic . . . . . . . . . . . . . ",
+     96
+    ],
+    [
+     "paragraph",
+     0,
+     "Family income relative to federal poverty level Less than 13",
+     78
+    ],
+    [
+     "paragraph",
+     0,
+     "* Estimate does not meet National Center for Health Statisti",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "SOURCE: National Center for Health Statistics, National Heal",
+     17
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "National Health Statistics Reports  Number 183  April 18, ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Table 2. Number of dietary supplements used among adults age",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Characteristic Sample size None One Two Three Four or more",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Percent (95% confidence interval)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Total . . . . . . . . . . . . . . . . . . . . . . . . . . . ",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "Age group 20–39 . . . . . . . . . . . . . . . . . . . . . . ",
+     113
+    ],
+    [
+     "paragraph",
+     0,
+     "Race and Hispanic origin Hispanic . . . . . . . . . . . . . ",
+     124
+    ],
+    [
+     "paragraph",
+     0,
+     "Family income relative to federal poverty level Less than 13",
+     99
+    ],
+    [
+     "paragraph",
+     0,
+     "Education level Less than high school. . . . . . . . . . . .",
+     113
+    ],
+    [
+     "paragraph",
+     0,
+     "1Significant linear trend. 2Significantly different from non",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "SOURCE: National Center for Health Statistics, National Heal",
+     17
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Internet: https://www.cdc.gov/nchs • Online request form: https://www.cdc.gov/info • CS338049"
+   ],
+   "watermark": [],
+   "links": [
+    "https://dx.doi.org/10.15620/cdc:124677",
+    "https://www.cdc.gov/info",
+    "https://www.cdc.gov/nchs",
+    "https://www.cdc.gov/nchs/email-updates.htm",
+    "https://www.cdc.gov/nchs/products/nhsr.htm"
+   ],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "U.S. DEPARTMENT OF",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "HEALTH & HUMAN SERVICES",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Centers for Disease Control and Prevention National Center f",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "FIRST CLASS MAIL POSTAGE & FEES PAID CDC/NCHS PERMIT NO. G-2",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "OFFICIAL BUSINESS PENALTY FOR PRIVATE USE, $300",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "For more NCHS NHSRs, visit: https://www.cdc.gov/nchs/product",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "National Health Statistics Reports  Number 183  April 18, ",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "Suggested citation Copyright information",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Mishra S, Gahche JJ, Ogden CL, Dimeler M, All material appea",
+     69
+    ],
+    [
+     "heading",
+     4,
+     "National Center for Health Statistics",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Brian C. Moyer, Ph.D., Director Amy M. Branum, Ph.D., Associ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Division of Health and Nutrition Examination Surveys",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Alan E. Simon, M.D., Director Lara J. Akinbami, M.D., Acting",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "For e-mail updates on NCHS publication releases, subscribe o",
+     24
+    ]
+   ]
+  }
+ ]
+}

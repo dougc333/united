@@ -1,0 +1,5087 @@
+{
+ "document_id": "HCCI_2022_Health_Care_Cost_and_Utilization_Report",
+ "source": "pdfs/healthcostinstitute.org/wp-content/uploads/images/pdfs/HCCI_2022_Health_Care_Cost_and_Utilization_Report.pdf",
+ "status": "draft-unreviewed",
+ "pages": 29,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "April 2024"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "2022 HEALTH CARE COST",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "AND UTILIZATION REPORT",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "The Health Care Cost Institute was launched in 2011 to promote independent, nonpartisan research and analysis",
+    "on the causes of the rise in U.S. health spending. HCCI holds one of the largest databases for the commercially",
+    "insured population, and in 2014 became the first national Qualified Entity (QE) entitled to hold Medicare data.",
+    "For more information, visit healthcostinstitute.org or email us at info@healthcostinstitute.org."
+   ],
+   "watermark": [],
+   "links": [
+    "https://healthcostinstitute.org/",
+    "mailto:info@healthcostinstitute.org"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "2022 Health Care Cost and Utilization Report",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "On behalf of the Health Care Cost Institute (HCCI), I am ple",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "From 2018 to 2022, per-person health care spending among peo",
+     84
+    ],
+    [
+     "paragraph",
+     0,
+     "To understand what is leading to higher costs over time, thi",
+     91
+    ],
+    [
+     "paragraph",
+     0,
+     "Health care costs generally and prices, specifically, affect",
+     89
+    ],
+    [
+     "paragraph",
+     0,
+     "HCCI’s mission is to use data and analytics to drive improve",
+     55
+    ],
+    [
+     "paragraph",
+     0,
+     "As in previous years, all data underlying the figures and an",
+     79
+    ],
+    [
+     "paragraph",
+     0,
+     "I would like to thank the HCCI team – especially Kelsey Burk",
+     58
+    ],
+    [
+     "paragraph",
+     0,
+     "Katie Martin President and CEO, HCCI",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "About HCCI",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "If you are interested in exploring the data that powers this report or our methodology visit:",
+    "https://healthcostinstitute.org/health-care-cost-and-utilization-report/annual-reports"
+   ],
+   "watermark": [],
+   "links": [
+    "https://healthcostinstitute.org/health-care-cost-and-utilization-report/annual-reports"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Table of Contents",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Executive Summary",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "1",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Health Care Spending: Changes Between 2018 and 2022 2",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Health Care Spending by Service Category 3",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Changes in Spending by Service Category 4",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Annual Changes in Spending, Utilization, and Price 5",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Out-of-Pocket Spending Trends",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "6",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Annual Spending by Age and Sex",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "7",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Drivers of Health Care Spending, 2018-2022 8",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Spending and Price Growth, 2018 and 2022 9",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Rebates and Their Effect on Prices",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "10",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Service Category and Subcategory Trends 11",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Inpatient Spending Trends",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "12",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Trends in Inpatient Spending, Utilization, and Price 13",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Inpatient Admissions Prices and Out-of-Pocket Payments 14",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Outpatient Spending Trends",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "15",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Trends in Outpatient Spending, Utilization, and Price 16",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "A Closer Look: Outpatient Procedures",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "17",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Outpatient Visit Prices and Out-of-Pocket Payments 18",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Professional Services Spending Trends 19",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Trends in Professional Services Spending, Utilization, and P",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Professional Services Prices and Out-of-Pocket Payments 21",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Prescription Drug Spending Trends",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "22",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Trends in Prescription Drug Spending, Utilization, and Price",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Prescription Drug Prices and Out-of-Pocket Payments 24",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Brand and Generic Prescription Drug Spending and Use 25",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Average Out-of-Pocket Price: The average amount for which individuals receiving a service were liable. Calculated as the",
+    "sum of out-of-pocket amounts due in a service category divided by the number of people who received a service in that",
+    "category. In contrast to spending per person and out-of-pocket spending per person, the denominator varies by service",
+    "category.",
+    "Page 1"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Executive Summary",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The 2022 Health Care Cost and Utilization Report presents da",
+     62
+    ],
+    [
+     "paragraph",
+     0,
+     "Health care spending per person exceeded $6,700 in 2022. Ave",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "From 2018–2022, per-person health care spending increased by",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall health care prices grew 14% from 2018 to 2022. Avera",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall utilization grew by 4% from 2018 to 2022. Utilizatio",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "The annual change in per-person health care spending leveled",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "This report examines trends across inpatient admissions; out",
+     126
+    ],
+    [
+     "paragraph",
+     0,
+     "Definitions of Reported Measures",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Spending per person: Total expenditures per person on medica",
+     63
+    ],
+    [
+     "paragraph",
+     0,
+     "Out-of-pocket spending per person: Total payments per person",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Utilization: The count of inpatient admissions, outpatient f",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "Average Price: Spending per service (admissions, visits, pro",
+     71
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "person measures include non-utilizers, who account for one quarter of the population in the setting of medical",
+    "use and one third of the population in the context of prescription drug use.",
+    "Note: All numbers presented in charts are available as downloadable data tables.",
+    "Page 2"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Health Care Spending: Changes Between 2018 and 2022",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "In 2022, per person spending among people with employer-spon",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "From 2018 to 2022, spending per person increased by $1,055 f",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "Annual spending per person increased each year from 2018 to ",
+     99
+    ],
+    [
+     "paragraph",
+     0,
+     "We adjusted spending, utilization, and enrollment using ESI ",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 1: Cumulative Percent Change in Figure 2: Annual Perc",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "Spending Spending",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Utilization Utilization",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "20% Price 18.7% 20% Price",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "14.9% 15% 13.9% 15% 12.8%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "10%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "10%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "4.4% 4.2%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "5%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "5% 3.8% 4.4%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2.7% 1.1% 1.9% 3.0%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "-1.2%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "-3.4% -5%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "-5%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "-7.5%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "-10%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "-10%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2018 2019 2020 2021 2022 2018-19 2019-20 2020-21 2021-22",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Note: Unless otherwise stated, prices are not adjusted for i",
+     73
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "-20%",
+    "-20%",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "Note: All numbers presented in charts are available as downloadable data tables.",
+    "Page 3"
+   ],
+   "watermark": [
+    "Price",
+    "Spending",
+    "Utilization"
+   ],
+   "links": [],
+   "column_regions": 1,
+   "images": 5,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Health Care Spending by Service Category",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Annual spending per person grew to $6,711 in 2022, an increa",
+     73
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 4 shows how average prices and utilization contribute",
+     54
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 3: Share of Spending per Person",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 3: Share of Spending per Person in 2022",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "in 2022",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Professional Services Prescription 31.4% of Spending ($2,105",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Outpatient 28.1% of Spending ($1,889) Inpatient 17.2% of Spe",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "services increased from 2018–22 by 7%, Average point-of- sal",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "Across the service categories, utilization increased by 4% o",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 4: Cumulative Change in Spending per Person, Utilizat",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "40%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "40%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "35% Spending Utilization Price",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "30%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "30%",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "21%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "20% 19% 20% 20%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "18% 16%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "14% 12%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "10%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "10% 12%",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "9%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "7% 6%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "6% 4%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "-10%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "-10%",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "-11%",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Note: All numbers presented in charts are available as downloadable data tables.",
+    "Page 4"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Changes in Spending by Service Category",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Except for a decline from 2019 to 2020, total",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 5: Annual Spending per Person by Service",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "per-person spending increased each year from 2018 through 20",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "$8,000 Outpatient",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "five-year period, an average of $264 per year.",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Professional Services",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Prescription Drugs $6,711",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Per person spending in 2022 was higher than",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "$6,516",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "in 2018 across all service categories.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "$5,873 $5,672 $1,154",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "$6,000 $5,656 $1,232",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 6 highlights the growth in each service",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "$1,102",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "category. Gross spending on prescription $1,086 $1,068 drugs",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "$1,889 $1,805",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "years. This is the largest increase over the five-",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "$4,000 $1,596 $1,681 $1,537",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "year period, but the total does not reflect manufacturer reb",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "$2,105",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$2,080 $1,819 $1,881 $1,786",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "$2,000",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Per person spending on facility payments for outpatient serv",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "$1,155 $1,210 $1,281 $1,398 $1,563",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Per person outpatient spending increased",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "$0",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$292 per person from 2018 to 2022.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "2018 2019 2020 2021 2022",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Per person spending on professional services increased $286 ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 6: Cumulative Change in Spending per Person",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Spending on facility payments for inpatient $1,200",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Total $1,055",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "admissions increased $68 per person over five",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Inpatient",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "years, the smallest increase of the four major $1,000",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Outpatient $68",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "categories.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Professional Services",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 6 shows that per-person spending was $800 Prescriptio",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "$286 $600",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "increased since.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "$400",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "$409",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$200",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$0",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "($200)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2018 2019 2020 2021 2022",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Prescription drugs (average point-of-sale price) went up by nearly 8%.",
+    "",
+    "Note: All numbers presented in charts are available as downloadable data tables.",
+    "Page 5"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Annual Changes in Spending, Utilization, and Price",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Year-to-year changes in spending reflect shifts in utilizati",
+     75
+    ],
+    [
+     "paragraph",
+     0,
+     "Between 2021and 2022, across all services, per person spendi",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "From 2021 to 2022, utilization decreased in all service cate",
+     13
+    ],
+    [
+     "item",
+     1,
+     " Inpatient admissions decreased by nearly 6% from 2021–22.",
+     9
+    ],
+    [
+     "item",
+     1,
+     " Outpatient visits and procedures decreased by almost 2% fr",
+     11
+    ],
+    [
+     "item",
+     1,
+     " Utilization of professional services decreased by a little",
+     14
+    ],
+    [
+     "item",
+     1,
+     " Prescription drug use increased by more than 3% from 2021–",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Average price growth increased in all service categories exc",
+     27
+    ],
+    [
+     "item",
+     1,
+     " Inpatient admissions decreased by 0.5%.",
+     6
+    ],
+    [
+     "item",
+     1,
+     " Outpatient services rose by more than 6%.",
+     8
+    ],
+    [
+     "item",
+     1,
+     " Professional services increased by more than 2%.",
+     8
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "Note: All numbers presented in charts are available as downloadable data tables.",
+    "Page 6"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Out-of-Pocket Spending Trends",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Out-of-pocket (OOP) spending includes payments made by patie",
+     94
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 8 shows that, from 2018 to 2022, total OOP spending p",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "Out-of-pocket spending per person (Figure 9) was $866 in 202",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 8: Cumulative Percent Change in Spending per Person a",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "20% Spending 18.7%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Out-of-pocket Spending 15%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "10%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "7.8%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "5%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "-5%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "-10% 2018 2019 2020 2021 2022",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 9: Total and Out-of-Pocket Spending Figure 10: Share ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Service",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$8,000 Spending per Person Inpatient Prescription Drugs Out-",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "$6,514 Professional Services",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "$6,000 $5,872 $5,671 100% 5.6% 5.4% 5.5% 5.6% 5.1%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "$5,655",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "80% 26.1% 27.6% 26.6% 26.8% 26.7%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "$5,000",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$4,000 60%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "$3,000 49.8% 49.4% 48.7% 49.6% 49.2%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "40% $2,000",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "20% $1,000 $804 $823 $831 $866 18.5% 17.6% 19.2% 17.9% 19.0%",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "$731 $0",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "0%",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Note: All numbers presented in charts are available as downloadable data tables.",
+    "Page 7"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Annual Spending by Age and Sex",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 11: 2022 ESI Age Distribution",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 11: 2022 ESI Age Distribution",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "The ESI population includes those people who receive health",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Ages",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "insurance coverage from their employer, as well as their 55-",
+     22
+    ],
+    [
+     "heading",
+     4,
+     "21%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "shows the share of people in each age group in 2022. The sha",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "45-54",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "females and males in 2022.",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "16%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Ages",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Per-person spending in the HCCI data was highest for those 1",
+     44
+    ],
+    [
+     "heading",
+     4,
+     "19%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "ages 18 to 24 ($2,847) and males ages 25 to 34 ($3,288). Age",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "35-44 Ages",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "25-34",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "The comparison of spending across men and women varied with ",
+     102
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "Note: All numbers presented in charts are available as downloadable data tables.",
+    "Page 8"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Drivers of Health Care Spending, 2018-2022",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "To better understand what drove the changes in health care",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 13: Cumulative Change in Total Spending",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "spending per person over the five-year period from 2018 to",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "per Person and Contributing Factors Since 2018",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "2022, we looked at:",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Service prices",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "$1,200 Service Mix",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "$1,055",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• The mix of services provided, and",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Price",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• Quantity of services",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Total Spend $1,000 Quantity",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "In all years, prices contributed positively to the change in",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "$800",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2022, rising prices accounted for $919 of the change in",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "$919",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "spending. This price effect is distinct from average price c",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "From 2018 to 2022, the quantity of services also contributed",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "$400",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "positively—though less than prices—to the growth in total sp",
+     29
+    ],
+    [
+     "heading",
+     4,
+     "$271",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "of services accounted for $271 of the total spending change.",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "$0",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "category) has offset some of the growth in spending. This",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "($135)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "occurs as the mix of services used by the ESI population bec",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 14 shows how the relative drivers of spending changes",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "($400)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "varied across service categories varied. Other than for inpa",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "($600)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "from 2018 to 2022. Prices contributed positively to the chan",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "2018 2019 2020 2021 2022",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "in spending in all categories from 2018 to 2022.",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 14: Cumulative Change in Total Spending Per Person an",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Inpatient Outpatient Professional Prescription Drugs",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Service Mix Price",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "$409 $400",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Total Spend Quantity",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "$326 $24 $286 $193 $200",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "$292",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "$168",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$232 $153 $165 $68 $100 $0 ($60) ($82) ($148)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "($17) ($200)",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "[1] https://data.bls.gov/pdq/SurveyOutputServlet",
+    "[2] https://data.bls.gov/timeseries/CUUR0000SA0?years_option=all_years",
+    "[3] https://beta.bls.gov/dataQuery/find?fq=survey:[cu]&s=popularity:D&q=medical",
+    "Page 9"
+   ],
+   "watermark": [],
+   "links": [
+    "https://beta.bls.gov/dataQuery/find?fq=survey:[cu]&s=popularity:D&q=medical",
+    "https://data.bls.gov/timeseries/CUUR0000SA0?years_option=all_years"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Spending and Price Growth, 2018 and 2022",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "The spending and price estimates presented in this report ar",
+     54
+    ],
+    [
+     "paragraph",
+     0,
+     "Typically, commercial health care prices and medical inflati",
+     83
+    ],
+    [
+     "paragraph",
+     0,
+     "Understanding the impact of inflation on commercial health c",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "25%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "services are negotiated in advance CPI-Medical and set for a",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "20%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "18% 14%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Accordingly, prices are set before CPI-U",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "services are used, which means input costs that are increasi",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "13%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "growth for health care.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "5%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Health care service prices are also included in measures of ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "wide inflation, so health care prices can affect inflation w",
+     25
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "prescription drug prices for the ESI population from",
+    "[1] https://www.cms.gov/oact/tr/2023",
+    "2018 to 2022.",
+    "[2] Medicare Part D Direct and Indirect Remuneration (DIR)",
+    "Note: All numbers presented in charts are available as downloadable data tables.",
+    "Page 10"
+   ],
+   "watermark": [],
+   "links": [
+    "https://www.cms.gov/oact/tr/2023"
+   ],
+   "column_regions": 3,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Rebates and Their Effect on Prices",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "What are rebates? Prescription drug rebates are discounts ne",
+     155
+    ],
+    [
+     "paragraph",
+     0,
+     "Prescription drug costs in this report reflect the negotiate",
+     82
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 16: Estimated Percentage of Prescription Drug Spendin",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "$1,563",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Rebates",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$1,500 Spending Per Person $1,398",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "$1,281 $1,155 $1,210 31.5% 29.1% 27.0%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "26.5%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$1,000 25.0%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "$1,071 $866 $889 $935 $991",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "$500",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$0",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2018 2019 2020 2021 2022",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 17: Prescription Drug Point-of-Sale Prices vs. Estima",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Adjusted Price Price 21% 20%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "10%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "11%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Publicly available data on commercial drug rebates are 0% li",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "in Medicare’s prescription drug benefit. To illustrate the M",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "effect of rebates on spending and price trends, we use",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "the available Medicare rebate estimates1 to adjust average P",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "drugs in ESI compared to Medicare will also affect actual ne",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Adjusting for rebates in this way, per person drug spending ",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "In 2018, the average POS price for all prescription drugs",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "in HCCI’s data was $113. By 2022, it grew more than 20% to $",
+     29
+    ],
+    [
+     "item",
+     1,
+     "17. Average POS prices of prescription drugs increased 21% f",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "net price for prescription drugs would have been closer This",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "to $84 (25% lower). In 2022, the net average price manufactu",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "would have been approximately $93 (32% lower). approximately",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Page 11"
+   ],
+   "watermark": [],
+   "links": [
+    "https://healthcostinstitute.org/images/pdfs/HCCI_2022_HCCUR_Methodology.pdf"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Service Category and Subcategory Trends",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "The health care claims in the underlying data were categoriz",
+     16
+    ],
+    [
+     "heading",
+     1,
+     "Inpatient",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "outpatient facility, professional services, and prescription",
+     80
+    ],
+    [
+     "heading",
+     1,
+     "Outpatient",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Physician services that occur in physician offices as well a",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "Year-to-year changes in spending, use, and average price in ",
+     33
+    ],
+    [
+     "heading",
+     1,
+     "Professional",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "physician’s office, and therefore classified as a",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "professional service, shift to an outpatient facility, the S",
+     50
+    ],
+    [
+     "paragraph",
+     0,
+     "Broadly, spending on drugs may include spending on Prescript",
+     16
+    ],
+    [
+     "heading",
+     1,
+     "Drugs",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "are generally paid under the medical benefit, and prescripti",
+     69
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Note: All numbers presented in charts are available as downloadable data tables. Data in charts do not total to",
+    "100% since selected categories are shown. Data for all detailed subcategories of inpatient services are",
+    "Page 12",
+    "available to download and explore."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Inpatient Spending Trends",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Inpatient spending includes payments to Figure 18: Share of ",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "Musculoskeletal 11.6% 9.3% 9.2%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "other overnight stay. Newborns 7.9% 7.8% 8.9%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Transplants 8.3% 9.4% 8.4%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "In many cases, this Digestive 7.2% 6.8% 7.6% spending does n",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Infection 7.2% 7.3% 6.4%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "include payments to the Respiratory 7.8% 10.6% 6.2% physicia",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Liver/Pancreas 2.9% 2.8% 3.1%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "clinicians, which are",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Mental Health 2.6% 2.8% 2.9%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "captured in the Cancer 2.4% 2.4% 2.7% professional services ",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "In 2022, per person inpatient spending was $1,154. As shown ",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "childbirth/pregnancy, newborns, musculoskeletal, and transpl",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "$200",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "accounted for approximately 50% of inpatient Respiratory spe",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Musculoskeletal",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "up slightly more than 6% of inpatient spending in",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Infection",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2022, down from nearly 11% in 2021.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "$150 Childbirth/Pregnancy",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Per-person spending on inpatient admissions Newborns has inc",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "$14",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "has increased the most for newborns ($24)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "$100 Mental Health",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "followed by respiratory, childbirth/pregnancy,",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Circulatory $14",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "and transplant admissions ($14 each).",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Endocrine/Metabolic",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$24 Cancer $68",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Meanwhile, per-person spending on",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "musculoskeletal admissions decreased by $48 per person over ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Transplants",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$14 $0 $0",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "-$48 -$50",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2018 2019 2020 2021 2022",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "1.1%",
+    "1.1%",
+    "1.2%",
+    "Cancer",
+    "Note: All numbers presented in charts are available as downloadable data tables. Data in charts do not total to",
+    "100% since selected categories are shown. Data for all detailed subcategories of inpatient services are",
+    "Page 13",
+    "available to download and explore."
+   ],
+   "watermark": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "links": [],
+   "column_regions": 0,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Trends in Inpatient Spending, Utilization, and Price",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 20: Cumulative Percent Change in Inpatient Facility S",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "All Circulatory Respiratory Childbirth/Pregnancy Musculoskel",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Spending 25% 100% Utilization 20% 25% 20% 21% 33% 50% Price ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "4% -49%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "-50% -11% -13% -7% -12%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "New borns Infection Nervous System Digestive Mental Health C",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "100% 30% 17% 23%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "26% 24% 19%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "20%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "18% 7%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "13% 13% 10%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "50%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "0% 8% -1% -9% -15% -9% -8%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "-50%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Per person spending on inpatient admissions grew by 6% from ",
+     73
+    ],
+    [
+     "paragraph",
+     0,
+     "Utilization declined 11% overall and in most of the top cate",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "Between 2018 and 2022, the average price of an inpatient adm",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 21 shows that, in 2022, childbirth/pregnancy Figure 2",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "2020 2021 2022",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "largest share of inpatient",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Circulatory 6.5% 6.6% 6.9%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "admissions, almost 40% Respiratory 7.1% 9.2% 6.2%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Childbirth/Pregnancy 23.8% 22.7% 23.5%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "combined. Digestive (7%),",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Musculoskeletal 6.9% 5.4% 5.0%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "circulatory (7%), and Transplants 1.3% 1.5% 1.5% respiratory",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Infection 4.6% 4.8% 4.3%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "are the next most common Nervous System 4.3% 4.4% 4.7% reaso",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "Liver/Pancreas 2.9% 2.8% 3.0% Mental Health 5.7% 6.1% 6.0%",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "$0",
+    "$100",
+    "$200",
+    "$300",
+    "$400",
+    "$500",
+    "$600",
+    "$700",
+    "$800",
+    "$900",
+    "$1,000",
+    "$1,100",
+    "$1,200",
+    "$1,300",
+    "$1,400",
+    "$1,500",
+    "Note: All numbers presented in charts are available as downloadable data tables. Data for all detailed subcategories",
+    "Page 14",
+    "of inpatient services are available to download and explore. Inpatient subcategories with highest spending shown."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Inpatient Admission Prices and Out-of-Pocket Payments",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Average prices increased across all subcategories of inpatie",
+     13
+    ],
+    [
+     "item",
+     1,
+     " The overall average price (denoted by X) for an inpatient ",
+     21
+    ],
+    [
+     "item",
+     1,
+     " Average prices were highest and increased most (33%) from ",
+     21
+    ],
+    [
+     "item",
+     1,
+     " The price of circulatory admissions, which made up the lar",
+     27
+    ],
+    [
+     "item",
+     1,
+     " The average price of childbirth/pregnancy admissions grew ",
+     31
+    ],
+    [
+     "item",
+     1,
+     " The average price of an admission for cancer was $64,750 i",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 22: Average Prices of Select Inpatient Admissions in ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "All Mental Health Digestive Nervous System Musculoskeletal T",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "2018",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Circulatory: $51K",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2022",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Musculoskeletal: $51K",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "$0K $10K $20K $30K $40K $50K $60K $70K $80K $90K $100K $110K",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Average out-of-pocket payments increased for most subcategor",
+     42
+    ],
+    [
+     "item",
+     2,
+     " Overall, the average out-of-pocket payment for the facilit",
+     27
+    ],
+    [
+     "item",
+     2,
+     " Childbirth/pregnancy admissions accounted for the pluralit",
+     31
+    ],
+    [
+     "item",
+     2,
+     " The biggest increase in average out-of-pocket payments for",
+     24
+    ],
+    [
+     "item",
+     2,
+     " Out-of-pocket payments for a musculoskeletal admission ave",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 23: Average Out-of-Pocket Payments for Select Inpatie",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 23: Average Out-of-Pocket Payments for Select Inpatie",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "All Mental Health Digestive Nervous System Musculoskeletal T",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "2018",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2022",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Note: All numbers presented in charts are available as downloadable data tables. Data in charts do not total to",
+    "100% since selected categories are shown. Data for all detailed subcategories of outpatient services are",
+    "Page 15",
+    "available to download and explore."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Outpatient Spending Trends",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 24: Share of Outpatient Facility Spending",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "2020 2021 2022 Procedure 27.6% 28.4% 28.7% Imaging 15.9% 15.",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Anesthesia 1.9% 2.0%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "From 2018 to 2022, spending on outpatient services grew by a",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Close to 45% of outpatient spending fell into two subcategor",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "Drugs is the next largest subcategory of outpatient spending",
+     63
+    ],
+    [
+     "paragraph",
+     0,
+     "The remaining subcategories, including treatments, laborator",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "2.1%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 25: Cumulative Change in Outpatient Facility Spending",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "$350",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "– Total Ambulance",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "$292",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$300",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Procedure",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$95",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Drugs",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$250 Treatment",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "DME",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Other",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$200 Post Acute Care $28 Anesthesia $150 Imaging",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "E&M $29 Medical Tests",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "$100 Lab",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "$25",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$50 $37",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "$0 $7",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "$0",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "-$50",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "-$100",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2018 2019 2020 2021 2022",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Note: All numbers presented in charts are available as downloadable data tables. Data in charts do not total to",
+    "100% since selected categories are shown. Data for all detailed subcategories of outpatient services are",
+    "Page 16",
+    "available to download and explore."
+   ],
+   "watermark": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "links": [],
+   "column_regions": 0,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Trends in Outpatient Spending, Utilization, and Price",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 26: Cumulative Percent Change in Outpatient Facility ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Administered",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "All Procedure Imaging E&M Treatment Lab DME Medical Tests An",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Drugs",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "60% Spending",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Utilization",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "32%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "42% 40% Price",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "45% 20% 18% 21%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "12% 19%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "12% 21% 9% 11% 7% 35%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "20% 10% 16% 5% 11% 4% 26%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "0% 1% 0% 0%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "-2%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "10%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "6% 4% 3%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "-20%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "-11% -7%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Per person spending increased across all subcategories of ou",
+     63
+    ],
+    [
+     "paragraph",
+     0,
+     "The cumulative change in utilization varied among subcategor",
+     66
+    ],
+    [
+     "paragraph",
+     0,
+     "Average prices rose between 2018 and 2022 for all outpatient",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 27 shows that, in 2022, labs were the most commonly u",
+     51
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 27: Share of Outpatient Facility Services Utilization",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "2020 2021 2022 Procedure 6.8% 6.6% 6.9% Imaging 15.7% 15.3% ",
+     40
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Note: All numbers presented in charts are available as downloadable data tables. Data for all detailed",
+    "Page 17",
+    "subcategories of outpatient services are available to download and explore."
+   ],
+   "watermark": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "links": [],
+   "column_regions": 0,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "A Closer Look: Outpatient Procedures",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 28: Share of Outpatient Procedures Facility Spending",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "2020 2021 2022 Musculoskeletal 27.3% 27.8% 27.5% Gastrointes",
+     53
+    ],
+    [
+     "paragraph",
+     0,
+     "Procedures accounted for over one-quarter of (facility) spen",
+     55
+    ],
+    [
+     "paragraph",
+     0,
+     "Most subcategories of procedures saw substantial spending gr",
+     96
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 29: Cumulative Percent Change in Outpatient Procedure",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 29: Cumulative Percent Change in Outpatient Procedure",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Services",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Female",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "All Musculoskeletal Gastrointestinal Cardiovascular Breast U",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Reproductive",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Spending 37% 20%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "30% Utilization 12% 27%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "28% 26%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Price 21% 32% 7% 24%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "21%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "20%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "17% 15%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "22%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "10%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "8% 10% 18%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "4%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "-5% -3%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "-10%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "-8% -10% -13%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "-20%",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "$0",
+    "$20",
+    "$40",
+    "$60",
+    "$80",
+    "$100",
+    "$120",
+    "$140",
+    "$160",
+    "$180",
+    "$200",
+    "$220",
+    "$240",
+    "Note: All numbers presented in charts are available as downloadable data tables. Outpatient subcategories with highest",
+    "Page 18",
+    "spending shown. Data for all detailed subcategories of outpatient services are available to download and explore."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Outpatient Visit Prices and Out-of-Pocket Payments",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Average prices increased across all major subcategories of o",
+     14
+    ],
+    [
+     "item",
+     1,
+     " Overall, the average price for an outpatient service (deno",
+     24
+    ],
+    [
+     "item",
+     1,
+     " Average prices were highest for outpatient procedures ($2,",
+     27
+    ],
+    [
+     "item",
+     1,
+     " DME was the third highest outpatient service category with",
+     23
+    ],
+    [
+     "item",
+     1,
+     " The average price of E&M outpatient services, one of the m",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 30: Average Prices of Select Outpatient Facility Serv",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "All Treatment Imaging E&M Administered Drugs General Lab Tes",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "2018",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2022",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$0 $200 $400 $600 $800 $1,000 $1,200 $1,400 $1,600 $1,800 $2",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Average out-of-pocket payments increased slightly for most s",
+     11
+    ],
+    [
+     "item",
+     2,
+     " Out-of-pocket payments (denoted by X) averaged $55 for an ",
+     20
+    ],
+    [
+     "item",
+     2,
+     " Average out-of-pocket payments varied substantially across",
+     18
+    ],
+    [
+     "item",
+     2,
+     " Procedures and DME have experienced the largest increase i",
+     16
+    ],
+    [
+     "item",
+     2,
+     " Average out-of-pocket payments for procedures increased to",
+     43
+    ],
+    [
+     "item",
+     2,
+     " DME average out-of-pocket payments increased from $52 to $",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 31: Average Out-of-Pocket Payments for Select Outpati",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "All Administered Drugs Treatment DME Anesthesia General Lab ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "2018",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2022",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Note: All numbers presented in charts are available as downloadable data tables. Data in charts do not total to",
+    "100% since selected categories are shown. Data for all detailed subcategories of professional services are",
+    "Page 19",
+    "available to download and explore."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Professional Services Spending Trends",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 32: Share of Professional Services Spending",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "2020 2021 2022 E&M 37.2% 37.8% 38.4% Procedure 15.2% 14.7% 1",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "Professional services spending includes payments to physicia",
+     67
+    ],
+    [
+     "paragraph",
+     0,
+     "Spending per person on professional services",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 33: Cumulative Change in Professional",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "rose steadily between 2018 and 2022 with a",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Services Spending per Person",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "decline in 2020, and rebound in 2021, resulting in a cumulat",
+     18
+    ],
+    [
+     "heading",
+     4,
+     "$286",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$300",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "five–year period. Spending per person growth",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "E&M",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "was driven by increases in spending on E&M",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Administered Drugs",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "visits, administered drugs, and medical tests.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "$250 DME",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "E&M visits accounted for the largest share of General Lab",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "$139",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "spending per person among professional Imaging",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "$200",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "services (38%) in 2022 and the largest growth Procedure in s",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Anesthesia",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2022. E&M visits include those that occur in a $150",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Treatment",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$61",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "physician’s office as well as those that occur",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Test",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "via telehealth.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "$100",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "The second largest growth in spending per",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "$4 $13",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "person occurred among administered drugs,",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "$10",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "which increased a cumulative $61 over the $50 $8 period. Adm",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "$0",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "-$4",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "In 2022, spending per person on the",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "-$50",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "professional services accompanying procedures accounted for ",
+     27
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Note: All numbers presented in charts are available as downloadable data tables. Data in charts do not total to",
+    "100% since selected categories are shown. Data for all detailed subcategories of professional services are",
+    "Page 20",
+    "available to download and explore."
+   ],
+   "watermark": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "links": [],
+   "column_regions": 0,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Trends in Professional Services Spending, Utilization,",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "and Price",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 34: Cumulative Percent Change in Professional Service",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Administered",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "All Procedure Imaging E&M Treatment General Lab DME Test Ane",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Drugs",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Spending",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Utilization",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Price 50% 47% 21% 64%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "16% 8% 8% 14%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "6% 0%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "8% 3% 4% 6% 7%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "4% -6% 6% 4%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "54%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2% -6% 6% 4%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "30% 3% 0% 0% 1%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "-4% -11%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "-7%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall, per person spending on professional services increa",
+     44
+    ],
+    [
+     "paragraph",
+     0,
+     "Utilization of professional services increased 8% from 2018 ",
+     57
+    ],
+    [
+     "paragraph",
+     0,
+     "The cumulative growth in the average price of professional s",
+     77
+    ],
+    [
+     "paragraph",
+     0,
+     "In 2022, E&M visits made up the largest portion of professio",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 35: Share of Professional Services Utilization",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "2020 2021 2022 E&M 31.8% 31.2% 32.2% Procedure 3.8% 3.6% 3.7",
+     40
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Note: All numbers presented in charts are available as downloadable data tables. Professional subcategories with highest",
+    "Page 21",
+    "spending shown. Data for all detailed subcategories of professional services are available to download and explore."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Professional Services Prices and Out-of-Pocket Payments",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Average prices increased across nearly all subcategories of ",
+     24
+    ],
+    [
+     "item",
+     1,
+     " Overall, the average price for a professional service (den",
+     21
+    ],
+    [
+     "item",
+     1,
+     " Anesthesia was the highest priced subcategory in both 2018",
+     24
+    ],
+    [
+     "item",
+     1,
+     " Professional services associated with procedures were the ",
+     25
+    ],
+    [
+     "item",
+     1,
+     " Administered drugs were the third highest priced professio",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 36: Average Prices of Select Professional Services in",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "All Treatment Imaging Administered Drugs Procedure General L",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "2018",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2022",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$0 $50 $100 $150 $200 $250 $300 $350 $400 $450 $500 $550 $60",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Changes in average out-of-pocket payments between 2018 and 2",
+     17
+    ],
+    [
+     "item",
+     1,
+     " Overall, the average out-of-pocket payment for a professio",
+     68
+    ],
+    [
+     "item",
+     1,
+     " The highest average out-of-pocket payments in 2022 were fo",
+     15
+    ],
+    [
+     "item",
+     1,
+     " Procedures ($7) and anesthesia ($3) had the largest increa",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 37: Average Out-of-Pocket Payments for Select Profess",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "All Treatment Imaging Administered Drugs Procedure General L",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "2018",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2022",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$0 $10 $20 $30 $40 $50 $60 $70 $80 $90 $100",
+     11
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "including those introduced during the period.",
+    "Note: All numbers presented in charts are available as downloadable data tables. Data in charts do not total to",
+    "100% since selected categories are shown. Data for all detailed subcategories of prescription drugs are",
+    "Page 22",
+    "available to download and explore."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Prescription Drug Spending Trends",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 38: Share of Gross Prescription Drug Spending",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "2020 2021 2022 Hormones 20.8% 21.0% 21.7% Musculoskeletal 16",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "16.2% 17.3% Immunological 11.9% 13.7% 13.6%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "20%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "CNS 11.5% 11.2% 10.9% Other 7.4% 7.2% 6.9% Antibiotics 7.5% ",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "Eye 0.9% 0.9% 0.8% 5%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Nervous System (CNS)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Prescription drug per person spending includes gross payment",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "order pharmacies. This does not include certain drugs admini",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Blood",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "during inpatient admissions, in outpatient facilities, or in",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "3%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "drugs, based on point-of-sale payments, totaled $1,563 in 20",
+     60
+    ],
+    [
+     "paragraph",
+     0,
+     "Hormones (22%), musculoskeletal drugs (17%), and immunologic",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "other categories of drugs, increased. Gross per person – Tot",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "$409 spending on immunological drugs, which includes drugs I",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "$400",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "used to treat rheumatoid arthritis and other autoimmune Horm",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Musculoskeletal Gross per person spending on hormones, which",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Cancer",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "insulin, contraceptives, and drugs used to treat thyroid Blo",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "conditions and musculoskeletal drugs, which includes anti- $",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "$102",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "inflammatories and muscle relaxants, followed. Gross per Res",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Antibiotics",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Methods Note:",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "These estimates do not reflect manufacturer rebates, coupons",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "GI",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "discount programs, because those data are not widely availab",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "Dermatological",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "the term, “point-of-sale” price is used to describe the spen",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "transactions. The degree to which rebates offset point-of-sa",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "$17",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "depending on details of the negotiations between manufacture",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "$3",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "rebates is distributed across PBMs, insurers, and consumers ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "$24 $0",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "available in pharmacy claims data. The change in point-of-sa",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "$10",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "prices for the same drugs and shifts in use to more expensiv",
+     13
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Note: All numbers presented in charts are available as downloadable data tables. Data in charts do not total to",
+    "100% since selected categories are shown. Data for all detailed subcategories of prescription drugs are",
+    "Page 23",
+    "available to download and explore."
+   ],
+   "watermark": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "links": [],
+   "column_regions": 0,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Trends in Prescription Drug Spending, Utilization,",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "and Price",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Gross per person spending",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 40: Cumulative Percent Change in Gross Prescription D",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "on prescription drugs grew per Person, Utilization, and Pric",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "All CNS Hormones Immunological Musculoskeletal",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "2022 for a cumulative growth",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "150%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "of 35%, driven by increasing Spending",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "100%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "utilization and point-of-sale 100% Utilization prices as sho",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "46% Price 43% 45%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "35% 17% 34%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "50% 21% 60%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Spending per person grew",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "25%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "16%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "most for immunological",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "drugs (100%), cancer drugs 0% 6% 1%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "12%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "(70%), musculoskeletal drugs (46%), and hormones (43%).",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Antibiotics Cancer Respiratory Cardiovascular Dermatological",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "There were minor changes in",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "150%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "cumulative spending per person over the 2018–2022 100% 70% p",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "23% 50% 10% 12% 17%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "cardiovascular drugs (1%). -4%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "1% 1%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Utilization, measured as the 12%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "-8% -9% 5%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "number of filled days per -5% person, increased 12% between ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Over the five-year period, most subcategories experienced mo",
+     89
+    ],
+    [
+     "paragraph",
+     0,
+     "Cardiovascular drugs made up the largest share of total days",
+     50
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 41: Share of Prescription Drug Days Supplied",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 41: Share of Prescription Drug Days Supplied",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "2020 2021 2022 Hormones 21.0% 20.6% 20.3%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Musculoskeletal 4.3% 4.2% 4.1% Immunological 0.5% 0.7% 0.6% ",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "GI 4.8% 4.9% 4.8%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Eye 0.9% 0.9% 0.9%",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "$0",
+    "$10",
+    "$20",
+    "$30",
+    "$40",
+    "$50",
+    "$60",
+    "$70",
+    "$80",
+    "$90",
+    "$100",
+    "$110",
+    "$120",
+    "$130",
+    "$140",
+    "$150 $160",
+    "Note: All numbers presented in charts are available as downloadable data tables. Prescription drug subcategories with highest",
+    "Page 24",
+    "spending shown. Data for all detailed subcategories of prescription drugs are available to download and explore."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Prescription Drug Prices and Out-of-Pocket Payments",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Changes in point-of-sale prescription drug prices between 20",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "These estimates do not reflect manufacturer rebates, coupons",
+     34
+    ],
+    [
+     "item",
+     1,
+     " Immunological drugs had the highest average point-of-sale ",
+     18
+    ],
+    [
+     "item",
+     1,
+     " Cancer drugs had the second highest average point-of-sale ",
+     29
+    ],
+    [
+     "item",
+     1,
+     " The average point-of-sale price for a 30-day supply decrea",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 42: Average Point-of-Sale Prices for Prescription Dru",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "All CNS Eye Antibiotics Cancer Blood Modifiers GI Cardiovasc",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "2018",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2022",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$0 $200 $400 $600 $800 $1,000 $1,200 $1,400 $1,600 $1,800 $2",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "$0 $50 $100 $150 $200 $250 $300",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "On average, out-of-pocket spending on a 30-day supply across",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "Manufacturer rebates do not affect out-of-pocket payments fo",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "The average out-of-pocket payment ranged from $4 for cardio",
+     44
+    ],
+    [
+     "paragraph",
+     0,
+     "Over the five-year period, average out-of-pocket payments h",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 43: Average Out-of-Pocket Payments for Prescription D",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "All CNS Cancer Respiratory Eye Blood Modifiers GI Cardiovasc",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "2018",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2022",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Note: All numbers presented in charts are available as downloadable data tables.",
+    "Page 25"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Brand and Generic Prescription Drug Spending and Use",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 44: Share of Prescription Drug Utilization, Gross Spe",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Generic Brand Share of Utilization (days supply) Share of Gr",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Prescription",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "86% 14% 14% 86% 40% 60%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Drugs",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Hormones 56% 44% 93% 23% 77%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Musculoskeletal 91% 9% 97% 15% 85%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Immunological 45% 55% 94% 95%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "CNS 93% 7% 29% 71% 56% 44%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Antibiotics 91% 9% 19% 81% 55% 45%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Cancer 90% 10% 9% 91% 16% 84%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Respiratory 71% 29% 16% 84% 39% 61%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Cardiovascular 99% 59% 41% 85% 15%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Dermatological 88% 12% 23% 77% 42% 58%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Blood Modifiers 47% 53% 97% 8% 92%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "GI 95% 30% 70% 57% 43%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Eye 81% 19% 26% 74% 50% 50%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "In 2022, brand name prescription drugs accounted for 14% of ",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "in Brand and Generic Prescription Drug",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "supplied) but 86% of gross prescription drug spending per",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Point-of-Sale Prices",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "person as shown in Figure 44. In contrast, generic prescript",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "All",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "50%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Cardiovascular, gastrointestinal, and CNS drugs had the Bran",
+     50
+    ],
+    [
+     "paragraph",
+     0,
+     "21%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Brand prescriptions represented 60% of out-of-pocket",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "20%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "spending per person. Prescription drug coverage benefits and",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "10%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "helps protect people from the prices of more expensive brand",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "-10%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 45 shows that, from 2018 to 2022, the point-of-sale p",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "-20% -19%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "increased 57%, while the point-of-sale price for generic dru",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "2018 2019 2020 2021 2022",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "See more HCCI analyses",
+    "View our Original Research Publications, the Health Care Vitals Dashboard, the Healthy Marketplace Index, and more."
+   ],
+   "watermark": [],
+   "links": [
+    "https://www.healthcostinstitute.org/"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "About HCCI",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "The Health Care Cost Institute is a mission-driven, independ",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "profit organization at the nexus of data, analytics, and act",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "What we do",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Conduct Original Research HCCI has access to unique data tha",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "Publish Price Transparency Tools HealthPrices.org is our fla",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Analyze Government Data As a national Qualified Entity, we h",
+     41
+    ],
+    [
+     "heading",
+     2,
+     "Partner with us",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Leverage our expertise. The team at HCCI has a unique blend ",
+     77
+    ],
+    [
+     "paragraph",
+     0,
+     "Help strengthen our mission. HCCI is a small non-profit orga",
+     70
+    ],
+    [
+     "heading",
+     2,
+     "For more information",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Visit our website www.healthcostinstitute.org",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Join our mailing list Go to our website and click ‘Get HCCI ",
+     13
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,584 @@
+{
+ "document_id": "NY-Medicaid-Newsletter-Summer-2022-ES",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/NY-Medicaid-Newsletter-Summer-2022-ES.pdf",
+ "status": "draft-unreviewed",
+ "pages": 6,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "of Health en nystateofhealth.ny.gov/apply"
+   ],
+   "watermark": [
+    "iStock.com/DisobeyArt"
+   ],
+   "links": [
+    "http://hivguidelines.org",
+    "https://nystateofhealth.ny.gov/apply"
+   ],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Health",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "Talk",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Verano 2022 Turn over for English!",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Hágase la prueba",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Ahora hay más formas que nunca de hacerse la prueba del VIH.",
+     59
+    ],
+    [
+     "heading",
+     1,
+     "Conserve su",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "cobertura",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Lo que necesita para hacer la renovación",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Cada año, los miembros de Medicaid deben renovar su elegibil",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Es importante que mantenga su dirección postal actualizada p",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Llame al New York State of Health Exchange",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "al 1-855-355-5777 Inicie sesión en su cuenta del New York St",
+     11
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "este boletín para decirnos cómo lo estamos haciendo.",
+    "2 Health Talk"
+   ],
+   "watermark": [
+    "iStock.com/monkeybusinessimages"
+   ],
+   "links": [
+    "http://cdc.gov/mentalhealth",
+    "http://myuhc.com/communityplan",
+    "http://omh.ny.gov/omhweb/about"
+   ],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Mente sana, cuerpo sano",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Usted no está solo",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Según la National Alliance on Mental Illness (Alianza Nacion",
+     57
+    ],
+    [
+     "paragraph",
+     0,
+     "Los trastornos de ansiedad son diferentes a los sentimientos",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Si tiene un problema de salud mental, hay ayuda disponible. ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Llame a la Línea directa de salud del comportamiento al 1-80",
+     34
+    ],
+    [
+     "heading",
+     1,
+     "Solo para usted",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Obtenga información personalizada sobre el plan médico",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Cuando se inscriba en myuhc.com/communityplan, obtendrá herr",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Ver su tarjeta de identificación de miembro en cualquier mom",
+     44
+    ],
+    [
+     "paragraph",
+     0,
+     "Inscríbase hoy, solo le tomará unos minutos. Así podrá inici",
+     18
+    ],
+    [
+     "heading",
+     1,
+     "Atención médica para todos",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare se compromete a mejorar el sistema médico. ",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "Queremos conocer su experiencia con UnitedHealthcare. Llame ",
+     31
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "de la Página 4 de este boletín.",
+    "Verano 2022 3"
+   ],
+   "watermark": [
+    "iStock.com/PeopleImages"
+   ],
+   "links": [
+    "http://nysmokefree.com"
+   ],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Es el momento",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "de dejar de fumar",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "No importa cuánto tiempo haya fumado, dejar de fumar tiene m",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "La función pulmonar de las personas con asma mejora notablem",
+     60
+    ],
+    [
+     "paragraph",
+     0,
+     "Las personas con diabetes a menudo descubren que tienen un m",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "Haga un plan para dejar de fumar hoy mismo y mejorar su salu",
+     25
+    ],
+    [
+     "heading",
+     1,
+     "Sonría",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Solicite una cita con su dentista hoy mismo",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Mantener una boca saludable puede ayudarlo a reducir el ries",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "También es importante que consulte a su dentista 2 veces al ",
+     59
+    ],
+    [
+     "paragraph",
+     0,
+     "Lo tenemos cubierto. UnitedHealthcare cubre las consultas de",
+     47
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "que aparece en el rincón de recursos a la izquierda.",
+    "4 Health Talk",
+    "© 2022 United HealthCare Services, Inc. Todos los derechos reservados."
+   ],
+   "watermark": [
+    "iStock.com/JLco - Julia Amaral"
+   ],
+   "links": [
+    "http://cdc.gov/vaccines",
+    "http://myuhc.com/communityplan",
+    "http://myuhc.com/communityplan/preference",
+    "http://nysmokefree.com"
+   ],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Rincón de recursos",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicios para miembros: Encuentre un proveedor, pregunte po",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "Nuestro sitio web: Encuentre un proveedor, vea sus beneficio",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "No use papel: ¿Le interesa recibir documentos digitales, cor",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Línea de ayuda para dejar de fumar del estado de Nueva York:",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Línea directa de salud del comportamiento: Obtenga ayuda par",
+     22
+    ],
+    [
+     "heading",
+     1,
+     "Evite las prisas",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Las consultas de bienestar son importantes para los niños en",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Los niños deben tener consultas de bienestar durante toda la",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Un examen físico Vacunas Pruebas de visión y audición Anális",
+     55
+    ],
+    [
+     "paragraph",
+     0,
+     "Durante la revisión médica, pregunte al proveedor de su hijo",
+     54
+    ],
+    [
+     "paragraph",
+     0,
+     "Consulte a su médico. Llame al pediatra de su hijo para prog",
+     38
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "de 8 a.m. a 6 p.m., de lunes a viernes.",
+    "UnitedHealthcare Community Plan® is the brand name of UnitedHealthcare of New York, Inc."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     3,
+     "NOTIFICACIÓN DE LA NO-DISCRIMINACIÓN",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan cumple con los requisitos fi",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan provee lo siguiente:",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Asistencia y servicios gratuitos de ayuda para las persona",
+     43
+    ],
+    [
+     "item",
+     1,
+     "• Servicios gratuitos con diversos idiomas para personas par",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "Si usted piensa que UnitedHealthcare Community Plan no le ha",
+     71
+    ],
+    [
+     "paragraph",
+     0,
+     "Usted también puede presentar una queja acerca de sus derech",
+     65
+    ],
+    [
+     "heading",
+     2,
+     "Ofrecemos servicios gratuitos para ayudarle a comunicarse co",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "nosotros. Tales como, cartas en otros idiomas o en letra gra",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "O bien, puede solicitar un intérprete. Para pedir ayuda, por",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "llame a Servicios para Miembros al 1-800-493-4647, TTY 711,",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "UnitedHealthcare Community Plan® is the brand name of UnitedHealthcare of New York, Inc."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     3,
+     "LANGUAGE ASSISTANCE",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "ATTENTION: Language assistance English",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "services, free of charge, are available to you.",
+     8
+    ],
+    [
+     "heading",
+     1,
+     "Call 1-800-493-4647 TTY 711",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "ATTENTION: Language assistance services, free of charge, Eng",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "ATENCIÓN: si habla español, tiene a su disposición servicios",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "注意：您可以免費獲得語言援助服務。請致電 1-800-493-4647 Chinese/中文 TTY 711。",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "ملحوظة: إذا كنت تتحدث اللغة العربية، فإن خدمات المساعدة اللغ",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "주의: 무료 언어 지원 서비스를 이용하실 수 있습니다. Korean/한국어 1-800-493-4647 TTY",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "ВНИМАНИЕ: Если вы говорите на русском языке, то вам доступны",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "ATTENZIONE: Nel caso in cui la lingua parlata sia l’italiano",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "ATTENTION : Si vous parlez français, des services d’aide lin",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "ATANSYON: Si w pale Kreyòl Ayisyen, gen sèvis èd pou lang ki",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "אכטונג׃ אױב איר רעדט אידיש, זענען פאראן פאר אײך שפראך הילף ס",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "UWAGA: Jeżeli mówisz po polsku, możesz skorzystać z bezpłatn",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "PAUNAWA: Kung nagsasalita ka ng Tagalog, maaari kang gumamit",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "দৃষ্টি আক্্ টণ: যষদ আপনা্ ভা্া “Bengali বাংলা” হয় তাহলল আপষন",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "KUJDES: Ju vendosen në dispozicion shërbime të asistencës Al",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "توجہ دیں: اگر آپ اردو بولᤎت ہᣌی ، تو آپ ےک لᣰی زبان ےس متعلق",
+     28
+    ]
+   ]
+  }
+ ]
+}

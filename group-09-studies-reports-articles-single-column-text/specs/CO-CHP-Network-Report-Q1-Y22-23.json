@@ -1,0 +1,1865 @@
+{
+ "document_id": "CO-CHP-Network-Report-Q1-Y22-23",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-CHP-Network-Report-Q1-Y22-23.pdf",
+ "status": "draft-unreviewed",
+ "pages": 21,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Network Adequacy Quarterly Report",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Template",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Managed Care Entity: Rocky Mountain Health Plans",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Line of Business: CHP+ MCO",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Contract Number: 23-176736",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Contact Name: Kendra Peters",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Report Submitted by: Kendra Peters",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Report Submitted on: 10-31-22",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Report due by 10/31/2022, covering the MCE’s network from 07",
+     14
+    ],
+    [
+     "heading",
+     1,
+     "—Final Copy: September 2022 Release—",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Page i",
+    "CO Network Adequacy Quarterly Report",
+    "State of Colorado",
+    "CO Network Adequacy_Quarterly Report_F1_0922"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 9,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Contents",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Instructions for Using the Network Adequacy Quarterly Report",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Network Adequacy ...........................................",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Network Changes and Deficiencies ...........................",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Appointment Timeliness Standards ...........................",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Time and Distance Standards ................................",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "Appendix A. Single Case Agreements (SCAs) ..................",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Appendix B. Optional MCE Content ...........................",
+     17
+    ],
+    [
+     "heading",
+     4,
+     "Appendix C. Optional MCE Content ...........................",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "—Final Copy: September 2021 Release—",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Page 1-1",
+    "CO Network Adequacy Quarterly Report",
+    "State of Colorado",
+    "CO Network Adequacy_Quarterly Report_F1_0922"
+   ],
+   "watermark": [],
+   "links": [
+    "https://coruralhealth.org/resources/maps-resource"
+   ],
+   "column_regions": 1,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Instructions for Using the Network Adequacy Quarterly Report",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "This document contains the September 2022 release of a stand",
+     91
+    ],
+    [
+     "paragraph",
+     0,
+     "The practitioners, practice sites, and entities included in ",
+     76
+    ],
+    [
+     "paragraph",
+     0,
+     "the MCE’s contract, unless otherwise stated.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Fiscal Year Quarter Quarterly Reporting Deadline Reported fo",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "FY 2022-23 Q1 October 2022",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "FY 2022-23 Q2 January 2023",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "FY 2022-23 Q3 April 2023",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "FY 2022-23 Q4 July 2023",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Reporting Date for Member and Network Files",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "September 30, 2022",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "December 31, 2022",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "March 31, 2023",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "June 30, 2023",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Definitions",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• “MS Word template” refers to the CO Network Adequacy_Quart",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• “MS Word MCE Data Requirements” refers to the CO Network A",
+     26
+    ],
+    [
+     "item",
+     1,
+     "• “MS Excel Geoaccess Compliance template” refers to the CO<",
+     39
+    ],
+    [
+     "item",
+     1,
+     "• Use the Colorado county designations from the Colorado Rur",
+     56
+    ],
+    [
+     "heading",
+     4,
+     "—Final Copy: September 2021 Release—",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Page 1-2",
+    "CO Network Adequacy Quarterly Report",
+    "State of Colorado",
+    "CO Network Adequacy_Quarterly Report_F1_0922"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "item",
+     1,
+     "• A “practice site” or “practice” refers to a physical healt",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• A “practitioner” refers to an individual that personally p",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• An “entity” refers to a facility-level healthcare service ",
+     18
+    ],
+    [
+     "heading",
+     2,
+     "Report Instructions",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Each MCE should use this template to generate one quarterly ",
+     69
+    ],
+    [
+     "paragraph",
+     0,
+     "This report template contains a comprehensive list of NA req",
+     74
+    ],
+    [
+     "heading",
+     4,
+     "Network Category CHP+ MCO Medicaid MCO RAE",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Facilities (Entities)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "X X",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "(Hospitals, Pharmacies, Imaging Services, Laboratories)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Prenatal Care and Women’s Health Services X X X",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Primary Care Providers (PCPs)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "X X X",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Physical Health Specialists",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "X X",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Behavioral Health Specialists (RAEs’ network categories incl",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "X X",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "(Audiology, Optometry, Podiatry, Occupational/Physical/Speec",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "Questions",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• Contact the MCE’s Department contract manager or specialis",
+     23
+    ],
+    [
+     "heading",
+     4,
+     "—Final Copy: September 2021 Release—",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Page 2-1",
+    "CO Network Adequacy Quarterly Report",
+    "State of Colorado",
+    "CO Network Adequacy_Quarterly Report_F1_0922"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Network Adequacy",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Establishing and Maintaining the MCE Network",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Supporting contract reference: The MCE shall maintain a netw",
+     51
+    ],
+    [
+     "item",
+     1,
+     "• To count members, include each unique member enrolled with",
+     41
+    ],
+    [
+     "item",
+     1,
+     "• To count practitioners/practice sites: – Include each uniq",
+     70
+    ],
+    [
+     "paragraph",
+     0,
+     "Define unique practice sites by de-duplicating records by lo",
+     31
+    ],
+    [
+     "heading",
+     4,
+     "Table 1A–Establishing and Maintaining the MCE Network: Prima",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Previous Quarter Current Quarter Requirement Number Percent ",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Sample",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "0 0.0% 0 0.0%",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "CHP+ MCO, Medicaid MCO, RAE",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Total members",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "7,267 N/A 7,292 N/A",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Total primary care practitioners (i.e., PROVCAT codes 1,585 ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Primary care practitioners accepting new members 1,467 92.56",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Primary care practitioners offering after-hours appointments",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "New primary care practitioners contracted during the quarter",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Primary care practitioners that closed or left the MCE’s 8 0",
+     17
+    ],
+    [
+     "heading",
+     4,
+     "—Final Copy: September 2021 Release—",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Page 2-2",
+    "CO Network Adequacy Quarterly Report",
+    "State of Colorado",
+    "CO Network Adequacy_Quarterly Report_F1_0922"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Table 1B–Establishing and Maintaining the MCE Network: Prima",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Describe any barriers that affect the MCE’s ability to maint",
+     82
+    ],
+    [
+     "heading",
+     4,
+     "CHP+ MCO, Medicaid MCO, RAE",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Rocky Mountain Health Plans (RMHP) meets the time and distan",
+     83
+    ],
+    [
+     "paragraph",
+     0,
+     "Network adequacy limitations discovered in Moffat County for",
+     58
+    ],
+    [
+     "paragraph",
+     0,
+     "RMHP continues to offer CHP Members access to CirrusMD for R",
+     86
+    ],
+    [
+     "paragraph",
+     0,
+     "Telehealth usage for physical health decreased slightly from",
+     44
+    ],
+    [
+     "heading",
+     4,
+     "Table 2A–Establishing and Maintaining the MCE Network: Behav",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Previous Quarter Current Quarter Requirement Number Percent ",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Sample",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "0 0.0% 0 0.0%",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "CHP+ MCO, Medicaid MCO, RAE",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Total members",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "7,267 N/A 7,292 N/A",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "—Final Copy: September 2021 Release—",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Page 2-3",
+    "CO Network Adequacy Quarterly Report",
+    "State of Colorado",
+    "CO Network Adequacy_Quarterly Report_F1_0922"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Previous Quarter Current Quarter Requirement Number Percent ",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Total behavioral health practitioners (i.e., PROVCAT codes 4",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Behavioral health practitioners accepting new members 4,000 ",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Behavioral health practitioners offering after-hours 165 4.1",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "New behavioral health practitioners contracted during the 9 ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Behavioral health practitioners that closed or left the MCE’",
+     17
+    ],
+    [
+     "heading",
+     4,
+     "Table 2B–Establishing and Maintaining the MCE Network: Subst",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Previous Quarter Current Quarter Requirement Number Number",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Sample",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "0 0",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "RAE",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Total SUD treatment facilities offering American Society of ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Total SUD treatment facilities offering ASAM Level 3.3 servi",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Total SUD treatment facilities offering ASAM Level 3.5 servi",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Total SUD treatment facilities offering ASAM Level 3.7 servi",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Total SUD treatment facilities offering ASAM Level 3.2 WM (W",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Total SUD treatment facilities offering ASAM Level 3.7 WM se",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "—Final Copy: September 2021 Release—",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Page 2-4",
+    "CO Network Adequacy Quarterly Report",
+    "State of Colorado",
+    "CO Network Adequacy_Quarterly Report_F1_0922"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Table 2C–Establishing and Maintaining the MCE Network: Behav",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Describe any barriers that affect the MCE’s ability to maint",
+     110
+    ],
+    [
+     "heading",
+     4,
+     "CHP+ MCO, Medicaid MCO, RAE",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "RMHP continues to expand our Behavioral Health network throu",
+     85
+    ],
+    [
+     "paragraph",
+     0,
+     "Network adequacy limitations in Moffat County for the Pediat",
+     53
+    ],
+    [
+     "paragraph",
+     0,
+     "RMHP CHP+ members continue to utilize telehealth for behavio",
+     50
+    ],
+    [
+     "heading",
+     4,
+     "—Final Copy: September 2021 Release—",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Page 2-5",
+    "CO Network Adequacy Quarterly Report",
+    "State of Colorado",
+    "CO Network Adequacy_Quarterly Report_F1_0922"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Table 3A–Establishing and Maintaining the MCE Network: Speci",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Previous Quarter Current Quarter Requirement Number Percent ",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Sample",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "0 0.0% 0 0.0%",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "CHP+ MCO, Medicaid MCO",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Total members",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "7,267 N/A 7,292 N/A",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Total specialty care practitioners (i.e., PROVCAT codes 1,06",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Specialty care practitioners accepting new members 1,060 99.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Specialty care practitioners offering after-hours appointmen",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "New specialty care practitioners contracted during the quart",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Specialty care practitioners that closed or left the MCE’s 1",
+     17
+    ],
+    [
+     "heading",
+     4,
+     "Table 3B–Establishing and Maintaining the MCE Network: Speci",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Describe any barriers that affect the MCE’s ability to maint",
+     60
+    ],
+    [
+     "paragraph",
+     0,
+     "CHP+ MCO, Medicaid MCO RMHP met the time and distance requir",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "The majority of RMHP specialty care providers service both t",
+     130
+    ],
+    [
+     "heading",
+     4,
+     "—Final Copy: September 2021 Release—",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Page 2-6",
+    "CO Network Adequacy Quarterly Report",
+    "State of Colorado",
+    "CO Network Adequacy_Quarterly Report_F1_0922"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Describe any barriers that affect the MCE’s ability to maint",
+     60
+    ],
+    [
+     "heading",
+     4,
+     "CHP+ MCO, Medicaid MCO",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Telehealth usage for physical health decreased slightly from",
+     44
+    ],
+    [
+     "heading",
+     4,
+     "—Final Copy: September 2021 Release—",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Page 3-1",
+    "CO Network Adequacy Quarterly Report",
+    "State of Colorado",
+    "CO Network Adequacy_Quarterly Report_F1_0922"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Network Changes and Deficiencies",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Network Changes",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Supporting contract reference: The MCE shall report in writi",
+     24
+    ],
+    [
+     "heading",
+     4,
+     "Table 4–Network Changes: Discussion",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "If the MCE experienced an unexpected or anticipated material",
+     111
+    ],
+    [
+     "heading",
+     4,
+     "CHP+ MCO, Medicaid MCO, RAE",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "There have been no significant changes of this nature since ",
+     13
+    ],
+    [
+     "heading",
+     4,
+     "Table 5–CHP+ MCO Network Volume Changes and Notification: Di",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "If the MCE experienced at least a five percent (5%) increase",
+     90
+    ],
+    [
+     "heading",
+     2,
+     "CHP+ MCO",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "RMHP had no instances of a 5% change in a 30-calendar day pe",
+     13
+    ],
+    [
+     "heading",
+     4,
+     "—Final Copy: September 2021 Release—",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Page 3-2",
+    "CO Network Adequacy Quarterly Report",
+    "State of Colorado",
+    "CO Network Adequacy_Quarterly Report_F1_0922"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Inadequate Network Policies",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Supporting contract reference: If the MCE fails to maintain ",
+     66
+    ],
+    [
+     "heading",
+     4,
+     "Table 6–CHP+ MCO Inadequate Access to PCPs: Discussion",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Did the MCE fail to maintain an adequate network that provid",
+     57
+    ],
+    [
+     "heading",
+     2,
+     "CHP+ MCO",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "No.",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Table 7–CHP+ MCO Discontinue Services to an Entire County: D",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Did the MCE discontinue providing covered services to member",
+     48
+    ],
+    [
+     "heading",
+     2,
+     "CHP+ MCO",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "No.",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Table 8–CHP+ MCO Provider Network Changes: Discussion",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Did the MCE experience an unexpected or anticipated material",
+     45
+    ],
+    [
+     "heading",
+     2,
+     "CHP+ MCO",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "No.",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "—Final Copy: September 2021 Release—",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Page 4-1",
+    "CO Network Adequacy Quarterly Report",
+    "State of Colorado",
+    "CO Network Adequacy_Quarterly Report_F1_0922"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Appointment Timeliness Standards",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Appointment Timeliness Standards",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Supporting contract reference: The MCE shall ensure its netw",
+     22
+    ],
+    [
+     "heading",
+     4,
+     "Table 9–Physical Health Appointment Timeliness Standards",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Describe the method(s) used by the MCE to monitor its contra",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "CHP+ MCO, Medicaid MCO, RAE RMHP’s Provider Network Manageme",
+     92
+    ],
+    [
+     "paragraph",
+     0,
+     "To get a statistically valid sample size, claim data reports",
+     145
+    ],
+    [
+     "paragraph",
+     0,
+     "As previously noted, RMHP changed the distribution frequency",
+     161
+    ],
+    [
+     "paragraph",
+     0,
+     "We believe that a Member incentive program for the completio",
+     65
+    ],
+    [
+     "heading",
+     4,
+     "—Final Copy: September 2021 Release—",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Page 4-2",
+    "CO Network Adequacy Quarterly Report",
+    "State of Colorado",
+    "CO Network Adequacy_Quarterly Report_F1_0922"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Describe the method(s) used by the MCE to monitor its contra",
+     28
+    ],
+    [
+     "heading",
+     4,
+     "CHP+ MCO, Medicaid MCO, RAE",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "RMHP is also looking for opportunities to track potential is",
+     74
+    ],
+    [
+     "heading",
+     4,
+     "Table 10–Behavioral Health Appointment Timeliness Standards",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Describe the method(s) used by the MCE to monitor its contra",
+     28
+    ],
+    [
+     "heading",
+     2,
+     "CHP+ MCO, RAE",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "As noted above, in Table 9, the Member survey process we cur",
+     28
+    ],
+    [
+     "heading",
+     4,
+     "—Final Copy: September 2021 Release—",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Page 5-1",
+    "CO Network Adequacy Quarterly Report",
+    "State of Colorado",
+    "CO Network Adequacy_Quarterly Report_F1_0922"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Time and Distance Standards",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Health Care Network Time and Distance Standards",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Supporting contract reference: The MCE shall ensure that its",
+     70
+    ],
+    [
+     "paragraph",
+     0,
+     "Enter time and distance compliance results (e.g., “Met” or “",
+     124
+    ],
+    [
+     "item",
+     1,
+     "• CHP+ MCO defines “child members” as 0 through the month in",
+     20
+    ],
+    [
+     "item",
+     1,
+     "• CHP+ MCO defines “adult members” as those over 19 years of",
+     24
+    ],
+    [
+     "item",
+     1,
+     "• Medicaid MCO and RAE define “child members” as under 21 ye",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Medicaid MCOs and RAEs define “adult members” as those 21 ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "There are two levels of primary care practitioners: primary ",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "A practitioner/practice site/entity should only be counted o",
+     123
+    ],
+    [
+     "heading",
+     4,
+     "—Final Copy: September 2021 Release—",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Page 5-2",
+    "CO Network Adequacy Quarterly Report",
+    "State of Colorado",
+    "CO Network Adequacy_Quarterly Report_F1_0922"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Table 11–Urban Health Care Network Time and Distance Standar",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Present detailed time/distance results for members residing ",
+     81
+    ],
+    [
+     "heading",
+     4,
+     "CHP+ MCO, Medicaid MCO, RAE",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "There are no Urban Counties in the RMHP CHP+ service area.",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "Table 12–Rural Health Care Network Time and Distance Standar",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Present detailed time/distance results for members residing ",
+     81
+    ],
+    [
+     "paragraph",
+     0,
+     "CHP+ MCO, Medicaid MCO, RAE As previously reported, RMHP CHP",
+     101
+    ],
+    [
+     "paragraph",
+     0,
+     "RMHP offers CHP+ Members access to CirrusMD for RMHP which i",
+     153
+    ],
+    [
+     "paragraph",
+     0,
+     "Regarding behavioral health services within the rural counti",
+     26
+    ],
+    [
+     "heading",
+     4,
+     "—Final Copy: September 2021 Release—",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Page 5-3",
+    "CO Network Adequacy Quarterly Report",
+    "State of Colorado",
+    "CO Network Adequacy_Quarterly Report_F1_0922"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Present detailed time/distance results for members residing ",
+     81
+    ],
+    [
+     "paragraph",
+     0,
+     "CHP+ MCO, Medicaid MCO, RAE management in these areas. Throu",
+     59
+    ],
+    [
+     "heading",
+     4,
+     "Table 13–Frontier Health Care Network Time and Distance Stan",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Present detailed time/distance results for members residing ",
+     81
+    ],
+    [
+     "paragraph",
+     0,
+     "CHP+ MCO, Medicaid MCO, RAE CHP+ Member access is limited in",
+     54
+    ],
+    [
+     "paragraph",
+     0,
+     "RMHP offers CHP+ Members access to CirrusMD for RMHP which i",
+     154
+    ],
+    [
+     "paragraph",
+     0,
+     "Regarding behavioral health services within the frontier cou",
+     58
+    ],
+    [
+     "heading",
+     4,
+     "—Final Copy: September 2021 Release—",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Page 5-4",
+    "CO Network Adequacy Quarterly Report",
+    "State of Colorado",
+    "CO Network Adequacy_Quarterly Report_F1_0922"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Present detailed time/distance results for members residing ",
+     81
+    ],
+    [
+     "paragraph",
+     0,
+     "CHP+ MCO, Medicaid MCO, RAE services in Mesa County, with so",
+     27
+    ],
+    [
+     "heading",
+     4,
+     "—Final Copy: September 2021 Release—",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Page A-1",
+    "CO Network Adequacy Quarterly Report",
+    "State of Colorado",
+    "CO Network Adequacy_Quarterly Report_F1_0922"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Appendix A. Single Case Agreements (SCAs)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Individual practitioners with single case agreements (SCAs) ",
+     79
+    ],
+    [
+     "heading",
+     4,
+     "Table A-1–Practitioners and SUD Treatment Facilities with SC",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "SCA Practitioners or",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Medicaid",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "SUD Treatment",
+     2
+    ],
+    [
+     "heading",
+     3,
+     "ID",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Facilities",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Franklin Q. Smith 0000000",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Chrysalis Behavioral 0000000 Health",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "HCPF Network Category Number of County HCPF Network Descript",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Denver PV050 Adult Only Primary Care 1",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Baca BF085 SUD Treatment Facility, 3 ASAM Levels 3.1 and 3.3",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "CHP+ MCO,",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Medicaid MCO, RAE",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "None",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Table A-2–Practitioners with SCAs: Discussion",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Describe the MCE’s approach to expanding access to care for ",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "CHP+ MCO, Medicaid MCO, RAE RMHP uses SCAs for specific Memb",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "In the event that RMHP becomes aware of a provider through t",
+     40
+    ],
+    [
+     "heading",
+     4,
+     "—Final Copy: September 2021 Release—",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Page B-1",
+    "CO Network Adequacy Quarterly Report",
+    "State of Colorado",
+    "CO Network Adequacy_Quarterly Report_F1_0922"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Appendix B. Optional MCE Content",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "This optional appendix may contain additional information, g",
+     21
+    ],
+    [
+     "heading",
+     2,
+     "Instructions for Appendices",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "To add an image:",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Go to “Insert” and click on “Pictures”.",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Select jpg file and click “Insert”.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "To add an additional Appendix:",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Go to “Layout” and click on “Breaks”.",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Select “Next Page” and a new page will be created.",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Go to “Home” and select “HSAG Heading 6”.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Type “Appendix C.” and a descriptive title for the appendi",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Select the Table of Contents and hit F9 to refresh.",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "Optional MCE Content",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Free text",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "—Final Copy: September 2021 Release—",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Page C-1",
+    "CO Network Adequacy Quarterly Report",
+    "State of Colorado",
+    "CO Network Adequacy_Quarterly Report_F1_0922"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Appendix C. Optional MCE Content",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "This optional appendix may contain additional information, g",
+     21
+    ],
+    [
+     "heading",
+     4,
+     "—Final Copy: September 2021 Release—",
+     5
+    ]
+   ]
+  }
+ ]
+}

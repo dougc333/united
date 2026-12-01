@@ -1,0 +1,5931 @@
+{
+ "schema": "qc-result/1",
+ "group": "group-14-member-handbook-getting-started-two-column-text",
+ "generated_at": "2026-12-01T07:00:09+00:00",
+ "base_built_at": "2026-12-01T07:00:09+00:00",
+ "harness": {
+  "file": "src/harness_text.py",
+  "sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+  "pymupdf": "1.28.2",
+  "python": "3.12.13"
+ },
+ "summary": {
+  "documents": 47,
+  "pages": 1443,
+  "approvable_pages": 1440,
+  "approved_pages": 0,
+  "documents_approved": 0,
+  "documents_partially_approved": 0,
+  "documents_pending": 47,
+  "harness_pass": 14,
+  "flags_total": 0,
+  "flags_open": 0,
+  "documents_with_open_flags": 0
+ },
+ "documents": [
+  {
+   "document_id": "Health-First-Colorado-Member-Handbook-Spanish",
+   "source": "pdfs/www.healthfirstcolorado.com/wp-content/uploads/2020/05/Health-First-Colorado-Member-Handbook-Spanish.pdf",
+   "provenance": {
+    "source_url": "https://www.healthfirstcolorado.gov/wp-content/uploads/2020/05/Health-First-Colorado-Member-Handbook-Spanish.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "ebd36ede987b59812053bf6710f038fc6ed37a7e75fd5c9e2f65d54f14b6babd",
+    "source_bytes": 3179421,
+    "source_modified": "2026-09-20T22:20:04+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.3 (Macintosh)",
+     "creationDate": "D:20260514153951-04'00'",
+     "modDate": "D:20260609161622-04'00'",
+     "title": "Manual del miembro de Health First Colorado"
+    },
+    "pages": 48,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/Health-First-Colorado-Member-Handbook-Spanish.json",
+     "sha256": "b32cedc569d36d50a4eab3dda0f74515ce6edf68808d4a46de3a157025d85678",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/Health-First-Colorado-Member-Handbook-Spanish.html",
+     "sha256": "0f2a977c7c246b92f43b071fc21658191cc0f7215128bb2eaf03a3b4e0fda366"
+    },
+    "processed_at": "2026-12-01T06:58:33+00:00",
+    "processing_time": {
+     "wall_s": 3.231,
+     "cpu_s": 2.83,
+     "parse_s": 1.74,
+     "render_s": 1.127,
+     "check_s": 0.361,
+     "pages": 48,
+     "s_per_page": 0.0673,
+     "recorded_at": "2026-12-01T06:56:43+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p12: word recall 0.978 < 0.98",
+     "p12: word precision 0.978 < 0.98"
+    ],
+    "min_word_recall": 0.9784,
+    "min_word_precision": 0.9784,
+    "min_word_order": 0.9784,
+    "blocks": 570,
+    "images": 15,
+    "ocr_pages": [
+     1
+    ],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     9,
+     22,
+     25,
+     26,
+     27,
+     31,
+     32,
+     36,
+     37
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 47,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48
+    ],
+    "pages_without_html_needing_ocr": [
+     1
+    ],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "Health-First-Colorado-Member-Handbook",
+   "source": "pdfs/www.healthfirstcolorado.com/wp-content/uploads/2020/05/Health-First-Colorado-Member-Handbook.pdf",
+   "provenance": {
+    "source_url": "https://www.healthfirstcolorado.gov/wp-content/uploads/2020/05/Health-First-Colorado-Member-Handbook.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "e497550af098250b014c0535e96efe1c767c260176e116be867080c844b6c835",
+    "source_bytes": 2306575,
+    "source_modified": "2026-09-20T22:20:05+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.3 (Macintosh)",
+     "creationDate": "D:20260512143701-04'00'",
+     "modDate": "D:20260531001105+05'30'",
+     "title": "Health First Colorado Member Handbook"
+    },
+    "pages": 48,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/Health-First-Colorado-Member-Handbook.json",
+     "sha256": "9f93029b457567b5503d3594f9a83d7a25737eb53e3ea46fc0f55bccbb2c134f",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/Health-First-Colorado-Member-Handbook.html",
+     "sha256": "3abdf509e0153fa2f60a03f264004b6e378a617c4aca2adc23a8f43bf711fa3a"
+    },
+    "processed_at": "2026-12-01T06:58:31+00:00",
+    "processing_time": {
+     "wall_s": 2.55,
+     "cpu_s": 2.408,
+     "parse_s": 1.202,
+     "render_s": 1.008,
+     "check_s": 0.334,
+     "pages": 48,
+     "s_per_page": 0.0531,
+     "recorded_at": "2026-12-01T06:56:48+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.98,
+    "min_word_precision": 0.98,
+    "min_word_order": 0.9848,
+    "blocks": 546,
+    "images": 13,
+    "ocr_pages": [
+     1
+    ],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     8,
+     22,
+     26,
+     27,
+     30,
+     31
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 47,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48
+    ],
+    "pages_without_html_needing_ocr": [
+     1
+    ],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "KS_LTC_Supplement",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/KS_LTC_Supplement.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/handbook/en/KS_LTC_Supplement.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "ac0d19c2d4cfef517aa6d63da743c89c02127a5c755bf90c25c01d47fd3ee914",
+    "source_bytes": 175301,
+    "source_modified": "2026-09-20T22:25:16+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 15.0",
+     "creator": "Adobe InDesign 16.0 (Macintosh)",
+     "creationDate": "D:20201023150745-05'00'",
+     "modDate": "D:20210323092620-05'00'",
+     "title": "Long Term Care benefits supplement "
+    },
+    "pages": 23,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/KS_LTC_Supplement.json",
+     "sha256": "f901a1a4d431ce1e44e0919188c8f84dde010a9e922cdd4b8927e88241793570",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/KS_LTC_Supplement.html",
+     "sha256": "4347435ddf36904f9ecc1e65ee5fd0ad5ca86e100b6667be7b25ac990ed4efea"
+    },
+    "processed_at": "2026-12-01T06:58:21+00:00",
+    "processing_time": {
+     "wall_s": 0.49,
+     "cpu_s": 0.473,
+     "parse_s": 0.253,
+     "render_s": 0.042,
+     "check_s": 0.193,
+     "pages": 23,
+     "s_per_page": 0.0213,
+     "recorded_at": "2026-12-01T06:56:48+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 338,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     10,
+     11,
+     13,
+     14,
+     15,
+     20
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 23,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MO-Getting-Started-Guide-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/MO-Getting-Started-Guide-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/handbook/en/MO-Getting-Started-Guide-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "030343967993d1d7539b5802bfc7c14583a5ca8ea7124f6cab59d27023758e66",
+    "source_bytes": 3166207,
+    "source_modified": "2026-09-20T22:29:52+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.3 (Macintosh)",
+     "creationDate": "D:20260430130147-05'00'",
+     "modDate": "D:20260430130258-05'00'",
+     "title": ""
+    },
+    "pages": 10,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/MO-Getting-Started-Guide-EN.json",
+     "sha256": "2e498eee65f3583808b33dcbeb89e4897a96b45344015c0797e02b59edf0062a",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MO-Getting-Started-Guide-EN.html",
+     "sha256": "de1d3bfd4c0e25ee2e90cb4b1dd3c243dda92b6536bb0491bb64b989b499d089"
+    },
+    "processed_at": "2026-12-01T06:58:21+00:00",
+    "processing_time": {
+     "wall_s": 1.009,
+     "cpu_s": 0.972,
+     "parse_s": 0.511,
+     "render_s": 0.25,
+     "check_s": 0.246,
+     "pages": 10,
+     "s_per_page": 0.1009,
+     "recorded_at": "2026-12-01T06:56:47+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p4: word order 0.900 < 0.95"
+    ],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.9,
+    "blocks": 134,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 10,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MS-CAN-Member-Handbook",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/MS-CAN-Member-Handbook.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/handbook/en/MS-CAN-Member-Handbook.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "660be1cc7ce3f8dfd2fb60b7a73c4bcf916b10c38b2dbc27691fda64df391882",
+    "source_bytes": 736354,
+    "source_modified": "2026-09-20T22:29:15+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.3 (Macintosh)",
+     "creationDate": "D:20241212151829-06'00'",
+     "modDate": "D:20241216154752-06'00'",
+     "title": ""
+    },
+    "pages": 88,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/MS-CAN-Member-Handbook.json",
+     "sha256": "f9bffabf91662bdd9d4af07bb81d6e7f7e0f6ebe78eea3309d542e1755fb0337",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MS-CAN-Member-Handbook.html",
+     "sha256": "5a4b8d6850c0141b10ddae1b9ba4c73062e84a37308835949d8b6e2269ced49b"
+    },
+    "processed_at": "2026-12-01T06:58:21+00:00",
+    "processing_time": {
+     "wall_s": 3.484,
+     "cpu_s": 3.369,
+     "parse_s": 1.696,
+     "render_s": 1.055,
+     "check_s": 0.728,
+     "pages": 88,
+     "s_per_page": 0.0396,
+     "recorded_at": "2026-12-01T06:56:55+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9992,
+    "min_word_order": 1.0,
+    "blocks": 1419,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [
+     88
+    ],
+    "rtl_pages": [
+     5
+    ],
+    "two_column_pages": [
+     12,
+     21,
+     23,
+     24,
+     36,
+     37,
+     38,
+     39,
+     40,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49
+    ],
+    "character_metric_pages": [
+     5
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 88,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "NM-Medicaid-TurquoiseCare-Handbook-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/NM-Medicaid-TurquoiseCare-Handbook-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/handbook/en/NM-Medicaid-TurquoiseCare-Handbook-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "255b2be9611df9125c3666f15d30f0c770982135afc169fe20551726e0f1b488",
+    "source_bytes": 1119807,
+    "source_modified": "2026-09-20T22:31:51+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Macintosh)",
+     "creationDate": "D:20260310095330+05'30'",
+     "modDate": "D:20260413110139-07'00'",
+     "title": "Welcome to the community"
+    },
+    "pages": 148,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/NM-Medicaid-TurquoiseCare-Handbook-EN.json",
+     "sha256": "cecd39a0f767c4fb424244d4f361cc7d447534e4ed39989c3bed5fc999062610",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/NM-Medicaid-TurquoiseCare-Handbook-EN.html",
+     "sha256": "22599648f782d6af6109301ebbb84d9636fd9acc535f190fa4759301cc10f5ff"
+    },
+    "processed_at": "2026-12-01T06:58:14+00:00",
+    "processing_time": {
+     "wall_s": 4.111,
+     "cpu_s": 3.98,
+     "parse_s": 1.986,
+     "render_s": 0.735,
+     "check_s": 1.381,
+     "pages": 148,
+     "s_per_page": 0.0278,
+     "recorded_at": "2026-12-01T06:56:56+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9822,
+    "min_word_precision": 0.9949,
+    "min_word_order": 0.991,
+    "blocks": 2729,
+    "images": 5,
+    "ocr_pages": [],
+    "blank_pages": [
+     148
+    ],
+    "rtl_pages": [
+     142,
+     143
+    ],
+    "two_column_pages": [
+     16,
+     28,
+     31,
+     33,
+     35,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     54,
+     55,
+     56,
+     57,
+     58,
+     63,
+     74,
+     87,
+     88,
+     89,
+     91,
+     94,
+     95,
+     96,
+     97,
+     98,
+     99,
+     100,
+     102,
+     108,
+     109,
+     110,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     141
+    ],
+    "character_metric_pages": [
+     142,
+     143
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 148,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93,
+     94,
+     95,
+     96,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     108,
+     109,
+     110,
+     111,
+     112,
+     113,
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143,
+     144,
+     145,
+     146,
+     147,
+     148
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "TX-CHIP-Handbook-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/TX-CHIP-Handbook-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/handbook/en/TX-CHIP-Handbook-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "a612d25d4803a263b4924e7d0312c16cf6fd39e59ad2722835e06ab454392aec",
+    "source_bytes": 724715,
+    "source_modified": "2026-09-20T22:38:57+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.3 (Macintosh)",
+     "creationDate": "D:20260731165649-05'00'",
+     "modDate": "D:20260806124008-05'00'",
+     "title": ""
+    },
+    "pages": 96,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/TX-CHIP-Handbook-EN.json",
+     "sha256": "76e9f44efefc6a3e8fc4129c7fb57ee9699616c255ea3879aa3ffdef7aa07704",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/TX-CHIP-Handbook-EN.html",
+     "sha256": "cb6aed6de8207eb00500b1593da306728cf7c7f9cce68c5bdee07d132ba725ed"
+    },
+    "processed_at": "2026-12-01T06:58:28+00:00",
+    "processing_time": {
+     "wall_s": 4.974,
+     "cpu_s": 4.585,
+     "parse_s": 2.483,
+     "render_s": 1.456,
+     "check_s": 1.029,
+     "pages": 96,
+     "s_per_page": 0.0518,
+     "recorded_at": "2026-12-01T06:56:45+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9975,
+    "min_word_order": 1.0,
+    "blocks": 1618,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [
+     96
+    ],
+    "rtl_pages": [
+     92,
+     93
+    ],
+    "two_column_pages": [
+     15,
+     19,
+     38,
+     90
+    ],
+    "character_metric_pages": [
+     92,
+     93
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 96,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93,
+     94,
+     95,
+     96
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "KS_LTC_Supplement-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/KS_LTC_Supplement-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/handbook/es/KS_LTC_Supplement-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "88a73f261bb2abfba554ce8725f108fa0652f72c7dbdb79d3722ed2fb6f99ad7",
+    "source_bytes": 184696,
+    "source_modified": "2026-09-20T22:25:17+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 15.0",
+     "creator": "Adobe InDesign 16.0 (Macintosh)",
+     "creationDate": "D:20201023150845-05'00'",
+     "modDate": "D:20210323092920-05'00'",
+     "title": "Beneficios de Cuidados a Largo Plazo (Long Term Care Benefits)"
+    },
+    "pages": 27,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/KS_LTC_Supplement-ES.json",
+     "sha256": "150984dd825611fb7c51ac8685796def9a82cf4ecc33efd62cefb7b62a3213d8",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/KS_LTC_Supplement-ES.html",
+     "sha256": "3614bbb0e36c111d4be36d240b0f86565f391a4453f0b9d13b00a5395d513c60"
+    },
+    "processed_at": "2026-12-01T06:58:23+00:00",
+    "processing_time": {
+     "wall_s": 0.655,
+     "cpu_s": 0.626,
+     "parse_s": 0.301,
+     "render_s": 0.052,
+     "check_s": 0.283,
+     "pages": 27,
+     "s_per_page": 0.0243,
+     "recorded_at": "2026-12-01T06:56:56+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 380,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 27,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MO-Getting-Started-Guide-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/MO-Getting-Started-Guide-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/handbook/es/MO-Getting-Started-Guide-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "0e3cda8f08797d929cd625aa9f4137e366a021226cc028ba27690030d91f53a4",
+    "source_bytes": 3172273,
+    "source_modified": "2026-09-20T22:29:54+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.3 (Windows)",
+     "creationDate": "D:20260512134309-07'00'",
+     "modDate": "D:20260512134311-07'00'",
+     "title": ""
+    },
+    "pages": 12,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/MO-Getting-Started-Guide-ES.json",
+     "sha256": "ffbbff85b60626638981d63b7f7bc3cdc31be09775aca01baa82456890af06a3",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MO-Getting-Started-Guide-ES.html",
+     "sha256": "2699f1dc63d0eef6a8b6b3f47e73f0f0b69260d171b02cdc7b88b86c0add8316"
+    },
+    "processed_at": "2026-12-01T06:58:27+00:00",
+    "processing_time": {
+     "wall_s": 1.101,
+     "cpu_s": 1.062,
+     "parse_s": 0.555,
+     "render_s": 0.279,
+     "check_s": 0.267,
+     "pages": 12,
+     "s_per_page": 0.0918,
+     "recorded_at": "2026-12-01T06:56:57+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p4: word order 0.913 < 0.95"
+    ],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.9126,
+    "blocks": 137,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [
+     10,
+     11
+    ],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     5,
+     6,
+     7,
+     8,
+     9,
+     12
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 12,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MS-CAN-Member-Handbook-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/MS-CAN-Member-Handbook-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/handbook/es/MS-CAN-Member-Handbook-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "2d6851d270de581d01cba1179a06ee4fbc46d5a2cd9fbfce7a9affbbdd18e05a",
+    "source_bytes": 5538564,
+    "source_modified": "2026-09-20T22:29:24+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.0 (Windows)",
+     "creationDate": "D:20250109165744-05'00'",
+     "modDate": "D:20250110103843-06'00'",
+     "title": ""
+    },
+    "pages": 92,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/MS-CAN-Member-Handbook-ES.json",
+     "sha256": "5d1f77059ee9da7559aebbe738023595d967ab96271e53c4fe5c2f6419afdb94",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MS-CAN-Member-Handbook-ES.html",
+     "sha256": "aef8a78a7ab1338ed932955f4bdfa715d985388a5395f991736ae5a8e3b45260"
+    },
+    "processed_at": "2026-12-01T06:58:38+00:00",
+    "processing_time": {
+     "wall_s": 4.698,
+     "cpu_s": 4.549,
+     "parse_s": 1.933,
+     "render_s": 1.866,
+     "check_s": 0.892,
+     "pages": 92,
+     "s_per_page": 0.0511,
+     "recorded_at": "2026-12-01T06:57:00+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9992,
+    "min_word_order": 1.0,
+    "blocks": 1396,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [
+     92
+    ],
+    "rtl_pages": [
+     6
+    ],
+    "two_column_pages": [
+     13,
+     22,
+     24,
+     25,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52
+    ],
+    "character_metric_pages": [
+     6
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 92,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     89,
+     90,
+     91,
+     92
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "NM-Medicaid-TurquoiseCare-Handbook-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/NM-Medicaid-TurquoiseCare-Handbook-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/handbook/es/NM-Medicaid-TurquoiseCare-Handbook-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "6f767c1b067cf6d0b2e7d797a122c412d897ae7696b81a5e090823775154da9e",
+    "source_bytes": 1778801,
+    "source_modified": "2026-09-20T22:31:52+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.1 (Windows)",
+     "creationDate": "D:20260224082258-08'00'",
+     "modDate": "D:20260413110244-07'00'",
+     "title": "Le damos la bienvenida a la comunidad"
+    },
+    "pages": 152,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/NM-Medicaid-TurquoiseCare-Handbook-ES.json",
+     "sha256": "f48c5f7415b91b2c2158450282813106185d2107327af09a63040ed5cc7f7135",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/NM-Medicaid-TurquoiseCare-Handbook-ES.html",
+     "sha256": "4c290f08a0cae36808138ffb7b4f2bf019dc0f038a96fe2e421874a6a92493b1"
+    },
+    "processed_at": "2026-12-01T06:58:39+00:00",
+    "processing_time": {
+     "wall_s": 4.432,
+     "cpu_s": 4.231,
+     "parse_s": 2.076,
+     "render_s": 0.848,
+     "check_s": 1.498,
+     "pages": 152,
+     "s_per_page": 0.0292,
+     "recorded_at": "2026-12-01T06:57:01+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p60: word precision 0.930 < 0.98"
+    ],
+    "min_word_recall": 0.9849,
+    "min_word_precision": 0.9298,
+    "min_word_order": 0.9924,
+    "blocks": 2775,
+    "images": 5,
+    "ocr_pages": [],
+    "blank_pages": [
+     152
+    ],
+    "rtl_pages": [
+     148,
+     149
+    ],
+    "two_column_pages": [
+     16,
+     29,
+     32,
+     36,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     66,
+     75,
+     78,
+     91,
+     92,
+     93,
+     94,
+     95,
+     96,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     104,
+     105,
+     107,
+     113,
+     114,
+     115,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     147
+    ],
+    "character_metric_pages": [
+     148,
+     149
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 152,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93,
+     94,
+     95,
+     96,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     108,
+     109,
+     110,
+     111,
+     112,
+     113,
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143,
+     144,
+     145,
+     146,
+     147,
+     148,
+     149,
+     150,
+     151,
+     152
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "IN-Medicaid-Handbook-BUR",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/other/IN-Medicaid-Handbook-BUR.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/handbook/other/IN-Medicaid-Handbook-BUR.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "b3c119fcb809cc2feb6ef0c586a33ea4eed168cc571f7abd0970ffd2a7516a01",
+    "source_bytes": 1758541,
+    "source_modified": "2026-09-20T22:24:13+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.4 (Windows)",
+     "creationDate": "D:20260624171401-04'00'",
+     "modDate": "D:20260813124738-07'00'",
+     "title": "လူမှု အသင း အဝနးမ ြကု ဆပ ါတယ"
+    },
+    "pages": 128,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/IN-Medicaid-Handbook-BUR.json",
+     "sha256": "9619c208bfe844c72d1d5d85b15b26b7c7491876f3f477bfab6e8bcc8f0d6f3a",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/IN-Medicaid-Handbook-BUR.html",
+     "sha256": "456f52e348d3f6f7e1a44b5b08b78e294c490616bb149ce9d788cec9d3a9402f"
+    },
+    "processed_at": "2026-12-01T06:59:06+00:00",
+    "processing_time": {
+     "wall_s": 6.355,
+     "cpu_s": 6.117,
+     "parse_s": 3.267,
+     "render_s": 1.372,
+     "check_s": 1.697,
+     "pages": 128,
+     "s_per_page": 0.0496,
+     "recorded_at": "2026-12-01T06:57:08+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p1: word order 0.947 < 0.95",
+     "p17: word precision 0.977 < 0.98",
+     "p22: word precision 0.947 < 0.98",
+     "p26: word recall 0.978 < 0.98",
+     "p26: word precision 0.971 < 0.98",
+     "p29: word order 0.931 < 0.95",
+     "p33: word precision 0.926 < 0.98",
+     "p35: word precision 0.961 < 0.98",
+     "p36: word precision 0.952 < 0.98",
+     "p36: word order 0.944 < 0.95",
+     "p39: word order 0.936 < 0.95",
+     "p40: word precision 0.937 < 0.98",
+     "p69: word precision 0.972 < 0.98",
+     "p70: word precision 0.977 < 0.98",
+     "p71: word precision 0.961 < 0.98",
+     "p75: word precision 0.889 < 0.98",
+     "p75: word order 0.941 < 0.95",
+     "p81: word precision 0.968 < 0.98",
+     "p87: word precision 0.923 < 0.98",
+     "p92: word precision 0.950 < 0.98"
+    ],
+    "min_word_recall": 0.9783,
+    "min_word_precision": 0.8886,
+    "min_word_order": 0.9311,
+    "blocks": 5778,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [
+     128
+    ],
+    "rtl_pages": [
+     112
+    ],
+    "two_column_pages": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     18,
+     23,
+     28,
+     30,
+     31,
+     32,
+     33,
+     40,
+     41,
+     42,
+     54,
+     59,
+     60,
+     97,
+     104,
+     105,
+     110
+    ],
+    "character_metric_pages": [
+     7,
+     8,
+     9,
+     10,
+     13,
+     15,
+     16,
+     18,
+     23,
+     24,
+     27,
+     28,
+     29,
+     30,
+     32,
+     34,
+     39,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     49,
+     54,
+     56,
+     59,
+     61,
+     64,
+     65,
+     66,
+     67,
+     68,
+     72,
+     73,
+     74,
+     76,
+     77,
+     79,
+     80,
+     82,
+     83,
+     86,
+     89,
+     90,
+     91,
+     93,
+     94,
+     95,
+     96,
+     98,
+     100,
+     102,
+     103,
+     106,
+     108,
+     110,
+     112,
+     114,
+     115,
+     116,
+     118,
+     121
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 128,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93,
+     94,
+     95,
+     96,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     108,
+     109,
+     110,
+     111,
+     112,
+     113,
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "WA-BHSO-Handbook-UKR",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/other/WA-BHSO-Handbook-UKR.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/handbook/other/WA-BHSO-Handbook-UKR.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "7cc572ed8ecfe663b682a89906d99710b6f9bf323b97613125d0c28e8426b277",
+    "source_bytes": 1317185,
+    "source_modified": "2026-09-20T22:42:16+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.1 (Windows)",
+     "creationDate": "D:20260130103811-08'00'",
+     "modDate": "D:20260428072354-07'00'",
+     "title": "UnitedHealthcare Community Plan "
+    },
+    "pages": 68,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/WA-BHSO-Handbook-UKR.json",
+     "sha256": "6ae7440f93134f09f6de945252736f2c78188ea371f3086bb6d6dc3135f0a567",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/WA-BHSO-Handbook-UKR.html",
+     "sha256": "12bb1e8dd79e5f3f1da04d0f84287b65b8aa0ae8bf9bb03a606d039b33334f51"
+    },
+    "processed_at": "2026-12-01T06:58:39+00:00",
+    "processing_time": {
+     "wall_s": 4.99,
+     "cpu_s": 4.794,
+     "parse_s": 2.466,
+     "render_s": 1.817,
+     "check_s": 0.699,
+     "pages": 68,
+     "s_per_page": 0.0734,
+     "recorded_at": "2026-12-01T06:57:05+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p6: word order 0.930 < 0.95",
+     "p39: word precision 0.968 < 0.98"
+    ],
+    "min_word_recall": 0.9804,
+    "min_word_precision": 0.9677,
+    "min_word_order": 0.9298,
+    "blocks": 825,
+    "images": 2,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     4,
+     5
+    ],
+    "two_column_pages": [
+     3,
+     15,
+     16,
+     17,
+     18,
+     19,
+     40,
+     41
+    ],
+    "character_metric_pages": [
+     4,
+     5
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 68,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MI-Getting-Started-Guide",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/MI-Getting-Started-Guide.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/MI-Getting-Started-Guide.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "2bc17b921efc5bdd2a9412a580693571e64153cc95337f4c05e97fc08df65109",
+    "source_bytes": 3306718,
+    "source_modified": "2026-09-20T22:28:33+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.4 (Macintosh)",
+     "creationDate": "D:20251118095314-06'00'",
+     "modDate": "D:20251120074414-05'00'",
+     "title": ""
+    },
+    "pages": 12,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/MI-Getting-Started-Guide.json",
+     "sha256": "c8486265ee42ac0b99d000470646f36a27eeb24ba2a72e9d772b12600ba8d06c",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MI-Getting-Started-Guide.html",
+     "sha256": "9cdeb57a90121605da4c4917b70a77bbb28185073ce750c09a58223dd3250ca1"
+    },
+    "processed_at": "2026-12-01T06:58:47+00:00",
+    "processing_time": {
+     "wall_s": 2.409,
+     "cpu_s": 2.288,
+     "parse_s": 1.225,
+     "render_s": 0.889,
+     "check_s": 0.293,
+     "pages": 12,
+     "s_per_page": 0.2008,
+     "recorded_at": "2026-12-01T06:57:12+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 266,
+    "images": 23,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     4,
+     5,
+     7,
+     9,
+     11
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 12,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "NE-Getting-Started-Guide-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NE-Getting-Started-Guide-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/NE-Getting-Started-Guide-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "b986008e759f689a47fa20cf089e5a4abd2c26bd886b728fbccfc9f446b00162",
+    "source_bytes": 3623474,
+    "source_modified": "2026-09-20T22:30:29+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.3 (Macintosh)",
+     "creationDate": "D:20260702113737-05'00'",
+     "modDate": "D:20260724141723-06'00'",
+     "title": ""
+    },
+    "pages": 12,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/NE-Getting-Started-Guide-EN.json",
+     "sha256": "cb779e73cb85202eb3d49b335e765cc1aa1c7f92ecb9924a4f53cdafbf3c4976",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/NE-Getting-Started-Guide-EN.html",
+     "sha256": "fbd6740d3a6da5845abcf46e8145cc4a1afa65c0efe039ff9897f269de73e10e"
+    },
+    "processed_at": "2026-12-01T06:59:19+00:00",
+    "processing_time": {
+     "wall_s": 1.261,
+     "cpu_s": 1.224,
+     "parse_s": 0.571,
+     "render_s": 0.403,
+     "check_s": 0.285,
+     "pages": 12,
+     "s_per_page": 0.105,
+     "recorded_at": "2026-12-01T06:57:15+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p5: word order 0.944 < 0.95"
+    ],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.9441,
+    "blocks": 149,
+    "images": 8,
+    "ocr_pages": [],
+    "blank_pages": [
+     12
+    ],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     3,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 12,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "NE-Getting-Started-Guide-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NE-Getting-Started-Guide-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/NE-Getting-Started-Guide-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "67deecc962482323a443826e49d929385470ba62ef00952f07bfaafb714d6851",
+    "source_bytes": 561895,
+    "source_modified": "2026-09-20T22:30:25+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 26.1.187",
+     "creator": "Acrobat PDFMaker 26 for Word",
+     "creationDate": "D:20260702074938-07'00'",
+     "modDate": "D:20260724141752-06'00'",
+     "title": ""
+    },
+    "pages": 12,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/NE-Getting-Started-Guide-ES.json",
+     "sha256": "d2c8e9871b78a6c9d1688e966e31380d864a8e62ecdcec7ee34a5609cc70c4d1",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/NE-Getting-Started-Guide-ES.html",
+     "sha256": "8ec4808f48892bcd62e0989059419f657278f6f10caf89b223cc8142d3778ec5"
+    },
+    "processed_at": "2026-12-01T06:58:50+00:00",
+    "processing_time": {
+     "wall_s": 1.014,
+     "cpu_s": 0.977,
+     "parse_s": 0.449,
+     "render_s": 0.46,
+     "check_s": 0.103,
+     "pages": 12,
+     "s_per_page": 0.0845,
+     "recorded_at": "2026-12-01T06:57:15+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.9797,
+    "blocks": 175,
+    "images": 39,
+    "ocr_pages": [
+     12
+    ],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     3,
+     7,
+     8,
+     9,
+     10
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 11,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "pages_without_html_needing_ocr": [
+     12
+    ],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "NY-EP1-Getting-Started-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-EP1-Getting-Started-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-EP1-Getting-Started-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "fc8e63aae85ccbf9c158be074f43744164e3c9f71a7a97a92c07997579454eb1",
+    "source_bytes": 2386718,
+    "source_modified": "2026-09-20T22:33:12+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.4 (Macintosh)",
+     "creationDate": "D:20240625143501-05'00'",
+     "modDate": "D:20240801082805-07'00'",
+     "title": "Make the most of your health plan"
+    },
+    "pages": 9,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/NY-EP1-Getting-Started-EN.json",
+     "sha256": "7343cc21c70b30cf5d47b180de46900c982486c4595cde5bfbee108fe37357c4",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/NY-EP1-Getting-Started-EN.html",
+     "sha256": "56129b174d0de27d30ff54a239afb564cd0a6196c80c2d89d8cb481c1f1cdfa8"
+    },
+    "processed_at": "2026-12-01T06:58:38+00:00",
+    "processing_time": {
+     "wall_s": 0.904,
+     "cpu_s": 0.839,
+     "parse_s": 0.379,
+     "render_s": 0.337,
+     "check_s": 0.186,
+     "pages": 9,
+     "s_per_page": 0.1004,
+     "recorded_at": "2026-12-01T06:57:13+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p4: word recall 0.976 < 0.98",
+     "p4: word precision 0.871 < 0.98"
+    ],
+    "min_word_recall": 0.9758,
+    "min_word_precision": 0.8707,
+    "min_word_order": 1.0,
+    "blocks": 146,
+    "images": 6,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "NY-EP1-Getting-Started-NA-AK",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-EP1-Getting-Started-NA-AK.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-EP1-Getting-Started-NA-AK.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "901aff9cdad10a9f09e7d852b440e3b6ae277e394ed56f274d920ad5a27fe22a",
+    "source_bytes": 2365583,
+    "source_modified": "2026-09-20T22:33:17+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.2 (Macintosh)",
+     "creationDate": "D:20240327143039-05'00'",
+     "modDate": "D:20240801083721-07'00'",
+     "title": "Make the most of your health plan"
+    },
+    "pages": 9,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/NY-EP1-Getting-Started-NA-AK.json",
+     "sha256": "36bd624a2bc345279c3b35dde3be5307f5324629a37f559f2eca795e5531e66d",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/NY-EP1-Getting-Started-NA-AK.html",
+     "sha256": "2025084be0c40ee1087e8c8c5620545e68b9daf56101d9350472fdee80b1bc9a"
+    },
+    "processed_at": "2026-12-01T06:59:19+00:00",
+    "processing_time": {
+     "wall_s": 0.903,
+     "cpu_s": 0.855,
+     "parse_s": 0.391,
+     "render_s": 0.297,
+     "check_s": 0.213,
+     "pages": 9,
+     "s_per_page": 0.1003,
+     "recorded_at": "2026-12-01T06:57:20+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p4: word recall 0.977 < 0.98",
+     "p4: word precision 0.877 < 0.98"
+    ],
+    "min_word_recall": 0.9771,
+    "min_word_precision": 0.8765,
+    "min_word_order": 1.0,
+    "blocks": 148,
+    "images": 6,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "NY-EP2-Getting-Started-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-EP2-Getting-Started-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-EP2-Getting-Started-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "62b53f447e3a2293eb4ebda2fa1ecb01d8a6e9d9bb4fad14d58068c46f5f6d4f",
+    "source_bytes": 2406943,
+    "source_modified": "2026-09-20T22:33:15+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.2 (Macintosh)",
+     "creationDate": "D:20240327141851-05'00'",
+     "modDate": "D:20240801084952-07'00'",
+     "title": "Make the most of your health plan"
+    },
+    "pages": 9,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/NY-EP2-Getting-Started-EN.json",
+     "sha256": "f0ffdf6d670857433bb1fe45c89f008b921957354a5517d2dbd6151363c2e3b9",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/NY-EP2-Getting-Started-EN.html",
+     "sha256": "a45453416573ac57fc8647c9c74954db4292bb528c333615dc308d0a6448698f"
+    },
+    "processed_at": "2026-12-01T06:58:48+00:00",
+    "processing_time": {
+     "wall_s": 0.89,
+     "cpu_s": 0.841,
+     "parse_s": 0.392,
+     "render_s": 0.314,
+     "check_s": 0.183,
+     "pages": 9,
+     "s_per_page": 0.0989,
+     "recorded_at": "2026-12-01T06:57:16+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p4: word recall 0.977 < 0.98",
+     "p4: word precision 0.881 < 0.98"
+    ],
+    "min_word_recall": 0.9765,
+    "min_word_precision": 0.8814,
+    "min_word_order": 0.996,
+    "blocks": 149,
+    "images": 6,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "NY-EP2-Getting-Started-NA-AK",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-EP2-Getting-Started-NA-AK.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-EP2-Getting-Started-NA-AK.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "ac1f214101bc972af919f36c3ec8729b51f170bc6d3ba58827b21755c7bd6097",
+    "source_bytes": 2367067,
+    "source_modified": "2026-09-20T22:33:14+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.4 (Macintosh)",
+     "creationDate": "D:20240729141758-05'00'",
+     "modDate": "D:20240924100253-07'00'",
+     "title": "Make the most of your health plan"
+    },
+    "pages": 9,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/NY-EP2-Getting-Started-NA-AK.json",
+     "sha256": "815002c618b8f978e5b70890859e8e3ecf9af86d1458dece9177822d304516cc",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/NY-EP2-Getting-Started-NA-AK.html",
+     "sha256": "0720ee674c2ca093d92f56f9a55eea844ee60ab5809c6a94254aebe67be9cb9c"
+    },
+    "processed_at": "2026-12-01T06:58:49+00:00",
+    "processing_time": {
+     "wall_s": 0.941,
+     "cpu_s": 0.866,
+     "parse_s": 0.419,
+     "render_s": 0.335,
+     "check_s": 0.186,
+     "pages": 9,
+     "s_per_page": 0.1046,
+     "recorded_at": "2026-12-01T06:57:31+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p4: word recall 0.977 < 0.98",
+     "p4: word precision 0.877 < 0.98"
+    ],
+    "min_word_recall": 0.9771,
+    "min_word_precision": 0.8765,
+    "min_word_order": 1.0,
+    "blocks": 155,
+    "images": 6,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "NY-EP3-Getting-Started-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-EP3-Getting-Started-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-EP3-Getting-Started-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "0da5548430adc74eaf041a9b33b2ebb642c3e0c58130b51ad74a2839fb12bc55",
+    "source_bytes": 2357752,
+    "source_modified": "2026-09-20T22:33:14+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.2 (Macintosh)",
+     "creationDate": "D:20240327142404-05'00'",
+     "modDate": "D:20240801075026-07'00'",
+     "title": "Make the most of your health plan"
+    },
+    "pages": 9,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/NY-EP3-Getting-Started-EN.json",
+     "sha256": "e76eb3f01ef40bc3a8c3087662e372e2c42fd8c88504d2f352c1bfab0e6476ec",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/NY-EP3-Getting-Started-EN.html",
+     "sha256": "8eabe23f9f774e477f171c9357dbec4446e013728bbf481544a6744249f4607d"
+    },
+    "processed_at": "2026-12-01T06:58:52+00:00",
+    "processing_time": {
+     "wall_s": 0.884,
+     "cpu_s": 0.814,
+     "parse_s": 0.404,
+     "render_s": 0.305,
+     "check_s": 0.173,
+     "pages": 9,
+     "s_per_page": 0.0982,
+     "recorded_at": "2026-12-01T06:57:37+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p4: word recall 0.977 < 0.98",
+     "p4: word precision 0.874 < 0.98"
+    ],
+    "min_word_recall": 0.9765,
+    "min_word_precision": 0.8739,
+    "min_word_order": 0.996,
+    "blocks": 147,
+    "images": 6,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "NY-EP4-Getting-Started-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-EP4-Getting-Started-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-EP4-Getting-Started-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "6cfdb8e6fff7ccf8480d52f5c7e4fc233ee57395905a3095ed33101ad1f36d75",
+    "source_bytes": 2368251,
+    "source_modified": "2026-09-20T22:33:14+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.2 (Macintosh)",
+     "creationDate": "D:20240327142728-05'00'",
+     "modDate": "D:20240801075344-07'00'",
+     "title": "Make the most of your health plan"
+    },
+    "pages": 9,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/NY-EP4-Getting-Started-EN.json",
+     "sha256": "c0e684a71f5e54e50094cc5b8380e975f8080c80d0aa59e30ad2846b4327915c",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/NY-EP4-Getting-Started-EN.html",
+     "sha256": "e0fbe659784cb772aa9cb492d497c01c5c76011c930affb4322d29b56b1faa9b"
+    },
+    "processed_at": "2026-12-01T06:58:50+00:00",
+    "processing_time": {
+     "wall_s": 0.858,
+     "cpu_s": 0.815,
+     "parse_s": 0.384,
+     "render_s": 0.297,
+     "check_s": 0.176,
+     "pages": 9,
+     "s_per_page": 0.0953,
+     "recorded_at": "2026-12-01T06:57:39+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p3: word precision 0.922 < 0.98",
+     "p3: word order 0.942 < 0.95",
+     "p4: word recall 0.977 < 0.98",
+     "p4: word precision 0.874 < 0.98"
+    ],
+    "min_word_recall": 0.9765,
+    "min_word_precision": 0.8739,
+    "min_word_order": 0.9417,
+    "blocks": 146,
+    "images": 6,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "NY-Medicaid-Getting-Started-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-Medicaid-Getting-Started-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-Medicaid-Getting-Started-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "d9e95f435cf4a7f5bedeba32ead194a159f517065bb276eec4b4814d501666ae",
+    "source_bytes": 3661427,
+    "source_modified": "2026-09-20T22:33:49+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.4 (Macintosh)",
+     "creationDate": "D:20240528103741-05'00'",
+     "modDate": "D:20240801084017-07'00'",
+     "title": "Make the most of your health plan"
+    },
+    "pages": 9,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/NY-Medicaid-Getting-Started-EN.json",
+     "sha256": "6c1ed42e3b6eb967d6fb472e448a599e1e2ae41ce598d28d1a19b406e16770d4",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/NY-Medicaid-Getting-Started-EN.html",
+     "sha256": "e6cedc3185d9eb03813c2798d7d4b70da74e40e2252f8df1603551246cbdd63a"
+    },
+    "processed_at": "2026-12-01T06:59:27+00:00",
+    "processing_time": {
+     "wall_s": 1.506,
+     "cpu_s": 1.454,
+     "parse_s": 0.694,
+     "render_s": 0.546,
+     "check_s": 0.264,
+     "pages": 9,
+     "s_per_page": 0.1674,
+     "recorded_at": "2026-12-01T06:57:41+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p5: word precision 0.946 < 0.98"
+    ],
+    "min_word_recall": 0.9969,
+    "min_word_precision": 0.9464,
+    "min_word_order": 0.9677,
+    "blocks": 142,
+    "images": 6,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     5,
+     6,
+     7,
+     8
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "NY-Wellness4Me-Getting-Started-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-Wellness4Me-Getting-Started-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-Wellness4Me-Getting-Started-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "c14c2889e5e488851d19798c3d7ae97aa25b79272ca42bfd40586698938908b6",
+    "source_bytes": 3601023,
+    "source_modified": "2026-09-20T22:33:53+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.4 (Macintosh)",
+     "creationDate": "D:20240717111121-05'00'",
+     "modDate": "D:20240812105723-07'00'",
+     "title": "Make the most of your health plan"
+    },
+    "pages": 9,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/NY-Wellness4Me-Getting-Started-EN.json",
+     "sha256": "030dc6087ea60ac7938290ec2d62d4a59f134dcc1561c2e5b9b6be247aed51b3",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/NY-Wellness4Me-Getting-Started-EN.html",
+     "sha256": "7739f8fc7b0559388e26e0ccb4bf405b11ca6b27b53f9e4e0dbdad8a02013774"
+    },
+    "processed_at": "2026-12-01T06:59:29+00:00",
+    "processing_time": {
+     "wall_s": 1.573,
+     "cpu_s": 1.512,
+     "parse_s": 0.756,
+     "render_s": 0.55,
+     "check_s": 0.266,
+     "pages": 9,
+     "s_per_page": 0.1748,
+     "recorded_at": "2026-12-01T06:57:47+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p5: word precision 0.945 < 0.98"
+    ],
+    "min_word_recall": 0.9939,
+    "min_word_precision": 0.9452,
+    "min_word_order": 0.9677,
+    "blocks": 148,
+    "images": 6,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     5,
+     6,
+     7,
+     8
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "WA-AHE-Getting-Started-Guide-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-AHE-Getting-Started-Guide-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-AHE-Getting-Started-Guide-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "3f980e26b9aa8446e2fcee2e9abe8dde756b99d508ffa2fc9349ab20520b8780",
+    "source_bytes": 5763675,
+    "source_modified": "2026-09-20T22:41:13+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.5 (Macintosh)",
+     "creationDate": "D:20260213125041-06'00'",
+     "modDate": "D:20260325131201-07'00'",
+     "title": "Make the most of your health plan"
+    },
+    "pages": 20,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/WA-AHE-Getting-Started-Guide-EN.json",
+     "sha256": "52ed73fac1a0f23356822c98562de780a25b2beae6953bdcdf74f14a5c154d40",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/WA-AHE-Getting-Started-Guide-EN.html",
+     "sha256": "3c08e2bc9708247116c8d7997f337ea1c247f326c65f30a7c9b3b30745c03ca2"
+    },
+    "processed_at": "2026-12-01T06:58:56+00:00",
+    "processing_time": {
+     "wall_s": 3.317,
+     "cpu_s": 3.109,
+     "parse_s": 1.685,
+     "render_s": 1.155,
+     "check_s": 0.475,
+     "pages": 20,
+     "s_per_page": 0.1658,
+     "recorded_at": "2026-12-01T06:57:33+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p5: word precision 0.950 < 0.98",
+     "p6: word precision 0.882 < 0.98",
+     "p6: word order 0.919 < 0.95",
+     "p16: word order 0.930 < 0.95"
+    ],
+    "min_word_recall": 0.9817,
+    "min_word_precision": 0.8819,
+    "min_word_order": 0.9191,
+    "blocks": 362,
+    "images": 9,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     14,
+     15
+    ],
+    "two_column_pages": [
+     2,
+     3,
+     4,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     20
+    ],
+    "character_metric_pages": [
+     3,
+     14,
+     15
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 20,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "WA-AHE-Getting-Started-Guide-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-AHE-Getting-Started-Guide-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-AHE-Getting-Started-Guide-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "1abd2e205e8109e6122c4d03ad77ae20abfeb0b2fae73771ec6b94742047cd0c",
+    "source_bytes": 5695684,
+    "source_modified": "2026-09-20T22:41:19+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Windows)",
+     "creationDate": "D:20260218063114-08'00'",
+     "modDate": "D:20260325130844-07'00'",
+     "title": "Aproveche al máximo su plan de salud"
+    },
+    "pages": 20,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/WA-AHE-Getting-Started-Guide-ES.json",
+     "sha256": "7e30518cfdca78c7322872555d3771671eda68335cec06aa3befbc4d7e18fc34",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/WA-AHE-Getting-Started-Guide-ES.html",
+     "sha256": "6bc31b238df1bc76f9873a3a91f4c0db648af2d3f87a0db4acf8e97dc6a608e0"
+    },
+    "processed_at": "2026-12-01T06:59:07+00:00",
+    "processing_time": {
+     "wall_s": 3.593,
+     "cpu_s": 3.38,
+     "parse_s": 1.749,
+     "render_s": 1.311,
+     "check_s": 0.531,
+     "pages": 20,
+     "s_per_page": 0.1796,
+     "recorded_at": "2026-12-01T06:57:33+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p5: word recall 0.970 < 0.98",
+     "p6: word recall 0.977 < 0.98",
+     "p6: word precision 0.945 < 0.98",
+     "p6: word order 0.944 < 0.95",
+     "p16: word order 0.930 < 0.95"
+    ],
+    "min_word_recall": 0.97,
+    "min_word_precision": 0.9454,
+    "min_word_order": 0.9295,
+    "blocks": 357,
+    "images": 9,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     14,
+     15
+    ],
+    "two_column_pages": [
+     2,
+     3,
+     4,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     20
+    ],
+    "character_metric_pages": [
+     14,
+     15
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 20,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "WA-BHSO-Getting-Started-Guide-CHI",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-BHSO-Getting-Started-Guide-CHI.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-BHSO-Getting-Started-Guide-CHI.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "d3518b694d70eb08ec0c2ca6a21a6bbdfddb19a32238960ec92ea98323b3338d",
+    "source_bytes": 3722414,
+    "source_modified": "2026-09-20T22:42:14+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.1 (Windows)",
+     "creationDate": "D:20260309094142-07'00'",
+     "modDate": "D:20260415092524-07'00'",
+     "title": "充分利用您的健保計畫"
+    },
+    "pages": 16,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/WA-BHSO-Getting-Started-Guide-CHI.json",
+     "sha256": "06a7ac9a93a94b6faead0fab6fd90c9d5fc5c9f1172f4f3d20e362fb76dde722",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/WA-BHSO-Getting-Started-Guide-CHI.html",
+     "sha256": "87641124de23c50352b9a76ef9289734f6f75c39eafdbbfabb04ba6ad33577b9"
+    },
+    "processed_at": "2026-12-01T06:59:32+00:00",
+    "processing_time": {
+     "wall_s": 2.172,
+     "cpu_s": 2.064,
+     "parse_s": 1.072,
+     "render_s": 0.812,
+     "check_s": 0.285,
+     "pages": 16,
+     "s_per_page": 0.1357,
+     "recorded_at": "2026-12-01T06:57:33+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p1: word order 0.860 < 0.95",
+     "p3: word order 0.824 < 0.95",
+     "p4: word order 0.870 < 0.95",
+     "p5: word order 0.846 < 0.95",
+     "p6: word order 0.800 < 0.95",
+     "p7: word order 0.768 < 0.95",
+     "p8: word order 0.869 < 0.95",
+     "p9: word order 0.829 < 0.95",
+     "p10: word order 0.833 < 0.95",
+     "p11: word order 0.818 < 0.95",
+     "p13: word recall 0.768 < 0.98",
+     "p13: word precision 0.903 < 0.98",
+     "p15: word order 0.930 < 0.95"
+    ],
+    "min_word_recall": 0.7676,
+    "min_word_precision": 0.9029,
+    "min_word_order": 0.7684,
+    "blocks": 421,
+    "images": 4,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     13,
+     14
+    ],
+    "two_column_pages": [
+     2,
+     12,
+     16
+    ],
+    "character_metric_pages": [
+     6,
+     14
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 16,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "WA-BHSO-Getting-Started-Guide-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-BHSO-Getting-Started-Guide-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-BHSO-Getting-Started-Guide-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "80767ed79371b5e3ae05f8cd59498c17a6f75974d8cd6ac6b177a3bbd5a3d126",
+    "source_bytes": 3304803,
+    "source_modified": "2026-09-20T22:42:15+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.5 (Macintosh)",
+     "creationDate": "D:20260303095634-06'00'",
+     "modDate": "D:20260415121137-07'00'",
+     "title": "Make the most of your health plan"
+    },
+    "pages": 16,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/WA-BHSO-Getting-Started-Guide-EN.json",
+     "sha256": "fe5ef41d138bcab37869e183297bc9761931bc78da94d4f74751ba7702b386f3",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/WA-BHSO-Getting-Started-Guide-EN.html",
+     "sha256": "719e8a82c06a0e5060ca6dac61bb6f8ee98fbb73a504298f1fc4db6e316d735e"
+    },
+    "processed_at": "2026-12-01T06:59:42+00:00",
+    "processing_time": {
+     "wall_s": 2.513,
+     "cpu_s": 2.397,
+     "parse_s": 1.24,
+     "render_s": 0.964,
+     "check_s": 0.307,
+     "pages": 16,
+     "s_per_page": 0.1571,
+     "recorded_at": "2026-12-01T06:57:44+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p3: word recall 0.971 < 0.98",
+     "p13: word recall 0.771 < 0.98",
+     "p13: word precision 0.909 < 0.98",
+     "p15: word order 0.930 < 0.95"
+    ],
+    "min_word_recall": 0.7708,
+    "min_word_precision": 0.9088,
+    "min_word_order": 0.9295,
+    "blocks": 332,
+    "images": 9,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     13,
+     14
+    ],
+    "two_column_pages": [
+     2,
+     3,
+     4,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     16
+    ],
+    "character_metric_pages": [
+     14
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 16,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "WA-BHSO-Getting-Started-Guide-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-BHSO-Getting-Started-Guide-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-BHSO-Getting-Started-Guide-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "ead1a4b4b5d9e754db3e4634e0a47e36f6940b7c43c485bb813f508b8f38f27d",
+    "source_bytes": 3476359,
+    "source_modified": "2026-09-20T22:42:17+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.1 (Windows)",
+     "creationDate": "D:20260309140508-07'00'",
+     "modDate": "D:20260415092439-07'00'",
+     "title": "Aproveche al máximo su plan de salud"
+    },
+    "pages": 16,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/WA-BHSO-Getting-Started-Guide-ES.json",
+     "sha256": "e55695925468758bc0c0eade9f05ebd4f7e0093b2a43a9f37a344a5c034481e1",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/WA-BHSO-Getting-Started-Guide-ES.html",
+     "sha256": "8a67ed9cf2c754414d9006f5b9230e9afc25499e409bdfb796068a55015fa6ea"
+    },
+    "processed_at": "2026-12-01T06:59:50+00:00",
+    "processing_time": {
+     "wall_s": 3.149,
+     "cpu_s": 2.984,
+     "parse_s": 1.563,
+     "render_s": 1.175,
+     "check_s": 0.41,
+     "pages": 16,
+     "s_per_page": 0.1968,
+     "recorded_at": "2026-12-01T06:57:38+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p13: word recall 0.770 < 0.98",
+     "p13: word precision 0.904 < 0.98",
+     "p15: word order 0.930 < 0.95"
+    ],
+    "min_word_recall": 0.7697,
+    "min_word_precision": 0.9039,
+    "min_word_order": 0.9295,
+    "blocks": 312,
+    "images": 4,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     13,
+     14
+    ],
+    "two_column_pages": [
+     2,
+     3,
+     4,
+     7,
+     8,
+     9,
+     11,
+     12,
+     16
+    ],
+    "character_metric_pages": [
+     14
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 16,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "WA-BHSO-Getting-Started-Guide-KO",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-BHSO-Getting-Started-Guide-KO.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-BHSO-Getting-Started-Guide-KO.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "0c68ed0fc22f172d002c372357307bb2ff1461eb7d901037057f636eae4e10d0",
+    "source_bytes": 3460503,
+    "source_modified": "2026-09-20T22:42:19+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Windows)",
+     "creationDate": "D:20260310081300-07'00'",
+     "modDate": "D:20260415121305-07'00'",
+     "title": "건강플랜 100% 활용하기"
+    },
+    "pages": 16,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/WA-BHSO-Getting-Started-Guide-KO.json",
+     "sha256": "a1ccaa2132ab5fb64cb40bda46433730f3127f4afe7076d7ca6b34ae53d06c91",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/WA-BHSO-Getting-Started-Guide-KO.html",
+     "sha256": "00f98b0d758a1fbd3a7b9b8df0258541e59bd013de5ed4021a61910f60c91fcc"
+    },
+    "processed_at": "2026-12-01T06:59:16+00:00",
+    "processing_time": {
+     "wall_s": 2.294,
+     "cpu_s": 2.196,
+     "parse_s": 1.057,
+     "render_s": 0.921,
+     "check_s": 0.311,
+     "pages": 16,
+     "s_per_page": 0.1434,
+     "recorded_at": "2026-12-01T06:57:46+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p3: word recall 0.974 < 0.98",
+     "p3: word precision 0.974 < 0.98",
+     "p5: word order 0.950 < 0.95",
+     "p6: word order 0.947 < 0.95",
+     "p13: word recall 0.772 < 0.98",
+     "p13: word precision 0.902 < 0.98",
+     "p15: word order 0.930 < 0.95"
+    ],
+    "min_word_recall": 0.7718,
+    "min_word_precision": 0.9018,
+    "min_word_order": 0.9295,
+    "blocks": 534,
+    "images": 11,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     13,
+     14
+    ],
+    "two_column_pages": [
+     2,
+     3,
+     4,
+     7,
+     8,
+     10,
+     11,
+     12,
+     16
+    ],
+    "character_metric_pages": [
+     14
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 16,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "WA-BHSO-Getting-Started-Guide-RU",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-BHSO-Getting-Started-Guide-RU.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-BHSO-Getting-Started-Guide-RU.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "559fb5e7a49866e10b86af6ec73cc5f076206a159f77c6dd03f4ee3bb95afcfd",
+    "source_bytes": 3331352,
+    "source_modified": "2026-09-20T22:42:20+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Windows)",
+     "creationDate": "D:20260310072545-07'00'",
+     "modDate": "D:20260415094034-07'00'",
+     "title": "Воспользуйтесь всеми преимуществами вашего плана медицинского страхования"
+    },
+    "pages": 16,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/WA-BHSO-Getting-Started-Guide-RU.json",
+     "sha256": "878c2c8de8c3d3d3eb54a0e004b10dea72d28e759c8c56721a16dbfb19d82b0d",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/WA-BHSO-Getting-Started-Guide-RU.html",
+     "sha256": "01982e773c77c8fe42ade4616b3fb2dee901c39ec9c2f2f18e812f6ac313bd90"
+    },
+    "processed_at": "2026-12-01T06:59:24+00:00",
+    "processing_time": {
+     "wall_s": 2.607,
+     "cpu_s": 2.512,
+     "parse_s": 1.283,
+     "render_s": 0.947,
+     "check_s": 0.375,
+     "pages": 16,
+     "s_per_page": 0.1629,
+     "recorded_at": "2026-12-01T06:57:46+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p13: word recall 0.773 < 0.98",
+     "p13: word precision 0.902 < 0.98",
+     "p15: word order 0.930 < 0.95"
+    ],
+    "min_word_recall": 0.7731,
+    "min_word_precision": 0.9024,
+    "min_word_order": 0.9295,
+    "blocks": 312,
+    "images": 4,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     13,
+     14
+    ],
+    "two_column_pages": [
+     2,
+     4,
+     7,
+     8,
+     9,
+     11,
+     12,
+     16
+    ],
+    "character_metric_pages": [
+     14
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 16,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "WA-BHSO-Getting-Started-Guide-UKR",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-BHSO-Getting-Started-Guide-UKR.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-BHSO-Getting-Started-Guide-UKR.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "11cb8e35fb0fb85a522d7218ee9731fa3295bf24777adb12bd91bde35ed1af8b",
+    "source_bytes": 3297776,
+    "source_modified": "2026-09-20T22:42:21+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.1 (Windows)",
+     "creationDate": "D:20260310125518-07'00'",
+     "modDate": "D:20260415094109-07'00'",
+     "title": "Отримайте максимум від вашого плану медичного страхування"
+    },
+    "pages": 16,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/WA-BHSO-Getting-Started-Guide-UKR.json",
+     "sha256": "ef600b9450b2e0e1ae6dcc967866ef641a0b8f92ba44d04200dacaf66d96ae32",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/WA-BHSO-Getting-Started-Guide-UKR.html",
+     "sha256": "cebb26ecd248681399ba693d42d03a001d3dc38a287317d90a69d2d5d3f7d988"
+    },
+    "processed_at": "2026-12-01T06:59:58+00:00",
+    "processing_time": {
+     "wall_s": 2.681,
+     "cpu_s": 2.492,
+     "parse_s": 1.304,
+     "render_s": 0.981,
+     "check_s": 0.394,
+     "pages": 16,
+     "s_per_page": 0.1676,
+     "recorded_at": "2026-12-01T06:57:59+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p3: word precision 0.957 < 0.98",
+     "p13: word recall 0.772 < 0.98",
+     "p13: word precision 0.902 < 0.98",
+     "p15: word order 0.930 < 0.95"
+    ],
+    "min_word_recall": 0.7718,
+    "min_word_precision": 0.9018,
+    "min_word_order": 0.9295,
+    "blocks": 314,
+    "images": 4,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     13,
+     14
+    ],
+    "two_column_pages": [
+     2,
+     4,
+     7,
+     8,
+     11,
+     12,
+     16
+    ],
+    "character_metric_pages": [
+     14
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 16,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "WA-BHSO-Getting-Started-Guide-VT",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-BHSO-Getting-Started-Guide-VT.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-BHSO-Getting-Started-Guide-VT.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "5748959fdc128f9ec9edd0f27b6f8517ceb82c2e8d0f745a921cbe4540c3ce86",
+    "source_bytes": 3318904,
+    "source_modified": "2026-09-20T22:42:26+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.1 (Windows)",
+     "creationDate": "D:20260309111537-07'00'",
+     "modDate": "D:20260415093816-07'00'",
+     "title": "Tận dụng tối đa chương trình bảo hiểm y tế của quý vị "
+    },
+    "pages": 16,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/WA-BHSO-Getting-Started-Guide-VT.json",
+     "sha256": "64d73f4a2cf97b4fa1e36ae7314a6737c7aca7b1d0b2e69eb42c9d7dd3f94d50",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/WA-BHSO-Getting-Started-Guide-VT.html",
+     "sha256": "a39991f647eafbf8143a955035091a6347ae60eee639255ef39b395cd76ff239"
+    },
+    "processed_at": "2026-12-01T06:59:23+00:00",
+    "processing_time": {
+     "wall_s": 2.816,
+     "cpu_s": 2.713,
+     "parse_s": 1.332,
+     "render_s": 1.113,
+     "check_s": 0.368,
+     "pages": 16,
+     "s_per_page": 0.176,
+     "recorded_at": "2026-12-01T06:57:49+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p6: word precision 0.979 < 0.98",
+     "p13: word recall 0.777 < 0.98",
+     "p13: word precision 0.904 < 0.98",
+     "p15: word order 0.930 < 0.95"
+    ],
+    "min_word_recall": 0.7771,
+    "min_word_precision": 0.9044,
+    "min_word_order": 0.9295,
+    "blocks": 359,
+    "images": 9,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     13,
+     14
+    ],
+    "two_column_pages": [
+     2,
+     4,
+     7,
+     8,
+     9,
+     11,
+     16
+    ],
+    "character_metric_pages": [
+     14
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 16,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "WA-IMC-Getting-Started-Guide-CHI",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-IMC-Getting-Started-Guide-CHI.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-IMC-Getting-Started-Guide-CHI.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "0781075eebb88eea538370d13af86fb5b4019f2cf80e87dd5e1f7337716201c4",
+    "source_bytes": 6513078,
+    "source_modified": "2026-09-20T22:44:47+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Windows)",
+     "creationDate": "D:20260218071140-08'00'",
+     "modDate": "D:20260415095109-07'00'",
+     "title": "充分利用您的健保計畫"
+    },
+    "pages": 20,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/WA-IMC-Getting-Started-Guide-CHI.json",
+     "sha256": "4ad6edd7fd17f060db4ed89ff049e3bcc67e4f603bcedde0a51e5615b31562e6",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/WA-IMC-Getting-Started-Guide-CHI.html",
+     "sha256": "c8c5b48703f33351d2f1e76d8fba48df64a4e2b36a252b074bc5be8bb10ed743"
+    },
+    "processed_at": "2026-12-01T07:00:01+00:00",
+    "processing_time": {
+     "wall_s": 3.144,
+     "cpu_s": 2.992,
+     "parse_s": 1.508,
+     "render_s": 1.153,
+     "check_s": 0.482,
+     "pages": 20,
+     "s_per_page": 0.1572,
+     "recorded_at": "2026-12-01T06:57:50+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p1: word order 0.873 < 0.95",
+     "p3: word order 0.871 < 0.95",
+     "p4: word order 0.887 < 0.95",
+     "p5: word recall 0.973 < 0.98",
+     "p5: word order 0.814 < 0.95",
+     "p6: word order 0.742 < 0.95",
+     "p9: word order 0.815 < 0.95",
+     "p11: word order 0.891 < 0.95",
+     "p13: word order 0.942 < 0.95",
+     "p15: word recall 0.765 < 0.98",
+     "p15: word precision 0.898 < 0.98",
+     "p17: word order 0.930 < 0.95"
+    ],
+    "min_word_recall": 0.7647,
+    "min_word_precision": 0.8982,
+    "min_word_order": 0.7419,
+    "blocks": 566,
+    "images": 7,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     15,
+     16
+    ],
+    "two_column_pages": [
+     2,
+     7,
+     8,
+     10,
+     14,
+     20
+    ],
+    "character_metric_pages": [
+     16
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 20,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "WA-IMC-Getting-Started-Guide-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-IMC-Getting-Started-Guide-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-IMC-Getting-Started-Guide-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "7a72fddf3d905b06b05e0d3e48f9406f43ef4caf219b884704423703917a346c",
+    "source_bytes": 6091422,
+    "source_modified": "2026-09-20T22:44:51+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.5 (Macintosh)",
+     "creationDate": "D:20260213124939-06'00'",
+     "modDate": "D:20260415094617-07'00'",
+     "title": "Make the most of your health plan"
+    },
+    "pages": 20,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/WA-IMC-Getting-Started-Guide-EN.json",
+     "sha256": "49f0b674f433534a408321354fd70555649a9865897ba175fd213d9bcac360d3",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/WA-IMC-Getting-Started-Guide-EN.html",
+     "sha256": "6902056705f6a1942bdc212e356aba223f5019d0463481948bf8acd5345fc4ae"
+    },
+    "processed_at": "2026-12-01T06:59:31+00:00",
+    "processing_time": {
+     "wall_s": 3.896,
+     "cpu_s": 3.682,
+     "parse_s": 1.929,
+     "render_s": 1.441,
+     "check_s": 0.525,
+     "pages": 20,
+     "s_per_page": 0.1948,
+     "recorded_at": "2026-12-01T06:57:52+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p5: word precision 0.954 < 0.98",
+     "p6: word precision 0.886 < 0.98",
+     "p6: word order 0.924 < 0.95",
+     "p15: word recall 0.772 < 0.98",
+     "p15: word precision 0.909 < 0.98",
+     "p17: word order 0.930 < 0.95"
+    ],
+    "min_word_recall": 0.7715,
+    "min_word_precision": 0.8855,
+    "min_word_order": 0.9236,
+    "blocks": 396,
+    "images": 6,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     15,
+     16
+    ],
+    "two_column_pages": [
+     2,
+     3,
+     4,
+     7,
+     8,
+     9,
+     10,
+     13,
+     14,
+     20
+    ],
+    "character_metric_pages": [
+     3,
+     16
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 20,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "WA-IMC-Getting-Started-Guide-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-IMC-Getting-Started-Guide-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-IMC-Getting-Started-Guide-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "15b84f4c6534f8bc5b81632259b4524d3894985590ea53bb7b502ab04964fcd8",
+    "source_bytes": 5952715,
+    "source_modified": "2026-09-20T22:44:44+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Windows)",
+     "creationDate": "D:20260218091550-08'00'",
+     "modDate": "D:20260415094657-07'00'",
+     "title": "Aproveche al máximo su plan de salud"
+    },
+    "pages": 20,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/WA-IMC-Getting-Started-Guide-ES.json",
+     "sha256": "e777de38ccc2bbc19b38374c58398dfb1c12f212bf5471e385309df355cbd12f",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/WA-IMC-Getting-Started-Guide-ES.html",
+     "sha256": "bdd0149dade23ce7bfb90d05dfb4f6c238fe1704a75dc714c6dce501e038ba3c"
+    },
+    "processed_at": "2026-12-01T06:59:35+00:00",
+    "processing_time": {
+     "wall_s": 4.064,
+     "cpu_s": 3.871,
+     "parse_s": 1.952,
+     "render_s": 1.523,
+     "check_s": 0.587,
+     "pages": 20,
+     "s_per_page": 0.2032,
+     "recorded_at": "2026-12-01T06:58:00+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p5: word recall 0.974 < 0.98",
+     "p6: word recall 0.955 < 0.98",
+     "p15: word recall 0.770 < 0.98",
+     "p15: word precision 0.904 < 0.98",
+     "p17: word order 0.930 < 0.95"
+    ],
+    "min_word_recall": 0.7697,
+    "min_word_precision": 0.9039,
+    "min_word_order": 0.9295,
+    "blocks": 378,
+    "images": 8,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     15,
+     16
+    ],
+    "two_column_pages": [
+     2,
+     3,
+     4,
+     7,
+     8,
+     9,
+     10,
+     13,
+     14,
+     20
+    ],
+    "character_metric_pages": [
+     16
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 20,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "WA-IMC-Getting-Started-Guide-KO",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-IMC-Getting-Started-Guide-KO.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-IMC-Getting-Started-Guide-KO.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "8cc4275043b5f6b52e441ca5a4e756506921395c6522b98ef09dd566905b754a",
+    "source_bytes": 6259535,
+    "source_modified": "2026-09-20T22:44:49+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Windows)",
+     "creationDate": "D:20260218121051-08'00'",
+     "modDate": "D:20260415095148-07'00'",
+     "title": "건강플랜 100% 활용하기"
+    },
+    "pages": 20,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/WA-IMC-Getting-Started-Guide-KO.json",
+     "sha256": "f69a80b43acfb721dbe1d4e61c6f2405953847b0941b843c070f39845ab3c8e5",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/WA-IMC-Getting-Started-Guide-KO.html",
+     "sha256": "3db22b29a3c78c48cc3d71a92eef02f1aa4e3d4827d11e960d9725123581eec5"
+    },
+    "processed_at": "2026-12-01T07:00:02+00:00",
+    "processing_time": {
+     "wall_s": 3.453,
+     "cpu_s": 3.263,
+     "parse_s": 1.704,
+     "render_s": 1.218,
+     "check_s": 0.529,
+     "pages": 20,
+     "s_per_page": 0.1727,
+     "recorded_at": "2026-12-01T06:58:01+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p3: word recall 0.964 < 0.98",
+     "p3: word precision 0.970 < 0.98",
+     "p3: word order 0.924 < 0.95",
+     "p5: word order 0.901 < 0.95",
+     "p6: word order 0.897 < 0.95",
+     "p15: word recall 0.772 < 0.98",
+     "p15: word precision 0.902 < 0.98",
+     "p17: word order 0.930 < 0.95"
+    ],
+    "min_word_recall": 0.7718,
+    "min_word_precision": 0.9018,
+    "min_word_order": 0.8968,
+    "blocks": 634,
+    "images": 8,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     15,
+     16
+    ],
+    "two_column_pages": [
+     2,
+     4,
+     7,
+     8,
+     9,
+     10,
+     13,
+     14,
+     20
+    ],
+    "character_metric_pages": [
+     16
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 20,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "WA-IMC-Getting-Started-Guide-RU",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-IMC-Getting-Started-Guide-RU.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-IMC-Getting-Started-Guide-RU.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "13611ead8af7315715030ade83a551046dbd5149467fea6d76f7676f7d4f7e8c",
+    "source_bytes": 6086953,
+    "source_modified": "2026-09-20T22:44:52+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Windows)",
+     "creationDate": "D:20260218161036-08'00'",
+     "modDate": "D:20260415094936-07'00'",
+     "title": "Воспользуйтесь всеми преимуществами вашего плана медицинского страхования"
+    },
+    "pages": 20,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/WA-IMC-Getting-Started-Guide-RU.json",
+     "sha256": "4687d1d5bd92f223f14a61b54746fbecce96663b48025c7dbbf8a96412c2edb9",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/WA-IMC-Getting-Started-Guide-RU.html",
+     "sha256": "6b0e154e0874c90dd4bd308eb54a8d1207aa4ba8e9dea4e829729524c38da0ff"
+    },
+    "processed_at": "2026-12-01T06:59:48+00:00",
+    "processing_time": {
+     "wall_s": 4.496,
+     "cpu_s": 4.291,
+     "parse_s": 2.222,
+     "render_s": 1.585,
+     "check_s": 0.688,
+     "pages": 20,
+     "s_per_page": 0.2248,
+     "recorded_at": "2026-12-01T06:57:55+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p15: word recall 0.776 < 0.98",
+     "p15: word precision 0.907 < 0.98",
+     "p17: word order 0.930 < 0.95"
+    ],
+    "min_word_recall": 0.7758,
+    "min_word_precision": 0.9069,
+    "min_word_order": 0.9295,
+    "blocks": 410,
+    "images": 7,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     15,
+     16
+    ],
+    "two_column_pages": [
+     2,
+     3,
+     4,
+     7,
+     8,
+     9,
+     10,
+     13,
+     14,
+     20
+    ],
+    "character_metric_pages": [
+     16
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 20,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "WA-IMC-Getting-Started-Guide-UKR",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-IMC-Getting-Started-Guide-UKR.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-IMC-Getting-Started-Guide-UKR.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "471de8465fad44e07968f5b78f30d077118ca9d1dbb33e2de06a49eeab8c2083",
+    "source_bytes": 6045696,
+    "source_modified": "2026-09-20T22:44:52+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Windows)",
+     "creationDate": "D:20260218125849-08'00'",
+     "modDate": "D:20260415095016-07'00'",
+     "title": "Отримайте максимум від вашого плану медичного страхування"
+    },
+    "pages": 20,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/WA-IMC-Getting-Started-Guide-UKR.json",
+     "sha256": "e11cce16eeb2a2a4063ac7326693f3371b654889c26079a7ace6db521448780f",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/WA-IMC-Getting-Started-Guide-UKR.html",
+     "sha256": "1337d438f559dc33c8a76447038487649ffc3ca0e5ddb2212b66732337dd64b7"
+    },
+    "processed_at": "2026-12-01T06:59:39+00:00",
+    "processing_time": {
+     "wall_s": 4.34,
+     "cpu_s": 4.14,
+     "parse_s": 2.052,
+     "render_s": 1.671,
+     "check_s": 0.615,
+     "pages": 20,
+     "s_per_page": 0.217,
+     "recorded_at": "2026-12-01T06:58:07+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p17: word order 0.930 < 0.95"
+    ],
+    "min_word_recall": 0.9802,
+    "min_word_precision": 0.9989,
+    "min_word_order": 0.9295,
+    "blocks": 402,
+    "images": 7,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     15,
+     16
+    ],
+    "two_column_pages": [
+     2,
+     3,
+     4,
+     7,
+     8,
+     9,
+     10,
+     13,
+     14,
+     20
+    ],
+    "character_metric_pages": [
+     15,
+     16
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 20,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "WA-IMC-Getting-Started-Guide-VT",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-IMC-Getting-Started-Guide-VT.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-IMC-Getting-Started-Guide-VT.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "508d69d3a3f4e12fd4f15cf8fe3ee2835587a764c66b7e4bd912e6f076e8f901",
+    "source_bytes": 6112747,
+    "source_modified": "2026-09-20T22:44:52+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Windows)",
+     "creationDate": "D:20260218135809-08'00'",
+     "modDate": "D:20260415094752-07'00'",
+     "title": "Tận dụng tối đa chương trình bảo hiểm y tế của quý vị"
+    },
+    "pages": 20,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/WA-IMC-Getting-Started-Guide-VT.json",
+     "sha256": "7c8a74fbdf867bc165caa4a0ae09d4006670e25be315c4317197ccd8024c6c8b",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/WA-IMC-Getting-Started-Guide-VT.html",
+     "sha256": "80d507527a2fd05489ecff121cfb74ab71dcf9dac50c35ccdeb687674a48b78e"
+    },
+    "processed_at": "2026-12-01T06:59:50+00:00",
+    "processing_time": {
+     "wall_s": 4.453,
+     "cpu_s": 4.211,
+     "parse_s": 2.185,
+     "render_s": 1.723,
+     "check_s": 0.543,
+     "pages": 20,
+     "s_per_page": 0.2226,
+     "recorded_at": "2026-12-01T06:58:11+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p6: word precision 0.953 < 0.98",
+     "p15: word recall 0.771 < 0.98",
+     "p15: word precision 0.901 < 0.98",
+     "p17: word order 0.930 < 0.95"
+    ],
+    "min_word_recall": 0.7711,
+    "min_word_precision": 0.9014,
+    "min_word_order": 0.9295,
+    "blocks": 422,
+    "images": 12,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     15,
+     16
+    ],
+    "two_column_pages": [
+     2,
+     3,
+     4,
+     7,
+     8,
+     9,
+     10,
+     13,
+     14,
+     20
+    ],
+    "character_metric_pages": [
+     5,
+     16
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 20,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "IN-Medicaid-Getting-Started-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/IN-Medicaid-Getting-Started-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/IN-Medicaid-Getting-Started-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "b8338b067ff642e8c846a83c5594afb5fe4cd2d226ce37a041ee726f3ac64474",
+    "source_bytes": 3304188,
+    "source_modified": "2026-09-20T22:24:22+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.5 (Macintosh)",
+     "creationDate": "D:20241010150948-05'00'",
+     "modDate": "D:20241010150950-05'00'",
+     "title": ""
+    },
+    "pages": 8,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/IN-Medicaid-Getting-Started-EN.json",
+     "sha256": "4d8467ad38acc3e34e0b007d899163ba24e3735de0fd54cd1452e21217e9eea9",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/IN-Medicaid-Getting-Started-EN.html",
+     "sha256": "590eebd619d505682ec60abd4af03e425f21d03d436141b0a778597d7004ce12"
+    },
+    "processed_at": "2026-12-01T06:59:45+00:00",
+    "processing_time": {
+     "wall_s": 1.483,
+     "cpu_s": 1.421,
+     "parse_s": 0.657,
+     "render_s": 0.563,
+     "check_s": 0.261,
+     "pages": 8,
+     "s_per_page": 0.1854,
+     "recorded_at": "2026-12-01T06:57:57+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.9577,
+    "blocks": 141,
+    "images": 9,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     5,
+     6,
+     7,
+     8
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 8,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "IN-Medicaid-Getting-Started-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/IN-Medicaid-Getting-Started-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/IN-Medicaid-Getting-Started-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "c07084db4eaf27a5f16c2bde256789b439f832ed03db93aafc6f2e5b7ad441f2",
+    "source_bytes": 3296678,
+    "source_modified": "2026-09-20T22:24:20+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.5 (Windows)",
+     "creationDate": "D:20241025155331-04'00'",
+     "modDate": "D:20241025155334-04'00'",
+     "title": ""
+    },
+    "pages": 8,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/IN-Medicaid-Getting-Started-ES.json",
+     "sha256": "8f6ef49fc7cb2a9447e8847ce1b45280f5e36c6ec094d535f64a50c3e7543069",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/IN-Medicaid-Getting-Started-ES.html",
+     "sha256": "218bd28539e4f92b007dc8f552d5fa231707a6b32c781f71a98f30ada1dc197c"
+    },
+    "processed_at": "2026-12-01T06:59:49+00:00",
+    "processing_time": {
+     "wall_s": 1.508,
+     "cpu_s": 1.426,
+     "parse_s": 0.672,
+     "render_s": 0.575,
+     "check_s": 0.26,
+     "pages": 8,
+     "s_per_page": 0.1885,
+     "recorded_at": "2026-12-01T06:58:02+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.9691,
+    "blocks": 144,
+    "images": 10,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     5,
+     6,
+     7,
+     8
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 8,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "IN-Pathways-Getting-Started-BUR",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/IN-Pathways-Getting-Started-BUR.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/IN-Pathways-Getting-Started-BUR.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "ad6475c93bade750c0afee4f1eaa3de020a1145e4dbbc734db13260c0e21483f",
+    "source_bytes": 3127368,
+    "source_modified": "2026-09-20T22:24:55+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.2 (Windows)",
+     "creationDate": "D:20240506141440-04'00'",
+     "modDate": "D:20240506141444-04'00'",
+     "title": ""
+    },
+    "pages": 15,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/IN-Pathways-Getting-Started-BUR.json",
+     "sha256": "2f4016c94564915cf26a3f4d3f2ad8a31f0591855128a81eed17642dfa859c2a",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/IN-Pathways-Getting-Started-BUR.html",
+     "sha256": "31c8d1207d7dd2196e7fb78c9b2b955d344b26837cce8054b660c07d1aa86478"
+    },
+    "processed_at": "2026-12-01T07:00:06+00:00",
+    "processing_time": {
+     "wall_s": 1.415,
+     "cpu_s": 1.342,
+     "parse_s": 0.682,
+     "render_s": 0.421,
+     "check_s": 0.311,
+     "pages": 15,
+     "s_per_page": 0.0943,
+     "recorded_at": "2026-12-01T06:58:07+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p1: word order 0.778 < 0.95",
+     "p5: word order 0.946 < 0.95",
+     "p11: word order 0.940 < 0.95"
+    ],
+    "min_word_recall": 0.9889,
+    "min_word_precision": 0.9889,
+    "min_word_order": 0.7778,
+    "blocks": 199,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [
+     13,
+     14
+    ],
+    "rtl_pages": [],
+    "two_column_pages": [
+     3,
+     9,
+     12,
+     15
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 15,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "IN-Pathways-Getting-Started-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/IN-Pathways-Getting-Started-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/IN-Pathways-Getting-Started-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "645724f9e2e2021d5d318060995e04d410dc588bc2e031939088a1f36e669373",
+    "source_bytes": 3083437,
+    "source_modified": "2026-09-20T22:24:53+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.2 (Windows)",
+     "creationDate": "D:20240506141545-04'00'",
+     "modDate": "D:20240506141550-04'00'",
+     "title": ""
+    },
+    "pages": 12,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/IN-Pathways-Getting-Started-EN.json",
+     "sha256": "43c65e7f8cb46096dcdd22af0e9b530def44ccef41a0908adb7b63cdf22c5483",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/IN-Pathways-Getting-Started-EN.html",
+     "sha256": "f606c4644cfd548a9a4e7e7f7e67e8e37d07b1cfd148ffe56e646c39c1843680"
+    },
+    "processed_at": "2026-12-01T06:59:59+00:00",
+    "processing_time": {
+     "wall_s": 1.254,
+     "cpu_s": 1.213,
+     "parse_s": 0.608,
+     "render_s": 0.359,
+     "check_s": 0.285,
+     "pages": 12,
+     "s_per_page": 0.1045,
+     "recorded_at": "2026-12-01T06:58:10+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 147,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [
+     10,
+     11
+    ],
+    "rtl_pages": [],
+    "two_column_pages": [
+     3,
+     7,
+     9,
+     12
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 12,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "IN-Pathways-Getting-Started-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/IN-Pathways-Getting-Started-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/IN-Pathways-Getting-Started-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "12b5bf4a703b508cc73c0a78e288f3b894696b3cbcdfb15254ca0ce68259b14b",
+    "source_bytes": 3083073,
+    "source_modified": "2026-09-20T22:24:54+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.2 (Windows)",
+     "creationDate": "D:20240506141223-04'00'",
+     "modDate": "D:20240506141226-04'00'",
+     "title": ""
+    },
+    "pages": 12,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/IN-Pathways-Getting-Started-ES.json",
+     "sha256": "3f5b19b4b18889e4b041a6f693c6b240e7ec27325fa3b10e1f2ea5595b494514",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/IN-Pathways-Getting-Started-ES.html",
+     "sha256": "48ec67c41609602f41bc30bf04fae0408298a47849c86b03331d827201a55457"
+    },
+    "processed_at": "2026-12-01T06:59:55+00:00",
+    "processing_time": {
+     "wall_s": 1.338,
+     "cpu_s": 1.298,
+     "parse_s": 0.673,
+     "render_s": 0.385,
+     "check_s": 0.278,
+     "pages": 12,
+     "s_per_page": 0.1115,
+     "recorded_at": "2026-12-01T06:58:11+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 131,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     3,
+     7,
+     9,
+     12
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 12,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "How_to_Use_HSA_UHC_07142026-HSA-handbook",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/How_to_Use_HSA_UHC_07142026-HSA-handbook.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/How_to_Use_HSA_UHC_07142026-HSA-handbook.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "9d5ca4675934c4fc9e951e5cbad39657dcca4dd1a6bd07f8c3fca9846c900b15",
+    "source_bytes": 838436,
+    "source_modified": "2026-09-20T22:46:25+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18/FusionPro",
+     "creator": "PTI~FusionPro~14.2.0",
+     "creationDate": "D:20260714133854-07'00'",
+     "modDate": "D:20260716094930-05'00'",
+     "title": ""
+    },
+    "pages": 16,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/How_to_Use_HSA_UHC_07142026-HSA-handbook.json",
+     "sha256": "a412ef45282523f91e8e203dbdd3a803a54cd0baea0a15100e8500e0eee57ef3",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/How_to_Use_HSA_UHC_07142026-HSA-handbook.html",
+     "sha256": "8092b88018cedcac7b840a8f1b3e942551006b188095639f43720bdfa06f9556"
+    },
+    "processed_at": "2026-12-01T07:00:06+00:00",
+    "processing_time": {
+     "wall_s": 0.879,
+     "cpu_s": 0.845,
+     "parse_s": 0.444,
+     "render_s": 0.272,
+     "check_s": 0.161,
+     "pages": 16,
+     "s_per_page": 0.0549,
+     "recorded_at": "2026-12-01T06:58:11+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 265,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     3,
+     5,
+     7,
+     9,
+     10,
+     12,
+     13,
+     14,
+     16
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 16,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "getting-started",
+   "source": "pdfs/www.uhc.com/medicare/content/dam/MRD/documents/medicare-education/en/getting-started.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/medicare/content/dam/MRD/documents/medicare-education/en/getting-started.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "b184d9661bf5689f560c6d8826e06cf2e6887773855d79e50c28f11f657c377b",
+    "source_bytes": 3870172,
+    "source_modified": "2026-09-20T22:48:18+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Macintosh)",
+     "creationDate": "D:20260303154520-06'00'",
+     "modDate": "D:20260601124658-05'00'",
+     "title": ""
+    },
+    "pages": 32,
+    "harness_sha256": "df442e404cc6a62f25e850ee9763878cdbae9fefa0512e85c956a7f4f83148b2",
+    "spec": {
+     "file": "specs/getting-started.json",
+     "sha256": "31c5bbf7dacebe5e8b92fed2c7d37ceaa64930a077316cd7eae6e3961d752d1f",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/getting-started.html",
+     "sha256": "be7dadc0625b09769b144248b69054b4b8cb175e2610d755f3039d0d1df4ef8a"
+    },
+    "processed_at": "2026-12-01T07:00:07+00:00",
+    "processing_time": {
+     "wall_s": 1.149,
+     "cpu_s": 1.108,
+     "parse_s": 0.566,
+     "render_s": 0.138,
+     "check_s": 0.441,
+     "pages": 32,
+     "s_per_page": 0.0359,
+     "recorded_at": "2026-12-01T06:58:06+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p24: word order 0.860 < 0.95"
+    ],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.8605,
+    "blocks": 567,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     3,
+     4,
+     5,
+     9,
+     10,
+     11,
+     13,
+     15,
+     17,
+     19,
+     21,
+     22,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 32,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  }
+ ]
+}
