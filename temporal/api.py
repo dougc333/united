@@ -202,6 +202,18 @@ def _page_size(ht, rows: dict, pno: int, row_cache: dict) -> tuple:
     return 0, 0
 
 
+_SIZES: dict = {}
+
+
+def _pdf_sizes(ht, source: str) -> list:
+    """Page sizes [(w, h)] in PDF points, for groups whose review rows do not carry them."""
+    if source not in _SIZES:
+        import pymupdf
+        with pymupdf.open(ht.ROOT / source) as doc:
+            _SIZES[source] = [(p.rect.width, p.rect.height) for p in doc]
+    return _SIZES[source]
+
+
 def _rows(ht, group: str, stem: str) -> dict:
     f = ht.OUT / "qc" / f"{stem}.review.json"
     key = (group, stem, f.stat().st_mtime)
@@ -231,13 +243,70 @@ async def review_doc(group: str, stem: str):
     d, _ = _doc(qc, stem)
     appr = qc.load_approval(stem)["pages"]
     pages, rows = [], _rows(ht, group, stem)
+    errs: dict = {}
+    for e in d["harness_result"]["errors"]:
+        m = re.match(r"p(\d+):", e)
+        if m:
+            errs.setdefault(int(m.group(1)), []).append(e)
+    sizes = None
     for pno in range(1, d["provenance"]["pages"] + 1):
         h = d["page_hashes"].get(str(pno))
         a = appr.get(str(pno))
-        pages.append({"page": pno, "hash": h, "pw": _page_size(ht, rows, pno, {})[0], "ph": _page_size(ht, rows, pno, {})[1], "ocr": h is None, "approved": bool(a and h and a["hash"] == h),
+        pw, ph = _page_size(ht, rows, pno, {})
+        if not pw:
+            sizes = sizes or _pdf_sizes(ht, d["source"])
+            pw, ph = sizes[pno - 1]
+        pages.append({"page": pno, "hash": h, "pw": pw, "ph": ph, "errors": errs.get(pno, []), "ocr": h is None, "approved": bool(a and h and a["hash"] == h),
                       "stale": bool(a and h and a["hash"] != h), "approved_at": a and a.get("approved_at"), "reviewer": a and a.get("reviewer")})
     return {"id": stem, "source": d["source"], "harness_result": d["harness_result"], "pages": pages, "flags": _flags(qc, stem),
-            "flags_supported": hasattr(qc, "save_flags") and bool(pages and pages[0]["pw"])}
+            "flags_supported": hasattr(qc, "save_flags")}
+
+
+@app.get("/api/review/{group}/docs/{stem}/pages/{pno}/diagnose")
+async def review_diagnose(group: str, stem: str, pno: int):
+    """Where a page differs from the PDF text layer. `html_marks` index into `html_words` (tokens of the extracted HTML):
+    kind "extra" = word not in the PDF, "moved" = word in a different place (only when the order check fails).
+    `pdf_marks` are boxes (PDF points, top-left origin) of PDF words that never reached the HTML."""
+    import difflib
+    from collections import Counter
+    import pymupdf
+    qc, br, ht = _grp(group)
+    d, _ = _doc(qc, stem)
+    row = _rows(ht, group, stem).get(pno)
+    if not row or d["page_hashes"].get(str(pno)) is None:
+        return {"available": False}
+    body = row[1]
+    with pymupdf.open(ht.ROOT / d["source"]) as doc:
+        page = doc[pno - 1]
+        data = ht.build_page(page)
+        src, got = ht.page_words(page, data), ht.html_words(body)
+        fid = ht.fidelity(page, data, body)
+        stream = page.get_text("words")
+    lo = {"recall": ht.MIN_RECALL, "precision": ht.MIN_PRECISION, "order": ht.MIN_ORDER}
+    failing = [k for k, v in lo.items() if fid[k] < v]
+    left = Counter(src)
+    in_src = []
+    for t in got:
+        in_src.append(left[t] > 0)
+        if left[t] > 0:
+            left[t] -= 1
+    marks = {i: "extra" for i, ok in enumerate(in_src) if not ok}
+    if "order" in failing:
+        for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, src, got, autojunk=False).get_opcodes():
+            if tag != "equal":
+                for j in range(j1, j2):
+                    marks.setdefault(j, "moved")
+    missing = Counter(src) - Counter(got)
+    pdf_marks, need = [], dict(missing)
+    for w in stream:
+        for t in (x.lower() for x in ht.clean(w[4]).split()):
+            if need.get(t, 0) > 0:
+                need[t] -= 1
+                pdf_marks.append({"bbox": [round(v, 1) for v in w[:4]], "text": t})
+                break
+    return {"available": True, "fidelity": {k: round(fid[k], 4) if isinstance(fid[k], float) else fid[k] for k in fid},
+            "thresholds": lo, "failing": failing, "html_words": got[:6000], "html_marks": [{"i": i, "kind": k} for i, k in sorted(marks.items())][:3000],
+            "missing": sorted(missing.elements())[:300], "pdf_marks": pdf_marks[:300]}
 
 
 @app.get("/api/review/{group}/docs/{stem}/pages/{pno}/image")
