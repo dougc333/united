@@ -158,6 +158,11 @@ def build_doc(rel: str) -> dict:
 def main() -> None:
     with mp.Pool(8) as pool:
         docs = pool.map(build_doc, ht.files())
+    assemble(docs)
+
+
+def assemble(docs: list[dict]) -> None:
+    """Write src/review.html from the per-document results of build_doc (also used by the Temporal QC workflow)."""
     sections, nav = [], []
     for d in docs:
         r, stem = d["rec"], d["rec"]["stem"]

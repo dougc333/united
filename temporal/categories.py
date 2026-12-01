@@ -40,3 +40,25 @@ def harness(group: str):
         spec.loader.exec_module(mod)
         _MODS[group] = mod
     return _MODS[group]
+
+
+_G: dict = {}
+
+
+def load_group(group: str):
+    """Import the group's own qc.py and build_review.py (they share one harness_text module); returns (qc, build_review, ht)."""
+    import sys
+    if group not in _G:
+        src, names = str(ROOT / group / "src"), ("harness_text", "qc", "build_review")
+        saved = {k: sys.modules.pop(k) for k in names if k in sys.modules}
+        sys.path.insert(0, src)
+        try:
+            import build_review
+            import qc
+            _G[group] = (qc, build_review, qc.ht)
+        finally:
+            sys.path.remove(src)
+            for k in names:
+                sys.modules.pop(k, None)
+            sys.modules.update(saved)
+    return _G[group]

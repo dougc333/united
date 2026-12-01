@@ -11,16 +11,16 @@ from temporalio.client import Client
 from temporalio.worker import SharedStateManager, Worker
 
 import categories as C
-from activities import finalize, list_files, process_pdf
-from workflows import AllCategoriesWorkflow, CategoryWorkflow
+from activities import list_files, process_pdf, qc_aggregate, qc_doc
+from workflows import AllCategoriesWorkflow, CategoryWorkflow, QCWorkflow
 
 
 async def main() -> None:
     client = await Client.connect(C.ADDRESS)
     with ProcessPoolExecutor(8) as pool:
         print(f"worker on {C.QUEUE}: {len(C.categories())} categories", flush=True)
-        await Worker(client, task_queue=C.QUEUE, workflows=[CategoryWorkflow, AllCategoriesWorkflow],
-                     activities=[list_files, process_pdf, finalize], activity_executor=pool, max_concurrent_activities=8,
+        await Worker(client, task_queue=C.QUEUE, workflows=[CategoryWorkflow, QCWorkflow, AllCategoriesWorkflow],
+                     activities=[list_files, process_pdf, qc_doc, qc_aggregate], activity_executor=pool, max_concurrent_activities=8,
                      shared_state_manager=SharedStateManager.create_from_multiprocessing(mp.Manager())).run()
 
 

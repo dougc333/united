@@ -23,7 +23,7 @@ function Categories() {
   return <table><thead><tr><th>#</th><th>category</th><th>PDFs</th><th>workflow</th><th>progress</th><th>pass / fail</th><th>qc approved</th><th></th></tr></thead><tbody>
     {cats.map(c => { const s = c.state || {}; const live = c.workflow_status === 'RUNNING'
       return <tr key={c.id}><td>{c.rank}</td><td>{c.name}</td><td>{c.pdfs}</td>
-        <td><span className={'pill ' + (c.workflow_status || 'none')}>{c.workflow_status || 'not run'}</span> {s.phase}</td>
+        <td><span className={'pill ' + (c.workflow_status || 'none')}>{c.workflow_status || 'not run'}</span> {s.phase}{c.qc_workflow && c.qc_workflow.state && c.qc_workflow.status === 'RUNNING' && ` ${c.qc_workflow.state.phase} ${c.qc_workflow.state.done}/${c.qc_workflow.state.total}`}</td>
         <td style={{minWidth: 160}}>{s.total ? <><Bar done={s.done} total={s.total} failed={s.failed} /> {s.done}/{s.total}</> : '—'}</td>
         <td>{s.total ? `${s.passed} / ${s.failed}` : (c.qc.harness_pass != null ? `${c.qc.harness_pass} pass (last build)` : '—')}</td>
         <td>{c.qc.approved_pages != null ? `${c.qc.approved_pages}/${c.qc.approvable_pages} pages` : '—'}
