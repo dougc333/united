@@ -1,5 +1,7 @@
 """API + static server for the workflow dashboard: uvicorn api:app --app-dir temporal --port 8780
 (serves ui/dist when built). Reads workflow status from the shared Temporal server; start/pause/resume go through it too."""
+import socket
+import subprocess
 import sys
 from pathlib import Path
 
@@ -89,12 +91,33 @@ async def live_state(wid: str):
             return status, None
 
 
+def listening(port: int | None) -> bool:
+    if not port:
+        return False
+    with socket.socket() as s:
+        s.settimeout(0.3)
+        return s.connect_ex(("127.0.0.1", port)) == 0
+
+
+@app.post("/api/categories/{group}/review")
+async def start_review(group: str):
+    """Start the group's own review server (serve_review.py: saves approvals/flags as JSON) if it is not running."""
+    cat = next((c for c in C.categories() if c["id"] == group), None)
+    if not cat or not cat["review_port"]:
+        raise HTTPException(404, "no review server for this category")
+    if not listening(cat["review_port"]):
+        subprocess.Popen([sys.executable, "src/serve_review.py"], cwd=C.ROOT / group, start_new_session=True,
+                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    return {"url": f"http://127.0.0.1:{cat['review_port']}/src/review.html"}
+
+
 @app.get("/api/categories")
 async def categories():
     out = []
     for cat in C.categories():
         status, state = await live_state(f"united-{cat['id']}")
-        out.append({**cat, "workflow_status": status, "state": state, "qc": C.read_qc(cat["id"])})
+        out.append({**cat, "workflow_status": status, "state": state, "qc": C.read_qc(cat["id"]),
+                    "review_url": f"http://127.0.0.1:{cat['review_port']}/src/review.html" if listening(cat["review_port"]) else None})
     return out
 
 

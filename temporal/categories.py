@@ -8,13 +8,19 @@ ROOT = Path(__file__).resolve().parent.parent
 ADDRESS, QUEUE = "127.0.0.1:7243", "united-categories"
 
 
+def review_port(d: Path) -> int | None:
+    """Port the group's own serve_review.py listens on by default (8770 + group number - 1)."""
+    m = re.search(r"else (\d{4})", (d / "src" / "serve_review.py").read_text()) if (d / "src" / "serve_review.py").exists() else None
+    return int(m.group(1)) if m else None
+
+
 def categories() -> list[dict]:
     out = []
     for d in sorted(ROOT.glob("group-*")):
         m = re.match(r"group-(\d+)-(.*)", d.name)
         if m and (d / "src" / "harness_text.py").exists() and (d / "files.txt").exists():
             n = sum(1 for l in (d / "files.txt").read_text().splitlines() if l.strip())
-            out.append({"id": d.name, "rank": int(m.group(1)), "name": m.group(2).replace("-", " "), "pdfs": n})
+            out.append({"id": d.name, "review_port": review_port(d), "rank": int(m.group(1)), "name": m.group(2).replace("-", " "), "pdfs": n})
     return out
 
 
