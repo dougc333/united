@@ -191,6 +191,26 @@ def _doc(qc, stem: str) -> dict:
     return d, base["harness"]
 
 
+def _flags(qc, stem: str) -> list:
+    return qc.load_flags(stem) if hasattr(qc, "load_flags") else []     # group 1's older qc.py has no flag support
+
+
+def _page_size(ht, rows: dict, pno: int, row_cache: dict) -> tuple:
+    r = rows.get(pno)
+    if r and len(r) >= 5:
+        return r[3], r[4]
+    return 0, 0
+
+
+def _rows(ht, group: str, stem: str) -> dict:
+    f = ht.OUT / "qc" / f"{stem}.review.json"
+    key = (group, stem, f.stat().st_mtime)
+    if key not in _ROWS:
+        _ROWS.clear()
+        _ROWS[key] = {r[0]: r for r in json.loads(f.read_text())["rows"]}
+    return _ROWS[key]
+
+
 @app.get("/api/review/{group}/docs")
 async def review_docs(group: str):
     qc, br, ht = _grp(group)
@@ -200,7 +220,8 @@ async def review_docs(group: str):
         h = d["harness_result"]
         out.append({"id": d["document_id"], "pages": d["provenance"]["pages"], "harness": h["status"], "errors": len(h["errors"]),
                     "ocr_pages": len(d["ocr_pages"]), "approvable": a["approvable_pages"], "approved": a["approved_pages"],
-                    "stale": len(a["stale_pages"]), "status": a["status"]})
+                    "stale": len(a["stale_pages"]), "status": a["status"],
+                    "open_flags": sum(not f["resolved"] for f in _flags(qc, d["document_id"]))})
     return out
 
 
@@ -209,13 +230,14 @@ async def review_doc(group: str, stem: str):
     qc, br, ht = _grp(group)
     d, _ = _doc(qc, stem)
     appr = qc.load_approval(stem)["pages"]
-    pages = []
+    pages, rows = [], _rows(ht, group, stem)
     for pno in range(1, d["provenance"]["pages"] + 1):
         h = d["page_hashes"].get(str(pno))
         a = appr.get(str(pno))
-        pages.append({"page": pno, "ocr": h is None, "approved": bool(a and h and a["hash"] == h),
+        pages.append({"page": pno, "hash": h, "pw": _page_size(ht, rows, pno, {})[0], "ph": _page_size(ht, rows, pno, {})[1], "ocr": h is None, "approved": bool(a and h and a["hash"] == h),
                       "stale": bool(a and h and a["hash"] != h), "approved_at": a and a.get("approved_at"), "reviewer": a and a.get("reviewer")})
-    return {"id": stem, "source": d["source"], "harness_result": d["harness_result"], "pages": pages}
+    return {"id": stem, "source": d["source"], "harness_result": d["harness_result"], "pages": pages, "flags": _flags(qc, stem),
+            "flags_supported": hasattr(qc, "save_flags") and bool(pages and pages[0]["pw"])}
 
 
 @app.get("/api/review/{group}/docs/{stem}/pages/{pno}/image")
@@ -233,12 +255,7 @@ async def review_html(group: str, stem: str, pno: int):
     """The extracted HTML for one page, as a standalone document (the React app shows it in an iframe)."""
     qc, br, ht = _grp(group)
     _doc(qc, stem)
-    f = ht.OUT / "qc" / f"{stem}.review.json"
-    key = (group, stem, f.stat().st_mtime)
-    if key not in _ROWS:
-        _ROWS.clear()
-        _ROWS[key] = {r[0]: r for r in json.loads(f.read_text())["rows"]}
-    row = _ROWS[key].get(pno)
+    row = _rows(ht, group, stem).get(pno)
     if not row:
         raise HTTPException(404)
     css = br.CSS + ".fp{padding:12px}body{background:#fff}"
@@ -273,6 +290,18 @@ async def review_approve(group: str, stem: str, body: dict = Body(...)):
             pages.pop(str(p), None)
     qc.save_approval(stem, pages, d, harness)
     return {"summary": qc.refresh()["summary"]}
+
+
+@app.post("/api/review/{group}/docs/{stem}/flags")
+async def review_flags(group: str, stem: str, body: dict = Body(...)):
+    """body: {flags: [{id, page, bbox_pdf:[x0,y0,x1,y1] in PDF points (top-left origin), type, note, resolved, created_at,
+    reviewer, html_hash}]}: the document's whole flag list, saved to flags/<stem>.flags.json like the old review page."""
+    qc, br, ht = _grp(group)
+    if not hasattr(qc, "save_flags"):
+        raise HTTPException(501, "this group's qc.py predates flag support")
+    d, harness = _doc(qc, stem)
+    qc.save_flags(stem, body.get("flags", []), d, harness)
+    return {"summary": qc.refresh()["summary"], "flags": _flags(qc, stem)}
 
 
 ui = Path(__file__).parent / "ui" / "dist"
