@@ -1,0 +1,129 @@
+{
+ "document_id": "RI-COVID19",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/RI-COVID19.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "RIDOH is reiterating CDC's guidance:",
+     5
+    ],
+    [
+     "item",
+     1,
+     " Avoid close contact with people who are sick.",
+     9
+    ],
+    [
+     "item",
+     1,
+     " Be sure you have over-the-counter medicines and medical su",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "and other symptoms. Most people will be able to recover from",
+     14
+    ],
+    [
+     "item",
+     1,
+     " Pay attention for potential COVID-19 symptoms including, f",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "If you feel like you are developing symptoms, call your doct",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "More information is available from CDC.",
+     6
+    ],
+    [
+     "item",
+     1,
+     " People with general questions about COVID-19 can visit www",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "RIDOH.COVID19Questions@health.ri.gov, or call 401-222-8022. ",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "that RIDOH has available to the public. (After hours people ",
+     16
+    ],
+    [
+     "item",
+     1,
+     " Everyone can help stop the spread of viruses in Rhode Isla",
+     12
+    ],
+    [
+     "item",
+     1,
+     " Get your flu shot, and make sure the people around you do ",
+     15
+    ],
+    [
+     "item",
+     1,
+     " Wash your hands often throughout the day. Use warm water a",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "not available, use alcohol-based hand gel.",
+     6
+    ],
+    [
+     "item",
+     1,
+     " Cough or sneeze into your elbow. Viruses can spread by cou",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "or into your hands.",
+     4
+    ],
+    [
+     "item",
+     1,
+     " Stay home from work or school if you are sick.",
+     11
+    ],
+    [
+     "item",
+     1,
+     " Avoid touching your eyes, nose, or mouth. Germs spread thi",
+     12
+    ]
+   ]
+  }
+ ]
+}

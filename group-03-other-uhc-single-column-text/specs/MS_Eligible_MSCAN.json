@@ -1,0 +1,36 @@
+{
+ "document_id": "MS_Eligible_MSCAN",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/MS_Eligible_MSCAN.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "O F F I C E O F T H E G O V E R N O R | M I S S I S S I P P I D I V I S I O N O F M E D I C A I D",
+    "1"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Who is Eligible for MississippiCAN?",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "SSI DHS Foster Care Children DHS Adoption Assistance Dis",
+     23
+    ]
+   ]
+  }
+ ]
+}

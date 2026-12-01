@@ -1,0 +1,317 @@
+{
+ "document_id": "FHIRLayerEXchange-ReleaseNotes-3.14",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/FHIRLayerEXchange-ReleaseNotes-3.14.pdf",
+ "status": "draft-unreviewed",
+ "pages": 3,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "FHIR Layer EXchange (FLEX) Release Notes",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Release #: 3.14",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Release Date: November 5, 2024",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "__________",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "What’s New with this Release",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "A. Access Management",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "1. Admin Portal",
+     3
+    ],
+    [
+     "item",
+     1,
+     "a. No new enhancements for this release.",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "2. Vendor Portal",
+     3
+    ],
+    [
+     "item",
+     1,
+     "a. No new enhancements for this release.",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "3. Member Portal",
+     3
+    ],
+    [
+     "item",
+     1,
+     "a. No new enhancements for this release.",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "4. Authorization/Authentication",
+     2
+    ],
+    [
+     "item",
+     1,
+     "a. The following new scopes have been added to the database ",
+     66
+    ],
+    [
+     "item",
+     1,
+     "b. Authz has been updated to allow for California commercial",
+     50
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "B. Framework",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "1. FLEX Server",
+     3
+    ],
+    [
+     "item",
+     3,
+     "a. FLEX Identifier Obsfucation Manager application has been ",
+     36
+    ],
+    [
+     "item",
+     3,
+     "b. The FIM application was updated to handle duplicate value",
+     14
+    ],
+    [
+     "item",
+     3,
+     "c. The FIM application has updated the IdentifierMapping and",
+     28
+    ],
+    [
+     "heading",
+     4,
+     "C. Patient Access APIs",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "1. Claims",
+     2
+    ],
+    [
+     "item",
+     3,
+     "a. The FLEX baseline code has been updated to process UHD De",
+     30
+    ],
+    [
+     "item",
+     3,
+     "b. The FLEX baseline code has been updated to process VAS vi",
+     30
+    ],
+    [
+     "heading",
+     4,
+     "2. Clinical",
+     2
+    ],
+    [
+     "item",
+     3,
+     "a. No new enhancements for this release.",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "3. Formulary (Plan/Member)",
+     3
+    ],
+    [
+     "item",
+     3,
+     "a. No new enhancements for this release.",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "D. Public Directory APIs",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "1. Provider Directory",
+     3
+    ],
+    [
+     "item",
+     2,
+     "i. Upgrade to DaVinci PDEX Plan Net Version 1.1.0",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "We have upgraded our Provider Directory APIs for UHC and Opt",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Must Support (MS) Elements:",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• PlanNetPractitioner Period: Now Must Support (MS) for both",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• InsurancePlan.period: Now Must Support (MS).",
+     6
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "• Updated InsurancePlan.Plan.Type: Now Must Support (MS)",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Implementation Details:",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• MS elements will be included in the API response when avai",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• If these elements are not available, they will be excluded",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• ii. Additional Updates and Fixes:",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Transitioned the Provider Directory APIs from domain-based",
+     12
+    ],
+    [
+     "item",
+     2,
+     "• e.g https://sierra.fhir.flex.optum.com is migrated to http",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "2. Formulary Directory",
+     3
+    ],
+    [
+     "item",
+     3,
+     "a. No new enhancements for this release. .",
+     8
+    ],
+    [
+     "heading",
+     1,
+     "Defect Fixes in this Release",
+     5
+    ],
+    [
+     "item",
+     1,
+     "1. No defect fixes for this release.",
+     7
+    ]
+   ]
+  }
+ ]
+}

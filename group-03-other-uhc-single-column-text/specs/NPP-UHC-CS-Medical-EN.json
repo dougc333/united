@@ -1,0 +1,635 @@
+{
+ "document_id": "NPP-UHC-CS-Medical-EN",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/npp/NPP-UHC-CS-Medical-EN.pdf",
+ "status": "draft-unreviewed",
+ "pages": 5,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "© 2026 United HealthCare Services, Inc."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     3,
+     "HEALTH PLAN NOTICES OF PRIVACY PRACTICES",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "THIS NOTICE EXPLAINS HOW YOUR MEDICAL INFORMATION CAN BE USE",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "AND HOW YOU CAN ACCESS IT. PLEASE READ IT CAREFULLY.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Effective February 1, 2026",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "By law, we1 must protect the privacy of your health informat",
+     31
+    ],
+    [
+     "item",
+     1,
+     " How we may use your HI.",
+     7
+    ],
+    [
+     "item",
+     1,
+     " When we can share your HI with others.",
+     9
+    ],
+    [
+     "item",
+     1,
+     " What rights you have for your HI.",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "By law, we follow what our notice says. We have the right to",
+     102
+    ],
+    [
+     "heading",
+     4,
+     "How We Collect, Use, and Share Your Information",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "We collect, use, and share your HI with:",
+     8
+    ],
+    [
+     "item",
+     1,
+     " You or your legal or personal representative.",
+     8
+    ],
+    [
+     "item",
+     1,
+     " Certain Government agencies, who make sure we are followin",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "We have the right to collect, use, and share your HI for cer",
+     39
+    ],
+    [
+     "item",
+     1,
+     " For Payment. To process and pay claims. For example, we ma",
+     29
+    ],
+    [
+     "item",
+     1,
+     " For Treatment or Managing Care. To help with your care. Fo",
+     32
+    ],
+    [
+     "item",
+     1,
+     " For Health Care Operations. To run our business. For examp",
+     36
+    ],
+    [
+     "item",
+     1,
+     " To Tell You about Health Programs or Products. We may tell",
+     26
+    ],
+    [
+     "item",
+     1,
+     " For Plan Sponsors. If you receive health insurance through",
+     35
+    ],
+    [
+     "item",
+     1,
+     " For Underwriting Purposes. To make health insurance underw",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "1",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "© 2026 United HealthCare Services, Inc."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     " For Reminders on Benefits or Care. We may send reminders a",
+     21
+    ],
+    [
+     "item",
+     1,
+     " For Communications to You. We may contact you about your h",
+     17
+    ],
+    [
+     "heading",
+     4,
+     "We may collect, use, and share your HI as follows:",
+     10
+    ],
+    [
+     "item",
+     1,
+     " As Required by Law. To follow the laws that apply to us.",
+     13
+    ],
+    [
+     "item",
+     1,
+     " To Persons Involved with Your Care. This may be a family m",
+     97
+    ],
+    [
+     "item",
+     1,
+     " For Public Health Activities. For example, to prevent dise",
+     20
+    ],
+    [
+     "item",
+     1,
+     " For Reporting Abuse, Neglect, or Domestic Violence. We may",
+     31
+    ],
+    [
+     "item",
+     1,
+     " For Health Oversight Activities to an agency allowed by th",
+     27
+    ],
+    [
+     "item",
+     1,
+     " For Judicial or Administrative Proceedings. For example, t",
+     15
+    ],
+    [
+     "item",
+     1,
+     " For Law Enforcement. For example, to find a missing person",
+     15
+    ],
+    [
+     "item",
+     1,
+     " For Threats to Health or Safety. For example, to public he",
+     21
+    ],
+    [
+     "item",
+     1,
+     " For Government Functions. For military and veteran use, na",
+     15
+    ],
+    [
+     "item",
+     1,
+     " For Workers’ Compensation. If you were hurt at work or to ",
+     16
+    ],
+    [
+     "item",
+     1,
+     " For Research. For example, to study a disease or medical c",
+     23
+    ],
+    [
+     "item",
+     1,
+     " To Give Information on Decedents. For example, to a corone",
+     38
+    ],
+    [
+     "item",
+     1,
+     " For Organ Transplant. To help get, store, or transplant or",
+     14
+    ],
+    [
+     "item",
+     1,
+     " To Correctional Institutions or Law Enforcement. For peopl",
+     36
+    ],
+    [
+     "item",
+     1,
+     " To Our Business Associates. These are companies that provi",
+     19
+    ],
+    [
+     "item",
+     1,
+     " Other Restrictions. Federal and state laws may further lim",
+     24
+    ],
+    [
+     "item",
+     2,
+     "1. Alcohol and Substance Use Disorder",
+     6
+    ],
+    [
+     "item",
+     2,
+     "2. Biometric",
+     2
+    ],
+    [
+     "item",
+     2,
+     "3. Child or Adult Abuse or Neglect, including Sexual Assault",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "2",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "© 2026 United HealthCare Services, Inc."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     2,
+     "4. Communicable Diseases",
+     3
+    ],
+    [
+     "item",
+     2,
+     "5. Genetic",
+     2
+    ],
+    [
+     "item",
+     2,
+     "6. HIV/AIDS",
+     2
+    ],
+    [
+     "item",
+     2,
+     "7. Mental Health",
+     3
+    ],
+    [
+     "item",
+     2,
+     "8. Minors",
+     2
+    ],
+    [
+     "item",
+     2,
+     "9. Prescriptions",
+     2
+    ],
+    [
+     "item",
+     2,
+     "10. Reproductive or Sexual Health",
+     5
+    ],
+    [
+     "item",
+     2,
+     "11. Sexually Transmitted Diseases",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "We follow the strictest law, where it applies to us. For exa",
+     130
+    ],
+    [
+     "paragraph",
+     0,
+     "We only use or share your HI as described in this notice or ",
+     118
+    ],
+    [
+     "heading",
+     4,
+     "Your Rights",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "You have the following rights for your medical information:",
+     9
+    ],
+    [
+     "item",
+     1,
+     " To ask us to limit our use or sharing for future care, bil",
+     76
+    ],
+    [
+     "item",
+     1,
+     " To ask to get confidential communications in a different w",
+     66
+    ],
+    [
+     "item",
+     1,
+     " To see or get a copy of certain HI. You must ask in writin",
+     63
+    ],
+    [
+     "paragraph",
+     0,
+     "3",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "© 2026 United HealthCare Services, Inc."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     " To ask to amend. If you think your HI is wrong or incomple",
+     68
+    ],
+    [
+     "item",
+     1,
+     " To get an accounting of when we shared your HI in the six ",
+     68
+    ],
+    [
+     "item",
+     1,
+     " To get a paper copy of this notice. You may ask for a pape",
+     28
+    ],
+    [
+     "item",
+     1,
+     " In certain states, you may have the right to ask if we del",
+     73
+    ],
+    [
+     "heading",
+     4,
+     "Using Your Rights",
+     3
+    ],
+    [
+     "item",
+     1,
+     " To Contact your Health Plan. If you have questions about t",
+     46
+    ],
+    [
+     "item",
+     1,
+     " To Submit a Written Request. Mail to:",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Privacy Office MN017-E300 PO Box 1459 Minne",
+     10
+    ],
+    [
+     "item",
+     1,
+     " To File a Complaint or Grievance. If you think your privac",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "You may also notify the Secretary of the U.S. Department of ",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "1 This Health Plan Notice of Privacy Practices applies to th",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "4",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "© 2026 United HealthCare Services, Inc."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     3,
+     "FINANCIAL INFORMATION PRIVACY NOTICE",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "THIS NOTICE SAYS HOW YOUR FINANCIAL INFORMATION MAY BE USED ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "REVIEW IT CAREFULLY.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Effective February 1, 2026",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "We2 protect your “personal financial information” (FI). FI i",
+     19
+    ],
+    [
+     "heading",
+     4,
+     "Information We Collect",
+     3
+    ],
+    [
+     "item",
+     1,
+     " We get FI from your applications or forms. This may be nam",
+     19
+    ],
+    [
+     "item",
+     1,
+     " We get FI from your transactions with us or others. This m",
+     17
+    ],
+    [
+     "heading",
+     4,
+     "Sharing of FI",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "We only share FI as permitted by law.",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "We may share your FI to run our business. We may share your ",
+     26
+    ],
+    [
+     "item",
+     1,
+     " We may share your FI to process transactions.",
+     9
+    ],
+    [
+     "item",
+     1,
+     " We may share your FI to maintain your account(s).",
+     10
+    ],
+    [
+     "item",
+     1,
+     " We may share your FI to respond to court orders and legal ",
+     14
+    ],
+    [
+     "item",
+     1,
+     " We may share your FI with companies that prepare our marke",
+     13
+    ],
+    [
+     "heading",
+     4,
+     "Confidentiality and Security",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "We limit employee and service provider access to your FI. We",
+     19
+    ],
+    [
+     "heading",
+     4,
+     "Questions About This Notice",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Please call the toll-free member phone number on health plan",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "2 This Financial Information Privacy Notice applies to the l",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Notice of Availability of Language Assistance Services and A",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "5",
+     1
+    ]
+   ]
+  }
+ ]
+}

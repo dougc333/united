@@ -1,0 +1,647 @@
+{
+ "document_id": "user-documentation-for-IAL2-access",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/user-documentation-for-IAL2-access.pdf",
+ "status": "draft-unreviewed",
+ "pages": 5,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://www.uhc.com/legal/interoperability-apis/patient-access-api"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Accessing Your UnitedHealthcare Health Information",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "Through IAL2 via a Third-Party App",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare gives eligible members secure ways to view ",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "These secure connections are designed to help you use the ap",
+     27
+    ],
+    [
+     "heading",
+     2,
+     "Another way to verify your identity",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare may offer another secure way to confirm who",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "In some cases, you may be able to verify your identity throu",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "Today, CLEAR and ID.me are the two supported identity verifi",
+     29
+    ],
+    [
+     "heading",
+     2,
+     "What stronger identity verification means",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Some apps may require a stronger check to make sure you are ",
+     29
+    ],
+    [
+     "item",
+     1,
+     "• Identity verification helps confirm who you are.",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Stronger sign-in protection helps confirm that it is reall",
+     24
+    ],
+    [
+     "heading",
+     2,
+     "What this means for you",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "If an app and identity verification service are supported, y",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "After your identity is confirmed, UnitedHealthcare can conti",
+     25
+    ],
+    [
+     "heading",
+     2,
+     "What does not change",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Even if your identity is verified through a trusted identity",
+     23
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://uhgazure-my.sharepoint.com/personal/eddie_hurt_optum_com/_layouts/15/Doc.aspx?sourcedoc=%7B10BAF765-658F-4469-ADE5-6E6C7BFC1B69%7D&file=FLEX-AuthZ-IAL2-AAL2.docx&action=default&mobileredirect=true",
+    "https://www.uhc.com/legal/interoperability-apis/patient-access-api"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "You will still see a screen that explains what information t",
+     22
+    ],
+    [
+     "heading",
+     2,
+     "How the process works",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Here is a simplified view of the member experience:",
+     9
+    ],
+    [
+     "item",
+     1,
+     "1. You choose an app You start with a third-party app that s",
+     18
+    ],
+    [
+     "item",
+     1,
+     "2. You verify your identity The app may send you to a truste",
+     25
+    ],
+    [
+     "item",
+     1,
+     "3. UnitedHealthcare checks the request UnitedHealthcare chec",
+     18
+    ],
+    [
+     "item",
+     1,
+     "4. You review what the app is requesting You are shown an au",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "my.sharepoint.com/personal/eddie_hurt_optum_com/_layouts/15/",
+     3
+    ],
+    [
+     "item",
+     1,
+     "5. You decide whether to approve access If you approve, the ",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "AAL2.docx&action=default&mobileredirect=true",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "What information an app may ask for",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "An app may ask to access certain UnitedHealthcare health inf",
+     19
+    ],
+    [
+     "heading",
+     2,
+     "Your consent matters",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Before a third-party app can access your information, you mu",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Review the app’s request carefully. If you do not approve th",
+     22
+    ],
+    [
+     "heading",
+     2,
+     "Protecting your information",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Several protections are used before information is shared wi",
+     11
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://id.me/",
+    "https://www.clearme.com/"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "These protections work together to help confirm your identit",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Protection area What it does Patient identity Helps confirm ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "verification Helps confirm that the app is registered and al",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "App authentication",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "request access. Confirms that the member approves the inform",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "Member consent",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "app is requesting.",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Important privacy note",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "The identity verification service may send UnitedHealthcare ",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "information that helps confirm your identity. UnitedHealthca",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "not need to receive or store the identity service’s full acc",
+     12
+    ],
+    [
+     "heading",
+     2,
+     "for this process.If your identity cannot be verified",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "If your identity cannot be verified, if the app is not trust",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "do not approve consent, access may not be granted.",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "This can happen if your identity cannot be confirmed, the ap",
+     31
+    ],
+    [
+     "heading",
+     2,
+     "Why this matters",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "This approach gives members another secure way to use apps t",
+     21
+    ],
+    [
+     "heading",
+     2,
+     "Short consumer-friendly FAQ",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Which identity verification providers are currently suppor",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "CLEAR and ID.me are currently the two supported identity ver",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Do I still control whether an app can access my informatio",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Yes. You still review what the app is asking for and decide ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "access. Verifying your identity does not remove your choice.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Does this replace HealthSafe ID?",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Not in every situation. Some members may still use HealthSaf",
+     25
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://www.uhc.com/legal/interoperability-apis/patient-access-api"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "• Will every app support this identity verification method?",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "No. Only apps that are registered and supported for this pro",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• Does UnitedHealthcare still show a consent screen?",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Yes. UnitedHealthcare still shows a screen so you can review",
+     22
+    ],
+    [
+     "item",
+     1,
+     "• What types of information can apps request?",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Apps may ask for certain health information, such as claims,",
+     16
+    ],
+    [
+     "heading",
+     2,
+     "How to use IAL2 identity verification",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "IAL2 identity verification is used when a stronger check is ",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "Before you begin",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Use a supported third-party app that is requesting access ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "health information.",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Have access to the identity verification service shown dur",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "as CLEAR or ID.me, if that service is supported for the requ",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Be prepared to provide information or identity evidence re",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "identity service.",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Review the app’s request carefully before approving access",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Steps to use IAL2",
+     4
+    ],
+    [
+     "item",
+     1,
+     "1. Start in the third-party app. Open the app you want to us",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "your UnitedHealthcare health information.",
+     4
+    ],
+    [
+     "item",
+     1,
+     "2. Select the identity verification option. If available, th",
+     26
+    ],
+    [
+     "item",
+     1,
+     "3. Complete the verification steps. Follow the trusted ident",
+     25
+    ],
+    [
+     "item",
+     1,
+     "4. Return to the UnitedHealthcare authorization screen. Afte",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "process for the app request.",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "5. Review what the app is requesting. Read the consent or au",
+     22
+    ],
+    [
+     "item",
+     1,
+     "6. Approve or deny access. If you approve, the app may recei",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "you deny the request, the app will not receive access throug",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Tips for a smoother experience",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Use a personal device and a secure internet connection whe",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "identity verification.",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Make sure the information you enter matches your identity ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "account information.",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Allow enough time to complete the verification and consent",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "session.",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• If verification does not work, return to the app or try an",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "method if one is available.",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "How a new/unsupported IAL2 provider can connect to UHC",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "If you are identity verification provider is not currently s",
+     51
+    ]
+   ]
+  }
+ ]
+}

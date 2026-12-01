@@ -1,0 +1,71 @@
+{
+ "document_id": "NC-NEMT-Policy",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/NC-NEMT-Policy.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "CSNC26MD0364676_000"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "NC Member Handbook transportation addendum",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "We recently made updates to our Handbook. Please read the in",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Page 45",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "How to get NEMT",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Members should arrange for transportation as far in advance ",
+     117
+    ],
+    [
+     "heading",
+     4,
+     "Page 46",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Members can request these services by calling 1-800-349-1855",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "If you any questions please call our Member Services departm",
+     14
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,372 @@
+{
+ "document_id": "oregon-broker-employer-fact-sheet",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/oregon-broker-employer-fact-sheet.pdf",
+ "status": "draft-unreviewed",
+ "pages": 3,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "continued"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare | Oregon",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "Oregon SB 1529 Fact Sheet",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "Overview",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "The Oregon senate bill (SB) 1529 has introduced new requirem",
+     14
+    ],
+    [
+     "heading",
+     2,
+     "healthcare benefits targeted to enhance access to care and i",
+     11
+    ],
+    [
+     "heading",
+     1,
+     "In-scope new and renewing business",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "The new legislation impacts all new and renewing fully insur",
+     44
+    ],
+    [
+     "item",
+     1,
+     "50) and Large Group (51+) inclusive of all medical plans:",
+     10
+    ],
+    [
+     "item",
+     2,
+     "• All Choice and Choice Plus",
+     6
+    ],
+    [
+     "item",
+     2,
+     "• All NexusACO® Plans",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• All UnitedHealthcare Navigate® Plans",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• Core and Core Essential",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• Options PPO",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Select and Select Plus",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• Tiered benefit plans",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Renewal group example: an existing employer group with a Dec",
+     20
+    ],
+    [
+     "heading",
+     4,
+     "New health care benefit requirements for all employer sponso",
+     14
+    ],
+    [
+     "item",
+     1,
+     "1. Waiving the cost-share for the first 3 PCP visits for Sma",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "All payers must cover the cost of the first 3 primary care p",
+     24
+    ],
+    [
+     "item",
+     2,
+     "• Small Business (groups up to size 50) plans have been upda",
+     80
+    ],
+    [
+     "item",
+     2,
+     "• Large Group (51+) plans have been updated to include $5 fo",
+     42
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "continued"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Impacts to plan coverage",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "SB 1529 – Coverage for the first 3 PCP office visits",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "First 3 PCP visits Non-HSA plans",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "First 3 PCP visits HSA plans",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Outpatient behavioral health",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Small Business — Jan. 1, 2024 Large Group — Jan. 1, 2024",
+     12
+    ],
+    [
+     "item",
+     3,
+     "• There is no cost, $0 for the first 3 • The copay is $5 per",
+     25
+    ],
+    [
+     "item",
+     3,
+     "• Once the 3 PCP visits have been • Once the 3 PCP visits ha",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "There is no cost, $0 for the first 3 PCP The copay is $5 per",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "Covered at 100% to comply with the Covered at plan level Fed",
+     16
+    ],
+    [
+     "heading",
+     4,
+     "2. PCP assignment",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Under this bill, all payers must assign a PCP for their memb",
+     32
+    ],
+    [
+     "item",
+     1,
+     "• UnitedHealthcare will inform members and their care provid",
+     24
+    ],
+    [
+     "item",
+     1,
+     "• Benefit summaries and other plan materials will include la",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Impacts to Open Access plans (Choice and Choice Plus, Core a",
+     15
+    ],
+    [
+     "item",
+     1,
+     "1. All Oregon sitused groups will need to allow for a PCP se",
+     17
+    ],
+    [
+     "item",
+     1,
+     "2. If the beneficiary or a parent of a minor beneficiary has",
+     46
+    ],
+    [
+     "heading",
+     4,
+     "Impacts to PCP-centered plans (Navigate, NexusACO, Select an",
+     10
+    ],
+    [
+     "item",
+     1,
+     "1. All PCP-centered plans have existing requirements for PCP",
+     23
+    ],
+    [
+     "item",
+     2,
+     "a. Navigate (all plans): PCP selection is required to procee",
+     12
+    ],
+    [
+     "item",
+     2,
+     "b. NexusACO R plans: PCP selection is required to proceed wi",
+     12
+    ],
+    [
+     "item",
+     2,
+     "c. NexusACO OA plans: 60-day window before auto-assignment",
+     8
+    ],
+    [
+     "item",
+     1,
+     "2. If enrollees or their covered family members do not make ",
+     34
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Insurance coverage provided by or through UnitedHealthcare Insurance Company or its affiliates. Health Plan coverage provided by or through UnitedHealthcare of Oregon, Inc.",
+    "B2B EI222537004.0 8/23 © 2023 United HealthCare Services, Inc. All Rights Reserved. 23-2537005"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Member impacts",
+     2
+    ],
+    [
+     "item",
+     1,
+     "1. Employees of employers located in Oregon must select a PC",
+     18
+    ],
+    [
+     "item",
+     1,
+     "2. Customizable open enrollment materials are available to i",
+     40
+    ],
+    [
+     "heading",
+     4,
+     "Important things for members to know about selecting a PCP",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "The selected PCP:",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Must be a general practice, family practice, pediatrician ",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Must be accepting new patients (if you are not a current p",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Must be located in a town or city near where the subscribe",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• Can be selected for the entire family, or each covered mem",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "* Telehealth services provided by the in-person PCP virtuall",
+     51
+    ]
+   ]
+  }
+ ]
+}

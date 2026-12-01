@@ -1,0 +1,217 @@
+{
+ "document_id": "FHIRLayerEXchange-ReleaseNotes-3.17",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/FHIRLayerEXchange-ReleaseNotes-3.17.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "FHIR Layer EXchange (FLEX) Release Notes",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Release #: 3.17",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Release Date: March 18, 2025",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "__________",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "What’s New with this Release",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "A. Access Management",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "1. Admin Portal",
+     3
+    ],
+    [
+     "item",
+     2,
+     "a. No new enhancements for this release.",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "2. Vendor Portal",
+     3
+    ],
+    [
+     "item",
+     2,
+     "a. No new enhancements for this release.",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "3. Member Portal",
+     3
+    ],
+    [
+     "item",
+     2,
+     "a. No new enhancements for this release",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "4. Authorization/Authentication",
+     2
+    ],
+    [
+     "item",
+     2,
+     "a. No new enhancements for this release",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "B. Framework",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "1. FLEX Server",
+     3
+    ],
+    [
+     "item",
+     2,
+     "a. No new enhancements for this release.",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "C. Patient Access APIs",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "1. Claims",
+     2
+    ],
+    [
+     "item",
+     1,
+     "a. No new enhancements for this release.",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "2. Clinical",
+     2
+    ],
+    [
+     "item",
+     2,
+     "a. No new enhancements for this release.",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "3. Formulary (Plan/Member)",
+     3
+    ],
+    [
+     "item",
+     2,
+     "a. No new enhancements for this release.",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "D. Public Directory APIs",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "1. Provider Directory",
+     3
+    ],
+    [
+     "item",
+     2,
+     "a. No new enhancements for this release.",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "2. Formulary Directory",
+     3
+    ],
+    [
+     "item",
+     2,
+     "a. No new enhancements for this release. .",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "Defect Fixes in this Release",
+     5
+    ],
+    [
+     "item",
+     1,
+     "1. No defect fixes for this release.",
+     7
+    ]
+   ]
+  }
+ ]
+}

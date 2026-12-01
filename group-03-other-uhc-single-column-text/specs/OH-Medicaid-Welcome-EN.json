@@ -1,0 +1,923 @@
+{
+ "document_id": "OH-Medicaid-Welcome-EN",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/OH-Medicaid-Welcome-EN.pdf",
+ "status": "draft-unreviewed",
+ "pages": 9,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "1-800-895-2017, TTY 711",
+    "myuhc.com/CommunityPlan",
+    "UnitedHealthcare app"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "RUN_DATE 20160526 11:02:18",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "DATA_SEQ_NO 0000001",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "CLIENT_NUMBER 003115",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "DOC_ID",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "DOC_SEQ_ID 0000001",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "NAME ENGLISH",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "MAILSET_NUMBER 0000001",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "UHG_TYPE LTR",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "UNITEDHEALTHCARE COMMUNITY PLAN PO BOX 31349 SALT LAKE CITY ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "N",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Your benefits start:",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     ">000001 0000000 003115",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "NEW ENGLISH 124 ANY STREET ANYTOWN LA 99999-9999",
+     8
+    ],
+    [
+     "heading",
+     1,
+     "Welcome",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "We are pleased to welcome you to UnitedHealthcare Community ",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "OhioRISE (Resilience through Integrated Systems and Excellen",
+     80
+    ],
+    [
+     "paragraph",
+     0,
+     "© 2025 United HealthCare Services, Inc. All Rights Reserved.",
+     12
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "1-800-895-2017, TTY 711",
+    "myuhc.com/CommunityPlan",
+    "UnitedHealthcare app"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com",
+    "http://myuhc.com/CommunityPlan",
+    "https://spbm.medicaid.ohio.gov"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Get connected",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "You get 24/7 access to member portal website address myuhc.c",
+     36
+    ],
+    [
+     "heading",
+     1,
+     "24/7",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Find/change View/print View Learn plan doctors ID card benef",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Need more help? Contact Member Services at 1-800-895-2017, T",
+     53
+    ],
+    [
+     "paragraph",
+     0,
+     "If you would like a paper copy of the Member Handbook and Pr",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "Contact Gainwell about your pharmacy services or benefits, i",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "If you or a child in your care is part of OhioRISE, contact ",
+     21
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "1-800-895-2017, TTY 711",
+    "myuhc.com/CommunityPlan",
+    "UnitedHealthcare app"
+   ],
+   "watermark": [],
+   "links": [
+    "http://UHCCommunityPlan.com/oh/medicaid/community-plan",
+    "http://www.myuhc.com"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Getting started",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Visit UHCCommunityPlan.com/oh/medicaid/community-plan to vie",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "The Member Handbook includes a lot of important information ",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Covered services and how to get them",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• No copays",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• How to view the list of covered prescription drugs",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Healthchek services for members 20 and younger",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Behavioral health and substance abuse services",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• How to find providers in our network (you must receive ser",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• Emergency services (you have the right to use a hospital o",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• How to tell us you’re unhappy with a decision we made",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Your membership rights and responsibilities",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Advance Directives",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Who is eligible for Medicaid managed care plan membership",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "Your member ID card",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Included with this letter is your new UnitedHealthcare Commu",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "Your ID card lists the name and phone number of your Primary",
+     58
+    ],
+    [
+     "paragraph",
+     0,
+     "In addition to your new ID card, you will find included:",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• A welcome Letter from the Ohio Department of Medicaid",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• A postcard providing information on how to request mailed ",
+     25
+    ],
+    [
+     "item",
+     1,
+     "• A quick guide with information about your benefits",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "If you did not receive these materials, please contact Membe",
+     15
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "1-800-895-2017, TTY 711",
+    "myuhc.com/CommunityPlan",
+    "UnitedHealthcare app"
+   ],
+   "watermark": [],
+   "links": [
+    "http://UHCCommunityPlan.com/oh/medicaid/community-plan",
+    "http://UHCWelcomeOH.com",
+    "http://facebook.com/UnitedHealthcareCommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Get connected",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Download the UnitedHealthcare mobile app. It’s designed for ",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "View short, helpful videos. Watch them at UHCWelcomeOH.com.",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Follow us on Facebook at facebook.com/UnitedHealthcareCommun",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "What’s next",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "We’ll call to welcome you to our plan. As part of the call, ",
+     27
+    ],
+    [
+     "heading",
+     4,
+     "Information on providers in our network",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Visit UHCCommunityPlan.com/oh/medicaid/community-plan to vie",
+     62
+    ],
+    [
+     "heading",
+     1,
+     "Who is NOT required to select MCO membership?",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Excluded from MCO membership:",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "The following individuals are not permitted to join UnitedHe",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Dually eligible members (members who are eligible for both",
+     37
+    ],
+    [
+     "item",
+     1,
+     "• Certain idividuals living in an institutional setting (e.g",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• Certain individuals receiving Medicaid-administered home a",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Individuals enrolled in the program for all-inclusive care",
+     13
+    ],
+    [
+     "heading",
+     4,
+     "The following individuals may join Medicaid managed Care, bu",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Members of a federally recognized Indian tribe, regardless",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Individuals who receive home and community based waiver se",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "If you believe that you or your child in your care meet any ",
+     40
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "1-800-895-2017, TTY 711",
+    "myuhc.com/CommunityPlan",
+    "UnitedHealthcare app"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Additional information",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Health Care Services scheduled prior to joining our plan",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Call us today if you have health care services that were sch",
+     55
+    ],
+    [
+     "heading",
+     4,
+     "Prescription Drugs",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Call us or ask your provider if you have questions about you",
+     73
+    ],
+    [
+     "heading",
+     4,
+     "NurseLine",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "When you are not feeling well, it can be hard to make health",
+     60
+    ],
+    [
+     "heading",
+     4,
+     "Transportation",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "You can access transportation services through UnitedHealthc",
+     39
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "1-800-895-2017, TTY 711",
+    "myuhc.com/CommunityPlan",
+    "UnitedHealthcare app"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Care management",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "If you have a health condition that may require more assista",
+     38
+    ],
+    [
+     "heading",
+     4,
+     "We speak your language",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "If you speak a language other than English, we can provide t",
+     72
+    ],
+    [
+     "heading",
+     4,
+     "Estate Recovery Plan",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "If you are permanently institutionalized or age 55 or older ",
+     79
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "1-800-895-2017, TTY 711",
+    "myuhc.com/CommunityPlan",
+    "UnitedHealthcare app"
+   ],
+   "watermark": [],
+   "links": [
+    "https://spbm.medicaid.ohio.gov"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "You are currently enrolled in Medicaid Managed Care and star",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "To help you get started, we have enclosed a new UnitedHealth",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Starting October 1, 2022, the enclosed new ID card replaces ",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "A pharmacy’s participation in SPBM is voluntary. To learn if",
+     44
+    ],
+    [
+     "paragraph",
+     0,
+     "Gainwell will work with your Managed Care Organization (MCO)",
+     42
+    ],
+    [
+     "item",
+     1,
+     "• A consistent pharmacy benefit no matter which MCO you are ",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Prior authorizations that follow you as a member, even whe",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• Collaborative care coordination efforts with your care man",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "We encourage you to read your Gainwell Pharmacy Member Handb",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "Please contact Gainwell with questions about your medication",
+     53
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "CSOH25MD0272826_000"
+   ],
+   "watermark": [],
+   "links": [
+    "http://www.hhs.gov/ocr/office/file/index.html",
+    "https://ocrportal.hhs.gov/ocr/portal/lobby.jsf",
+    "https://www.uhc.com/legal/nondiscrimination-and-language-assistance-notices",
+    "mailto:UHC_Civil_Rights@uhc.com"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Notice of nondiscrimination, and Notice of availability of l",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Our Company complies with applicable civil rights laws and d",
+     51
+    ],
+    [
+     "heading",
+     2,
+     "We provide free aids and services to help you",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "communicate with us. You can ask for interpreters and/or",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "for communications in other languages or formats such",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "as large print. We also provide reasonable modifications",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "for persons with disabilities.",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "If you need these services, call the toll-free number on you",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "member identification card (TTY 711).",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "If you believe that we failed to provide these services or d",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "Civil Rights Coordinator UnitedHealthcare Civil Rights Griev",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "UHC_Civil_Rights@uhc.com",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "If you need help filing a complaint, call the toll-free numb",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "You can also file a civil rights complaint with the U.S. Dep",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Online: https://ocrportal.hhs.gov/ocr/portal/lobby.jsf",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Phone: 1-800-368-1019, 800-537-7697 (TDD)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Mail: U.S. Department of Health and Human Services 200 Indep",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Complaint forms are available at http://www.hhs.gov/ocr/offi",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "This notice is available at https://www.uhc.com/legal/nondis",
+     6
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "English: ATTENTION: Translation and other language assistanc",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "Spanish: ATENCIÓN: La traducción y los servicios de asistenc",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Haitian French Creole: ATANSYON: Gen tradiksyon ak lòt sèvis",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "Ukranian: УВАГА! Ви можете безкоштовно скористатися послугам",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "Nepali: ध्यान दिनुहोस ्ः तपाईंका लादि अनुवाि र अन्य भाषा सहा",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "مساعدة، يُرجى االتصال إذا كنت بحاجة إلى تتوفر خدمات الترجمة ",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "Somali: DIGNIIN: Turjumaada iyo adeegyada kale ee kaalmada l",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "Russian: ВНИМАНИЕ! Услуги перевода, а также другие услуги яз",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "Swahili: ANGALIA: Tafsiri na huduma zingine za usaidizi wa l",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "French: ATTENTION : la traduction et d’autres services d’ass",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "Kinyarwanda: ICYITONDERWA: Serivisi z'ubusemuzi n'ubundi buf",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Uzbek: DIQQAT: Tarjima va boshqa til boʻyicha yordam xizmatl",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "که تاسو مرستې ته اړتيا لرئ، مهرباني .",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "د ژباړې او د ژبې نور د مرستې خدمتونه تاسو ته وړيا شتون لري :",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     ":Pashtoپاملرنه .",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "شميرې ته زنګ ووهئ وکړئ خپل د غړی پيژندنې کارت کې ورکړل شوې و",
+     56
+    ],
+    [
+     "paragraph",
+     0,
+     "Tigrinya: ኣስተውዕል: ናይ ትርጉምን ካልእ ናይ ቋንቋ ሓገዝ ኣገልግሎታትን ብዘይ ዝኾነ ወ",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "اگر به کمک ضرورت پيدا .",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     ":Dariتوجه: خدمات ترجمانی و ديگر مساعدت لسانی به قسم رايگان ب",
+     28
+    ]
+   ]
+  }
+ ]
+}
