@@ -1,0 +1,1038 @@
+{
+ "document_id": "db415-H",
+ "source": "pdfs/www.cdc.gov/nchs/data/databriefs/db415-H.pdf",
+ "status": "draft-unreviewed",
+ "pages": 8,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "National Center for Health Statistics",
+    "NCHS reports can be downloaded from: https://www.cdc.gov/nchs/products/index.htm."
+   ],
+   "watermark": [
+    "Percent"
+   ],
+   "links": [
+    "https://www.cdc.gov/nchs/products/index.htm"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "NCHS Data Brief ■ No. 415 ■ July 2021",
+     9
+    ],
+    [
+     "heading",
+     1,
+     "Back, Lower Limb, and Upper Limb Pain",
+     7
+    ],
+    [
+     "heading",
+     1,
+     "Among U.S. Adults, 2019",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Jacqueline W. Lucas, M.P.H., Eric M. Connor, B.S., and Jonak",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Key findings",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Data from the National Health Interview Survey",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "●In 2019, 39.0% of adults had back pain, 36.5% had lower lim",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "●Adults aged 65 and over, women, non-Hispanic white adults, ",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "●Adults aged 18–29 (21.0%), men (33.5%), non-Hispanic Asian ",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "●Adults aged 65 and over, women, non-Hispanic white adults, ",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Location-specific pain, such as back, neck, arm, and hip pai",
+     102
+    ],
+    [
+     "paragraph",
+     0,
+     "The percentage of adults aged 18 and over experiencing pain ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "●Overall, 58.9% of adults experienced pain of any kind in th",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 1. Percentage of adults aged 18 and over with any pai",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "70 60 58.9",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "50 40 39.0 36.5 30.7 30 22.4 20 9.8 9.2",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "10",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "0 Any Back Lower Upper Head Abdomen, Tooth limb limb genital",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "NOTES: Any pain is based on responses of “some days,” “most ",
+     70
+    ],
+    [
+     "item",
+     1,
+     "3) hands, arms, or shoulders; 4) headache or migraine; 5) ab",
+     61
+    ],
+    [
+     "paragraph",
+     0,
+     "U.S. DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Centers for Disease Control and Prevention",
+     6
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "■ 2 ■"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "NCHS Data Brief ■ No. 415 ■ July 2021",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "●Back pain (39.0%) was the most prevalent site for pain, fol",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "upper limb (30.7%); headache or migraine (22.4%); abdominal,",
+     12
+    ],
+    [
+     "heading",
+     2,
+     "and tooth or jaw (9.2%).",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "The percentage of adults aged 18 and over with back pain dif",
+     13
+    ],
+    [
+     "heading",
+     2,
+     "demographic characteristics.",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "●The percentage of adults with back pain increased with age,",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "18–29 and 35.2% for those aged 30–44 to 44.3% for those aged",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "aged 65 and over (Figure 2).",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "●Women (40.6%) were more likely to experience back pain than",
+     12
+    ],
+    [
+     "heading",
+     2,
+     "●Estimates of back pain differed among non-Hispanic white (4",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "(35.8%), Hispanic (31.2%), and non-Hispanic Asian (24.5%) ad",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "●The percentage of adults with back pain decreased as family",
+     14
+    ],
+    [
+     "heading",
+     2,
+     "in adults with income less than 100% of the federal poverty ",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "with income 200% or more of FPL.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 2. Percentage of adults aged 18 and over who had back",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "39.0",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "18–29 128.4 30–44",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "35.2 45–64",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "44.3 65 and over",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "45.6",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Men",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "237.2 Women",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "40.6",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Hispanic",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "331.2 Non-Hispanic white",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "42.7 Non-Hispanic black",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "35.8 Non-Hispanic Asian 24.5",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Less than 100% FPL",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "444.8 100%–199% FPL",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "40.6 200% or more FPL",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "37.6",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "0 10 20 30 40 50 Percent",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "1Significant quadratic trend by age (p < 0.05). 2Significant",
+     117
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "■ 3 ■"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "NCHS Data Brief ■ No. 415 ■ July 2021",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "The percentage of adults aged 18 and over with lower limb pa",
+     13
+    ],
+    [
+     "heading",
+     2,
+     "highest among adults aged 65 and over.",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "●The percentage of adults with lower limb pain increased wit",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "aged 18–29 and 28.8% for those aged 30–44 to 43.4% for those",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "those aged 65 and over (Figure 3).",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "●Estimates of lower limb pain differed among non-Hispanic wh",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "black (36.6%), Hispanic (27.4%), and non-Hispanic Asian (20.",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "●The percentage of adults with lower limb pain decreased as ",
+     14
+    ],
+    [
+     "heading",
+     2,
+     "42.1% in adults with income less than 100% of FPL to 35.2% i",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "or more of FPL.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 3. Percentage of adults aged 18 and over with pain in",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "36.5",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "18–29 121.0 30–44 28.8 45–64",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "43.4 65 and over",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "50.3",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Men 233.5 Women",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "39.2",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Hispanic 327.4 Non-Hispanic white",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "40.1 Non-Hispanic black",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "36.6 Non-Hispanic Asian 20.6",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Less than 100% FPL",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "442.1 100%–199% FPL",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "37.9 200% or more FPL",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "35.2",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "0 10 20 30 40 50 60 Percent",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "1Significant quadratic trend by age (p < 0.05). 2Significant",
+     122
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "■ 4 ■"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "NCHS Data Brief ■ No. 415 ■ July 2021",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "The percentage of adults aged 18 and over with upper limb pa",
+     13
+    ],
+    [
+     "heading",
+     2,
+     "as family income as a percentage of FPL increased.",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "●The percentage of adults with upper limb pain increased wit",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "aged 18–29 and 24.1% for those aged 30–44 to 37.9% for those",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "those aged 65 and over (Figure 4).",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "●Estimates of upper limb pain differed among non-Hispanic wh",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "black (28.6%), Hispanic (24.4%), and non-Hispanic Asian (21.",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "●The percentage of adults with upper limb pain decreased as ",
+     14
+    ],
+    [
+     "heading",
+     2,
+     "37.1% in adults with income less than 100% of FPL to 29.1% i",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "or more of FPL.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 4. Percentage of adults aged 18 and over with pain in",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall 30.7",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "18–29 116.2 30–44 24.1 45–64",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "37.9 65 and over",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "42.0",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Men 229.0 Women 32.3",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Hispanic 324.4 Non-Hispanic white 33.4 Non-Hispanic black 28",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Less than 100% FPL",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "437.1 100%–199% FPL 33.0 200% or more FPL 29.1",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "0 10 20 30 40 50 60 Percent",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "1Significant quadratic trend by age (p < 0.05). 2Significant",
+     121
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "■ 5 ■"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "NCHS Data Brief ■ No. 415 ■ July 2021",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "Summary",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall, nearly three in five adults (58.9%) experienced pai",
+     99
+    ],
+    [
+     "heading",
+     4,
+     "Definitions",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Abdominal or pelvic pain: Responses of “a little,” “a lot,” ",
+     54
+    ],
+    [
+     "paragraph",
+     0,
+     "Any pain: Responses of “some days,” “most days,” and “every ",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "Back pain: Responses of “a little,” “a lot,” and “somewhere ",
+     49
+    ],
+    [
+     "paragraph",
+     0,
+     "Family income: Based on the ratio of a family’s income in th",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "Head pain: Responses of “a little,” “a lot,” and “somewhere ",
+     50
+    ],
+    [
+     "paragraph",
+     0,
+     "Lower limb pain: Responses of “a little,” “a lot,” and “some",
+     55
+    ],
+    [
+     "paragraph",
+     0,
+     "Race and Hispanic origin: Based on two separate questions th",
+     69
+    ],
+    [
+     "paragraph",
+     0,
+     "Toothache or jaw pain: Responses of “a little,” “a lot,” and",
+     53
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "■ 6 ■"
+   ],
+   "watermark": [],
+   "links": [
+    "https://www.cdc.gov/nchs/nhis.htm"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "NCHS Data Brief ■ No. 415 ■ July 2021",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Upper limb pain: Responses of “a little,” “a lot,” and “some",
+     55
+    ],
+    [
+     "heading",
+     4,
+     "Data source and methods",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Data from the redesigned 2019 NHIS were used for this analys",
+     101
+    ],
+    [
+     "paragraph",
+     0,
+     "Point estimates and the corresponding variances were calcula",
+     71
+    ],
+    [
+     "heading",
+     4,
+     "About the authors",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Jacqueline W. Lucas, Eric M. Connor, and Jonaki Bose are wit",
+     17
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "■ 7 ■"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "NCHS Data Brief ■ No. 415 ■ July 2021",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "References",
+     1
+    ],
+    [
+     "item",
+     1,
+     "1. Almomani F, Alghwiri AA, Alghadir AH, Al-Momani A, Iqbal ",
+     31
+    ],
+    [
+     "item",
+     1,
+     "2. Husky MM, Farin FF, Compagnone P, Fermanian C, Kovess-Mas",
+     33
+    ],
+    [
+     "item",
+     1,
+     "3. Manchikanti L, Singh V, Falco FJE, Benyamin RM, Hirsch JA",
+     22
+    ],
+    [
+     "item",
+     1,
+     "4. Koseoglu BF, Akselim S, Kesikburun B, Ortabozkoyun O. The",
+     33
+    ],
+    [
+     "item",
+     1,
+     "5. Murphy KR, Han JL, Yang S, Hussani SMQ, Elsamadicy AA, Pa",
+     33
+    ],
+    [
+     "item",
+     1,
+     "6. Kentar Y, Zastrow R, Bradley H, Brunner M, Pepke W, Bruck",
+     31
+    ],
+    [
+     "item",
+     1,
+     "7. RTI International. SUDAAN (Release 11.0.3) [computer soft",
+     9
+    ],
+    [
+     "item",
+     1,
+     "8. Parker JD, Talih M, Malec DJ, Beresovsky V, Carroll M, Go",
+     36
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "CS325371"
+   ],
+   "watermark": [],
+   "links": [
+    "https://dx.doi.org/10.15620/cdc:107894",
+    "https://www.cdc.gov/info",
+    "https://www.cdc.gov/nchs",
+    "https://www.cdc.gov/nchs/email-updates.htm",
+    "https://www.cdc.gov/nchs/products/databriefs.htm"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "U.S. DEPARTMENT OF",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "HEALTH & HUMAN SERVICES",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Centers for Disease Control and Prevention National Center f",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "FIRST CLASS MAIL POSTAGE & FEES PAID CDC/NCHS PERMIT NO. G-2",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "OFFICIAL BUSINESS PENALTY FOR PRIVATE USE, $300",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "For more NCHS Data Briefs, visit: https://www.cdc.gov/nchs/p",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "NCHS Data Brief ■ No. 415 ■ July 2021",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Keywords: health status disparities • poverty • National Hea",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Lucas JW, Connor EM, Bose J. Back, lower limb, and upper lim",
+     32
+    ],
+    [
+     "heading",
+     4,
+     "Copyright information",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "All material appearing in this report is in the public domai",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "National Center for Health Statistics",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Brian C. Moyer, Ph.D., Director Amy M. Branum, Ph.D., Associ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Division of Health Interview Statistics Stephen J. Blumberg,",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "For e-mail updates on NCHS publication releases, subscribe o",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "For questions or general information about NCHS: Tel: 1–800–",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "ISSN 1941–4927 Print ed. ISSN 1941–4935 Online ed.",
+     8
+    ]
+   ]
+  }
+ ]
+}

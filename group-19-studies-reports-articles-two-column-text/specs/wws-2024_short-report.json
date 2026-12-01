@@ -1,0 +1,5642 @@
+{
+ "document_id": "wws-2024_short-report",
+ "source": "pdfs/www.ebri.org/docs/default-source/wbs/wws-2024/wws-2024_short-report.pdf",
+ "status": "draft-unreviewed",
+ "pages": 40,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "2024",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "Workplace Wellness Survey",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Employee Benefit Research Institute 901 D Street SW, Suite 8",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Greenwald Research 4201 Connecticut Ave. NW, Suite 620 Washi",
+     17
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Any trend changes or differences in subgroups noted in text are statistically significant. All trend differences from 2023 to 2024",
+    "1",
+    "are noted."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "2024 Workplace Wellness Survey",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Methodology Overview",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• This is the fifth year of the Workplace Wellness Survey, w",
+     14
+    ],
+    [
+     "item",
+     2,
+     "• The Workplace Wellness Survey (2020–2023).",
+     6
+    ],
+    [
+     "item",
+     2,
+     "• The Health and Workplace Benefits Survey (2013–2018).",
+     8
+    ],
+    [
+     "item",
+     2,
+     "• The Health Confidence Survey (1998–2012).",
+     6
+    ],
+    [
+     "item",
+     2,
+     "• The Value of Benefits Survey (1999 and 2001).",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• For the survey, 1,505 American full-time and part-time wor",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "interviewed — this year included a national sample of 1,005 ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "of 500 completed surveys among veteran workers, bringing the",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "workers. Veteran results will be released in a separate Issu",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Information for this study was gathered through 20-minute ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "July 22 – August 18, 2024, using the Dynata online panel.",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Data were weighted by race, age, gender, income, and veter",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "employed Americans ages 21–64. The margin of error (at the 9",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "the total sample of current workers in this study (n=1,505) ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "approximately 2.6 percentage points.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Please note percentages in the following tables and charts m",
+     20
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "2024 Workplace Wellness Survey Sponsors",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "EBRI and Greenwald would like to thank the 2024 Workplace We",
+     19
+    ],
+    [
+     "heading",
+     4,
+     "Evernorth",
+     1
+    ],
+    [
+     "heading",
+     3,
+     "AARP",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Fidelity Investments Mercer",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Morgan Stanley",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Merck",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "New York Life NRECA OneAmerica Voya Financial",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "$2,000 vs. $5,000.",
+    "3",
+    "Arrows=Up/Down significantly from 2023"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Concerns around well-being are trending downward, yet half s",
+     9
+    ],
+    [
+     "heading",
+     1,
+     "express at least moderate concern about their financial well",
+     9
+    ],
+    [
+     "heading",
+     1,
+     "being.",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• Concern about mental well-being is down in 2024, with work",
+     65
+    ],
+    [
+     "item",
+     1,
+     "• Concerns about the economy going into a recession impactin",
+     34
+    ],
+    [
+     "item",
+     1,
+     "• Fewer report layoffs or reduced hours than in prior years ",
+     52
+    ],
+    [
+     "item",
+     1,
+     "• Further, workers are more likely to be prepared to handle ",
+     50
+    ],
+    [
+     "heading",
+     2,
+     "Concern About Well-Being",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Average Concern out of 10",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "6.34 5.65 5.49 5.50",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Financial Physical Mental Workplace Well-Being Well-Being We",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Prepared for Unexpected Prepared for Unexpected $500 Expense",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "46% 20%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Very Very",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Three-quarters of workers say their current level of debt is",
+     11
+    ],
+    [
+     "heading",
+     1,
+     "problem.",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• Eight in 10 have non-mortgage debt. Credit card debt is ci",
+     29
+    ],
+    [
+     "item",
+     1,
+     "• Of those with credit card debt, many are using their credi",
+     87
+    ],
+    [
+     "item",
+     1,
+     "• Medical debt is most often related to a health emergency (",
+     45
+    ],
+    [
+     "heading",
+     2,
+     "Household’s Level of Debt",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "% Major/Minor Problem 77%",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "55%",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "49%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Credit Card Debt Personal Loan or Line Medical or Health- of",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "Contributors to Credit Card Debt",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "% Contributed to Debt",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Groceries 52%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Vehicle Expenses 49%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Household Utilities 36%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Non-Grocery Household",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "30%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Necessities",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Eating Out/Ordering In 29%",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Fifty-six percent of workers are very or extremely satisfied",
+     10
+    ],
+    [
+     "heading",
+     1,
+     "their current job, with only 14% expressing dissatisfaction.",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• About two-thirds report that their employer’s efforts to h",
+     25
+    ],
+    [
+     "item",
+     1,
+     "• About four in 10 rate their employer excellent or very goo",
+     41
+    ],
+    [
+     "item",
+     1,
+     "• Work-life balance (56%) and doing meaningful work (47%) co",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• Sixty-four percent say offering higher wages is a top way ",
+     52
+    ],
+    [
+     "item",
+     1,
+     "• The share of those rating employer communication as poor h",
+     40
+    ],
+    [
+     "heading",
+     2,
+     "Satisfaction With Current Job",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Not",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Extremely Too/Not at",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "/Very All Satisfied,",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Satisfied, 14%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "56%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Somewhat Satisfied, 31%",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Employer’s Efforts to Improve:",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "% Excellent/Very Good",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "40% 38% 38%",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "33%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Workplace Emotional Physical Financial Well-Being Well-Being",
+     8
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "More Benefits/Resources to",
+    "Help With Your Physical",
+    "25%",
+    "6",
+    "Well-Being/Mental Health"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Workers report similar satisfaction with their benefits pack",
+     9
+    ],
+    [
+     "heading",
+     1,
+     "in prior years, with top improvements being a greater employ",
+     10
+    ],
+    [
+     "heading",
+     1,
+     "contribution and financial wellness benefits/resources.",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Just over four in 10 are extremely/very satisfied with the",
+     44
+    ],
+    [
+     "item",
+     1,
+     "• Health insurance is most often mentioned as a top benefit ",
+     42
+    ],
+    [
+     "item",
+     1,
+     "• Health insurance is the benefit offered most often (83%), ",
+     46
+    ],
+    [
+     "heading",
+     2,
+     "Satisfaction With Benefits Package",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "% Extremely/Very Satisfied",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "51%",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "47%",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "44% 44%",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "40%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 2023 2022 2021 2020",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "Top Valuable Improvements",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Greater Financial Contribution From Your 51% Employer",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "More Benefits/Resources to Help With Your Financial 32% Well",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "More Flexibility: More Choice/More Benefits to 31% Choose Fr",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Ability to Use Paid Time Off",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "31%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "to 'Buy' Other Benefits",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "7"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Work-life balance continues to be valued by American workers",
+     9
+    ],
+    [
+     "heading",
+     1,
+     "but many do not take full advantage of the PTO they are offe",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Over half (56%) say that work-life balance is one of the t",
+     43
+    ],
+    [
+     "item",
+     1,
+     "• Four in five report being offered paid vacation, and three",
+     93
+    ],
+    [
+     "item",
+     1,
+     "• Workers are generally comfortable requesting PTO, although",
+     50
+    ],
+    [
+     "item",
+     1,
+     "• Full-time remote work ticked back up to 20% in 2024 after ",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "Most Valued From Employer",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "% Selected in Top 3",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Work-Life Balance 56%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Flexibility in Work Schedule 48%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Quality Health Care",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "37%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Coverage",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Generous Paid Time Off",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "36%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Benefits",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Flexibility in Work Location 28%",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "Comfort Requesting PTO",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "58%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "24% 13%",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "5%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Very Somewhat Somewhat Very Comfortable Comfortable Uncomfor",
+     8
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "8",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2022–2024 Workplace Wellness Surveys",
+    "Arrows=Up/Down significantly from 2023"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Workers' concern for their emotional well-being is trending ",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Please rate your level of concern about your… (2024 n=1,505)",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "High concern (9-10)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 Household’s Financial Well-Being",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "2023 2022",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 2023",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Emotional Well-Being/Mental Health 2022",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 Physical Well-Being/Health 2023 2022",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "2024",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Workplace Well-Being 2023",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Concern About Well-Being",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Moderate concern (7-8) Low concern (1-6)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Mean",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "27% 23% 50% 6.3 27% 25% 47% 6.4",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "6.9",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "34% 26% 40%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "19% 21% 60% 5.5 21% 24% 55% 5.8",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "6.1",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "27% 23% 50%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "18% 23% 59% 5.6",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "5.7",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "18% 24% 58%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "6.2",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "27% 22% 52%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "17% 20% 63% 5.5 19% 20% 61% 5.6",
+     8
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "9",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2024 Workplace Wellness Survey"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Seven in 10 are concerned that employers will reduce or elim",
+     11
+    ],
+    [
+     "heading",
+     1,
+     "retirement benefits. A similar share are concerned about lay",
+     10
+    ],
+    [
+     "heading",
+     1,
+     "reduced hours. Three in 10 report budget cuts in the past ye",
+     12
+    ],
+    [
+     "heading",
+     2,
+     "How concerned, if at all, are you about",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "each of the following impacting your",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "finances? (n=1,505)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Very Concerned Somewhat Concerned",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Not Too Concerned Not at All Concerned",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Employers Will Reduce or Eliminate 33% 36% 23% 9% Retirement",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Employers Will Lay Off",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "34% 34% 24% 8%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Employees or Reduce Hours",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Employers Will Reduce or Eliminate 32% 34% 25% 9% Employee B",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Employers Will Cut Employee 33% 30% 27% 10% Salaries/Wages",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "In the past 12 months, have any of the",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "following taken place at your workplace?",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Please select all that apply. (n=1,505)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Budget Cuts/Restrictions 32%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Efforts to Promote Diversity,",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "29%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Equity, and Inclusion (DEI)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Requirement to Work In-Person All",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "27%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "or Some of the Time",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Employee Engagement or",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "26%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Workplace Culture Surveys",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Layoffs or Reduced Hours for",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "23%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Employees",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Hiring Freezes 23%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Efforts to Promote Environmental",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "15%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "and Social Commitments",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Salary Freezes 13%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Reduction or Elimination of",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "11%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Employee Benefits",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "None of These 25%",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "10",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2022–2024 Workplace Wellness Surveys",
+    "Arrows=Up/Down significantly from 2023",
+    "*New in 2024"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Three in four agree thinking about their financial future ma",
+     11
+    ],
+    [
+     "heading",
+     1,
+     "feel stressed; seven in 10 agree their lack of emergency sav",
+     11
+    ],
+    [
+     "heading",
+     1,
+     "stresses them.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "To what extent do you agree or disagree with the following s",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Strongly Agree Somewhat Agree Somewhat Disagree Strongly Dis",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 32% 41% 18% 8%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Thinking About Your Financial Future Makes",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "2023 34% 42% 15% 8%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "You Feel Stressed",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2022 35% 40% 19% 6%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Lack of Emergency Savings Makes Me Feel",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 36% 36% 18% 10%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Stressed*",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 18% 29% 28% 25%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Your Mental Health and Well-Being",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "2023 18% 34% 28% 21%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Negatively Impacts Your Work Performance",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 15% 30% 32% 23%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Worrying About Your Finances Distracts You 2023 17% 37% 25% ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "2022 18% 35% 28% 19%",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2022–2024 Workplace Wellness Surveys",
+    "11",
+    "*New in 2024",
+    "“None” and “Other” is not shown.",
+    "Arrows=Up/Down significantly from 2023"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Almost half say saving enough for retirement causes them the",
+     11
+    ],
+    [
+     "heading",
+     1,
+     "stress; having emergency savings is close behind.",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "Which of the following financial issues personally causes yo",
+     16
+    ],
+    [
+     "heading",
+     2,
+     "(2024 n=1,505)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Saving Enough for Retirement 48% 45% 45% 2024",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Having Savings in Case of an Emergency",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "47% Paying My Monthly Bills 42% 2023",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "45% 37% The Amount of Debt I Have",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "37% 25%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Job/Income Security",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "31% Paying for a Medical Need, Treatment, or Prescription 19",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "23% Life Events Causing Change in Financial Situation* 19%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "13%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Paying/Saving for My Children’S College Tuition",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "13% 10%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Student Loan Repayment",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "13% 6%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Financially Supporting a Loved One Who Doesn't Live With Me",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "10% 6%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Paying for Child Care",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "9% Paying for Mental Health Care* 6%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "4% Paying for Caregiving Services for an Adult",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "7% Paying for Caregiving Services for a Child* 3%",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "12",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2024 Workplace Wellness Survey",
+    "“None” and “Other” is not shown; top answers shown."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Half say mortgage/rent is the monthly bill that causes them ",
+     12
+    ],
+    [
+     "heading",
+     1,
+     "stress; almost as many say groceries.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Which of the following monthly bills personally cause you th",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Mortgage/Rent 51%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Groceries 47%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Household Utilities 39%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Credit Card Debt 35%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Car Payment 24%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Gas 16%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Homeowners/Renters Insurance 11%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Student Loan Debt 11%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Cell Phone 10%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Cable/Streaming Services/Internet 9%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Prescription Drugs 7%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Child Care 5%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Pet Care 4%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Condo/HOA Fees 3%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Elder Care 2%",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "13",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2022–2024 Workplace Wellness Surveys",
+    "Arrows=Up/Down significantly from 2023"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Under half are prepared for an unexpected expense of $5,000.",
+     11
+    ],
+    [
+     "heading",
+     1,
+     "in 10 would charge the expense to a credit card, and about o",
+     14
+    ],
+    [
+     "heading",
+     1,
+     "five would take out a personal loan to pay the expense.",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "To what extent do you feel prepared to handle the following ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Very Prepared Somewhat Prepared",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Not Too Prepared Not at All Prepared",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "If you had an unexpected expense of $5,000, how would you co",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Take It From Your Savings 45%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Charge the Expense to Your Credit",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "30%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Card",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 46% 27% 13% 14%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Ask Your Family/Friends 28%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "An Unexpected 2023 41% 29% 15% 16%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Expense of $500",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Take out a Personal Loan 22%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "2022 39% 28% 18% 15%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Take a Loan or Withdrawal From Your",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "17%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "401(k) or Other Retirement Plans",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Take a Cash Advance From Your",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "8%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Credit Card",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 20% 24% 21% 34%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Take out a Home Equity Loan or Line",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "7%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "An Unexpected",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "of Credit",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2023 18% 25% 19% 38% Expense of $5,000",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Draw From an Employer-Sponsored",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "6%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Emergency Savings Account",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2022 22% 23% 20% 35%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Draw From a Health Savings Account 4%",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "14",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2020-2024 Workplace Wellness Surveys"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Three in four describe their level of debt as a problem, on ",
+     14
+    ],
+    [
+     "heading",
+     1,
+     "2023 levels.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Thinking about your current financial situation, how would y",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "A Major Problem A Minor Problem Not a Problem Net: Major/Min",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 29% 46% 25%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "75%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "(n=1,505)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2023 29% 47% 24% 76%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "(n=1,505)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2022",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "80%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "30% 50% 20%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "(n=1,518)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2021",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "24% 41% 35% 65%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "(n=2,016)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "65%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2020 21% 44% 35% (n=900)",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "15",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2022–2024 Workplace Wellness Surveys",
+    "Arrows=Up/Down significantly from 2023"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Half agree their retirement plan savings are the only signif",
+     10
+    ],
+    [
+     "heading",
+     1,
+     "emergency savings they have, down from 2023.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "To what extent do you agree or disagree with the following s",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Your retirement plan savings are the only significant emerge",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "60%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "55% 50%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "38%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "34% 30%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "20% 22% 22%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 2023 2022",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Strongly Agree Somewhat Agree Net: Strongly/Somewhat Disagre",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "None",
+    "2%",
+    "16",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2024 Workplace Wellness Survey"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Three-quarters of those with debt would consider their house",
+     9
+    ],
+    [
+     "heading",
+     1,
+     "level of credit card debt a problem. Top contributors to the",
+     13
+    ],
+    [
+     "heading",
+     1,
+     "groceries, vehicle expenses, and household utilities.",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "How would you describe your household’s Which of the followi",
+     14
+    ],
+    [
+     "heading",
+     2,
+     "level of…Credit card debt? (Debt is a credit card debt that ",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "problem: n=1,141) Please select all that apply. (Credit card",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "problem: n=898)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Groceries 52% Vehicle Expenses 49% Household Utilities 36% N",
+     20
+    ],
+    [
+     "heading",
+     2,
+     "Not a",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Clothing 22%",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Problem A Major",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Entertainment 20%",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "23% Problem Medical/Drug Expenses 19%",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "33% Cell Phone 18%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Cable/Streaming Services/Internet 16% Pet Care 16%",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "A Minor",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Health & Fitness 12%",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Problem",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Luxury Goods 11%",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "45% Child Activities/Sports 11%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Education/Tuition/Student Loan Expenses 11% Child Care 7% Ca",
+     15
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "17",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2022–2024 Workplace Wellness Surveys",
+    "*New in 2024",
+    "Arrows=Up/Down significantly from 2023"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Half of those who say their current level of debt is a probl",
+     14
+    ],
+    [
+     "heading",
+     1,
+     "their medical or health-related debt to be a problem. Emerge",
+     10
+    ],
+    [
+     "heading",
+     1,
+     "and prescriptions are the highest contributors to their debt",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "How would you describe your household’s",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "level of…Medical or health-related debt?",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "(Debt is a problem: n=1,141)",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "A Major",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Problem",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "15%",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Not a",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "A Minor",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Problem",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Problem",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "51%",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "34%",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Which of the following have contributed to",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "the medical or health-related debt that is",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "problematic for you? Please select all that",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "apply. (Medical/Health-related debt is a",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "problem: n=600)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "38% Health Emergency 46% 47% 38% Prescription Drugs",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "36% 28% Chronic Illness or Disability 34% 31% 26%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Mental Health Care* 21% Accident/Injury 19% 24% 12% Family P",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "COVID-19-Related Health",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "18%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Issue 33% 5% Gender Affirming Care 9% 7% 5%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Cancer Care*",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2024",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "5% Other 4%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2023",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "5% 12%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "None 8% 2022 10%",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "18",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2020-2024 Workplace Wellness Surveys",
+    "Arrows=Up/Down significantly from 2023"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Over half are extremely or very satisfied with their current",
+     12
+    ],
+    [
+     "heading",
+     1,
+     "in 10 rate their employer’s efforts to help workers improve ",
+     11
+    ],
+    [
+     "heading",
+     1,
+     "workplace well-being as at least good, while six in 10 say t",
+     13
+    ],
+    [
+     "heading",
+     1,
+     "of their employer’s efforts to improve workers’ financial we",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall, how satisfied are you with your current job? (2024 ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 2023 2022 2021 2020",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "36% 37%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "34% 32% 32% 33% 31% 31%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "27% 27% 28%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "27%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "21%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "19% 18% 11% 8% 8% 9% 10%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "3% 4% 4% 4% 5%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Extremely Satisfied Very Satisfied Somewhat Satisfied Not To",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "How would you rate your employer’s efforts to help employees",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Excellent Very good Good Fair Poor",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Workplace Well-Being 13% 26% 29% 17% 14%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Physical Well-Being 13% 24% 31% 20% 12%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Emotional Well-Being/Mental Health 13% 25% 26% 23% 13%",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Financial Well-Being 10% 23% 27% 25% 15%",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "19",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2024 Workplace Wellness Survey"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Two-thirds believe their employer has a responsibility to ma",
+     10
+    ],
+    [
+     "heading",
+     1,
+     "employees are financially secure. Of those, nearly two-third",
+     9
+    ],
+    [
+     "heading",
+     1,
+     "employers can best do so by offering higher wages.",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "To what extent do you agree or disagree with the following s",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Strongly Agree Somewhat Agree",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Somewhat Disagree Strongly Disagree",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Your employer has a responsibility to make sure employees ar",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "28% 50% 18% 4%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "mentally healthy and emotionally well",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Your employer has a responsibility to make sure employees ar",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "You trust your employer to help you improve your overall wel",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "18% 49% 21% 12%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "being through quality benefits and resources",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Your employer has a responsibility to make sure employees ar",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "How can your employer best make sure employees are financial",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "Offer Higher Wages 64%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Contribute or Contribute More to a 42%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Retirement Savings Plan",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Offer/Enhance Paid 19%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Leave Benefits",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Contribute or Contribute More to an 19%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Emergency Savings Plan",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "20",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2024 Workplace Wellness Survey"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Over half say work-life balance contributes most to their se",
+     11
+    ],
+    [
+     "heading",
+     1,
+     "workplace well-being; almost half report meaningful work.",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "Which of the following aspects of your workplace contribute ",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "well-being? Select your top 3 responses. (n=1,505)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Work-Life Balance",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "56%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Meaningful Work/Work You Enjoy",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "47%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Supportive Supervisor 34%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Amount of Paid Time Off 34%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Personal Connections With Colleagues 33%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Ability to Work Remotely/Hybrid 26%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Valuable Employee Benefits Programs/Services 24%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Company Culture 23%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Promotes a Culture of Diversity and Inclusivity 13%",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Time for Community Activities/Volunteering 7%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Other 2%",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "21",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2024 Workplace Wellness Survey"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Over four in 10 are extremely or very satisfied with the emp",
+     12
+    ],
+    [
+     "heading",
+     1,
+     "benefits package offered by their employer. Top improvements",
+     9
+    ],
+    [
+     "heading",
+     1,
+     "benefits plans would be larger employer contributions and mo",
+     9
+    ],
+    [
+     "heading",
+     1,
+     "financial well-being benefits",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "On the whole, how satisfied are you with",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "the employee benefits package offered",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "by your employer? (2024 n=1,505)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "13%",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Which of the following, if any, would be the",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "most valuable improvements to your employer’s",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "employee benefits programs and offerings?",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "Please select all that apply. (2024 n=1,505)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Greater Financial Contribution From Your",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "51%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Employer",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "More Benefits/Resources to Help With Your",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "32%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Financial Well-Being",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Extremely Satisfied 31%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "More Flexibility: More Choice/More Benefits",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "31%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Very Satisfied to Choose From",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Somewhat Satisfied Ability to Use Paid Time Off to 'Buy' Oth",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "31%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Benefits (Sometimes Called PTO…",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Not Too Satisfied",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "More Benefits/Resources to Help With Your",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "25%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Not at All Satisfied Physical Well-Being/Health 36%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "More Benefits/Resources to Help With Your",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "24%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Emotional Well-Being/Mental Health",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "More Personalized Help or Guidance in",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "21%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Selecting Benefits",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "12%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "More Help/Guidance in Selecting the Right",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "21%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Benefits for You",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "8%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "More Benefits/Resources to Help With",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "19%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Caregiving (for children and/or adults)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "More Simplicity: Fewer Choices/Fewer",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "13%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Options to Choose From",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "22",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2020-2024 Workplace Wellness Survey"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Eight in 10 report their employer currently offers health in",
+     10
+    ],
+    [
+     "heading",
+     1,
+     "eight in 10 also report a retirement savings plan.",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "Which of the following employee benefits does your employer ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Health Insurance",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "83%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Retirement Savings Plan",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "79%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Dental Insurance",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "75%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Vision Insurance",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "72%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Life Insurance",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "62%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Short-Term Disability",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "60%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "HSA",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "55%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Long-Term Disability 54%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Health Wellness Program 45%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "A Flexible Spending Account (FSA) 45%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Accident, Critical Illness, or Cancer Insurance 40%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Long-Term-Care Insurance 36%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Traditional Pension, Defined Benefit, or Cash Balance Plan 3",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Supplemental Health Insurance for Workers 35%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Stock Options 20%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "An Emergency Savings Account 15%",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2023 (n=893)",
+    "34%",
+    "42%",
+    "24%",
+    "23",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2023-2024 Workplace Wellness Surveys",
+    "Arrows=Up/Down significantly from 2023"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Six in 10 say retirement savings plans contribute a lot to t",
+     13
+    ],
+    [
+     "heading",
+     1,
+     "of financial security, up from 2023.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "How does each of the following benefits offered by your empl",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Contributes a Lot Contributes a Little Does Not Contribute",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 (n=1,156) 62% 30% 7%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Retirement Savings Plans",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2023 (n=1,086) 56% 34% 9%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 (n=1,227) 62% 24% 13%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Health Insurance",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2023 (n=1,146) 59% 28% 13%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 (n=1,402) 52% 36% 12%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Paid Time Off/Paid Leave",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "2023 (n=1,347) 52% 38% 11%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 (n=527) 39% 39% 23%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Financial Wellness Program",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2023 (n=397) 43% 39% 19%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 (n=927) 39% 41% 20%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Life Insurance",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2023 (n=851) 37% 45% 19%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Emergency Savings Account 2024 (n=268) 48% 35% 18%",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Accident, Critical Illness, or 2024 (n=600) 36% 41% 23% Canc",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 (n=966) 31% 45% 23%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Disability Insurance",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "24",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2024 Workplace Wellness Survey"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "If given $600 a month to put in any accounts or plans, worke",
+     14
+    ],
+    [
+     "heading",
+     1,
+     "contribute the most to a retirement savings account.",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "Suppose you worked for an employer that offered all of the b",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "employer gave you $600 a month that you could put in any of ",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "could put all of your money on a single benefit, just a few,",
+     22
+    ],
+    [
+     "heading",
+     2,
+     "How would you allocate that $600? (The dollar amounts must t",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "Mean $1– $100– $150– $200– $300–",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "None",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Amount $99 $149 $199 $299 $600",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Retirement Savings Account (401(k) or",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "$226 17% 2 18 4 22 37",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "similar)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Emergency Savings Account $175 24% 4 20 5 25 22",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Health Savings Account (HSA) $87 44% 6 24 5 15 6",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "“Buy” Additional Paid Time Off $57 60% 8 20 2 5 4",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Student Debt Pay-Down Plan $56 70% 4 12 2 6 5",
+     11
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "25",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2020-2024 Workplace Wellness Surveys",
+    "Arrows=Up/Down significantly from 2023"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Four in 10 say financial wellness programs have become more",
+     10
+    ],
+    [
+     "heading",
+     1,
+     "important to offer in the past year, and about half say ment",
+     12
+    ],
+    [
+     "heading",
+     1,
+     "wellness programs are more important — down from 2023.",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "In the past year, do you feel that financial wellness progra",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 2023 2022 2021",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "50%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "45%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "39% 41% 42% 39%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "37% 35%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "14%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "10% 9% 7% 11% 8% 8%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "4%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "More Important to Offer Now The Same Level of Less Important",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "In the past year, do you feel that mental health wellness pr",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "59% 2024 2023 2022 2021",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "54%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "47% 49%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "37% 40%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "32% 31%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "8% 6% 6% 4% 8% 7% 5% 7%",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "More Important to Offer Now The Same Level of Less Important",
+     17
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "26",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2022–2024 Workplace Wellness Surveys"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Over one in three report their employer offers them the chan",
+     12
+    ],
+    [
+     "heading",
+     1,
+     "participate in a financial wellness program, and half of tho",
+     11
+    ],
+    [
+     "heading",
+     1,
+     "a program participate. About half find financial wellness pr",
+     10
+    ],
+    [
+     "heading",
+     1,
+     "be extremely or very useful.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Does your employer offer you the chance to Have you particip",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Yes 36% Yes 47%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "No 64% No 53%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall, how useful are the financial wellness program(s)? (",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Extremely Useful 21%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Very Useful 30%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Somewhat Useful 39%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Not Too Useful 8%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Not at All Useful 3%",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "27",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2022–2024 Workplace Wellness Surveys"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Around a third are offered each mental health benefit, but a",
+     12
+    ],
+    [
+     "heading",
+     1,
+     "two in three of those not offered are interested in each.",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Which of the following employee benefits does Which of these",
+     27
+    ],
+    [
+     "heading",
+     4,
+     "Offered Used",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "37% 38%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 n=573",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Resources and Tools to 2023 n=500",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Help You Improve Your 38% 35%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "2022 n=544",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Mental Health",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "39%",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "51%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Expanded Mental Health 33% 38% 2024 n=523",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Benefits, Such as Free 2023 n=422",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Counseling Sessions With 30% 31%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "2022 n=500",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "a Mental Health Therapist or Coach 36%",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "47%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "27%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "43%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 n=420 Access to a Health",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "2023 n=331",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Coach or Health Care 25%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "39%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2022 n=417 Navigator Service",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "49%",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "31%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "How interested would you be in having your employer make the",
+     16
+    ],
+    [
+     "heading",
+     4,
+     "Interested",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "69%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 n=932 2023 n=1,005",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "70%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2022 n=974",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "77%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "69%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 n=982 2023 n=1,083",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "72%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2022 n=1,018",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "76%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "66%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 n=1,085 2023 n=1,174",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "65%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2022 n=1,101",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "70%",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "28",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2022–2024 Workplace Wellness Surveys",
+    "Arrows=Up/Down significantly from 2023"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Almost six in 10 say they understand their employer’s retire",
+     10
+    ],
+    [
+     "heading",
+     1,
+     "benefits at least very well; an additional one in four say s",
+     12
+    ],
+    [
+     "heading",
+     1,
+     "well, down from 2023.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "How well do you feel you understand the retirement benefits ",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 2023 2022",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "34% 32% 37% 33% 24%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "26% 28%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "20% 21% 12% 10% 10%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "5% 4% 4%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Extremely Well Very Well Somewhat Well Not Too Well Not at A",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall, how satisfied are you with your current retirement ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 2023 2022",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "38% 36% 36% 39% 35%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "30% 21%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "17% 15%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "7% 8% 10%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2% 3% 4%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Extremely Satisfied Very Satisfied Somewhat Satisfied Not To",
+     13
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "29",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2022–2024 Workplace Wellness Surveys",
+    "Arrows=Up/Down significantly from 2023"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Understanding of and satisfaction with health benefits are b",
+     11
+    ],
+    [
+     "heading",
+     1,
+     "2024.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "How well do you feel you understand the health benefits that",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "(Employer offers at least one benefit: 2024 n=1,355)",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 2023 2022",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "36% 37% 39% 30% 29% 28%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "24% 25% 22%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "5% 8% 7%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "3% 3% 2%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Extremely Well Very Well Somewhat Well Not Too Well Not at A",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall, how satisfied are you with your current health insu",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 2023 2022",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "37% 39%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "34% 33% 33% 34% 21% 21%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "16%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "6% 9% 7% 4%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "3% 3%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Extremely Satisfied Very Satisfied Somewhat Satisfied Not To",
+     13
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "30",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2024 Workplace Wellness Survey"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "While 45% agree that health insurance plans should cover GLP",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "agonists for weight loss, only 13% report their plans curren",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "As far as you know, does your current health insurance plan ",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Yes 13%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "No 29%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Not sure 58%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "To what extent do you agree that health insurance plans shou",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Strongly Agree 22%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Somewhat Agree 23%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Neither Agree nor Disagree 24%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Somewhat Disagree 8%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Strongly Disagree 8%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Don’t Know 15%",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "31",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2022–2024 Workplace Wellness Surveys",
+    "“None” and “Other” is not shown."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Half value work-life balance and flexibility in work schedul",
+     10
+    ],
+    [
+     "heading",
+     1,
+     "from an employer, similar to last year.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Aside from income and compensation, what do you value most f",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "56% Work-Life Balance",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "55% 36% 48% Flexibility in Work Schedule",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "48% 41% 37% Quality Health Care Coverage 36% 33% 36% Generou",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "2024",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "28% Flexibility in Work Location 25%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "2023",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "26% 27% 2022",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Quality Retirement Savings Benefits 28% 28% 24% Opportunitie",
+     37
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Extremely Satisfied",
+    "Very Satisfied",
+    "Somewhat Satisfied",
+    "Not Too Satisfied",
+    "Not at All Satisfied",
+    "32",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2021-2024 Workplace Wellness Surveys",
+    "Arrows=Up/Down significantly from 2023"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Four in 10 would describe the work-life balance at their com",
+     12
+    ],
+    [
+     "heading",
+     1,
+     "excellent or very good, and over half are very or extremely ",
+     12
+    ],
+    [
+     "heading",
+     1,
+     "with their paid leave benefits.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "How would you describe the work-life balance at your company",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 2023 2022 2021",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "35% 36% 35%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "32%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "28%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "25% 24% 22% 24%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "17% 20%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "20% 18%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "16%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "12%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "12%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "7% 6% 7%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "4%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Excellent Very Good Good Fair Poor",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall, how satisfied are you with your current Paid Time O",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 2023 2022 2021",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "34% 36%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "32% 31% 30% 30%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "27% 28%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "26%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "24% 24% 16%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "12%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "8% 9% 6% 6% 9% 7%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "4%",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2022–2024 Workplace Wellness Surveys",
+    "33",
+    "*New in 2024",
+    "Arrows=Up/Down significantly from 2023"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Paid vacation and sick time continue to be the most commonly",
+     11
+    ],
+    [
+     "heading",
+     1,
+     "offered leave types.",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Does your employer offer employees any of the following? (20",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "Offered Leave Benefit",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "81% Paid Vacation Time",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "78% 77% 76%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Paid Sick Time",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "71% 68% 58% Paid Maternity Leave",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "58% 57% 54%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Paid Bereavement Leave*",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "45% The Ability to Work From Home/Telework 43% 46% 43% Paid ",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "Paid Military Leave, Beyond What Is Required by Law*",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "19%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Paid Volunteer Time*",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 15%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Paid Sabbatical* 2023",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "9% 2022 Elder Care Assistance 12% 18%",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Other",
+    "14%",
+    "34",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2024 Workplace Wellness Survey."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Workers with a limited amount of PTO use an average of 79% o",
+     14
+    ],
+    [
+     "heading",
+     1,
+     "days off per year. Three in five of those who do not use all",
+     16
+    ],
+    [
+     "heading",
+     1,
+     "like to have a buffer in case of illness or emergencies.",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "How many days of paid time off (paid vacation, sick time, or",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "0 9% 1–5 11% 6–10 18% 11–19 17% 20–29 18% 30+ 15% Unlimited ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Mean Offered PTO: 2024: 19 days",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "You said that your employer offers [INSERT NUMBER] days of p",
+     32
+    ],
+    [
+     "heading",
+     4,
+     "% of PTO Used Each Year",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "100%+",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "49%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "61–99% 21%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "31–60% 18%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "1–30% 8% Average % of Total PTO",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Used per Year:",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "0% 4% 79%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Why do you not use all of your paid time off? Please select ",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "You Like to Have a Buffer in Case of Illness/Emergencies",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "60%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Don’t Need to Use It/Would Prefer to Work 32%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "You Wish You Could Use More, but Do Not Have Funds to Enjoy",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "25%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "PTO/Vacation",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "You Do Not Feel Comfortable Requesting PTO 12%",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "You Take Time Off but Don’t Claim the PTO (unsanctioned leav",
+     12
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "35",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2024 Workplace Wellness Survey"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Six in 10 are very comfortable requesting paid time off, but",
+     13
+    ],
+    [
+     "heading",
+     1,
+     "are less comfortable cite worries about understaffing and th",
+     10
+    ],
+    [
+     "heading",
+     1,
+     "thinking they’re lazy/slacking.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "In general, how comfortable are Why are you not fully comfor",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "comfortable n=585)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Worry That Your Employer Will Be 40%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Left Understaffed Very Comfortable 58%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Worry That Your Boss Will Think 37%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "You Are Lazy/Slacking",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Don’t Think Your Workload Allows Somewhat",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "32%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "for It",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "24%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Comfortable Fear of Retribution From Your 27%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Boss/Employer",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Somewhat Do Not Trust Your Colleagues to 13%",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "26% Uncomfortable",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Handle Your Responsibilities",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Worry That Your Colleagues Will 25%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Think You Are Lazy/Slacking",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Very Uncomfortable 5% You Feel as Though Others Also 16%",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Leave PTO on the Table",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Other 7%",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "36",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2024 Workplace Wellness Survey"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Only three in 10 who were offered education or advice on any",
+     13
+    ],
+    [
+     "heading",
+     2,
+     "took it. Of those who took advantage of the advice, benefits",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "understanding is higher.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Have you personally taken advantage of any of the education ",
+     26
+    ],
+    [
+     "heading",
+     4,
+     "Don’t Know/Don’t Recall",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "11%",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "Yes",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "30%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "59%",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "No",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Yes No",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Understand Health Benefits 80% 65%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "(Extremely/Very well)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Understand Voluntary/ 60% 43% Supplemental Benefits",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "(Extremely/Very well)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Benefit Satisfaction 67% 45%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "(Extremely/Very satisfied)",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "How to Save for College",
+    "8%",
+    "37",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2024 Workplace Wellness Survey"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Four in 10 would like their employer to advise on retirement",
+     12
+    ],
+    [
+     "heading",
+     2,
+     "Which of the following topics would you want your employer o",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "educate or advise employees on? Please select all that apply",
+     16
+    ],
+    [
+     "heading",
+     2,
+     "n=1,315)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Retirement Planning",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "42%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "How to Build Emergency Savings 34%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "How to Budget, Reduce Debt, or Manage Your Personal Finances",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Reducing Financial Stress in General 32%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "How Your Health Insurance Works 24%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "How to Consolidate or Repay Debts 24%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "How a Health Savings Account (HSA) Works 24%",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "How Much You Should Contribute to Your HSA 23%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Help With Wills or Estate Planning 22%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Determining the Right Amount of Life or Disability Coverage ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "How Family or Medical Leave Benefits Work 20%",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "How to Prepare Your Taxes 19%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Which Voluntary/Supplemental Benefits Would Best Meet Your… ",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "How Voluntary or Supplementary Benefits Work 13%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "How to Manage Caregiving for a Loved One 12%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "How to Manage Student Loan Debt 12%",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "38",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2024 Workplace Wellness Survey"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Half agree that they are comfortable using AI to manage pers",
+     11
+    ],
+    [
+     "heading",
+     1,
+     "finances, for customized benefit plan recommendations, and/o",
+     9
+    ],
+    [
+     "heading",
+     1,
+     "people who may be at risk. Fewer trust insurance companies t",
+     13
+    ],
+    [
+     "heading",
+     1,
+     "for claims review.",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "To what extent do you agree or disagree with the following s",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Strongly Agree Somewhat Agree Somewhat Disagree Strongly Dis",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "I Am Comfortable Using Artificial Intelligence Tools at Work",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "You Are Comfortable Using Artificial-Intelligence-Powered",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "14% 38% 26% 23%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Tools or Resources To Manage Your Personal Finances",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Artificial Intelligence Tools Can Help Me Do My Job Better",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "14% 37% 25% 24%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "and/or More Efficiently",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "You Trust Insurance Companies to Use Artificial Intelligence",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "You Are Comfortable Using Artificial-Intelligence-Powered To",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "You Trust Insurance Companies to Use Artificial-",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "10% 30% 34% 26%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Intelligence-Powered Tools to Review Claims",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Increased Use of Artificial Intelligence at Work May",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "11% 21% 32% 36%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Eliminate My Job",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "39",
+    "Source: Employee Benefit Research Institute and Greenwald Research, 2024 Workplace Wellness Survey"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Younger workers are more inclined to agree that workers shou",
+     10
+    ],
+    [
+     "heading",
+     1,
+     "regularly change employers and are less apt to prefer to wor",
+     12
+    ],
+    [
+     "heading",
+     1,
+     "one employer for longer periods of time.",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "In general, about how long do you",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "prefer to work for one employer?",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "(n=1,505)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "3% Less Than 2 Years <.5% 1%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "38% 2–5 Years 17% 11%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "32% 6–10 Years 28% 22%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "11% 11–15 Years 13% 15%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "4% 16–20 Years 12% 16%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "12% 21+ Years 30% 36%",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "Do you agree or disagree that workers should",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "regularly change employers over the course of",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "their career? (n=1,505)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "12% Ages 21–34 Strongly Agree 10%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "5% Ages 35–49",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "25% Somewhat Agree 22% Ages 50–64 16%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "41% Neither Agree nor Disagree 41%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "50%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "18% Somewhat Disagree 17%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "17%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "4% Strongly Disagree 10%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "11%",
+     1
+    ]
+   ]
+  }
+ ]
+}

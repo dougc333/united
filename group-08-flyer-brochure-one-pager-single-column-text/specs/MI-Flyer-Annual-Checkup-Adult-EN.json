@@ -1,0 +1,221 @@
+{
+ "document_id": "MI-Flyer-Annual-Checkup-Adult-EN",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-Flyer-Annual-Checkup-Adult-EN.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Your yearly checkup",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Make an appointment with your primary care provider (PCP) to",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Yearly checkups, also called annual wellness visits, are a g",
+     41
+    ],
+    [
+     "heading",
+     4,
+     "See your PCP — it’s important",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• You should see your PCP once a year to talk about your hea",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Together, you can create or update your care plan",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "This visit is covered at no cost to you",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• See your in-network PCP for this visit",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Your PCP is the main doctor you see for most of your care",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Remember to bring your member ID card to the visit",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "Get help with your appointment",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• From scheduling your next checkup appointment to finding a",
+     28
+    ],
+    [
+     "item",
+     1,
+     "• For questions, chat with Member Services through myuhc.com",
+     13
+    ],
+    [
+     "heading",
+     4,
+     "What to expect at the visit",
+     6
+    ],
+    [
+     "item",
+     1,
+     "1. Your PCP may check your heart and lungs, hearing, vision ",
+     16
+    ],
+    [
+     "item",
+     1,
+     "2. Be sure to ask about other tests, screenings or shots tha",
+     16
+    ],
+    [
+     "item",
+     1,
+     "3. Let your PCP know about any of your health concerns",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "See the back side to learn more",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "1CDC.gov",
+    "© 2025 United HealthCare Services, Inc. All Rights Reserved.",
+    "925-CSG16859308_MI 3/25"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Other important steps for your health",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Talk to your PCP about what illnesses you may be at risk f",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Know and track your numbers, like blood pressure and chole",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Get plenty of physical activity and make healthy food choi",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "More ways we can help",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• NurseLine. Questions about your health? Speak with a regis",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• Well visits. Routine shots and tests can help keep you hea",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare does not discriminate on the basis of race,",
+     21
+    ],
+    [
+     "heading",
+     2,
+     "We provide free services to help you communicate with us. Su",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "languages or large print. Or, you can ask for an interpreter",
+     16
+    ],
+    [
+     "heading",
+     2,
+     "call the toll-free member phone number listed on your health",
+     14
+    ],
+    [
+     "heading",
+     2,
+     "TTY 711, 8:30 a.m.–5:30 p.m., Monday–Friday.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "ATENCIÓN: si habla español, hay servicios de asistencia de i",
+     28
+    ]
+   ]
+  }
+ ]
+}

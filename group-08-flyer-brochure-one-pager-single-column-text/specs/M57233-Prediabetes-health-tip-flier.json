@@ -1,0 +1,301 @@
+{
+ "document_id": "M57233-Prediabetes-health-tip-flier",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/M57233-Prediabetes-health-tip-flier.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "continued"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Health tip:",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Prediabetes",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Prediabetes affects approximately 1 in 3 Americans (88 milli",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "It is a reversible condition characterized by elevated blood",
+     37
+    ],
+    [
+     "heading",
+     4,
+     "Risk factors 2",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Non-modifiable—Family history, age, ethnicity, medical his",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Modifiable—Weight, inactivity, poor diet, smoking, inadequ",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "This quick, simple screening test developed by the American ",
+     47
+    ],
+    [
+     "heading",
+     4,
+     "Signs and symptoms 2",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Prediabetes is often symptomless but may present with darken",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• Increased thirst and urination",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Excess hunger",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Fatigue and blurred vision",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "|",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Health Tip",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "What is",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "prediabetes?",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Prediabetes means your blood glucose, or blood sugar, levels",
+     22
+    ],
+    [
+     "heading",
+     2,
+     "The most serious",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "consequence of",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "prediabetes is the",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "progression to",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Type 2 diabetes.",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "qualified health provider for any questions you may have regarding your medical condition. All trademarks and logos are property of their respective owners in the U.S.",
+    "and other jurisdictions.",
+    "6/25 © 2025 United HealthCare Services, Inc. All Rights Reserved. M57233-WW"
+   ],
+   "watermark": [],
+   "links": [
+    "https://www.cdc.gov/diabetes/prevention-type-2/index.html",
+    "https://www.cdc.gov/diabetes/prevention-type-2/prediabetes-prevent-type-2.html",
+    "https://www.cdc.gov/diabetes/prevention-type-2/truth-about-prediabetes.html",
+    "https://www.cdc.gov/prediabetes/pdf/Prediabetes-Risk-Test-Final.pdf",
+    "https://www.mayoclinic.org/diseases-conditions/prediabetes/symptoms-causes/syc-20355278"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Reversing prediabetes4,",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Reversal is possible with better glucose management. Ways to",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Healthier eating—A diet rich in fiber, fruits, vegetables,",
+     42
+    ],
+    [
+     "item",
+     1,
+     "• Physical activity—At least 150 minutes of moderate activit",
+     32
+    ],
+    [
+     "item",
+     1,
+     "• Weight management—Losing 5%-7% of body weight may reduce d",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Smoking cessation—Quitting smoking decreases risk and impr",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Medication—As prescribed by a healthcare provider.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Prevention and management5,",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "The CDC Diabetes Prevention Program lifestyle change program",
+     37
+    ],
+    [
+     "item",
+     1,
+     "• Stress management",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Physical activity",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Healthier eating habits",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Peer support networks",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Sources:",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "1 CDC. https://www.cdc.gov/diabetes/prevention-type-2/truth-",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "2 Mayo Clinic. https://www.mayoclinic.org/diseases-condition",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "3 CDC. https://www.cdc.gov/prediabetes/pdf/Prediabetes-Risk-",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "4 CDC. https://www.cdc.gov/diabetes/prevention-type-2/index.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "5 CDC. https://www.cdc.gov/diabetes/prevention-type-2/predia",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "The information in this educational tool does not substitute",
+     27
+    ]
+   ]
+  }
+ ]
+}

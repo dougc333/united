@@ -1,0 +1,371 @@
+{
+ "document_id": "OHC-Optum-UHC_HSA_Financial_Plan",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/OHC-Optum-UHC_HSA_Financial_Plan.pdf",
+ "status": "draft-unreviewed",
+ "pages": 4,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://store.optum.com/expense-eligibility/?utm_source=optum-financial&utm_medium=digital&utm_content=qme&utm_campaign=2024_open_enrollment"
+   ],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Start small, save",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "big over time",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Wherever you go, your HSA",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "is a valuable part of your",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "financial plan",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "You may think your health savings account (HSA) is solely fo",
+     38
+    ],
+    [
+     "heading",
+     2,
+     "Comparing financial accounts",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Unlike other accounts, an HSA allows you to contribute incom",
+     25
+    ],
+    [
+     "heading",
+     4,
+     "Income tax-free Income tax-free Income tax-free",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Type of account",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "contributions growth distributions",
+     3
+    ],
+    [
+     "heading",
+     3,
+     "HSA",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "401(k), 403(b), traditional IRA",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Roth IRA",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://optum.com/HealthSavings"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Investing with your HSA",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "With all its tax advantages, your HSA is also a smart long-t",
+     70
+    ],
+    [
+     "item",
+     1,
+     "1. Self-directed mutual funds: Choose from a wide variety of",
+     36
+    ],
+    [
+     "item",
+     1,
+     "2. Digitally managed investments through Betterment: Betterm",
+     46
+    ],
+    [
+     "heading",
+     2,
+     "Contributing the max",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "The more you contribute to your HSA today, the more you have",
+     60
+    ],
+    [
+     "heading",
+     2,
+     "2026",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "$4,400 $8,750 $1,000",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "for individual coverage for family coverage additional catch",
+     12
+    ],
+    [
+     "heading",
+     2,
+     "Planning for retirement: How much will",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "you need?",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "An average 45-year-old couple retiring in 20 years may spend",
+     49
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://www.optumbank.com"
+   ],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Using your HSA during retirement",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "The benefits of an HSA don’t stop when you retire. While you",
+     66
+    ],
+    [
+     "heading",
+     2,
+     "Part A Part B",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Hospital and Doctor and inpatient care outpatient care",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "Part C Part D",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare Prescription Advantage HMO drugs and PPO plans",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "As an additional benefit, once you turn 65, you can withdraw",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "An HSA follows you wherever you go. However, how you take ad",
+     26
+    ],
+    [
+     "heading",
+     4,
+     "Ready to enroll?",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Enrolling in an HSA is quick and easy because it’s built int",
+     29
+    ],
+    [
+     "heading",
+     2,
+     "See how Hank saves for",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "retirement with his HSA",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Hank is 45 years old and has contributed the maximum to his ",
+     34
+    ],
+    [
+     "heading",
+     2,
+     "Total contributions",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "$36,350 over the past 5 years",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Saved over",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "$10,778 on taxes in the past 5 years",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Curious how an HSA follows you to retirement?",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Visit optumbank.com.",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "© 2025 Optum, Inc. All rights reserved. WF15784841 335370-062025 OHC"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Investments are not FDIC insured, are not bank issued or gua",
+     38
+    ],
+    [
+     "item",
+     1,
+     "1. Investment threshold amounts may vary. Check with your em",
+     19
+    ],
+    [
+     "item",
+     1,
+     "2. HealthView Services: 2022 Retirement Healthcare Costs Dat",
+     9
+    ],
+    [
+     "item",
+     1,
+     "3. Contributions are based on IRS contribution limits for fa",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "Self-directed mutual fund investment options are made availa",
+     181
+    ],
+    [
+     "paragraph",
+     0,
+     "Orders are accepted to effect transactions in securities onl",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "Health savings accounts (HSAs) are individual accounts large",
+     124
+    ]
+   ]
+  }
+ ]
+}

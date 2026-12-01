@@ -1,0 +1,8203 @@
+{
+ "document_id": "WEF_Blueprint_to_Close_the_Women%E2%80%99s_Health_Gap_2025",
+ "source": "pdfs/reports.weforum.org/docs/WEF_Blueprint_to_Close_the_Women%E2%80%99s_Health_Gap_2025.pdf",
+ "status": "draft-unreviewed",
+ "pages": 62,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "In collaboration with the McKinsey Health Institute",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "Blueprint to Close the",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Women’s Health Gap:",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "How to Improve Lives",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "and Economies for All",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "I N S I G H T R E P O R T",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "J A N U A R Y 2 0 2 5",
+     11
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "2"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Images: Midjourney, Getty Images",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Contents",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Foreword",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "3",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Executive summary",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "4",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Introduction",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "6",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "1 More than a third of the women’s health gap stems from 9 n",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "1.1 Five conditions affect women’s lifespan 11",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "1.2 Four conditions affect women’s health span 12",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "2 Quantifying the drivers: How to close the gap 13",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "2.1 Count women",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "14",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2.2 Study women",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "18",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2.3 Care for women",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "22",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2.4 Include all women 26",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "2.5 Invest in women",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "27",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "3 The path to progress",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "28",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "3.1 Count women: Measure women’s health and health 29 outcom",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "3.2 Study women: Understand hormonal health and 29 women’s b",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "3.3 Care for women: Implement CPGs for women-specific 30 con",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "3.4 Include all women: Develop accessible solutions to enabl",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "3.5 Invest in women: Investors, businesses, governments, 32 ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "33",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Conclusion",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "34",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Technical appendix",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "47",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Contributors",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "53",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Endnotes",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Disclaimer This document is published by the World Economic ",
+     66
+    ],
+    [
+     "paragraph",
+     0,
+     "© 2025 World Economic Forum. All rights reserved. No part of",
+     37
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "3"
+   ],
+   "watermark": [],
+   "links": [
+    "https://www3.weforum.org/docs/WEF_Closing_the_Women%E2%80%99s_Health_Gap_2024.pdf"
+   ],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "January 2025 Blueprint to Close the Women’s Health Gap: How ",
+     17
+    ],
+    [
+     "heading",
+     1,
+     "Foreword",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Shyam Bishen Head, Centre for Health and Healthcare; Member ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Over the past year, we have been humbled and honoured to rec",
+     123
+    ],
+    [
+     "paragraph",
+     0,
+     "But today, all of us also live in an era of longer lifespans",
+     111
+    ],
+    [
+     "paragraph",
+     0,
+     "Lucy Pérez Senior Partner, McKinsey & Company, Equity & Heal",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "This year, we offer a deeper framework to help close the wom",
+     103
+    ],
+    [
+     "paragraph",
+     0,
+     "Focusing on these selected conditions allows us to build a b",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "Progress happens only when we work towards it together and m",
+     48
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "4"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Executive summary",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Nine selected conditions drive a third",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "of the women’s health gap – reducing",
+     7
+    ],
+    [
+     "heading",
+     1,
+     "their effects could create around $400",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "billion in annual global GDP by 2040.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Women live 25% more of their lives in poor health when compa",
+     152
+    ],
+    [
+     "paragraph",
+     0,
+     "Urgent actions needed to close the women’s health gap are il",
+     133
+    ],
+    [
+     "paragraph",
+     0,
+     "Selected conditions, in order of potential estimated annual ",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Conditions that affect lifespan",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "– Ischaemic heart disease is the leading cause of death for ",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "– Cervical cancer is almost entirely preventable with vaccin",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "– Breast cancer is the most common cancer diagnosed in women",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "– Maternal hypertensive disorders are a leading cause of pre",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "– Post-partum haemorrhage is the leading cause of maternal m",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "Conditions that affect health span",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "– Menopause and perimenopause, which can last for more than ",
+     47
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "5"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "– Premenstrual syndrome (PMS) affects 20–40% Clinical practi",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "of women of reproductive age.9 PMS represents potential esti",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "– Migraine affects approximately 21% of women globally (0.8 ",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "– Endometriosis is an oestrogen-related condition affecting ",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "Measuring and tracking progress is an important and meaningf",
+     124
+    ],
+    [
+     "paragraph",
+     0,
+     "The imperative and actions stakeholders can take to close th",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Women’s health data is often Count women not collected, not ",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "Care for women",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "(CPGs) often do not reflect best-practice clinical care for ",
+     51
+    ],
+    [
+     "paragraph",
+     0,
+     "Mitigating health disparities Include all women could have a",
+     49
+    ],
+    [
+     "paragraph",
+     0,
+     "Additional funding in Invest in women research, clinical edu",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "The impact of these actions can, and will, reach far beyond ",
+     107
+    ],
+    [
+     "paragraph",
+     0,
+     "Empowering every woman and girl around the world with awaren",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "help to clarify the true burden of disease, particularly dec",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "for women-specific conditions.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Research funding for women’s Study women",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "health and the drivers of sex- based differences, particular",
+     67
+    ],
+    [
+     "paragraph",
+     0,
+     "advancement and can impair women from living healthier and m",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Progress is possible, and closing the women’s health gap is ",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "illuminate disparities.",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "6"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Introduction",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "Women experience massive health",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "inequities and poor health outcomes",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "worldwide – and the global economy",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "suffers as a result.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Closing the Women’s Health Gap: A $1 Trillion – Maternal hyp",
+     60
+    ],
+    [
+     "paragraph",
+     0,
+     "when compared to men. Closing the women’s health gap could y",
+     76
+    ],
+    [
+     "paragraph",
+     0,
+     "– Menopause",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "– Premenstrual syndrome (PMS)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "– Migraine",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "– Endometriosis",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Examining these conditions highlights potential opportunitie",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "This year’s report provides a blueprint for developing neede",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "a comprehensive, global view of women’s health and illuminat",
+     92
+    ],
+    [
+     "paragraph",
+     0,
+     "Selected conditions, in order of annual potential estimated ",
+     50
+    ],
+    [
+     "paragraph",
+     0,
+     "Conditions that affect lifespan",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "– Ischaemic heart disease",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "– Cervical cancer",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "– Breast cancer",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "time. These actions can be explored with the following frame",
+     10
+    ],
+    [
+     "item",
+     1,
+     "1. Count women, by improving data collection methodologies a",
+     23
+    ],
+    [
+     "item",
+     1,
+     "2. Study women, by conducting research into women’s health a",
+     34
+    ],
+    [
+     "item",
+     1,
+     "3. Care for women, by adopting clinical practice guidelines ",
+     34
+    ],
+    [
+     "item",
+     1,
+     "4. Include all women in initiatives and progress, with a len",
+     16
+    ],
+    [
+     "item",
+     1,
+     "5. Invest in women, by funnelling resources towards women’s ",
+     33
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "7"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "F I G U R E 1",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Count women",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Improve data collection methodologies and set standards for ",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Progress and actions needed to close the women’s health gap",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Study women Care for women Include all women Invest in women",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Conduct research into Adopt clinical practice Invest in rese",
+     96
+    ],
+    [
+     "paragraph",
+     0,
+     "their lifespans",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Together, these actions could initiate a global shift to clo",
+     91
+    ],
+    [
+     "paragraph",
+     0,
+     "Addressing these areas could help to extend the health of wo",
+     72
+    ],
+    [
+     "paragraph",
+     0,
+     "These efforts can, and will, reach far beyond the lives of i",
+     110
+    ],
+    [
+     "paragraph",
+     0,
+     "through cross-stakeholder commitments and collaboration coul",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "In the past year, hearing from individuals and stakeholders ",
+     72
+    ],
+    [
+     "paragraph",
+     0,
+     "Initiatives that have launched in the past year include rede",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "This momentum should not be halted, as the need to highlight",
+     102
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "8"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "i Terminology",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "This report approaches women’s health as a market segment to",
+     69
+    ],
+    [
+     "paragraph",
+     0,
+     "future research into health issues that is inclusive of the ",
+     69
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "9"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "1 More than a third of",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "the women’s health",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "gap stems from",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "nine conditions",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Conditions affecting women impinge either",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "on lifespan or day-to-day health over time,",
+     7
+    ],
+    [
+     "heading",
+     1,
+     "with nine selected conditions driving more",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "than a third of the women’s health gap.",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Analysis from the World Economic Forum (the Forum) and the M",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "Selected conditions, in order of potential estimated gains i",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Conditions that affect lifespan",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "– Ischaemic heart disease",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "– Cervical cancer",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "– Breast cancer",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "– Maternal hypertensive disorder",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "– Post-partum haemorrhage",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Conditions that affect health span",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "– Menopause",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "– Premenstrual syndrome (PMS)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "– Migraine",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "– Endometriosis",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "10"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "F I G U R E 2 Nine conditions were selected in year 1",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Higher Lower",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Condition",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Rank1",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Premenstrual syndrome",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "100",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Other gynaecological conditions (menopause) 99.5",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Migraine",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "96.6",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Ischaemic heart disease",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "84.7",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Cervical cancer",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "68.5",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Maternal hypertensive disorders 64.3",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Breast cancer",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "58.9",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Endometriosis",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "49.3",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Post-partum haemorrhage",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "42.4",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Note: 1. Based on composite score of global burden (DALYs, G",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: IHME, Global Burden of Disease (2019); DALYs (disabi",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Six of the selected conditions are specific to women. Women ",
+     53
+    ],
+    [
+     "paragraph",
+     0,
+     "particularly when considering factors such as race, ethnicit",
+     45
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "11"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 3,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "1.1 Five conditions affect women’s lifespan",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Five of the selected conditions contribute to mortality for ",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Ischaemic heart disease is the leading cause of mortality fo",
+     64
+    ],
+    [
+     "paragraph",
+     0,
+     "within and between countries: five-year breast cancer surviv",
+     94
+    ],
+    [
+     "paragraph",
+     0,
+     "men and women could let women regain at least 1.6 Maternal h",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "million years of higher-quality life and add $28 billion to ",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "Cervical cancer, while less common than breast cancer, leads",
+     112
+    ],
+    [
+     "paragraph",
+     0,
+     "variations on high blood pressure, are leading causes of pre",
+     119
+    ],
+    [
+     "paragraph",
+     0,
+     "Post-partum haemorrhage is the leading cause of maternal mor",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Bangladesh to 73% in Brazil.23 Despite the existence around ",
+     62
+    ],
+    [
+     "paragraph",
+     0,
+     "2030 (130,000 additional cases annually).24 Cervical cancer ",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "Breast cancer is the most common cancer diagnosed in women, ",
+     88
+    ],
+    [
+     "paragraph",
+     0,
+     "post-partum haemorrhage are estimated to suffer from “near-m",
+     109
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "12"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "1.2 Four conditions affect women’s health span",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Menopause, PMS, migraine and endometriosis affect women’s da",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Menopause, an expected and normal transition for women in mi",
+     134
+    ],
+    [
+     "paragraph",
+     0,
+     "Premenstrual syndrome (PMS) has the most wide-reaching effec",
+     218
+    ],
+    [
+     "paragraph",
+     0,
+     "Migraine affects around 21% of women – approximately 0.8 bil",
+     122
+    ],
+    [
+     "paragraph",
+     0,
+     "Endometriosis is an oestrogen-related condition affecting on",
+     173
+    ],
+    [
+     "paragraph",
+     0,
+     "Closing the women’s health gap – avoiding nearly 27 million ",
+     45
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "13"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "2 Quantifying the",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "drivers: How to",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "close the gap",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "The core elements of the women’s health",
+     7
+    ],
+    [
+     "heading",
+     1,
+     "gap indicate a need for better data, more",
+     8
+    ],
+    [
+     "heading",
+     1,
+     "effective interventions, improved care",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "delivery, the inclusion of all women, and",
+     7
+    ],
+    [
+     "heading",
+     1,
+     "increased investment.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Taking the following steps in 2025 and beyond may help to cl",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Count women",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Improving the accuracy of data collection and standards coul",
+     49
+    ],
+    [
+     "paragraph",
+     0,
+     "Study women",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Research that includes and emphasizes women and their unique",
+     114
+    ],
+    [
+     "paragraph",
+     0,
+     "Care for women",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Delivering gender-appropriate and evidence- based healthcare",
+     72
+    ],
+    [
+     "paragraph",
+     0,
+     "Include all women",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "No number of attempts to count, study, analyse or deliver be",
+     52
+    ],
+    [
+     "paragraph",
+     0,
+     "Invest in women",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Additional funding – whether for clinical and translational ",
+     51
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "14"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "2.1 Count women",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Improving data collection and standards could increase",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "the understanding of women-specific needs.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Women’s health data is often not collected, not published in",
+     98
+    ],
+    [
+     "paragraph",
+     0,
+     "cancer stage and breast cancer recurrence is particularly po",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "The ultimate outcome measure – death – is neither consistent",
+     60
+    ],
+    [
+     "paragraph",
+     0,
+     "accounting for underdiagnosis.67 Data discrepancies picture ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "lead to difficulty with estimating and describing the health",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "Patient registries are critical elements of data collection,",
+     95
+    ],
+    [
+     "paragraph",
+     0,
+     "resources and support healthcare systems to improve health o",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "2.1.1 Lifespan data is poor;",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "health span data availability",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "and quality are worse",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "The Forum and MHI, in collaboration with the Global Alliance",
+     89
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "15"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Notably, no single database comprehensively",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "tracks how medications are used and distributed",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "or medication quality. This has implications for",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "the supply chain and patient access. And while",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "knowing if recommended medications are tracked",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "in global pharmaceutical data is important, the",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "sparsity of relevant and accurate data needed for",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "the analysis is reflective of broader challenges with",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "data collection, standardization and collaboration",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "between stakeholders for conditions that contribute",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "to the women’s health gap.",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "2.1.2 Even if therapeutic",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "products exist, knowing if",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "they are accessible or used is",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "impossible today",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "The Forum and MHI developed metrics to reveal",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "whether medications for the selected conditions",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "are tracked globally. Analyses were conducted",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "to understand if and how comprehensively the",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "medicines for the selected conditions are tracked in",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "global pharmaceutical data.74",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "F I G U R E 3 Medication volumes are not comprehensively tra",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "Medications are not fully tracked for >50% of conditions",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "covered in the Model List of Essential Medicines",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Condition EML coverage score1",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Endometriosis N/A",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Menopause N/A",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Premenstrual syndrome",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Maternal hypertensive disorder",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Migraine",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Cervical cancer",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Breast cancer",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Ischaemic heart disease",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Post-partum haemorrhage",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "% of medications tracked in IQVIA",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Medications are adequately tracked for only ~44% of",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "conditions; the remainder are poorly tracked",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "CPG2 coverage score Condition",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Endometriosis",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Menopause",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Premenstrual syndrome",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Maternal hypertensive disorder",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Migraine",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Cervical cancer",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Breast cancer",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Ischaemic heart disease",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Post-partum haemorrhage",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "0–50% 50–75% >75%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Note: 1. Model List Essential Medicines from the WHO: a list",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: The Forum and MHI analysis, based on WHO Model List ",
+     18
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "16"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 3,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "The WHO publishes a Model List of Essential Medicines; if a ",
+     82
+    ],
+    [
+     "paragraph",
+     0,
+     "In carrying out this analysis, the Forum and MHI used compre",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "The Model List of Essential Medicines includes medications f",
+     94
+    ],
+    [
+     "paragraph",
+     0,
+     "Women-specific conditions that affect the health span – PMS,",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "groups, the IQVIA database was used for this analysis the se",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "to provide the most complete picture. While this database is",
+     36
+    ],
+    [
+     "item",
+     1,
+     "1. Medication volume data is not indicative of the quality o",
+     25
+    ],
+    [
+     "item",
+     1,
+     "2. Limited data coverage for generic medications likely comp",
+     26
+    ],
+    [
+     "item",
+     1,
+     "3. Non-pharmaceutical interventions indicated in treatment g",
+     52
+    ],
+    [
+     "paragraph",
+     0,
+     "managing pain is limited. In other words, for some of the mo",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "The Forum and MHI analysis found that 83% of medications ref",
+     74
+    ],
+    [
+     "paragraph",
+     0,
+     "Additionally, the quality or availability of medications for",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "excision procedure [LEEP]) therapy is a common “essential” –",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "treatment. Diagnostic tools are also not covered.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall, the Forum and MHI analysis found that medications r",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "data does not reflect whether therapeutics are reimbursed by",
+     27
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "17"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 3,
+   "images": 3,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "In contrast, on the upside, the Forum and MHI analysis found",
+     77
+    ],
+    [
+     "paragraph",
+     0,
+     "men and women, as well as the different effects of intervent",
+     58
+    ],
+    [
+     "paragraph",
+     0,
+     "Proportionate participation by women in clinical trials – re",
+     37
+    ],
+    [
+     "heading",
+     2,
+     "2.1.3 Publishing sex-disaggregated treatment.78,79,80 Additi",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "data could help the understanding",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "of sex-related differences for",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "conditions and their treatments",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Women are not small men: sex-disaggregated data and analyses",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "for ischaemic heart disease and migraine accounted for hormo",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "F I G U R E 4 Sex-disaggregated data for ischaemic heart dis",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Ischaemic heart disease",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Out of 320 trials, 153 were open to both sexes and have publ",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "17%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "153",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "26",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "All sexes Sex-disaggregated results",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Average % of women participating",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "in trials open to all sexes: 31%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Migraine",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Out of 52 trials, 29 have published data, out of which only ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "7%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "29",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "All sexes Sex-disaggregated results",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Average % of women participating",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "82%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "in trials open to all sexes:",
+     6
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "18"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 3,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "2.1.4 A deeper look into heart",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "disease and migraines",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Ischaemic heart disease is the world’s number one cause of d",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "Analysing the results of clinical trials by sex could",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "in 2022 published sex-disaggregated data.85 The Women’s Heal",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Women who are pregnant and lactating are often excluded from",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "illuminate sex-specific differences, including different cir",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "responses to treatment, different side effects and potential",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "Funding is needed, alongside regulatory reporting shifts, to",
+     61
+    ],
+    [
+     "paragraph",
+     0,
+     "Migraine, which affects almost 21% of reproductive-age women",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "safety measures87 is a lack of understanding of how pregnant",
+     111
+    ],
+    [
+     "paragraph",
+     0,
+     "Additionally, given the low participation of men in migraine",
+     36
+    ],
+    [
+     "heading",
+     1,
+     "2.2 Study women",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Conditions affecting women could benefit from",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "more research funding and focus.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Research on the sex-distinctive elements of the selected con",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "Analysis of research funding can be used as a proxy for unde",
+     84
+    ],
+    [
+     "paragraph",
+     0,
+     "The Forum and MHI compared the value of global investment in",
+     123
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "19"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "2.2.1 Among the selected",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "conditions, funding does not",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "match disease burden",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "What – and who – is studied and how investments are made ill",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Women-specific conditions are relatively underfunded. PMS, m",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "found that these conditions received less than 1% of cumulat",
+     105
+    ],
+    [
+     "paragraph",
+     0,
+     "F I G U R E 5 Funding for conditions is not proportionately ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "1,155.2",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Funding per DALY ($/DALY)1",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Cumulative funding from 2019 to 2023 granted to 64 condition",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "Top quartile 2 = $663",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "393.4",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Median = $212",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "216.1",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "129.5 178.4 180.2",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Bottom quartile = $36 0.9 23.2 25.1 59.8",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Premenstrual Migraine Post-partum Ischaemic Cervical Menopau",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Women affected disproportionately Speciﬁc to women Limited d",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Note: 1. Funding is captured in the World RePORT database, w",
+     23
+    ],
+    [
+     "item",
+     1,
+     "2. Quartiles based on analysis of funding for 64 conditions,",
+     19
+    ],
+    [
+     "item",
+     1,
+     "3. Burden is adjusted by McKinsey analyses to account for hi",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: The Forum and MHI analysis, based on the World RePOR",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Data retrieved June 2024 from World RePORT database",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "PMS is particularly underfunded. It accounts for 4% of the w",
+     114
+    ],
+    [
+     "paragraph",
+     0,
+     "periods are for adolescents. One study measured the hormone ",
+     66
+    ],
+    [
+     "paragraph",
+     0,
+     "Breast cancer receives the most funding of the selected cond",
+     21
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "20"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "The impact of that funding on improvements in breast cancer ",
+     51
+    ],
+    [
+     "paragraph",
+     0,
+     "Even for breast cancer, the need for research funding persis",
+     128
+    ],
+    [
+     "paragraph",
+     0,
+     "Across countries of all income levels, research is needed th",
+     50
+    ],
+    [
+     "heading",
+     2,
+     "2.2.2 More than three-quarters",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "of clinical trials for the selected",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "conditions are conducted in",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "high-income countries",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Clinical trials can assess the effectiveness of new interven",
+     66
+    ],
+    [
+     "paragraph",
+     0,
+     "Clinical trials for the selected conditions are not conducte",
+     128
+    ],
+    [
+     "paragraph",
+     0,
+     "countries.101,102",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "21"
+   ],
+   "watermark": [
+    "Total number",
+    "of trials"
+   ],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "F I G U R E 6 Global research distribution in the past 12 mo",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "While most of the women's health research is concentrated in",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "% of clinical trials per income archetype, per condition com",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Premenstrual Post-partum Maternal Cervical Ischaemic syndrom",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "11 9 8 6 6 4 23 27",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "23 36",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "42 40 38",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "48 50 48 49",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "54",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "90 86 89 91 92 94 94 96 77 73",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "77 64",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "58 60 62",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "52 50 52 51",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "46",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "10 14",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Clinical Burden Clinical Burden Clinical Burden Clinical Bur",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "62 44 105 148 292 147 264 666 1,697",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "LICs and LMICs UMICs and HICs",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: The Forum and MHI analysis, based on clinicaltrials.",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Treatment effectiveness in LICs and LMICs is difficult to un",
+     86
+    ],
+    [
+     "paragraph",
+     0,
+     "Additionally, research and funding for a selected condition ",
+     50
+    ],
+    [
+     "paragraph",
+     0,
+     "The first step in LMICs and LICs is more funding for wide-sc",
+     54
+    ],
+    [
+     "paragraph",
+     0,
+     "In HICs, the outsized proportion of funding and clinical tri",
+     57
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "22"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Breast cancer has more registered clinical trials than all o",
+     81
+    ],
+    [
+     "paragraph",
+     0,
+     "In UMICs and HICs, ensuring diverse access to clinical trial",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "Ensuring that innovative research and clinical trial enrolme",
+     26
+    ],
+    [
+     "heading",
+     1,
+     "2.3 Care for women",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "More than a third of the women’s health gap",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "stems from disparities in care delivery.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Even when evidence to support best practices exists, transla",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "CPGs are evidence-based, nationally recognized and standardi",
+     81
+    ],
+    [
+     "paragraph",
+     0,
+     "Evaluating a country’s CPGs for the selected conditions help",
+     125
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "23"
+   ],
+   "watermark": [
+    "Total number of CPGs"
+   ],
+   "links": [],
+   "column_regions": 3,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "F I G U R E 7 Average CPG analysis for 15 selected countries",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Across countries and conditions, <9% of clinical practice gu",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "global standards of evidence-based practice",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "25.2% 28.9% 37.1% 8.9%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "60",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "50",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "50",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "39",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "40",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "29",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "30",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "20",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "12",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "10",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "5",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Percentage of CPGs",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "XX%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "out of total",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Assessment level based on criteria such as: inclusion of fem",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "No CPG identiﬁed",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "0 No mention of any criteria",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Mention of any aspect",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "1 of criteria Mention some, but not",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "2 all criteria",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "3 Recommended practice",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "0",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "No CPG identiﬁed No mention Mention of any Mention some, Rec",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: The Forum and MHI analysis on assessment of national",
+     26
+    ],
+    [
+     "heading",
+     2,
+     "2.3.1 Among selected conditions, screened for cervical cance",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "less than 9% of CPGs in",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "the studied countries met",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "recommended global standards",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "The Forum and MHI analysis found that none of the",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "as 1% of women screened in parts of Africa.113 Screening cov",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "CPGs for ischaemic heart disease met the standard for eviden",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "selected conditions had comprehensive or complete ischaemic ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "CPGs in all studied countries – and none of the studied coun",
+     58
+    ],
+    [
+     "paragraph",
+     0,
+     "CPGs for cervical cancer are present in all 15 of the studie",
+     103
+    ],
+    [
+     "paragraph",
+     0,
+     "of death for men and women worldwide. Few country-level CPGs",
+     149
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "24"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Providers caring for women with ischaemic heart disease ofte",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "included in most CPGs, although in HICs, access to screening",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "This is further exacerbated by disparities and inequities of",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "in care delivery, including quality and access.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "CPGs for migraine lacked complete evidence- based and practi",
+     176
+    ],
+    [
+     "paragraph",
+     0,
+     "For the conditions affecting health span – migraine, PMS, en",
+     88
+    ],
+    [
+     "heading",
+     2,
+     "2.3.2 Global benchmarks may",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "mask disparities within HICs",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "while often creating less feasible",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "expectations in LICs",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Breast cancer and cervical cancer have higher CPG scores in ",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "pathologists for women with a positive screen). Some LICs an",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "Additionally, CPGs may not reflect the evolution of clinical",
+     197
+    ],
+    [
+     "heading",
+     2,
+     "2.3.3 Adoption and",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "implementation of CPGs can vary",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "within and between countries",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "CPGs may not be realistic in a country’s current reality.124",
+     104
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "25"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Research on existing, locally relevant practices (i.e. “prac",
+     92
+    ],
+    [
+     "paragraph",
+     0,
+     "Even when resources do exist, such as in HICs, CPGs may not ",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "Implementation of CPGs and clinical education are intimately",
+     129
+    ],
+    [
+     "paragraph",
+     0,
+     "Education and training on clinical best practices improve ca",
+     53
+    ],
+    [
+     "paragraph",
+     0,
+     "CPGs for the selected conditions, even when present, are oft",
+     251
+    ],
+    [
+     "paragraph",
+     0,
+     "CPGs could be adaptable to populations and health systems wh",
+     103
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "26"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "2.4 Include all women",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "All women should be included in efforts",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "to improve care.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Based on recent Forum and MHI analyses and expertise from th",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "No number of efforts to count, study, analyse or deliver bet",
+     91
+    ],
+    [
+     "paragraph",
+     0,
+     "By way of example, many of the recent treatment- related cli",
+     151
+    ],
+    [
+     "paragraph",
+     0,
+     "Despite a decline in overall deaths from ischaemic heart dis",
+     112
+    ],
+    [
+     "paragraph",
+     0,
+     "in women than men, attributed to factors such as greater bod",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "For maternal health, disparities are well known. Within HICs",
+     122
+    ],
+    [
+     "paragraph",
+     0,
+     "Health-related social needs limit access to healthcare deliv",
+     165
+    ],
+    [
+     "paragraph",
+     0,
+     "Cultural barriers can lead many women, particularly those wi",
+     68
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "27"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Another example is menopause, an expected transition for alm",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Dignity and trust between women and their providers are the ",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "is a taboo subject, and only 46% go to their doctors Awarene",
+     65
+    ],
+    [
+     "heading",
+     1,
+     "2.5 Invest in women",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Additional investments are needed to support",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "the other actions.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "The past year has seen substantial public and private commit",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "beginning.158,159,160,161,162",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Innovative investment and funding approaches across the publ",
+     113
+    ],
+    [
+     "paragraph",
+     0,
+     "When investments are made, returns are achieved. For every £",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "Research focused on the biology of health-span conditions re",
+     52
+    ],
+    [
+     "paragraph",
+     0,
+     "fewer women are counted as having the condition, which can l",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Investment also means looking at who is leading the research",
+     92
+    ],
+    [
+     "paragraph",
+     0,
+     "Investors, philanthropists and government funders can also c",
+     126
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "28"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "3 The path to progress",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "Collecting data is the first step in",
+     7
+    ],
+    [
+     "heading",
+     1,
+     "uncovering the drivers that will end the",
+     7
+    ],
+    [
+     "heading",
+     1,
+     "disparities and inequities in women’s",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "health – but which data should be",
+     7
+    ],
+    [
+     "heading",
+     1,
+     "gathered and how best to use it?",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "The selected conditions can prematurely end or meaningfully ",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "Closing the women’s health gap – driven by the undercounting",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "health data, the lack of understanding of the efficacy of in",
+     60
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "29"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "3.1 Count women: Measure women’s health",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "and health outcomes globally",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Measuring and tracking components of the gap are important a",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "The Women’s Health Impact Tracking (WHIT) platform was creat",
+     88
+    ],
+    [
+     "paragraph",
+     0,
+     "WHIT allows anyone around the world to view the 2024 baselin",
+     64
+    ],
+    [
+     "paragraph",
+     0,
+     "WHIT is an initial step. It highlights important data gaps a",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "conditions and outcomes from fragmented sources – a process ",
+     75
+    ],
+    [
+     "paragraph",
+     0,
+     "But data is useful only if used effectively, and no one stak",
+     58
+    ],
+    [
+     "paragraph",
+     0,
+     "Pregnancy is the “canary in the coal mine”:171 for an indivi",
+     111
+    ],
+    [
+     "heading",
+     1,
+     "3.2 Study women: Understand hormonal health",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "and women’s biology",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Better understanding of hormones and the biology of sex-rela",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Researchers have found links between oestrogen, menopause an",
+     68
+    ],
+    [
+     "paragraph",
+     0,
+     "Research into sex-specific biology across basic science, pat",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "For instance, a recent study evaluated oestrogen receptor ac",
+     55
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "30"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Most striking was that, based on PET imaging, the brains of ",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Basic science research on hormones, such as this study of oe",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "initiation of HRT around the menopause transition, and oestr",
+     57
+    ],
+    [
+     "heading",
+     1,
+     "3.3 Care for women: Implement CPGs for",
+     7
+    ],
+    [
+     "heading",
+     1,
+     "women-specific conditions and account for",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "sex-specific differences within CPGs",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "CPGs offer standardized recommendations for healthcare profe",
+     96
+    ],
+    [
+     "paragraph",
+     0,
+     "CPGs based on research conducted in HICs sometimes clash wit",
+     74
+    ],
+    [
+     "paragraph",
+     0,
+     "the highest-quality care is delivered within and between cou",
+     105
+    ],
+    [
+     "paragraph",
+     0,
+     "As the use of AI/machine learning continues to evolve, count",
+     63
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "31"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "3.4 Include all women: Develop accessible",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "solutions to enable early intervention and",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "treatment for women around the world",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Women in all countries could benefit from infrastructure, tr",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "These solutions can be high-quality and cost effective. One ",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "Low-dose aspirin is known to reduce the risk of maternal hyp",
+     85
+    ],
+    [
+     "paragraph",
+     0,
+     "Digital health can also be an impactful catalyst. A programm",
+     61
+    ],
+    [
+     "paragraph",
+     0,
+     "nationwide to the nearest and most appropriate facility iden",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "However, even as digital health solutions become more access",
+     137
+    ],
+    [
+     "paragraph",
+     0,
+     "Accessible and affordable interventions can prevent DALYs an",
+     42
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "32"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "3.5 Invest in women: Investors, businesses,",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "governments, philanthropies and universities",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "have a key role to play",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Monumental investment in women, their health and their healt",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Earlier in this report, actions that policy-makers, health a",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Additionally, given that most of the time women spend in poo",
+     114
+    ],
+    [
+     "paragraph",
+     0,
+     "positions. The Forum notes that while women occupy around ha",
+     147
+    ],
+    [
+     "paragraph",
+     0,
+     "Business leaders and investors may also consider how the nex",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "to change menstrual pads, or making sure that sites health l",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "requiring personal protective equipment have sizes for women",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "Women who are at leadership tables may be better able to hel",
+     56
+    ],
+    [
+     "paragraph",
+     0,
+     "attack symptoms can look different or explaining what a cerv",
+     56
+    ],
+    [
+     "paragraph",
+     0,
+     "Achieving the economic benefits of closing the women’s healt",
+     22
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "33"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Conclusion",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "Public-, private- and social-sector",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "stakeholders can drive change in a world",
+     7
+    ],
+    [
+     "heading",
+     1,
+     "in which the women’s health gap is",
+     7
+    ],
+    [
+     "heading",
+     1,
+     "impeding productivity and holding women",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "back from leading full and healthy lives.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Global health and social systems were not designed The Women",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "around the health of women. Women across the world are diagn",
+     71
+    ],
+    [
+     "paragraph",
+     0,
+     "The challenges of knowing the true prevalence of women’s hea",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "towards improving the lives of women today and for future ge",
+     87
+    ],
+    [
+     "paragraph",
+     0,
+     "Progress is possible, and closing the women’s health gap is ",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "morbidity and mortality from the selected conditions.",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Technical appendix",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "This report takes a deeper look at how data and tracking can",
+     34
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "35"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Contents",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Introduction",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "36",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "1 Selection of high-impact conditions selected for year 1, c",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "1.1 Selected conditions 36",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "1.2 Selection of countries 37",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "1.3 Selection of metrics 37",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "2 Programme-level metrics 39",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "2.1 Data-gap metrics 39",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "2.1.1 Metric 1: Medication volume tracking 39",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "2.2 Care delivery gap metrics 40",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "2.2.1 Metric 2: Clinical practice guidelines 40",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "2.2.2 Metric 3: Mortality rate 40",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "2.3 Efficacy gap metrics 41",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "2.3.1 Metric 4: Research funds 41",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "2.3.2 Metric 5: Assets in the pipeline 42",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "2.3.3 Metric 6: Number of clinical trials 42",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "2.3.4 Metric 7: Sex-disaggregated data 43",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "3 Condition-level metrics",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "43",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "3.1 Metric 1: Undercounting of prevalence 43",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "3.2 Metric 2: Number of patient registries 44",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "3.3 Metric 3: Number of centres of excellence – endometriosi",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "3.4 Metric 4: Number of countries with published 44 workplac",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "3.5 Metric 5: Skilled birth attendants 45",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "3.6 Metric 6: Number of countries including HPV in their 45 ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "3.7 Metric 7: Percentage coverage of the HPV vaccination 45 ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "3.8 Metric 8: Number of countries using the HPV test in 46 s",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "3.9 Metric 9: Number of countries with screening programmes ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "3.10 Metric 10: Percentage participation in screening progra",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "36"
+   ],
+   "watermark": [],
+   "links": [
+    "https://womens-health-impact-tracking-platform.weforum.org/",
+    "https://www3.weforum.org/docs/WEF_Closing_the_Women%E2%80%99s_Health_Gap_2024.pdf"
+   ],
+   "column_regions": 3,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Introduction",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "This report and the accompanying Women’s Health Impact Track",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "In the 2024 report, Closing the Women’s Health Gap: A $1 Tri",
+     58
+    ],
+    [
+     "paragraph",
+     0,
+     "these conditions, a phased approach was adopted. In the firs",
+     67
+    ],
+    [
+     "paragraph",
+     0,
+     "This appendix provides the detailed methodologies, framework",
+     23
+    ],
+    [
+     "heading",
+     1,
+     "1 Selection of high-",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "impact conditions",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "selected for year 1,",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "countries and metrics",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "1.1 Selected conditions",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "A selection framework identified nine women’s health conditi",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "– Global burden of disease measured in disability- adjusted ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "– Burden and GDP impact in lower-middle- income countries (L",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "– Global Alliance for Women’s Health members’ expert recomme",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Each criterion was given a different weighting depending on ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "– Economic impact measured in terms of potential investment ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "change in GDP (estimated by the supply-side benefits from ha",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "– Prevalence rate measured in rate per 100,000 population",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "– Incidence rate measured in rate per 100,000 population",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "disparities: global burden, GDP impact, Alliance members’ ex",
+     85
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Source: MHI",
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "37"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 4,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "1.2 Selection of countries",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "This report uses global data when available; when not possib",
+     53
+    ],
+    [
+     "heading",
+     1,
+     "1.3 Selection of metrics",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "A set of seven metrics spanning the treatment efficacy gap, ",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "For the first year, 15 countries were selected across four i",
+     72
+    ],
+    [
+     "paragraph",
+     0,
+     "These are accompanied by condition-specific metrics, where m",
+     27
+    ],
+    [
+     "heading",
+     2,
+     "F I G U R E A 1 Seven programme-level metrics have been sele",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Metric Deﬁnition",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Medication use coverage Assessment of how",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "1",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Data in volume data as many medications in compared to clini",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Undercounting the impact",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "of conditions in women or WHO EML (where",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "available)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Presence and Assessment of how",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "2",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Care delivery comprehensiveness of closely national CPGs CPG",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Differences in uptake of",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "interventions due to gender speciﬁc aspects or a bias in car",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Value in tracking this metric Countries Source",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Medications included in Global Global CPGs/EMLs but not trac",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "Outdated, incomplete or 15 deep dive National clinical missi",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "3 Mortality rate (if applicable) Trend in WHO-reported Chang",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Research funds over the",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "4",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Efﬁcacy past ﬁve years relative to the burden of the",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "age–standardized time can indicate gaps in care dashboard mo",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Comparison of funding Global World RePORT amount relative to",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "condition",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Differences in treatment effectiveness between men and women",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "# of innovative and ready- Analysis of new assets in Global ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "5",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "to-market assets in the pipeline and Phase 3 pipeline (precl",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "# of new clinical trials for a Assessment of clinical",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "6",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "condition and locations of trial distribution by trials inco",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "# of published trials with Trials with sex-",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "expert insights Increase in funding, research and developmen",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Global Clinicaltrials.gov improvement in efﬁcacy",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Global Clinicaltrials.gov",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "7",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "sex-disaggregated data disaggregated data compared to preval",
+     12
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "38"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "F I G U R E A 2 Ten condition-level metrics have been select",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Condition Type of metric Metric Value in tracking this metri",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Lack of data on prevalence delays diagnoses, treatment Endom",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "innovation and funding",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "CoEs can improve outcomes by concentrating expertise, No. of",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "2 facilitating multidisciplinary care and driving research",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "endometriosis",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "advancements",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Undercounting in prevalence leads to underestimation of",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Care delivery 3 Undercounting of prevalence",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "burden and under-allocation of resources for condition",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Undercounting in prevalence leads to underestimation of",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Menopause Data 3 Undercounting of prevalence",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "burden and under-allocation of resources for condition",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Acknowledgement of impact of menopause on the female No. of ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Care delivery 4",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "workplace guidance",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Maternal",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Care delivery 5 Skilled birth attendants",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "health",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Breast cancer Data 6 No. of patient registries",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Cervical % uptake on the vaccination",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Efﬁcacy 7",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "cancer programme",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "workforce, creating supportive environments for women's heal",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "High rates of successful vaginal births attended by skilled ",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Lack of data on prevalence delays diagnoses, treatment innov",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "High % uptake indicates progress in preventing the primary c",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "No. of countries including HPV Signiﬁes a global effort towa",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "No. of countries with screening Higher number of countries s",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "% participation in screening A high % participation reﬂects ",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: World Economic Forum and McKinsey Health Institute a",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "39"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "2 Programme-level",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "metrics",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "2.1 Data-gap metrics",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "2.1.1 Metric 1:",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Medication volume tracking",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Definition: Medication use coverage in volume data as compar",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: World Health Organization WHO Model Lists of Essenti",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Period: Most recent year available",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "The first metric chosen for analysis reveals whether pharmac",
+     75
+    ],
+    [
+     "paragraph",
+     0,
+     "follow in Metric 2) and WHO EMLs (where data was present) of",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "To conduct this analysis, an exhaustive list of therapeutics",
+     137
+    ],
+    [
+     "paragraph",
+     0,
+     "are reflected, with a call to action for stakeholders to fig",
+     54
+    ],
+    [
+     "paragraph",
+     0,
+     "and is indicative only of data availability. Further, the da",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "To understand the comprehensiveness of tracking, global volu",
+     60
+    ],
+    [
+     "paragraph",
+     0,
+     "per condition. Scores were allocated based on % exhaustivity",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "This metric demonstrates the presence (and absence) of data ",
+     56
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "40"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "2.2 Care delivery gap metrics",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "2.2.1 Metric 2:",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Clinical practice guidelines",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Definition: Assessment of how closely national CPGs follow g",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: WHO guidelines, International Federation of Gynecolo",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Period: Most recent year available",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "CPGs are evidence-based, nationally recognized, standardized",
+     64
+    ],
+    [
+     "paragraph",
+     0,
+     "Outdated, incomplete or missing guidelines are proxies for a",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "To conduct this assessment, a global benchmark was determine",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "In the analysis itself, some allowances could be made in whi",
+     73
+    ],
+    [
+     "paragraph",
+     0,
+     "To ensure the assessment was globally applicable, the best-s",
+     68
+    ],
+    [
+     "paragraph",
+     0,
+     "CPGs are also updated at countries’ discretion and therefore",
+     72
+    ],
+    [
+     "heading",
+     2,
+     "2.2.2 Metric 3:",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Mortality rate",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "the WHO, FIGO or equivalent body for all conditions.",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "The comprehensiveness of national CPGs (when available) from",
+     106
+    ],
+    [
+     "paragraph",
+     0,
+     "CPGs were not always straightforward to identify, and in som",
+     80
+    ],
+    [
+     "paragraph",
+     0,
+     "Definition: Mortality rate by condition",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: WHO mortality database, Global Cancer Observatory da",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Period: 2001–2023",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Mortality measures the frequency of condition- specific deat",
+     72
+    ],
+    [
+     "paragraph",
+     0,
+     "Data from the WHO mortality and Global Cancer Observatory da",
+     47
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "41"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Both the WHO mortality database and the Global Cancer Observ",
+     101
+    ],
+    [
+     "heading",
+     1,
+     "2.3 Efficacy gap metrics",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "2.3.1 Metric 4:",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Research funds",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Definition: Comparison of research funding amount relative t",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: World RePORT database, Institute for Health Metrics ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Period: 2019–2023",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "A metric to track research funding in relation to the disabi",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "It is also important to note the differences in methodology ",
+     96
+    ],
+    [
+     "paragraph",
+     0,
+     "the database does not capture every grant and funding alloca",
+     68
+    ],
+    [
+     "paragraph",
+     0,
+     "Additionally, to assess funding by condition, initiatives we",
+     61
+    ],
+    [
+     "paragraph",
+     0,
+     "conditions can support increased investment in new maternal ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "therapies, studying the effectiveness of therapies and evide",
+     86
+    ],
+    [
+     "paragraph",
+     0,
+     "Data captured for funding relating to conditions is derived ",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "be allocated across maternal hypertension, post- partum haem",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "While this leads to double counting in some cases, the inclu",
+     108
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "42"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 3,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "2.3.2 Metric 5:",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Assets in the pipeline",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Definition: Assessment of innovative assets relative to burd",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: Pharmaprojects, IHME",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Period: April 2023–June 2024",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Assets in the pipeline for women’s health conditions – pharm",
+     69
+    ],
+    [
+     "paragraph",
+     0,
+     "To capture year-on-year impact, the initial data, comprising",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Readiness to market was also measured, with assets in later ",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "From speaking with experts, looking at novel, first- in-clas",
+     62
+    ],
+    [
+     "paragraph",
+     0,
+     "One such example is assets already launched and entering the",
+     67
+    ],
+    [
+     "paragraph",
+     0,
+     "2024 from the Pharmaprojects database. Innovation example, t",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "and readiness to market were assessed for three categories o",
+     12
+    ],
+    [
+     "item",
+     1,
+     "1. New assets that have entered the pipeline in the past yea",
+     12
+    ],
+    [
+     "item",
+     1,
+     "2. New assets that have entered the pipeline for that indica",
+     15
+    ],
+    [
+     "item",
+     1,
+     "3. Phase 3 assets",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "The absolute number of assets in the pipeline may not captur",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "stages that fall into both breast and cervical cancer indica",
+     38
+    ],
+    [
+     "heading",
+     2,
+     "2.3.3 Metric 6:",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Number of clinical trials",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Definition: Number of clinical trials per condition",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: clinicaltrials.gov",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Period: June 2023–May 2024",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "development; others may have few assets, although",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "those assets may lead to a leapfrog impact. That said, the m",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "Assessing pipeline assets as a proxy to understanding potent",
+     58
+    ],
+    [
+     "paragraph",
+     0,
+     "Innovation and quantity of innovative assets for each priori",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Clinical trial data can be used to indicate research and fun",
+     72
+    ],
+    [
+     "paragraph",
+     0,
+     "To understand the locations and number of clinical trials, c",
+     55
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "43"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "2.3.4 Metric 7:",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Sex-disaggregated data",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Definition: Proportion of trials publishing sex- disaggregat",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: clinicaltrials.gov",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Period: January 2022–December 2022",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Sex-disaggregated research data is critical in the interpret",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "To better understand the current state of sex disaggregation",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "the available published results and assessed these results t",
+     58
+    ],
+    [
+     "paragraph",
+     0,
+     "This metric was applicable to only two conditions, and the a",
+     104
+    ],
+    [
+     "heading",
+     1,
+     "3 Condition-level",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "metrics",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "3.1 Metric 1: Undercounting of prevalence",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Definition: Estimate of real-world prevalence of endometrios",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: IHME, WHO, academic literature",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Period: IHME 2019 Global Burden of Disease (GBD) dataset (th",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Undercounting the prevalence of women’s health conditions ex",
+     84
+    ],
+    [
+     "paragraph",
+     0,
+     "In the McKinsey Health Institute’s analysis with the Forum, ",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "Undercounting of prevalence was analysed by comparing the en",
+     114
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "44"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 3,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "3.2 Metric 2: Number of patient registries",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Definition: Number of patient registries that exist across c",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: Press search, Forum working groups",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Period: Most recent year available",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Patient registries are observational studies that collect an",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "By establishing national patient registries for different co",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "The current number of patient registries for endometriosis a",
+     54
+    ],
+    [
+     "heading",
+     1,
+     "3.3 Metric 3: Number of centres of excellence –",
+     9
+    ],
+    [
+     "heading",
+     1,
+     "endometriosis",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Definition: Number of endometriosis centres of excellence gl",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: Press search, Forum working groups",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Period: Most recent year available",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Centres of excellence are one-stop locations for the diagnos",
+     52
+    ],
+    [
+     "heading",
+     1,
+     "3.4 Metric 4: Number of countries with published",
+     8
+    ],
+    [
+     "heading",
+     1,
+     "workplace guidance",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Definition: Number of countries with menopause workplace gui",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: Press search, Forum working groups",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Period: Most recent year available",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Workplace policies are an important part of improving menstr",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "of menopause, help to retain top talent in the workforce and",
+     65
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "45"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 3,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "3.5 Metric 5: Skilled birth attendants",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Definition: Proportion of live births that have a skilled bi",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: WHO",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Period: Most recent year available",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "A metric to assess the number of skilled birth attendants pe",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "track, as high rates of successful vaginal births attended b",
+     66
+    ],
+    [
+     "heading",
+     1,
+     "3.6 Metric 6: Number of countries including HPV",
+     8
+    ],
+    [
+     "heading",
+     1,
+     "in their national vaccination programmes",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Definition: Number of countries that include human papilloma",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: HPV Information Centre, WHO",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Period: July 2023",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Four metrics were looked at specifically for cervical cancer",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "The first metric uses data collected by the WHO and national",
+     104
+    ],
+    [
+     "heading",
+     1,
+     "3.7 Metric 7: Percentage coverage of the HPV",
+     8
+    ],
+    [
+     "heading",
+     1,
+     "vaccination programmes",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Definition: Population coverage of the full-dose HPV vaccina",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: HPV Information Centre, WHO",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Period: July 2023",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "The next metric looks at the percentage of women and girls r",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "HPV. The WHO estimates vaccination coverage across countries",
+     77
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "46"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 3,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "3.8 Metric 8: Number of countries using the HPV",
+     9
+    ],
+    [
+     "heading",
+     1,
+     "test in screening programmes",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Definition: Number of countries that include the HPV test in",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: HPV Information Centre, WHO",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Period: July 2023",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Determining whether countries use the HPV test in their nati",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "indicator of whether the primary cause of cervical cancer is",
+     66
+    ],
+    [
+     "heading",
+     1,
+     "3.9 Metric 9: Number of countries with screening",
+     8
+    ],
+    [
+     "heading",
+     1,
+     "programmes in line with the WHO",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Definition: Number of countries that have cervical cancer sc",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: HPV Information Centre, WHO",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Period: July 2023",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "It is important to implement cervical cancer screening progr",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "cancer screening can allow earlier detection of cancer and c",
+     67
+    ],
+    [
+     "heading",
+     1,
+     "3.10 Metric 10: Percentage participation in screening",
+     7
+    ],
+    [
+     "heading",
+     1,
+     "programmes",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Definition: Proportion of women aged 25–65 screened for cerv",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Source: HPV Information Centre, WHO",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Period: July 2023",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Linked to the previous metric, the HPV Information Centre al",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "coverage. The proportion of women aged 25–65 screened for ce",
+     61
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "47"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Contributors",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "World Economic Forum",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Shyam Bishen Head, Centre for Health and Healthcare; Member ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Amira Ghouaibi Head, Global Alliance for Women’s Health",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Kusum Kali Pal Insight Lead, Women’s Health",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Bansri Lakhani Fellow, Women’s Health",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "McKinsey Health Institute",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Lead Author",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Lucy Pérez Senior Partner, McKinsey & Company, Equity & Heal",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "Additional Contributors",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Caroline Berchuck Associate Partner",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Megan Greenfield Partner",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Anouk Petersen Partner",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Valentina Sartori Partner",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "Acknowledgements",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "This seminal work is a result of the collective expertise an",
+     29
+    ],
+    [
+     "heading",
+     2,
+     "Breast Cancer Working Group",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Lead",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "France Dube Director, Global Policy, Precision Medicine and ",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "Members",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Benjamin Anderson Global Technical Lead, Breast Cancer, City",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Tanja Brycker Vice-President, Strategic Development, Breast ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Mathilde Chaudron Senior Program Manager, Global Cancer, Cli",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Charlotte Coles Professor of Breast Cancer Clinical Oncology",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Elizabeth Eldridge Associate Director, Center for Advanced E",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Ricki Fairley Chief Executive Officer, Touch BBCA",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Andrea Feigl Founder and Chief Executive Officer, Health Fin",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Hologic",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "48"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Kirstie Graham Director, Capacity Building, Union for Intern",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Thomas Hofmarcher Research Director, Swedish Institute for H",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Elena Krylova Head of Key Account Management, Siemens Health",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Stacy Lewis Chief Program Officer and Deputy Chief Executive",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Mary Nyangasi Technical Lead, WHO Global Breast Cancer Initi",
+     13
+    ],
+    [
+     "heading",
+     2,
+     "Cervical Cancer Working Group",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Lead",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Sofiat Akinola Director, Health Policy and External Affairs,",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "Members",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Zainab Bagudu Board Chair, Founder and Chief Executive Offic",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Caroline Barrett Associate Director & Senior Program Manager",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Joan Benson Executive Director, Medical Affairs and Policy, ",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Tanja Brycker Vice-President, Strategic Development, Breast ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Mélanie Samson Senior Technical Officer, Women’s Health, The",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Toyin Saraki Founder and President, The Wellbeing Foundation",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Victoria Smart Senior Vice-President, Mission, Susan G. Kome",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Stephanie Sassman Portfolio Leader, Women’s Health, Genentec",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Julie Torode Board Member, Institute of Cancer Policy, King’",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Eric Winer Director, Yale Medical Center",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Karen Chilowa Founder, Teal Sisters",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "France Dube Director, Global Policy, Precision Medicine and ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Mackinnon Engen Executive Director, Watsi",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Tamika Felder Founder and Chief Visionary Officer, Cervivor",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Benda Kithaka Founder and Executive Director, Kilele Health",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Julia Levy Principal, Oncology Real World Solutions, UK & Ir",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Cathy Ndiaye Global Director, HPV Vaccine Implementation Pro",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Julie Torode Board Member, Institute of Cancer Policy, King’",
+     11
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "49"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Ischaemic Heart Disease Working Group",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "Lead",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Qi Guan Principal, IQVIA",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Members",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Kristine Aakre Professor, University of Bergen",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Alicia Chong Rodriguez Chief Executive Officer, Bloomer Heal",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Andrea Feigl Founder and Chief Executive Officer, Health Fin",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "Maternal Health Working Group",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Lead",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Charlotte Ersbøll Senior Advisor, Safe Birth Advocacy & Part",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "Members",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Anne Ammerdorffer Senior Programme Manager, R&D, Concept Fou",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Anshu Banerjee Director, Department of Maternal, Newborn, Ch",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Patricia Coffey Senior Program Officer, PATH",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Mackinnon Engen Executive Director, Watsi",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Anna Cecilia Frellsen Chief Executive Officer, Maternity Fou",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Purav Gandhi Strategic Advisor, C4IR Life Sciences, Governme",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Roshni George Senior Program Officer, Non Communicable Disea",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Michael Honigberg Assistant Professor of Medicine, Harvard M",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Mikki Koo Director, Health Policy & External Affairs, Roche ",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Caroline Meledo Head, Inclusive Growth and Global Access, Ba",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Helen McGuire Program Leader, Noncommunicable Diseases, PATH",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Jeffery Jacobs Director, Product Innovation & Market Access,",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Sadaf Khan Program Advisor, MNCH, PATH",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Geeta Lal Senior Technical Advisor, Maternal Health & Midwif",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Dillon Mann Chief Communications and Advocacy Officer, Mothe",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Manish Mitra Country Director, India, Pathfinder Internation",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Marionka Pohl Global Head of Health and Nutrition (Policy an",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Melanie Samson Senior Technical Officer for Women’s Health, ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Louisa van den Broek Head of Nutrition, Health and Social Im",
+     12
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "50"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "John Varallo Team Lead – Women’s Health, The Global Surgery ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Sarah Williams Senior Maternal and Newborn Health Advisor, S",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "Menstrual Health Working Group",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Lead",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Sahil Tesfu Chief Strategy Officer, Essity",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Members",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Marije Broekhuijsen Water Sanitation & Hygiene (WASH) Specia",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Shannon Cohn Founder, Director and Producer, Below the Belt",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Danielle Engel Programme Advisor SRHR in the life-course, Un",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Stephanie S. Faubion Penny and Bill George Director, Mayo Cl",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Julia Fäldt Wahengo Global Public Affairs Director, Essity",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Lianne Gonsalvez Scientist, World Health Organization (WHO)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Julie Hennegan Senior Research Fellow, Burnet Institute",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "Migraine Working Group",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Lead",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Melissa Laitner Special Assistant to the President, National",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Oleg Zhurov Strategy & Operations Lead, Ferring Pharmaceutic",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Amanda Hines i-Health Global VP Marketing and R&D, DSM-Firme",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Jessica Kirshner Executive Director, Regeneron Pharmaceutica",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Kathrin Langguth Head, Digital Pharma Policy, Bayer",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Melissa Laitner Special Assistant to the President, National",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Keren Leshem Chief Executive Officer, OCON Healthcare",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Pauline Maki Professor of Psychiatry, Psychology and Obstetr",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Dan Martin Executive and Medical Director, Endometriosis Fou",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Manjulaa Narasimhan Acting Unit Head, Sexual Health and well",
+     16
+    ],
+    [
+     "heading",
+     2,
+     "Members",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Irene Aninye Chief Science Officer, Society for Women’s Heal",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Paul Frostin Director, Health Benefits Research, Employee Be",
+     11
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "51"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Christina Mack Chief Scientific Officer, IQVIA",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Vincent Martin Professor of Clinical Medicine, University of",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Amaal Starling Associate Professor of Neurology, Mayo Clinic",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Michelle Williams Joan and Julius Jacobson Professor of Epid",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "We extend our heartfelt gratitude to the esteemed experts fr",
+     23
+    ],
+    [
+     "heading",
+     2,
+     "Deputy Board Members",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Hassan Belkhayat Co-Founder, Southbridge A&I",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Tisha Boatman Executive Vice-President, External Affairs and",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Charlotte Ersbøll Senior Advisor, Safe Birth Advocacy & Part",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Helga Fogstad Director of Health, UNICEF",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Melissa Laitner Senior Program Officer and Special Assistant",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Kelle Moley Global Vice-President of Clinical and Translatio",
+     16
+    ],
+    [
+     "heading",
+     2,
+     "Co-Chairs",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Sanjana Bhardwaj Deputy Director, Program Advocacy and Commu",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Amira Ghouaibi Head, Global Alliance for Women’s Health, Wor",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Ethel Maciel Secretary of Health Surveillance and Environmen",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "The authors would also like to acknowledge the following con",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Tamara Baer, Molly Bode, Jacqueline Brassey, Marie Busson, N",
+     61
+    ],
+    [
+     "paragraph",
+     0,
+     "We are thankful to Linda G. Griffith, School of Engineering ",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "We are grateful to the following people and organizations fo",
+     138
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "52"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Production",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Bianca Gay-Fulconis Designer, 1-Pact Edition",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Tanya Korniichuk Illustrator, 1-Pact Edition",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Alison Moore Editor, Astra Content",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Simon Smith Editor, Astra Content",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "53"
+   ],
+   "watermark": [],
+   "links": [
+    "http://www.jstor.org/stable/2698133",
+    "https://doi.org/10.1007/s10072-022-06178-6",
+    "https://doi.org/10.1016/j.gore.2017.08.004",
+    "https://doi.org/10.1186/s12991-019-0255-1",
+    "https://gco.iarc.who.int/media/globocan/factsheets/populations/834-tanzania-united-republic-of-fact-sheet.pdf",
+    "https://pubmed.ncbi.nlm.nih.gov/31163980/",
+    "https://pubmed.ncbi.nlm.nih.gov/35482575/",
+    "https://pubmed.ncbi.nlm.nih.gov/36690310/",
+    "https://seer.cancer.gov/statfacts/html/cervix.html",
+    "https://www.healthdata.org/research-analysis/library/global-burden-disease-2021-findings-gbd-2021-study",
+    "https://www.mckinsey.com/featured-insights/sustainable-inclusive-growth/charts/health-meets-wealth",
+    "https://www.mckinsey.com/industries/healthcare/our-insights/prioritizing-health-a-prescription-for-prosperity",
+    "https://www.mckinsey.com/mhi/our-insights/the-state-of-us-womens-heart-health-a-path-to-improved-health-and-financial-outcomes",
+    "https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(22)00241-8/fulltext",
+    "https://www.weforum.org/publications/closing-the-women-s-health-gap-a-1-trillion-opportunity-to-improve-lives-and-economies/",
+    "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer",
+    "https://www.who.int/news-room/fact-sheets/detail/endometriosis",
+    "https://www.who.int/news/item/17-11-2020-a-cervical-cancer-free-future-first-ever-global-commitment-to-eliminate-a-cancer"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Endnotes",
+     1
+    ],
+    [
+     "item",
+     1,
+     "1. Remets, J., et al. (2020, July 8). Prioritizing health: A",
+     18
+    ],
+    [
+     "item",
+     1,
+     "2. Arora, S. (2001). Health, human productivity, and long-te",
+     19
+    ],
+    [
+     "item",
+     1,
+     "3. McKinsey & Company. (2023, March 16). Health meets wealth",
+     12
+    ],
+    [
+     "item",
+     1,
+     "4. World Economic Forum & McKinsey Health Institute. (2024).",
+     25
+    ],
+    [
+     "item",
+     1,
+     "5. Ibid.",
+     2
+    ],
+    [
+     "item",
+     1,
+     "6. Ibid.",
+     2
+    ],
+    [
+     "item",
+     1,
+     "7. Ford, N. D., et al. (2022, April 29). Hypertensive disord",
+     32
+    ],
+    [
+     "item",
+     1,
+     "8. World Economic Forum & McKinsey Health Institute. (2024).",
+     25
+    ],
+    [
+     "item",
+     1,
+     "9. Chumpalova, P., et al. (2020, January 15). Prevalence and",
+     26
+    ],
+    [
+     "item",
+     1,
+     "10. Rossi, M. F., et al. (2022, June 8). Sex and gender diff",
+     23
+    ],
+    [
+     "item",
+     1,
+     "11. World Health Organization. (2023). Endometriosis. https:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "12. The $1 trillion economic impact does not include the gro",
+     39
+    ],
+    [
+     "item",
+     1,
+     "13. World Economic Forum & McKinsey Health Institute. (2024)",
+     33
+    ],
+    [
+     "item",
+     1,
+     "14. Nowbar, A. N., et al. (2019). Mortality from heart disea",
+     19
+    ],
+    [
+     "item",
+     1,
+     "15. Suman, S., Pravalika, J., Manjula, P., & Farooq, U. (202",
+     24
+    ],
+    [
+     "item",
+     1,
+     "16. McKinsey & Company. (2024). The state of U.S. women’s he",
+     22
+    ],
+    [
+     "item",
+     1,
+     "17. World Economic Forum & McKinsey Health Institute. (2024)",
+     28
+    ],
+    [
+     "item",
+     1,
+     "18. World Health Organization. (2024, March 5). Cervical can",
+     11
+    ],
+    [
+     "item",
+     1,
+     "19. LaVigne, A. W., Triedman, S. A., Randall, T. C., Trimble",
+     38
+    ],
+    [
+     "item",
+     1,
+     "20. World Health Organization. (2024). Cervical cancer. http",
+     8
+    ],
+    [
+     "item",
+     1,
+     "21. NIH, National Cancer Institute: Surveillance, Epidemiolo",
+     18
+    ],
+    [
+     "item",
+     1,
+     "22. International Agency for Research on Cancer. (2024). Tan",
+     16
+    ],
+    [
+     "item",
+     1,
+     "23. Bruni, L., et al. (2022, August). Cervical cancer screen",
+     33
+    ],
+    [
+     "item",
+     1,
+     "24. World Health Organization. (2020, November 17). A cervic",
+     22
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "54"
+   ],
+   "watermark": [],
+   "links": [
+    "https://blogs.cdc.gov/genomics/2022/10/25/preeclampsia/",
+    "https://bmjopen.bmj.com/content/9/6/e026186",
+    "https://doi.org/10.1016/j.jad.2024.01.066",
+    "https://doi.org/10.1097/MD.0000000000001747",
+    "https://doi.org/10.1186/s12991-019-0255-1",
+    "https://doi.org/10.1186/s13643-018-0729-2",
+    "https://jamanetwork.com/journals/jama/fullarticle/2813878",
+    "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2804100",
+    "https://obgyn.onlinelibrary.wiley.com/doi/10.1111/aogs.12352",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6875890/",
+    "https://pubmed.ncbi.nlm.nih.gov/17324174/#:~:text=Results%3A%20The%20maternal%20mortality%20ratio,and%20septic%20shock%20(10.9%25)",
+    "https://pubmed.ncbi.nlm.nih.gov/24618999/",
+    "https://pubmed.ncbi.nlm.nih.gov/35482575/",
+    "https://pubmed.ncbi.nlm.nih.gov/36084384/",
+    "https://www.ajog.org/article/S0002-9378(22)02168-8/abstract",
+    "https://www.ajog.org/article/S0002-9378(23)00197-7/",
+    "https://www.essity.com/company/breaking-barriers-to-well-being/stories/closing-the-menstrual-health-gap/",
+    "https://www.komen.org/about-komen/our-impact/breast-cancer/research",
+    "https://www.mckinsey.com/mhi/our-insights/closing-the-womens-health-gap-a-1-trillion-dollar-opportunity-to-improve-lives-and-economies",
+    "https://www.ncbi.nlm.nih.gov/books/NBK554410/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK560698/",
+    "https://www.who.int/initiatives/global-breast-cancer-initiative",
+    "https://www.who.int/news-room/events/detail/2023/03/07/default-calendar/who-postpartum-haemorrhage-summit",
+    "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+    "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "25. World Health Organization. (2024). Breast cancer. https:",
+     8
+    ],
+    [
+     "item",
+     1,
+     "26. Arnold, M., et al. (2022, December). Current and future ",
+     24
+    ],
+    [
+     "item",
+     1,
+     "27. Susan G. Komen. (2024). Research: Our research impact. h",
+     11
+    ],
+    [
+     "item",
+     1,
+     "28. Caswell-Jin, J. L., et al. (2024, January 16). Analysis ",
+     25
+    ],
+    [
+     "item",
+     1,
+     "29. World Health Organization. (2021). The Global Breast Can",
+     12
+    ],
+    [
+     "item",
+     1,
+     "30. Goel, M. S., et al. (2023, April 21). Neighborhood disad",
+     21
+    ],
+    [
+     "item",
+     1,
+     "31. Shariff-Marco, S., et al. (2014, May). Impact of neighbo",
+     36
+    ],
+    [
+     "item",
+     1,
+     "32. Ford, N. D., et al. (2022, April 29). Hypertensive disor",
+     32
+    ],
+    [
+     "item",
+     1,
+     "33. Centers for Disease Control and Prevention. (2022, Octob",
+     16
+    ],
+    [
+     "item",
+     1,
+     "34. Clark, S. L., et al. (2023, May). Gestational hypertensi",
+     26
+    ],
+    [
+     "item",
+     1,
+     "35. Brohan, M. P., et al. (2023, September). Hypertensive di",
+     34
+    ],
+    [
+     "item",
+     1,
+     "36. Brown, J. C., Gerhardt, T. E., & Kwon, E. (2023, January",
+     23
+    ],
+    [
+     "item",
+     1,
+     "37. Hwang, J. W., et al. (2015, October). The risk factors t",
+     32
+    ],
+    [
+     "item",
+     1,
+     "38. Koopmans, C. M., et al. (2014, February 14). Prediction ",
+     30
+    ],
+    [
+     "item",
+     1,
+     "39. World Health Organization. (2023). WHO Postpartum Haemor",
+     11
+    ],
+    [
+     "item",
+     1,
+     "40. Ibid.",
+     2
+    ],
+    [
+     "item",
+     1,
+     "41. Abdollahpour, S., et al. (2019, November 7). The needs o",
+     31
+    ],
+    [
+     "item",
+     1,
+     "42. World Health Organization. (2024, April 26). Maternal mo",
+     11
+    ],
+    [
+     "item",
+     1,
+     "43. Romero-Gutiérrez, G., Espitia-Vera, A., Ponce-Ponce de L",
+     57
+    ],
+    [
+     "item",
+     1,
+     "44. World Economic Forum & McKinsey Health Institute. (2024)",
+     25
+    ],
+    [
+     "item",
+     1,
+     "45. Essity. (2024). Closing the menstrual health gap. https:",
+     10
+    ],
+    [
+     "item",
+     1,
+     "46. Chumpalova, P., et al. (2020, January 15). Prevalence an",
+     26
+    ],
+    [
+     "item",
+     1,
+     "47. Guidpally, P., & Sharma, G. (2024). Premenstrual syndrom",
+     14
+    ],
+    [
+     "item",
+     1,
+     "48. Schoep, M. E. (2019). Productivity loss due to menstruat",
+     23
+    ],
+    [
+     "item",
+     1,
+     "49. Reilly T., et al, (2024). The prevalence of premenstrual",
+     23
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "55"
+   ],
+   "watermark": [],
+   "links": [
+    "https://doi.org/10.1007/s10072-012-1054-5",
+    "https://doi.org/10.1007/s10072-020-04643-8",
+    "https://doi.org/10.1007/s10072-022-06178-6",
+    "https://doi.org/10.2471/BLT.21.286254",
+    "https://doi.org/10.3389/fcvm.2022.1008335",
+    "https://effectivehealthcare.ahrq.gov/sites/default/files/pdf/multinational-registries-guide-3rd-ed-addendum_white-paper-2018-1.pdf",
+    "https://iris.who.int/bitstream/handle/10665/371090/WHO-MHP-HPS-EML-2023.02-eng.pdf?sequence=1",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3538128/#R2",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4845482/",
+    "https://pubmed.ncbi.nlm.nih.gov/27017029/",
+    "https://pubmed.ncbi.nlm.nih.gov/30220845/",
+    "https://pubmed.ncbi.nlm.nih.gov/36375827/",
+    "https://wdr2021.worldbank.org/stories/connecting-the-world/",
+    "https://www.healthdata.org/research-analysis/diseases-injuries-risks/factsheets/2021-endometriosis-level-4-disease",
+    "https://www.jmcp.org/doi/10.18553/jmcp.2017.23.7.745",
+    "https://www.mastology.org/wp-content/uploads/2021/01/MAS_2020067_AOP.pdf",
+    "https://www.mckinsey.com/mhi/our-insights/closing-the-womens-health-gap-a-1-trillion-dollar-opportunity-to-improve-lives-and-economies",
+    "https://www.nature.com/articles/d41586-024-00267-6",
+    "https://www.who.int/news-room/fact-sheets/detail/endometriosis",
+    "https://www.yalemedicine.org/conditions/endometriosis#:~:text=Endometriosis%20is%20a%20common%20condition,and%20diagnosis%20(and%20treatment)"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "50. Tadakawa, M., et al. (2016, April 26). The prevalence an",
+     35
+    ],
+    [
+     "item",
+     1,
+     "51. Vashisht A., et al. (2018 September-December ) School ab",
+     26
+    ],
+    [
+     "item",
+     1,
+     "52. Rossi, M. F., et al. (2022, June 8). Sex and gender diff",
+     23
+    ],
+    [
+     "item",
+     1,
+     "53. Pakalnis, A. (2016, February). Migraine and hormones. Se",
+     16
+    ],
+    [
+     "item",
+     1,
+     "54. Rossi, M. F., et al. (2022, June 8). Sex and gender diff",
+     23
+    ],
+    [
+     "item",
+     1,
+     "55. Allais, G., et al. (2012, May 30). Premenstrual syndrome",
+     18
+    ],
+    [
+     "item",
+     1,
+     "56. Allais, G., et al. (2020, August 26). Gender-related dif",
+     18
+    ],
+    [
+     "item",
+     1,
+     "57. World Health Organization. (2023). Endometriosis. https:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "58. DeGroot, L. J. (Ed.). (1989). Endocrinology (vol. 3, 2nd",
+     14
+    ],
+    [
+     "item",
+     1,
+     "59. Horne, A. W., & Missmer, S. A. (2022, November 14). Path",
+     21
+    ],
+    [
+     "item",
+     1,
+     "60. Yale Medicine. (2024). Endometriosis. https://www.yaleme",
+     7
+    ],
+    [
+     "item",
+     1,
+     "61. Macer, M. L., & Taylor, H. (2012, December). Endometrios",
+     29
+    ],
+    [
+     "item",
+     1,
+     "62. Soliman, A. M., et al. (2017, June 26). The effect of en",
+     34
+    ],
+    [
+     "item",
+     1,
+     "63. World Economic Forum & McKinsey Health Institute. (2024)",
+     25
+    ],
+    [
+     "item",
+     1,
+     "64. Dolgin, E. (2024, February 1). Why autoimmune disease is",
+     20
+    ],
+    [
+     "item",
+     1,
+     "65. World Health Organization. (2023, March 24). Endometrios",
+     10
+    ],
+    [
+     "item",
+     1,
+     "66. Institute for Health Metrics and Evaluation. (n.d.). End",
+     19
+    ],
+    [
+     "item",
+     1,
+     "67. World Bank. (2021). Connecting the world. https://wdr202",
+     8
+    ],
+    [
+     "item",
+     1,
+     "68. Zhao, L., et al. (2022). Data gaps towards health develo",
+     26
+    ],
+    [
+     "item",
+     1,
+     "69. World Economic Forum & McKinsey Health Institute analysi",
+     44
+    ],
+    [
+     "item",
+     1,
+     "70. Agency for Healthcare Research and Quality. (2018). Mult",
+     17
+    ],
+    [
+     "item",
+     1,
+     "71. Soares, L. R., Curado, M. P., & Freitas-Junior, R. (2021",
+     29
+    ],
+    [
+     "item",
+     1,
+     "72. The WHO’s Mortality Dashboard and Global Cancer Database",
+     58
+    ],
+    [
+     "item",
+     1,
+     "73. Minja, N. W., et al. (2022, November 10). Cardiovascular",
+     29
+    ],
+    [
+     "item",
+     1,
+     "74. For more details on the methodology behind the CPG analy",
+     17
+    ],
+    [
+     "item",
+     1,
+     "75. World Health Organization. (2023). World Health Organiza",
+     15
+    ],
+    [
+     "item",
+     1,
+     "76. World Economic Forum & McKinsey Health Institute analysi",
+     13
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "56"
+   ],
+   "watermark": [],
+   "links": [
+    "https://acsjournals.onlinelibrary.wiley.com/doi/10.1002/cncr.31954",
+    "https://ascopubs.org/doi/10.1200/GO.24.00015",
+    "https://bmcmedicine.biomedcentral.com/articles/10.1186/s12916-023-03060-w",
+    "https://doi.org/10.1001/jamaoncol.2022.7705",
+    "https://doi.org/10.1007/s10072-022-06178-6",
+    "https://doi.org/10.7759/cureus.9349",
+    "https://equityhealthj.biomedcentral.com/articles/10.1186/s12939-018-0748-6",
+    "https://gh.bmj.com/content/8/6/e012312",
+    "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2819141",
+    "https://nap.nationalacademies.org/catalog/27757/advancing-research-on-chronic-conditions-in-women",
+    "https://orwh.od.nih.gov/our-work/biennial-reports",
+    "https://orwh.od.nih.gov/sites/orwh/files/docs/womens-health-rnd-opportunity-map_2023_508.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8814978/",
+    "https://pubmed.ncbi.nlm.nih.gov/12702615/",
+    "https://pubmed.ncbi.nlm.nih.gov/21507989/",
+    "https://pubmed.ncbi.nlm.nih.gov/33299202/",
+    "https://pubmed.ncbi.nlm.nih.gov/33825997/",
+    "https://worldreport.nih.gov/wrapp/#/",
+    "https://www.mckinsey.com/~/media/McKinsey/Industries/Public%20and%20Social%20Sector/Our%20Insights/Prioritizing%20health%20A%20prescription%20for%20prosperity/MGI_Prioritizing%20Health_Executive%20summary_July%202020.pdf",
+    "https://www.nature.com/articles/d41586-024-02978-2",
+    "https://www.newyorker.com/books/under-review/what-we-still-dont-know-about-periods",
+    "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(24)00408-2/abstract",
+    "https://www.thelancet.com/pb-assets/Lancet/gbd/summaries/diseases/ischaemic-heart-disease.pdf"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "77. This includes for migraine and ischaemic heart disease. ",
+     16
+    ],
+    [
+     "item",
+     1,
+     "78. Author unknown. (2020, December). Accounting for sex and",
+     18
+    ],
+    [
+     "item",
+     1,
+     "79. Thompson, R., et al. (2022, February 2). Renewed rationa",
+     24
+    ],
+    [
+     "item",
+     1,
+     "80. Peters, S. A. E., & Woodward, M. (2023, September 13). A",
+     23
+    ],
+    [
+     "item",
+     1,
+     "81. Khan, M. A., et al. (2020, July 23). Global epidemiology",
+     27
+    ],
+    [
+     "item",
+     1,
+     "82. The Lancet. (2020, October 17). Ischaemic heart disease ",
+     18
+    ],
+    [
+     "item",
+     1,
+     "83. World Economic Forum & McKinsey Health Institute analysi",
+     25
+    ],
+    [
+     "item",
+     1,
+     "84. Rossi, M. F., et al. (2022). Sex and gender differences ",
+     21
+    ],
+    [
+     "item",
+     1,
+     "85. World Economic Forum & McKinsey Health Institute analysi",
+     10
+    ],
+    [
+     "item",
+     1,
+     "86. National Institutes of Health, Office of Research on Wom",
+     19
+    ],
+    [
+     "item",
+     1,
+     "87. Kim, J., & Scialli, A. (2011, July). Thalidomide: The tr",
+     25
+    ],
+    [
+     "item",
+     1,
+     "88. Miller, E. C., & Vollbracht, S. (2021, April 7). Neurolo",
+     28
+    ],
+    [
+     "item",
+     1,
+     "89. Wilson, B. J., et al. (2003, April 19). Hypertensive dis",
+     30
+    ],
+    [
+     "item",
+     1,
+     "90. National Academies of Medicine. (2024). Advancing resear",
+     14
+    ],
+    [
+     "item",
+     1,
+     "91. World Economic Forum and McKinsey Health Institute analy",
+     14
+    ],
+    [
+     "item",
+     1,
+     "92. Diabetes was chosen as a comparator here due to its prev",
+     52
+    ],
+    [
+     "item",
+     1,
+     "93. World RePORT database. Retrieved June 2024 from https://",
+     9
+    ],
+    [
+     "item",
+     1,
+     "94. Some funding was historically allocated specifically to ",
+     36
+    ],
+    [
+     "item",
+     1,
+     "95. AlSayyad, Yasmine. (2023, 12 April). What we still don’t",
+     17
+    ],
+    [
+     "item",
+     1,
+     "96. Ibid.",
+     2
+    ],
+    [
+     "item",
+     1,
+     "97. Wang, Z., et al. (2024, May 29). Menarche and time to cy",
+     29
+    ],
+    [
+     "item",
+     1,
+     "98. Hendrik, E., Baker, J., & Helvie, M. (2019, February 11)",
+     22
+    ],
+    [
+     "item",
+     1,
+     "99. Ledford, H. (2024, September 23). Budget cuts hit world’",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "100. Hoskins, K. F., et al. (2023, February 16). Association",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "101. Al Sukhun, S. A., et al. (2024, March 14). Global equit",
+     22
+    ],
+    [
+     "item",
+     2,
+     "10. https://ascopubs.org/doi/10.1200/GO.24.00015",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "102. McKinsey Global Institute. (2020, July). Prioritizing h",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "103. Leone, T., Brown, M., & Gemmill, A. (2023). Secular tre",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "104. Zarocostas, J. (2024). Renewed calls to scale-up cervic",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "105. Alemayehu, C., Mitchell, G., & Nikles, J. (2018, March ",
+     32
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "57"
+   ],
+   "watermark": [],
+   "links": [
+    "https://aacrjournals.org/cancerpreventionresearch/article/14/6/627/666489/Estimating-the-Breast-Cancer-Burden-in-Germany-and",
+    "https://aspe.hhs.gov/reports/access-utilization-new-antidepressant-antipsychotic-medications ",
+    "https://doi.org/10.1007/s00330-022-08617-6",
+    "https://doi.org/10.1080/21645515.2019.1593727",
+    "https://heart.bmj.com/content/102/14/1142",
+    "https://main.icmr.nic.in/sites/default/files/guidelines/Breast_Cancer.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5131730/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8771914/#:~:text=A%20wider%20variety%20of%20contraceptives,for%20ischaemic%20stroke%20in%20women",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8864323/",
+    "https://pubmed.ncbi.nlm.nih.gov/23674318/",
+    "https://pubmed.ncbi.nlm.nih.gov/30711122/",
+    "https://pubmed.ncbi.nlm.nih.gov/33507236/",
+    "https://pubmed.ncbi.nlm.nih.gov/33627312/",
+    "https://pubmed.ncbi.nlm.nih.gov/38270900/",
+    "https://pubmed.ncbi.nlm.nih.gov/38466028/",
+    "https://www.health.harvard.edu/blog/health-disparities-and-headache-treatment-202202152685",
+    "https://www.healthdata.org/research-analysis/library/global-burden-disease-2021-findings-gbd-2021-study",
+    "https://www.mckinsey.com/mhi/our-insights/closing-the-womens-health-gap-a-1-trillion-dollar-opportunity-to-improve-lives-and-economies",
+    "https://www.mckinsey.com/mhi/our-insights/health-related-climate-adaptation-how-to-innovate-and-scale-global-action-for-local-needs",
+    "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+    "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(24)00408-2/abstract",
+    "https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(22)00241-8/fulltext",
+    "https://www.unicef.org/stories/fast-facts-hpv-cervical-cancer#:~:text=Cervical%20cancer%20has%20an%20overwhelmingly,ever%20screened%20for%20cervical%20cancer",
+    "ttps://www.jacc.org/doi/10.1016/j.jacc.2017.05.024"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "106. Wells, J. C., et al. (2021, March 1). An analysis of co",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "107. Hamel, L. M., et al. (2016, December 1). Barriers to cl",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "108. Kwiatkowski, K., Coe, K., Bailar, J. C., & Swanson, G. ",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "109. Institute for Health Metrics and Evaluation. (2021, May",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "110. World Economic Forum & McKinsey Health Institute. (2024",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "111. UNICEF. (2024). 5 fast facts about HPV and cervical can",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "112. Zarocostas, J. (2024). Renewed calls to scale-up cervic",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "113. Djibril, M., et al. (2022, June 1). Prevalence and dete",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "114. Bruni, L., et al. (2022). Cervical cancer screening pro",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "115. Bairey Merz, C. N., et al. (2017, July). Knowledge, att",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "116. Khamis, R.Y., Ammari, T., & Mikhail, G. W. (2016). Gend",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "117. Rizzoli, P. (2022, February 15). Health disparities and",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "118. U.S. Department of Health and Human Services. (1999, De",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "119. Charles, A. C., et al. (2024, April). Calcitonin gene-r",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "120. Verhaak, A. M. S., et al. (2020, January 20). Migraine ",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "121. Indian Council of Medical Research. (n.d.). Breast canc",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "122. American Association for Cancer Research. (2021). Estim",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "123. Mann, R. M., et al. (2022). Breast cancer screening in ",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "124. McKinsey & Company. (2024). Health-related climate adap",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "125. Kunda, N. K., et al. (2019). Evaluation of the thermal ",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "126. Mittra, I., et al. (2021, February). Effect of screenin",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "127. Gawande, A. (2007, December 2). The checklist. The New ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "128. Allen, J. T. (2024, February 1). Effective menopause ed",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "129. Kling, J. M., et al. (2019, February). Menopause manage",
+     31
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "58"
+   ],
+   "watermark": [],
+   "links": [
+    "https://ascopubs.org/doi/full/10.1200/JCO.2017.73.7932",
+    "https://doi.org/10.1016/j.gore.2022.101041",
+    "https://doi.org/10.1016/j.jacc.2022.01.057",
+    "https://doi.org/10.1159/000336325",
+    "https://pubmed.ncbi.nlm.nih.gov/20350642/",
+    "https://pubmed.ncbi.nlm.nih.gov/32040143/",
+    "https://pubmed.ncbi.nlm.nih.gov/36375827/",
+    "https://pubmed.ncbi.nlm.nih.gov/36690310/",
+    "https://pubmed.ncbi.nlm.nih.gov/37137590/",
+    "https://pubmed.ncbi.nlm.nih.gov/38020939/",
+    "https://pubmed.ncbi.nlm.nih.gov/38166240/",
+    "https://www.ajpmonline.org/article/S0749-3797(23)00202-7/fulltext",
+    "https://www.commonwealthfund.org/publications/issue-briefs/2024/jun/insights-us-maternal-mortality-crisis-international-comparison",
+    "https://www.degruyter.com/document/doi/10.1515/ijamh-2019-0179/html",
+    "https://www.jacc.org/doi/abs/10.1016/j.jacadv.2024.101252",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8315408/#bib38https://www.thelancet.com/journals/lanepe/article/PIIS2666-7762(23)00165-5/fulltext",
+    "https://www.sciencedirect.com/science/article/abs/pii/S1083318822002224",
+    "https://www.sciencedirect.com/science/article/abs/pii/S2589933323000800",
+    "https://www.sciencedirect.com/science/article/pii/S2352578924000043",
+    "https://www.thelancet.com/journals/lanepe/article/PIIS2666-7762(23)00165-5/fulltext",
+    "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "130. Sullender, R. T., et al. (2023, November 20). Perceptio",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "131. Vesco, K. K., et al. (2024, Feb 1). Resident training t",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "132. Horne, A. W., & Missmer, S. A. (2022, November 14). Pat",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "133. Singer, M. R., et al. (2020, March 11). Pediatricians’ ",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "134. Topcu, E. G., et al. (2023, February). Postgraduate tra",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "135. Lind, M., et al. (2020, April 1). Worldwide secular tre",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "136. Sørensen, K., et al. (2012, April 12). Recent secular t",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "137. World Economic Forum & McKinsey Health Institute. (2024",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "138. Jemal, A., et al. (2017, October 16). Factors that cont",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "139. Spencer, J. C., et al. (2023, October). Racial and ethn",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "140. Boitano, T. K. L., et al. (2022, August). Increased dis",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "141. Tjokroprawiro, B. A., et al. (2024, February). The chal",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "142. Suman, S., Pravalika, J., Manjula, P., & Farooq, U. (20",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "143. Phase 3 clinical trials compare the effectiveness and s",
+     58
+    ],
+    [
+     "paragraph",
+     0,
+     "144. Sawano, M., et al. (2023). Sex difference in outcomes o",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "145. The Lancet. (2023, October). Navigating disparities in ",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "146. Romeo, B., et al. (2024, September 2025). Sex dispariti",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "147. Kiran, G., et al. (2020, July 17). Escalating ischaemic",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "148. Commonwealth Fund. (2024, June 4). Insights into the U.",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "149. World Health Organization. (2024, April 26). Maternal m",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "150. Callaghan, W. M., Kuklina, E. V., & Berg, C. J. (2010, ",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "151. Guan, C. S., et al. (2023). Racial disparities in care ",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "152. Commonwealth Fund. (2024, June 4). Insights into the U.",
+     18
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "59"
+   ],
+   "watermark": [],
+   "links": [
+    "https://academic.oup.com/jnci/article/116/4/497/7510859",
+    "https://arpa-h.gov/engage-and-transition/sprint",
+    "https://espen.afro.who.int/updates-events/updates/investment-round-2024-strengthening-health-financing-in-africa#:~:text=Moreover%2C%20Roche%20Africa%20pledged%20USD,funding%20for%20mental%20health%20initiatives",
+    "https://everymothercounts.org/",
+    "https://healthcareasiamagazine.com/healthcare/news/australia-allocates-24m-improve-womens-health-literacy#:~:text=Three%20organisations%20will%20receive%20funding,barriers%20to%20accessing%20health%20information",
+    "https://jamanetwork.com/journals/jamaoncology/fullarticle/2766567",
+    "https://med.stanford.edu/cvi/mission/news_center/articles_announcements/2023/why-more-women-should-lead-clinical-trials.html",
+    "https://pubmed.ncbi.nlm.nih.gov/26853214/",
+    "https://pubmed.ncbi.nlm.nih.gov/31364065/",
+    "https://pubmed.ncbi.nlm.nih.gov/38563161/",
+    "https://washdata.org/reports/jmp-2024-wash-schools",
+    "https://www.defense.gov/News/Releases/Release/Article/3913913/dod-commits-500-million-for-womens-health-research-supports-better-care-for-all/",
+    "https://www.essity.com/Images/MenopauseStudy-WomenWhoAreInpostMenopause-Summary-11%20markets_tcm339-166174.pdf",
+    "https://www.hsph.harvard.edu/applewomenshealthstudy/",
+    "https://www.mckinsey.com/industries/healthcare/our-insights/patients-struggle-with-unmet-basic-needs-medical-providers-can-help",
+    "https://www.nature.com/articles/s41591-024-03069-5#Sec2",
+    "https://www.nature.com/articles/s41598-024-62820-7",
+    "https://www.nhsconfed.org/news/economic-case-investing-womens-health-services-revealed",
+    "https://www.nytimes.com/2024/05/28/opinion/melinda-french-gates-reproductive-rights.html ",
+    "https://www.pivotalventures.org/articles/action-for-womens-health",
+    "https://www.sciencedirect.com/science/article/pii/S096007602400030X?via%3Dihub#:~:text=Androgens%20in%20endometriosis%20could%20have,ultimately%20lead%20to%20tumor%20formation",
+    "https://www.usaforunfpa.org/left-in-the-dark-how-period-taboos-put-women-and-girls-at-risk/",
+    "https://www.whitehouse.gov/briefing-room/presidential-actions/2024/03/18/executive-order-on-advancing-womens-health-research-and-innovation/"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "153. Graboyes, E. M., et al. (2024, January 4). Intervention",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "154. Berchuck, J. E., et al. (2020, June 4). Association of ",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "155. Lim, J. N., & Ojo, A. A. (2017, January). Barriers to u",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "156. Essity. (n.d.). Menopause study summary. https://www.es",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "157. United Nations Population Fund. (2024). Left in the dar",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "158. French Gates, M. (2024, May 28). Melinda French Gates: ",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "159. The White House. (2024, March 18). Executive Order on a",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "160. U.S. Department of Defense. (2024, September 23). DoD c",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "161. ESPEN. (2024, August 27). Investment round 2024. Streng",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "162. Healthcare Asia. (2024). Australia allocates $2.4m to i",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "163. Pivotal Ventures. (2024, November). Action for women’s ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "164. ARPA-H. (2024, November). Sprint for women’s health. ht",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "165. NHS Confederation. (2024, October 2). The economic case",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "166. Gjorgoska, M., & Lanisnik Rizner, T. (2024, May). The e",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "167. Stanford University. (2023, March 24). Why more women s",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "168. United Nations International Children’s Emergency Fund.",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "169. McKinsey & Company. (2022, April 1). Patients struggle ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "170. Harvard T.H. Chan School of Public Health. (2024). Appl",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "171. Every Mother Counts. (n.d.). Pregnancy and childbirth s",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "172. Honigberg, M. C., et al, (2924, June 8). Coronary micro",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "173. Russell, J. K., Jones, C. K., & Newhouse, P. A. (2019, ",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "174. Mosconi, L., et al. (2024, June 24). In vivo brain estr",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "175. Ibid.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "176. Williams, E. V., et al. (2024, June 6). A cost-effectiv",
+     31
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "60"
+   ],
+   "watermark": [],
+   "links": [
+    "https://bmcmedicine.biomedcentral.com/articles/10.1186/s12916-023-03060-w",
+    "https://bmcpregnancychildbirth.biomedcentral.com/articles/10.1186/s12884-023-05664-9",
+    "https://d2e9sck8yc9g7g.cloudfront.net/wp-content/uploads/2019/09/06103843/Women-Count-2022-FINAL.pdf",
+    "https://data.who.int/indicators/i/F835E3B/1772666",
+    "https://hbr.org/2021/04/research-adding-women-to-the-c-suite-changes-how-companies-think  ",
+    "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1003884",
+    "https://mhealth.jmir.org/2020/10/e17377",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8814978/",
+    "https://pubmed.ncbi.nlm.nih.gov/29216895/",
+    "https://pubmed.ncbi.nlm.nih.gov/33299202/",
+    "https://touch-aed8ef.webflow.io/m-mama",
+    "https://www.europeanjournalofmidwifery.eu/Midwives-views-towards-women-using-mHealth-and-eHealth-to-self-monitor-their-pregnancy,126625,0,2.html",
+    "https://www.mckinsey.com/featured-insights/diversity-and-inclusion/diversity-matters-even-more-the-case-for-holistic-impact",
+    "https://www.mckinsey.com/featured-insights/diversity-and-inclusion/women-in-the-workplace",
+    "https://www.mckinsey.com/~/media/mckinsey/mckinsey%20health%20institute/our%20insights/closing%20the%20womens%20health%20gap%20a%201%20trillion%20dollar%20opportunity%20to%20improve%20lives%20and%20economies/closing-the-womens-health-gap-technical-appendi",
+    "https://www.nature.com/nature-index/news/three-reasons-to-share-your-research-science-failures",
+    "https://www.npr.org/2024/05/28/g-s1-1310/menstruation-menstrual-education-periods-stigma",
+    "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(19)32973-3/abstract",
+    "https://www.unfpa.org/sites/default/files/pub-pdf/Policy%20Paper.pdf",
+    "https://www.who.int/europe/publications/i/item/WHO-EURO-2022-6810-46576-67595",
+    "https://www.who.int/teams/ncds/surveillance/monitoring-capacity/ncdccs",
+    "https://www3.weforum.org/docs/WEF_GGGR_2024.pdf"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "177. Hoffman, M. K., et al. (2020, January 25). Low-dose asp",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "178. m-mama is a collaboration between Touch Health and the ",
+     54
+    ],
+    [
+     "paragraph",
+     0,
+     "179. World Health Organization, 2022. Equity within digital ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "180. Brusniak, K., et al. (2020, October 14). Challenges in ",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "181. Gurol-Urganci I., et al. ( 2022, January 10). Obstetric",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "182. Vickery, M., et al. (2020, September). Midwives’ views ",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "183. United Nations Population Fund. (2024, May 30). Advanci",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "184. World Economic Forum. (2024, June). Global gender gap 2",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "185. McKinsey & Company. (2024, September 17). Women in the ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "186. Liu, H., Wei, J., & Zhang, L. (2021, April 6). Research",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "187. McKinsey & Company. (2023, December 5). Diversity matte",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "188. McDonagh, M., & Fitzsimons, L. (2022, December 7). Wome",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "189. Mason, L., et al. (2017, December 8). “We do not know”:",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "190. Schreiber, M. (2024, May 28). Teaching girls (and boys)",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "191. For the full methodology on how the economic impact is ",
+     44
+    ],
+    [
+     "paragraph",
+     0,
+     "192. High-income country (HIC) archetypes: Germany, Japan, S",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "193. Nature Editorial Board. (2020). Accounting for sex and ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "194. Thompson, K., Vassallo, A., Finfer, S. & Woodward, M. (",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "195. Peters, S. A. E., & Woodward, M. (2023). A roadmap for ",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "196. Conroy, G. (2020). Three reasons to share your research",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "197. Fikre, K., Gubbels, G., Teklesilasie, W, & Gerards, S. ",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "198. World Health Organization (WHO). (2024. April 26). Prop",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "199. WHO. (n.d.). NCD country capacity survey. Retrieved Jul",
+     13
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Blueprint to Close the Women’s Health Gap: How to Improve Lives and Economies for All",
+    "61"
+   ],
+   "watermark": [],
+   "links": [
+    "https://immunizationdata.who.int/global/wiise-detail-page/human-papillomavirus-(hpv)-vaccination-coverage",
+    "https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(22)00241-8/fulltext",
+    "https://www.who.int/publications/i/item/9789240030824"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "200. In November 2022, the Turkish Ministry of Health announ",
+     66
+    ],
+    [
+     "paragraph",
+     0,
+     "201. WHO. (n.d.). Human papillomavirus (HPV) vaccination cov",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "202. WHO. (2021). WHO guideline for screening and treatment ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "203. Bruni, L., et al. (2022). Cervical cancer screening pro",
+     33
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "www.weforum.org"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "The World Economic Forum, committed to improving the state o",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "The Forum engages the foremost political, business and other",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "World Economic Forum 91–93 route de la Capite CH-1223 Cologn",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Tel.: +41 (0) 22 869 1212 Fax: +41 (0) 22 786 2744 contact@w",
+     13
+    ]
+   ]
+  }
+ ]
+}

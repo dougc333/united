@@ -1,0 +1,2861 @@
+{
+ "document_id": "12026-Understanding-Medicare-Advantage-Plans",
+ "source": "pdfs/www.medicare.gov/Pubs/pdf/12026-Understanding-Medicare-Advantage-Plans.pdf",
+ "status": "draft-unreviewed",
+ "pages": 32,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://www.medicare.gov"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Understanding",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "Medicare Advantage",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Plans",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "This official government booklet tells you:",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• How Medicare Advantage Plans are different from Original M",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• How Medicare Advantage Plans work",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• How you can join a Medicare Advantage Plan",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "Medicare.gov",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Table of contents",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "1 Section 1: Medicare Coverage Options",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "6 Section 2: About Medicare Advantage Plans",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "14 Section 3: Types of Medicare Advantage Plans",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "23 Section 4: More Information",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "25 CMS Accessible Communications",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "26 Nondiscrimination Notice",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Section 1: Medicare Coverage Options 1",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Section 1:",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Medicare Coverage Options",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "When you first sign up for Medicare and during certain times",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "There are 2 main ways to get Medicare:",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Original Medicare includes Medicare Part A (Hospital Insur",
+     49
+    ],
+    [
+     "item",
+     1,
+     "• Medicare Advantage (also known as “Part C”) is a Medicare-",
+     49
+    ],
+    [
+     "paragraph",
+     0,
+     "Your decision about how to get Medicare affects how much you",
+     24
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "2 Section 1: Medicare Coverage Options",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "What are the differences between Original Medicare",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "and Medicare Advantage?",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Original Medicare",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Original Medicare includes Medicare Part A (Hospital Insur",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• You can join a separate Medicare drug plan to get Medicare",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• You can use any doctor or hospital that takes Medicare, an",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• You can also shop for and buy supplemental coverage that h",
+     20
+    ],
+    [
+     "heading",
+     2,
+     "Part B",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "You can add:",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Part D",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "You can also add:",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Supplemental",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "coverage",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "It can help pay some costs that Original Medicare doesn’t. T",
+     35
+    ],
+    [
+     "heading",
+     2,
+     "Medicare Advantage",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "(also known as Part C)",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• Medicare Advantage is an alternative to Original Medicare ",
+     38
+    ],
+    [
+     "item",
+     2,
+     "• You may need to use doctors in its network and get approva",
+     18
+    ],
+    [
+     "item",
+     2,
+     "• Usually have different out-of-pocket costs than Original M",
+     25
+    ],
+    [
+     "item",
+     2,
+     "• Most plans offer extra benefits that Original Medicare doe",
+     16
+    ],
+    [
+     "heading",
+     2,
+     "Part B",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Most plans include:",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Part D",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Some extra benefits",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Section 1: Medicare Coverage Options 3",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "At a glance: Original Medicare vs. Medicare Advantage Plan",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "Doctor & hospital choice",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Original Medicare",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "You can use any doctor or hospital that takes Medicare, anyw",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "* Includes the 50 states, the District of",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Medicare Advantage (Part C)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "You may need to use doctors and other providers who are in t",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Columbia, Puerto Rico, the U.S. Virgin Islands, emergency co",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "In most cases, you don’t need a referral to You may need to ",
+     23
+    ],
+    [
+     "heading",
+     2,
+     "Cost",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Original Medicare Medicare Advantage (Part C)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "For Part B-covered services, you usually Out-of-pocket costs",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "is called your coinsurance.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "You pay the monthly premium for Part B. If you choose to joi",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "There’s no yearly limit on what you pay out of pocket, unles",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "You can choose to buy Medigap to help pay your out-of-pocket",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "You pay the monthly Part B premium and may also have to pay ",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "Plans have a yearly limit on what you pay for covered Part A",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "You can’t buy Medigap to cover your out- of-pocket costs. Ho",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "former employer or union, or Medicaid (if you qualify). qual",
+     10
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "4 Section 1: Medicare Coverage Options",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "At a glance: Original Medicare vs. Medicare Advantage Plan",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "Coverage",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Original Medicare",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Original Medicare covers most medically necessary services a",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "In most cases, you don’t need approval (prior authorization)",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "You can join a separate Medicare drug plan to get Medicare d",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "Medicare Advantage (Part C)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Plans must cover all medically necessary services that Origi",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "You may need to get approval (prior authorization) from your",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Most Medicare Advantage Plans include Part D and you don’t n",
+     18
+    ],
+    [
+     "heading",
+     2,
+     "Foreign Travel",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Original Medicare",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Original Medicare generally doesn’t cover medical care outsi",
+     29
+    ],
+    [
+     "heading",
+     4,
+     "Medicare Advantage (Part C)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Plans generally don’t cover medical care outside the U.S. So",
+     28
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://content.naic.org/state-insurance-departments",
+    "https://www.medicare.gov/health-drug-plans/medigap",
+    "https://www.medicare.gov/publications"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Section 1: Medicare Coverage Options 5",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "What if I have a Medicare Supplement Insurance (Medigap)",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "policy?",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare Supplement Insurance (Medigap) is extra insurance y",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "If you’re in a Medicare Advantage Plan, it’s illegal for any",
+     92
+    ],
+    [
+     "heading",
+     4,
+     "Trial right to buy Medigap",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "If you join a Medicare Advantage Plan for the first time and",
+     52
+    ],
+    [
+     "item",
+     1,
+     "• If you had a Medigap policy before you joined a Medicare A",
+     63
+    ],
+    [
+     "item",
+     1,
+     "• Some states provide additional special rights to buy a Med",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "If you want to cancel your Medigap policy, contact your Medi",
+     63
+    ],
+    [
+     "paragraph",
+     0,
+     "Medigap plans sold to people who are new to Medicare on or a",
+     41
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "6 Section 2: About Medicare Advantage Plans",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "Section 2:",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "About Medicare Advantage",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "Plans",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "What are Medicare Advantage Plans?",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare Advantage Plans are another way to get your Medicar",
+     94
+    ],
+    [
+     "paragraph",
+     0,
+     "If you join a Medicare Advantage Plan you’ll still have Medi",
+     44
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Section 2: About Medicare Advantage Plans 7",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "You must use the card from your Medicare Advantage Plan to g",
+     51
+    ],
+    [
+     "heading",
+     2,
+     "What do Medicare Advantage Plans cover?",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare Advantage Plans give almost all of your Part A and ",
+     64
+    ],
+    [
+     "paragraph",
+     0,
+     "With a Medicare Advantage Plan, you may have coverage for th",
+     67
+    ],
+    [
+     "heading",
+     2,
+     "How do Medicare Advantage Plans work?",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "When you join a Medicare Advantage Plan, Medicare pays a fix",
+     159
+    ],
+    [
+     "heading",
+     4,
+     "Medicare drug coverage (Part D)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Most Medicare Advantage Plans include Medicare drug coverage",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "However, if you join a Health Maintenance Organization (HMO)",
+     33
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://www.medicare.gov/basics/costs/medicare-costs",
+    "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "8 Section 2: About Medicare Advantage Plans",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Note: If you’re in a plan that doesn’t offer drug coverage, ",
+     55
+    ],
+    [
+     "heading",
+     2,
+     "What are my costs?",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Each year, Medicare Advantage Plans set the amount you must ",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "In certain situations, Medicare Advantage Plans with drug co",
+     80
+    ],
+    [
+     "paragraph",
+     0,
+     "When calculating your out-of-pocket costs in a Medicare Adva",
+     20
+    ],
+    [
+     "item",
+     1,
+     "• The type of health care services you need and how often yo",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• Whether your doctors and/or suppliers are in the plan’s ne",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• If you’re in a PPO, PFFS, or MSA Plan, whether your doctor",
+     50
+    ],
+    [
+     "item",
+     1,
+     "• Whether you may need to get approval (prior authorization)",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• Whether the plan offers extra benefits (in addition to Ori",
+     26
+    ],
+    [
+     "item",
+     1,
+     "• Whether you have Medicaid or get help from your state thro",
+     43
+    ],
+    [
+     "item",
+     1,
+     "• The maximum out-of-pocket limit set by your plan, includin",
+     18
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Section 2: About Medicare Advantage Plans 9",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "What’s the difference between a coinsurance, a copayment, a ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Coinsurance: An amount you may be required to pay as your sh",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Copayment: An amount you may be required to pay as your shar",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Deductible: The amount you must pay for health care or presc",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "Maximum Out-of-Pocket Limit: A yearly limit on what you pay ",
+     44
+    ],
+    [
+     "heading",
+     4,
+     "More cost details from each plan",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "If you join a Medicare Advantage Plan, review these notices ",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• Annual Notice of Change: Includes any changes in coverage,",
+     34
+    ],
+    [
+     "item",
+     1,
+     "• Evidence of Coverage: Gives you details about what the pla",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "Network: Facilities, providers, and suppliers that have a co",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "Organization determination: A decision you, your representat",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "A representative is someone you can appoint to help you. You",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "Based on your health needs, you, your representative, or you",
+     47
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "10 Section 2: About Medicare Advantage Plans",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Plan-directed care: If an in-network provider refers you for",
+     56
+    ],
+    [
+     "paragraph",
+     0,
+     "Prior authorization: A decision you or your provider can get",
+     55
+    ],
+    [
+     "heading",
+     2,
+     "Who can join a Medicare Advantage Plan?",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "To join a Medicare Advantage Plan, you must:",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Have Part A and Part B.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Live in the plan’s service area.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Be a U.S. citizen or lawfully present in the U.S.",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "What if I have a pre-existing condition?",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "You can join a Medicare Advantage Plan even if you have a pr",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "What if I have End-Stage Renal Disease (ESRD)?",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "You can join a Medicare Advantage Plan even if you have ESRD",
+     117
+    ],
+    [
+     "heading",
+     4,
+     "What if I have other coverage?",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Talk to your employer, union, or other benefits administrato",
+     112
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Section 2: About Medicare Advantage Plans 11",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "When can I join, switch, or drop a Medicare Advantage",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "Plan?",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "You can only join, switch, or drop a Medicare Advantage Plan",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Open Enrollment Period: Between October 15 and December 7 ea",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare Advantage Open Enrollment Period: Between January 1",
+     29
+    ],
+    [
+     "item",
+     1,
+     "• Switch to another Medicare Advantage Plan (with or without",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Drop your Medicare Advantage Plan and return to Original M",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "During the Medicare Advantage Open Enrollment Period, if you",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Switch to a Medicare Advantage Plan.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Join a Medicare drug plan.",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Switch from one Medicare drug plan to another.",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "You can only make one change during the Medicare Advantage O",
+     67
+    ],
+    [
+     "paragraph",
+     0,
+     "Initial Enrollment Period: When you first become eligible fo",
+     64
+    ],
+    [
+     "paragraph",
+     0,
+     "If you sign up for Medicare during the first 3 months of you",
+     54
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://www.medicare.gov/plan-compare",
+    "https://www.medicare.gov/special-enrollment-periods",
+    "https://www.ssa.gov/medicare/sign-up"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "12 Section 2: About Medicare Advantage Plans",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "If you join a Medicare Advantage Plan the month you turn 65,",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "If you sign up during the last 3 months of your Initial Enro",
+     28
+    ],
+    [
+     "heading",
+     4,
+     "Switching to another plan during your Initial Enrollment Per",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "If you join a Medicare Advantage Plan during your Initial En",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "If you have Part A coverage and you get Part B for the first",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "If you’re under 65 and have a disability, you’ll automatical",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Special Enrollment Period: In most cases, if you join a Medi",
+     88
+    ],
+    [
+     "paragraph",
+     0,
+     "You may also qualify for a Special Enrollment Period to join",
+     61
+    ],
+    [
+     "heading",
+     2,
+     "How can I join a Medicare Advantage Plan?",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Not all Medicare Advantage Plans work the same way. Before y",
+     48
+    ],
+    [
+     "item",
+     1,
+     "• Visiting Medicare.gov/plan-compare and searching by ZIP co",
+     59
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Section 2: About Medicare Advantage Plans 13",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Calling the plan you want to join, or visiting the plan’s ",
+     21
+    ],
+    [
+     "item",
+     1,
+     "• Filling out a paper enrollment form. Contact the plan to g",
+     30
+    ],
+    [
+     "item",
+     1,
+     "• Calling 1-800-MEDICARE (1-800-633-4227). TTY users can cal",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "When you’re ready to join a Medicare Advantage Plan, you’ll ",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• Your Medicare Number",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• The date your Medicare Part A and/or Part B coverage start",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Remember, when you join a Medicare Advantage Plan, in most c",
+     44
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://www.medicare.gov/plan-compare/#/?year=2024&lang=en"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "14 Section 3: Types of Medicare Advantage Plans",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "Section 3:",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Types of Medicare Advantage",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Plans",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "There are different types of Medicare Advantage Plans:",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Health Maintenance Organization (HMO) Plan: Go to page 15.",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• HMO Point-of-Service (HMOPOS) Plan: Go to page 15.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Preferred Provider Organization (PPO) Plan: Go to page 15.",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Private Fee-for-Service (PFFS) Plan: Go to page 16.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Special Needs Plan (SNPs): Go to page 17.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Medical Savings Account (MSA) Plan: Go to page 19.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "The area where you live might have all, some, or none of the",
+     52
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Section 3: Types of Medicare Advantage Plans 15",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Health Maintenance Organization (HMO) Plan",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "A type of Medicare Advantage Plan that generally gives healt",
+     77
+    ],
+    [
+     "paragraph",
+     0,
+     "Can I get my health care from any doctor, other health care ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "No. You generally must get your care and services from docto",
+     76
+    ],
+    [
+     "paragraph",
+     0,
+     "If you get non-emergency health care outside the plan’s netw",
+     89
+    ],
+    [
+     "heading",
+     4,
+     "Do these plans cover prescription drugs?",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "In most cases, yes. If you’re planning to join an HMO and wa",
+     46
+    ],
+    [
+     "heading",
+     4,
+     "Preferred Provider Organization (PPO) Plan",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "A type of Medicare Advantage Plan that has a network of doct",
+     53
+    ],
+    [
+     "paragraph",
+     0,
+     "Can I get my health care from any doctor, other health care ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Yes. You can also use out‑of‑network providers for covered s",
+     46
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "16 Section 3: Types of Medicare Advantage Plans",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Before you get services from an out-of-network provider, you",
+     44
+    ],
+    [
+     "heading",
+     4,
+     "Do these plans cover prescription drugs?",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "In most cases, yes. If you’re planning to join a PPO Plan an",
+     48
+    ],
+    [
+     "heading",
+     4,
+     "Private Fee-for-Service (PFFS) Plan",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "A type of Medicare Advantage Plan offered by a private healt",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "Can I get my health care from any doctor, other health care ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "You can go to any Medicare-approved doctor, other health car",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "If you join a PFFS Plan that has a network, you can also use",
+     81
+    ],
+    [
+     "paragraph",
+     0,
+     "If your provider doesn’t agree to the plan’s terms and condi",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "Note: A PFFS Plan may also allow “balance billing,” which me",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "If your plan allows balance billing, you may have to pay bot",
+     30
+    ],
+    [
+     "heading",
+     4,
+     "Do these plans cover prescription drugs?",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Sometimes. If your PFFS Plan doesn’t offer Medicare drug cov",
+     25
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Section 3: Types of Medicare Advantage Plans 17",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Special Needs Plan (SNP)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Special Needs Plans give benefits and services to people wit",
+     67
+    ],
+    [
+     "item",
+     1,
+     "• Chronic condition SNP (or C-SNP): You have one or more spe",
+     18
+    ],
+    [
+     "item",
+     2,
+     "• Cancer",
+     2
+    ],
+    [
+     "item",
+     2,
+     "• Certain autoimmune disorders",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Certain cardiovascular disorders",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Certain chronic and disabling mental health conditions",
+     8
+    ],
+    [
+     "item",
+     2,
+     "• Certain chronic gastrointestinal diseases",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• Certain chronic lung disorders",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• Certain neurological disorders",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Certain severe hematological disorders",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• Chronic alcohol use disorder and other substance use disor",
+     10
+    ],
+    [
+     "item",
+     2,
+     "• Chronic heart failure",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Chronic kidney disease and End-Stage Renal Disease (ESRD)",
+     9
+    ],
+    [
+     "item",
+     2,
+     "• Dementia",
+     2
+    ],
+    [
+     "item",
+     2,
+     "• Diabetes mellitus",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• HIV/AIDS",
+     2
+    ],
+    [
+     "item",
+     2,
+     "• Stroke",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Institutional SNP (or I-SNP): You live in the community bu",
+     39
+    ],
+    [
+     "item",
+     2,
+     "• Intermediate care facility",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Long-term care hospital",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Nursing facility",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Psychiatric hospital",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Rehabilitation hospital",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Skilled nursing facility",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Swing bed hospital",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Other facility that offers similar long-term health care s",
+     27
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "18 Section 3: Types of Medicare Advantage Plans",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Dual Eligible SNP (or D-SNP): You’re eligible for both Med",
+     64
+    ],
+    [
+     "item",
+     2,
+     "• Give you one member ID card that works for both your Medic",
+     16
+    ],
+    [
+     "item",
+     2,
+     "• Offer a single health risk assessment that covers both pro",
+     11
+    ],
+    [
+     "item",
+     2,
+     "• Provide you with a care coordinator or case manager to hel",
+     39
+    ],
+    [
+     "item",
+     2,
+     "• Have one appeals and grievance process that lets you file ",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "Plan availability varies by:",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Geographic location (state and county).",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Which SNP types or chronic conditions the plan covers.",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Enrollment periods and other requirements.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "You can only stay enrolled in an SNP if you continue to meet",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "SNPs are either PPO, HMO, or HMOPOS plan types, and cover th",
+     101
+    ],
+    [
+     "paragraph",
+     0,
+     "Can I get my health care from any doctor, other health care ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "If your SNP is also an HMO, you generally must get your care",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "However, if your SNP is also a PPO, then you may get service",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "SNPs typically have specialists in the diseases or condition",
+     71
+    ],
+    [
+     "heading",
+     4,
+     "Do these plans cover prescription drugs?",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Yes. All SNPs must include Medicare drug coverage (Part D).",
+     10
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Section 3: Types of Medicare Advantage Plans 19",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Medicare Medical Savings Account (MSA) Plan",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare Medical Savings Account (MSA) Plans combine a high-",
+     16
+    ],
+    [
+     "item",
+     1,
+     "1. High-deductible health plan: The first part of an MSA Pla",
+     40
+    ],
+    [
+     "item",
+     1,
+     "2. Medical savings account: The second part of an MSA is a s",
+     36
+    ],
+    [
+     "heading",
+     4,
+     "Who can’t join an MSA Plan?",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "You can’t join an MSA Plan if:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• You have health coverage that would cover all or part of t",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• You joined another Medicare Advantage Plan. You’ll need to",
+     22
+    ],
+    [
+     "item",
+     1,
+     "• You get benefits from the U.S. Department of Defense (TRIC",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• You’re a retired federal government employee who is enroll",
+     21
+    ],
+    [
+     "item",
+     1,
+     "• You’re eligible for Medicaid.",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• You’re currently getting hospice care.",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• You live outside the U.S. more than 183 (total) days a yea",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "If you’re interested in joining a particular MSA Plan, you’l",
+     72
+    ],
+    [
+     "item",
+     1,
+     "• Medicare gives the plan an amount of money each year for y",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• The plan deposits money into your account each year on you",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• You can use the money in your account to pay for health ca",
+     24
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://irs.gov/forms-pubs/about-publication-969"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "20 Section 3: Types of Medicare Advantage Plans",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• If you use all the money in your account and you have more",
+     32
+    ],
+    [
+     "item",
+     1,
+     "• During the time you’re paying out-of-pocket for services b",
+     26
+    ],
+    [
+     "item",
+     1,
+     "• Your payments for Medicare-covered Part A and Part B servi",
+     28
+    ],
+    [
+     "item",
+     1,
+     "• Money left in your account at the end of the year stays in",
+     48
+    ],
+    [
+     "heading",
+     4,
+     "MSA plans and your taxes",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "If you use funds from your account, when you file your incom",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "Each year, you should get a 1099-SA form from your bank that",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "Visit IRS.gov/forms-pubs/about-publication-969 to get more t",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "If you have one, talk to your personal financial advisor abo",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Can I get my health care from any doctor, other health care ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Yes. You can go to any Medicare-approved doctor, other healt",
+     50
+    ],
+    [
+     "heading",
+     4,
+     "Do these plans cover prescription drugs?",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "No. If you join a Medicare MSA Plan and want Medicare drug c",
+     24
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Section 3: Types of Medicare Advantage Plans 21",
+     8
+    ],
+    [
+     "heading",
+     1,
+     "Compare types of Medicare Advantage Plans",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "The chart below shows basic information about each type of M",
+     13
+    ],
+    [
+     "heading",
+     2,
+     "HMO PPO",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "PFFS SNP",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Questions Health Preferred",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Private Fee-for- Special Needs",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Maintenance Provider",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Service Plans Plans",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Organizations Organizations",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Premium Yes Yes Yes Yes",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Do most Many charge Many charge Many charge Many charge plan",
+     55
+    ],
+    [
+     "heading",
+     4,
+     "Drugs Usually Usually Sometimes Yes",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Does the plan If you want drug If you want drug Drugs may be",
+     85
+    ],
+    [
+     "heading",
+     4,
+     "Primary Care Usually No No Sometimes",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Some SNPs to choose a",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Do I need",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "require you to",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "MSA",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Medical Savings Accounts",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "No",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "No separate monthly premium, but you must continue to pay yo",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "No",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "If you join a MSA Plan and want Medicare drug coverage, you’",
+     20
+    ],
+    [
+     "heading",
+     4,
+     "No",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "choose a primary doctor?",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "primary care",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "care doctor and others don’t.",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "22 Section 3: Types of Medicare Advantage Plans",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "HMO",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Questions Health",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Maintenance Organizations",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Providers Sometimes",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Can I use any You generally doctor or hospital must get your",
+     12
+    ],
+    [
+     "heading",
+     2,
+     "MSA",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "PPO PFFS SNP",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Medical",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Preferred Provider Private Fee-for- Special Needs",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Savings",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Organizations Service Plans Plans",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Accounts",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Yes Yes Sometimes Yes",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Each plan has You can go to any If your SNP is MSA Plans a n",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "that accepts Medicare for covered services?",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Referrals",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Do I need a referral from my doctor to use a specialist?",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "care and services doctors, hospitals, provider or facility g",
+     122
+    ],
+    [
+     "paragraph",
+     0,
+     "In an HMO network provider area dialysis). of Medicare",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Point-of-Service that accepts the However, if for services",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "(HMOPOS) Plan, plan’s terms, you your SNP is a Original",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "you may be able may pay more. PPO, you can Medicare",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "to get some get Medicare- covers.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "services out of covered services",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "network but you out of network.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "usually pay more.",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Yes No No Sometimes No",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "If the SNP is an HMO, you generally need a referral. If the ",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "referral.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Note: If you have a Medicare Advantage Plan, you’ll typicall",
+     32
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://www.medicare.gov/plan-compare"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Section 4: More Information 23",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "Section 4:",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "More Information",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Where can I get more information?",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Medicare Advantage Plans",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Contact the plans you’re interested in for detailed informat",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "Find a Medicare plan",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Visit Medicare.gov/plan-compare to shop and compare Medicare",
+     34
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://www.shiphelp.org"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "24 Section 4: More Information",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "SHIPs (State Health Insurance Assistance Programs)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "SHIPs are state programs that get money from the federal gov",
+     45
+    ],
+    [
+     "item",
+     1,
+     "• Your Medicare rights",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Complaints about your medical care or treatment",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Billing problems",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Plan choices",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• How Medicare works with other insurance",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Finding help paying for health care costs",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "You can find the phone number for your state’s SHIP by visit",
+     22
+    ],
+    [
+     "heading",
+     3,
+     "1-800-MEDICARE",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Call 1-800-MEDICARE to get help with specific questions abou",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "mailto:altformatrequest%40cms.hhs.gov?subject=",
+    "mailto:mailto:altformatrequest%40cms.hhs.gov?subject="
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Accessible Communications 25",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "CMS Accessible",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Communications",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare provides free auxiliary aids and services, includin",
+     61
+    ],
+    [
+     "paragraph",
+     0,
+     "To request Medicare or Marketplace information in an accessi",
+     12
+    ],
+    [
+     "item",
+     1,
+     "1. Call us: For Medicare: 1-800-MEDICARE (1-800-633-4227) TT",
+     14
+    ],
+    [
+     "item",
+     1,
+     "2. Email us: altformatrequest@cms.hhs.gov",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "3. Send us a letter:",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Centers for Medicare & Medicaid Services Offices of Hearings",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "Your request should include your name, phone number, type of",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "Note: If you’re enrolled in a Medicare Advantage Plan or Med",
+     33
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://hhs.gov/civil-rights/filing-a-complaint/complaint-process/index.html"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "26 Nondiscrimination Notice",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "Nondiscrimination Notice",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The Centers for Medicare & Medicaid Services (CMS) doesn’t e",
+     75
+    ],
+    [
+     "paragraph",
+     0,
+     "You can contact CMS in any of the ways included in this noti",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "You may also file a complaint if you think you’ve been subje",
+     69
+    ],
+    [
+     "item",
+     1,
+     "1. Online: HHS.gov/civil-rights/filing-a-complaint/complaint",
+     3
+    ],
+    [
+     "item",
+     1,
+     "2. By phone: Call 1-800-368-1019. TTY users can call 1-800-5",
+     10
+    ],
+    [
+     "item",
+     1,
+     "3. In writing: Send information about your complaint to: Off",
+     31
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Notes 27",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "27",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Notes",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "28",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "28 Notes",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Notes",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": []
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "This product was produced at U.S. taxpayer expense."
+   ],
+   "watermark": [
+    "CMS Product No. 12026 • April 2026"
+   ],
+   "links": [
+    "https://es.medicare.gov/",
+    "https://www.medicare.gov"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "U.S. Department of Health and Human Services Centers for Med",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "7500 Security Blvd. Baltimore, MD 21244-1850",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Official Business Penalty for Private Use, $300",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "Need a copy of this booklet in Spanish?",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "To get a free copy of this booklet in Spanish, visit Medicar",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Esta publicación está disponible en español. Para obtener un",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "The information in this booklet describes the Medicare Progr",
+     60
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1215 @@
+{
+ "document_id": "sb311-ED-visit-costs-2021",
+ "source": "pdfs/hcup-us.ahrq.gov/reports/statbriefs/sb311-ED-visit-costs-2021.pdf",
+ "status": "draft-unreviewed",
+ "pages": 13,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "1"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Costs of Treat-and-Release Emergency",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Department Visits in the United States, 2021",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Statistical Brief #311 | September 2024",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Marc Roemer, M.S.",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "Introduction",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Expenditures on hospital care in the United States increased",
+     106
+    ],
+    [
+     "paragraph",
+     0,
+     "This Healthcare Cost and Utilization Project (HCUP) Statisti",
+     159
+    ],
+    [
+     "heading",
+     2,
+     "Highlights",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• In 2021, there were 107.4 million treat-and-",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "release emergency department (ED) visits in the United State",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• Aggregate costs were higher for females",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "($44.5 B) than for males ($36.2 B).",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• ED costs for patients residing in large",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "metropolitan areas totaled $42.0 billion in 2021, which repr",
+     24
+    ],
+    [
+     "item",
+     1,
+     "• Patients aged 18–44 years represented the",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "largest share of aggregate costs in large metro areas and sm",
+     36
+    ],
+    [
+     "item",
+     1,
+     "• ED visits for which the expected payer was",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "private insurance represented the largest share of aggregate",
+     37
+    ],
+    [
+     "item",
+     1,
+     "• The largest shares of ED visit volume and",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "costs occurred in hospitals in the South, in nonprofit hospi",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "centers.",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Findings",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Aggregate Costs for Treat-and-Release ED Visits by Patient S",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 1 presents aggregate costs for treat-and-release ED v",
+     16
+    ],
+    [
+     "heading",
+     4,
+     "Figure 1. Aggregate treat-and-release ED visit costs, by pat",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Abbreviations: ED = emergency department; B = billion. Notes",
+     73
+    ],
+    [
+     "item",
+     1,
+     "• Aggregate costs for ED visits in 2021 were higher overall ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Of the $80.3 billion in aggregate costs for ED visits in 202",
+     116
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "3"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Cost of Treat-and-Release ED Visits by Patient Characteristi",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Table 1 presents the aggregate costs and the average cost fo",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Table 1. Aggregate costs, average cost per visit, and number",
+     18
+    ],
+    [
+     "heading",
+     4,
+     "Aggregate costs Average cost per Number of visits",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Patient Characteristic",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "$, billions % visit, $ N, millions % Total 80.3 100.0 750 10",
+     178
+    ],
+    [
+     "paragraph",
+     0,
+     "Abbreviation: ED = emergency department. Notes: Statistics f",
+     137
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "4"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "• In 2021, aggregate costs for ED visits totaled $80.3 billi",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "ED visits, with an average cost per visit of $750.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Aggregate costs for treat-and-release ED visits totaled $80.",
+     28
+    ],
+    [
+     "item",
+     1,
+     "• The average cost per visit was lowest for children and hig",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "group.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "The average cost per ED visit increased with age; the averag",
+     24
+    ],
+    [
+     "item",
+     1,
+     "• Medicare and Medicaid together accounted for 54.4 percent ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "aggregate costs.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Among primary expected payers, Medicare had the highest aver",
+     34
+    ],
+    [
+     "item",
+     1,
+     "• With increasing community-level income, the share of visit",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "the average cost per visit increased.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "The share of ED visits and ED visit costs decreased as commu",
+     91
+    ],
+    [
+     "item",
+     1,
+     "• The greatest proportion of ED visits and aggregate costs f",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "residing in large metropolitan areas.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Aggregate costs for patients residing in large metropolitan ",
+     71
+    ],
+    [
+     "item",
+     1,
+     "• Routine discharge was the most frequent discharge status f",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "released from the ED. There were 99.7 million total routine ",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Of the 107.4 million treat-and-release ED visits in the Unit",
+     41
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "5"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Distribution of Aggregate Costs for ED Visits by Location of",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Figures 2, 3, and 4 present the distribution of aggregate co",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 2 presents the distribution of aggregate costs for tr",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 2. Distribution of aggregate costs for treat-and-rele",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Abbreviations: B = billion; M = million. Notes: Statistics f",
+     80
+    ],
+    [
+     "item",
+     1,
+     "• In 2021, patients aged 65 and older accounted for 23.4 per",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "visits in large metropolitan areas and 35.2 percent of these",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "The composition of costs generally shifted to older age grou",
+     78
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "6"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Figure 3 presents the distribution of aggregate costs for tr",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 3. Distribution of aggregate costs for treat-and-rele",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Abbreviations: B = billion; M = million. Notes: Statistics f",
+     76
+    ],
+    [
+     "item",
+     1,
+     "• In large metropolitan areas, patients residing in communit",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "represented the largest share of aggregate costs for treat-a",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Costs for treat-and-release ED visits generally shifted to l",
+     67
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "7"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Figure 4 presents the distribution of aggregate costs for tr",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 4. Distribution of aggregate costs for treat-and-rele",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Abbreviations: B = billion; M = million. Notes: Statistics f",
+     101
+    ],
+    [
+     "item",
+     1,
+     "• Among primary expected payers, Medicare accounted for the ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "for treat-and-release ED visits, at more than 30 percent, am",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Compared with other primary expected payers in 2021, private",
+     51
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "8"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Costs of ED Visits by Hospital Characteristics, 2021",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Table 2 presents aggregate costs, average cost, and the numb",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Table 2. Aggregate costs, average cost per visit, and number",
+     18
+    ],
+    [
+     "heading",
+     4,
+     "Aggregate costs Average cost Number of visits",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Hospital Characteristic",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "$, billions % per visit, $ N, millions % Total 80.3 100.0 75",
+     114
+    ],
+    [
+     "paragraph",
+     0,
+     "Abbreviation: ED = emergency department. Notes: Average cost",
+     53
+    ],
+    [
+     "item",
+     1,
+     "• The number of treat-and-release ED visits and the aggregat",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "were highest and the average cost per visit was lowest for h",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Aggregate costs in the South were $27.8 billion in 2021, acc",
+     52
+    ],
+    [
+     "paragraph",
+     0,
+     "The lowest average cost per ED visit in 2021 was in private,",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "The distribution of aggregate costs for ED visits across oth",
+     54
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "9"
+   ],
+   "watermark": [],
+   "links": [
+    "http://www.hcup-us.ahrq.gov/db/state/costtocharge.jsp",
+    "https://datatools.ahrq.gov/hcupnet",
+    "https://dx.doi.org/10.15620/cdc:115748",
+    "https://hcup-us.ahrq.gov/db/ccr/costtocharge.jsp",
+    "https://hcup-us.ahrq.gov/db/nation/neds/nedsdbdocumentation.jsp",
+    "https://www.cdc.gov/nchs/data/nhamcs/web_tables/2021-nhamcs-ed-web-tables-508.pdf",
+    "https://wwwn.cdc.gov/NHISDataQueryTool/SHS_adult/index.html"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "References",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "1 Hartman M, Martin AB, Whittle L, Catlin A. National health",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "2 American Hospital Association. Fast Facts on U.S. Hospital",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "3 Cairns C, Kang K. National Hospital Ambulatory Medical Car",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "4 Cairns C, Kang K. National Hospital Ambulatory Medical Car",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "5 HCUPnet, Healthcare Cost and Utilization Project. Rockvill",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "6 National Center for Health Statistics. Percentage of havin",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "7 Pickens G, Smith MW, McDermott KW, Mummert A, Karaca Z. Tr",
+     26
+    ],
+    [
+     "heading",
+     1,
+     "Data Source",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "This Statistical Brief uses data from the HCUP 2021 Nationwi",
+     24
+    ],
+    [
+     "heading",
+     1,
+     "Definitions",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Total costs and charges",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Charges represent what the hospital billed for the discharge",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "Total hospital charges were converted to costs using HCUP Co",
+     89
+    ],
+    [
+     "paragraph",
+     0,
+     "Charges, from which costs are estimated, were missing for 0.",
+     55
+    ],
+    [
+     "paragraph",
+     0,
+     "a Agency for Healthcare Research and Quality. Cost-to-Charge",
+     31
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "10"
+   ],
+   "watermark": [],
+   "links": [
+    "https://urldefense.proofpoint.com/v2/url?u=https-3A__claritas360.claritas.com_mybestsegments_&d=DwMFAg&c=jf_iaSHvJObTbx-siA1ZOg&r=2qQwVBn6hVQgR7RNjEA4Tc2Yt-lUl674IM-sBUsuioI&m=1oiJ3ExnOAcDgPI-UYilibv22PKIWdoJGEckJMX1wBo&s=bItTFDXTd66iEpPXEANbDP7yfCHH-cfeRDFJ2CX5X-4&e="
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Primary expected payer",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "To make coding uniform across all HCUP data sources, the pri",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• Medicare: includes fee-for-service and managed care Medica",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Medicaid: includes fee-for-service and managed care Medica",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Private insurance: includes commercial nongovernmental pay",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "private health maintenance organizations [HMOs], preferred p",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Self-pay/No charge: includes self-pay, no charge, charity,",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Other payers: includes other Federal and local government ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Indian Health Service, Black Lung, Title V) and Workers’ Com",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "ED visits that were expected to be billed to the State Child",
+     20
+    ],
+    [
+     "heading",
+     4,
+     "Community-level income",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Community-level income is based on the median household inco",
+     71
+    ],
+    [
+     "heading",
+     4,
+     "Location of patients’ residence",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Place of residence is based on the urban-rural classificatio",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "Urban:",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• Large central metropolitan: includes metropolitan areas wi",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Large fringe metropolitan: includes counties of metropolit",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• Medium and small metropolitan: includes areas with 50,000–",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Rural:",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• Micropolitan and noncore: includes nonmetropolitan countie",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "50,000 residents)",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Discharge status",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Discharge status reflects the disposition of the patient at ",
+     109
+    ],
+    [
+     "paragraph",
+     0,
+     "b Claritas. Claritas Demographic Profile by ZIP Code. https:",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "11"
+   ],
+   "watermark": [],
+   "links": [
+    "http://www.amtrauma.org/page/TIEP",
+    "https://www.facs.org/quality-programs/trauma/quality/verification-review-and-consultation-program/"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Hospital region",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Region is one of the four regions defined by the U.S. Census",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Northeast: Connecticut, Maine, Massachusetts, New Hampshir",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Rhode Island, Vermont",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Midwest: Illinois, Indiana, Iowa, Kansas, Michigan, Minnes",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "South Dakota, Wisconsin",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• South: Alabama, Arkansas, Delaware, District of Columbia, ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Maryland, Mississippi, North Carolina, Oklahoma, South Carol",
+     27
+    ],
+    [
+     "heading",
+     4,
+     "Hospital ownership",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Data on hospital ownership were obtained from the American H",
+     29
+    ],
+    [
+     "heading",
+     4,
+     "Hospital teaching status",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Data on status as a teaching hospital were obtained from the",
+     57
+    ],
+    [
+     "heading",
+     4,
+     "Hospital trauma level",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Trauma designation for trauma centers that treat adults and ",
+     75
+    ],
+    [
+     "item",
+     1,
+     "• Level I centers have comprehensive resources, are able to ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "provide leadership in education and research.",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Level II centers have comprehensive resources and are able",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "do not provide leadership in education and research.",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Level III centers provide prompt assessment and resuscitat",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "transfer to a level I or II center.",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Level IV/V centers provide trauma support in remote areas ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "These centers resuscitate and stabilize patients and arrange",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "For this Statistical Brief, trauma hospitals were defined as",
+     111
+    ],
+    [
+     "paragraph",
+     0,
+     "c American Trauma Society. Trauma Information Exchange Progr",
+     58
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "12"
+   ],
+   "watermark": [],
+   "links": [
+    "https://hcup-us.ahrq.gov/",
+    "https://hcup-us.ahrq.gov/reports/statbriefs/sb311-ED-visit-costs-2021.pdf"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "About HCUP",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The Healthcare Cost and Utilization Project (HCUP, pronounce",
+     137
+    ],
+    [
+     "paragraph",
+     0,
+     "HCUP would not be possible without the contributions of the ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "States:",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Alaska Department of Health Alaska Hospital and Healthcare A",
+     124
+    ],
+    [
+     "paragraph",
+     0,
+     "Nebraska Hospital Association Nevada Department of Health an",
+     137
+    ],
+    [
+     "heading",
+     1,
+     "Suggested Citation",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Roemer M. Costs of Treat-and-Release Emergency Department Vi",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "∗ ∗ ∗",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "13"
+   ],
+   "watermark": [],
+   "links": [
+    "http://www.hcup-us.ahrq.gov/reports/statbriefs/sbtopic.jsp",
+    "https://datatools.ahrq.gov/hcup-fast-stats",
+    "https://datatools.ahrq.gov/hcupnet",
+    "https://hcup-us.ahrq.gov/reports/trendtables/summarytrendtables.jsp",
+    "mailto:hcup@ahrq.gov"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "For More Information",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "For more information on this and other topics, please visit ",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "For additional HCUP statistics, visit:",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• HCUP Fast Stats at https://datatools.ahrq.gov/hcup-fast-st",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "statistics for healthcare information topics",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• HCUPnet, HCUP’s interactive query system, at https://datat",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• HCUP Summary Trend Tables at https://hcup-us.ahrq.gov/repo",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "for monthly information on hospital utilization",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "AHRQ welcomes questions and comments from readers of this pu",
+     76
+    ],
+    [
+     "paragraph",
+     0,
+     "the address below:",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Craig A. Umscheid, M.D., M.S., Director Center for Quality I",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "Pamela L. Owens, Ph.D., Director Division of Healthcare Data",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "This Statistical Brief was posted online on September 27, 20",
+     10
+    ]
+   ]
+  }
+ ]
+}

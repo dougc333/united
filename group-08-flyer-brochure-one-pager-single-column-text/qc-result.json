@@ -1,0 +1,2702 @@
+{
+ "schema": "qc-result/1",
+ "group": "group-08-flyer-brochure-one-pager-single-column-text",
+ "generated_at": "2026-12-01T06:59:07+00:00",
+ "base_built_at": "2026-12-01T06:59:07+00:00",
+ "harness": {
+  "file": "src/harness_text.py",
+  "sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+  "pymupdf": "1.28.2",
+  "python": "3.12.13"
+ },
+ "summary": {
+  "documents": 33,
+  "pages": 96,
+  "approvable_pages": 94,
+  "approved_pages": 0,
+  "documents_approved": 0,
+  "documents_partially_approved": 0,
+  "documents_pending": 33,
+  "harness_pass": 32,
+  "flags_total": 0,
+  "flags_open": 0,
+  "documents_with_open_flags": 0
+ },
+ "documents": [
+  {
+   "document_id": "the_senior_hunger_prevention_act_one_pager",
+   "source": "pdfs/www.aging.senate.gov/imo/media/doc/the_senior_hunger_prevention_act_one_pager.pdf",
+   "provenance": {
+    "source_url": "https://www.aging.senate.gov/imo/media/doc/the_senior_hunger_prevention_act_one_pager.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "9e5038cc37a07e98727172e1eedfe391e7b9fc684ed3f517a347f435b99f2ad2",
+    "source_bytes": 187348,
+    "source_modified": "2026-09-20T22:54:52+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 22.3.98",
+     "creator": "Acrobat PDFMaker 22 for Word",
+     "creationDate": "D:20230329105220-04'00'",
+     "modDate": "D:20230329105328-04'00'",
+     "title": "The Senior Hunger Prevention Act of 2023"
+    },
+    "pages": 1,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/the_senior_hunger_prevention_act_one_pager.json",
+     "sha256": "7d76473939c9adb0bdd0ac6af3baa4bb7d31bac9f01c888f830c899e5778fd5c",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/the_senior_hunger_prevention_act_one_pager.html",
+     "sha256": "decfbe8889e1c1d98e3ed31d68876dde07ad0cb4973dbbb00821568efc8cc6e8"
+    },
+    "processed_at": "2026-12-01T06:57:59+00:00",
+    "processing_time": {
+     "wall_s": 0.062,
+     "cpu_s": 0.06,
+     "parse_s": 0.024,
+     "render_s": 0.016,
+     "check_s": 0.022,
+     "pages": 1,
+     "s_per_page": 0.0625,
+     "recorded_at": "2026-12-01T06:56:35+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 15,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 1,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "ABA-Guide-Flyer-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/ABA-Guide-Flyer-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/ABA-Guide-Flyer-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "4a3b6f347968ac3727562369b44828e534f1d7564905efb1570dc0fea5fe2d81",
+    "source_bytes": 529059,
+    "source_modified": "2026-09-20T22:18:18+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.4 (Macintosh)",
+     "creationDate": "D:20260806122948-05'00'",
+     "modDate": "D:20260806122950-05'00'",
+     "title": ""
+    },
+    "pages": 2,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/ABA-Guide-Flyer-ES.json",
+     "sha256": "ecf1f9dbc79bd9137db46590a23be205da67d4d2f2a241f2c667568974c6c2ab",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/ABA-Guide-Flyer-ES.html",
+     "sha256": "7e08d90ed1c603028918105f13fe64cc3c3797e363d9e9598760a3ff92b6b148"
+    },
+    "processed_at": "2026-12-01T06:57:49+00:00",
+    "processing_time": {
+     "wall_s": 0.353,
+     "cpu_s": 0.322,
+     "parse_s": 0.231,
+     "render_s": 0.086,
+     "check_s": 0.034,
+     "pages": 2,
+     "s_per_page": 0.1765,
+     "recorded_at": "2026-12-01T06:56:29+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 28,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 2,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "ABA-Guide-Flyer",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/ABA-Guide-Flyer.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/ABA-Guide-Flyer.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "cda097ffda483e4a30f33d086abd7364798dfef71fe1bf4bee91063eb92847fc",
+    "source_bytes": 634964,
+    "source_modified": "2026-09-20T22:18:18+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.4 (Macintosh)",
+     "creationDate": "D:20260805160007-05'00'",
+     "modDate": "D:20260805160009-05'00'",
+     "title": ""
+    },
+    "pages": 2,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/ABA-Guide-Flyer.json",
+     "sha256": "b29e89d4fbf967b84a840252bd9cc748d4fa1bd990e8390adc5b5ed2ce86d5fc",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/ABA-Guide-Flyer.html",
+     "sha256": "fde71d1b03c72e1c8d36dcd109cbad7e93433f497004a1062e61457cd4b9364b"
+    },
+    "processed_at": "2026-12-01T06:57:49+00:00",
+    "processing_time": {
+     "wall_s": 0.347,
+     "cpu_s": 0.337,
+     "parse_s": 0.25,
+     "render_s": 0.069,
+     "check_s": 0.027,
+     "pages": 2,
+     "s_per_page": 0.1735,
+     "recorded_at": "2026-12-01T06:56:35+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 31,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 2,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "FL-Maternity-FTS-Benefits-Flyer-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-FTS-Benefits-Flyer-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-FTS-Benefits-Flyer-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "7e2066ddcccfd9065069c2c97c792f52275f6c1fa722380111e798b96fddddd7",
+    "source_bytes": 1757468,
+    "source_modified": "2026-09-20T22:21:24+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Macintosh)",
+     "creationDate": "D:20260529112814-04'00'",
+     "modDate": "D:20260601172859-04'00'",
+     "title": ""
+    },
+    "pages": 3,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/FL-Maternity-FTS-Benefits-Flyer-EN.json",
+     "sha256": "67eac7c1b664878fbbb903509aef694edf3e2a0f3060a3f8f4121bec295566e0",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/FL-Maternity-FTS-Benefits-Flyer-EN.html",
+     "sha256": "0a9ca6cdb769db0e14b2294e58512244fa97a58311df243618db5340e8159bf2"
+    },
+    "processed_at": "2026-12-01T06:57:40+00:00",
+    "processing_time": {
+     "wall_s": 0.863,
+     "cpu_s": 0.826,
+     "parse_s": 0.69,
+     "render_s": 0.149,
+     "check_s": 0.023,
+     "pages": 3,
+     "s_per_page": 0.2877,
+     "recorded_at": "2026-12-01T06:56:30+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 32,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 3,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "FL-Maternity-FTS-Benefits-Flyer-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-FTS-Benefits-Flyer-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-FTS-Benefits-Flyer-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "340edbd5a919d88beb86be14843f0054ca59e016fb958dab405cdaf92e5a0818",
+    "source_bytes": 1711211,
+    "source_modified": "2026-09-20T22:21:25+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.4 (Windows)",
+     "creationDate": "D:20260601121026-07'00'",
+     "modDate": "D:20260601121027-07'00'",
+     "title": ""
+    },
+    "pages": 3,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/FL-Maternity-FTS-Benefits-Flyer-ES.json",
+     "sha256": "70b7ee0aaccb19dee493078b150f260976c517d0a500305c8b6935bb30093745",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/FL-Maternity-FTS-Benefits-Flyer-ES.html",
+     "sha256": "ac6470f54e238a76abb23c25d1ef7252c4d11b4abb29c1ef6052048827cb1362"
+    },
+    "processed_at": "2026-12-01T06:57:42+00:00",
+    "processing_time": {
+     "wall_s": 1.001,
+     "cpu_s": 0.895,
+     "parse_s": 0.773,
+     "render_s": 0.197,
+     "check_s": 0.029,
+     "pages": 3,
+     "s_per_page": 0.3336,
+     "recorded_at": "2026-12-01T06:56:36+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 31,
+    "images": 3,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 3,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "FL-Maternity-FTS-Benefits-Flyer-HAI",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-FTS-Benefits-Flyer-HAI.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-FTS-Benefits-Flyer-HAI.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "f5c3fe318597e551a6aed107a94c30f8742b571d39508eccf242cefa3530363d",
+    "source_bytes": 1710514,
+    "source_modified": "2026-09-20T22:21:25+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.4 (Windows)",
+     "creationDate": "D:20260601140627-07'00'",
+     "modDate": "D:20260601140628-07'00'",
+     "title": ""
+    },
+    "pages": 3,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/FL-Maternity-FTS-Benefits-Flyer-HAI.json",
+     "sha256": "7f167eb8d4fd4e651d8bd67126a715b0b3eac8ba02c57b9d2c8d705e59a402fe",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/FL-Maternity-FTS-Benefits-Flyer-HAI.html",
+     "sha256": "c6be51c04989c5208a60741b5ca9eab5dce1b7d111d4b6191da3e9b4f439ee66"
+    },
+    "processed_at": "2026-12-01T06:58:00+00:00",
+    "processing_time": {
+     "wall_s": 0.965,
+     "cpu_s": 0.893,
+     "parse_s": 0.744,
+     "render_s": 0.192,
+     "check_s": 0.025,
+     "pages": 3,
+     "s_per_page": 0.3215,
+     "recorded_at": "2026-12-01T06:56:30+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 31,
+    "images": 3,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 3,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "FL-Maternity-FTS-Breastfeeding-Flyer-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-FTS-Breastfeeding-Flyer-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-FTS-Breastfeeding-Flyer-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "5526e7855fec27b33e52a5fa1a9b38d9e77072e00218d309f64b21e74ce267db",
+    "source_bytes": 834282,
+    "source_modified": "2026-09-20T22:21:24+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Macintosh)",
+     "creationDate": "D:20260528110109-04'00'",
+     "modDate": "D:20260529142114-04'00'",
+     "title": ""
+    },
+    "pages": 3,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/FL-Maternity-FTS-Breastfeeding-Flyer-EN.json",
+     "sha256": "fb5c3553c92dc6023c51a839bbf060c97d8c298f45d9ec0eb689bb4295201a40",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/FL-Maternity-FTS-Breastfeeding-Flyer-EN.html",
+     "sha256": "93d89c9eac2693c5ea94a69e572be1be27fad2aabb550c03600d7b26cb13c2cd"
+    },
+    "processed_at": "2026-12-01T06:57:49+00:00",
+    "processing_time": {
+     "wall_s": 0.599,
+     "cpu_s": 0.542,
+     "parse_s": 0.424,
+     "render_s": 0.136,
+     "check_s": 0.038,
+     "pages": 3,
+     "s_per_page": 0.1997,
+     "recorded_at": "2026-12-01T06:56:29+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 44,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 3,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "FL-Maternity-FTS-Breastfeeding-Flyer-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-FTS-Breastfeeding-Flyer-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-FTS-Breastfeeding-Flyer-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "634f795f00c847fc7689fd1287280130528724d97b45ce52743632a5d48b819c",
+    "source_bytes": 610687,
+    "source_modified": "2026-09-20T22:21:24+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.4 (Windows)",
+     "creationDate": "D:20260529151302-07'00'",
+     "modDate": "D:20260529151303-07'00'",
+     "title": ""
+    },
+    "pages": 3,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/FL-Maternity-FTS-Breastfeeding-Flyer-ES.json",
+     "sha256": "97095456ba88d99ec1e0cf978831c7b9f3685ba83bcfaf29ee7e7560fdea6d00",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/FL-Maternity-FTS-Breastfeeding-Flyer-ES.html",
+     "sha256": "e3054f1b4f91b4455e083f276fbf8b4d54cef1b2f15a741e5f3140981085cb60"
+    },
+    "processed_at": "2026-12-01T06:57:49+00:00",
+    "processing_time": {
+     "wall_s": 0.376,
+     "cpu_s": 0.351,
+     "parse_s": 0.098,
+     "render_s": 0.245,
+     "check_s": 0.032,
+     "pages": 3,
+     "s_per_page": 0.1255,
+     "recorded_at": "2026-12-01T06:56:31+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 45,
+    "images": 2,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 3,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "FL-Maternity-FTS-Breastfeeding-Flyer-HAI",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-FTS-Breastfeeding-Flyer-HAI.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-FTS-Breastfeeding-Flyer-HAI.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "38743aa03bb12edeb993055159504325172893f7c19684dfeb8096624bea0d7b",
+    "source_bytes": 607114,
+    "source_modified": "2026-09-20T22:21:25+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.4 (Windows)",
+     "creationDate": "D:20260529145258-07'00'",
+     "modDate": "D:20260529145258-07'00'",
+     "title": ""
+    },
+    "pages": 3,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/FL-Maternity-FTS-Breastfeeding-Flyer-HAI.json",
+     "sha256": "ff418d23634f8c6ca020cec4530541351e0ca390b81bf175ed4de2d54cb2781c",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/FL-Maternity-FTS-Breastfeeding-Flyer-HAI.html",
+     "sha256": "1c6b66d8f2466866b2ce14fff424ba320ca93bf42634fd9a8564902540f55a0e"
+    },
+    "processed_at": "2026-12-01T06:57:59+00:00",
+    "processing_time": {
+     "wall_s": 0.464,
+     "cpu_s": 0.324,
+     "parse_s": 0.194,
+     "render_s": 0.236,
+     "check_s": 0.033,
+     "pages": 3,
+     "s_per_page": 0.1546,
+     "recorded_at": "2026-12-01T06:56:41+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 45,
+    "images": 2,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 3,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "LA-Crisis-BH-Response-System-Flyer",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/LA-Crisis-BH-Response-System-Flyer.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/LA-Crisis-BH-Response-System-Flyer.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "d9e6d31f92795da996b9499c09f06754f01195cefbf7f2423a3a3829db8951f9",
+    "source_bytes": 81416,
+    "source_modified": "2026-09-20T22:27:17+00:00",
+    "pdf_metadata": {
+     "producer": "Canva",
+     "creator": "Canva",
+     "creationDate": "D:20220311172547Z",
+     "modDate": "D:20220315092014-05'00'",
+     "title": "Louisiana Crisis Response System Fact Sheet"
+    },
+    "pages": 1,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/LA-Crisis-BH-Response-System-Flyer.json",
+     "sha256": "3048fa680025d6180b170d264cb61b95b2827bf27f0bf1a3d7a1d722c5838894",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/LA-Crisis-BH-Response-System-Flyer.html",
+     "sha256": "90a18daab65870b6bec35fb89fefe999c5e442f5852d8504e13fa348423a4501"
+    },
+    "processed_at": "2026-12-01T06:57:49+00:00",
+    "processing_time": {
+     "wall_s": 0.032,
+     "cpu_s": 0.03,
+     "parse_s": 0.018,
+     "render_s": 0.003,
+     "check_s": 0.01,
+     "pages": 1,
+     "s_per_page": 0.032,
+     "recorded_at": "2026-12-01T06:56:36+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 24,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 1,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MI-Flyer-Annual-Checkup-Adult-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-Flyer-Annual-Checkup-Adult-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/MI-Flyer-Annual-Checkup-Adult-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "6608a4ebb07fa64c1e40e0c52918048e046eafe242cb19f8072b48641ce6383e",
+    "source_bytes": 190817,
+    "source_modified": "2026-09-20T22:28:30+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.1 (Macintosh)",
+     "creationDate": "D:20250314122734-04'00'",
+     "modDate": "D:20250314122734-04'00'",
+     "title": ""
+    },
+    "pages": 2,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/MI-Flyer-Annual-Checkup-Adult-EN.json",
+     "sha256": "8c5a088bff06970a84c71e2378ebbe9479a3755e7d6e081b299c7696884537d6",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MI-Flyer-Annual-Checkup-Adult-EN.html",
+     "sha256": "4abb899d3015d2be5657f3ff1d5bebd05358ca081e9e946e42b9949836e8c16f"
+    },
+    "processed_at": "2026-12-01T06:58:07+00:00",
+    "processing_time": {
+     "wall_s": 0.034,
+     "cpu_s": 0.032,
+     "parse_s": 0.017,
+     "render_s": 0.0,
+     "check_s": 0.016,
+     "pages": 2,
+     "s_per_page": 0.017,
+     "recorded_at": "2026-12-01T06:56:36+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 31,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 2,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MI-Flyer-Regular-Checkup-for-Kids-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-Flyer-Regular-Checkup-for-Kids-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/MI-Flyer-Regular-Checkup-for-Kids-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "489ba2bb4a6f56a7004c60418726ebaf567d85ea6bbeb08fe6f9bc17d9419104",
+    "source_bytes": 191745,
+    "source_modified": "2026-09-20T22:28:30+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.1 (Macintosh)",
+     "creationDate": "D:20250314122534-04'00'",
+     "modDate": "D:20250314122534-04'00'",
+     "title": ""
+    },
+    "pages": 2,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/MI-Flyer-Regular-Checkup-for-Kids-EN.json",
+     "sha256": "ace803b27146015605633b25ce0ebae33607caad2e67cd0320f967d7c625f17a",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MI-Flyer-Regular-Checkup-for-Kids-EN.html",
+     "sha256": "cc9fdf149e7b9cf0067a1ca97bbea62a77dcca9eb536611c70bfe83c7fce5362"
+    },
+    "processed_at": "2026-12-01T06:58:08+00:00",
+    "processing_time": {
+     "wall_s": 0.08,
+     "cpu_s": 0.038,
+     "parse_s": 0.06,
+     "render_s": 0.0,
+     "check_s": 0.018,
+     "pages": 2,
+     "s_per_page": 0.0398,
+     "recorded_at": "2026-12-01T06:56:36+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 33,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 2,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MI-Flyer-Wellness-Visit-Checklist-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-Flyer-Wellness-Visit-Checklist-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/MI-Flyer-Wellness-Visit-Checklist-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "7cd4f4c6d7518c21430148150abc3e479f1c229c05e1f3e6f9360d040a577a31",
+    "source_bytes": 236752,
+    "source_modified": "2026-09-20T22:28:32+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.1 (Macintosh)",
+     "creationDate": "D:20250314113956-04'00'",
+     "modDate": "D:20250314114001-04'00'",
+     "title": ""
+    },
+    "pages": 2,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/MI-Flyer-Wellness-Visit-Checklist-EN.json",
+     "sha256": "16dc154388786617f8d0be89eb6d8857c0c0ecfc045ceaebd2082a57c7bedadf",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MI-Flyer-Wellness-Visit-Checklist-EN.html",
+     "sha256": "2ed95c0988f863c7a480edbde7addfeda25431c40ad70a3c25008aa70c5ffa2f"
+    },
+    "processed_at": "2026-12-01T06:57:56+00:00",
+    "processing_time": {
+     "wall_s": 0.07,
+     "cpu_s": 0.043,
+     "parse_s": 0.048,
+     "render_s": 0.0,
+     "check_s": 0.021,
+     "pages": 2,
+     "s_per_page": 0.0352,
+     "recorded_at": "2026-12-01T06:56:47+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 16,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 2,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MO-MTM-Transportation-Flyer-bf469f55a7",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MO-MTM-Transportation-Flyer-bf469f55a7.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/MO-MTM-Transportation-Flyer.pdf?WT.mc_id=8036522",
+    "source_download_status": "downloaded",
+    "source_sha256": "7f4b42662173d57f527b26ca18b5d993c7a5ed3f6a53ae02d7777494d2499c91",
+    "source_bytes": 697441,
+    "source_modified": "2026-09-20T22:29:53+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.3",
+     "creator": "Adobe InDesign 17.0 (Macintosh)",
+     "creationDate": "D:20220502171328-05'00'",
+     "modDate": "D:20220504113253-05'00'",
+     "title": ""
+    },
+    "pages": 2,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/MO-MTM-Transportation-Flyer-bf469f55a7.json",
+     "sha256": "d9f506928eaedc6148053f40fe060cafc75f16c09eefee42e78edef689e79c08",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MO-MTM-Transportation-Flyer-bf469f55a7.html",
+     "sha256": "376182ac1f9b9629372d0ba66f0fa0e4577a22eb57b6d511f88d8bfee17a24f9"
+    },
+    "processed_at": "2026-12-01T06:57:56+00:00",
+    "processing_time": {
+     "wall_s": 0.117,
+     "cpu_s": 0.108,
+     "parse_s": 0.06,
+     "render_s": 0.0,
+     "check_s": 0.056,
+     "pages": 2,
+     "s_per_page": 0.0586,
+     "recorded_at": "2026-12-01T06:56:40+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 20,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 2,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "VA-Cardinal-Care-Meeting-Invite-Member-Flyer-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/VA-Cardinal-Care-Meeting-Invite-Member-Flyer-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/VA-Cardinal-Care-Meeting-Invite-Member-Flyer-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "c062beada01e68bc7a50a2adf8ba47f6d4d2728bb29ac464bdab93df18af3ce8",
+    "source_bytes": 225459,
+    "source_modified": "2026-09-20T22:40:36+00:00",
+    "pdf_metadata": {
+     "producer": "Canva",
+     "creator": "Canva",
+     "creationDate": "D:20250604172028+00'00'",
+     "modDate": "D:20250604172028+00'00'",
+     "title": "Body"
+    },
+    "pages": 1,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/VA-Cardinal-Care-Meeting-Invite-Member-Flyer-EN.json",
+     "sha256": "42c46b186014d302c0f93c76b017d09df1a66a38cabbf783bcdfea3bc0e005d7",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/VA-Cardinal-Care-Meeting-Invite-Member-Flyer-EN.html",
+     "sha256": "bc11cb6542aca10eba24af32ecf29c2945301c3fff49b0f80c3ceb5c14590314"
+    },
+    "processed_at": "2026-12-01T06:57:56+00:00",
+    "processing_time": {
+     "wall_s": 0.115,
+     "cpu_s": 0.113,
+     "parse_s": 0.059,
+     "render_s": 0.05,
+     "check_s": 0.005,
+     "pages": 1,
+     "s_per_page": 0.1149,
+     "recorded_at": "2026-12-01T06:56:37+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 12,
+    "images": 2,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 1,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "UHC_Employee-Navigator_Flier_hr",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/UHC_Employee-Navigator_Flier_hr.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/UHC_Employee-Navigator_Flier_hr.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "b218c7f924fd92f85f8d2a392d1406b41a3550f1d294727bdbeed79ebdf7fc75",
+    "source_bytes": 95373,
+    "source_modified": "2026-09-20T22:17:52+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 18.5 (Macintosh)",
+     "creationDate": "D:20231114025435Z",
+     "modDate": "D:20240215232827Z",
+     "title": "EI232542850_UHC_Employee-Navigator_Flier_hr.pdf"
+    },
+    "pages": 2,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/UHC_Employee-Navigator_Flier_hr.json",
+     "sha256": "856ef3820bd31ec85c97a86c5cececb51557dd52f81e66d2bcf230e8e926b81c",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/UHC_Employee-Navigator_Flier_hr.html",
+     "sha256": "f7714a0f9d9f74eaa97629c1ee3ec3221d99889cab020b8504fff11e9bd5f747"
+    },
+    "processed_at": "2026-12-01T06:58:09+00:00",
+    "processing_time": {
+     "wall_s": 0.163,
+     "cpu_s": 0.154,
+     "parse_s": 0.082,
+     "render_s": 0.033,
+     "check_s": 0.047,
+     "pages": 2,
+     "s_per_page": 0.0815,
+     "recorded_at": "2026-12-01T06:56:55+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 33,
+    "images": 2,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 2,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "UnitedHealthcare-Innovation-Brochure",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/UnitedHealthcare-Innovation-Brochure.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/UnitedHealthcare-Innovation-Brochure.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "def443af6f7f5e88abf9db832f903084f0c8c944d279946d422bea448449913c",
+    "source_bytes": 326282,
+    "source_modified": "2026-09-20T22:17:52+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 15.0",
+     "creator": "Adobe InDesign 16.0 (Windows)",
+     "creationDate": "D:20201209163113-05'00'",
+     "modDate": "D:20201209163118-05'00'",
+     "title": ""
+    },
+    "pages": 5,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/UnitedHealthcare-Innovation-Brochure.json",
+     "sha256": "a7d1b5224d74da6c74b4719220c6fe8d26662a7fa86cabbf4b4d3bab1286bbd8",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/UnitedHealthcare-Innovation-Brochure.html",
+     "sha256": "920c406b75f4c19df773c63605ef7b3e9d86f45e13afaa25f67cd18b8cc529d9"
+    },
+    "processed_at": "2026-12-01T06:58:07+00:00",
+    "processing_time": {
+     "wall_s": 0.373,
+     "cpu_s": 0.357,
+     "parse_s": 0.103,
+     "render_s": 0.194,
+     "check_s": 0.076,
+     "pages": 5,
+     "s_per_page": 0.0747,
+     "recorded_at": "2026-12-01T06:56:50+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.994,
+    "blocks": 90,
+    "images": 6,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     3
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 5,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "Dependent_Care_Flier",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Dependent_Care_Flier.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Dependent_Care_Flier.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "7ea98c8a84ed19830fb476691e391015ce1782fc72d13e028ed6e4842a79ac91",
+    "source_bytes": 333592,
+    "source_modified": "2026-09-20T22:46:16+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 15.0",
+     "creator": "Adobe InDesign CC 13.1 (Macintosh)",
+     "creationDate": "D:20201222162450-06'00'",
+     "modDate": "D:20210413134108-04'00'",
+     "title": "Pay for care and save more of your money "
+    },
+    "pages": 2,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/Dependent_Care_Flier.json",
+     "sha256": "abd35e0703f80a513faa12052f23385352f340b7a8a3c6ce8fd0850da7fb81ea",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/Dependent_Care_Flier.html",
+     "sha256": "1592a9767b0b1521dbea06a6d8722e9240a49f451f150f4e5f030ad0e2753cf4"
+    },
+    "processed_at": "2026-12-01T06:58:09+00:00",
+    "processing_time": {
+     "wall_s": 0.281,
+     "cpu_s": 0.266,
+     "parse_s": 0.135,
+     "render_s": 0.097,
+     "check_s": 0.048,
+     "pages": 2,
+     "s_per_page": 0.1406,
+     "recorded_at": "2026-12-01T06:56:56+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 33,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 2,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "HRA-Comparison-Brochure-SP",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/HRA-Comparison-Brochure-SP.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/HRA-Comparison-Brochure-SP.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "77fc70f6f942732492eaca548c30923adacdecd728eb8551b797937af4646a37",
+    "source_bytes": 2266059,
+    "source_modified": "2026-09-20T22:46:19+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.7",
+     "creator": "Adobe InDesign 17.4 (Windows)",
+     "creationDate": "D:20230317195240+02'00'",
+     "modDate": "D:20230524152026-05'00'",
+     "title": "Comparar planes puede ayudarle a ahorrar dinero"
+    },
+    "pages": 4,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/HRA-Comparison-Brochure-SP.json",
+     "sha256": "bdff4fde75fc23e86e0d695b93fcc2ae9ddd51d9398f8a151ff222783e0614a5",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/HRA-Comparison-Brochure-SP.html",
+     "sha256": "4aed5036f1055af0b4f4ccca159f676c946134642a8fa1e48cb7e9f7097c3d01"
+    },
+    "processed_at": "2026-12-01T06:58:10+00:00",
+    "processing_time": {
+     "wall_s": 0.625,
+     "cpu_s": 0.601,
+     "parse_s": 0.265,
+     "render_s": 0.182,
+     "check_s": 0.177,
+     "pages": 4,
+     "s_per_page": 0.1564,
+     "recorded_at": "2026-12-01T06:56:57+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.9643,
+    "blocks": 49,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 4,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "HRA_HIA_Flier",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/HRA_HIA_Flier.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/HRA_HIA_Flier.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "99e8239ae8d0fb562627d2e7bf23a9d6ce26adb0c93704c0798d2196c68d5228",
+    "source_bytes": 470800,
+    "source_modified": "2026-09-20T22:46:21+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 15.0",
+     "creator": "Adobe InDesign 16.0 (Macintosh)",
+     "creationDate": "D:20210323163031-05'00'",
+     "modDate": "D:20210413140823-04'00'",
+     "title": "With an HIA, being healthier brings even more rewards "
+    },
+    "pages": 2,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/HRA_HIA_Flier.json",
+     "sha256": "5d04aa3fb3f81dcab9ad0c4c8c140ac38000ced1efc666b2c91cae32423b50ff",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/HRA_HIA_Flier.html",
+     "sha256": "1ba0391cee8bb730511b88d50e1560f4d81f5f0e36f28121851f5b5d1ce2a5e1"
+    },
+    "processed_at": "2026-12-01T06:58:10+00:00",
+    "processing_time": {
+     "wall_s": 0.414,
+     "cpu_s": 0.402,
+     "parse_s": 0.249,
+     "render_s": 0.136,
+     "check_s": 0.028,
+     "pages": 2,
+     "s_per_page": 0.2071,
+     "recorded_at": "2026-12-01T06:56:49+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 40,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 2,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "How_HSA+FSA_Work_Together_Flier",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/How_HSA+FSA_Work_Together_Flier.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/How_HSA+FSA_Work_Together_Flier.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "c9cb9a0ac057711c93bc9b57afab2938fda6a5b897ff98adacb93ca04e4f76f4",
+    "source_bytes": 1136949,
+    "source_modified": "2026-09-20T22:46:26+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 15.0",
+     "creator": "Adobe InDesign 16.0 (Macintosh)",
+     "creationDate": "D:20210310132919-06'00'",
+     "modDate": "D:20210413132726-04'00'",
+     "title": "Get the most out of your HRA and FSA"
+    },
+    "pages": 2,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/How_HSA+FSA_Work_Together_Flier.json",
+     "sha256": "b6c0e204bcbd5e488ca75e7a1c881b747195f30b833ee2641aa9fb1341cd3a64",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/How_HSA+FSA_Work_Together_Flier.html",
+     "sha256": "4982155da1ea79bb1bfb2858c9698e7752a8cccabcba54171eb40bfde0fddfe6"
+    },
+    "processed_at": "2026-12-01T06:58:09+00:00",
+    "processing_time": {
+     "wall_s": 0.252,
+     "cpu_s": 0.247,
+     "parse_s": 0.148,
+     "render_s": 0.022,
+     "check_s": 0.081,
+     "pages": 2,
+     "s_per_page": 0.1258,
+     "recorded_at": "2026-12-01T06:57:00+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 27,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 2,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "uhc-fsa-only-registration-flier",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/uhc-fsa-only-registration-flier.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/uhc-fsa-only-registration-flier.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "dce220757bd8f3e53a236b4ddc8efce2f1ca01726c33ce24df1548ee61ede0e9",
+    "source_bytes": 351956,
+    "source_modified": "2026-09-20T22:46:32+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Macintosh)",
+     "creationDate": "D:20260615092734-05'00'",
+     "modDate": "D:20260615092734-05'00'",
+     "title": ""
+    },
+    "pages": 1,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/uhc-fsa-only-registration-flier.json",
+     "sha256": "51ee406afedf567ee251b653c4112fbef613d9b04d3c6b78d4d06d86cb2b1956",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/uhc-fsa-only-registration-flier.html",
+     "sha256": "0965b5852e0f281d9b039a892a61f53b32a319a9062e8ad42c1fcbf9c23e8600"
+    },
+    "processed_at": "2026-12-01T06:58:13+00:00",
+    "processing_time": {
+     "wall_s": 0.199,
+     "cpu_s": 0.173,
+     "parse_s": 0.092,
+     "render_s": 0.078,
+     "check_s": 0.027,
+     "pages": 1,
+     "s_per_page": 0.1987,
+     "recorded_at": "2026-12-01T06:56:53+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 21,
+    "images": 4,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 1,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "M57233-A3-E-cigs-and-Vaping-Health-tip-flier",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/M57233-A3-E-cigs-and-Vaping-Health-tip-flier.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/M57233-A3-E-cigs-and-Vaping-Health-tip-flier.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "7cbb2e0f6782c65ae838f86197f5d6fc6aa8a1665dc4fed1682f4e39438e06c1",
+    "source_bytes": 38975,
+    "source_modified": "2026-09-20T22:46:41+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.4 (Macintosh)",
+     "creationDate": "D:20250729154114-05'00'",
+     "modDate": "D:20250729154120-05'00'",
+     "title": "Health tip: Know your numbers"
+    },
+    "pages": 2,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/M57233-A3-E-cigs-and-Vaping-Health-tip-flier.json",
+     "sha256": "6b755e430301929b5a870ecd413565b23ed199ee580180d6e8c73713cefdce52",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/M57233-A3-E-cigs-and-Vaping-Health-tip-flier.html",
+     "sha256": "580b16536ea37918f0344f314cac03000c595436c73723335d662ca53d5d4eba"
+    },
+    "processed_at": "2026-12-01T06:58:11+00:00",
+    "processing_time": {
+     "wall_s": 0.041,
+     "cpu_s": 0.038,
+     "parse_s": 0.02,
+     "render_s": 0.0,
+     "check_s": 0.019,
+     "pages": 2,
+     "s_per_page": 0.0203,
+     "recorded_at": "2026-12-01T06:57:01+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 47,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 2,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "M57233-J-Understanding-Preventive-Care-health-tip-flier",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/M57233-J-Understanding-Preventive-Care-health-tip-flier.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/M57233-J-Understanding-Preventive-Care-health-tip-flier.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "618532fd068fe365cc6fb42a0392d9415ea06cd1452deea2080d3afc20c070ac",
+    "source_bytes": 48967,
+    "source_modified": "2026-09-20T22:47:23+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 15.0",
+     "creator": "Adobe InDesign 16.1 (Macintosh)",
+     "creationDate": "D:20210506140616-05'00'",
+     "modDate": "D:20210609142527-04'00'",
+     "title": "Health tip: Understanding preventive care "
+    },
+    "pages": 2,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/M57233-J-Understanding-Preventive-Care-health-tip-flier.json",
+     "sha256": "1dc40071e3829fb08ee244ff3af1a1e0912efb86884382e64d3043f8b2ce15a0",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/M57233-J-Understanding-Preventive-Care-health-tip-flier.html",
+     "sha256": "352546e303d9171e609000f5d25ae8a60ba3b0b010afd57aa015a18fcff012ac"
+    },
+    "processed_at": "2026-12-01T06:58:12+00:00",
+    "processing_time": {
+     "wall_s": 0.063,
+     "cpu_s": 0.06,
+     "parse_s": 0.029,
+     "render_s": 0.011,
+     "check_s": 0.022,
+     "pages": 2,
+     "s_per_page": 0.0317,
+     "recorded_at": "2026-12-01T06:57:01+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 40,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 2,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "M57233-Opioid-addiction-and-drug-misuse_health-tip-flier",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/M57233-Opioid-addiction-and-drug-misuse_health-tip-flier.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/M57233-Opioid-addiction-and-drug-misuse_health-tip-flier.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "e6a00e222e912c38002b31456ff01a7011c140ff9b2cb66cfa764277f5cbbab5",
+    "source_bytes": 42157,
+    "source_modified": "2026-09-20T22:46:41+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.4 (Macintosh)",
+     "creationDate": "D:20250729153908-05'00'",
+     "modDate": "D:20250729153923-05'00'",
+     "title": "Health tip: Know your numbers"
+    },
+    "pages": 2,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/M57233-Opioid-addiction-and-drug-misuse_health-tip-flier.json",
+     "sha256": "c70ef194d604a3cdbb94b4239c0c05fa9710d1d128a1ab6fcfa3e7ba8465d440",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/M57233-Opioid-addiction-and-drug-misuse_health-tip-flier.html",
+     "sha256": "4c59b6b94f9ddaa9c1933ac85ab7a737616d75319bc6dbea89ef7dd99eb2d18d"
+    },
+    "processed_at": "2026-12-01T06:58:15+00:00",
+    "processing_time": {
+     "wall_s": 0.049,
+     "cpu_s": 0.046,
+     "parse_s": 0.025,
+     "render_s": 0.0,
+     "check_s": 0.023,
+     "pages": 2,
+     "s_per_page": 0.0245,
+     "recorded_at": "2026-12-01T06:56:59+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 54,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 2,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "M57233-Prediabetes-health-tip-flier",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/M57233-Prediabetes-health-tip-flier.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/M57233-Prediabetes-health-tip-flier.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "3ac92932929ffae5a65061a8c6391492eeecb13b4bb6d25f279b40917cf96dc4",
+    "source_bytes": 42837,
+    "source_modified": "2026-09-20T22:46:41+00:00",
+    "pdf_metadata": {
+     "producer": "CrawfordTech PDF/UA Driver Version 5.7 64 Bit Build ID 8261 on November 27, 2024 at 20:00:25",
+     "creator": "PRO HLCAPI",
+     "creationDate": "D:20250630081421-07'00'",
+     "modDate": "D:20250630081421-07'00'",
+     "title": "Health tip: Prediabetes"
+    },
+    "pages": 2,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/M57233-Prediabetes-health-tip-flier.json",
+     "sha256": "a1debc268bb7ea07ed1bd3dcee9008b4ea6a296495e6746440229d862bace7a1",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/M57233-Prediabetes-health-tip-flier.html",
+     "sha256": "21eb9faede8717c81c1d63bb37f12a6b066f6f76c03115bb1f3b06df178b4860"
+    },
+    "processed_at": "2026-12-01T06:58:12+00:00",
+    "processing_time": {
+     "wall_s": 0.191,
+     "cpu_s": 0.185,
+     "parse_s": 0.092,
+     "render_s": 0.077,
+     "check_s": 0.02,
+     "pages": 2,
+     "s_per_page": 0.0953,
+     "recorded_at": "2026-12-01T06:57:08+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 44,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 2,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "Mindful-Eating-health-tipflier-Sp",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Mindful-Eating-health-tipflier-Sp.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Mindful-Eating-health-tipflier-Sp.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "1dd4c4f40873ce299d8a19e81f0976e4cad037ad624ac57cf11e7cb213d55342",
+    "source_bytes": 725443,
+    "source_modified": "2026-09-20T22:46:42+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.2 (Windows)",
+     "creationDate": "D:20240222110119-08'00'",
+     "modDate": "D:20240229115139-08'00'",
+     "title": "Consejo de salud: Alimentación consciente"
+    },
+    "pages": 1,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/Mindful-Eating-health-tipflier-Sp.json",
+     "sha256": "4368688a0266f7cc86bb7044035a74ca4bf67fc4578a977519a0efb56f53ee07",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/Mindful-Eating-health-tipflier-Sp.html",
+     "sha256": "6f2459939ddb72f263f639d7295d80a5c4a8592c33d6435962f34fac688d0638"
+    },
+    "processed_at": "2026-12-01T06:58:17+00:00",
+    "processing_time": {
+     "wall_s": 0.249,
+     "cpu_s": 0.239,
+     "parse_s": 0.124,
+     "render_s": 0.09,
+     "check_s": 0.034,
+     "pages": 1,
+     "s_per_page": 0.2487,
+     "recorded_at": "2026-12-01T06:57:10+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 31,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 1,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "2025-CO-Gender-affirming-Therapy-Flyer-ES",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/2025-CO-Gender-affirming-Therapy-Flyer-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/2025-CO-Gender-affirming-Therapy-Flyer-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "aac931573f24443c014fb3d819460ab97b06a51a79674a3e5036f16ba315dbb1",
+    "source_bytes": 2447728,
+    "source_modified": "2026-09-20T22:48:47+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.2 (Windows)",
+     "creationDate": "D:20241003190928-05'00'",
+     "modDate": "D:20241022103002-07'00'",
+     "title": ""
+    },
+    "pages": 4,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/2025-CO-Gender-affirming-Therapy-Flyer-ES.json",
+     "sha256": "dd4c3e6c22f0705fe5fb24fb4939921b96400d3113f78ef1099bb41e91208fa9",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/2025-CO-Gender-affirming-Therapy-Flyer-ES.html",
+     "sha256": "961297cbb379f7433f5c24ce7dfa17f23550f980b95f95556a7c0f8ea4f20d43"
+    },
+    "processed_at": "2026-12-01T06:58:21+00:00",
+    "processing_time": {
+     "wall_s": 1.493,
+     "cpu_s": 1.446,
+     "parse_s": 0.948,
+     "render_s": 0.514,
+     "check_s": 0.03,
+     "pages": 4,
+     "s_per_page": 0.3733,
+     "recorded_at": "2026-12-01T06:57:13+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 84,
+    "images": 6,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 4,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "ei3405651-lf-proposal-output-flier-int",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/ei3405651-lf-proposal-output-flier-int.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/ei3405651-lf-proposal-output-flier-int.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "770b63f63584ba353e0c4322de282f4a9ceee49f9525973569fc537d0550587d",
+    "source_bytes": 158417,
+    "source_modified": "2026-09-20T22:16:10+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.0 (Macintosh)",
+     "creationDate": "D:20241120112757-06'00'",
+     "modDate": "D:20241203140416-06'00'",
+     "title": ""
+    },
+    "pages": 2,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/ei3405651-lf-proposal-output-flier-int.json",
+     "sha256": "017f40fe6921fbbff5c2727a948736d0d765090c4d0a47d467cd8b58833b29c6",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/ei3405651-lf-proposal-output-flier-int.html",
+     "sha256": "dc4adb443663dd71afcf42bb2edec31c035874f67f7ccb5b5debcbb2c9bb5c83"
+    },
+    "processed_at": "2026-12-01T06:58:21+00:00",
+    "processing_time": {
+     "wall_s": 0.151,
+     "cpu_s": 0.143,
+     "parse_s": 0.022,
+     "render_s": 0.109,
+     "check_s": 0.018,
+     "pages": 2,
+     "s_per_page": 0.0755,
+     "recorded_at": "2026-12-01T06:57:13+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 36,
+    "images": 9,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 2,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "ei3701300-oxf-lf-proposal-output-flier-int",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/ei3701300-oxf-lf-proposal-output-flier-int.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/ei3701300-oxf-lf-proposal-output-flier-int.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "efdaea6ca3270768293780ad8c150a685b65fa8303d63001b3f550fc21a7cb0d",
+    "source_bytes": 170087,
+    "source_modified": "2026-09-20T22:16:10+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.0 (Macintosh)",
+     "creationDate": "D:20241120112422-06'00'",
+     "modDate": "D:20241203140457-06'00'",
+     "title": ""
+    },
+    "pages": 2,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/ei3701300-oxf-lf-proposal-output-flier-int.json",
+     "sha256": "09c8246755e9336f852c2c9287836c3e381a2cbec1d8963fda7ff0ad256bdcfc",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/ei3701300-oxf-lf-proposal-output-flier-int.html",
+     "sha256": "d1b9f2ae11232a6aeceeceeadb55e8e2c9a21597baba20cf1e761e0aea24bb6a"
+    },
+    "processed_at": "2026-12-01T06:58:23+00:00",
+    "processing_time": {
+     "wall_s": 0.151,
+     "cpu_s": 0.146,
+     "parse_s": 0.029,
+     "render_s": 0.104,
+     "check_s": 0.017,
+     "pages": 2,
+     "s_per_page": 0.0755,
+     "recorded_at": "2026-12-01T06:57:23+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 38,
+    "images": 9,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 2,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "uhc-eblf-leave-behind-brochure",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/uhc-eblf-leave-behind-brochure.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/uhc-eblf-leave-behind-brochure.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "51a8d4d40fb7ad5059c53fc8ba8ddf6d16fde668cfb95b5fd46b482a6955b4bd",
+    "source_bytes": 1486202,
+    "source_modified": "2026-09-20T22:16:33+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.2 (Macintosh)",
+     "creationDate": "D:20250617185855Z",
+     "modDate": "D:20250617190722Z",
+     "title": "EI254274151_UHC-EBLF-Leave-Behind_AZ_Brochure_8-5x11_lr.pdf"
+    },
+    "pages": 12,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/uhc-eblf-leave-behind-brochure.json",
+     "sha256": "d6c8aa92f6a6007f869bd449fc4ef103175dfc33223fc76b4ce5c58f2adcc9a0",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/uhc-eblf-leave-behind-brochure.html",
+     "sha256": "8534aab70e28ecaf5b11fcda91db850db72096822965fd9fcb7cd874661db772"
+    },
+    "processed_at": "2026-12-01T06:58:24+00:00",
+    "processing_time": {
+     "wall_s": 0.805,
+     "cpu_s": 0.785,
+     "parse_s": 0.536,
+     "render_s": 0.073,
+     "check_s": 0.195,
+     "pages": 12,
+     "s_per_page": 0.0671,
+     "recorded_at": "2026-12-01T06:57:26+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.988,
+    "min_word_order": 0.9977,
+    "blocks": 245,
+    "images": 1,
+    "ocr_pages": [
+     2,
+     11
+    ],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 10,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12
+    ],
+    "pages_without_html_needing_ocr": [
+     2,
+     11
+    ],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MA-SHOP-Brochure-2025",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/MA-SHOP-Brochure-2025.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/MA-SHOP-Brochure-2025.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "2656b7cb4259d8f045f7b5b3f44d7ab14ad8f841e32387278dbffbe72c8028c5",
+    "source_bytes": 2101951,
+    "source_modified": "2026-09-20T22:46:58+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.4 (Macintosh)",
+     "creationDate": "D:20240827150106-04'00'",
+     "modDate": "D:20240924170516-04'00'",
+     "title": "Making choice simpler"
+    },
+    "pages": 8,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/MA-SHOP-Brochure-2025.json",
+     "sha256": "044afe244c9e4fc52545011cfcc31772b84957763f8187fb3c8d98a493a68518",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MA-SHOP-Brochure-2025.html",
+     "sha256": "f5e956332d3d7e1df95c6675e49168b1571bf7b27408657d2195da4dee86927b"
+    },
+    "processed_at": "2026-12-01T06:58:26+00:00",
+    "processing_time": {
+     "wall_s": 1.151,
+     "cpu_s": 1.111,
+     "parse_s": 0.795,
+     "render_s": 0.285,
+     "check_s": 0.07,
+     "pages": 8,
+     "s_per_page": 0.1439,
+     "recorded_at": "2026-12-01T06:57:29+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p7: word precision 0.965 < 0.98"
+    ],
+    "min_word_recall": 0.9903,
+    "min_word_precision": 0.9654,
+    "min_word_order": 0.9824,
+    "blocks": 122,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     3
+    ],
+    "character_metric_pages": [
+     8
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 8,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MA-SHOP-Brochure-2026",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/MA-SHOP-Brochure-2026.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/MA-SHOP-Brochure-2026.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "3e6e1c8439d9544e7423d4ab1e4194d48d56e480435811f3e039e7870c530d0e",
+    "source_bytes": 382108,
+    "source_modified": "2026-09-20T22:46:52+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.5 (Macintosh)",
+     "creationDate": "D:20251017122106-07'00'",
+     "modDate": "D:20251017122107-07'00'",
+     "title": ""
+    },
+    "pages": 8,
+    "harness_sha256": "999968fc040f301e04e385cb72d3e0153f5220f30598d6656cb825f2a5e8cd10",
+    "spec": {
+     "file": "specs/MA-SHOP-Brochure-2026.json",
+     "sha256": "2be4bead6bf9899fe906f617cc9d5d479ff90adf57cf989dd26aaba6355e8dbf",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MA-SHOP-Brochure-2026.html",
+     "sha256": "2cd5d0b5ff67eb89ecc72bc3065822b47f4fb55fb0d2d3ea037a9a91008a1ce6"
+    },
+    "processed_at": "2026-12-01T06:58:16+00:00",
+    "processing_time": {
+     "wall_s": 0.626,
+     "cpu_s": 0.599,
+     "parse_s": 0.305,
+     "render_s": 0.237,
+     "check_s": 0.083,
+     "pages": 8,
+     "s_per_page": 0.0783,
+     "recorded_at": "2026-12-01T06:57:20+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 117,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     3
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 8,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  }
+ ]
+}

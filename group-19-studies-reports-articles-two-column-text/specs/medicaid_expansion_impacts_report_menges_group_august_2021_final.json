@@ -1,0 +1,5109 @@
+{
+ "document_id": "medicaid_expansion_impacts_report_menges_group_august_2021_final",
+ "source": "pdfs/themengesgroup.com/wp-content/uploads/2022/06/medicaid_expansion_impacts_report_menges_group_august_2021_final.pdf",
+ "status": "draft-unreviewed",
+ "pages": 28,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Assessment of Medicaid Expansion’s Impacts",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "Prepared by:",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Austin Barselau",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Kyra Henderson",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Joel Menges",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Jack Meyer",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Amira Mouna",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "August 2021",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Table of Contents",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "SECTION",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Page",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Executive Summary",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "1",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "3",
+     1
+    ],
+    [
+     "item",
+     1,
+     "I. Introduction",
+     2
+    ],
+    [
+     "item",
+     1,
+     "II. Methodology Overview",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "4",
+     1
+    ],
+    [
+     "item",
+     1,
+     "III. Coverage Impacts of Medicaid Expansion 6",
+     7
+    ],
+    [
+     "item",
+     1,
+     "IV. Cost Impacts of Medicaid Expansion 8",
+     7
+    ],
+    [
+     "item",
+     1,
+     "V. Mortality Impact Assessment",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "11",
+     1
+    ],
+    [
+     "item",
+     1,
+     "VI. Employment and Unemployment Impact Assessments 14",
+     7
+    ],
+    [
+     "item",
+     1,
+     "VII. Hospital Impact Estimates",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "17",
+     1
+    ],
+    [
+     "item",
+     1,
+     "VIII. Personal Bankruptcy Analysis",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "19",
+     1
+    ],
+    [
+     "item",
+     1,
+     "IX. Cost Impacts of Remaining Non-Expansion States",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Adopting Expansion",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "20",
+     1
+    ],
+    [
+     "item",
+     1,
+     "X. Summary of Key Findings",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "25",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "1",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Executive Summary",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The purpose of this study is to compare the US states that h",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid Expansion to the states that have not done so. The ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "incomes up to 138 percent of the federal poverty (FPL) line ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "ruling in June 2012 made the Medicaid Expansion, originally ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "states. To date, 37 states and the District of Columbia have",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "We compare a group of states that adopted the Medicaid popul",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "pre-ACA, already covered most or all of this Expansion popul",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "this Expansion through the end of 2019. We compare these gro",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion timeframe that was available for analysis (typical",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "of our assessment included:",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Health Coverage -- particularly impacts on the size of the",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Medicaid Costs – overall and at the state and federal leve",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Deaths in the under-65 population",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Employment Levels and Unemployment Rates",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "This study is an objective analysis of the observed impact o",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "uninsured, Medicaid costs to both states and the federal gov",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "financial situation, and other key outcomes. The intent is t",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "implemented the Expansion about its likely impact, as well a",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "aggregated impacts that have occurred.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Key Findings",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Our findings paint a highly – but not completely – favorable",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "impacts.",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• More than nine million persons who would otherwise be unin",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "the Expansion.",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• States’ Medicaid costs rose 19.5% from 2013-2019 across st",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "a 26.4% increase in states that had not expanded Medicaid as",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "expand Medicaid found a path to cover far more persons and e",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "increases in the process, relative to the Non-Expansion stat",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "expanding Medicaid has proven to be “better than free” in te",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "analyses did not calculate some offsetting savings that may ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "outcomes from adopting Expansion, including savings in menta",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "programs, and health services for the incarcerated populatio",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "explained in the report.",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• A key element of the Medicaid Expansion is its considerabl",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "be $80 billion in FFY2019 (for the new enrollees joining Med",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "This amount equates to $418 per working age adult in the USA",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "1",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "• Overall deaths did not appear to have been reduced by Medi",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "specifically at cancer deaths, and these deaths also did not",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid expansion. However, COVID deaths in the 18-64 age g",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "states (despite being higher in the 65+ age group in the Exp",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Medicaid Expansion has not inhibited employment – and may ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "gain. These employment dynamics were assessed in six ways, w",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "same result.",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Personal bankruptcies have decreased across Expansion and ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "with this reduction being particularly sharp across the Expa",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Hospitals in Expansion states have experienced considerabl",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "attributable to Medicaid Expansion.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "We also estimated the fiscal impacts in the remaining 13 Non",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion.",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• From a state government perspective, most Non-Expansion st",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "in the first two years of adopting Medicaid Expansion, and a",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "the enhanced Federal match offered as an incentive to encour",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "states to adopt Expansion. The net costs we are projecting f",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "conservative as they do not factor in our key finding that i",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "appears to be “better than free” in the outyears for states ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid expenditures.",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Our tabulations indicate that the residents of all 13 of t",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "would collectively be considerably better off financially if",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Collectively, the residents of these states are currently ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "contributing to the cost of other states’ Expansions through",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "annual cost to Non-Expansion state residents to be $28.6 bil",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "coverage or federal funds infusion in return.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• The broader economic gain from implementing Medicaid Expan",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "13 states that have not yet done so is estimated at $51 bill",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "years, and $44 billion per year thereafter. This figure of $",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "approximately seven times the 13 states’ fund cost of $6 bil",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "2",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "I. Introduction",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "This report seeks to quantify key outcomes to date of the Af",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "estimate the expected impacts that would occur if the remain",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid Expansion. We have assessed Medicaid Expansion’s im",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• To what degree has Medicaid Expansion increased health ins",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "number of persons without health insurance?",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• What level of overall Medicaid cost increases have occurre",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "been distributed between the states and the federal governme",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• How much does Medicaid Expansion cost annually in the USA ",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• What differences have occurred in employment and unemploym",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "and Non-Expansion states?",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Is there any discernable impact on mortality rates between",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "in the non-senior adult population, both overall and in cert",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid Expansion might be expected to particularly impact ",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• What differences have occurred in COVID deaths between Exp",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "in the 19-64 age group?",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• How have hospitals’ revenues been impacted by states’ deci",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• To what degree has disproportionate share spending in Medi",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion?",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• Is there a discernable impact in health care cost-driven p",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• How much are taxpayers spending on Medicaid Expansion in t",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Non-Expansion states, taking into consideration federal tax ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion populations (and their own state) plus the state s",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "state (if their state has adopted Expansion).",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• What would be the net costs and net gains for each remaini",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid Expansion?",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "3",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "II. Methodology Overview",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Our analytic approach primarily involved grouping states bas",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "and comparing the progression of each selected metric (Medic",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "2013 to 2019. Because many states that adopted Medicaid Expa",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "(via Medicaid) significant segments of the Medicaid Expansio",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "primarily on comparing two large groups of states:",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Group A: States that had not expanded Medicaid as of 2019.",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Alabama, Florida, Georgia, Idaho, Kansas, Mississippi, Misso",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Oklahoma, South Carolina, South Dakota, Tennessee, Texas, Ut",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Four of these states have implemented Medicaid Expansion in ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Nebraska, Utah, and Oklahoma).",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Group B: States that expanded Medicaid and where at least ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid expenditures (federal and state share combined) wer",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "eligible by virtue of adopting Medicaid Expansion. This grou",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "of Columbia: Alaska, Arkansas, California, Colorado, Connect",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Kentucky, Louisiana, Maryland, Michigan, Minnesota, Montana,",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "New Mexico, Nevada, North Dakota, Ohio, Oregon, Pennsylvania",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Washington, and West Virginia. These are the states where Me",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "should, theoretically, be most visible between 2014 and 2019",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "group” of Non-Expansion states.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "The remaining six states have adopted Medicaid Expansion but",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "“Expansion populations” in their Medicaid programs prior to ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Massachusetts, and Vermont -- had no FFY2019 Medicaid costs ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "adopting Expansion. In these states, newly eligible persons’",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "overall 2019 Medicaid expenditures. These states were predom",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "given that minimal impacts from 2013 to 2019 could be attrib",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion. In these states, little or no new enrollment amon",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "beyond persons who were eligible for Medicaid in these state",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "and arguably important, to exclude these states to discern t",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "In focusing on the changes between 2013 (the last Non-Expans",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "groups of states, we also assessed the changes between these",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "2013. The degree to which the two groups of states were tren",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid Expansion could not have been the cause) informs th",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "differentials can reasonably be attributed, at least in part",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "In many of our analyses, it was also possible to compare tre",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Group A and Group B states. Medicaid Expansion could not hav",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "population, therefore the 65+ population serves to some exte",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "determine whether differences in the 19-64 age cohort’s tren",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "attributed to Medicaid Expansion impacts.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "4",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Our analysis relies on the careful comparison of trends acro",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "populations, and different time periods. Our comparisons bet",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "the advantage of a massive sample size in each group. We did",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "other research models to control for a wide variety of facto",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "adopt the ACA Medicaid Expansion that could impact various o",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "different combinations of perspectives and comparison groups",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "of the likely impact, or lack of impact, of the Medicaid Exp",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Our methodology, with its appropriate caveats, provides nume",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "certain negative effects of the Expansion anticipated by som",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "occurred.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Further research could help determine with more certainty th",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "the cause-and-effect nature of the relationships analyzed he",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "5",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "III. Coverage Impacts of Medicaid Expansion",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Medicaid Expansion has clearly reduced the level of persons ",
+     14
+    ],
+    [
+     "heading",
+     2,
+     "conveys the degree to which persons in the 19-64 age group h",
+     19
+    ],
+    [
+     "heading",
+     2,
+     "to Medicaid Expansion, 2013, and how this figure changed as ",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "state groupings related to Medicaid Expansion as described p",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "Exhibit A. Trends in Uninsured Persons Age 19-64",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Uninsured Persons, Age 19-64",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "% Change, % Change, Net Change,",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "State Grouping 2008 2013 2019 2008-2013 2013-2019 2013-2019",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Group A: 17 states that did not",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "expand Medicaid 14,767,500 16,033,400 12,629,200 9% -21% (3,",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Group B: 27 states (plus District of",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Columbia) that expanded Medicaid",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "and had large 2019 cost impact from",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "newly eligible expansion enrollees 18,213,700 19,413,400 10,",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "The figures in Exhibit A demonstrate that while the uninsure",
+     14
+    ],
+    [
+     "heading",
+     2,
+     "21%) in the Group A Non-Expansion states from 2013 to 2019, ",
+     18
+    ],
+    [
+     "heading",
+     2,
+     "47%, occurred in the Group B Expansion states. The number of",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "states decreased by more than 9 million persons from 2013 to",
+     12
+    ],
+    [
+     "heading",
+     2,
+     "Exhibit B presents the volume of Medicaid Expansion enrollee",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "at which point nearly 15 million persons were categorized as",
+     14
+    ],
+    [
+     "heading",
+     2,
+     "these persons, 12 million were newly eligible in their state",
+     18
+    ],
+    [
+     "heading",
+     2,
+     "million were already eligible in their state. The large decr",
+     16
+    ],
+    [
+     "heading",
+     2,
+     "Exhibit A and the large volume of newly eligible persons in ",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "health coverage enhancements have occurred due to states’ ad",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "Exhibit B. Medicaid Expansion Enrollment Distributions, June",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid Expansion Enrollment by State, June 2019 Percentage",
+     104
+    ],
+    [
+     "heading",
+     2,
+     "6",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Note that across the Group B states, 96% of all Medicaid Exp",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "contrast, only 16% of Expansion enrollees were newly eligibl",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "(meaning 84% of these states’ Expansion enrollees would have",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "pre-2014 eligibility criteria). This provides a further rati",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "from our analyses of Medicaid Expansion impacts across the 2",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "We also assessed trends in employer-based health coverage in",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "summarized in Exhibit C, indicate that while the number of a",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "increased by 5% from 2013-2019 across the Group B Expansion ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "occurred across the Group A states that did not adopt Medica",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Based on the above tabulations, we estimate that approximate",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion coverage would have obtained employer-sponsored co",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "states had not adopted Medicaid Expansion. The majority of p",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "coverage across the Group B states, over 9 million persons, ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "adopted Medicaid Expansion (and would otherwise have been un",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "Exhibit C. Trends in Employer-Based Coverage, Persons Age 19",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "Persons with Employer-Based Coverage",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "% Change, % Change, Net Change,",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "State Grouping 2008 2013 2019 2008-2013 2013-2019 2013-2019",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Group A: 17 states that did not",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "expand Medicaid 36,652,900 35,833,100 40,253,100 -2% 12% 4,4",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Group B: 27 states (plus District of",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Columbia) that expanded Medicaid",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "and had large 2019 cost impact from",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "newly eligible expansion enrollees 62,624,200 60,390,000 63,",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Other States: 6 states that adopted",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid expansion but which",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "already covered expansion",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "population prior to 2014 13,519,500 12,873,100 13,253,500 -5",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "Total 112,796,600 109,096,200 117,032,200 -3% 7% 7,936,000",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "7",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "IV. Cost Impacts of Medicaid Expansion",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "A. Overall Costs of Medicaid Expansion",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Nationwide Medicaid expenditures during FFY2019 were $597 bi",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "FFY2013 expenditures ($433 billion). Nationwide Medicaid exp",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "during FFY2019 totaled $122.9 billion, 20.6% of all Medicaid",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Centers for Medicare and Medicaid Services’ financial report",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion population is referred to as “Group VIII” and cost",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Of the Expansion population’s FFY2019 costs of $122.9 billio",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "newly eligible for Medicaid in their state by virtue of Medi",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "represents 13.4% of nationwide FFY2019 Medicaid spending. Th",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion expenditures involved persons who were already eli",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "offering relatively generous eligibility thresholds prior to",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "occurred during FFY2019 even if the Affordable Care Act (whi",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "option) had never been passed.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Considering just those persons who have become eligible for ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid Expansion, the taxpayer cost of Medicaid Expansion ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "represents $418 per working age adult in the US in that year",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "whole created an FFY2019 cost of $3,125 per working age adul",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "represent the average personal income tax paid towards Medic",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "tax revenues are acquired through a variety of sources (also",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "corporate taxes, payroll taxes, etc.). However, in some mann",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "costs of Medicaid (and all other government programs), and t",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "18-64 age group.",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Exhibit D. Medicaid Expansion Costs Per Working Age Adult in",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid spending during FFY2019, Newly Eligible Group VIII ",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "USA Adults in 19-64 Age Group, CY2019 191,157,100",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "FFY2019 Cost of Medicaid Expansion per Working Age Adult $41",
+     10
+    ],
+    [
+     "item",
+     1,
+     "B. State and Federal Share of Medicaid Expansion Costs",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "The costs of Medicaid Expansion are largely borne by the Fed",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Government initially paid for 100% of Medicaid Expansion cos",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "90% beginning in 2020. States are currently responsible for ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "populations’ costs. Exhibit E summarizes the trajectory of M",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "in the Non-Expansion states described earlier (Group A), and",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "contingent of newly eligible persons (Group B).",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "These tabulations are striking in that they suggest that exp",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "savings for the states adopting Expansion. While the states ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "8",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "persons enrolling due to Medicaid Expansion adoption (Group ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "overall Medicaid costs from 2013-2019 than the Non-Expansion",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "share of spending trended in the opposite direction. The Gro",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "experienced a state-fund Medicaid cost increase of 26.4% fro",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "states experienced a collective state-fund Medicaid spending",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "timeframe. These figures suggest that Medicaid Expansion was",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "state fund perspective, with the Group B states experiencing",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "points.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "During this timeframe, Federal Medicaid spending across the ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "69.8%, more than double the rate of increase in Federal Medi",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "A Non-Expansion states (29.0%). This illustrates the importa",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion of the huge amount of federal funds that flow into",
+     13
+    ],
+    [
+     "heading",
+     4,
+     "Exhibit E. Medicaid Spending Trends from 2013 – 2019, by Sta",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "Newly",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Eligible Newly Net Medicaid Group VIII, Eligible Share Perce",
+     30
+    ],
+    [
+     "heading",
+     4,
+     "Expenditures Medicaid",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "STATE GROUPING Federal State Total Federal State Total ($ Bi",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "USA Total (50 States + DC) $247.7 $183.4 $431.1 $383.4 $207.",
+     97
+    ],
+    [
+     "paragraph",
+     0,
+     "In assessing impacts during the 2013-2019 timeframe, we also",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "the prior six-year period (2007-2013) when Medicaid Expansio",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "matching rates did not exist. These comparisons are summariz",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Group B states that ultimately adopted Medicaid Expansion co",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "in their Medicaid programs (a 44.6% cost increase) than occu",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "(where a 32.3% spending increase occurred). This finding is ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "general and ongoing interest in broadening Medicaid eligibil",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "9",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Exhibit F. Medicaid Spending Trends from 2007 – 2013 and 201",
+     13
+    ],
+    [
+     "heading",
+     3,
+     "STATE GROUPING",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "USA Total (50 States + DC)",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "USA Total Including Territories",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "GROUP A: Did not Expand",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Percentage Growth in Percentage Growth in",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Total Medicaid Spending, Total Medicaid Spending,",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "2007-2013 2013-2019",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Federal State Total Federal State Total",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "37.9% 35.5% 36.9% 54.8% 13.2% 37.1%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "38.1% 35.7% 37.1% 55.2% 14.6% 37.9%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid (17 states -- AL, FL, GA,",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "ID, KA, MI, MO, NE, NC, OK, SC,",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "SD, TN, TX, UT, WI, WY) 32.4% 32.3% 32.3% 29.0% 26.4% 28.1%",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "GROUP B: Expanded Medicaid",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "and Newly Eligible costs 10+% of",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Total Medicaid Expenditures (27",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "states + DC) 46.4% 42.4% 44.6% 69.8% 19.5% 47.7%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Unlike the ensuing 2013-2019 period when significant Federal",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "however, during 2007-2013 the state-fund increases across th",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "tandem with their overall Medicaid cost increase. Similarly,",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "experienced a state-fund increase of 32.3% from 2007-2013 th",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "cost increases.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The differences between the 2007-2013 and the 2013-2019 expe",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "that from a state-fund perspective, Medicaid’s fiscal dynami",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "with the passage of the ACA. Those states electing to expand",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "persons and experience modest state-fund cost increases in t",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "states.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "10",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "V. Mortality Impact Assessment",
+     4
+    ],
+    [
+     "item",
+     1,
+     "A. Overall Mortality Rate Comparisons, Ages 19-64 and 65+ Co",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "We did not find a reduction in overall deaths among the 19-6",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "relative to Non-Expansion states. As summarized in Exhibit G",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "lower in the Group B Expansion states than the Group A Non-E",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "timeframe, and this differential did not change meaningfully",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "group increased in both state groupings between the two time",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "more rapid in the Group B states (5.8%) than the Group A sta",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "The death rates in the 65+ population were also assessed, an",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "between the two time periods for both Group A and Group B an",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion could not have impacted death rates in this age co",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "serve as a type of “control group.” However, these compariso",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid Expansion lowered overall death rates.",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Exhibit G. Overall Annual Mortality Rate Comparisons (Annual",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Ages 19-64 Ages 65+",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Group B Group B Group A (Expansion Group A (Expansion (Non- ",
+     30
+    ],
+    [
+     "heading",
+     4,
+     "2008-2013 Average 367.0 324.7 4,419.1 4,476.5",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "2014-2019 Average 384.6 343.4 4,088.0 4,097.5",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Percent Change, 2008-2013 and 2014- 2019 4.8% 5.8% -7.5% -8.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Data Source Used: Centers for Disease Control and Prevention",
+     14
+    ],
+    [
+     "item",
+     1,
+     "B. Cancer Mortality Comparisons, Ages 19-64 and 65+ Cohorts",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "We looked within the overall death rates to ascertain if the",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "to have reduced cancer deaths in the 19-64 age cohort. We en",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "could have been particularly valuable in increasing access t",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "to make appropriate treatments more affordable/accessible fo",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Again, however, we did not find clear evidence that this has",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "in Exhibit H.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Annual cancer death rates between 2014-2019 fell by 5.9% in ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "2008-2013 average, while cancer deaths fell by 5.2% in Non-E",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "intervals. This differential is too small to view as sound e",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "attributable to Medicaid Expansion. A similar modest differe",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "11",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "where Medicaid Expansion could not have had an impact. These",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "deaths were not meaningfully reduced by Medicaid Expansion.",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Exhibit H. Cancer Deaths per 100,000 Population from 2008-20",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "Ages 19-64 Ages 65+",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Group B Group A Group B (Expansion Group A (Non- (Expansion ",
+     29
+    ],
+    [
+     "heading",
+     4,
+     "2008-2013 Average 98.1 92.1 972.8 1,013.2",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "2014-2019 Average 93.0 86.7 866.1 890.6",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Percent Change, 2008- 2013 vs. 2014-2019 -5.2% -5.9% -11.0% ",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Data Source Used: Centers for Disease Control and Prevention",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "C. COVID Death Rate Comparisons",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "We also assessed per capita (per 100,000 population) deaths ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "between ages 18 and 64. These tabulations are summarized in ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "states, the death rate of 51.7 per 100,000 was 10.1% below t",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion states as of May 1, 2021. These states collectivel",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "than 94,000 COVID deaths in the 18-64 age group. The death r",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion coverage could have been beneficial in averting CO",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "states.",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Exhibit I. COVID Deaths per 100,000 Population Among Populat",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "COVID Deaths per 100,000 Population Through May 1, 2021",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "State Grouping Ages 18-64 Ages 65+",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Group A: 17 states that did not expand 57.6 783.9 Medicaid",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Group B: 27 states (plus District of",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Columbia) that expanded Medicaid and had 51.7 814.6 large 20",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "expansion enrollees",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Death Rate Difference, Group B - Group A -5.9 30.7",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Percentage Difference (Group B as -10.1% 3.9% Compared to Gr",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Data Sources: Centers for Disease Control and Prevention’s U",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "This potentially favorable impact of Medicaid Expansion is f",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "comparisons in the 65+ population in each group of states --",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "impacted by Medicaid Expansion. The Group B Expansion states",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "12",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://pubmed.ncbi.nlm.nih.gov/?term=Charles+EJ&cauthor_id=33227595",
+    "https://pubmed.ncbi.nlm.nih.gov/?term=Hawkins+RB&cauthor_id=33227595",
+    "https://pubmed.ncbi.nlm.nih.gov/?term=Mehaffey+JH&cauthor_id=33227595"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "death rate of 814.6 per 100,000 persons age 65+, 3.9% above ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "deaths per 100,000.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "In summary, the Group B Expansion states experienced a 3.9% ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "population relative to the Group A Non-Expansion states, but",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "64 age cohort which includes essentially all Medicaid Expans",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid Expansion would make it easier (at minimum in terms",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "persons to obtain testing and to access treatment if infecte",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Prior studies have also demonstrated a clear correlation bet",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "(including the system of care advantages of these persons ty",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "care organizations) can be of significant value in reducing ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "population.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "We are therefore inclined to conclude that Medicaid Expansio",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "COVID deaths in the 19-64 age group.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "1 “Socio-economic status and COVID-19-related cases and fata",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Public Health, December 2020.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "13",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "VI. Employment and Unemployment Impact Assessments",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "This section analyzes unemployment and employment measures t",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion appears to have served as a disincentive to work. ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "rate, we find that the Medicaid Expansion may have had a sma",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "unemployment in states that opted into the Expansion. Additi",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "participation rate and the employment-population ratio, we f",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "actually encouraged individuals to seek work and successfull",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "expanded Medicaid. These findings are contrary to the popula",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "as a disincentive to work.",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "A. Comparison of Employment and Unemployment Trends",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "A parallel comparison of how unemployment and employment mea",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion period (2007-2013) compared to the post-Expansion ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "did not expand Medicaid is summarized in Exhibit J.",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "The official unemployment rate measures the percentage of th",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "actively seeking employment. Although both groups of states’",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "during the 2007-2013 timeframe and downward during the 2013-",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "states collectively experienced more of a substantial downwa",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Group A Non-Expansion states. Group B Expansion states’ coll",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "in the pre-Expansion six-year period, increasing by 2.8 perc",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Group A’s rise of 2.5 percentage points. Subsequently, over ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "collective unemployment rate decreased by 3.8 percentage poi",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Group A Non-Expansion states’ collective unemployment rate d",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "the same period. This represents a 6.7 point downward change",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "were trending over the two periods, whereas Group A’s unempl",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "drop of 6.0 percentage points. These findings clearly sugges",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "worsening of the unemployment rate. This analysis indicates ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "a slight decrease (of less than one percentage point) in une",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "Exhibit J. Unemployment Rate, Labor Force Participation Rate",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Trends from 2007 – 2013 and from 2013 – 2019, by State Group",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Unemployment Rate Labor Force Participation Rate Employment ",
+     114
+    ],
+    [
+     "paragraph",
+     0,
+     "Group B: Expanded Medicaid and Newly Eligible costs 10+% of ",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Data Source Used: U.S. Bureau of Labor Statistics",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "14",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Due to the potential volatility of the unemployment rate, we",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "measures to analyze the impacts of the Medicaid Expansion fu",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "measures the percentage of the civilian noninstitutional pop",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "looking for work. In the pre-Expansion period, the labor for",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "comparable downward trend in both Expansion and Non-Expansio",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "trends in the post-Expansion period shows that the labor for",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "percentage point among Group B Expansion states from 2013-20",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "among Group A Non-Expansion states fell by 0.6 percentage po",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid did not discourage individuals from working or acti",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "finding also refutes the common argument that expanding Medi",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "work.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "The third prong of our employment analysis involves assessin",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "ratio. This indicator measures the percentage of the civilia",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "working. It provides a valuable indicator of current labor m",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "force participation rate, the employment-population ratio sh",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion period among Expansion and Non-Expansion states. T",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "the collective employment-population ratio across the Group ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "percentage points, whereas that of Group A Non-Expansion sta",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "points. Again, this depicts a relatively favorable scenario ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "in employment occurred among Group B Expansion states in the",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "across the Non-Expansion states.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "It is worth noting that both the labor force participation r",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "chronically low in the US compared to most other developed n",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "nationwide going forward.",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "B. Comparison of Average Employment and Unemployment Measure",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "To protect against volatile changes in any single year that ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "calculated average employment and unemployment measures ever",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion period) and compared those to the averages across ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "(the post-Expansion period) for both state groupings. The re",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Exhibit K. These findings are consistent with those from our",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid Expansion appeared to have favorable impacts on emp",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "to expand the program.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "The average unemployment rate in Group B Expansion states de",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "post-Expansion period, a slightly greater drop than occurred",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "(3.4%). On the labor force participation front, while both g",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "post-Expansion period, the Group A Non-Expansion states’ dec",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "points) than the Group B Expansion states’ experienced (1.6%",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "ratio increased by 0.8 percentage points across the Group B ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "percentage point increase across the Group A Non-Expansion s",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "they all point in the same direction.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "15",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Exhibit K. Average Unemployment Rate, Labor Force Participat",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "Ratio in 2008 – 2013 versus 2014 – 2019, by State Groupings ",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "Unemployment Rate Labor Force Participation Rate Employment ",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Percentage Point Percentage Point Percentage Point Change fr",
+     49
+    ],
+    [
+     "paragraph",
+     0,
+     "Group A: Did not Expand Medicaid (17 states: AL, FL, GA, ID,",
+     60
+    ],
+    [
+     "heading",
+     2,
+     "Data Source Used: U.S. Bureau of Labor Statistics",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "This analysis complements our previous findings that the Med",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "as a disincentive to work. Rather, the data may indicate tha",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "has led to a modest increase in employment. While the impact",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "adoption of Medicaid Expansion are not large on a percentage",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "the six prongs of our analyses.",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "16",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "VII. Hospital Impact Estimates",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "A considerable proportion of Medicaid Expansion expenditures",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "that one-third of Medicaid Expansion funds are captured by h",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "outpatient services rendered. Working with this figure, we e",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "a $20.8 billion increase in Medicaid claims payments to hosp",
+     17
+    ],
+    [
+     "heading",
+     4,
+     "Exhibit L. Hospitals’ Estimated Revenue Gain from Medicaid E",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "FFY2019 Amount",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid Expenditures for Newly Eligible",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Persons $79,999,092,234",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Percentage of Newly Eligible Persons who",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Would Otherwise Be Uninsured 78.0%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Net Provider Revenue for Newly Eligible",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Persons $62,399,291,943",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Estimated Hospital Share of Provider",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Revenue",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "33.33%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Estimated Increased Revenue to Hospitals",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Due to Medicaid Expansion $20,799,555,983",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "We also assessed the degree to which Medicaid disproportiona",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "have been affected by Medicaid Expansion. DSH payments to ho",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "captured in the annual CMS Financial Management Reports (FMR",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "for FFY2013 and FFY2019 are presented in Exhibit M. These ta",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "DSH payments between Expansion and Non-Expansion states, bet",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "Exhibit M. Comparison of Medicaid DSH Payments to Hospitals,",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Federal State Total",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Medicaid Disproportionate",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Share Payments, FFY2013",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion States (33 states plus DC) $6,796,663,937 $5,823,0",
+     20
+    ],
+    [
+     "heading",
+     4,
+     "Medicaid Disproportionate",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Share Payments, FFY2019",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion States (33 states plus DC) $6,688,137,145 $5,384,9",
+     20
+    ],
+    [
+     "heading",
+     4,
+     "Percent Change in Medicaid",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Disproportionate Share",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Payments, FFY2013 -",
+     3
+    ],
+    [
+     "heading",
+     3,
+     "FFY2019",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion States (33 states plus DC) -1.6% -7.5% -4.3% Non-E",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "17",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "The figures in Exhibit M show that Medicaid DSH payments in ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "2013 to 2019, whereas the DSH payments increased by 50.7% ac",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "this timeframe. This represents a substantial reduction in M",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "states. This was expected since a main purpose of DSH is to ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "they treat uninsured patients, and the Expansion greatly red",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion states had experienced the same increase in Medica",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion states (50.7% from 2013-2019), an additional $6.9 ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "accrued to hospitals in the Expansion states during FFY2019.",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Deducting these DSH reductions of $6.9 billion from the earl",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid claims revenue in the Expansion states increased by",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "to Medicaid Expansion), we estimate that adoption of Medicai",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "hospitals’ revenues in FFY2019 by $13.9 billion across the E",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "18",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://www.abi.org/newsroom/bankruptcy-statistics"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "VIII. Personal Bankruptcy Analysis",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "This section analyzes how trends in personal bankruptcies di",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "states to determine whether the Medicaid Expansion reduced f",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "shown in Exhibits N and O, both suggest that Medicaid Expans",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "personal bankruptcies are occurring. Exhibit N demonstrates ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "bankruptcies decreased considerably in the 2013-2019 period ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "nation, this decrease was several percentage points larger a",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "adopted Medicaid Expansion than across the Group A Non-Expan",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Exhibit N. Personal Bankruptcy Trends from 2007 – 2013 and f",
+     19
+    ],
+    [
+     "heading",
+     4,
+     "Personal Bankruptcies (Chapter 7 + Chapter 13)",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "% Change in Personal",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "State Grouping",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Bankruptcies 2013-2019",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "USA Total (50 States + DC)",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "-27.7%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Group A: Did not Expand Medicaid (17 states - AL, FL, GA,",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "ID, KS, MI, MO, NE, NC, OK, SC, SD, TN, TX, UT, WI, WY) -23.",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "Group B: Expanded Medicaid and Newly Eligible costs",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "10+% of Total Medicaid Expenditures (27 states + DC) -31.3%",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Data Source Drawn Upon: https://www.abi.org/newsroom/bankrup",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Exhibit O conveys a similar analysis, grouping the total num",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "2008-2016 timeframe and comparing this volume with the 2014-",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "perhaps stronger than the Exhibit N analysis, in that it dim",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "bankruptcies occurring within any specific year (e.g., 2013 ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "timeframes. The findings in Exhibit O confirm those in Exhib",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "more sharply in the Group B Expansion states (by 41.6%) betw",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "occurred across the Group A Non-Expansion states (31.0%).",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Exhibit O. Total Personal Bankruptcies in 2008 – 2013 versus",
+     18
+    ],
+    [
+     "heading",
+     4,
+     "Personal (Chapter 7 + Chapter 13) Bankruptcies",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Number of Personal Number of Personal Percent Change from",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "State Bankruptcies 2007-2013 Bankruptcies 2013-2019 2008-201",
+     17
+    ],
+    [
+     "heading",
+     4,
+     "Group A: Did not Expand Medicaid",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "(17 states - AL, FL, GA, ID, KA, MI,",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "MO, NE, NC, OK, SC, SD, TN, TX,",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "UT, WI, WY) 2,614,890 1,804,397 -31.0%",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Group B: Expanded Medicaid and",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Newly Eligible costs",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "10+% of Total Medicaid",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Expenditures (27 states + DC) 4,514,255 2,636,955 -41.6%",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Data Source Drawn Upon: https://www.abi.org/newsroom/bankrup",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "19",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "IX. Cost Impacts of Remaining Non-Expansion States Adopting ",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "A. Introduction",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The experiences of the states that have not yet adopted Medi",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "ways throughout this paper. The 17 states that had not imple",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "are depicted as “Group A” in the previous analyses and exhib",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid Expansion since FFY2019 -- Idaho, Missouri, Oklahom",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "fiscal impacts in the remaining 13 Non-Expansion states if t",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "analyses focus on two types of impacts. First, we estimate t",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "funds that would occur under Medicaid Expansion. Second, we ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "residents as a whole are currently experiencing and how this",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "A key dynamic related to these broader impacts is that the r",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "contributing (through their Federal tax payments) to the cos",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion. Collectively, we estimate that the residents of t",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "contributed $32 billion towards the FFY2019 cost of Medicaid",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "We find that each of the 13 states would experience a net co",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "expanded Medicaid. However, our modeling has not factored in",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "states that have adopted Medicaid Expansion appear to have e",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid expenditures across 2013-2019 relative to the Non-E",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "be fiscally advantageous from a state government budget pers",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "More importantly, perhaps, we estimate a large-scale collect",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "residents in all 13 Non-Expansion states if they were to ado",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Baseline data on the 13 Non-Expansion states is presented in",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "approximately 26% of all Federal taxes.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Multiplying each state’s share of national Federal tax payme",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "government cost of Medicaid Expansion (approximately $107 bi",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "each state’s residents are paying for the Medicaid Expansion",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "states that have adopted Expansion. This figure totals $28.6",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "in each state – ranging from a low of $145 million in Wyomin",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "These Federal taxes and costs are going to continue to occur",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion. However, residents of the Non-Expansion states fi",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "making considerable Federal tax payments for Medicaid Expans",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Federal funds and coverage in return. This is somewhat akin ",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "residents to receive Social Security payments, while all its",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "taxes. Medicaid Expansion has to date caused a large-scale r",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "annually) in tax revenues from Non-Expansion states to the E",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "been more or less imposed on the residents of these 13 non-e",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "policymakers not adopting Medicaid Expansion.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "20",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Exhibit P. Non-Expansion State Residents’ FFY2019 Payments f",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "State's Share of State Residents'",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "National IRS Gross Costs for Other",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Tax Collections, States' Expansion",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "State 2019 Programs",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Alabama 0.74% $808,768,375",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Florida 5.89% $6,407,186,478",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Georgia 2.65% $2,876,976,139",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Kansas 0.74% $803,487,027",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Mississippi 0.32% $343,910,022",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Nebraska 0.72% $779,483,343",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "North Carolina 2.46% $2,677,834,388",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "South Carolina 0.78% $850,685,292",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "South Dakota 0.23% $244,950,672",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Tennessee 1.96% $2,128,442,404",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Texas 8.20% $8,918,076,302",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Wisconsin 1.48% $1,612,974,387",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Wyoming 0.13% $144,724,464",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Subtotal, Non-",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Expansion States 26.30% $28,597,499,292",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Note: The right-hand column figures will be higher from 2021",
+     27
+    ],
+    [
+     "heading",
+     4,
+     "B. State Government Impacts of Adopting Medicaid Expansion",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Each state government’s fiscal impacts of adopting Medicaid ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "figures convey baseline FFY2019 Medicaid costs and then the ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion. Specific derivations are described below:",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• The column titled “Total Annual Cost of Medicaid Expansion",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "multiplying expected Medicaid Expansion enrollment from Exhi",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "$8,611. This $8,611 figure represents the average FFY2019 me",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "enrollees of $8,201 (derived from our prior tabulations), an",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "enrollee) for administrative costs.",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• The Federal share of the Expansion cost is estimated to be",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "the administrative cost. The remaining state share is estima",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "costs for the Expansion population – prior to factoring in t",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "be provided for the first two years as stipulated in the Ame",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "21",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "March 2021. This involves an increase in the federal matchin",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "the first two years.",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• The benefit of this increased Federal match is quantified ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "State Share Savings From 5% Increase in Federal Match Rate o",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "These figures are derived by multiplying total FFY2019 Medic",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• The annual impacts of Medicaid Expansion for each state go",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "last two columns of Exhibit Q. Impacts during the first two ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid Expansion costs, less the savings from the five-per",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "match. Annual impacts for Year 3 and beyond remove the savin",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "match (which would no longer apply).",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Exhibit Q. Derivation of State Government Impacts of Adoptin",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "State Government Fund Cost State Residents' Collective Net B",
+     80
+    ],
+    [
+     "paragraph",
+     0,
+     "Alabama $5,880,233,770 $2,789,950,402 $332,136,953 $294,011,",
+     54
+    ],
+    [
+     "paragraph",
+     0,
+     "North Carolina $13,595,881,059 $5,089,076,196 $605,842,404 $",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "South Carolina $6,305,731,666 $2,833,005,192 $337,262,523 $3",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "South Dakota $899,072,690 $370,271,195 $44,079,904 $44,953,6",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Tennessee $10,091,876,637 $2,781,339,444 $331,111,839 $504,5",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "The tabulations in Exhibit Q indicate that 8 of the 13 Non-E",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "government savings during the first two years of implementat",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "during these years. In Year 3 and beyond, all 13 states woul",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "government expenditures due to adopting Medicaid Expansion. ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "government costs range from a low of $33 million in Wyoming ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "These estimates do not take into account the findings from S",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid costs appear to have decreased as a result of their",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "findings into consideration, it is likely that most of the 1",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "government savings from adopting Medicaid Expansion.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "In addition, these estimates do not take into account the li",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "portion of states’ new outlays under the Medicaid Expansion.",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "with incomes above the Medicaid eligibility level (which in ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "22",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "below half of the federal poverty line (FPL) and below the p",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid eligibility but not enough income (incomes must be ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Marketplace premium and cost sharing subsidies. These people",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "categories of savings include state outlays for people in th",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "substance abuse disorder treatment and for the incarcerated ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "for with state-only dollars in the absence of the Medicaid E",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "match once the state adopts the Expansion.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "In addition, pregnant women living in poverty are eligible f",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "the states’ eligibility thresholds. For this population, the",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Assistance Percentage (FMAP). This is well below the 90 perc",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion, and states that newly adopt the Expansion can rol",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "category (and the mother will be eligible after her baby is ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "non-elderly adults who qualify for Medicare and SSI and are ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "not end up becoming “dual eligible” by entering Medicaid thr",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "as non-elderly adults under the Expansion, with the higher f",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "substantial state savings.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Note that the estimates in Exhibit Q, in using a FFY2019 bas",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid enrollment that has occurred due to the COVID pande",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "modeling presumes that post-pandemic Medicaid enrollment dyn",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "levels.",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "C. State Residents’ Impacts of Adopting Medicaid Expansion",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "State residents’ impacts from Medicaid Expansion are also es",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "following benefits and costs.",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• The overall additional cost of implementing Medicaid Expan",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "categorized as an economic benefit to the state (as this fig",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "revenue to medical providers and health plans operating in t",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "“multiplier effect” as those who receive additional revenue ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "hospitals and medical groups need more staff, more supplies ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "increase state sales tax revenue and income tax revenue for ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "tax.",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• The state government’s cost of implementing Medicaid Expan",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "figure to yield the net benefit to the state residents of th",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• During the first two years of Medicaid Expansion, the incr",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid costs represents a further savings to the residents",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid Expansion. This advantage, however, does not occur ",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• As noted earlier, every state’s residents contribute to th",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion states (through their Federal tax contributions). ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "to occur whether or not the 13 remaining states adopt Expans",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "23",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "factored into our assessment of the marginal cost of impleme",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "each Non-Expansion state will face additional Federal tax co",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "which the other 13 Non-Expansion states adopt Expansion. For",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid Expansion, the residents of the 13 current Non-Expa",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "approximately a 38% increase in their Medicaid Expansion rel",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "However, these increased Federal costs will be based on othe",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "factor into any given state’s policymaking regarding its own",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "The tabulations in Exhibit Q indicate that the residents of ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "collectively be considerably better off financially if Medic",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "states, the net annual benefit is estimated to be $51 billio",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "from Year 3 forward. The size of the gain from state to stat",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Among the 13 states, the smallest financial gain would occur",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "million during each of the first two years and $243 million ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "occur in Texas -- $14.6 billion during each of the first two",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "forward.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Across the 13 states in Years 3 and beyond, we estimate annu",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "approximately $6 billion. The broader economic gain from imp",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "these 13 states is estimated at $44 billion – approximately ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "24",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "X. Summary of Key Findings",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid Expansion is now well into its eighth year of imple",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "having adopted Medicaid Expansion and experienced a consider",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid program, and several other states not adopting Medi",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "compare these groups of states on many key measures to asses",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "had. We have conducted several such comparisons throughout t",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Our key findings are summarized in Exhibit R. Medicaid expan",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "to both the state governments adopting expansion and to the ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "strongly in the fiscal interests of the remaining 13 Non-Exp",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion.",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Exhibit R. Summary of Findings",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Group B: Medicaid Group A: States Expansion states that Had ",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "Percent change in age 19-64 uninsured 21% Decrease 47% Decre",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Percent change in age 19-64 employer- based insured 12% Incr",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "Comments",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Across these two findings, we estimate that of the approxima",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicaid Expansion costs totaled $123 billion in FFY2019, 21",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Nationwide average cost per working age adult for Medicaid E",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Percentage increase in State Fund Medicaid 26.4% Expenditure",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "COVID Deaths per 57.6 (age 18-64) 100k Population 783.9 (age",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "expenditures. $80 billion of these costs were for persons ma",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "States expanding Medicaid experienced a lower rate of increa",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "19.5%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "states. This suggests Expansion has turned out to be “better",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "These figures suggest Medicaid",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "51.7 (age 18-64)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion played a role in averting",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "814.6 (age 65+)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "COVID deaths in the Expansion states.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "25",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Group B: Medicaid Group A: States Expansion states that Had ",
+     37
+    ],
+    [
+     "heading",
+     4,
+     "Comments",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "The Group B states had a 4% higher COVID death rate in the 6",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Additional Death Rate Analyses",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Unemployment Rate, Percentage Point -3.4 Change: 2008-2013 v",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Labor Force Participation Rate, Percentage Point -1.9 Change",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Employment-to- Population Ratio, Percentage Point 0.4 Change",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "% Change in Personal Bankruptcies, Comparing Total -31.0% fr",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Percent Change in Medicaid Disproportionate +50.7% Share Pay",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Expansion could not have affected), but a 10% lower COVID de",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "-3.8",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "In all the employment analyses, the Expansion states collect",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "-1.6 consistent in direction. The findings",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "suggest at a minimum that adopting Medicaid Expansion has no",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "0.8 Expansion.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "While personal bankruptcies have decreased considerably in b",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "-41.6%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "finding suggests Medicaid Expansion may have helped further ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "We estimate that disproportionate share payments were $7 bil",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "-4.3% these reductions, we estimate that",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "hospitals in the Expansion states collectively realized a $1",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "during FFY2019.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "26",
+     1
+    ]
+   ]
+  }
+ ]
+}

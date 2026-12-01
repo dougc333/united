@@ -1,0 +1,4091 @@
+{
+ "document_id": "Health-First-Colorado-Member-Handbook-Spanish",
+ "source": "pdfs/www.healthfirstcolorado.com/wp-content/uploads/2020/05/Health-First-Colorado-Member-Handbook-Spanish.pdf",
+ "status": "draft-unreviewed",
+ "pages": 48,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": true,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": []
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Para saber más vaya a HealthFirstColorado.com."
+   ],
+   "watermark": [],
+   "links": [
+    "http://HEALTHFIRSTCOLORADO.COM",
+    "http://www.Colorado.gov/hcpf",
+    "http://www.HealthFirstColorado.com"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Estimado miembro:",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Bienvenido a Health First Colorado, el",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "programa de Medicaid de Colorado.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Health First Colorado es un seguro de salud público para",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "los habitantes de Colorado elegibles. Este programa está",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "patrocinado por el gobierno federal y el gobierno del estado",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "de Colorado y es administrado por el Departamento de",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Políticas y Financiamiento de Atención Médica. Para saber",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "sobre el Departamento, vaya a CO.gov/hcpf.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Este manual para miembros describe sus beneficios de Health",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "First Colorado. Úselo para enterarse más sobre su cobertura.",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Si tiene preguntas, llame al Centro de atención al",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "cliente de Health First Colorado al 1-800-221-3943",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "(retransmisión estatal: 711), de lunes a viernes, de 8:00",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "a.m. a 4:30 p.m. La llamada es gratuita. El Centro de",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "atención al cliente de First Colorado cierra a las 2:00 p.m.",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "tercer jueves de cada mes. Abre de nuevo al día siguiente en",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "el horario normal.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Vaya por Internet en cualquier momento a",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "HealthFirstColorado.com.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Gracias",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Kim Bimestefer",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Directora ejecutiva",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "1"
+   ],
+   "watermark": [],
+   "links": [
+    "http://www.HealthFirstColorado.com"
+   ],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Índice",
+     1
+    ],
+    [
+     "item",
+     1,
+     "1. Comencemos 3",
+     3
+    ],
+    [
+     "item",
+     1,
+     "2. Organizaciones de cuidados de salud 6",
+     7
+    ],
+    [
+     "item",
+     1,
+     "3. Cómo encontrar proveedores y recibir cuidados 9",
+     8
+    ],
+    [
+     "item",
+     1,
+     "4. Beneficios y servicios 18",
+     5
+    ],
+    [
+     "item",
+     1,
+     "5. Cuidados de rutina para niños y jóvenes 27",
+     9
+    ],
+    [
+     "item",
+     1,
+     "6. Apelaciones (si no está de acuerdo con 32 una decisión)",
+     11
+    ],
+    [
+     "item",
+     1,
+     "7. Quejas",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "39",
+     1
+    ],
+    [
+     "item",
+     1,
+     "8. Derechos y responsabilidades 42",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Para leer más sobre los temas de este manual, vaya a HealthF",
+     28
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Para saber más vaya a HealthFirstColorado.com.",
+    "2"
+   ],
+   "watermark": [],
+   "links": [
+    "http://HEALTHFIRSTCOLORADO.COM"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Asistencia y servicios para la comunicación y otros idiomas",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Si necesita este manual impreso en letras grandes, braille, ",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "LƯU Ý: Nếu bạn nói tiếng Việt, chúng tôi cung cấp miễn phí c",
+     45
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "3"
+   ],
+   "watermark": [],
+   "links": [
+    "http://CO.gov/PEAK"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "1 1 Comencemos",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Ahora usted puede administrar sus beneficios de Health First",
+     55
+    ],
+    [
+     "heading",
+     2,
+     "Paso 1. Cree una cuenta",
+     5
+    ],
+    [
+     "item",
+     1,
+     "1. Vaya a CO.gov/PEAK. O descargue la aplicación gratuita de",
+     13
+    ],
+    [
+     "item",
+     1,
+     "2. Use una dirección de correo electrónico personal o número",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Su correo y contraseña serán los mismos para el sitio web PE",
+     16
+    ],
+    [
+     "heading",
+     2,
+     "Paso 2. Administre sus cuidados de salud",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "La aplicación de Health First Colorado le permite acceder fá",
+     21
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Para saber más vaya a HealthFirstColorado.com.",
+    "4"
+   ],
+   "watermark": [],
+   "links": [
+    "http://HEALTHFIRSTCOLORADO.COM",
+    "https://apps.apple.com/us/app/id949663984",
+    "https://play.google.com/store/apps/details?id=com.coloradostate.health"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Use la aplicación móvil de Health First Colorado para:",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Revisar si su cobertura está activa",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Ver su tarjeta de identificación de miembro",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Ver sus cartas",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Averiguar si tiene un copago",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Completar renovaciones y cargar documentos",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Contactar a su condado, organización regional y PCP",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Hacer cambios a su hogar, como agregar un familiar o infor",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• Aprender sobre sus beneficios",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Actualizar su información",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Buscar proveedores cercanos",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Pagar cuotas, si es miembro de Buy-In",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Buscar transporte para citas médicas",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Llamar a la línea de asesoramiento de enfermería, al Centr",
+     24
+    ],
+    [
+     "item",
+     1,
+     "• Ver el manual para miembros",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Descargue hoy mismo la aplicación gratuita de Health First C",
+     18
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "5"
+   ],
+   "watermark": [],
+   "links": [
+    "http://www.CO.gov/PEAK",
+    "http://www.Colorado.gov/apps/maps/hcpf.map"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Su tarjeta de Health First Colorado",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Su tarjeta de identificación de miembro para teléfono móvil:",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Está disponible inmediatamente en la aplicación de Health ",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Esta es una manera fácil de mostrar su cobertura a los pro",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Le indica si su cobertura está activa o inactiva. Si su co",
+     49
+    ],
+    [
+     "paragraph",
+     0,
+     "Un Sitio de elegibilidad es un lugar que ofrece servicios co",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "Si quiere una tarjeta de identificación en papel, puede impr",
+     83
+    ],
+    [
+     "paragraph",
+     0,
+     "No necesita una tarjeta para obtener servicios, pero sí nece",
+     60
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Para saber más vaya a HealthFirstColorado.com.",
+    "6"
+   ],
+   "watermark": [],
+   "links": [
+    "http://HEALTHFIRSTCOLORADO.COM",
+    "https://hcpf.colorado.gov/sites/hcpf/files/ACC%20Transition%20of%20Care%20Policy.pdf"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "2 Organizaciones de",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "2",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "cuidados de salud",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Health First Colorado cubre todos sus cuidados de salud incl",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Salud física",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Salud dental",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Salud de la vista",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Salud del comportamiento",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Un plan de salud es un grupo de médicos, hospitales y otros ",
+     24
+    ],
+    [
+     "heading",
+     2,
+     "Organizaciones regionales",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Su organización regional, también llamada entidad responsabl",
+     96
+    ],
+    [
+     "paragraph",
+     0,
+     "Si tiene necesidades especiales de cuidados de salud y su or",
+     51
+    ],
+    [
+     "paragraph",
+     0,
+     "Comuníquese con su organización regional para que le ayuden ",
+     13
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "7"
+   ],
+   "watermark": [],
+   "links": [
+    "http://",
+    "https://nhprae2.org",
+    "https://www.cchacares.com/es/about-ccha/contact-us/",
+    "https://www.coaccess.com/",
+    "https://www.uhccommunityplan.com/co/medicaid/rmhp-prime",
+    "https://www.uhccommunityplan.com/co/medicaid/rmhp-rae"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Organización regional Número de teléfono",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Rocky Mountain Health Plans 800-421-6204 uhccp.com/rmhp-rae",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Northeast Health Partners 800-541-6870 nhprae2.org",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Colorado Community Health Alliance 855-627-4685 cchacares.co",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Colorado Access 800-511-5010 www.coaccess.com",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Planes de salud de cuidados administrados",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Hay 2 organizaciones regionales que ofrecen planes de salud ",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Si vive en:",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Los condados de Adams Arapahoe Denver Jefferson",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Organización regional: Colorado Access",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Los condados de Delta,",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Puede inscribirse en:",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Elevate (Denver Health) Medicaid Choice, 303-602-2116, 855-2",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Rocky Mountain Health",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Garfield, Gunnison, Mesa, Plans Prime 800-421-6204 Montrose,",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Organización regional: Planes de salud de Rocky Mountain",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Para servicios de planificación familiar, puede ir a cualqui",
+     27
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Para saber más vaya a HealthFirstColorado.com.",
+    "8"
+   ],
+   "watermark": [],
+   "links": [
+    "http://HEALTHFIRSTCOLORADO.COM",
+    "http://MyCOHibi.com",
+    "http://dentaquest.com/en/members",
+    "http://www.CO.gov/PEAK",
+    "https://enroll.healthfirstcolorado.com/",
+    "https://www.HealthFirstColorado.com/find-doctors"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Health First Colorado Enrollment puede ayudarle a elegir o c",
+     73
+    ],
+    [
+     "heading",
+     2,
+     "Plan de salud dental",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Health First Colorado cubre sus servicios dentales a través ",
+     59
+    ],
+    [
+     "heading",
+     2,
+     "Otros seguros",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Si tiene Health First Colorado y otro seguro de salud y su p",
+     68
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "9"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "3 3 Cómo encontrar",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "proveedores y",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "recibir cuidados",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Su proveedor de cuidados primarios (PCP)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Su proveedor de cuidados primarios (PCP) es un médico o enfe",
+     78
+    ],
+    [
+     "paragraph",
+     0,
+     "Su PCP le conocerá a usted, su historial médico y sus objeti",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• Para recibir exámenes físicos",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Para servicios de cuidados preventivos",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Cuando tenga preguntas o inquietudes sobre su salud",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Cuando no se sienta bien y necesite ayuda médica",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Si tiene un niño, su PCP puede ayudar con su desarrollo y bi",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "Proveedores participantes",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Es importante que los proveedores que elija acepten miembros",
+     63
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Para saber más vaya a HealthFirstColorado.com.",
+    "10"
+   ],
+   "watermark": [],
+   "links": [
+    "http://DentaQuest.com/en/providers/colorado",
+    "http://Enroll.HealthFirstColorado.com/es",
+    "http://Enroll.healthfirstcolorado.com",
+    "http://HEALTHFIRSTCOLORADO.COM",
+    "http://HealthFirstColorado.com/find-doctors"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Una red es un grupo de proveedores que están contratados par",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "Un proveedor no participante es un proveedor, institución o ",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "Cómo elegir un PCP",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Le daremos un PCP inmediatamente. Su PCP está en la carta de",
+     67
+    ],
+    [
+     "paragraph",
+     0,
+     "Si su plan de salud de cuidados administrados es Elevate (De",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "Cómo encontrar proveedores participantes",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Hay muchas maneras para encontrar un PCP u otros proveedores",
+     28
+    ],
+    [
+     "item",
+     1,
+     "• Busque todos los tipos de proveedores en la aplicación de ",
+     38
+    ],
+    [
+     "item",
+     1,
+     "• Para buscar un PCP, vaya a Enroll.healthfirstcolorado. com",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• Para buscar proveedores dentales, llame a Servicios para m",
+     24
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "11"
+   ],
+   "watermark": [],
+   "links": [
+    "http://HealthFirstColorado.com/find-doctors",
+    "http://hcpf.colorado.gov/nemtlist",
+    "http://transdevhealthsolutions.com"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "item",
+     1,
+     "• Encuentre proveedores de salud del comportamiento y centro",
+     54
+    ],
+    [
+     "item",
+     1,
+     "• Si necesita ayuda para encontrar un médico y su plan de sa",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "Todos los proveedores y socios de Health First Colorado pued",
+     38
+    ],
+    [
+     "heading",
+     2,
+     "Cómo ir a su cita",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Si necesita transporte y vive en los condados de Adams, Arap",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "Si vive en otro condado de Colorado, comuníquese con un prov",
+     20
+    ],
+    [
+     "heading",
+     2,
+     "Telemedicina",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• La telemedicina es visitar a un proveedor virtualmente: po",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• La telemedicina no proporciona todos los servicios. Alguno",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Las visitas de telemedicina están cubiertas para todos los",
+     22
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Para saber más vaya a HealthFirstColorado.com.",
+    "12"
+   ],
+   "watermark": [],
+   "links": [
+    "http://HEALTHFIRSTCOLORADO.COM"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "item",
+     1,
+     "• Pregúntele a su proveedor si hace visitas por teléfono o v",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Todo el cuidado y los servicios deben ser beneficios cubie",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• No se puede usar telemedicina para nada que Health First C",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Hable con su organización regional si le interesa usar tel",
+     18
+    ],
+    [
+     "heading",
+     2,
+     "Cancelaciones y",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "reprogramación",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Llame inmediatamente al consultorio de su proveedor si no pu",
+     90
+    ],
+    [
+     "heading",
+     2,
+     "Preautorizaciones",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Es posible que necesite una preautorización de su PCP o del ",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "No necesita una preautorización para ver a proveedores de sa",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "Segundas opiniones",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Usted tiene derecho a una segunda opinión. No necesita una p",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "deba hacer un copago en su visita.",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "13"
+   ],
+   "watermark": [],
+   "links": [
+    "http://cdphe.colorado.gov/health-facilities/file-a-complaint/health-facilities-complaint-contacts",
+    "http://cobar.org/advanceMedicalDirectives"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Voluntades anticipadas",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Las voluntades anticipadas son instrucciones por escrito par",
+     72
+    ],
+    [
+     "paragraph",
+     0,
+     "Si le parece que su proveedor no obedece sus voluntades anti",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "La Línea de asesoramiento de enfermería de Health First Colo",
+     33
+    ],
+    [
+     "heading",
+     2,
+     "Línea de asesoramiento de enfermería",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "La Línea de asesoramiento de enfermería de Health First Colo",
+     34
+    ],
+    [
+     "item",
+     1,
+     "• Hablar con una enfermera que responda sus preguntas médica",
+     26
+    ],
+    [
+     "item",
+     1,
+     "• Obtener ayuda con padecimientos médicos, como diabetes o a",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "La Línea de asesoramiento de enfermería no puede ayudar con ",
+     27
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Para saber más vaya a HealthFirstColorado.com.",
+    "14"
+   ],
+   "watermark": [],
+   "links": [
+    "http://HEALTHFIRSTCOLORADO.COM"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Cuidados de urgencia",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Los cuidados de urgencia son para una enfermedad o lesión qu",
+     71
+    ],
+    [
+     "heading",
+     2,
+     "Emergencias",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Una emergencia ocurre cuando una enfermedad o lesión es tan ",
+     77
+    ],
+    [
+     "paragraph",
+     0,
+     "Si tiene una emergencia, puede obtener servicios en cualquie",
+     114
+    ],
+    [
+     "paragraph",
+     0,
+     "También puede obtener cuidados inmediatamente después de la ",
+     34
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "15"
+   ],
+   "watermark": [],
+   "links": [
+    "http://www.CoQuitLine.org",
+    "https://healthfirstcolorado.com/benefits-services"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "¿Listo para dejar de fumar? Obtenga parches y chicles de nic",
+     27
+    ],
+    [
+     "heading",
+     2,
+     "Copagos",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Posiblemente tenga un copago por algunos servicios; es una c",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "Nunca tendrá que pagar más que el copago por los servicios c",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "Si no puede hacer el copago de inmediato, el proveedor aún d",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Hay un límite de lo que paga de copagos cada mes. Si usted o",
+     59
+    ],
+    [
+     "paragraph",
+     0,
+     "Estos miembros de Health First Colorado no tienen copagos:",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Niños de 18 años o menos (miembros de 19 y 20 años tienen ",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• Miembros en el ciclo de maternidad (embarazo, trabajo de p",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Para saber más vaya a HealthFirstColorado.com.",
+    "16"
+   ],
+   "watermark": [],
+   "links": [
+    "http://HEALTHFIRSTCOLORADO.COM"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "• Miembros que eligen Elevate (Denver Health) Medicaid Choic",
+     43
+    ],
+    [
+     "item",
+     1,
+     "• Miembros que eligen Rocky Mountain Health Plans Prime como",
+     28
+    ],
+    [
+     "item",
+     1,
+     "• Miembros que viven en un hogar para personas mayores",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Miembros que reciben cuidados de hospicio",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Miembros indios americanos o nativos de Alaska que alguna ",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• Niños que estuvieron en crianza temporal, desde los 18 año",
+     25
+    ],
+    [
+     "item",
+     1,
+     "• Miembros inscritos en el Programa del cáncer del seno y cu",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Health First Colorado paga por los servicios que son benefic",
+     39
+    ],
+    [
+     "item",
+     1,
+     "• Asegúrese de verificar que era elegible para Health First ",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• Si era elegible, llame al consultorio del proveedor. Dígal",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "Según la ley estatal y federal (Estatutos revisados de Color",
+     27
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "17"
+   ],
+   "watermark": [],
+   "links": [
+    "http://CO.gov/cdhs/contact-your-county",
+    "http://hcpf.colorado.gov/health-first-colorado-buy-in-programs"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "resolver un problema de facturación con su proveedor, llame ",
+     69
+    ],
+    [
+     "heading",
+     2,
+     "Cuotas",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Algunos miembros pagan una cuota (costo mensual por la cober",
+     40
+    ],
+    [
+     "heading",
+     2,
+     "Recuperación patrimonial",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "La recuperación patrimonial es para casos especiales como cu",
+     91
+    ],
+    [
+     "paragraph",
+     0,
+     "¡Use la aplicación móvil de Health First Colorado y tome el ",
+     15
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Para saber más vaya a HealthFirstColorado.com.",
+    "18"
+   ],
+   "watermark": [],
+   "links": [
+    "http://HEALTHFIRSTCOLORADO.COM"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "4 Beneficios y",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "4",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "servicios",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "La cobertura de Health First Colorado le da 4 tipos de benef",
+     13
+    ],
+    [
+     "item",
+     1,
+     "1. Salud física",
+     3
+    ],
+    [
+     "item",
+     1,
+     "2. Salud dental",
+     3
+    ],
+    [
+     "item",
+     1,
+     "3. Salud de la vista",
+     5
+    ],
+    [
+     "item",
+     1,
+     "4. Salud del comportamiento",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Los servicios de salud física, dental, de la vista o del com",
+     51
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "19"
+   ],
+   "watermark": [],
+   "links": [
+    "http://CO.gov/PEAK"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Los servicios médicamente necesarios incluyen cualquier prog",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "Incluyen servicios que prevendrán, diagnosticarán, curarán, ",
+     29
+    ],
+    [
+     "item",
+     1,
+     "• Dolor y sufrimiento",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Efectos físicos, mentales, cognitivos o del desarrollo de ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Estos servicios también podrían incluir tratamiento médico d",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Los servicios médicamente necesarios no incluyen:",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Tratamientos que no han sido probados o en fase de prueba",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Servicios o artículos que de manera general no sean acepta",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Servicios fuera del curso y duración normal del tratamient",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Servicios que no tienen normas clínicas",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Servicios para la comodidad de los miembros, las personas ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Los miembros de 20 años o menos reciben beneficios y servici",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "Los miembros que tengan una discapacidad podrían recibir ser",
+     17
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Para saber más vaya a HealthFirstColorado.com.",
+    "20"
+   ],
+   "watermark": [],
+   "links": [
+    "http://CO.gov/PEAK",
+    "http://HEALTHFIRSTCOLORADO.COM",
+    "http://www.HealthFirstColorado.com/benefits-services"
+   ],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Beneficios de salud física",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Abajo hay una lista los beneficios básicos de salud física. ",
+     60
+    ],
+    [
+     "item",
+     1,
+     "• Terapias y servicios de salud en el hogar; agudos (a corto",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Pruebas de alergias e inyecciones",
+     6
+    ],
+    [
+     "item",
+     2,
+     "• Terapias y servicios de salud en el hogar (a largo plazo)*",
+     12
+    ],
+    [
+     "item",
+     2,
+     "• Servicios hospitalarios como paciente ambulatorio",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Servicios de ambulancia en • Cirugía como paciente emergen",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Transporte a citas y • Visitas al PCP servicios • Servicio",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Audiología incluyendo cuidado oral y",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Equipos médicos duraderos de la vista",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "(DME)* (lea la definición)",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Visitas a la sala de emergencias",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Servicios de planificación familiar (cualquier proveedor d",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• Servicios de cuidados de afirmación de género",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Servicios y dispositivos de habilitación* (lea la definici",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Cuidados de salud en el hogar* (lea la definición)",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Cuidados de hospicio (lea la",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "definición)",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• Cuidados médicos y quirúrgicos como paciente interno*",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Laboratorio y radiología*",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Medicamentos con receta*",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Servicios preventivos y de bienestar, como los exámenes de",
+     11
+    ],
+    [
+     "item",
+     2,
+     "• Servicios privados de enfermería*",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• Servicios y dispositivos de rehabilitación* (lea la defini",
+     9
+    ],
+    [
+     "item",
+     2,
+     "• Servicios de enfermería especializada (lea la definición)",
+     8
+    ],
+    [
+     "item",
+     2,
+     "• Visitas a especialistas",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Telemedicina",
+     2
+    ],
+    [
+     "item",
+     2,
+     "• Transporte a sus citas y servicios",
+     7
+    ],
+    [
+     "item",
+     2,
+     "• Cuidados de urgencia",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Vacunas",
+     2
+    ],
+    [
+     "item",
+     2,
+     "• Servicios de cuidado de la vista",
+     7
+    ],
+    [
+     "item",
+     2,
+     "• Servicios de salud",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "femenina",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "21"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Definiciones",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Equipos médicos duraderos (DME): Equipo médico reutilizable ",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicios y dispositivos de habilitación: Como paciente ambu",
+     60
+    ],
+    [
+     "paragraph",
+     0,
+     "Cuidados de salud en el hogar: Servicios de enfermería espec",
+     52
+    ],
+    [
+     "paragraph",
+     0,
+     "Cuidado de hospicio: Cuidados concentrados en la comodidad y",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicios y dispositivos de rehabilitación: Dispositivos y t",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicios de enfermería especializada: Servicios de cuidado ",
+     49
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "directorio.",
+    "Para saber más vaya a HealthFirstColorado.com.",
+    "22"
+   ],
+   "watermark": [],
+   "links": [
+    "http://HEALTHFIRSTCOLORADO.COM",
+    "https://hcpf.colorado.gov/case-management-agency-directory",
+    "https://hcpf.colorado.gov/community-first-choice-option"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Community First Choice",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Community First Choice (CFC) es un programa de Health First ",
+     54
+    ],
+    [
+     "paragraph",
+     0,
+     "Los servicios de CFC ayudan a los miembros que necesitan cui",
+     61
+    ],
+    [
+     "paragraph",
+     0,
+     "Para obtener una lista de los servicios de Community First C",
+     16
+    ],
+    [
+     "heading",
+     4,
+     "¿Quién es elegible para el programa CFC?",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Los miembros de Health First Colorado de todas las edades pu",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• Actualmente están inscritos en una exención de HCBS, recib",
+     35
+    ],
+    [
+     "item",
+     1,
+     "• Cumplen con un nivel de cuidados institucional y trabajan ",
+     62
+    ],
+    [
+     "heading",
+     4,
+     "Verifique si es elegible",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Si está inscrito en una exención de HCBS, usted reúne los re",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Si piensa que cumple con un nivel de cuidados institucional,",
+     31
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "23"
+   ],
+   "watermark": [],
+   "links": [
+    "http://www.HealthFirstColorado.com/benefits-services"
+   ],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Beneficios del cuidado de la vista",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Los servicios de cuidado de la vista son un beneficio de sal",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "com/benefits-services.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Beneficios para los cuidados de 20 años o menos la vista",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Anteojos Cubiertos",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Ayudas para Cubiertos vista reducida",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Exámenes de la Cubiertos vista",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Lentes de Cubiertos si contacto los anteojos no corrigen la ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Prótesis oculares Cubiertos (ojos artificiales)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Reemplazo Cubiertos de lentes de contacto",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Reparación o Cubiertos",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "21 años o más",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Cubiertos solo después de una cirugía de los ojos",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "No están cubiertos",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Cubiertos",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Cubiertos si los anteojos no pueden corregir la vista y el m",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Cubiertos",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "No están cubiertos",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "No están cubiertos",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "reemplazo de anteojos",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Para saber más vaya a HealthFirstColorado.com.",
+    "24"
+   ],
+   "watermark": [],
+   "links": [
+    "http://HEALTHFIRSTCOLORADO.COM",
+    "http://HealthFirstColorado.com/find-doctors",
+    "http://dentaquest.com/en/members",
+    "http://www.Colorado.gov/hcpf/medicaid-pharmacy-benefits"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Beneficio de medicamentos con receta",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Los medicamentos con receta son medicamentos que su médico l",
+     65
+    ],
+    [
+     "paragraph",
+     0,
+     "Puede obtener un suministro de hasta 100 días de medicamento",
+     53
+    ],
+    [
+     "heading",
+     2,
+     "Beneficios dentales",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Los siguientes son los beneficios dentales básicos. No hay l",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "DentaQuest.",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• Dentaduras postizas completas*",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Servicios dentales complejos*",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Diagnóstico y servicios preventivos",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• Cuidado dental de emergencia",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• Dentaduras postizas parciales*",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Restauración y otros servicios básicos",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Para saber sobre los beneficios dentales para los miembros d",
+     18
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "25"
+   ],
+   "watermark": [],
+   "links": [
+    "http://HealthFirstColorado.com/benefits-services"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Beneficios de salud del comportamiento",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "La salud del comportamiento incluye problemas como la depres",
+     79
+    ],
+    [
+     "item",
+     1,
+     "• Servicios de detección y evaluación",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Servicios de emergencia y para crisis",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Servicios ambulatorios: Servicios en la escuela; terapia y",
+     34
+    ],
+    [
+     "item",
+     1,
+     "• Servicios ambulatorios intensivos*: Hospitalización parcia",
+     12
+    ],
+    [
+     "item",
+     2,
+     "• Servicios residenciales*: Cuidados de salud del comportami",
+     25
+    ],
+    [
+     "item",
+     2,
+     "• Servicios hospitalarios*: Tratamiento para la salud del co",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "el estado",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Si usted tiene una crisis de salud del comportamiento o por ",
+     38
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Para saber más vaya a HealthFirstColorado.com.",
+    "26"
+   ],
+   "watermark": [],
+   "links": [
+    "http://HEALTHFIRSTCOLORADO.COM",
+    "http://HealthFirstColorado.com/benefits-services"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "la palabra TALK al 38255. Puede llamar o enviar un mensaje d",
+     44
+    ],
+    [
+     "paragraph",
+     0,
+     "Si tiene alguna pregunta sobre los beneficios, vaya a nuestr",
+     77
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "27"
+   ],
+   "watermark": [],
+   "links": [
+    "https://hcpf.colorado.gov/epsdt"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "5 Cuidados de rutina",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "para niños y jóvenes",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Health First Colorado cubre los servicios de cuidados de sal",
+     81
+    ],
+    [
+     "paragraph",
+     0,
+     "Los niños bajo custodia del Departamento de servicios social",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Para los miembros de 20 años o menos, está cubierto todo ser",
+     33
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Para saber más vaya a HealthFirstColorado.com.",
+    "28"
+   ],
+   "watermark": [],
+   "links": [
+    "http://HEALTHFIRSTCOLORADO.COM"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "la página 19. Los servicios cubiertos sin costo ni copago in",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Visitas de rutina para niños y chequeos para adolescentes",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Evaluaciones del desarrollo",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Evaluaciones y tratamientos de salud del comportamiento",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Vacunas",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Análisis de laboratorio, incluyendo pruebas de envenenamie",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Educación de salud y preventiva",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Servicios de cuidado de la vista",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Servicios dentales",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Servicios de cuidado del oído",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Examen de detección de depresión para adolescentes y para ",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• Otros servicios de cuidados de salud, servicios de diagnós",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Un servicio de EPSDT podría estar cubierto sin costo ni copa",
+     88
+    ],
+    [
+     "heading",
+     2,
+     "Chequeos de rutina para niños",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Los chequeos de rutina para niños son más completos que los ",
+     65
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "29"
+   ],
+   "watermark": [],
+   "links": [
+    "http://cdc.gov/vaccines/hcp/imz-schedules/index.html"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Su niño debería recibir chequeos de rutina para niños a esta",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "edades:",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• Nacimiento",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• 2 a 4 días después de nacer",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• 1 mes",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• 2 meses",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• 4 meses",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• 6 meses",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• 9 meses",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• 12 meses",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• 15 meses",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• 18 meses",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• 24 meses",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• 30 meses",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Una vez al año de 3 a 20 años",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Los chequeos de rutina para niños incluyen:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Un historial completo y un examen físico de pies a cabeza",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Vacunas adecuadas a la edad [Colorado sigue el cronograma ",
+     50
+    ],
+    [
+     "item",
+     1,
+     "• Análisis de laboratorio, incluyendo pruebas de envenenamie",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Educación sobre la salud",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Exámenes de la vista y el oído",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Examen de salud oral",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Evaluación de salud del comportamiento",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Pruebas de envenenamiento por plomo",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Todos los niños inscritos en Health First Colorado deben hac",
+     36
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Para saber más vaya a HealthFirstColorado.com.",
+    "30"
+   ],
+   "watermark": [],
+   "links": [
+    "http://HEALTHFIRSTCOLORADO.COM"
+   ],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Chequeos dentales",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Al año de edad, o cuando al niño le salga el primer diente, ",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Su niño puede recibir servicios dentales, como:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Visitas al consultorio",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Limpiezas dentales",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Tratamiento con fluoruro",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Selladores dentales",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Separadores dentales",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Exámenes orales",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Radiografías",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Empastes dentales",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Coronas",
+     2
+    ],
+    [
+     "item",
+     2,
+     "• Procedimientos de cirugía oral",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• Extracciones de dientes o muelas",
+     6
+    ],
+    [
+     "item",
+     2,
+     "• Tratamiento de endodoncia",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Tratamiento de encías",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Ortodoncias",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Ayuda para obtener servicios de cuidado",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "de rutina para niños y jóvenes",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Su organización regional puede ayudar a los miembros de Heal",
+     32
+    ],
+    [
+     "item",
+     1,
+     "• Informarle sobre los servicios que puede obtener",
+     8
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "31"
+   ],
+   "watermark": [],
+   "links": [
+    "http://CO.gov/PEAK"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "• Buscar proveedores",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Hacerle citas",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Coordinar su información de salud entre proveedores",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Ponerle en contacto con otros servicios o programas comuni",
+     52
+    ],
+    [
+     "paragraph",
+     0,
+     "Su organización regional no puede:",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Decidir o aprobar beneficios o cobertura",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Ayudarle solicitar u obtener ayuda de los programas: Asist",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Para solicitar u obtener más información sobre alguno de los",
+     35
+    ],
+    [
+     "heading",
+     2,
+     "Salud del comportamiento",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Si cree que su niño necesita tratamiento residencial para la",
+     62
+    ],
+    [
+     "paragraph",
+     0,
+     "Si pierde su cobertura de Health First Colorado y no puede p",
+     49
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Para saber más vaya a HealthFirstColorado.com.",
+    "32"
+   ],
+   "watermark": [],
+   "links": [
+    "http://HEALTHFIRSTCOLORADO.COM"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "6 Apelaciones",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "6",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "(si no está de acuerdo con una decisión)",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Usted tiene derecho a presentar una apelación. Puede apelar ",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "Si no está de acuerdo con una decisión de cobertura, es posi",
+     57
+    ],
+    [
+     "paragraph",
+     0,
+     "Al mismo tiempo, también puede presentar una apelación o ped",
+     50
+    ],
+    [
+     "paragraph",
+     0,
+     "Puede apelar una decisión de servicio ante su plan de salud ",
+     28
+    ],
+    [
+     "item",
+     1,
+     "• Un servicio que usted recibe va a ser reducido, suspendido",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Un tipo o nivel de servicio que pidió es rechazado o limit",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• No le avisan de una decisión de servicio de manera oportun",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• No le responden a su queja o apelación dentro de los plazo",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Su pedido para recibir cuidados de salud del comportamient",
+     35
+    ],
+    [
+     "item",
+     1,
+     "• El pago por todo o parte de sus servicios de salud ha sido",
+     15
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "33"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "• Su pedido para disputar costos compartidos, copagos, cuota",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Presentar una apelación no puede ser motivo para perder su c",
+     14
+    ],
+    [
+     "heading",
+     2,
+     "Aviso de acción / Aviso de determinación",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "adversa de beneficios",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Usted recibirá una carta por cualquier decisión que afecte s",
+     53
+    ],
+    [
+     "heading",
+     2,
+     "Cómo presentar una apelación",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Si no está de acuerdo con una decisión sobre elegibilidad (c",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "Para comenzar su apelación, siga las instrucciones del Aviso",
+     83
+    ],
+    [
+     "paragraph",
+     0,
+     "Cuando apele una decisión de servicio a su plan de salud, us",
+     59
+    ],
+    [
+     "heading",
+     2,
+     "Cómo obtener ayuda con una apelación",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Usted tiene el derecho de hablar por sí mismo en la apelació",
+     21
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Para saber más vaya a HealthFirstColorado.com.",
+    "34"
+   ],
+   "watermark": [],
+   "links": [
+    "http://CO.gov/pacific/oac/public-benefits",
+    "http://HEALTHFIRSTCOLORADO.COM",
+    "https://www.colorado.gov/pacific/oac/public-benefits",
+    "mailto:help123@maximus.com"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "ayudarle a presentar una apelación. Si quiere que alguien le",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "Estos son algunos lugares donde puede conseguir ayuda:",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Si usted apela la decisión de:",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Elegibilidad de Health First Colorado (cobertura)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "El nivel o tipo de servicio",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Usted puede obtener ayuda de:",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Su Sitio de elegibilidad anotado en el Aviso de acción",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Para recibir instrucciones: Office of Administrative Courts ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicios legales de Colorado Teléfono: 303-837-1313",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Su plan de salud anotado en el Aviso de acción o el Aviso de",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Ombudsman (Defensor) de cuidados administrados de Health Fir",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "help123@maximus.com",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "DentaQuest Servicios para miembros de DentaQuest Teléfono: 8",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Para recibir instrucciones: Office of Administrative Courts ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "CO.gov/pacific/oac/public-benefits",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "35"
+   ],
+   "watermark": [],
+   "links": [
+    "mailto:help123%40maximus.com?subject="
+   ],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Si usted apela la decisión de:",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Evaluación de tratamiento residencial para su niño",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Usted puede obtener ayuda de:",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Su plan de salud que se indica en el Aviso de acción o en el",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Ombudsman (Defensor) de cuidados administrados de Health Fir",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Teléfono: 303-830-3560 o 877-435-7123 (retransmisión estatal",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Correo electrónico: help123@maximus.com",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Después de apelar a su plan de salud",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Después de su apelación, recibirá una carta en 2 días labora",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "En la mayoría de los casos, recibirá una decisión a más tard",
+     58
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Para saber más vaya a HealthFirstColorado.com.",
+    "36"
+   ],
+   "watermark": [],
+   "links": [
+    "http://HEALTHFIRSTCOLORADO.COM"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "anotados en esta sección, puede pedir una audiencia imparcia",
+     18
+    ],
+    [
+     "heading",
+     2,
+     "Cómo pedir una apelación acelerada",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "(urgente)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Si le parece que esperar una decisión sobre su apelación de ",
+     59
+    ],
+    [
+     "paragraph",
+     0,
+     "Para apelaciones sobre niveles o tipos de servicios:",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• La organización que reciba su apelación decidirá si puede ",
+     22
+    ],
+    [
+     "item",
+     1,
+     "• El plan de salud le enviará una carta dentro de 2 días cal",
+     42
+    ],
+    [
+     "item",
+     1,
+     "• Si rechazan su pedido de apelación acelerada: » El plan de",
+     26
+    ],
+    [
+     "item",
+     1,
+     "• Recibirá una carta que le informará: » Motivo por el cual ",
+     32
+    ],
+    [
+     "item",
+     1,
+     "• El plan de salud enviará su decisión sobre la apelación a ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Si aprueban su pedido de apelación acelerada:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• El plan de salud tomará una decisión en 72 horas.",
+     11
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "37"
+   ],
+   "watermark": [],
+   "links": [
+    "http://colorado.gov/oac/oac-form-links"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "• El Departamento le llamará para programar una audiencia. D",
+     62
+    ],
+    [
+     "heading",
+     2,
+     "Audiencia imparcial del estado",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "(audiencia formal)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Una audiencia imparcial del estado es una audiencia del trib",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Si no está de acuerdo con la decisión que tomó su plan de sa",
+     71
+    ],
+    [
+     "paragraph",
+     0,
+     "Si usted no está inscrito en un plan de salud de Elevate (De",
+     62
+    ],
+    [
+     "paragraph",
+     0,
+     "Puede presentar su pedido por teléfono, correo postal, corre",
+     29
+    ],
+    [
+     "item",
+     1,
+     "• Nombre",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Dirección postal",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Número de teléfono",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Dirección de correo electrónico",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Identificación de Health First Colorado y número de caso",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Motivo de su apelación",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Copia del aviso que tiene la decisión que usted está apela",
+     12
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Para saber más vaya a HealthFirstColorado.com.",
+    "38"
+   ],
+   "watermark": [],
+   "links": [
+    "http://HEALTHFIRSTCOLORADO.COM",
+    "mailto:oac-gs%40state.co.us?subject="
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Después de presentar una apelación, la Oficina de Tribunales",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Envíe su pedido a:",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Office of Administrative Courts 1525 Sherman Street, 4th Flo",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "La Oficina de Tribunales Administrativos le enviará una cart",
+     62
+    ],
+    [
+     "heading",
+     2,
+     "Cómo conservar la cobertura o servicios",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "de Health First Colorado durante una",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "apelación",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Si usted recibe beneficios y pide una audiencia de apelación",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "Si usted recibe una carta (Aviso de determinación adversa de",
+     50
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "39"
+   ],
+   "watermark": [],
+   "links": [
+    "mailto:help123@maximus.com"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "7 Quejas",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Tiene derecho a quejarse. Esto también se llama agravio. Ust",
+     68
+    ],
+    [
+     "paragraph",
+     0,
+     "Si su queja es sobre su proveedor, siempre puede hablar con ",
+     25
+    ],
+    [
+     "heading",
+     2,
+     "Cómo presentar una queja ante su",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "organización regional",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Si tiene alguna queja, puede presentarla en cualquier moment",
+     50
+    ],
+    [
+     "paragraph",
+     0,
+     "Puede recibir ayuda llamando a su organización regional o a ",
+     37
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Para saber más vaya a HealthFirstColorado.com.",
+    "40"
+   ],
+   "watermark": [],
+   "links": [
+    "http://HEALTHFIRSTCOLORADO.COM",
+    "mailto:hcpf_mcos@state.co.us"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Organización regional Número de teléfono",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Rocky Mountain Health Plans 888-282-8801",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Northeast Health Partners 888-502-4189",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Colorado Access Denver 855-267-2095",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Health Colorado 888-502-4185",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Colorado Access 855-384-7926",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Colorado Community Health Alliance 855-627-4685",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Denver Health Medical Plan 855-281-2418 303-602-2116",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Después de presentar una queja a su plan",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "de salud",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Su plan de salud le enviará una carta dentro de un plazo de ",
+     74
+    ],
+    [
+     "heading",
+     2,
+     "Segundas revisiones",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Si no está de acuerdo con la respuesta que su plan de salud ",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "Colorado Department of Health Care Policy and Financing Medi",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "Si pide una segunda revisión de su queja, HCPF trabajará con",
+     24
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "41"
+   ],
+   "watermark": [],
+   "links": [
+    "http://bhoco.org",
+    "mailto:ombuds@bhoco.org"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Cómo presentar una queja sobre el acceso",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "a cuidados de salud del comportamiento",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Su plan de salud está sujeto a Mental Health Parity and Addi",
+     79
+    ],
+    [
+     "paragraph",
+     0,
+     "Si tiene una inquietud sobre este tema, presente una queja e",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "Puede presentar una queja en:",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Behavioral Health Ombudsman Office of Colorado Teléfono: 303",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Un representante del Ombudsman Office le llamará o responder",
+     29
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Para saber más vaya a HealthFirstColorado.com.",
+    "42"
+   ],
+   "watermark": [],
+   "links": [
+    "http://HEALTHFIRSTCOLORADO.COM"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "8 Derechos y",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "8",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "responsabilidades",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Como miembro de Health First Colorado, usted tiene derechos ",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "Sus derechos",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Tiene derecho a:",
+     3
+    ],
+    [
+     "item",
+     1,
+     "1. Obtener la información de este manual y sobre su cobertur",
+     15
+    ],
+    [
+     "item",
+     1,
+     "2. Ser tratado con respeto y consideración por su privacidad",
+     12
+    ],
+    [
+     "item",
+     1,
+     "3. Obtener información de manera que pueda entender fácilmen",
+     9
+    ],
+    [
+     "item",
+     1,
+     "4. Obtener información de su proveedor, sobre opciones de tr",
+     15
+    ],
+    [
+     "item",
+     1,
+     "5. Participar en todas las decisiones sobre su cuidado de sa",
+     19
+    ],
+    [
+     "item",
+     1,
+     "6. No ser aislado o restringido como castigo o para facilita",
+     16
+    ],
+    [
+     "item",
+     1,
+     "7. Pedir y obtener una copia de sus expedientes médicos y pe",
+     17
+    ],
+    [
+     "item",
+     1,
+     "8. Reciba servicios de cuidados de salud de calidad de maner",
+     14
+    ],
+    [
+     "item",
+     1,
+     "9. Ejercer sus derechos sin temor a ser maltratado",
+     9
+    ],
+    [
+     "item",
+     1,
+     "10. Todos los demás derechos garantizados por la ley, por ej",
+     34
+    ],
+    [
+     "item",
+     1,
+     "11. No sufrir discriminación por raza, color, origen naciona",
+     30
+    ],
+    [
+     "item",
+     1,
+     "12. Pedir ayuda a su plan de salud si su proveedor no ofrece",
+     23
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "43"
+   ],
+   "watermark": [],
+   "links": [
+    "http://www.CO.gov/HCPF/how-report-suspected-fraud",
+    "https://enroll.healthfirstcolorado.com/"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Sus responsabilidades",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Tiene la responsabilidad de:",
+     4
+    ],
+    [
+     "item",
+     1,
+     "1. Entender sus derechos",
+     4
+    ],
+    [
+     "item",
+     1,
+     "2. Seguir este manual",
+     4
+    ],
+    [
+     "item",
+     1,
+     "3. Tratar con respeto a los demás miembros, sus proveedores ",
+     12
+    ],
+    [
+     "item",
+     1,
+     "4. Elegir un proveedor de cuidados primarios e ir a Enroll.H",
+     27
+    ],
+    [
+     "item",
+     1,
+     "5. Pagar por los servicios que Health First Colorado no cubr",
+     11
+    ],
+    [
+     "item",
+     1,
+     "6. Avisar a su proveedor y a Health First Colorado si hay al",
+     33
+    ],
+    [
+     "item",
+     1,
+     "7. Hacer preguntas cuando no entienda o quiera saber más",
+     10
+    ],
+    [
+     "item",
+     1,
+     "8. Dar a su proveedor la información que necesite para cuida",
+     17
+    ],
+    [
+     "item",
+     1,
+     "9. Tomar medicamentos según lo prescrito o decirle a su prov",
+     21
+    ],
+    [
+     "item",
+     1,
+     "10. Invitar a personas que le son útiles y le dan apoyo a pa",
+     17
+    ],
+    [
+     "item",
+     1,
+     "11. Reportar sus sospechas de fraude o abuso de algún miembr",
+     30
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "con nosotros, por ejemplo:",
+    "Para saber más vaya a HealthFirstColorado.com.",
+    "44"
+   ],
+   "watermark": [],
+   "links": [
+    "http://HEALTHFIRSTCOLORADO.COM",
+    "http://hcpf.colorado.gov/hipaa-forms"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Elegir a una persona que hable en su nombre",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Usted puede elegir a una persona de confianza para que hable",
+     61
+    ],
+    [
+     "paragraph",
+     0,
+     "Este formulario le permite a la persona que usted elija comu",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "Una vez que el formulario se complete y procese, su represen",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Puede encontrar en Internet el formulario para designar a un",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "Si necesita ayuda para completar el formulario, llame al Cen",
+     19
+    ],
+    [
+     "heading",
+     2,
+     "Aviso de no discriminación",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "El Departamento de Políticas y Financiamiento de Atención Mé",
+     70
+    ],
+    [
+     "paragraph",
+     0,
+     "Ayudas y servicios auxiliares gratuitos para que las persona",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Manual para miembros de Health First Colorado",
+    "45"
+   ],
+   "watermark": [],
+   "links": [
+    "https://hcpf.colorado.gov/",
+    "https://ocrportal.hhs.gov/ocr/smartscreen/main.jsf",
+    "mailto:OCRComplaint%40hhs.gov?subject=",
+    "mailto:hcpf504ada@state.co.us"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "» Intérpretes profesionales de lenguaje de señas",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "» Información escrita en otros formatos",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Servicios de idiomas gratuitos para las personas cuyo idio",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "» Intérpretes profesionales de otros idiomas",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "» Información traducida a otros idiomas",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Si usted cree que HCPF no le ha proporcionado estos servicio",
+     63
+    ],
+    [
+     "heading",
+     4,
+     "Para pedir ayuda y servicios, o para presentar una queja:",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Oficial de derechos civiles 303 E. 17th Avenue Denver, CO 80",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "También puede presentar una queja sobre derechos civiles ant",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "Office for Civil Rights U.S. Department of Health and Human ",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "Obtenga más información en hcpf.colorado.gov.",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "http://www.HealthFirstColorado.com"
+   ],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "¡Estamos",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "aquí para ayudar!",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Si tiene preguntas, llame al Centro de atención al cliente d",
+     60
+    ],
+    [
+     "paragraph",
+     0,
+     "Nếu bạn nói Tiếng Việt, có các dịch vụ hỗ trợ ngôn ngữ miễn ",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "Para leer más sobre los temas de este manual, vaya a HealthF",
+     26
+    ]
+   ]
+  }
+ ]
+}

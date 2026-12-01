@@ -1,0 +1,1511 @@
+{
+ "schema": "qc-result/1",
+ "group": "group-07-notices-letters-addenda-single-column-text",
+ "generated_at": "2026-12-01T06:57:58+00:00",
+ "base_built_at": "2026-12-01T06:57:58+00:00",
+ "harness": {
+  "file": "src/harness_text.py",
+  "sha256": "4d00747e2152cfa82c9eee6bcec9f752de9e96d0985ccd22167e24046df04ff3",
+  "pymupdf": "1.28.2",
+  "python": "3.12.13"
+ },
+ "summary": {
+  "documents": 17,
+  "pages": 107,
+  "approvable_pages": 107,
+  "approved_pages": 0,
+  "documents_approved": 0,
+  "documents_partially_approved": 0,
+  "documents_pending": 17,
+  "harness_pass": 13,
+  "flags_total": 0,
+  "flags_open": 0,
+  "documents_with_open_flags": 0
+ },
+ "documents": [
+  {
+   "document_id": "provider-notice-of-privacy-practices",
+   "source": "pdfs/www.optum.com/content/dam/noindex-resources/corporate/legal-notices/provider-notice-of-privacy-practices.pdf",
+   "provenance": {
+    "source_url": "https://www.optum.com/content/dam/noindex-resources/corporate/legal-notices/provider-notice-of-privacy-practices.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "e03e62f881f50e2926c2a6823ece4d61f5f0b301f3d4abbc5e2df9f4026ad401",
+    "source_bytes": 727314,
+    "source_modified": "2026-09-20T22:55:23+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 24.3.144",
+     "creator": "Acrobat PDFMaker 24 for Word",
+     "creationDate": "D:20241217093234-06'00'",
+     "modDate": "D:20241218133121-06'00'",
+     "title": "Optum HouseCalls Provider Notice of Privacy Practices"
+    },
+    "pages": 8,
+    "harness_sha256": "4d00747e2152cfa82c9eee6bcec9f752de9e96d0985ccd22167e24046df04ff3",
+    "spec": {
+     "file": "specs/provider-notice-of-privacy-practices.json",
+     "sha256": "dfe223b31caf24e12a933468fc73bf6b9593e454547971a67047f1ff9086397b",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/provider-notice-of-privacy-practices.html",
+     "sha256": "2462105405e3397a9622b411f480524e23f7cc1d23b0718d2090bb08f7e454a9"
+    },
+    "processed_at": "2026-12-01T06:57:08+00:00",
+    "processing_time": {
+     "wall_s": 0.376,
+     "cpu_s": 0.289,
+     "parse_s": 0.163,
+     "render_s": 0.001,
+     "check_s": 0.211,
+     "pages": 8,
+     "s_per_page": 0.047,
+     "recorded_at": "2026-12-01T06:56:28+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9995,
+    "min_word_order": 1.0,
+    "blocks": 118,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     6,
+     8
+    ],
+    "two_column_pages": [],
+    "character_metric_pages": [
+     6,
+     8
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 8,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "CO-RMHP-CHP-Member-Welcome-Letter-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-CHP-Member-Welcome-Letter-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-CHP-Member-Welcome-Letter-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "246546231d9aea703ff1d80f23d23e0069a6d298d8fd288c1a7be86abea18aba",
+    "source_bytes": 604770,
+    "source_modified": "2026-09-20T22:20:39+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.3 (Windows)",
+     "creationDate": "D:20260515131738-07'00'",
+     "modDate": "D:20260515131741-07'00'",
+     "title": ""
+    },
+    "pages": 10,
+    "harness_sha256": "4d00747e2152cfa82c9eee6bcec9f752de9e96d0985ccd22167e24046df04ff3",
+    "spec": {
+     "file": "specs/CO-RMHP-CHP-Member-Welcome-Letter-ES.json",
+     "sha256": "995cb702e0f2051706c8c37d9fb0413c85c149ea7b2e51ea56e922eb4440fd70",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/CO-RMHP-CHP-Member-Welcome-Letter-ES.html",
+     "sha256": "b2f7dcee53d7c53d8e903f5880b4c5c327c02171cc9e3f0db63a957b20e7aad4"
+    },
+    "processed_at": "2026-12-01T06:57:04+00:00",
+    "processing_time": {
+     "wall_s": 0.742,
+     "cpu_s": 0.644,
+     "parse_s": 0.431,
+     "render_s": 0.21,
+     "check_s": 0.1,
+     "pages": 10,
+     "s_per_page": 0.0742,
+     "recorded_at": "2026-12-01T06:56:29+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.997,
+    "min_word_order": 0.9855,
+    "blocks": 137,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     8
+    ],
+    "two_column_pages": [
+     1,
+     7
+    ],
+    "character_metric_pages": [
+     8
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 10,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "CO-RMHP-NHP-Annual-Notice-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-NHP-Annual-Notice-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-NHP-Annual-Notice-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "942538750e8239955c4f3cf2a71a469ea6fe9f4faa789c5586cbad311b200561",
+    "source_bytes": 724641,
+    "source_modified": "2026-09-20T22:20:39+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 26.0 (Windows)",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20260527122736-06'00'",
+     "modDate": "D:20260814120250-07'00'",
+     "title": "Annual Health Plan Notice of Important Information"
+    },
+    "pages": 9,
+    "harness_sha256": "4d00747e2152cfa82c9eee6bcec9f752de9e96d0985ccd22167e24046df04ff3",
+    "spec": {
+     "file": "specs/CO-RMHP-NHP-Annual-Notice-EN.json",
+     "sha256": "1442781a2c77a44445d1fd692f5da56caa34fdb4082d21cc3f6e5e8ccb3ed9e9",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/CO-RMHP-NHP-Annual-Notice-EN.html",
+     "sha256": "21edbf669940ee9b1a3ce67d0464a04ff4e19b3ddba14458da9bb1f3ac4a80b6"
+    },
+    "processed_at": "2026-12-01T06:57:14+00:00",
+    "processing_time": {
+     "wall_s": 2.75,
+     "cpu_s": 2.568,
+     "parse_s": 1.389,
+     "render_s": 1.223,
+     "check_s": 0.135,
+     "pages": 9,
+     "s_per_page": 0.3055,
+     "recorded_at": "2026-12-01T06:56:31+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p8: word recall 0.972 < 0.98"
+    ],
+    "min_word_recall": 0.9718,
+    "min_word_precision": 0.9857,
+    "min_word_order": 0.9787,
+    "blocks": 399,
+    "images": 17,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     7
+    ],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     6
+    ],
+    "character_metric_pages": [
+     7
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "Engesser-Notice-of-Class-Action-Settlement-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/Engesser-Notice-of-Class-Action-Settlement-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/Engesser-Notice-of-Class-Action-Settlement-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "f5e8f62f116e739fc247af1e15929dd7f78ca45a4c2c751029ef5dcc317144d3",
+    "source_bytes": 517022,
+    "source_modified": "2026-09-20T22:32:21+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe Acrobat (32-bit) 25.1.20531",
+     "creator": "Adobe Acrobat (32-bit) 25.1.20531",
+     "creationDate": "D:20250714105210-04'00'",
+     "modDate": "D:20250714105322-04'00'",
+     "title": "Microsoft Word - FINAL Fairness Notice to Class(15839206.1).docx"
+    },
+    "pages": 8,
+    "harness_sha256": "4d00747e2152cfa82c9eee6bcec9f752de9e96d0985ccd22167e24046df04ff3",
+    "spec": {
+     "file": "specs/Engesser-Notice-of-Class-Action-Settlement-EN.json",
+     "sha256": "b740b6baa501a65d01008abde5761913c02c6dfa3ff913d539e21eb643f20ee8",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/Engesser-Notice-of-Class-Action-Settlement-EN.html",
+     "sha256": "97322295f93bad437582f233494b70c7b286e229b6a5d66b7a8e11d2c7c9474d"
+    },
+    "processed_at": "2026-12-01T06:57:13+00:00",
+    "processing_time": {
+     "wall_s": 0.76,
+     "cpu_s": 0.655,
+     "parse_s": 0.459,
+     "render_s": 0.223,
+     "check_s": 0.077,
+     "pages": 8,
+     "s_per_page": 0.095,
+     "recorded_at": "2026-12-01T06:56:29+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9991,
+    "min_word_order": 0.9901,
+    "blocks": 136,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     8
+    ],
+    "two_column_pages": [],
+    "character_metric_pages": [
+     8
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 8,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "Engesser-Notice-of-Class-Action-Settlement-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/Engesser-Notice-of-Class-Action-Settlement-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/Engesser-Notice-of-Class-Action-Settlement-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "addfc9dac342e6080cdc9d7c883e4f20a18c005931784b55fe2fb19b2ba9d3d9",
+    "source_bytes": 377484,
+    "source_modified": "2026-09-20T22:32:20+00:00",
+    "pdf_metadata": {
+     "producer": "Microsoft® Word for Microsoft 365",
+     "creator": "Microsoft® Word for Microsoft 365",
+     "creationDate": "D:20250714105426-04'00'",
+     "modDate": "D:20250714105458-04'00'",
+     "title": "show_multidocs (3).pdf"
+    },
+    "pages": 9,
+    "harness_sha256": "4d00747e2152cfa82c9eee6bcec9f752de9e96d0985ccd22167e24046df04ff3",
+    "spec": {
+     "file": "specs/Engesser-Notice-of-Class-Action-Settlement-ES.json",
+     "sha256": "e949e45215e71178cec7d480c35bb967ce15defd002ae2ce7130c546ab15f45b",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/Engesser-Notice-of-Class-Action-Settlement-ES.html",
+     "sha256": "15e6bc42b89828dccf4db06ecf1f2e14f9beb0cfe855bbb2f4e518ea15155e5e"
+    },
+    "processed_at": "2026-12-01T06:57:09+00:00",
+    "processing_time": {
+     "wall_s": 0.888,
+     "cpu_s": 0.804,
+     "parse_s": 0.484,
+     "render_s": 0.306,
+     "check_s": 0.097,
+     "pages": 9,
+     "s_per_page": 0.0987,
+     "recorded_at": "2026-12-01T06:56:29+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9991,
+    "min_word_order": 1.0,
+    "blocks": 120,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     9
+    ],
+    "two_column_pages": [],
+    "character_metric_pages": [
+     9
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "IN-Pathways-Welcome-Letter-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/IN-Pathways-Welcome-Letter-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/IN-Pathways-Welcome-Letter-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "067f546b2d98dfa35d3c53f85c9cbc60e39f4c00c57dc01feeb94e32121bd39f",
+    "source_bytes": 318896,
+    "source_modified": "2026-09-20T22:24:55+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.0 (Macintosh)",
+     "creationDate": "D:20240119155027-06'00'",
+     "modDate": "D:20240119155111-06'00'",
+     "title": ""
+    },
+    "pages": 9,
+    "harness_sha256": "4d00747e2152cfa82c9eee6bcec9f752de9e96d0985ccd22167e24046df04ff3",
+    "spec": {
+     "file": "specs/IN-Pathways-Welcome-Letter-EN.json",
+     "sha256": "264060175a4d25d8414c65838d11b151d94fa465b9b4263103c0dec2d0aa103f",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/IN-Pathways-Welcome-Letter-EN.html",
+     "sha256": "3ee87c1ae3892df033f69dad5e9e98d6fad89fa7e6b102f68f0d9e931aed1062"
+    },
+    "processed_at": "2026-12-01T06:57:06+00:00",
+    "processing_time": {
+     "wall_s": 0.649,
+     "cpu_s": 0.558,
+     "parse_s": 0.324,
+     "render_s": 0.223,
+     "check_s": 0.1,
+     "pages": 9,
+     "s_per_page": 0.0721,
+     "recorded_at": "2026-12-01T06:56:29+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9961,
+    "min_word_order": 0.9653,
+    "blocks": 146,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     9
+    ],
+    "two_column_pages": [],
+    "character_metric_pages": [
+     9
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "IN-Pathways-Welcome-Letter-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/IN-Pathways-Welcome-Letter-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/IN-Pathways-Welcome-Letter-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "38c40122c76c53833d2dfef1ec86a153a579f4657bfd967d476b93aaada4ee8f",
+    "source_bytes": 1171678,
+    "source_modified": "2026-09-20T22:24:56+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.2 (Macintosh)",
+     "creationDate": "D:20240222144308-05'00'",
+     "modDate": "D:20240607070237-04'00'",
+     "title": ""
+    },
+    "pages": 9,
+    "harness_sha256": "4d00747e2152cfa82c9eee6bcec9f752de9e96d0985ccd22167e24046df04ff3",
+    "spec": {
+     "file": "specs/IN-Pathways-Welcome-Letter-ES.json",
+     "sha256": "431b549bb3a43d7863e8bdead4adf0c3781dd7888effbd2e4835a5721ff2a2bc",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/IN-Pathways-Welcome-Letter-ES.html",
+     "sha256": "0c74a81dd8c44d980f7d7eccf12035e866ece9ad5b09c142ea38577e673f57ee"
+    },
+    "processed_at": "2026-12-01T06:57:09+00:00",
+    "processing_time": {
+     "wall_s": 0.697,
+     "cpu_s": 0.609,
+     "parse_s": 0.362,
+     "render_s": 0.222,
+     "check_s": 0.108,
+     "pages": 9,
+     "s_per_page": 0.0775,
+     "recorded_at": "2026-12-01T06:56:29+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9961,
+    "min_word_order": 0.9676,
+    "blocks": 146,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     9
+    ],
+    "two_column_pages": [],
+    "character_metric_pages": [
+     9
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "IN-Welcome-Letter-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/IN-Welcome-Letter-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/IN-Welcome-Letter-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "6b6634dbbbe913943eb6cb27b71833c5993f35314be8dc4be51c83e418014205",
+    "source_bytes": 693264,
+    "source_modified": "2026-09-20T22:24:20+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 18.5 (Macintosh)",
+     "creationDate": "D:20230920082727-05'00'",
+     "modDate": "D:20231023125833-05'00'",
+     "title": "Welcome"
+    },
+    "pages": 9,
+    "harness_sha256": "4d00747e2152cfa82c9eee6bcec9f752de9e96d0985ccd22167e24046df04ff3",
+    "spec": {
+     "file": "specs/IN-Welcome-Letter-EN.json",
+     "sha256": "ff403dd5b03209e9679592b0584535f71b46133a9e5fd7e7cb9329bb78cf878c",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/IN-Welcome-Letter-EN.html",
+     "sha256": "6a63899502aad20c20085324bb57bcfae908fee14cd55dc9258bb1d625fb0b51"
+    },
+    "processed_at": "2026-12-01T06:57:01+00:00",
+    "processing_time": {
+     "wall_s": 0.589,
+     "cpu_s": 0.507,
+     "parse_s": 0.306,
+     "render_s": 0.186,
+     "check_s": 0.095,
+     "pages": 9,
+     "s_per_page": 0.0655,
+     "recorded_at": "2026-12-01T06:56:28+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p4: word order 0.926 < 0.95"
+    ],
+    "min_word_recall": 0.9967,
+    "min_word_precision": 0.9994,
+    "min_word_order": 0.9256,
+    "blocks": 149,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     9
+    ],
+    "two_column_pages": [
+     3
+    ],
+    "character_metric_pages": [
+     9
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "IN-Welcome-Letter-ES",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/IN-Welcome-Letter-ES.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/IN-Welcome-Letter-ES.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "1b76840d8a53b483055322d0404a1bb53e39e0e048432263a356e9bff29e6df2",
+    "source_bytes": 221584,
+    "source_modified": "2026-09-20T22:24:19+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 18.5 (Windows)",
+     "creationDate": "D:20230930023822+05'30'",
+     "modDate": "D:20231023135930-05'00'",
+     "title": "Bienvenido"
+    },
+    "pages": 9,
+    "harness_sha256": "4d00747e2152cfa82c9eee6bcec9f752de9e96d0985ccd22167e24046df04ff3",
+    "spec": {
+     "file": "specs/IN-Welcome-Letter-ES.json",
+     "sha256": "28026b4d39f06b5c340337ee11d7756aeef50d67ff2fecc4e5eaa737af2a0c4c",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/IN-Welcome-Letter-ES.html",
+     "sha256": "9503692d16a25d875c96017b0d4041ee7b0845d5c5e911e80356dfd41910a02c"
+    },
+    "processed_at": "2026-12-01T06:57:22+00:00",
+    "processing_time": {
+     "wall_s": 0.65,
+     "cpu_s": 0.585,
+     "parse_s": 0.346,
+     "render_s": 0.181,
+     "check_s": 0.122,
+     "pages": 9,
+     "s_per_page": 0.0722,
+     "recorded_at": "2026-12-01T06:56:29+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p3: word recall 0.880 < 0.98",
+     "p3: word precision 0.965 < 0.98",
+     "p4: word recall 0.837 < 0.98",
+     "p4: word precision 0.925 < 0.98",
+     "p5: word recall 0.891 < 0.98",
+     "p5: word precision 0.949 < 0.98",
+     "p5: word order 0.919 < 0.95"
+    ],
+    "min_word_recall": 0.8367,
+    "min_word_precision": 0.9248,
+    "min_word_order": 0.9193,
+    "blocks": 159,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     9
+    ],
+    "two_column_pages": [
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "NY-Medicare-BH-Wait-Times-Addendum-EN",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/NY-Medicare-BH-Wait-Times-Addendum-EN.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/NY-Medicare-BH-Wait-Times-Addendum-EN.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "f6c64fcd07a88d1900988030257e3dee79524ed734b9975711108b597d99284c",
+    "source_bytes": 43446,
+    "source_modified": "2026-09-20T22:33:58+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.3 (Macintosh)",
+     "creationDate": "D:20250821143956-05'00'",
+     "modDate": "D:20250821144342-05'00'",
+     "title": ""
+    },
+    "pages": 1,
+    "harness_sha256": "4d00747e2152cfa82c9eee6bcec9f752de9e96d0985ccd22167e24046df04ff3",
+    "spec": {
+     "file": "specs/NY-Medicare-BH-Wait-Times-Addendum-EN.json",
+     "sha256": "e4c2374bfb95369e220f3cd52e938af55739e28c8463df42cc54511a5b19e79d",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/NY-Medicare-BH-Wait-Times-Addendum-EN.html",
+     "sha256": "cdaf5ee2bf974486442260408a9afe113b0037e982491d8586ccef58a9768e8c"
+    },
+    "processed_at": "2026-12-01T06:57:33+00:00",
+    "processing_time": {
+     "wall_s": 0.024,
+     "cpu_s": 0.023,
+     "parse_s": 0.011,
+     "render_s": 0.0,
+     "check_s": 0.012,
+     "pages": 1,
+     "s_per_page": 0.0239,
+     "recorded_at": "2026-12-01T06:56:29+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 14,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 1,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "NY_Member%20Rewards_Letter_EP",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/NY_Member%20Rewards_Letter_EP.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/NY_Member%20Rewards_Letter_EP.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "567ad873be64ac30827f0e9c5c9ea13a6f420dd7c5b4745d2c952d010c630281",
+    "source_bytes": 589634,
+    "source_modified": "2026-09-20T22:33:17+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.4 (Macintosh)",
+     "creationDate": "D:20250717110755-05'00'",
+     "modDate": "D:20250717110757-05'00'",
+     "title": ""
+    },
+    "pages": 6,
+    "harness_sha256": "4d00747e2152cfa82c9eee6bcec9f752de9e96d0985ccd22167e24046df04ff3",
+    "spec": {
+     "file": "specs/NY_Member%20Rewards_Letter_EP.json",
+     "sha256": "1b8efa5d793758824989b50284dc35f965a64dcc2a1d5ec2ccb376426a9a8f55",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/NY_Member%20Rewards_Letter_EP.html",
+     "sha256": "35310c071874b1ee7acff8717411d87944ce49da146090ee64f4d1713ee3ce73"
+    },
+    "processed_at": "2026-12-01T06:57:24+00:00",
+    "processing_time": {
+     "wall_s": 0.187,
+     "cpu_s": 0.176,
+     "parse_s": 0.107,
+     "render_s": 0.0,
+     "check_s": 0.079,
+     "pages": 6,
+     "s_per_page": 0.0311,
+     "recorded_at": "2026-12-01T06:56:41+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9995,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 96,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     6
+    ],
+    "two_column_pages": [
+     2,
+     3
+    ],
+    "character_metric_pages": [
+     6
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 6,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "OH-OHRise-NewMemberLetter",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/OH-OHRise-NewMemberLetter.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/OH-OHRise-NewMemberLetter.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "abcef391b71eefa236862dcacd081019a318ebdff2d9e611a6aec5af881611cd",
+    "source_bytes": 519774,
+    "source_modified": "2026-09-20T22:35:10+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 22.1.149",
+     "creator": "Acrobat PDFMaker 22 for Word",
+     "creationDate": "D:20220602105623-07'00'",
+     "modDate": "D:20220627133009-05'00'",
+     "title": "New Member Letter final_04-12-22"
+    },
+    "pages": 8,
+    "harness_sha256": "4d00747e2152cfa82c9eee6bcec9f752de9e96d0985ccd22167e24046df04ff3",
+    "spec": {
+     "file": "specs/OH-OHRise-NewMemberLetter.json",
+     "sha256": "33d26181a23f5ed1de6909c0d494a72d7bae37583d8677ecf7c6498bc2421aad",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/OH-OHRise-NewMemberLetter.html",
+     "sha256": "536424186311e82e1b20b66c707053ff99021a17d07d3d200f4a21b0c56afb71"
+    },
+    "processed_at": "2026-12-01T06:57:24+00:00",
+    "processing_time": {
+     "wall_s": 0.238,
+     "cpu_s": 0.222,
+     "parse_s": 0.125,
+     "render_s": 0.026,
+     "check_s": 0.086,
+     "pages": 8,
+     "s_per_page": 0.0297,
+     "recorded_at": "2026-12-01T06:56:32+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.998,
+    "min_word_order": 1.0,
+    "blocks": 85,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     6,
+     8
+    ],
+    "two_column_pages": [],
+    "character_metric_pages": [
+     6,
+     8
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 8,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "19-42952-b-ei1953919-fsa-california-letter",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/19-42952-b-ei1953919-fsa-california-letter.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/19-42952-b-ei1953919-fsa-california-letter.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "8e05c0d23de1bb39a851e313b48ebe3f90756f34743093630b3820cd55df68ff",
+    "source_bytes": 19924,
+    "source_modified": "2026-09-20T22:46:13+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 15.0",
+     "creator": "Adobe InDesign CC 13.1 (Macintosh)",
+     "creationDate": "D:20200116110552-06'00'",
+     "modDate": "D:20210213062443Z",
+     "title": "FSA California Templates: Letter"
+    },
+    "pages": 1,
+    "harness_sha256": "4d00747e2152cfa82c9eee6bcec9f752de9e96d0985ccd22167e24046df04ff3",
+    "spec": {
+     "file": "specs/19-42952-b-ei1953919-fsa-california-letter.json",
+     "sha256": "7f65476b88d3b59476c246a6657a21960aa5ad67d89250f0bc59df533f7ac6c0",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/19-42952-b-ei1953919-fsa-california-letter.html",
+     "sha256": "f6fa6f420767d07840214850662753c2a809c1823f15392e03046ada8d6281e1"
+    },
+    "processed_at": "2026-12-01T06:57:30+00:00",
+    "processing_time": {
+     "wall_s": 0.013,
+     "cpu_s": 0.012,
+     "parse_s": 0.006,
+     "render_s": 0.0,
+     "check_s": 0.005,
+     "pages": 1,
+     "s_per_page": 0.0125,
+     "recorded_at": "2026-12-01T06:56:33+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 10,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 1,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "Care-and-Disease-Mgt-Program-Alerts-Tiger-Connect-Texting-Terms-of-Use",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/Care-and-Disease-Mgt-Program-Alerts-Tiger-Connect-Texting-Terms-of-Use.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/Care-and-Disease-Mgt-Program-Alerts-Tiger-Connect-Texting-Terms-of-Use.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "c79e5f3458d543a7f43ed1d7a4066de91b20cf9e6d470819575a41272be0f889",
+    "source_bytes": 70753,
+    "source_modified": "2026-09-21T00:01:47+00:00",
+    "pdf_metadata": {
+     "producer": "macOS Version 13.3.1 (Build 22E261) Quartz PDFContext",
+     "creator": "Word",
+     "creationDate": "D:20230522191832Z00'00'",
+     "modDate": "D:20230522191832Z00'00'",
+     "title": "Microsoft Word - TigerConnect Texting T&Cs_UHC Version.docx"
+    },
+    "pages": 3,
+    "harness_sha256": "4d00747e2152cfa82c9eee6bcec9f752de9e96d0985ccd22167e24046df04ff3",
+    "spec": {
+     "file": "specs/Care-and-Disease-Mgt-Program-Alerts-Tiger-Connect-Texting-Terms-of-Use.json",
+     "sha256": "8a3170a84d2a983f7f930e22c93d4ac88cded033e18979218bf95361f78d631b",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/Care-and-Disease-Mgt-Program-Alerts-Tiger-Connect-Texting-Terms-of-Use.html",
+     "sha256": "78c1a0e1013eee79411dc6cbf47d71f3b215c43e6bca17ce918ce2ff103c0867"
+    },
+    "processed_at": "2026-12-01T06:57:34+00:00",
+    "processing_time": {
+     "wall_s": 0.057,
+     "cpu_s": 0.056,
+     "parse_s": 0.027,
+     "render_s": 0.0,
+     "check_s": 0.029,
+     "pages": 3,
+     "s_per_page": 0.0189,
+     "recorded_at": "2026-12-01T06:56:42+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 25,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 3,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MD_Continuity_of_Health_Care_Notice",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/MD_Continuity_of_Health_Care_Notice.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/MD_Continuity_of_Health_Care_Notice.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "15aa8d7d8dd05afeb6a46f87a175dbcc119c97de5074739f550dea87b31cb756",
+    "source_bytes": 66491,
+    "source_modified": "2026-09-21T00:19:52+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 10.0.1",
+     "creator": "Adobe InDesign CS6 (Macintosh)",
+     "creationDate": "D:20150504170614-05'00'",
+     "modDate": "D:20210213063526Z",
+     "title": "Maryland Continuity of Health Care Notice"
+    },
+    "pages": 2,
+    "harness_sha256": "4d00747e2152cfa82c9eee6bcec9f752de9e96d0985ccd22167e24046df04ff3",
+    "spec": {
+     "file": "specs/MD_Continuity_of_Health_Care_Notice.json",
+     "sha256": "63f23cf39806df542a43645c9e396696a22c5978912c1874ef4737f909cc50ea",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MD_Continuity_of_Health_Care_Notice.html",
+     "sha256": "8ac9d6f496c597546ccc72711b068346d01ce32169dfe323910159a680541a05"
+    },
+    "processed_at": "2026-12-01T06:57:45+00:00",
+    "processing_time": {
+     "wall_s": 0.081,
+     "cpu_s": 0.08,
+     "parse_s": 0.037,
+     "render_s": 0.0,
+     "check_s": 0.043,
+     "pages": 2,
+     "s_per_page": 0.0405,
+     "recorded_at": "2026-12-01T06:56:43+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 24,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 2,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "UHCA25MP0272640_000_CA-LAP-1557-Taglines-Combined",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/UHCA25MP0272640_000_CA-LAP-1557-Taglines-Combined.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/UHCA25MP0272640_000_CA-LAP-1557-Taglines-Combined.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "91f303148356cd8f832ec6453bb41bd5b4b8f702dbc4dcfad6095a9c55b4d365",
+    "source_bytes": 734106,
+    "source_modified": "2026-09-21T00:01:32+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 20.13.106",
+     "creator": "Acrobat PDFMaker 20 for Word",
+     "creationDate": "D:20250321173045-03'00'",
+     "modDate": "D:20250321173047-03'00'",
+     "title": ""
+    },
+    "pages": 5,
+    "harness_sha256": "4d00747e2152cfa82c9eee6bcec9f752de9e96d0985ccd22167e24046df04ff3",
+    "spec": {
+     "file": "specs/UHCA25MP0272640_000_CA-LAP-1557-Taglines-Combined.json",
+     "sha256": "d0ec75235569b29490f1baa094f8b8f43393735c36d496e4831acea9833e272c",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/UHCA25MP0272640_000_CA-LAP-1557-Taglines-Combined.html",
+     "sha256": "d2180266924eae4b59cb405cd8786db25d41c329023558ed4d8bdddd7d61de81"
+    },
+    "processed_at": "2026-12-01T06:57:31+00:00",
+    "processing_time": {
+     "wall_s": 0.166,
+     "cpu_s": 0.155,
+     "parse_s": 0.092,
+     "render_s": 0.0,
+     "check_s": 0.072,
+     "pages": 5,
+     "s_per_page": 0.0331,
+     "recorded_at": "2026-12-01T06:56:31+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p1: word recall 0.570 < 0.98",
+     "p1: word precision 0.791 < 0.98",
+     "p2: word recall 0.562 < 0.98",
+     "p2: word precision 0.767 < 0.98"
+    ],
+    "min_word_recall": 0.5616,
+    "min_word_precision": 0.767,
+    "min_word_order": 0.9913,
+    "blocks": 66,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [
+     1,
+     2
+    ],
+    "two_column_pages": [],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 5,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "FL-UHCCP-from-the-start-maternal-health-initiative",
+   "source": "pdfs/www.uhcprovider.com/content/dam/provider/docs/public/commplan/fl/bulletins/FL-UHCCP-from-the-start-maternal-health-initiative.pdf",
+   "provenance": {
+    "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/commplan/fl/bulletins/FL-UHCCP-from-the-start-maternal-health-initiative.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "b860613b0f2bfdcf50feecdb67d9b027e614c1b61a9c8eb06f3c88be2a381f2d",
+    "source_bytes": 239501,
+    "source_modified": "2026-09-20T22:21:43+00:00",
+    "pdf_metadata": {
+     "producer": "Microsoft® Word for Microsoft 365",
+     "creator": "Microsoft® Word for Microsoft 365",
+     "creationDate": "D:20260526084911-05'00'",
+     "modDate": "D:20260526141534-04'00'",
+     "title": "Florida From the Start maternal health initiative - UnitedHealthcare Community Plan of Florida"
+    },
+    "pages": 1,
+    "harness_sha256": "4d00747e2152cfa82c9eee6bcec9f752de9e96d0985ccd22167e24046df04ff3",
+    "spec": {
+     "file": "specs/FL-UHCCP-from-the-start-maternal-health-initiative.json",
+     "sha256": "19345cd3df23ab9c0550171f544a348c18be3ed1c16e460d828187ce687d4f86",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/FL-UHCCP-from-the-start-maternal-health-initiative.html",
+     "sha256": "c88e8a7b99704397da9860a02d4b8b91d552f93d9a81f930fdc235d5fe32e2d3"
+    },
+    "processed_at": "2026-12-01T06:57:50+00:00",
+    "processing_time": {
+     "wall_s": 0.17,
+     "cpu_s": 0.161,
+     "parse_s": 0.087,
+     "render_s": 0.065,
+     "check_s": 0.017,
+     "pages": 1,
+     "s_per_page": 0.1698,
+     "recorded_at": "2026-12-01T06:56:32+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 15,
+    "images": 2,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 1,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  }
+ ]
+}

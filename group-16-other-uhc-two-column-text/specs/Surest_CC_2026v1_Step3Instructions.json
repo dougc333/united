@@ -1,0 +1,1699 @@
+{
+ "document_id": "Surest_CC_2026v1_Step3Instructions",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Common/PDF/Surest_CC_2026v1_Step3Instructions.pdf",
+ "status": "draft-unreviewed",
+ "pages": 15,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "adviser to determine its specific obligations."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "2026 Creditable Coverage",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "Detailed Instructions for Using the Tool",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Joseph, Bliss B",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "8/11/2025",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "This document provides detailed instructions on how to input",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Creditable coverage determinations are based on a standard b",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "of actuarial opinion. As a courtesy, Surest has engaged its ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "standard benefit designs to satisfy the actuarial value test",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Evaluating specific characteristics of a particular employer",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "to CMS guidelines, the employer has the ultimate responsibil",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "implemented, offers creditable coverage. Each employer shoul",
+     15
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2026 Medicare Part D Creditable Coverage",
+    "Version Number: 2026v1",
+    "P a g e | 1 of 14"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Table of Contents",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Introduction ...............................................",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Enable Macros ..............................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Step 1 & 2: Initial Information ............................",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Step 3: Group Information ..................................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Step 3: Plan Design ........................................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Step 3: Prescription Drug List .............................",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Step 3: Deductible .........................................",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Special Considerations for Deductible: .....................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Step 3: Out-of-Pocket Maximum ..............................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Special Considerations for OOP Maximum: ....................",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Step 3: Copays and Coinsurance .............................",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Copay ......................................................",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Coinsurance ................................................",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Step 3: Preventive Drugs....................................",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Preventive Drug List .......................................",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Preventive Rx Copay/Coinsurance (Core/Expanded only)........",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Step 3: HRA Plans ..........................................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "HRA Plans ..................................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Step 4: Display Results ....................................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Surest",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2026 Medicare Part D Creditable Coverage",
+    "Version Number: 2026v1",
+    "P a g e | 2 of 14"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Introduction",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "The following pages describe in detail how to enter a plan d",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "contains instructions for uncommon plan designs (see “Specia",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "The following plan design elements are required inputs:",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "✓ In-network Deductible",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "✓ In-network Out-of-Pocket Maximum",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "✓ In-network Copays and/or Coinsurance",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "✓ Preventive Drug List (Core or Expanded, if applicable)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "✓ Employer contribution for HRA plans",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "The following plan design elements are not required:",
+     8
+    ],
+    [
+     "heading",
+     1,
+     " Mail-order copays",
+     3
+    ],
+    [
+     "heading",
+     1,
+     " Specialty copays",
+     3
+    ],
+    [
+     "heading",
+     1,
+     " Per regulatory guidance, Employer contributions for HSA pl",
+     14
+    ],
+    [
+     "heading",
+     1,
+     " Out-of-Network benefits",
+     3
+    ],
+    [
+     "heading",
+     1,
+     " Medical only plan deductible (non-integrated plans)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Surest",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2026 Medicare Part D Creditable Coverage",
+    "Version Number: 2026v1",
+    "P a g e | 3 of 14"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Enable Macros",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Upon opening the workbook, you may see a prompt at the top o",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "need to click on Enable Content prior to entering any plan i",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Validation errors. Note: If you do not see the security warn",
+     18
+    ],
+    [
+     "heading",
+     2,
+     "Step 1 & 2: Initial Information",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Enter the number of plans you want to test. This can be anyw",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Surest",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2026 Medicare Part D Creditable Coverage",
+    "Version Number: 2026v1",
+    "P a g e | 4 of 14"
+   ],
+   "watermark": [],
+   "links": [
+    "mailto:creditable.coverage@optum.com"
+   ],
+   "column_regions": 0,
+   "images": 3,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Click the “Browse” button to find the folder where you want ",
+     16
+    ],
+    [
+     "heading",
+     2,
+     "Step 3: Group Information",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Enter the group name, plan description, and effective date o",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Name and Plan Description. If you are testing a plan that ha",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "creditable.coverage@optum.com mailbox. This tool will not ha",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Indicate if you would like the tool to save a PDF of the spe",
+     19
+    ],
+    [
+     "heading",
+     2,
+     "Step 3: Plan Design",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Indicate the number of Rx tiers in the prescription drug pla",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• 2 tiers",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• 3 tiers",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Indicate whether the deductible applies to all tiers or spec",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• All tiers (Default assumption)",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Tier 2+ (i.e. deductible does not apply to Tier 1 drugs)",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Tier 3+ (i.e. deductible does not apply to Tier 1 and Tier",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Surest",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2026 Medicare Part D Creditable Coverage",
+    "Version Number: 2026v1",
+    "P a g e | 5 of 14"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 4,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Step 3: Prescription Drug List",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Indicate the Prescription Drug List (PDL). There are 3 optio",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Advantage",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Flex Base",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Don’t Know",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Step 3: Deductible",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Indicate whether the plan has an Rx deductible. There are 3 ",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• No Rx Deductible",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Rx Only (i.e. separate Rx deductible)",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Combined with medical (i.e. deductible is shared between M",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "If you select No Rx Deductible, the remaining inputs in the ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "If Rx Only or Combined with Medical is selected, you must en",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Embedded or Non-Embedded: Indicate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "whether the deductible is embedded",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "or non-embedded.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Deductible($): Valid input is a number",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "greater than or equal to $0 or NA (see",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "special considerations). If the",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "deductible is combined with Medical,",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "enter the combined Med/Rx",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "deductible. Otherwise, enter the",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "separate Rx deductible.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Surest",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2026 Medicare Part D Creditable Coverage",
+    "Version Number: 2026v1",
+    "P a g e | 6 of 14"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Special Considerations for Deductible:",
+     4
+    ],
+    [
+     "item",
+     1,
+     "A. INDIVIDUAL OR FAMILY ONLY PLANS",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "If your plan is an Individual Only or Family Only plan (i.e.",
+     22
+    ],
+    [
+     "item",
+     2,
+     "• Choose Rx Only or Combined with Medical",
+     8
+    ],
+    [
+     "item",
+     2,
+     "• Enter “NA” for Family Deductible ($) or Individual Deducti",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Example: Individual Only Plan",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Combined with Does the plan have an Rx Ded? Medical",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Deductible ($) Embedded or Non-Embedded Non-Embedded",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Individual Deductible ($) $1,500",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Family Deductible ($) NA",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Example: Family Only Plan",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Combined with Does the plan have an Rx Ded? Medical",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Deductible ($) Embedded or Non-Embedded Non-Embedded",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Individual Deductible ($) NA",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Family Deductible ($) $3,000",
+     4
+    ],
+    [
+     "item",
+     1,
+     "B. INDIVIDUAL OR FAMILY TIER DOES NOT HAVE A DEDUCTIBLE",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "If your plan has an individual deductible, but no family ded",
+     11
+    ],
+    [
+     "item",
+     2,
+     "• Choose Rx Only or Combined with Medical",
+     8
+    ],
+    [
+     "item",
+     2,
+     "• Enter $0 for family deductible (and vice versa).",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Example: Plan with Individual Deductible, no Family Deductib",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Does the plan have an Rx Ded? Rx Only",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Deductible ($) Embedded or Non-Embedded Non-Embedded",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Individual Deductible ($) $125",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Family Deductible ($) $0",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Example: Plan with Family Deductible, no Individual Deductib",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Does the plan have an Rx Ded? Rx Only",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Deductible ($) Embedded or Non-Embedded Non-Embedded",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Individual Deductible ($) $0",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Family Deductible ($) $250",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Surest",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2026 Medicare Part D Creditable Coverage",
+    "Version Number: 2026v1",
+    "P a g e | 7 of 14"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Step 3: Out-of-Pocket Maximum",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Indicate whether the plan has an Out-of-Pocket maximum (OOP)",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• No OOP Maximum",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Rx Only (i.e. separate Rx OOP)",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Combined with medical (i.e. OOP is shared between Medical ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "If you select No OOP Max, the remaining inputs in the OOP se",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Does the Rx plan have an OOP No OOP Max Max?",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Out-of-Pocket Max ($) Embedded or Non-Embedded NA",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Individual ($) NA",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Family ($) NA",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "If Rx Only or Combined with Medical is selected, you must en",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Embedded or Non-Embedded:",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Does the Rx plan have an Combined with Indicate whether the ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Out-of-Pocket Max ($) Embedded or Non-Embedded Embedded",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "OOP($): Valid input is a number",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Individual ($) $4,000",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "greater than or equal to $0 or",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Family ($) $8,000 NA (see special considerations).",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "If the OOP is combined with",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Medical, enter the combined",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Med/Rx OOP. Otherwise, enter",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "the separate Rx OOP.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Surest",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2026 Medicare Part D Creditable Coverage",
+    "Version Number: 2026v1",
+    "P a g e | 8 of 14"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Special Considerations for OOP Maximum:",
+     5
+    ],
+    [
+     "item",
+     1,
+     "A. INDIVIDUAL OR FAMILY ONLY PLANS",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "If your plan is an Individual Only or Family Only plan (i.e.",
+     22
+    ],
+    [
+     "item",
+     2,
+     "• Choose Rx Only or Combined with Medical",
+     8
+    ],
+    [
+     "item",
+     2,
+     "• Enter “NA” for Family OOP ($) or Individual OOP ($), respe",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Example: Individual Only Plan",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Example: Family Only Plan",
+     4
+    ],
+    [
+     "item",
+     1,
+     "B. PLAN DOES NOT HAVE OOP MAXIMUM",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "This situation is very uncommon, since effective 1/1/2016, m",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "out-of-pocket limits under ACA. If you have confirmed your p",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "please select “No OOP Max” and the remaining fields with aut",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Does the Rx plan have an No OOP Max OOP Max? Out-of-Pocket M",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Embedded or Non-Embedded NA",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Individual ($) NA",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Family ($) NA",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Surest",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2026 Medicare Part D Creditable Coverage",
+    "Version Number: 2026v1",
+    "P a g e | 9 of 14"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "C. EMBEDDED/NON-EMBEDDED OPTION IS DIFFERENT FOR DEDUCTIBLE ",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "It is possible that to have different embedded/non-embedded ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "example, a plan may have a Non-embedded deductible, and Embe",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "The user may run the plan design after confirming the input.",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Combined with Does the plan have an Rx Ded? Medical",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Deductible ($) Embedded or Non-Embedded Non-Embedded",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Individual Deductible ($) $4,000",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Family Deductible ($) $8,000",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Does the Rx plan have an OOP Combined with",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Max? Medical",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Out-of-Pocket Max ($) Embedded or Non-Embedded Embedded",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Individual ($) $6,400",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Family ($) $13,000",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Surest",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2026 Medicare Part D Creditable Coverage",
+    "Version Number: 2026v1",
+    "P a g e | 10 of 14"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Step 3: Copays and Coinsurance",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Surest Plans have separate cost sharing for Retail drugs and",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Copay",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "If your plan has Retail copays,",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Enter a value greater than 1.0",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "For example, a 3-tier plan (as selected in Step 2.0) with re",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "entered as",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Tier 1 $20 Retail Rx Member Copay($) / Tier 2 $40 Coins.(%) ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "If your plan has Specialty copays,",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Enter a value greater than 1.0",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "For example, a 3-tier plan (as selected in Step 2.0) with sp",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "entered as",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Coinsurance",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "**Enter Member cost share (not the plan’s cost share)**",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "**Entering a coinsurance amount greater than 50% will prompt",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "your entry**",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "If your plan has Retail coinsurance,",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Enter a value less than 1.0. For example, for 25% coinsura",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "For example, a 3-tier plan (as selected in Step 2.0) with re",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "entered as",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Tier 1 25% Retail Rx Member Copay($) / Tier 2 25% Coins.(%) ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "If your plan has Specialty coinsurance,",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Surest",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2026 Medicare Part D Creditable Coverage",
+    "Version Number: 2026v1",
+    "P a g e | 11 of 14"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "item",
+     1,
+     "• Enter a value less than 1.0. For example, for 25% coinsura",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "For example, a 3-tier plan (as selected in Step 2.0) with re",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "entered as",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Surest",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2026 Medicare Part D Creditable Coverage",
+    "Version Number: 2026v1",
+    "P a g e | 12 of 14"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Step 3: Preventive Drugs",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "This section relates specifically to preventive drugs.",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Preventive Drug List",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "The Preventive Drug List indicates which medications are con",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "deductible health plans may have a Core or Expanded preventi",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Expanded preventive drug list, select “No - Standard” or “Do",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "For more information, please contact your Surest/UHC account",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "High Deductible Health Plans may",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "be supplemented with a CORE or",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "EXPANDED preventive drug list.",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Preventive Rx Copay/Coinsurance (Core/Expanded only)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "If you indicate that the plan has a Core – Buy up or Expande",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "Preventive copay/coinsurance same as Retail (non-preventive)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "No Preventive copay/coinsurance",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Surest",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2026 Medicare Part D Creditable Coverage",
+    "Version Number: 2026v1",
+    "P a g e | 13 of 14"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 4,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Custom Preventive copay/coinsurance (can be manually entered",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "Step 3: HRA Plans",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "HRA Plans",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "For HRA plans, you will be required to enter the employer co",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "HSA plans, Employer contribution to HSA is not considered). ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "to describe the employer contribution, please enter “see com",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Health Reimbursement Is this plan an HRA? Yes Account Employ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "(HRA) (if applicable)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "The tool will test HRA plans without considering the Employe",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "is required.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Health Reimbursement Is this plan an HRA? Yes",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Account Employer contribution to See Comments (HRA) HRA (if ",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "If the plan FAILS, you will be prompted to send the plan to ",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "custom test and include the HRA employer contribution.",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Health Reimbursement Is this plan an HRA? Yes",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Account Employer contribution to See Comments (HRA) HRA (if ",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Surest",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2026 Medicare Part D Creditable Coverage",
+    "Version Number: 2026v1",
+    "P a g e | 14 of 14"
+   ],
+   "watermark": [],
+   "links": [
+    "mailto:surest_creditable_coverage@optum.com"
+   ],
+   "column_regions": 0,
+   "images": 4,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Step 4: Display Results",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "The PDF Output File Name row shows the naming convention of ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "PlanNumber_GroupName_PlanDescription.pdf.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Once all inputs have been entered, click the display results",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "If the plan passes/fails, you are all set. If the plan shows",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "that plan to surest_creditable_coverage@optum.com.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "If there is an error regarding the inputs you have entered, ",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "errors. The cells containing the errors will be orange and d",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Once you have fixed the error, please rerun. Note: This reru",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "plans that you chose originally again.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Surest",
+     1
+    ]
+   ]
+  }
+ ]
+}

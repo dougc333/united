@@ -1,0 +1,11235 @@
+{
+ "document_id": "ICER_2025_Launch-Price-and-Access-Final-Report_For-Publication",
+ "source": "pdfs/icer.org/wp-content/uploads/2025/10/ICER_2025_Launch-Price-and-Access-Final-Report_For-Publication.pdf",
+ "status": "draft-unreviewed",
+ "pages": 118,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "©Institute for Clinical and Economic Review, 2025"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Launch Price and Access Report",
+     5
+    ],
+    [
+     "heading",
+     3,
+     "OCTOBER 23, 2025",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "AUTHORS: Foluso Agboola, MBBS, MPH Senior Vice President of ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Grace A. Lin, MD Medical Director for Health Technology Asse",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Woojung Lee, PharmD, PhD Associate Director of Health Econom",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Abigail Wright, PhD, MSc Director, Evidence Synthesis Instit",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Marie Phillips, BA Health Economics Research Assistant Insti",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Max Lee, PharmD Associate Director of Pharmaceutical Intelli",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Catherine Koola Fisher, MPH Director, Patient Engagement Ins",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Sarah K. Emond, MPP President and Chief Executive Officer In",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page i",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [
+    "https://icer.org/assessment/launch-price-and-access-2025/#overview",
+    "https://icer.org/our-approach/policies/policies-to-manage-conflicts-of-interest/",
+    "https://icer.org/wp-content/uploads/2020/10/24.06.07-HR-ICER-Code-of-Ethics.pdf"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "DATE OF PUBLICATION: October 23, 2025",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "How to cite this document: Agboola F, Lin GA, Lee W, Wright ",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "Foluso Agboola served as the lead author of this report. Woo",
+     111
+    ],
+    [
+     "paragraph",
+     0,
+     "ICER’s value assessments are free from financial conflicts o",
+     54
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page ii",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 4,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Data Partners",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "We’d like to thank our data partners, including:",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "We’d also like to thank our collaborator on patient experien",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page iii",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Working Group Members",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "This report benefited from extensive input from the members ",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Jennifer Day, PharmD, Drug Intelligence and Strategy Lead, K",
+     163
+    ],
+    [
+     "paragraph",
+     0,
+     "No member of the Working Group, nor of any of the data partn",
+     44
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page iv",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [
+    "https://icer.org/",
+    "https://icer.org/who-we-are/independent-funding/",
+    "https://icer.org/who-we-are/people/icer-policy-leadership-forum/"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "About ICER",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The Institute for Clinical and Economic Review (ICER) is an ",
+     78
+    ],
+    [
+     "paragraph",
+     0,
+     "The funding for this report comes from operating support pro",
+     104
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page v",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Table of Contents",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Executive Summary ..........................................",
+     4
+    ],
+    [
+     "item",
+     1,
+     "1. Introduction ............................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "1.1. Background ............................................",
+     4
+    ],
+    [
+     "item",
+     1,
+     "2. Scope of Work and Approach ..............................",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "2.1. Launch Price Evaluation ...............................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Determination of List and Net Prices .......................",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "2.2. Patient Access Evaluation .............................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Patient Voices on Access Challenges ........................",
+     7
+    ],
+    [
+     "item",
+     1,
+     "3. Launch Prices ...........................................",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "3.1. Results of Analysis ...................................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Trend Analysis .............................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Health System Impact Analysis ..............................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Excess Drug Spending .......................................",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Opportunity Costs ..........................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "3.2. Discussion ............................................",
+     4
+    ],
+    [
+     "item",
+     1,
+     "4. Patient Access: 2024 Launches ...........................",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "4.1. Initial Coverage Policy Availability ..................",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "4.2. Prior Authorization Burden ............................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "4.3. Patient Cost Sharing ..................................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "4.4. Patient Experience ....................................",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Patient Perspectives on Access .............................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Health System Complexity ...................................",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Health Inequities ..........................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Treatment Burden ...........................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Insurance-Related ..........................................",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Cost-Related ...............................................",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "4.5. Discussion ............................................",
+     4
+    ],
+    [
+     "item",
+     1,
+     "5. Drug of Special Interest: Zepbound ......................",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "5.1. Coverage Policy Availability ..........................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page vi",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "5.2. Prior Authorization Burden ............................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "5.3. Patient Cost Sharing ..................................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "5.4. Redirecting Excess Spending for Additional Access .....",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "5.5. Discussion ............................................",
+     4
+    ],
+    [
+     "item",
+     1,
+     "6. Conclusion ..............................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "References .................................................",
+     3
+    ],
+    [
+     "item",
+     1,
+     "A. Launch Price: Detailed Methodology ......................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "A1. Trend Analysis .........................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "A1.1. Data Sources .........................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "A1.2. Data Analysis ........................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "A1.3. Additional Results ...................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "A1.4. Exploratory Analysis..................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "A2. Health System Impact Analysis ..........................",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "A2.1. Drugs in Scope .......................................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "A2.2. Framework ............................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "A2.3. Data .................................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "A2.4. Additional Results ...................................",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "A2.5. Manufacturer Price Justification .....................",
+     6
+    ],
+    [
+     "item",
+     1,
+     "B. Access: Detailed Methodology ............................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "B1. Initial Coverage Policy Availability ...................",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "B2. Prior Authorization Burden .............................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "B3. Patient Cost Sharing ...................................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "B4. Patient Experience .....................................",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page vii",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "List of Acronyms and Abbreviations Used in this Report",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "ACA Affordable Care Act ASP average sales price ATTR-CM tran",
+     157
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page viii",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [
+    "https://icer.org/explore-our-research/assessments/"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Executive Summary",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The launch prices of drugs in the United States (US) have be",
+     237
+    ],
+    [
+     "paragraph",
+     0,
+     "For this year’s report, ICER (Institute for Clinical and Eco",
+     209
+    ],
+    [
+     "paragraph",
+     0,
+     "Further assessments were conducted on 23 drugs that had been",
+     62
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page ES1",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "at the time of drug approval. Prices at or below these thres",
+     100
+    ],
+    [
+     "paragraph",
+     0,
+     "To contextualize the consequences of this first-year excess ",
+     245
+    ],
+    [
+     "paragraph",
+     0,
+     "There are important limitations to these findings:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Actual net pricing data are not transparent, and the estim",
+     61
+    ],
+    [
+     "item",
+     1,
+     "• There is no formally established health opportunity cost i",
+     41
+    ],
+    [
+     "item",
+     1,
+     "• The impact of excess drug spending on coverage loss and as",
+     53
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page ES2",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Table ES1. ICER-Reviewed Drugs with Annual Net Prices Exceed",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Annual Net Price",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Drug Name",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "(Best Estimate) Approved in 2022 Carvykti® (ciltacabtagene",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "$465,000",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "autoleucel)* Camzyos™ (mavacamten) $64,127 Relyvrio® (sodium",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "$130,401",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "and taurursodiol)§ Briumvi™ (ublituximab-xiiy) $66,445 Appro",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "$2,446,875",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Roxaparvovec-rvox)* Fabhalta® (iptacopan) $462,000 Casgevy® ",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "$2,200,000",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "autotemcel [exa-cel])* Lyfgenia® (lovotibeglogene",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "$3,100,000",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "autotemcel)* Approved in 2024 Lenmeldy™ (atidarsagene",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "$4,250,000",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "autotemcel)* Attruby® (acoramidis) $183,404 Winrevair™ (sota",
+     16
+    ],
+    [
+     "heading",
+     4,
+     "Discount Needed to",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "ICER HBPB†",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Meet HBPB‡",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "$230,000 ~ $312,000 32.9% ~ 50.5%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "$12,000 ~ $15,000 76.6% ~ 81.3%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "$9,100 ~ $30,700 76.5% ~ 93%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "$16,500 ~ $34,900 47.5% ~ 75.2%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "$8,900 ~ $21,500 18.8% ~ 66.4% $2,000 ~ $2,600 35% ~ 50%",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "$1,960,000 ~ $1,960,000 19.9% ~ 19.9%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "$178,000 ~ $180,000 61% ~ 61.5%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "$1,350,000 ~ $2,050,000 6.8% ~ 38.6%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "$1,350,000 ~ $2,050,000 33.9% ~ 56.5%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "$2,294,000 ~ $3,940,000 7.3% ~ 46%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "$13,600 ~ $39,000 78.7% ~ 92.6% $17,900 ~ $35,400 81.9% ~ 90",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "HBPB: Health Benefit Price Benchmark, ICER: Institute for Cl",
+     83
+    ],
+    [
+     "paragraph",
+     0,
+     "To evaluate the patient access barriers to newly launched dr",
+     131
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page ES3",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "dispensed commercial new-to-brand prescriptions were ultimat",
+     155
+    ],
+    [
+     "paragraph",
+     0,
+     "This report, even with its important limitations, contribute",
+     148
+    ],
+    [
+     "paragraph",
+     0,
+     "Additionally, although our evaluation of patient access was ",
+     109
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page ES4",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "1. Introduction",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "1.1. Background",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The launch prices of drugs in the United States (US) have be",
+     251
+    ],
+    [
+     "paragraph",
+     0,
+     "Another critical aspect of the launch price debate is the im",
+     227
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page 1",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "receiving appropriate, evidence-based, and patient-centered ",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "Improving drug affordability and patient access remains one ",
+     72
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page 2",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [
+    "https://icer.org/wp-content/uploads/2025/01/ICER_Launch-Price-Access_2025_Research-Protocol_For-Publication_051925.pdf"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "2. Scope of Work and Approach",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "In January 2025, we organized a multi-stakeholder working gr",
+     72
+    ],
+    [
+     "heading",
+     2,
+     "2.1. Launch Price Evaluation",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Given the interest in understanding changes in launch prices",
+     110
+    ],
+    [
+     "paragraph",
+     0,
+     "For the launch price evaluation, we conducted two broad anal",
+     10
+    ],
+    [
+     "item",
+     1,
+     "1. Trend Analyses: We analyzed launch price trends over thre",
+     51
+    ],
+    [
+     "item",
+     1,
+     "2. Health System Impact Analyses: We conducted an in-depth r",
+     153
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page 2",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Table 2.1. Scope: Launch Price Evaluation",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "FDA Approval Year Total Number of 2022 2023 2024 Drugs Numbe",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "40 60 54 154",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Approved* Number Previously",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "10 7 8 25",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Reviewed by ICER FDA: The US Food and Drug Administration, I",
+     30
+    ],
+    [
+     "heading",
+     4,
+     "Determination of List and Net Prices",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Data on the manufacturer’s list price (Wholesale Acquisition",
+     188
+    ],
+    [
+     "paragraph",
+     0,
+     "When ASP was not available for a provider-administered drug ",
+     138
+    ],
+    [
+     "paragraph",
+     0,
+     "For non-provider-administered drugs, we used gross-to-net di",
+     70
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page 3",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [
+    "https://icer.org/wp-content/uploads/2021/05/Barriers-to-Fair-Access-Assessment-Final-Report-120121.pdf"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "the median of all available discount data. If data were not ",
+     61
+    ],
+    [
+     "paragraph",
+     0,
+     "For drugs in our scope that had previously been reviewed by ",
+     67
+    ],
+    [
+     "heading",
+     2,
+     "2.2. Patient Access Evaluation",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "To evaluate patient access to newly approved drugs, we focus",
+     81
+    ],
+    [
+     "heading",
+     4,
+     "Table 2.2. Scope: Patient Access Evaluation",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Additional Drug of Special",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "2024 Novel Drugs Approval* Total Number of Drugs",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Interest†",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Drugs in Scope 54 1 55",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "*Excludes vaccines, antibiotics, microbiota products, blood ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "To assess various aspects of patient access barriers, we obt",
+     89
+    ],
+    [
+     "item",
+     1,
+     "a) Coverage Policy Availability and Restrictions: We evaluat",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page 4",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "b) Prior Authorization Burden: We examined the proportion of",
+     60
+    ],
+    [
+     "item",
+     1,
+     "c) Patient Cost-Sharing: We evaluated final out-of-pocket co",
+     53
+    ],
+    [
+     "heading",
+     4,
+     "Patient Voices on Access Challenges",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "To help add context to the data on patient access, we conduc",
+     94
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page 5",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "3. Launch Prices",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Table 3.1 summarizes the launch prices, including the list p",
+     71
+    ],
+    [
+     "heading",
+     4,
+     "Table 3.1. Launch Prices: Annual List and Net Prices",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "Best Annual Net Price",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Drug Name [Brand Name (generic name)] Annual List Price",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "EsƟmate 2022 Approvals Skysona® (elivaldogene autotemcel) $3",
+     164
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page 6",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Best Annual Net Price",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Drug Name [Brand Name (generic name)] Annual List Price",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "EsƟmate Sotyktu™ (deucravaciƟnib) $74,999.94 $40,781.22 ‡§§ ",
+     51
+    ],
+    [
+     "paragraph",
+     0,
+     "$812.00 $430.36 #",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "clarithromycin) 2023 Approvals Elevidys® (delandistrogene Mo",
+     158
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page 7",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Best Annual Net Price",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Drug Name [Brand Name (generic name)] Annual List Price",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "EsƟmate Orserdu™ (elacestrant) $259,880.00 $233,892.00 # Qal",
+     209
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page 8",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Best Annual Net Price",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Drug Name [Brand Name (generic name)] Annual List Price",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "EsƟmate Tryngolza™ (olezarsen) $595,008.00 $565,257.60 # Aqn",
+     220
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page 9",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Net price sources: *ASP (Note that ASP is occasionally highe",
+     101
+    ],
+    [
+     "heading",
+     2,
+     "3.1. Results of Analysis",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Trend Analysis",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "We conducted analyses examining trends in launch prices (lis",
+     47
+    ],
+    [
+     "heading",
+     4,
+     "List and Net Price Changes",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Because the data had a heavy skew, due to some extremely exp",
+     60
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall, there was a 24% increase ($59,492) in the inflation",
+     64
+    ],
+    [
+     "paragraph",
+     0,
+     "Similarly, the inflation-adjusted median annual net price of",
+     50
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 10",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Table 3.2. Launch Price: Median Annual List and Net Price*",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "Annual List Price Annual Net Price",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Median (Range) Median (Range)",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Year Median (Range) Median (Range)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Adjusted to 2024* Adjusted to 2024* $237,250 $249,257 $173,4",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "2022, n=39",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "($812-$3,500,000) ($853-$3,677,128) ($430-$3,000,000) ($452-",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "2023, n=58",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "($474-$3,200,000) ($487-$3,285,018) ($380-$3,200,000) ($390-",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "2024, n=52",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "($660-$4,250,000) ($660-$4,250,000) ($660-$4,250,000) ($660-",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 3.1. Annual Median List and Net Price with Year-on-Ye",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 11",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Adjusted List and Net Price Changes",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Given the differences in the mix of drugs approved each year",
+     52
+    ],
+    [
+     "paragraph",
+     0,
+     "Drug characteristics associated with significantly higher la",
+     104
+    ],
+    [
+     "paragraph",
+     0,
+     "We conducted quantile regression analyses estimating the med",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "Tables A1.11-A1.12.",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Table 3.3. Adjusted Change in List and Net Price",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "List Price Change",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "+25% per year",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "2022 to 2024, n=149",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "(95% CI: -6% to 67%; p=0.12) n: number of drugs",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "Trends Across Drug Characteristics",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Net Price Change",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "+33% per year (95% CI: -0.5% to 79%; p=0.05)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "In Figures 3.2 to 3.7 below, we present the trends in launch",
+     110
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 12",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Figure 3.2. Median List and Net Price for Gene/Cell Therapie",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Gene/Cell Therapies Year List Price Net Price 2022 (n=5) $2,",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 3.3. Median List and Net Price for Orphan Products",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Orphan Products Year List Price Net Price 2022 (n=24) $357,5",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 13",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Figure 3.4. Median List and Net Price for Biologic Drugs",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Biologic Drugs Year List Price Net Price 2022 (n=20) $357,52",
+     21
+    ],
+    [
+     "heading",
+     4,
+     "Figure 3.5. Median List and Net Price for Small Molecule Dru",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Small Molecule Drugs Year List Price Net Price 2022 (n=16) $",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 14",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Figure 3.6. Median List and Net Price for Oncology Drugs",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Oncology Drugs Year List Price Net Price 2022 (n=13) $357,62",
+     21
+    ],
+    [
+     "heading",
+     4,
+     "Figure 3.7. Median List and Net Price for Endocrine/Metaboli",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Endocrine/Metabolic Drugs Year List Price Net Price 2022 (n=",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 15",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Health System Impact Analysis",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "This analysis focused on drugs approved between 2022 and 202",
+     51
+    ],
+    [
+     "paragraph",
+     0,
+     "For the remaining 23 ICER-reviewed drugs, we compared their ",
+     190
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 16",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Table 3.4. ICER-Reviewed Drugs (N=23)",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Annual Net Price",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Drug Name Condition* Annual List Price",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "(Best Estimate)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Approved in 2022 Cibinqo Atopic Dermatitis $59,787 $33,720 C",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "Camzyos",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$89,500 $64,127",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Cardiomyopathy Mounjaro Type 2 Diabetes $12,666 $4,582 Zynte",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "Relyvrio#",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$163,002 $130,401",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Sclerosis Hemgenix† Hemophilia B $3,500,000 $2,646,633 Adsti",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "Briumvi",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$98,333 $66,445",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Multiple Sclerosis Approved in 2023 Leqembi Early Alzheimer’",
+     13
+    ],
+    [
+     "heading",
+     4,
+     "Veozah",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$6,692 $3,998",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "from Menopause Roctavian† Hemophilia A $2,446,875 $2,446,875",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "Fabhalta",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$550,000 $462,000",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Hemoglobinuria Casgevy† Sickle Cell Disease $2,200,000 $2,20",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Lenmeldy† $4,250,000 $4,250,000",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Leukodystrophy Transthyretin Amyloid",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Attruby",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$244,539 $183,404",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Cardiomyopathy",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Net Price",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Discount Needed",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "ICER HBPB‡ within ICER",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "to meet HBPB§",
+     3
+    ],
+    [
+     "heading",
+     3,
+     "HBPB",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$30,600 ~ $41,800 Yes -- $230,000 ~ $312,000 No 32.9% ~ 50.5",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "$12,000 ~ $15,000 No 76.6% ~ 81.3%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "$5,500 ~ $5,700 Yes -- $2,120,000 ~ $2,770,000 Yes --",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "$9,100 ~ $30,700 No 76.5% ~ 93%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "$2,930,000 ~ $2,960,000 Yes -- $158,600 ~ $262,000 Yes --",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "$16,500 ~ $34,900 No 47.5% ~ 75.2%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "$8,900 ~ $21,500 No 18.8% ~ 66.4%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "$2,000 ~ $2,600 No 35% ~ 50%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "$1,960,000 ~ $1,960,000 No 19.9% ~ 19.9%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "$178,000 ~ $180,000 No 61% ~ 61.5%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "$1,350,000 ~ $2,050,000 No 6.8% ~ 38.6% $1,350,000 ~ $2,050,",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "$2,294,000 ~ $3,940,000 No 7.3% ~ 46%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "$13,600 ~ $39,000 No 78.7% ~ 92.6%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page 17",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Annual Net Price",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Drug Name Condition* Annual List Price",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "(Best Estimate)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Metabolic Dysfunction- Associated Steatohepatitis",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Rezdiffra",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$48,058 $43,373",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "(Non-Alcoholic Steatohepatitis) Pulmonary Arterial",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Winrevair",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$245,140 $196,112",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Hypertension Paroxysmal Nocturnal",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Voydeya",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$50,261 $38,390",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Hemoglobinuria Chronic Obstructive",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Ohtuvayre",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$35,400 $35,400",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Pulmonary Disease Anemia in Myelodysplastic",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Rytelo",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$354,781 $352,115",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Syndrome Cobenfy Schizophrenia $22,508 $18,007 HBPB: Health ",
+     54
+    ],
+    [
+     "heading",
+     4,
+     "Net Price",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Discount Needed",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "ICER HBPB‡ within ICER",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "to meet HBPB§",
+     3
+    ],
+    [
+     "heading",
+     3,
+     "HBPB",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$39,600 ~ $50,100 Yes --",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "$17,900 ~ $35,400 No 81.9% ~ 90.9%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "$12,300 ~ $13,100 No 65.9% ~ 68%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "$7,500 ~ $12,700 No 64.1% ~ 78.8%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "$94,800 ~ $113,000 No 67.9% ~ 73.1%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "$16,000 ~ $20,000 Yes --",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "#We acknowledge that Relyvrio was withdrawn from the market ",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page 18",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Excess Drug Spending",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Sixteen of 23 ICER-reviewed drugs in scope (70%) had annual ",
+     67
+    ],
+    [
+     "paragraph",
+     0,
+     "When stratified by approval year (see Figure 3.8 and Table 3",
+     72
+    ],
+    [
+     "paragraph",
+     0,
+     "We found that the five gene and cell therapies (Carvykti [ci",
+     103
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 19",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Figure 3.8. Relative Reduction in First-Year Drug Spending w",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "HBPB: health benefit price benchmark, M: million, USD: Unite",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 20",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Table 3.5. Excess First-Year Drug Spending",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Estimated Drug Spending with Expected Drug Spending",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Drug",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "the Actual Net Price* with ICER HBPB†",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "All drugs (N=16) $1,924M $431M ~ $661M Approved in 2022 (N=4",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "$96M $18M ~ $22M Relyvrio§ $75M $5M ~ $18M Briumvi",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "$89M $22M ~ $47M Approved in 2023 (N=6) $281M $126M ~ $160M ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "$27M $9M ~ $22M Veozah",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "$85M $43M ~ $55M Roctavian $11M $9M ~ $9M Fabhalta $129M $50",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "$17M $10M ~ $16M Lyfgenia",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "$12M $5M ~ $8M Approved in 2024 (N=6) $1,180M $160M ~ $278M ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "$4M $2M ~ $4M Attruby $147M $11M ~ $31M Winrevair $677M $62M",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "$12M $4M ~ $4M Ohtuvayre $185M $39M ~ $66M Rytelo",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "$155M $42M ~ $50M",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Excess Drug Spending† Share of Total Excess Spending‡",
+     8
+    ],
+    [
+     "heading",
+     3,
+     "$1,264M ~ $1,493M 100%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "$240M ~ $317M 19% ~ 21.3% $67M ~ $103M 5.3% ~ 6.9% $74M ~ $7",
+     114
+    ],
+    [
+     "paragraph",
+     0,
+     "HBPB: health benefit price benchmark, ICER: Institute for Cl",
+     140
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page 21",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Opportunity Costs",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "1. Lost EvLYs:",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "To understand the health opportunity cost of excess drug spe",
+     136
+    ],
+    [
+     "heading",
+     4,
+     "Table 3.6. Opportunity Costs: Lost evLYs",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Drug All drugs (N=16) Approved in 2022 (N=4) Approved in 202",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Lost evLYs 12,636 ~ 14,931 2,400 ~ 3,174 1,210 ~ 1,553 9,026",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "2. Health Insurance Coverage Loss and Associated Mortality:",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "We also estimated how the first-year excess spending could t",
+     93
+    ],
+    [
+     "paragraph",
+     0,
+     "In a scenario analysis, we examined alternative assumptions ",
+     87
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 22",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "To account for uncertainty in the data used to estimate oppo",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "results are presented in Appendix A2.3.",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Table 3.7. Opportunity Costs: Coverage Loss",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Drug Number of People Losing Insurance*",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "All Drugs (N=16) 97,395 ~ 115,080 Approved in 2022 (N=4) 18,",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "Number of Deaths Due to Insurance Loss* 351 ~ 415 67 ~ 88 34",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "N: number *Estimates assume excess drug costs are fully pass",
+     31
+    ],
+    [
+     "heading",
+     4,
+     "3. Additional Access:",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Table 3.8 presents the additional number of individuals who ",
+     89
+    ],
+    [
+     "heading",
+     4,
+     "Table 3.8. Additional Drug Access from Redirected Excess Dru",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Drug Names Condition Additional Number of Individuals Gainin",
+     100
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 23",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Manufacturer Price Justification",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Manufacturers often provide justification for the pricing of",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Of the 16 drugs with net prices above ICER’s HBPB, 69% did n",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "A2.5 for examples of the price justification for each catego",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Manufacturers mentioned alignment with clinical and economic",
+     69
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Eisai’s Pricing Justification for Leqembi (lecanemab-irmb)26",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Eisai’s pricing approach for Leqembi included a transparent ",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "Page 24",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Table 3.9. Categories for Pricing Justification Submitted by",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Priced in",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Aligned with",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Internal",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Clinical and Promote Patient Funding Future Alignment with N",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "Drug Clinical and Novelty",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Economic",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Safety Profile Access Research Competing Comment",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Economic Value",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Model",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Products",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Veozah ★ ★ ★",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Winrevair ★ ★ ★ ★ ★",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Leqembi ★",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "★ ★",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Lenmeldy ★ Attruby",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "★ Carvykti",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "⃠ Camzyos",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "⃠ Relyvrio*",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "⃠ Briumvi",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "⃠ Roctavian",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "⃠ Fabhalta",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "⃠ Casgevy",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "⃠ Lyfgenia",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "⃠ Voydeya",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "⃠ Ohtuvayre",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "⃠ Rytelo",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "⃠ *We acknowledge that Relyvrio was withdrawn from the marke",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page 25",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "3.2. Discussion",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The aim of this report is to inform current policy conversat",
+     73
+    ],
+    [
+     "paragraph",
+     0,
+     "Our evaluation of launch prices of newly approved drugs over",
+     205
+    ],
+    [
+     "paragraph",
+     0,
+     "In recent years, several federal policies have been implemen",
+     130
+    ],
+    [
+     "paragraph",
+     0,
+     "Pricing to value, or ensuring that the launch price is tied ",
+     107
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 26",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "US population. ICER’s approach to estimating the value of a ",
+     69
+    ],
+    [
+     "paragraph",
+     0,
+     "Our analysis found that approximately 70% of the 23 drugs re",
+     242
+    ],
+    [
+     "paragraph",
+     0,
+     "There are important limitations to consider in our analysis.",
+     246
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 27",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "sales data, assuming net sales were constant throughout the ",
+     147
+    ],
+    [
+     "paragraph",
+     0,
+     "These analyses, even with its important limitations, contrib",
+     91
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 28",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [
+    "https://icer.org/wp-content/uploads/2021/05/Barriers-to-Fair-Access-Assessment-Final-Report-120121.pdf"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "4. Patient Access: 2024 Launches",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "We aimed to evaluate key barriers to access of newly approve",
+     165
+    ],
+    [
+     "heading",
+     4,
+     "Table 4.1. Data Availability for Access Databases",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Subsections Initial Coverage (Subsection 4.1.) Prior Authori",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Number of Drugs Evaluated 24 + 1 (Zepbound – see Section 5) ",
+     34
+    ],
+    [
+     "heading",
+     2,
+     "4.1. Initial Coverage Policy Availability",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "To evaluate insurance coverage for newly approved drugs in 2",
+     59
+    ],
+    [
+     "paragraph",
+     0,
+     "At the time of the data cutoff date in December 2024, 18 of ",
+     50
+    ],
+    [
+     "paragraph",
+     0,
+     "Table 4.2 summarizes coverage policy availability for all dr",
+     87
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 29",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "were approved in the fourth quarter of 2024. By April 2025, ",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "For many drugs, there appeared to be at least a six-month de",
+     137
+    ],
+    [
+     "paragraph",
+     0,
+     "Of the 24 drugs in scope, only two had available coverage po",
+     62
+    ],
+    [
+     "paragraph",
+     0,
+     "On the other hand, the therapies with the highest rate of av",
+     96
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 30",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Table 4.2. Coverage Policies Availability in the SPEC Databa",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Data Cutoff: December 2024 Data Cutoff: April 2025 Coverage ",
+     17
+    ],
+    [
+     "heading",
+     4,
+     "Drug Condition Drug Drug",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Date Not Not Not Not",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Covered Covered",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Found‡ Covered Found‡ Covered",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "(n=18) (n=24)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "(n=18) (n=18) (n=24) (n=24) Amtagvi Melanoma 2/16/2024 11% -",
+     69
+    ],
+    [
+     "paragraph",
+     0,
+     "28% - 72%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Xolremdi 4/26/2024 44% - 56%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "syndrome Myelodysplastic",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "44% - 56%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Rytelo 6/6/2024 44% - 56%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "syndromes Primary biliary",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "50% - 50%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Iqirvo 6/10/2024 67% - 33%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "cholangitis Piasky PNH 6/20/2024 39% - 61% 28% - 72% Ohtuvay",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "28% 33% 39%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Kisunla 7/2/2024 39% 28% 33%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "disease Synovial",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "39% - 61%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Tecelra 8/1/2024 44% - 56%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "sarcoma Primary biliary",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "39% - 61%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Livdelzi 8/14/2024 67% - 33%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "cholangitis Atopic 100% - - 67% - 33%",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Ebglyss 9/13/2024",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "dermatitis Niemann-Pick",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "50% - 50%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Miplyffa 9/20/2024 89% - 11%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "disease type C Vyloy Stomach cancer 10/18/2024 100% - - 44% ",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "50% 6% 44%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Kebilidi 11/13/2024 94% - 6%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "deficiency Revuforj Leukemia 11/15/2024 100% - - 50% - 50% T",
+     108
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 31",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "4.2. Prior Authorization Burden",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "We obtained first quarter 2025 data from IQVIA’s Longitudina",
+     88
+    ],
+    [
+     "paragraph",
+     0,
+     "Table 4.3 shows summary metrics for the number of commercial",
+     121
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 32",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Table 4.3. Prior Authorization Analytics for Commercial Phar",
+     16
+    ],
+    [
+     "heading",
+     4,
+     "Approval Total Commercial Total Commercial New-",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Drug Name Condition",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Date Written Prescriptions to-Brand Dispensed Rezdiffra MASH",
+     123
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page 33",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [
+    "Alyftrek",
+    "Approval",
+    "Aqneursa",
+    "Attruby",
+    "Cobenfy",
+    "Ebglyss",
+    "Iqirvo",
+    "Itovebi",
+    "Lazcluze",
+    "Livdelzi",
+    "Miplyffa",
+    "Nemluvio",
+    "Ohtuvayre",
+    "Revuforj",
+    "Rezdiffra",
+    "Sofdra",
+    "Time of",
+    "Voranigo",
+    "Yorvipath"
+   ],
+   "links": [],
+   "column_regions": 0,
+   "images": 5,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Figure 4.1. Rate of Commercial New to Brand Prescriptions Co",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "100%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "90%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "80%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "70%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "60%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "50%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "40%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "30%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "20%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "10%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Q1 2024 Q2 2024 Q3 2024 Q4 2024",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "% Covered % Rejected: Not covered % Rejected: PA/ST/Other",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "PA: prior authorization, Q: quarter, ST: step therapy Graph ",
+     69
+    ],
+    [
+     "heading",
+     2,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "Page 34",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "On average, 42% of total dispensed commercial new-to-brand p",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "rates, from less than 10% for Miplyffa (arimoclomol) for Nie",
+     55
+    ],
+    [
+     "paragraph",
+     0,
+     "Patient Voices on Access: We heard about other factors outsi",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "did examine if the prescription fill data matched general co",
+     91
+    ],
+    [
+     "paragraph",
+     0,
+     "On the other hand, although the majority of commercial payer",
+     83
+    ],
+    [
+     "paragraph",
+     0,
+     "“One of the issues for our patient base is the requirement o",
+     55
+    ],
+    [
+     "paragraph",
+     0,
+     "The majority of commercial new-to-brand prescriptions for ne",
+     145
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 35",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "higher rate than those that were not (63% vs. 54%). In contr",
+     61
+    ],
+    [
+     "paragraph",
+     0,
+     "Finally, we examined data on prescription abandonment rates.",
+     111
+    ],
+    [
+     "paragraph",
+     0,
+     "Table 4.4. Proportion of Covered New-to-Brand Prescriptions ",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "Total Commercial New- Proportion of Covered",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Drug Name Covered Overall",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "to-Brand Dispensed that were Abandoned",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Rezdiffra 1,158 25% 77%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Iqirvo 164 40% 15%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Sofdra 676 30% 11%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Ohtuvayre 124 25% 82%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Voranigo 189 68% 43%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Yorvipath 37 53% 31%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Nemluvio 1,173 26% 12%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Livdelzi 327 59% 13%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Lazcluze 36 61% 25%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Ebglyss 706 27% 29%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Miplyffa 5 50% 100%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Aqneursa 18 20% 33%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Cobenfy 694 44% 19%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Itovebi 57 52% 22%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Revuforj 26 52% 31%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Attruby 57 43% 38%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Alyftrek 211 39% 11%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 36",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Table 4.5. Impact of Key Drug Attributes on Detailed Prior A",
+     23
+    ],
+    [
+     "heading",
+     4,
+     "Covered",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Rejected Filled Abandoned Overall Not Covered PA/ST/Other Ov",
+     103
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page 37",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "4.3. Patient Cost Sharing",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "An important component of this report was to gain insight in",
+     82
+    ],
+    [
+     "paragraph",
+     0,
+     "Patient Voice on Access: There are programs out there from t",
+     56
+    ],
+    [
+     "paragraph",
+     0,
+     "-Patient representative, speaking about patient out-of-pocke",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "assistance, but would not reflect other kinds of discounts s",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall, there was a high percentage of $0 cost for many dru",
+     93
+    ],
+    [
+     "paragraph",
+     0,
+     "Other cost-share buckets are presumed to be reflective of a ",
+     128
+    ],
+    [
+     "paragraph",
+     0,
+     "In addition to commercially-insured claims, data on prescrip",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 38",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Table 4.6. Patient Out-of-Pocket Costs Per Prescription for ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Patient OOP Cost (Copay/Coinsurance)* Drug Name Indication",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "$51- $250-",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "$0 $1-$50 $1500+",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "$250 $1500 Rezdiffra MASH 10% 67% 13% 5% 6% Iqirvo Primary b",
+     193
+    ],
+    [
+     "heading",
+     1,
+     "4.4. Patient Experience",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "In partnership with the National Health Council, ICER conduc",
+     93
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 39",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 5,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Table 4.7. Eight ICER-Reviewed Drugs that were Approved in 2",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Drug Brand Approval Date Disease Area Rezdiﬀra 3/14/2024 Met",
+     53
+    ],
+    [
+     "heading",
+     2,
+     "Patient Perspectives on Access",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Based on the focus group discussions with patient representa",
+     41
+    ],
+    [
+     "heading",
+     4,
+     "Figure 4.2. Key Access Themes from the Patient Group Discuss",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 40",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Health System Complexity",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Delay in Diagnosis",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "We heard from representatives from several conditions – both",
+     132
+    ],
+    [
+     "paragraph",
+     0,
+     "“I think delayed diagnosis, lack of knowledge, and getting t",
+     54
+    ],
+    [
+     "paragraph",
+     0,
+     "-Patient representative, speaking about delays in diagnosis ",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "Lack of Specialists & Limited Provider Knowledge",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "For conditions where specialist care is necessary for approp",
+     93
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 41",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Health Inequities",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Social Determinants of Health",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Social determinants of health, or non-medical factors that m",
+     106
+    ],
+    [
+     "paragraph",
+     0,
+     "“Sometimes people are transient. They don't have a lot of in",
+     65
+    ],
+    [
+     "paragraph",
+     0,
+     "-Patient representative, speaking about social and environme",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "Stigma",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Several patient communities mentioned the impact of stigma a",
+     88
+    ],
+    [
+     "paragraph",
+     0,
+     "“One of the men that I met has much more severe abdominal pa",
+     49
+    ],
+    [
+     "paragraph",
+     0,
+     "-Patient representative, speaking about the impact of stigma",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 42",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Treatment Burden",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "A complex method of administration may impair access to trea",
+     157
+    ],
+    [
+     "heading",
+     4,
+     "Insurance-Related",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Type of Insurance",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Patient advocates cited instances where the type of insuranc",
+     69
+    ],
+    [
+     "heading",
+     4,
+     "Medicare",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "We heard about additional complexities for navigating govern",
+     154
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 43",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Step Therapy and Prior Authorization",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Prior authorization and step therapy can result in substanti",
+     110
+    ],
+    [
+     "heading",
+     4,
+     "Cost-Related",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Patient Assistance Programs",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "For many drugs, patient assistance programs sponsored by man",
+     136
+    ],
+    [
+     "paragraph",
+     0,
+     "“The manufacturer does have a patient assistance program. Ge",
+     74
+    ],
+    [
+     "paragraph",
+     0,
+     "-Patient representative, speaking about patient assistance p",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 44",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Other Cost Concerns",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "For patients with schizophrenia, COPD, and MLD, many differe",
+     198
+    ],
+    [
+     "paragraph",
+     0,
+     "“So there's other costs…outside of just the direct cost of t",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "-Patient representative, discussing potential financial burd",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "4.5. Discussion",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "In conducting this research, we experienced challenges relat",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "We found that for many drugs in scope, insurance coverage po",
+     130
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 45",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [
+    "https://icer.org/wp-content/uploads/2021/05/Barriers-to-Fair-Access-Assessment-Final-Report-120121.pdf"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "issue initial coverage policies that follow the FDA label qu",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Due to data limitations, we were not able to determine if co",
+     210
+    ],
+    [
+     "paragraph",
+     0,
+     "Interestingly, gene and cell therapies had among the least b",
+     268
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 46",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Patient out-of-pocket costs varied, likely due to the variat",
+     196
+    ],
+    [
+     "paragraph",
+     0,
+     "There were several limitations to our analysis. First, neith",
+     165
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 47",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "5. Drug of Special Interest: Zepbound",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Given the high demand for GLP-1 treatments, which have drama",
+     162
+    ],
+    [
+     "heading",
+     2,
+     "5.1. Coverage Policy Availability",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Thirteen (72%) of the 18 large US commercial health plans in",
+     53
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 48",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "5.2. Prior Authorization Burden",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Based on data from IQVIA’s LAAD database, over 3.5 million p",
+     75
+    ],
+    [
+     "heading",
+     4,
+     "Figure 5.1. Prescription Outcomes of New-to-Brand Zepbound P",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 49",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "5.3. Patient Cost Sharing",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "In terms of out-of-pocket costs, the proportion of patients ",
+     107
+    ],
+    [
+     "paragraph",
+     0,
+     "Figure 5.2. Patient Out-of-Pocket Costs for Zepbound, for Co",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 50",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "5.4. Redirecting Excess Spending for Additional Access",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "The data above showed that the majority of prescriptions for",
+     118
+    ],
+    [
+     "heading",
+     4,
+     "Table 5.1. Additional Drug Access from Redirected Excess Dru",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Drug Name Current Access* Additional Access Number of",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Proportion of",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Commercial New- Number of New-to- Additional Number",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Prescriptions",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "to-Brand Brand of Individuals",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Rejected due to",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Prescriptions Prescriptions Not Gaining Access per",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Insurance Non-",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Dispensed Covered Year",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Coverage",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "(Annualized) Zepbound 1,532,572 43% 659,006 145,079 ~ 171,46",
+     42
+    ],
+    [
+     "heading",
+     2,
+     "5.5. Discussion",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "For GLP-1 drugs such as Zepbound, given their broad (and sti",
+     242
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 51",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "6. Conclusion",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "In this report, we evaluated the year-to-year trend in launc",
+     331
+    ],
+    [
+     "paragraph",
+     0,
+     "Future research is needed to address some of the key limitat",
+     17
+    ],
+    [
+     "item",
+     1,
+     "1) There is a lack of transparency surrounding net prices. N",
+     92
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 52",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "2) Our evaluation of patient access was limited to commercia",
+     44
+    ],
+    [
+     "paragraph",
+     0,
+     "Despite the limitations we have noted, we hope this report c",
+     103
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 53",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [
+    "https://www.commonwealthfund.org/publications/fund-reports/2024/sep/mirror-mirror-2024?check_logged_in=1",
+    "https://www.kff.org/medicare/issue-brief/explaining-the-prescription-drug-provisions-in-the-inflation-reduction-act/",
+    "https://www.panfoundation.org/wp-content/uploads/2025/03/PAN_Foundation-State-of-Patient-Access-Report-2025.pdf"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "References",
+     1
+    ],
+    [
+     "item",
+     1,
+     "1. Beasley D. Focus: Newly launched U.S. drugs head toward r",
+     15
+    ],
+    [
+     "item",
+     1,
+     "2. Beasley D. Prices for new US drugs rose 35% in 2023, more",
+     18
+    ],
+    [
+     "item",
+     1,
+     "3. Miljković MD, Tuia JE, Olivier T, Haslam A, Prasad V. Ass",
+     39
+    ],
+    [
+     "item",
+     1,
+     "4. Ross MB, A. The Real Reasons Drug Prices Are So High. Hea",
+     16
+    ],
+    [
+     "item",
+     1,
+     "5. Kesselheim AS, Avorn J, Sarpatwari A. The High Cost of Pr",
+     24
+    ],
+    [
+     "item",
+     1,
+     "6. Herman B. The murkiness of drug companies’ price transpar",
+     13
+    ],
+    [
+     "item",
+     1,
+     "7. Vanness DJ, Lomas J, Ahn H. A Health Opportunity Cost Thr",
+     23
+    ],
+    [
+     "item",
+     1,
+     "8. Tichy EM, Hoffman JM, Tadrous M, et al. National trends i",
+     25
+    ],
+    [
+     "item",
+     1,
+     "9. Martin AB, Hartman M, Washington B, Catlin A. National He",
+     25
+    ],
+    [
+     "item",
+     1,
+     "10. Abuloha S, Harvey BP, Niu S, et al. An analysis of US ne",
+     33
+    ],
+    [
+     "item",
+     1,
+     "11. Wouters OJ, Berenbrok LA, He M, Li Y, Hernandez I. Assoc",
+     32
+    ],
+    [
+     "item",
+     1,
+     "12. Angelis A, Polyakov R, Wouters OJ, Torreele E, McKee M. ",
+     26
+    ],
+    [
+     "item",
+     1,
+     "13. Sullivan SD. Medicare Drug Price Negotiation in the Unit",
+     19
+    ],
+    [
+     "item",
+     1,
+     "14. Cubanski JN, T; Freed, M. . Explaining the Prescription ",
+     25
+    ],
+    [
+     "item",
+     1,
+     "15. Haque WR, I; Zahid, S; Hsiehchen, D. Lengthy and Variabl",
+     20
+    ],
+    [
+     "item",
+     1,
+     "16. Institute I. Understanding the Use of Medicines in the U",
+     21
+    ],
+    [
+     "item",
+     1,
+     "17. Westrich K, Buelt L, Motyka J, Campbell J. Tracing The A",
+     22
+    ],
+    [
+     "item",
+     1,
+     "18. Pan Foundation. 2025 Report: State of Patient Access. ht",
+     15
+    ],
+    [
+     "item",
+     1,
+     "19. Blumenthal DG, E; Shah, A; Guna, M; Williams, R. Mirror,",
+     37
+    ],
+    [
+     "item",
+     1,
+     "20. Services CfMM. ASP Pricing Files. In:2025.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "21. (MedPAC) MPAC. Part B Drugs Payment Systems. In:2024.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "22. Services CfMM. Part B Drug Payment Limits Overview. In:2",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 54",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [
+    "https://digital-assets.wellmark.com/adobe/assets/urn:aaid:aem:ff88de74-4af3-4ff5-8f03-6af84db371b4/original/as/Interim-Policy-on-New-FDA-Approvals.pdf",
+    "https://media-us.eisai.com/2023-01-06-EISAIS-APPROACH-TO-U-S-PRICING-FOR-LEQEMBI-TM-LECANEMAB-,-A-TREATMENT-FOR-EARLY-ALZHEIMERS-DISEASE,-SETS-FORTH-OUR-CONCEPT-OF-SOCIETAL-VALUE-OF-MEDICINE-IN-RELATION-TO-PRICE-OF-MEDICINE",
+    "https://www.cms.gov/files/document/fact-sheet-negotiated-prices-initial-price-applicability-year-2026.pdf",
+    "https://www.congress.gov/crs-product/LSB113192025",
+    "https://www.drugchannels.net/2025/01/inflation-adjusted-us-brand-name-drug.html",
+    "https://www.drugchannels.net/2025/04/inflation-adjusted-us-brand-name-drug.html",
+    "https://www.premera.com/medicalpolicies/10.01.520.pdf",
+    "https://www.whitehouse.gov/presidential-actions/2025/05/delivering-most-favored-nation-prescription-drug-pricing-to-american-patients/"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "23. U.S. Bureau of Economic Analysis. Table 2.3.4. Price Ind",
+     21
+    ],
+    [
+     "item",
+     1,
+     "24. Kowal S, Ng CD, Schuldt R, Sheinson D, Jinnett K, Basu A",
+     35
+    ],
+    [
+     "item",
+     1,
+     "25. Vanness DJ, Lomas J, Ahn H. A health opportunity cost th",
+     24
+    ],
+    [
+     "item",
+     1,
+     "26. Eisai. EISAI'S APPROACH TO U.S. PRICING FOR LEQEMBI™ (LE",
+     40
+    ],
+    [
+     "item",
+     1,
+     "27. Channels D. Inflation-Adjusted U.S. Brand-Name Drug Pric",
+     31
+    ],
+    [
+     "item",
+     1,
+     "28. Channels D. Inflation-Adjusted U.S. Brand-Name Drug Pric",
+     31
+    ],
+    [
+     "item",
+     1,
+     "29. Services CfMM. Medicare Drug Price Negotiation Program: ",
+     25
+    ],
+    [
+     "item",
+     1,
+     "30. Laube Y, Serra-Burriel M, Glaus CCEG, Vokinger KN. Launc",
+     28
+    ],
+    [
+     "item",
+     1,
+     "31. Vokinger KN, Hwang TJ, Daniore P, et al. Analysis of Lau",
+     30
+    ],
+    [
+     "item",
+     1,
+     "32. House W. DELIVERING MOST-FAVORED-NATION PRESCRIPTION DRU",
+     20
+    ],
+    [
+     "item",
+     1,
+     "33. Rogers H-A. Most-Favored-Nation Prescription Drug Pricin",
+     16
+    ],
+    [
+     "item",
+     1,
+     "34. Panzer AD, Ingham M, Martin S, Chambers JD. The associat",
+     31
+    ],
+    [
+     "item",
+     1,
+     "35. Chmielewska I, Callahan S, Baxter H. The State of Patien",
+     16
+    ],
+    [
+     "item",
+     1,
+     "36. Premera Blue Cross. Review for Coverage in the Absence o",
+     28
+    ],
+    [
+     "item",
+     1,
+     "37. Wellmark Blue Cross and Blue Shield. Interim Policy on N",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 55",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [
+    "https://icer.org/wp-content/uploads/2020/11/Cornerstones-of-Fair-Drug-Coverage-_-September-28-2020.pdf",
+    "https://www.census.gov/data/tables/2023/demo/age-and-sex/2023-age-sex-composition.html",
+    "https://www.iqvia.com/locations/united-states/library/white-papers/the-impact-of-formulary-controls-on-medicare-patients-in-five-chronic-therapeutic-areas",
+    "https://www.kff.org/affordable-care-act/state-indicator/average-marketplace-premiums-by-metal-tier/?currentTimeframe=0&selectedRows=%7B%22wrapups%22:%7B%22united-states%22:%7B%7D%7D%7D&sortModel=%7B%22colId%22:%22Location%22,%22sort%22:%22asc%22%7D",
+    "https://www.uhcprovider.com/content/dam/provider/docs/public/prior-auth/drugs-pharmacy/commercial/h-p/PA-Notification-Interim-New-Product-Criteria.pdf"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "38. UnitedHealthcare Pharmacy Clinical Pharmacy Programs. In",
+     20
+    ],
+    [
+     "item",
+     1,
+     "39. Pearson SD, Lowe, M., Towse, A., Segel, C. S., Henshall,",
+     35
+    ],
+    [
+     "item",
+     1,
+     "40. Howell S, Yin PT, Robinson JC. Quantifying The Economic ",
+     25
+    ],
+    [
+     "item",
+     1,
+     "41. Chambers JD, Rucker JA, Enright DE, Beinfeld MT, Neumann",
+     26
+    ],
+    [
+     "item",
+     1,
+     "42. Ismail WW, Witry MJ, Urmie JM. The association between c",
+     27
+    ],
+    [
+     "item",
+     1,
+     "43. Blaylock B, Van Nuys K, Joyce G. Formulary Restrictions ",
+     23
+    ],
+    [
+     "item",
+     1,
+     "44. Ehrenberg R, Copley K, Gupte S. The Impact of Formulary ",
+     32
+    ],
+    [
+     "item",
+     1,
+     "45. Claxton G, Rae M, Damico A, Winger A, Wager E. Health Be",
+     29
+    ],
+    [
+     "item",
+     1,
+     "46. Lin GA LW, Fahim SM, Richardson M, Phillips M, Raymond F",
+     32
+    ],
+    [
+     "item",
+     1,
+     "47. Real-world analysis of GLP-1a drugs for weight loss find",
+     28
+    ],
+    [
+     "item",
+     1,
+     "48. Ryan M, Sood N. State Drug Pricing Transparency Laws: Nu",
+     28
+    ],
+    [
+     "item",
+     1,
+     "49. § 414.904 Average sales price as the basis for payment. ",
+     18
+    ],
+    [
+     "item",
+     1,
+     "50. DiStefano M, Markell J, Doherty C, Alexander G, Anderson",
+     23
+    ],
+    [
+     "item",
+     1,
+     "51. Yeung K, Bloudek L, Ding Y, Sullivan SD. Value-based pri",
+     33
+    ],
+    [
+     "item",
+     1,
+     "52. Naci H, Murphy P, Woods B, Lomas J, Wei J, Papanicolas I",
+     38
+    ],
+    [
+     "item",
+     1,
+     "53. ICER. Value Assessment Framework. ICER;2023.",
+     6
+    ],
+    [
+     "item",
+     1,
+     "54. Age and Sex Composition in the United States: 2023. Unit",
+     16
+    ],
+    [
+     "item",
+     1,
+     "55. Average Marketplace Premiums by Metal Tier. KFF; 2025. h",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 56",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [
+    "https://investor.bluebirdbio.com/news-releases/news-release-details/bluebird-bio-details-plans-commercial-launch-lyfgeniatm-gene",
+    "https://www.biopharmadive.com/news/biomarin-roctavian-launch-hemophilia-a-gene-therapy-sale/654451/",
+    "https://www.genengnews.com/topics/genome-editing/fda-approves-casgevy-the-first-crispr-therapy-for-sickle-cell-disease/",
+    "https://www.kff.org/affordable-care-act/state-indicator/average-marketplace-premiums-by-metal-tier/?currentTimeframe=0&selectedRows=%7B%22wrapups%22:%7B%22united-states%22:%7B%7D%7D%7D&sortModel=%7B%22colId%22:%22Location%22,%22sort%22:%22asc%22%7D",
+    "https://www.reuters.com/business/healthcare-pharmaceuticals/amylyx-prices-als-drug-158000-first-year-2022-09-30/"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "states%22:%7B%7D%7D%7D&sortModel=%7B%22colId%22:%22Location%",
+     2
+    ],
+    [
+     "item",
+     1,
+     "56. CMS. State Specific Age Curve Variations. CMS;2018.",
+     8
+    ],
+    [
+     "item",
+     1,
+     "57. KFF. Employer Health Benefits: 2023 Summary of Findings.",
+     10
+    ],
+    [
+     "item",
+     1,
+     "58. Medicare. 2025 Medicare costs. Medicare;2025.",
+     6
+    ],
+    [
+     "item",
+     1,
+     "59. Meredith Freed AD, Jeannie Fuglesten Biniek, Tricia Neum",
+     16
+    ],
+    [
+     "item",
+     1,
+     "60. Gary Claxton MR, Aubrey Winger. Employer-Sponsored Healt",
+     11
+    ],
+    [
+     "item",
+     1,
+     "61. Abraham JM, Feldman R, Graven P. New Evidence on Employe",
+     27
+    ],
+    [
+     "item",
+     1,
+     "62. Worstell C. Medicare Statistics 2024. 2024.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "63. Meredith Freed JFB, Anthony Damico, Tricia Neuman. Medic",
+     18
+    ],
+    [
+     "item",
+     1,
+     "64. bluebird bio. bluebird bio Details Plans for the Commerc",
+     38
+    ],
+    [
+     "item",
+     1,
+     "65. Biopharmadive. With FDA approval in hand, BioMarin lays ",
+     24
+    ],
+    [
+     "item",
+     1,
+     "66. Genetic Engineering & Biotechnology News. FDA Approves C",
+     25
+    ],
+    [
+     "item",
+     1,
+     "67. Reuters. Amylyx prices newly approved ALS drug at $158,0",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page 57",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     3,
+     "APPENDIX",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://www.fda.gov/drugs"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "A. Launch Price: Detailed Methodology",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "A1. Trend Analysis",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "A1.1. Data Sources",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Drug Characteristics",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "We abstracted drug characteristics for each drug included in",
+     98
+    ],
+    [
+     "heading",
+     4,
+     "Table A1.1. Drug Characteristics for Each Year (2022, 2023, ",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "Drug Characteristics 2022 (n=39) 2023 (n=58) 2024 (n=52)",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Oncology 33% 26% 31% Dermatology 15% 7% 10%",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Indication*",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Endocrine/Metabolic 15% 14% 12% Hematology 10% 9% 12% Biolog",
+     98
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A1 La",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://data.chhs.ca.gov/dataset/prescription-drugs-introduced-to-market",
+    "https://oklahoma.gov/content/dam/ok/en/okhca/docs/about/boards-and-committees/dur/2025/july/07092025%20DUR%20Packet.pdf"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "We abstracted characteristics of the pivotal trials that con",
+     93
+    ],
+    [
+     "heading",
+     4,
+     "List Price",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "For all drugs in scope, we obtained the list price or Wholes",
+     170
+    ],
+    [
+     "heading",
+     4,
+     "Table A1.2. Assumptions and Inputs Used in Annual Price Calc",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Drug Assumptions and Inputs Agamree We used a placeholder bo",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "We included only one dose in our calculation, assuming only ",
+     13
+    ],
+    [
+     "heading",
+     4,
+     "Aphexda",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "patients use the optional second dose.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Aqneursa We used the dosing regimen for patients weighing 35",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "Defencath We used a placeholder frequency of hemodialysis se",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "We used a median of the weight-based dosing regimens include",
+     13
+    ],
+    [
+     "heading",
+     4,
+     "Duvyzat",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "label.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Elahere We used a placeholder body weight of 60 kg. Elfabrio",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A2 La",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Drug Assumptions and Inputs Imjudo We used a placeholder bod",
+     147
+    ],
+    [
+     "paragraph",
+     0,
+     "We used a placeholder bodyweight of 70 kg, and calculated th",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "Rapiblyk",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "minimum and maximum dosages listed in the FDA label.",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Revuforj We used the dosing regimen for patients weighing 40",
+     49
+    ],
+    [
+     "paragraph",
+     0,
+     "We assumed the chemotherapy cycle to be 28 days, for a total",
+     16
+    ],
+    [
+     "heading",
+     4,
+     "Rolvedon",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "year.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Rystiggo We used a placeholder of 4 cycles per year. Rytelo ",
+     142
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A3 La",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://www.cms.gov/medicare/payment/part-b-drugs/asp-pricing-files"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Net Price",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "We used multiple data sources to estimate the net price at t",
+     118
+    ],
+    [
+     "paragraph",
+     0,
+     "For non-provider-administered drugs, we used gross-to-net di",
+     132
+    ],
+    [
+     "heading",
+     4,
+     "Figure A1.1. Prioritization of Net Price Data Sources Flowch",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A4 La",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "ASP: average sales price, CMS: Centers for Medicaid and Medi",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "For drugs in our scope that had previously been reviewed by ",
+     43
+    ],
+    [
+     "heading",
+     4,
+     "A1.2. Data Analysis",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "List and Net Price",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "As noted in the main report, the list and net price data wer",
+     49
+    ],
+    [
+     "paragraph",
+     0,
+     "As also noted in the main report, we conducted trend analyse",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "Therapeutic area (e.g., oncology, cardiovascular, hematology",
+     115
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A5 La",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Table A1.3. Median List and Net Price Across Therapeutic Are",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "Number of",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Median List Price Median Net Price",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Therapeutic Area* Drugs in Our",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "(Range) (Range)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Database $29,500 $29,500",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Cardiovascular 7",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "($7,469-$245,140) ($3,245-$196,112) $55,120 $35,828",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Dermatology 15",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "($660-$1,294,502) ($593-$1,268,612) $499,607 $473,653",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Endocrine/Metabolic 20",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "($487-$4,250,000) ($390-$4,250,000) $795,600 676,260",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Hematology 15",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "($11,721-$3,677,128) ($8,598-$3,500,000) $529,223 $497,399",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Immunology 6",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "($18,889-$1,552,000) ($18,889-$1,552,000) $219,121 $220,217",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Neurology/CNS 15",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "($5,841-$3,285,018) ($2,191-$3,285,018) $358,461 $332,044",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Oncology 44",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "($12,114-$1,359,949) ($12,114-$1,359,949) CNS: central nervo",
+     19
+    ],
+    [
+     "heading",
+     4,
+     "Table A1.4. Therapeutic Areas Associated with List and Net P",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Number of Therapeutic Area Drugs in Our List Price Estimate ",
+     74
+    ],
+    [
+     "paragraph",
+     0,
+     "We conducted ordinary least squares regression analyses with",
+     103
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A6 La",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "population is rare) as covariates in the model. In these mod",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "All categorical covariates were converted into dummy variabl",
+     88
+    ],
+    [
+     "heading",
+     4,
+     "A1.3. Additional Results",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "We report a summary of the key findings in the main report. ",
+     33
+    ],
+    [
+     "heading",
+     4,
+     "Multiple Regression Results",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "List Price",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "We fitted a multiple regression model with year predicting t",
+     102
+    ],
+    [
+     "paragraph",
+     0,
+     "Next, we fitted a multiple regression model with year predic",
+     90
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A7 La",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Table A1.5. Multiple Log-Linear Regression Reporting Change ",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "List Price",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Drug Characteristics",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Percentage Percentage",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Median List Price Relative Change",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Annual Price (Range)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "$285,808",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "All Drugs (N=149)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "($487-$4,250,000) $249,257",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "2022, n=39",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "($853-$3,677,128) $306,937",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Year† 2023, n=58",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "($487-$3,285,018) $308,749",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "2024, n=52",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "($660-$4,250,000) $358,461 Oncology, n=44 ($12,114-$1,359,94",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Dermatology, $55,120 n=15 ($660-$1,294,502) Indication‡",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Endocrine or",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "$499,607",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Metabolic,",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "($4,487-$4,250,000)",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "n=20",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Hematology, $795,600 n=15 ($11,721-$3,677,128)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "$380,981",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Biologic, n=67",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "($508-$4,250,000)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Non-Biologic, $285,808 Drug Type n=12 ($12,114-$774,607)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Small $165,717 Molecule, n=70 ($487-$967,433)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Gene/Cell $2,511,884 Therapy, n=17 ($252,146-4,250,000)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Type of Therapy",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Not gene/Cell $244,839 Therapy, n=132 ($487-$1,552,000)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Launch Pri",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Change Change",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "(Unadjusted)",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "(Unadjusted) (Adjusted)*",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Reference Reference Reference",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Reference Reference Reference",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "+25% per year +$59,492 +24% (95% CI: -6 to 67%; p=0.12)",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "+162% +$205,088 +134% (95% CI: 43 to 381%; p=0.002) -14% -$2",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Reference Reference Reference",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "-24% -$95,173 -25% (95% CI: -70 to 92%; p=0.56) -16% -$215,2",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "Reference Reference Reference",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Page A8 Return to Table of Contents",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "List Price",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Drug Characteristics",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Percentage Percentage",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Median List Price Relative Change",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Annual Price (Range)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "First-in-Class, $377,524 n=78 ($853-$3,500,000)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Mechanism Not First-in- $160,183 Class, n=71 ($487-$3,500,00",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Orphan $409,169 Population Product, n=91 ($3,309-$4,250,000)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Not Orphan $37,717 Product, n=58 ($487-$1,294,502)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Breakthrough, $362,212 n=49 ($27,204-$3,677,128) FDA Designa",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "$220,265",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Breakthrough,",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "($487-$4,250,000)",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "n=100",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Accelerated, $359,298 n=27 ($27,204-$3,950,000)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Approval Pathway Not",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "$253,580",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Accelerated,",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "($487-$4,250,000)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "n=122 $305,903",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "First in US,",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "First ($487-$3,677,128)",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "n=97",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Approved in US Not First in US, $178,187",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Change Change",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "(Unadjusted)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "(Unadjusted) (Adjusted)* +48% +$217341 +136% (95% CI: -9 to ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Reference Reference Reference",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "+551% +$371,452 +985% (95% CI: 286 to 997%; p<0.001)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Reference Reference Reference",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "+26% +141947 +64% (95% CI: -26 to 116%; p=0.39)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Reference Reference Reference",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "0% +$105,718 +42% (95% CI: -48 to 93%; p=0.99)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Reference Reference Reference",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "-6% +$127,716 +72% (95% CI: -44 to 58%; p=0.82)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Reference Reference Reference",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "n=52 ($508-$4,250,000) CI: confidence interval, n: number, U",
+     79
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A9 La",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Net Price",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "We fitted a multiple regression model with year predicting n",
+     94
+    ],
+    [
+     "paragraph",
+     0,
+     "Next, we fitted a multiple regression model with year predic",
+     90
+    ],
+    [
+     "paragraph",
+     0,
+     "Table A1.6. Multiple Log-Linear Regression Reporting Change ",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "Net Price",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Drug Characteristics",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Percentage Percentage",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Median Net Price Relative Change",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Annual Price",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "$242,937",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "All Drugs (N=149)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "($390-$4,250,000) $182,271",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "2022, n=39",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "($452-$3,151,824) $264,938",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "2023, n=58",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "($390-$3,285,018)",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Year†",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$274,795",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "2024, n=52",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "($660-$4,250,000)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Launch Pri",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Change Change",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "(Unadjusted)",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "(Unadjusted) (Adjusted)*",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Reference Reference Reference",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Reference Reference Reference",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "+32% per year +$71,104 +39% (95% CI: -1 to 79%; p=0.054)",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Page A10 Return to Table of Contents",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Net Price",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Drug Characteristics",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Percentage Percentage",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Median Net Price Relative Change",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Change Change",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Annual Price (Unadjusted)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "(Unadjusted) (Adjusted)*",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "+174%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Oncology, $332,044",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "+$206,557 +165% (95% CI: 47 to",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "n=44 ($12,114-$1,359,949)",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "409%; p=0.002)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "-22%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Dermatology, $35,828",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "-$243,009 -87% (95% CI: -67 to",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Indication‡§ n=15 ($593-$1,268,612)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "83%; p=0.56)",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Endocrine or",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "+141%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$473,653",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Metabolic, +$277,541 +142% (95% CI: 8 to",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "($390-$4,250,000)",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "n=20",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "436%; p=0.03) +108%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Hematology, $676,260",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "+$461,027 +214% (95% CI: -19 to",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "n=15 ($8,598-$3,500,000)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "433%; p=0.13) $375,880",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Biologic, n=67 Reference Reference Reference",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "($508-$4,250,000) -29%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Non-Biologic, $286,166",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "-$89,714 -24% (95% CI: -72 to",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Drug Type n=12 ($4,814-$762,930)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "84%, p=0.48) Small",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "-31%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "$137,518",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Molecule, -$238,362 -63% (95% CI: -60 to",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "($390-$919,061)",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "n=70",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "19%; p=0.18) +327%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Gene/Cell $2,258,450",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "+2,070,449 +1101% (95% CI: 85 to",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Therapy, n=17 ($251,771-$4,250,000)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Type of",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "887; p=0.001) Therapy Not Gene/Cell",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "$188,001",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Therapy, Reference Reference Reference",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "($390-$1,553,935)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "n=132 +41%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "First-in-Class, $365,015",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "+$226,979 +164% (95% CI: -14 to",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "n=78 ($452-$4,250,000)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "132%; p=0.17)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Mechanism Not First-in- $138,036",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Reference Reference Reference",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Class, n=71 ($390-$3,500,000)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A11 L",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Net Price",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Drug Characteristics",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Percentage Percentage",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Median Net Price Relative Change",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Annual Price",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Orphan $395,210 Population Product, n=91 ($3309-$4,250,000) ",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Not Orphan $34,913 Product, n=58 ($390-$1,268,612)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Breakthrough, $357,623 n=49 ($27,194-$3,500,000)",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "FDA",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Designation Not",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "$187,452",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Breakthrough,",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "($390-$4,250,000)",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "n=100",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Accelerated, $359,286 n=27 ($27,194-$3,950,000)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Approval Pathway Not",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "$200,062",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Accelerated,",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "($390-4,250,000)",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "n=122",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "First in US, $267,905",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "First",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "n=97 ($390-$3,285,018)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Approved in US Not First in $180,592 US, n=52 ($452-$4,250,0",
+     21
+    ],
+    [
+     "heading",
+     4,
+     "Change Change",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "(Unadjusted)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "(Unadjusted) (Adjusted)* +651% +360,297 +1032% (95% CI: 340 ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Reference Reference Reference",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "+33% +$170,171 +91% (95% CI: -23 to 131%; p=0.31)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Reference Reference Reference",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "0% +$159,224 +80% (95% CI: -49 to 96%; p=0.99)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Reference Reference Reference",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "-4% +$87,313 +48% (95% CI: -44 to 63; p=0.87)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Reference Reference Reference",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "*We exponentiated log-transformed list price to provide perc",
+     62
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A12 L",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Table A1.7. Multiple Log-Linear Regression Predictors for Li",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "List Price Net Price",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Predictor/Covariate p-Value p-Value VIF",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Estimate Estimate",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Intercept (Baseline Price) 9.53 <0.001 9.23 <0.001 -",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Year 0.23 0.12 0.29 0.054 1.02",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Oncology 0.97 0.002 1.01 0.002 1.55",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Dermatology -0.15 0.72 -0.25 0.56 1.28",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Endocrine or Metabolic 0.88 0.03 0.88 0.03 1.44",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Hematology 0.76 0.10 0.73 0.13 1.55",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Drug type: Biologic vs. Non-Biologic -0.28 0.56 -0.34 0.48 1",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "Drug Type: Biologic vs. Small",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "-0.18 0.51 -0.48 0.18",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Molecule",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Gene or Cell Therapy 1.44 <0.001 1.45 0.001 1.37",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "First-in-Class 0.39 0.11 0.34 0.17 1.20",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Orphan Product 1.87 <0.001 2.02 <0.001 1.32",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Breakthrough Designation 0.23 0.39 0.29 0.31 1.30",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Accelerated Approval -0.002 0.99 -0.005 0.99 1.31",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "First Approved in US -0.06 0.82 -0.04 0.87 1.23",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "US: United States, VIF: Variance Inflation Factor",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A13 L",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Table A1.8. Multiple Log-Linear Regression Predictors (and I",
+     13
+    ],
+    [
+     "heading",
+     4,
+     "List Price Net Price",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Predictor/Covariate p-Value p-Value VIF†",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Estimate Estimate",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Intercept (Baseline price) 8.82 <0.001 8.57 <0.001 -",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Year 0.54 0.31 0.59 0.28 12.55",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Oncology 1.21 0.24 1.25 0.24 16.51",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Dermatology -0.24 0.84 -0.42 0.72 9.12",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Endocrine or Metabolic 1.44 0.24 1.33 0.29 12.82",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Hematology 2.09 0.15 1.85 0.21 13.76",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Drug Type: Biologic vs. Non-",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "-0.15 0.92 -0.50 0.75",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Biologic",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "127.12 Drug Type: Biologic vs. Small",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "0.29 0.72 -0.13 0.87",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Molecule",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Gene or Cell Therapy 1.76 0.15 1.64 0.19 11.02",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "First-in-Class 0.75 0.34 0.69 0.39 11.29",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Orphan Product 1.18 0.14 1.59 0.054 11.25",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Breakthrough Designation 0.42 0.61 0.61 0.48 11.19",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Accelerated Approval 0.95 0.37 0.79 0.47 12.32",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "First Approved in US 0.13 0.87 0.08 0.92 10.32",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Year * Oncology -0.13 0.77 -0.13 0.78 16.60",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Year * Dermatology 0.07 0.90 0.11 0.85 9.66",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Year * Endocrine or Metabolic -0.28 0.62 -0.22 0.71 13.29",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Year * Hematology -0.64 0.31 -0.54 0.41 14.26",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A14 L",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "List Price Net Price",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Predictor/Covariate p-Value p-Value VIF†",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Estimate Estimate Year * Drug Type: Biologic vs.",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "-0.04 0.96 0.10 0.89",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Non-Biologic",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "152.07",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Year * Drug Type: Biologic vs.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "-0.21 0.57 -0.11 0.78",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Small Molecule",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Year * Gene or Cell Therapy -0.18 0.74 -0.12 0.83 11.01",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Year * First-in-Class -0.18 0.60 -0.17 0.63 13.04",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Year * Orphan Product 0.35 0.34 0.22 0.56 14.65",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Year * Breakthrough Designation -0.09 0.80 -0.16 0.67 12.08",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Year * Accelerated Approval -0.42 0.37 -0.35 0.47 13.01",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Year * First Approved in US -0.08 0.83 -0.04 0.91 14.86",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "US: United States, VIF: Variance Inflation Factor *Denotes a",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A15 L",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Sensitivity Analyses",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "While the primary analysis, which includes all covariates, p",
+     100
+    ],
+    [
+     "heading",
+     4,
+     "List Price",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "We conducted a stepwise regression analysis with year and al",
+     70
+    ],
+    [
+     "paragraph",
+     0,
+     "In a stepwise regression analysis with year, all drug charac",
+     39
+    ],
+    [
+     "heading",
+     4,
+     "Table A1.9. Stepwise Regression Predictors for List Price",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Predictor/Covariate List Price Estimate p-Value",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Intercept",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "9.34 <0.001",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Year",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "0.22 0.12",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Orphan Product",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "1.90 <0.001",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Gene or Cell Therapy 1.53 <0.001",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Oncology Drugs",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "1.09 <0.001",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Endocrine/Metabolic Drugs 0.96 0.01",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Hematology Drugs",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "0.92 0.03",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "First-in-Class",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "0.44 0.06",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A16 L",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Net Price",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Net prices increased over the three years (β=0.28, p=0.058),",
+     53
+    ],
+    [
+     "paragraph",
+     0,
+     "In a stepwise regression analysis with year, all drug charac",
+     39
+    ],
+    [
+     "heading",
+     4,
+     "Table A1.10. Stepwise Regression Predictors for Net Price",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Predictor/Covariate List Price Estimate p-Value",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Intercept",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "8.90 <0.001",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Year",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "0.28 0.058",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Orphan Product",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2.08 <0.001",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Gene or Cell Therapy 1.63 <0.001",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Oncology",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "1.19 <0.001",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Endocrine/Metabolic 1.04 0.01",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Hematology",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "0.95 0.03",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "First-in-Class Product 0.40 0.098",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Quantile Regression Results",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Because data were heavily skewed and median values may bette",
+     79
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A17 L",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "List Price",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "At the median, year was associated with higher list prices (",
+     99
+    ],
+    [
+     "paragraph",
+     0,
+     "percentile. See Table A1.10.",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Table A1.11. Predictors in the Quantile Regression of List P",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "25th Percentile Median",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Predictor/Covariates",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Coefficient (SE), p-Value Coefficient (SE), p-Value Year 9,4",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "109,153 (122089), p=0.37 338,977 (148980), p=0.02",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Drugs Hematology Drugs 70,422 (193411), p=0.72 281,946 (3286",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Gene/Cell Therapies 220,443 (575019), p=0.70",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "p=0.02 First-in-Class 32,585 (35092), p=0.35 19,987 (48309),",
+     16
+    ],
+    [
+     "heading",
+     4,
+     "Breakthrough",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "19,307 (52952), p=0.072 37,649 (68967), p=0.59",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Designation",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Accelerated Approval -9,204 (70121), p=0.90 -52,760 (73531),",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "75th Percentile Coefficient (SE), p-Value 68,315 (34619), p=",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "298,187 (184436), p=0.11",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "29,496 (265367), p=0.91 -201,196 (152497), p=0.19 -62,954 (7",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "64,737 (86373), p=0.45",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "-171,638 (119405), p=0.15 -21,664 (70185), p=0.76",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Page A18",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Launch Price and Access Report Return to Table of Contents",
+     10
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Net Price",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "At the median, year was associated with higher net prices (+",
+     96
+    ],
+    [
+     "paragraph",
+     0,
+     "higher net prices at the 75th percentile. See Table A1.12.",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "Table A1.12. Predictors in the Quantile Regression of Net Pr",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Predictor/Covariates 25th Percentile Median Coefficient (SE)",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "95,438 (113857), p=0.40 368,416 (154611), p=0.02",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Drugs Hematology Drugs 60,284 (192715), p=0.75 266,170 (2345",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Gene/Cell Therapies 279,867 (560988), p=0.62",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "p=0.01 First-in-Class 20,207 (36563), p=0.58 46,270 (42559),",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "14,961 (46640), p=0.75 -25,851 (65859), p=0.70",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Designation Accelerated Approval -1,720 (57010), =0.98 -16,3",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "75th Percentile Coefficient (SE), p-Value 73,156 (33178), p=",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "343,252 (198090), p=0.09",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "6,931 (227616), p=0.98 -201,125 (139344), p=0.15 -99,032 (77",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "32,287 (87158), p=0.071",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "-148,057 (118451), p=0.21 -43,639 (59648), p=0.47",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall, results from both list and net price quantile regre",
+     66
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A19 L",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "A1.4. Exploratory Analysis",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Clinical Trial Data",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "We obtained data from the pivotal trials of the drugs. On av",
+     78
+    ],
+    [
+     "paragraph",
+     0,
+     "We conducted exploratory analyses examining the association ",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "As reported above, our trend analysis showed that orphan pro",
+     83
+    ],
+    [
+     "heading",
+     4,
+     "Table A1.13. Table Key for Table A1.14",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Key 1 2 Number of Trials 3 4 ≥5 Yes",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "Trial Characteristics",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "No",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A20 L",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Table A1.14. Characteristics of Pivotal Trials of Drugs In S",
+     13
+    ],
+    [
+     "heading",
+     4,
+     "Total N Placebo Active",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Brand Name List Price Total N Phase",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Trials Control Control 2022 Approvals Skysona $3,000,000.00 ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Hemgenix $3,500,000.00 54 3",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Zynteglo $2,800,000.00 41 3",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Kimmtrak $1,294,440.00 378 2",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Xenpozyme $871,324.00 38 1/2, 2, 2/3",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Carvykti $465,000.00 516 1/2 and 3",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Amvuttra $463,500.00 122 3 Elahere $431,253.25 106 3 Tecvayl",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Lunsumio $340,395.98 90 1/2",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Enjaymo $340,200.08 24 3 Rezlidhia $391,766.69 153 1/2 Pyruk",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Launch Pri",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Randomized Single Arm Timepoint",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "24 months 7-18 months post treatment 12 to 24 months post-tr",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "* Up to 4 years",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "26 weeks Up to 30 weeks 16, 20, or 24 weeks Up to 32 months ",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "Page A21 Return to Table of Contents",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Total N Placebo",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Brand Name List Price Total N Phase",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Trials Control",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Relyvrio $163,001.70 137 2",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Briumvi $98,333.30 1093 3 Camzyos $89,499.93 251 3 Terlivaz ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Spevigo $51,133.00 53 2",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Imjudo $48,750.00 782 3 Sunlenca $43,062.50 36 2/3",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Sotyktu $74,999.94 1684 3",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Cibinqo $59,787.00 1615 3",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Vabysmo $11,860.00 2591 3 Mounjaro $12,666.29 6263 3",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Vtama $16,120.81 1025 3",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Nexobrid $3,150.00 331 3 Quviviq $5,560.05 1854 3 Vivjoa $2,",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "$812.00 992 3",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Pak",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Omlonti ‡ 1203 3",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "2023 Approvals 1, 1/2, and",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Elevidys $3,200,000.00 214",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "3 Lyfgenia $3,100,000.00 36 1/2",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Launch Pri",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Active",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Randomized Single Arm Timepoint",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Control",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "24 weeks",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Up to 96 weeks 30 weeks 14 days 21 days",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "1 week",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "46 months 15 days",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "16 weeks",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "12 weeks",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "48 or 56 weeks 40 or 52 weeks",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "12 weeks",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2 hours 1 or 3 months 48 weeks 4 weeks",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "4 weeks",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "1 or 6 weeks and 3 months",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "12, 48, or 52 weeks",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "6 or 18 months",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Page A22 Return to Table of Contents",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Total N",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Brand Name List Price Total N Phase",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Trials Roctavian $2,446,875.00 134 3 Casgevy $2,200,000.00 4",
+     73
+    ],
+    [
+     "paragraph",
+     0,
+     "Talvey $371,121.00 187 1",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Columvi $349,999.38 145 1 Omisirge $338,000.00 125 3 Augtyro",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Launch Pri",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Placebo Active",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Randomized Single Arm Timepoint",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Control Control Up to 2 years 16 months 52 weeks 26 weeks 12",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Up to 24 months",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "85 days 12 weeks Up to 16 months 14 to 168 days 12 weeks 12 ",
+     61
+    ],
+    [
+     "paragraph",
+     0,
+     "Page A23 Return to Table of Contents",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Total N",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Brand Name List Price Total N Phase",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Trials Orserdu $259,880.00 478 3 Qalsody $213,450.01 108 3",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Fruzaqla $327,600.00 1107 3",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Jaypirca $255,500.00 120 2 Zynyz $185,120.00 65 2 Truqap $29",
+     72
+    ],
+    [
+     "paragraph",
+     0,
+     "Jesduvroq $11,417.20 2964 3",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Zavzpret $17,600.00 2870 3 Rezzayo $5,850.00 199 3",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Veozah $6,691.65 1022 3",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Inpefa $7,275.65 11806 3",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Launch Pri",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Placebo Active",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Randomized Single Arm Timepoint",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Control Control 12 months 28 weeks Up to 22 months or 2 year",
+     81
+    ],
+    [
+     "paragraph",
+     0,
+     "4 or 12 weeks",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Up to 21.9 months or 30 months",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page A24 Return to Table of Contents",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Total N Placebo",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Brand Name List Price Total N Phase",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Trials Control Miebo $9,252.00 1217 3 Xdemvy $1,850.00 833 2",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "Beqvez $3,500,000.00 45 3",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Ryoncil $1,552,000.00 54 3 Miplyffa $967,432.50 50 2/3 Alhem",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Revuforj $810,984.37 104 1/2",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Tecelra $727,000.00 44 2 Hympavzi $795,600.00 116 3 Bizengri",
+     52
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Launch Pri",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Active",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Randomized Single Arm Timepoint",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Control 57 days 43 days 150 days 24 to 60 weeks 28 days 8 we",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "24 months 48 weeks 15 months post infusion 28 days 12 months",
+     58
+    ],
+    [
+     "paragraph",
+     0,
+     "Page A25 Return to Table of Contents",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Total N Placebo Active",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Brand Name List Price Total N Phase Randomized Single Arm Ti",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Trials Control Control Voranigo $485,218.83 331 3",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "30 months Imdelltra $400,71.00 99 2",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Up to 24 months Rytelo $354,780.69 178 2/3",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Up to 5 years Niktimvo $319,410.00 79 2",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "24 weeks Ojemda $330,720.00 137 2",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Up to 48 months Alyftrek $370,269.29 971 3",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "24 weeks Itovebi $298,087.68 325 2/3",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Up to 3.7 years Yorvipath $285,808.04 82 3",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "26 weeks Ensacove $255,014.55 290 3",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "36 months Winrevair $245,140.00 323 3",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "24 weeks Lazcluze $221,409.00 858 3",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Up to 32.8 months 10 months or 2",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Tevimbra $180,405.33 512 3",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "years Attruby $244,538.52 611 3",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "30 months Up to 47 or 62",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Vyloy $175,968.00 1072 3",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "months Livdelzi $153,373.00 193 3",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "12 months Iqirvo $139,430.00 161 3",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "52 weeks Leqselvi $55,525.14 1209 3",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "24 weeks Rezdiffra $48,058.35 888 3",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "12 months Ebglyss $66,500.00 1062 3",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "16 weeks Voydeya $50,260.50 84 3",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "12 weeks",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Nemluvio $55,120.00 560 3",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "16 weeks",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Ohtuvayre $35,400.01 1553 3",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "12 weeks Kisunla $31,999.90 1736 3",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "76 weeks 30 days or 36",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Symvess $29,500.00 54 2/3",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "months Cobenfy $22,508.31 470 3",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "5 weeks",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page A26 Launch Price and Access Report",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Return to Table of Contents",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Total N",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Brand Name List Price Total N Phase",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Trials Vafseo $15,549.00 3923 3",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Rapiblyk $12,950.00 1192 1, 2, 3",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Sofdra $8,784.51 701 3 Tryvio $9,429.17 730 3 Orlynvah $2,97",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Zelsuvmi $1,950.00 1598 3",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Letybo $660.00 1271 3",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Exblifep ‡ 1041 3",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Unloxcyt ‡ 109 1",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "N: number *Dose ranging study †Crossover study ‡List price n",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Launch Pri",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Placebo Active",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Randomized Single Arm Timepoint",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Control Control 24 to 36 weeks 5 min, 10 min, or 24 to 72 ho",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "12 weeks",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "4 weeks 7 days after end of treatment 4 weeks or 6 months",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Page A27 Return to Table of Contents",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "A2. Health System Impact Analysis",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "A2.1. Drugs in Scope",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "This section was based only on drugs in scope for the report",
+     96
+    ],
+    [
+     "heading",
+     4,
+     "A2.2. Framework",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "For drugs within our scope, we estimated excess drug spendin",
+     28
+    ],
+    [
+     "heading",
+     4,
+     "Excess Drug Spending",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "For ICER-reviewed drugs with net prices exceeding the ICER H",
+     70
+    ],
+    [
+     "paragraph",
+     0,
+     "Counterfactual first-year drug spending—representing a scena",
+     54
+    ],
+    [
+     "paragraph",
+     0,
+     "For drugs priced above the ICER HBPB upper bound, excess fir",
+     80
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑯𝑯𝑯𝑯𝑯𝑯𝑯𝑯",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬 𝑫𝑫𝒓𝒓𝒓𝒓𝒓𝒓 𝑺𝑺𝒑𝒑𝒑𝒑𝒑𝒑𝒑𝒑𝒑𝒑𝒑𝒑𝒑𝒑= 𝑵𝑵𝑵𝑵𝑵𝑵 𝑺𝑺𝑺𝑺𝑺𝑺𝑺𝑺𝑺𝑺∗(𝟏",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑨𝑨𝑨𝑨𝑨𝑨𝑨𝑨𝑨𝑨𝑨𝑨 𝑵𝑵𝑵𝑵𝑵𝑵 𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A28 L",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Opportunity Costs",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Using the estimated excess first-year drug spending, we calc",
+     60
+    ],
+    [
+     "paragraph",
+     0,
+     "Equal Value Life Years Lost",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "The evLYs lost due to excess first-year drug spending were c",
+     63
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬 𝑫𝑫𝒓𝒓𝒓𝒓𝒓𝒓 𝑺𝑺𝒑𝒑𝒑𝒑𝒑𝒑𝒑𝒑𝒑𝒑𝒑𝒑𝒑𝒑",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "𝒆𝒆𝒆𝒆𝒆𝒆𝒆𝒆 𝑭𝑭𝑭𝑭𝑭𝑭𝑭𝑭𝑭𝑭𝑭𝑭𝑭𝑭𝑭𝑭=",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑶𝑶𝑶𝑶𝑶𝑶𝑶𝑶𝑶𝑶𝑶𝑶𝑶𝑶𝑶𝑶𝑶𝑶𝑶𝑶𝑶𝑶 𝒄𝒄𝒄𝒄𝒄𝒄𝒄𝒄 𝒑𝒑𝒑𝒑𝒑𝒑 𝒆𝒆𝒆𝒆𝒆𝒆𝒆𝒆",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Health Insurance Coverage Loss and Associated Mortality",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "The number of individuals losing health insurance coverage d",
+     32
+    ],
+    [
+     "item",
+     1,
+     "1. Proportional premium increase: Annual premium increase pe",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬 𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫 𝑺𝑺𝑺𝑺𝑺𝑺𝑺𝑺𝑺𝑺𝑺𝑺𝑺𝑺𝑺𝑺",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑨𝑨𝒃𝒃𝒃𝒃𝒃𝒃𝒃𝒃𝒃𝒃𝒃𝒃𝒃𝒃 𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷 𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰=",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑻𝑻𝑻𝑻𝑻𝑻𝑻𝑻𝑻𝑻 𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵 𝒐𝒐𝒐𝒐 𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷 𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷 𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰= 𝑨𝑨",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑨𝑨𝑨𝑨𝑨𝑨𝑨𝑨𝑨𝑨𝑨𝑨𝑨𝑨 𝑨𝑨𝑨𝑨𝑨𝑨𝑨𝑨𝑨𝑨𝑨𝑨 𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "This calculation assumes that the total excess first-year dr",
+     52
+    ],
+    [
+     "paragraph",
+     0,
+     "The calculation was stratified by age group (19–34, 35–54, 5",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A29 L",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "inputs (e.g., average annual premium). Final outcomes will b",
+     17
+    ],
+    [
+     "item",
+     1,
+     "2. Total insurance losses: The proportional premium increase",
+     61
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵 𝑼𝑼𝑼𝑼𝑼𝑼𝑼𝑼𝑼𝑼𝑼𝑼𝑼𝑼𝑼𝑼𝑼𝑼= 𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷 𝑷𝑷",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑷𝑷𝒓𝒓𝒓𝒓𝒓𝒓𝒓𝒓𝒓𝒓𝒓𝒓 𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬 𝒐𝒐𝒐𝒐 𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪𝑪∗𝑻𝑻𝒐𝒐𝒐𝒐",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Premium elasticity of coverage represents the percentage cha",
+     45
+    ],
+    [
+     "item",
+     1,
+     "3. Mortality impact: Expected deaths due to insurance loss w",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵 𝒐𝒐𝒐𝒐 𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫= 𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵 𝑼𝑼𝑼𝑼𝑼𝑼𝑼𝑼𝑼𝑼𝑼𝑼𝑼𝑼𝑼",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑵𝑵𝑵𝑵𝑵𝑵",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Number of Individuals with Potential Access to High-valued D",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Finally, we estimated how many individuals could have potent",
+     85
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬𝑬 𝑫𝑫𝒓𝒓𝒓𝒓𝒓𝒓 𝑺𝑺𝒑𝒑𝒑𝒑𝒑𝒑𝒑𝒑𝒑𝒑𝒑𝒑𝒑𝒑",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵𝑵 𝒐𝒐𝒐𝒐 𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷 𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷 𝑻𝑻",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "𝑨𝑨𝑨𝑨𝑨𝑨𝑨𝑨𝑨𝑨𝑨𝑨 𝑵𝑵𝑵𝑵𝑵𝑵 𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷𝑷 𝒐𝒐𝒐𝒐 𝒂𝒂 𝑫𝑫𝑫𝑫𝑫𝑫𝑫𝑫",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "The primary results of these analyses were based on the base",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A30 L",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "A2.3. Data",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Excess Drug Spending",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "US net sales data for each drug were obtained from multiple ",
+     110
+    ],
+    [
+     "paragraph",
+     0,
+     "The annual net price was obtained from multiple data sources",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "The upper and lower bounds of ICER HBPB were obtained from t",
+     81
+    ],
+    [
+     "heading",
+     4,
+     "Opportunity Costs",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The data used to estimate the opportunity costs and their so",
+     16
+    ],
+    [
+     "heading",
+     4,
+     "Table A2.1. Model Inputs",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Input Base Case Lower Bound* Opportunity Costs",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "$100,000 $50,000",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "per evLY (USD) Number of Enrollees in the US (N) The Number ",
+     54
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Launch Pri",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Upper Bound* Source Vanness, 2021;",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "$150,000",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "ICER, 2023 25,53",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "US Census Bureau,",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "69,775,200",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2023 54",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "US Census Bureau,",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "89,413,200",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2023 54",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "US Census Bureau,",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "45,856,800",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2023 54",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "US Census Bureau,",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "68,691,600",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2023 54",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Page A31 Return to Table of Contents",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Input Base Case Lower Bound*",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "The Number of Enrollees in the US: 228,114,000 182,491,200 A",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Average Annual Premium (USD) ACA Marketplace:",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "$4,982 $3,819",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Age 19-34 ACA Marketplace:",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "$7,113 $5,453",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Age 35-54 ACA Marketplace:",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "$12,185 $9,341",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Age 55-64 ESI: Age 19-34§ $8,435 $7,753 ESI: Age 35-54§ $8,4",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Age 65+† Proportion with ESI among insured",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "68% 54%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "individuals, Age 19-64‡ Premium Elasticity of Coverage (%/%)",
+     57
+    ],
+    [
+     "paragraph",
+     0,
+     "-0.26 -0.36",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Medium Firms Premium Elasticity of Coverage, ESI, -0.12 -0.2",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Launch Pri",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Upper Bound* Source",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "US Census Bureau,",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "273,736,800",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2023 54",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "KFF, 2025; CMS,",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "$5,083",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2018 55,56",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "KFF, 2025; CMS,",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "$7,256",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2018 55,56",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "KFF, 2025; CMS,",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "$12,430",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2018 55,56",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "$8,906 KFF, 2023 57 $8,906 KFF, 2023 57 $8,906 KFF, 2023 57",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Medicare, 2025;",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "$3,062",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Freed, 2023 58,59",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Claxton, 2024; US 82% Census Bureau,",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "2023 54,60",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "-0.62 Vanness, 2021 25",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "-0.43 Vanness, 2021 25",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "-0.28 Vanness, 2021 25",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "0.00 Assumption",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "-0.68 Abraham 2014 61",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "-0.16 Abraham 2014 61",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "-0.03 Abraham 2014 61",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "N/A Abraham 2014 61",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "N/A Abraham 2014 61",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Page A32 Return to Table of Contents",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Input Base Case Lower Bound* Upper Bound* Source % Large Fir",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "-0.56 N/A N/A Calculation",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "ESI",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "The Number of Individuals Needed to Lose Insurance",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "277.5 155.9 435.1 Vanness, 2021 25",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "to Result in One Death in One Year (N) ACA: Affordable Care ",
+     154
+    ],
+    [
+     "paragraph",
+     0,
+     "For the health opportunity cost per evLY in the US, base-cas",
+     62
+    ],
+    [
+     "paragraph",
+     0,
+     "The estimation of the health insurance coverage loss and ass",
+     59
+    ],
+    [
+     "paragraph",
+     0,
+     "The number of insured individuals in the US was obtained fro",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "For those younger than 65 years old, annual insurance premiu",
+     88
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A33 L",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "We used the average annual premium across all single coverag",
+     118
+    ],
+    [
+     "paragraph",
+     0,
+     "For those equal to or older than 65 years old, the annual pr",
+     60
+    ],
+    [
+     "paragraph",
+     0,
+     "The premium elasticity of coverage was also estimated separa",
+     132
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A34 L",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "A2.4. Additional Results",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Probabilistic Sensitivity Analysis",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Table A2.2. Probabilistic Sensitivity Analysis Results: Oppo",
+     13
+    ],
+    [
+     "heading",
+     4,
+     "Lost evLY",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "PSA Mean (95% CI) Lower HBPB Upper HBPB 16,080 13,609",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "All Drugs (N=17)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "(10,148, 30,309) (8,589, 25,652) By Calendar Year 3,418 2,58",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "2022 (N=5)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "(2,157, 6,443) (1,631, 4,873) 1,672 1,303",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "2023 (N=6)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "(1,055, 3,152) (822, 2,456) 10,990 9,721",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "2024 (N=6)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "(6,936, 20,715) (6,135, 18,323)",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Number of Deaths Due to the Insurance",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Number of People Losing Insurance",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Loss PSA Mean (95% CI) PSA Mean (95% CI) Lower HBPB Upper HB",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "467 (237, 990) 395 (201, 838)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "(79,911, 167,732) (67,631, 141,956)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "24,966 18,882",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "99 (50, 211) 75 (38, 159)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "(16,986, 35,654) (12,847, 26,965) 12,213 9,516",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "49 (25, 103) 38 (19, 80)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "(8,309, 17,441) (6,475, 13,590) 80,272 71,004",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "319 (162, 677) 282 (143, 599)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "(54,616, 114,637) (48,310, 101,400)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "CI: credible interval, evLY: equal value life year, HBPB: he",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page A35 Launch Price and Access Report",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Return to Table of Contents",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "A2.5. Manufacturer Price Justification",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "To provide context on how the annual net price was determine",
+     70
+    ],
+    [
+     "paragraph",
+     0,
+     "In this Appendix, we present data from both sources. If we r",
+     67
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A36",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [
+    "Access",
+    "Aligned with",
+    "Alignment with",
+    "Clinical and",
+    "Competing",
+    "Cost-Saving",
+    "Economic",
+    "Economic Value",
+    "Funding Future",
+    "Input",
+    "Internal",
+    "Model",
+    "No Comment",
+    "Novelty",
+    "Priced Below/In",
+    "Products",
+    "Promote Patient",
+    "Research",
+    "Safety Profile",
+    "Stakeholder"
+   ],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Table A2.3. Categories for Pricing Justification (Online Sou",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "Drug",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Veozah ★ ★ ★ Leqembi",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "★ ★ ★",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Ohtuvayre ★ ★",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Camzyos ★ ★ Briumvi",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "★ Relyvrio*",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "★ ★ Attruby",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "★",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Winrevair ★ ★ ★ ★ ★ Casgevy",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "★",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Roctavian ★ ★",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Lyfgenia ★ ★ Lenmeldy",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "★ Voydeya",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "⃠ Rytelo",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "⃠ Carvykti",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "⃠ Fabhalta",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "⃠",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page A37",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Examples of the price justification for each category are re",
+     30
+    ],
+    [
+     "item",
+     1,
+     "• Novelty e.g., “WINREVAIR is a significant innovation and t",
+     41
+    ],
+    [
+     "item",
+     1,
+     "• Clinical and Safety Profile e.g., “Bluebird has set the wh",
+     35
+    ],
+    [
+     "item",
+     1,
+     "• Conducted Internal Economic Model e.g., “We assess the sim",
+     37
+    ],
+    [
+     "item",
+     1,
+     "• Aligned with Clinical and Economic Value e.g., “Rezdiffra ",
+     76
+    ],
+    [
+     "item",
+     1,
+     "• Cost-saving e.g., For Roctavian, “BioMarin argues that its",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• Promote Patient Access e.g., “Eisai decided to price LEQEM",
+     62
+    ],
+    [
+     "item",
+     1,
+     "• Priced Below/In Alignment with Competing Products e.g., \"V",
+     44
+    ],
+    [
+     "item",
+     1,
+     "• Stakeholder Input e.g., For Relyvrio, “(Co-chief executive",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A38",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "• Funding Future Research e.g., “In pricing WINREVAIR, we to",
+     44
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page A39",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "B. Access: Detailed Methodology",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "We evaluated patient access to drugs approved in 2024. To do",
+     53
+    ],
+    [
+     "paragraph",
+     0,
+     "We obtained data from the SPEC Database. This data includes ",
+     123
+    ],
+    [
+     "paragraph",
+     0,
+     "We also obtained data from IQVIA, a leading health care data",
+     125
+    ],
+    [
+     "paragraph",
+     0,
+     "Patient and patient advocate attendees for the patient group",
+     43
+    ],
+    [
+     "item",
+     1,
+     "A. Group 1 (n=4): Common conditions, with the exception of P",
+     22
+    ],
+    [
+     "item",
+     1,
+     "B. Group 2 (n= 4): Rare conditions",
+     7
+    ],
+    [
+     "item",
+     1,
+     "C. Individual Patient Discussion (n=1): PNH",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "NHC led recruitment efforts which began in June 2025, and al",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page B1",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Table B1.1. Conditions Discussed in Facilitated Group Discus",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "CondiƟon Drug Brand Anemia in MyelodysplasƟc Syndrome (MDS) ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Atruby",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Amyloidosis (ATTR-CM) Chronic ObstrucƟve Pulmonary Disease (",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Rezdiﬀra",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "(MASH) Paroxysmal Nocturnal Hemoglobinuria (PNH) Voydeya Pul",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page B2",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "B1. Initial Coverage Policy Availability",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "To evaluate the availability of coverage policies in the fir",
+     94
+    ],
+    [
+     "heading",
+     2,
+     "B2. Prior Authorization Burden",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Data obtained from IQVIA on included total written and dispe",
+     118
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page B3",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Table B2.1. Attributes of Novel FDA Approvals in 2024 that H",
+     20
+    ],
+    [
+     "heading",
+     4,
+     "Priced to",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Drug Name Approval Date TherapeuƟc Area First-in-Class Orpha",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Value*",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Zepbound 11/8/2023 Endocrine/Metabolic No No - Rezdiﬀra 3/14",
+     124
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page B4 Launch Price and Access Report",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Return to Table of Contents",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Table B2.2. IQVIA Data on Prior Authorization Burden (Q1 202",
+     21
+    ],
+    [
+     "heading",
+     4,
+     "Total",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Total Covered Rejected",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Commercial",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Drug Commercial",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "New-to-",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Name Written",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Brand Filled Abandoned Overall Not Covered PA/ST/Other Overa",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Prescriptions",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Dispensed Rezdiffra 6,679 1,158 6% 19% 25% 30% 46% 76%",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Iqirvo 730 164 34% 6% 40% 23% 37% 60%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Sofdra 1,682 676 27% 3% 30% 60% 10% 70%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Ohtuvayre 715 124 5% 20% 25% 29% 47% 76%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Voranigo 1,285 189 39% 29% 68% 11% 21% 32%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Yorvipath 152 37 36% 17% 53% 30% 17% 47%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Nemluvio 4,588 1,173 23% 3% 26% 54% 21% 75%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Livdelzi 1,617 327 51% 8% 59% 25% 16% 41%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Lazcluze 212 36 46% 15% 61% 20% 20% 40%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Ebglyss 3,093 706 19% 8% 27% 55% 19% 74%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Miplyffa 102 5 0% 50% 50% 50% 0% 50%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Aqneursa 207 18 13% 7% 20% 73% 7% 80%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Cobenfy 2,526 694 36% 8% 44% 41% 14% 55%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Itovebi 212 57 41% 11% 52% 27% 20% 47%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Revuforj 120 26 36% 16% 52% 28% 20% 48%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Attruby 218 57 27% 16% 43% 36% 21% 57%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Alyftrek 486 211 35% 4% 39% 40% 21% 61%",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Page B5 Launch Price and Access Report",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Return to Table of Contents",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "B3. Patient Cost Sharing",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "IQVIA data included out-of-pocket costs for both commerciall",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "Table B3.1. IQVIA Consumer Access Analytics for Cash-Pay Pre",
+     25
+    ],
+    [
+     "heading",
+     4,
+     "Total Cash",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Monthly List",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Drug Name Written",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Price",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Prescriptions Rezdiffra $4,004.86 39 Sofdra $1,464.09 21 Oht",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Launch Pri",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Total Cash New- Patient Monthly OOP Cost (Cash Pay)* to-Bran",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "$0 $1-$50 $51-$250 $250-$1,500 $1,500+",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Dispensed 11 9% 0% 0% 0% 91% 9 - 0% 0% 27% 73%",
+     13
+    ],
+    [
+     "item",
+     1,
+     "- - 0% 0% 25% 75% 1 0% 0% 0% 0% 100% 1 25% 0% 0% 0% 75% 1 0%",
+     42
+    ],
+    [
+     "item",
+     1,
+     "- 0% 0% 0% 0% 100%",
+     6
+    ],
+    [
+     "item",
+     1,
+     "- 0% 0% 0% 0% 100%",
+     6
+    ],
+    [
+     "item",
+     1,
+     "- 0% 0% 0% 0% 100%",
+     6
+    ],
+    [
+     "item",
+     1,
+     "- 0% 0% 0% 0% 100%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Page B6 Return to Table of Contents",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Launch Price and Access Report",
+    "Return to Table of Contents"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "B4. Patient Experience",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Eight organization representatives and one individual patien",
+     175
+    ],
+    [
+     "paragraph",
+     0,
+     "©Institute for Clinical and Economic Review, 2025 Page B7",
+     9
+    ]
+   ]
+  }
+ ]
+}

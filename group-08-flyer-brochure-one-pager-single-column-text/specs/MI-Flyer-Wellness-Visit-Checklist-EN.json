@@ -1,0 +1,130 @@
+{
+ "document_id": "MI-Flyer-Wellness-Visit-Checklist-EN",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-Flyer-Wellness-Visit-Checklist-EN.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Getting the",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "most from your",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "wellness visits",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "It’s important that you see your primary care provider (PCP)",
+     30
+    ],
+    [
+     "heading",
+     4,
+     "Come prepared",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "o Write down any concerns or questions you have. It’s good t",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "o Bring a list of all prescriptions, over-the-counter drugs,",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "o Share your family health history with your PCP. This can h",
+     32
+    ],
+    [
+     "heading",
+     4,
+     "Take charge",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "o Ask if you are due for any screenings or vaccinations.",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "o Take notes. It can help you remember it later.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "o Ask your PCP to explain things you don’t understand. Somet",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "o Make sure you know when you’ll get test and X-ray results,",
+     18
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "© 2025 United HealthCare Services, Inc. All Rights Reserved.",
+    "925-CSG16859308_MI 3/25"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare does not discriminate on the basis of race,",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "We provide free services to help you communicate with us. Su",
+     51
+    ],
+    [
+     "paragraph",
+     0,
+     "ATENCIÓN: si habla español, hay servicios de asistencia de i",
+     28
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2326 @@
+{
+ "document_id": "KS_LTC_Supplement",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/KS_LTC_Supplement.pdf",
+ "status": "draft-unreviewed",
+ "pages": 23,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "© 2020 United HealthCare Services, Inc. All rights reserved.",
+    "CSKS20MC4836279_000"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Kansas",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Long Term Care",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "benefits supplement",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Member Services 1-877-542-9238, TTY 711 myuhc.com/CommunityP",
+     6
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2"
+   ],
+   "watermark": [],
+   "links": [
+    "https://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Important telephone numbers",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Member Services and Service Coordination (8:00 a.m. – 6:00 p",
+     163
+    ],
+    [
+     "paragraph",
+     0,
+     "24/7 NurseLine . . . . . . . . . . . . . . . . . . . . . . .",
+     136
+    ],
+    [
+     "paragraph",
+     0,
+     "Mental Health and Substance Use Disorder Services . . . . . ",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Transportation Services (7:00 a.m. – 7:00 p.m., Monday – Fri",
+     99
+    ],
+    [
+     "heading",
+     2,
+     "Website myuhc.com/CommunityPlan",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Address UnitedHealthcare Community",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Plan 6860 West 115th Street Overland Park, KS 66211",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "If you have questions about your health plan, please call us",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "NurseLine is a service mark of UnitedHealth Group, Inc. Heal",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "3",
+    "CSKS20MC4836280_000"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Table of contents",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Coordination of Long Term Care services . . . . . . . . . . ",
+     50
+    ],
+    [
+     "paragraph",
+     0,
+     "Service Coordination",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ",
+     59
+    ],
+    [
+     "paragraph",
+     0,
+     "Care Management",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ",
+     61
+    ],
+    [
+     "paragraph",
+     0,
+     "Service Coordination and role of the Service Coordinator",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "5",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Contacting your Service Coordinator",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "5",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Service Coordination and your doctor . . . . . . . . . . . .",
+     50
+    ],
+    [
+     "paragraph",
+     0,
+     "5",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Changing Service Coordinators . . . . . . . . . . . . . . . ",
+     54
+    ],
+    [
+     "paragraph",
+     0,
+     "Care options . . . . . . . . . . . . . . . . . . . . . . . .",
+     68
+    ],
+    [
+     "paragraph",
+     0,
+     "Nursing home care . . . . . . . . . . . . . . . . . . . . . ",
+     64
+    ],
+    [
+     "paragraph",
+     0,
+     "Care at home . . . . . . . . . . . . . . . . . . . . . . . .",
+     68
+    ],
+    [
+     "paragraph",
+     0,
+     "Community transition . . . . . . . . . . . . . . . . . . . .",
+     61
+    ],
+    [
+     "paragraph",
+     0,
+     "Member Advocate . . . . . . . . . . . . . . . . . . . . . . ",
+     63
+    ],
+    [
+     "paragraph",
+     0,
+     "Self-direction . . . . . . . . . . . . . . . . . . . . . . .",
+     66
+    ],
+    [
+     "paragraph",
+     0,
+     "Additional Long Term Care benefits . . . . . . . . . . . . .",
+     54
+    ],
+    [
+     "paragraph",
+     0,
+     "What are my Long Term Care services?",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "How do I get Long Term Care services?",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "What if I have hearing loss? . . . . . . . . . . . . . . . .",
+     59
+    ],
+    [
+     "paragraph",
+     0,
+     "Benefits table",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ",
+     64
+    ],
+    [
+     "paragraph",
+     0,
+     "Quality oversight on HCBS waivers . . . . . . . . . . . . . ",
+     52
+    ],
+    [
+     "paragraph",
+     0,
+     "Patient liability . . . . . . . . . . . . . . . . . . . . . ",
+     65
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "4"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Benefits and services",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "Coordination of Long Term Care services",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "We will help you stay healthy and get good care. We will hel",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "The UnitedHealthcare Community Plan is one option for Kansas",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "The Long Term Care (LTC) population are members who:",
+     9
+    ],
+    [
+     "item",
+     1,
+     "1. Live in a Nursing Facility.",
+     6
+    ],
+    [
+     "item",
+     1,
+     "2. Get Home and Community based services in a private home o",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "The UnitedHealthcare Community Plan:",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Offers medical coverage and services to help with daily li",
+     11
+    ],
+    [
+     "item",
+     2,
+     "• Promotes independent living.",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Promotes checkups.",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Supports you in Person-Centered Care Planning.",
+     7
+    ],
+    [
+     "item",
+     2,
+     "• Gives you a Service Coordinator.",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Service Coordination",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Care Management",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan’s Care Management Program is",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Our focus is to work with you and your PCP to keep you healt",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "Our program helps you be involved, make decisions and take p",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "A Service Coordinator gives support, information and help ma",
+     34
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "5"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Benefits and services",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Service Coordination and role of the Service Coordinator",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "If you are a member of Kansas Medicaid and have Long Term Ca",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "If you are in Kansas Medicaid, UnitedHealthcare Community Pl",
+     59
+    ],
+    [
+     "paragraph",
+     0,
+     "If there is a delay in assigning your Service Coordinator, U",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "If you have questions, call UnitedHealthcare Community Plan ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "For additional care, our NurseLine is open 24 hours a day, 7",
+     18
+    ],
+    [
+     "heading",
+     4,
+     "Contacting your Service Coordinator",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "You can contact your Service Coordinator any time you have a",
+     50
+    ],
+    [
+     "heading",
+     4,
+     "Service Coordination and your doctor",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• If you do not have a Primary Care Provider (PCP), your Ser",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• Your Service Coordinator can help make sure your PCP and o",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• Your PCP is told about any assessments or screenings you h",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• A copy of your Person-Centered Service Plan is sent to you",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Your Service Coordinator works with your PCP to get you in",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• Your Service Coordinator makes sure that your specialists ",
+     24
+    ],
+    [
+     "item",
+     1,
+     "• Your Service Coordinator works with your PCP to make sure ",
+     22
+    ],
+    [
+     "item",
+     1,
+     "• Your PCP can refer you to other doctors or specialists you",
+     35
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "6"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Benefits and services",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Changing Service Coordinators",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "If you are unhappy with your Service Coordinator, call Unite",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "There may be times when UnitedHealthcare Community Plan will",
+     39
+    ],
+    [
+     "heading",
+     2,
+     "Care options",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "If you have Long Term Care, you may get care:",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• In your home.",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Or in another place in the community (such as an assisted ",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Or in a nursing home.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "If you are in a nursing home, you may be able to move from t",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "To get care in your home or in the community, UnitedHealthca",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "Your Service Coordinator will discuss changes you want and h",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "You can help pick the providers who will give your care. Thi",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "The provider you pick must be willing and able to give you c",
+     58
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "7"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Benefits and services",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "If you get care in a nursing home, your Service Coordinator ",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Be part of your care planning at the nursing home.",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Perform any needs assessment that may help manage your car",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Add things to your Person-Centered Service Plan from the n",
+     30
+    ],
+    [
+     "item",
+     1,
+     "• Make face-to-face visits at least one time a year.",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Coordinate with the nursing home when you need services th",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• See if you are interested and able to move from the nursin",
+     23
+    ],
+    [
+     "heading",
+     4,
+     "If you get care at home, your Service Coordinator will:",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Evaluate your health and long term care needs. We will wor",
+     22
+    ],
+    [
+     "item",
+     1,
+     "• Help you develop your Person-Centered Service Plan for you",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Help you use your Participant Interest Inventory (PII) to ",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• Make sure the right providers are consulted.",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Help you pick long term care providers who are contracted ",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• Call you at least every 90 days and visit you at least onc",
+     22
+    ],
+    [
+     "item",
+     1,
+     "• Make sure your Person-Centered Service Plan is carried out",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• Monitor your health care and make sure that you are gettin",
+     27
+    ],
+    [
+     "item",
+     1,
+     "• Tell you about community resources that might be helpful t",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Make sure the services you get at home are based on your n",
+     25
+    ],
+    [
+     "item",
+     1,
+     "• Help you manage your care and service needs.",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "Community transition",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "What if I live in a nursing home and want to move out?",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "We want to help you live in the place that is right for you.",
+     31
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "8"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Benefits and services",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Member Advocate",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The Member Advocate is another person at UnitedHealthcare Co",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• Help our staff and providers better understand the values ",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• Help you figure out how things work at UnitedHealthcare Co",
+     29
+    ],
+    [
+     "item",
+     1,
+     "• Refer you to the right UnitedHealthcare Community Plan sta",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Help solve problems with your care.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "To reach the UnitedHealthcare Community Plan Member Advocate",
+     23
+    ],
+    [
+     "heading",
+     2,
+     "Self-direction",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Self-direction means that you choose your personal care atte",
+     59
+    ],
+    [
+     "paragraph",
+     0,
+     "Self-direction is offered with these Kansas waivers (Frail E",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Personal Care Services (The waivers for this are Frail Elder",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Comprehensive Support (The waiver for this is Frail Elderly.",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Enhanced Care Services (The waivers for this are Frail Elder",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "If you want to self-direct your personal care, you will hire",
+     49
+    ],
+    [
+     "paragraph",
+     0,
+     "Ask your Service Coordinator for more details.",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "9"
+   ],
+   "watermark": [],
+   "links": [
+    "http://www.ksadrc.org/",
+    "mailto:crctaks@gmail.com"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Additional Long Term Care benefits",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "Additional Long Term Care benefits",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "What are my long term care services?",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan offers two types of long ter",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Services in your home or other residential setting.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Services in an institution such as a nursing facility.",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "How do I get long term care services?",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "To get long term care services, you must meet the requiremen",
+     72
+    ],
+    [
+     "paragraph",
+     0,
+     "To apply for long term care services, call the ADRC at 1-855",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "The state works with the Community Developmental Disability ",
+     76
+    ],
+    [
+     "paragraph",
+     0,
+     "To apply for the Technology Assisted Waiver contact Children",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "The state works with the Community Mental Health Centers (CM",
+     49
+    ],
+    [
+     "paragraph",
+     0,
+     "The state works with KVC Kansas to conduct the functional as",
+     29
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "10"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Additional Long Term Care benefits",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "What if I have hearing loss?",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "If you have hearing loss or hearing aid problems, call your ",
+     43
+    ],
+    [
+     "heading",
+     4,
+     "See the table on the following pages for UnitedHealthcare Co",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Care services.",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Service Description",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Custodial/ Member moves from home into a Residential custodi",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Skilled Nursing Member moves from home into in a Nursing a s",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Personal A call button so the member Emergency can get help ",
+     33
+    ],
+    [
+     "item",
+     1,
+     "• Lives in a nursing home.",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• This facility already has a way to help the member when ne",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Adult Day Care A place that provides supervised care and act",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Day Supports Out of home activities that help adults who are",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Home and Requirement Community-Based (HCBS) Waiver",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "No Prior • All long term care Authorization eligible members",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Prior • All long term care Authorization eligible members",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Prior • Frail Elderly Authorization",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• Physically Disabled",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Brain Injury",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Intellectual/ Developmental Disabilities",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Prior • Frail Elderly Authorization",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Prior • Intellectual/ Authorization Developmental Disabiliti",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "community participation.",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "11"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Additional Long Term Care benefits",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Service Description",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Assistive Assistive technology are items that Technology imp",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "Limited to $7,500 lifetime maximum.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Assistive Supports or items that address the Services person",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "There is no lifetime maximum, but items or modifications mus",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Home and Requirement Community-Based (HCBS) Waiver",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Prior • Physically Authorization Disabled",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Technology Assisted",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Brain Injury",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Frail Elderly (if specific criteria are met)",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Prior • Intellectual/ Authorization Developmental Disabiliti",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "certain criteria.",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "12"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Additional Long Term Care benefits",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Home and Service Description Requirement Community-Based (HC",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Personal Care An attendant is trained to assist Prior • Frai",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "Limited to 12 hours per day maximum.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Self-direction is available for this service.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Level One activities may include:",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Shopping, house cleaning, meal preparation, laundry, and s",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Supervision of mobility, such as getting in and out of bed",
+     20
+    ],
+    [
+     "item",
+     1,
+     "• Accompaniment to medical appointments.",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Assisting in completion of paperwork; for example, filling",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Supervision and set-up of medication.",
+     6
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "13"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Additional Long Term Care benefits",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Service Description",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Personal Care Level Two activities may include: Services –",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Physical assistance with bathing,",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Provider or",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "dressing, walking, or transfers.",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Self-Directed",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• Routine monitoring of vital signs, (continued)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "such as blood pressure.",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Care of ostomies, wounds, or catheters.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Feeding which requires tubes and/or special nutrients.",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Assistance with medications (nurse delegation may be requi",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Assistance with range-of-motion activities.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Level Three activities include levels One and Two above but ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Medication System provides the member with Reminder/ a sched",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "Home and Requirement Community-Based (HCBS) Waiver",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Prior • Frail Elderly Authorization",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Prior • Frail Elderly Authorization",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• Physically Disabled",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Brain Injury",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "the system.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Limited to members living at home alone.",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "14"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Additional Long Term Care benefits",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Service Description",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Enhanced Care Provides assistance in the home, Services duri",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "Self-direction is available for this service.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Limited to 12 hours or less in a 24-hour timeframe.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Home Delivered The meal must be prepared Meals elsewhere and",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Limited to 1 or 2 meals per calendar date.",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Home A remote monitoring system Telehealth provided to the m",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Limited to two installations per calendar year.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Comprehensive Provides one-on-one, non-medical, Support obse",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Oral Health Dental procedures (diagnostic, prophylactic, and",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Home and Requirement Community-Based (HCBS) Waiver",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Prior •",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Physically Authorization Disabled",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Brain Injury",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Frail Elderly (if specific criteria are met)",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Intellectual/ Developmental Disabilities",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Prior •",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Physically Authorization Disabled",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Brain Injury",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Prior • Frail Elderly Authorization",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Prior • Frail Elderly Authorization (if specific HCBS criter",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Prior • Frail Elderly Authorization (if specific HCBS criter",
+     11
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "15"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Additional Long Term Care benefits",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Service Description Requirement",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Personal Care An attendant is trained to assist Prior Servic",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "Self-direction is available for this service.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Limited to a maximum of 12 hours per 24-hour time period.",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Therapies Therapy Services for Brain Injuries. Prior (Behavi",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Authorization",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Limited to 780 hours per calendar",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Cognitive,",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "year for any combination of BI",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Occupational,",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "therapies (behavior, cognitive,",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Physical,",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "occupational, physical, and",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "and Speech/",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "speech/language).",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Language)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Transitional Provide opportunities to Prior Living Skills de",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Limited to transitional training of 4 hours daily and 780 ho",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Health This service is available to Prior Maintenance member",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Home and Community-Based (HCBS) Waiver",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Physically Disabled",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Brain Injury",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Technology Assisted",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Intellectual/ Developmental Disabilities",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Brain Injury",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Brain Injury",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Technology Assisted",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Limited to",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "personal care attendant services.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "1 visit every",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "This service is intended to make",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "3 months",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "sure the member’s medical needs are being met.",
+     8
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "16"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Additional Long Term Care benefits",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Home and Service Description Requirement Community-Based (HC",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Residential Provides supervision and/or Prior • Intellectual",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "Residential Supports for Children provides an alternative pl",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "Overnight A service that provides temporary Prior • Intellec",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "Supported Provides job support to people Prior • Intellectua",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Intermittent Designed to provide the member Prior • Technolo",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "Limited to 4 hours per day not to exceed 14 days per month.",
+     13
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "17"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Additional Long Term Care benefits",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Home and Service Description Requirement Community-Based (HC",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Specialized Provides long term skilled nursing Prior • Techn",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "Limited to 372 hours per month.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Medical A temporary service provided to Prior • Technology R",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "Limited to:168 hours per calendar year.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Family Services offer guidance and Prior • Autism Adjustment",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Limited to 48 units per calendar year.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Attendant Care This service enables the member Prior • Serio",
+     34
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "18"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Additional Long Term Care benefits",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Home and Service Description Requirement Community-Based (HC",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Wraparound Wraparound facilitator is to form Prior • Serious",
+     73
+    ],
+    [
+     "paragraph",
+     0,
+     "Independent Designed to assist members Prior • Serious Livin",
+     56
+    ],
+    [
+     "paragraph",
+     0,
+     "Targeted Case A state provided service to assist Prior • Int",
+     37
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "19"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Additional Long Term Care benefits",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Home and Service Description Requirement Community-Based (HC",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Short Term Provides temporary direct care Prior • Serious Re",
+     28
+    ],
+    [
+     "item",
+     1,
+     "• Autism of a member with a serious emotional disturbance.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Limitations: Not available to members in foster care because",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Parent Support Designed to benefit members Prior • Serious a",
+     26
+    ],
+    [
+     "item",
+     1,
+     "• Autism psychiatric hospitalization or psychiatric resident",
+     46
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "20"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Additional Long Term Care benefits",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Service Description",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Professional Provide short-term and intensive Resource suppo",
+     44
+    ],
+    [
+     "paragraph",
+     0,
+     "Limited:",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• May not be provided simultaneously with Short Term Respite",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Not available to members in foster care because that servi",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Financial Provides administrative and payroll Management ser",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Nursing Evaluation completed by a nurse Evaluation Visit to ",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Home and Requirement Community-Based (HCBS) Waiver",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Prior • Serious Authorization Emotional Disturbance",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Prior • Frail Elderly Authorization",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• Physically Disabled",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Brain Injury",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Technology Assisted",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Intellectual/ Developmental Disabilities",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Prior • Frail Elderly Authorization",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "21"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Additional Long Term Care benefits",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Home and Service Description Requirement Community-Based (HC",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Wellness Allows regular scheduled Prior • Frail Elderly Moni",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• Intellectual/ status and monitor changes in",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Developmental health and wellbeing.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Disabilities",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "22"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Additional Long Term Care benefits",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "Quality oversight on HCBS waivers",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "The state oversees HCBS waiver services. KDADS Quality Manag",
+     92
+    ],
+    [
+     "paragraph",
+     0,
+     "Random case reviews are done each quarter. QMS may also do s",
+     45
+    ],
+    [
+     "heading",
+     1,
+     "Patient liability",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Patient liability is set by the State of Kansas. It is the a",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "Nursing facilities collect patient liability from the member",
+     95
+    ],
+    [
+     "paragraph",
+     0,
+     "HCBS providers collect the patient liability. They do not bi",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "23"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "We’re here for you",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Remember, we’re always ready to answer any questions you may",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan 6860 West 115th Street Overl",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "myuhc.com/CommunityPlan",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "1-877-542-9238, TTY 711",
+     3
+    ]
+   ]
+  }
+ ]
+}

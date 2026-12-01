@@ -1,0 +1,607 @@
+{
+ "schema": "qc-result/1",
+ "group": "group-13-other-cdc-two-column-text",
+ "generated_at": "2026-12-01T06:57:34+00:00",
+ "base_built_at": "2026-12-01T06:57:34+00:00",
+ "harness": {
+  "file": "src/harness_text.py",
+  "sha256": "6608e7bc6261c0a02a5b0d3468d84e13fa4774904e27b9e0b491fba3c80c1572",
+  "pymupdf": "1.28.2",
+  "python": "3.12.13"
+ },
+ "summary": {
+  "documents": 6,
+  "pages": 73,
+  "approvable_pages": 73,
+  "approved_pages": 0,
+  "documents_approved": 0,
+  "documents_partially_approved": 0,
+  "documents_pending": 6,
+  "harness_pass": 6,
+  "flags_total": 0,
+  "flags_open": 0,
+  "documents_with_open_flags": 0
+ },
+ "documents": [
+  {
+   "document_id": "db415-H",
+   "source": "pdfs/www.cdc.gov/nchs/data/databriefs/db415-H.pdf",
+   "provenance": {
+    "source_url": "https://www.cdc.gov/nchs/data/databriefs/db415-H.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "d7c591dcde13e9261dd827a40c015712353ce7a6d992dbb40e1c0bb137e2ec5f",
+    "source_bytes": 414902,
+    "source_modified": "2026-09-20T22:54:56+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 15.0",
+     "creator": "Adobe InDesign 16.3 (Windows)",
+     "creationDate": "D:20210722112546-04'00'",
+     "modDate": "D:20210722122730-04'00'",
+     "title": "NCHS Data Brief, Number  415, July 2021"
+    },
+    "pages": 8,
+    "harness_sha256": "6608e7bc6261c0a02a5b0d3468d84e13fa4774904e27b9e0b491fba3c80c1572",
+    "spec": {
+     "file": "specs/db415-H.json",
+     "sha256": "158be6cfcf93f7042e9201117ea365966388243c5ce8cfc787da204f84cc256c",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/db415-H.html",
+     "sha256": "cda1fdcc5bafcf6f4f82e2d808990551426f451605dce3fd5f913fdf58f8ae9a"
+    },
+    "processed_at": "2026-12-01T06:57:23+00:00",
+    "processing_time": {
+     "wall_s": 0.501,
+     "cpu_s": 0.389,
+     "parse_s": 0.305,
+     "render_s": 0.08,
+     "check_s": 0.115,
+     "pages": 8,
+     "s_per_page": 0.0627,
+     "recorded_at": "2026-12-01T06:56:36+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 153,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     8
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 8,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "nhsr079",
+   "source": "pdfs/www.cdc.gov/nchs/data/nhsr/nhsr079.pdf",
+   "provenance": {
+    "source_url": "https://www.cdc.gov/nchs/data/nhsr/nhsr079.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "6bca808e3a353918db71fc3b07aafe390d8b1639881dbae60e4544584bc89124",
+    "source_bytes": 246154,
+    "source_modified": "2026-09-20T22:54:51+00:00",
+    "pdf_metadata": {
+     "producer": "Acrobat Distiller 11.0 (Windows)",
+     "creator": "XPP",
+     "creationDate": "D:20150204095402Z",
+     "modDate": "D:20150209093142-05'00'",
+     "title": "National Health Statistics Reports Number 79 February 10, 2015"
+    },
+    "pages": 16,
+    "harness_sha256": "6608e7bc6261c0a02a5b0d3468d84e13fa4774904e27b9e0b491fba3c80c1572",
+    "spec": {
+     "file": "specs/nhsr079.json",
+     "sha256": "d68193f99a585ec8bb97d2180eb025a4d91f623bd7d2b683ef24e1af6cc22e3f",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/nhsr079.html",
+     "sha256": "f8141f897ba0216f7cb00e548371e57d93f2f51d9afe2ce3d7958a48199a11bb"
+    },
+    "processed_at": "2026-12-01T06:57:24+00:00",
+    "processing_time": {
+     "wall_s": 1.113,
+     "cpu_s": 1.087,
+     "parse_s": 0.456,
+     "render_s": 0.072,
+     "check_s": 0.582,
+     "pages": 16,
+     "s_per_page": 0.0695,
+     "recorded_at": "2026-12-01T06:56:47+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9859,
+    "min_word_order": 0.9849,
+    "blocks": 334,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [
+     10
+    ],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     13,
+     14,
+     15,
+     16
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 16,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "nhsr183",
+   "source": "pdfs/www.cdc.gov/nchs/data/nhsr/nhsr183.pdf",
+   "provenance": {
+    "source_url": "https://www.cdc.gov/nchs/data/nhsr/nhsr183.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "49eca88a144e3f0ebe655ecf603ad5dad221f19a4a35676e3445efd1d4c0d13f",
+    "source_bytes": 526032,
+    "source_modified": "2026-09-20T22:54:49+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 18.1 (Windows)",
+     "creationDate": "D:20230404071906-04'00'",
+     "modDate": "D:20230414143348-04'00'",
+     "title": "National Health Statistics Reports, Number 183, April 18, 2023"
+    },
+    "pages": 14,
+    "harness_sha256": "6608e7bc6261c0a02a5b0d3468d84e13fa4774904e27b9e0b491fba3c80c1572",
+    "spec": {
+     "file": "specs/nhsr183.json",
+     "sha256": "88dcf178a84c6e4455cd029761608e3be3c15599577f770ccf1c1591045dcc31",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/nhsr183.html",
+     "sha256": "7398b1f5ee11e81300fc7c2cf68ba7192d52d04a04cc51a7bbd6423a3bc962c7"
+    },
+    "processed_at": "2026-12-01T06:57:28+00:00",
+    "processing_time": {
+     "wall_s": 2.688,
+     "cpu_s": 2.562,
+     "parse_s": 1.354,
+     "render_s": 1.149,
+     "check_s": 0.183,
+     "pages": 14,
+     "s_per_page": 0.192,
+     "recorded_at": "2026-12-01T06:56:36+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 204,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     14
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 14,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "nhsr203",
+   "source": "pdfs/www.cdc.gov/nchs/data/nhsr/nhsr203.pdf",
+   "provenance": {
+    "source_url": "https://www.cdc.gov/nchs/data/nhsr/nhsr203.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "24f1bba99124107cc574dd786c386918f4f31547b8ddfd4bd0c88fd925ba4b30",
+    "source_bytes": 445947,
+    "source_modified": "2026-09-20T22:54:09+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.4 (Windows)",
+     "creationDate": "D:20240531120842-04'00'",
+     "modDate": "D:20240610150120-04'00'",
+     "title": "National Health Statistics Reports, Number 203, June 13, 2024"
+    },
+    "pages": 9,
+    "harness_sha256": "6608e7bc6261c0a02a5b0d3468d84e13fa4774904e27b9e0b491fba3c80c1572",
+    "spec": {
+     "file": "specs/nhsr203.json",
+     "sha256": "e6fbad6a362f6d148ab6d4abf0560d7fe255707d5999eda616f9b1d2c393ca8d",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/nhsr203.html",
+     "sha256": "b2af0432339feb6540e411b8e060bab5fb4bf9e55480d5d04e331691e3a8896e"
+    },
+    "processed_at": "2026-12-01T06:57:21+00:00",
+    "processing_time": {
+     "wall_s": 8.504,
+     "cpu_s": 7.836,
+     "parse_s": 4.235,
+     "render_s": 4.054,
+     "check_s": 0.214,
+     "pages": 9,
+     "s_per_page": 0.9449,
+     "recorded_at": "2026-12-01T06:56:44+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 215,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "nhsr213",
+   "source": "pdfs/www.cdc.gov/nchs/data/nhsr/nhsr213.pdf",
+   "provenance": {
+    "source_url": "https://www.cdc.gov/nchs/data/nhsr/nhsr213.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "2ce690e6424967cd36cc36354b90f26a1588648b928bd09174ee281c49b26f29",
+    "source_bytes": 518705,
+    "source_modified": "2026-09-20T22:17:13+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.5 (Windows)",
+     "creationDate": "D:20241011140012-04'00'",
+     "modDate": "D:20241021124010-04'00'",
+     "title": "National Health Statistics Reports, Number 213, November 4, 2024"
+    },
+    "pages": 14,
+    "harness_sha256": "6608e7bc6261c0a02a5b0d3468d84e13fa4774904e27b9e0b491fba3c80c1572",
+    "spec": {
+     "file": "specs/nhsr213.json",
+     "sha256": "353f5f57ce90ea6a2ee1c8d0afee8b9e637c39fc5fde33dea14cc5c8972ac245",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/nhsr213.html",
+     "sha256": "c5050fb760903e3d708ce72c6a8afa4a58bdf82e3e458ee82e8f231afd90a6f8"
+    },
+    "processed_at": "2026-12-01T06:57:19+00:00",
+    "processing_time": {
+     "wall_s": 2.036,
+     "cpu_s": 1.92,
+     "parse_s": 1.161,
+     "render_s": 0.546,
+     "check_s": 0.326,
+     "pages": 14,
+     "s_per_page": 0.1454,
+     "recorded_at": "2026-12-01T06:56:32+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 316,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     14
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 14,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "11_0244",
+   "source": "pdfs/www.cdc.gov/pcd/issues/2012/pdf/11_0244.pdf",
+   "provenance": {
+    "source_url": "https://www.cdc.gov/pcd/issues/2012/pdf/11_0244.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "3d43fc921030ad53d0f4835676ba7a9ad1714ecf0233c64bf50e5ccecb326d04",
+    "source_bytes": 300806,
+    "source_modified": "2026-09-20T22:54:40+00:00",
+    "pdf_metadata": {
+     "producer": "GPL Ghostscript 8.15",
+     "creator": "PScript5.dll Version 5.2.2",
+     "creationDate": "D:20120409084755Z",
+     "modDate": "D:20120409084935-07'00'",
+     "title": "Preventing Chronic Disease"
+    },
+    "pages": 12,
+    "harness_sha256": "6608e7bc6261c0a02a5b0d3468d84e13fa4774904e27b9e0b491fba3c80c1572",
+    "spec": {
+     "file": "specs/11_0244.json",
+     "sha256": "aa8f9360aa26fb013a4b46b62d307ea2ebc0fb979a6f6f0444042bdb6d4b9cfd",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/11_0244.html",
+     "sha256": "554727c770b3392890ed60cab202e4ae267361455a4cbfe0e726a37240f09f01"
+    },
+    "processed_at": "2026-12-01T06:57:18+00:00",
+    "processing_time": {
+     "wall_s": 0.495,
+     "cpu_s": 0.487,
+     "parse_s": 0.235,
+     "render_s": 0.024,
+     "check_s": 0.233,
+     "pages": 12,
+     "s_per_page": 0.0412,
+     "recorded_at": "2026-12-01T06:56:35+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.9787,
+    "blocks": 336,
+    "images": 6,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     3,
+     4,
+     8
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 12,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,4393 @@
+{
+ "schema": "qc-result/1",
+ "group": "group-09-studies-reports-articles-single-column-text",
+ "generated_at": "2026-12-01T07:00:07+00:00",
+ "base_built_at": "2026-12-01T07:00:07+00:00",
+ "harness": {
+  "file": "src/harness_text.py",
+  "sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+  "pymupdf": "1.28.2",
+  "python": "3.12.13"
+ },
+ "summary": {
+  "documents": 45,
+  "pages": 647,
+  "approvable_pages": 640,
+  "approved_pages": 0,
+  "documents_approved": 0,
+  "documents_partially_approved": 0,
+  "documents_pending": 45,
+  "harness_pass": 38,
+  "flags_total": 0,
+  "flags_open": 0,
+  "documents_with_open_flags": 0
+ },
+ "documents": [
+  {
+   "document_id": "Behavioral-Health-Workforce-Brief-2025",
+   "source": "pdfs/bhw.hrsa.gov/sites/default/files/bureau-health-workforce/data-research/Behavioral-Health-Workforce-Brief-2025.pdf",
+   "provenance": {
+    "source_url": "https://bhw.hrsa.gov/sites/default/files/bureau-health-workforce/data-research/Behavioral-Health-Workforce-Brief-2025.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "e7481e5503cb8c4294dd6087308afa3ab52703dfbbfce7b4e4b7a7a22235fab9",
+    "source_bytes": 178010,
+    "source_modified": "2026-09-20T22:17:29+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 25.1.5",
+     "creator": "Acrobat PDFMaker 25 for Word",
+     "creationDate": "D:20251215132830-05'00'",
+     "modDate": "D:20251215140606-05'00'",
+     "title": "State of the Behavioral Health Workforce, 2025"
+    },
+    "pages": 21,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/Behavioral-Health-Workforce-Brief-2025.json",
+     "sha256": "95fe182df9dc50cd5d258a7b0f048c3d55927a218a4585335c868f46f7614c74",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/Behavioral-Health-Workforce-Brief-2025.html",
+     "sha256": "27427ecb321bd29a35acb14750a1281c89e5ca9e2eacfdada018661402517d9a"
+    },
+    "processed_at": "2026-12-01T06:58:42+00:00",
+    "processing_time": {
+     "wall_s": 7.825,
+     "cpu_s": 7.37,
+     "parse_s": 3.788,
+     "render_s": 3.684,
+     "check_s": 0.351,
+     "pages": 21,
+     "s_per_page": 0.3726,
+     "recorded_at": "2026-12-01T06:56:38+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 228,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 21,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "ICER_2025_Launch-Price-and-Access-Final-Report_For-Publication",
+   "source": "pdfs/icer.org/wp-content/uploads/2025/10/ICER_2025_Launch-Price-and-Access-Final-Report_For-Publication.pdf",
+   "provenance": {
+    "source_url": "https://icer.org/wp-content/uploads/2025/10/ICER_2025_Launch-Price-and-Access-Final-Report_For-Publication.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "172dba7030184c526b3fb7e7360d6828288e07838a90df465fd901c2a6ddfab9",
+    "source_bytes": 2827671,
+    "source_modified": "2026-09-20T22:55:12+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 20.5.73",
+     "creator": "Acrobat PDFMaker 20 for Word",
+     "creationDate": "D:20251024133659-04'00'",
+     "modDate": "D:20251024135211-04'00'",
+     "title": ""
+    },
+    "pages": 118,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/ICER_2025_Launch-Price-and-Access-Final-Report_For-Publication.json",
+     "sha256": "999b8900d6790b52088a1f7b5efbc43dbed960aa6a82ef6078c1eafe36ecb1f8",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/ICER_2025_Launch-Price-and-Access-Final-Report_For-Publication.html",
+     "sha256": "e15c6c4c99440836b334fdd2204bcfb0b8461af153dfc2912cc9f12c980fc9ba"
+    },
+    "processed_at": "2026-12-01T06:58:28+00:00",
+    "processing_time": {
+     "wall_s": 5.92,
+     "cpu_s": 5.636,
+     "parse_s": 3.17,
+     "render_s": 1.272,
+     "check_s": 1.469,
+     "pages": 118,
+     "s_per_page": 0.0502,
+     "recorded_at": "2026-12-01T06:56:35+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9829,
+    "min_word_order": 0.9565,
+    "blocks": 1636,
+    "images": 17,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     12,
+     26,
+     31,
+     32,
+     35,
+     36,
+     37,
+     38,
+     43,
+     49,
+     52,
+     80,
+     81,
+     82,
+     84,
+     90,
+     91,
+     93,
+     94,
+     95,
+     96,
+     97,
+     99,
+     103,
+     104,
+     107,
+     117
+    ],
+    "character_metric_pages": [
+     39,
+     109
+    ]
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 118,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93,
+     94,
+     95,
+     96,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     108,
+     109,
+     110,
+     111,
+     112,
+     113,
+     114,
+     115,
+     116,
+     117,
+     118
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "The-Pandemic-Effect_Survey-Brief_FINAL",
+   "source": "pdfs/iwpr.org/wp-content/uploads/2022/03/The-Pandemic-Effect_Survey-Brief_FINAL.pdf",
+   "provenance": {
+    "source_url": "https://iwpr.org/wp-content/uploads/2022/03/The-Pandemic-Effect_Survey-Brief_FINAL.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "a170e70c44722dd218979e82285095c168c1ff4959bf3d4ff38e74f7eade8d21",
+    "source_bytes": 522369,
+    "source_modified": "2026-09-20T22:53:50+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.5",
+     "creator": "Adobe InDesign 17.1 (Windows)",
+     "creationDate": "D:20220304123441-05'00'",
+     "modDate": "D:20220304141017-05'00'",
+     "title": ""
+    },
+    "pages": 9,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/The-Pandemic-Effect_Survey-Brief_FINAL.json",
+     "sha256": "b8fa8bce67e55e8f32a75cef6a4756698ddddead6f987ea2367ead91616b7364",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/The-Pandemic-Effect_Survey-Brief_FINAL.html",
+     "sha256": "6045423bd0c4489a9ed09ea076130db2c92b461a8e3d70d322ea75c45b5859ab"
+    },
+    "processed_at": "2026-12-01T06:58:24+00:00",
+    "processing_time": {
+     "wall_s": 0.595,
+     "cpu_s": 0.537,
+     "parse_s": 0.342,
+     "render_s": 0.127,
+     "check_s": 0.124,
+     "pages": 9,
+     "s_per_page": 0.0662,
+     "recorded_at": "2026-12-01T06:56:31+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 240,
+    "images": 4,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 9,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "WEF_Blueprint_to_Close_the_Women%E2%80%99s_Health_Gap_2025",
+   "source": "pdfs/reports.weforum.org/docs/WEF_Blueprint_to_Close_the_Women%E2%80%99s_Health_Gap_2025.pdf",
+   "provenance": {
+    "source_url": "https://reports.weforum.org/docs/WEF_Blueprint_to_Close_the_Women%E2%80%99s_Health_Gap_2025.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "c98d0cf80c46f4ffb893eeb089a41fbe8b39fdaaaa5e2d992780a1914ac84263",
+    "source_bytes": 1794717,
+    "source_modified": "2026-09-20T22:17:17+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.1 (Macintosh)",
+     "creationDate": "D:20250129093303Z",
+     "modDate": "D:20250129112557+01'00'",
+     "title": ""
+    },
+    "pages": 62,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/WEF_Blueprint_to_Close_the_Women%E2%80%99s_Health_Gap_2025.json",
+     "sha256": "b916e41ea0bc51f43839ed9a87da7e4063686bdf2262aad0c86324d9cf52c55b",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/WEF_Blueprint_to_Close_the_Women%E2%80%99s_Health_Gap_2025.html",
+     "sha256": "12b9f57f2d04b80838b31781c2324b98f9878729de3d6e0ebfd436dabb18e2c6"
+    },
+    "processed_at": "2026-12-01T06:58:57+00:00",
+    "processing_time": {
+     "wall_s": 20.989,
+     "cpu_s": 19.956,
+     "parse_s": 10.331,
+     "render_s": 9.644,
+     "check_s": 1.008,
+     "pages": 62,
+     "s_per_page": 0.3385,
+     "recorded_at": "2026-12-01T06:56:59+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p53: word recall 0.974 < 0.98",
+     "p53: word precision 0.974 < 0.98",
+     "p54: word recall 0.968 < 0.98",
+     "p54: word precision 0.968 < 0.98",
+     "p55: word recall 0.978 < 0.98",
+     "p55: word precision 0.978 < 0.98",
+     "p57: word recall 0.973 < 0.98",
+     "p57: word precision 0.973 < 0.98",
+     "p59: word recall 0.974 < 0.98",
+     "p59: word precision 0.974 < 0.98",
+     "p60: word recall 0.978 < 0.98",
+     "p60: word precision 0.978 < 0.98"
+    ],
+    "min_word_recall": 0.968,
+    "min_word_precision": 0.968,
+    "min_word_order": 0.968,
+    "blocks": 1217,
+    "images": 18,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 62,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "hhs-consolidation-health-care-markets-rfi-response-report",
+   "source": "pdfs/www.hhs.gov/sites/default/files/hhs-consolidation-health-care-markets-rfi-response-report.pdf",
+   "provenance": {
+    "source_url": "https://www.hhs.gov/sites/default/files/hhs-consolidation-health-care-markets-rfi-response-report.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "8a6f974955333eb22172f323affd5a19f453aae63abad4712331a1bbbe581bf3",
+    "source_bytes": 1101804,
+    "source_modified": "2026-09-20T22:55:05+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 24.5.96",
+     "creator": "Acrobat PDFMaker 24 for Word",
+     "creationDate": "D:20250113130420-05'00'",
+     "modDate": "D:20250113233424-05'00'",
+     "title": "Consolidation in Health Care Markets RFI Response"
+    },
+    "pages": 37,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/hhs-consolidation-health-care-markets-rfi-response-report.json",
+     "sha256": "0ee0aa2804fe10d329eb4135b436b7b1a1315ff737528f12d01f0dbc1b94edd3",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/hhs-consolidation-health-care-markets-rfi-response-report.html",
+     "sha256": "948a40f6f32fcb9fa43fceae0902e987423e74b97309137829c91c8853295a61"
+    },
+    "processed_at": "2026-12-01T06:58:32+00:00",
+    "processing_time": {
+     "wall_s": 9.01,
+     "cpu_s": 8.46,
+     "parse_s": 4.647,
+     "render_s": 3.714,
+     "check_s": 0.647,
+     "pages": 37,
+     "s_per_page": 0.2435,
+     "recorded_at": "2026-12-01T06:56:47+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p34: word recall 0.953 < 0.98",
+     "p34: word precision 0.953 < 0.98"
+    ],
+    "min_word_recall": 0.9532,
+    "min_word_precision": 0.9532,
+    "min_word_order": 0.9532,
+    "blocks": 320,
+    "images": 7,
+    "ocr_pages": [
+     24
+    ],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 36,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37
+    ],
+    "pages_without_html_needing_ocr": [
+     24
+    ],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "wf2290424-ohb-nurseline-wp",
+   "source": "pdfs/www.optum.com/content/dam/optum3/optum/en/resources/white-papers/wf2290424-ohb-nurseline-wp.pdf",
+   "provenance": {
+    "source_url": "https://www.optum.com/content/dam/optum3/optum/en/resources/white-papers/wf2290424-ohb-nurseline-wp.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "0e6dcfcb3893808b059e542ea224e41466f43c9db3b383c872f5345dc0020f34",
+    "source_bytes": 245841,
+    "source_modified": "2026-09-20T22:55:08+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 15.0",
+     "creator": "Adobe InDesign CC 13.1 (Macintosh)",
+     "creationDate": "D:20200422115142-05'00'",
+     "modDate": "D:20200422115143-05'00'",
+     "title": ""
+    },
+    "pages": 3,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/wf2290424-ohb-nurseline-wp.json",
+     "sha256": "5902b775466efc7429ede61f51dcc763c1ed9974072823d87eb245517e332750",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/wf2290424-ohb-nurseline-wp.html",
+     "sha256": "b66ce71940b7b38916c63e70f171e266c8e4fed8f8a19f714c0ecb4d5a93f194"
+    },
+    "processed_at": "2026-12-01T06:58:24+00:00",
+    "processing_time": {
+     "wall_s": 0.163,
+     "cpu_s": 0.159,
+     "parse_s": 0.058,
+     "render_s": 0.043,
+     "check_s": 0.061,
+     "pages": 3,
+     "s_per_page": 0.0545,
+     "recorded_at": "2026-12-01T06:56:40+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 89,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 3,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "MI-FORVIS-Report_Final",
+   "source": "pdfs/www.themanufacturinginstitute.org/wp-content/uploads/2023/08/MI-FORVIS-Report_Final.pdf",
+   "provenance": {
+    "source_url": "https://www.themanufacturinginstitute.org/wp-content/uploads/2023/08/MI-FORVIS-Report_Final.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "b63971748b03a3cfa623066897fb84d40e47611b200a67c94f5add8fb7af1552",
+    "source_bytes": 1606546,
+    "source_modified": "2026-09-20T22:17:09+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 18.3 (Macintosh)",
+     "creationDate": "D:20230824162352-04'00'",
+     "modDate": "D:20230901110051-04'00'",
+     "title": ""
+    },
+    "pages": 36,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/MI-FORVIS-Report_Final.json",
+     "sha256": "173ae3c37e23f2c6fb4288f8d53d0b51e356697a9a70341b975267a017767ab1",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/MI-FORVIS-Report_Final.html",
+     "sha256": "07106160dc62a52d03d5496631e327c8418a26eb1d34b1e6cd2fe6d409d24e86"
+    },
+    "processed_at": "2026-12-01T06:58:14+00:00",
+    "processing_time": {
+     "wall_s": 2.423,
+     "cpu_s": 2.267,
+     "parse_s": 0.865,
+     "render_s": 1.075,
+     "check_s": 0.48,
+     "pages": 36,
+     "s_per_page": 0.0673,
+     "recorded_at": "2026-12-01T06:56:33+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9983,
+    "min_word_precision": 0.9983,
+    "min_word_order": 1.0,
+    "blocks": 703,
+    "images": 12,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     5,
+     13,
+     16,
+     19,
+     22,
+     24
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 36,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "retirement-in-the-usa-workforce-outlook-survey-report-2025",
+   "source": "pdfs/www.transamericainstitute.org/docs/research/workforce/retirement-in-the-usa-workforce-outlook-survey-report-2025.pdf",
+   "provenance": {
+    "source_url": "https://www.transamericainstitute.org/docs/research/workforce/retirement-in-the-usa-workforce-outlook-survey-report-2025.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "8ae88021b6d04054904039360f1bdff7eafe505b1119a89d7e31f8478771ddd5",
+    "source_bytes": 1652867,
+    "source_modified": "2026-09-20T22:17:44+00:00",
+    "pdf_metadata": {
+     "producer": "Microsoft® PowerPoint® for Microsoft 365",
+     "creator": "Microsoft® PowerPoint® for Microsoft 365",
+     "creationDate": "D:20250305143238-08'00'",
+     "modDate": "D:20250305143238-08'00'",
+     "title": "Retirement in the USA: The Outlook of the Workforce | 25th Annual Transamerica Retirement Survey"
+    },
+    "pages": 98,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/retirement-in-the-usa-workforce-outlook-survey-report-2025.json",
+     "sha256": "e167c8204a5dbc2667f9e745bc5d25ef05de8ef2578fcb1841e44126fa8e6f32",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/retirement-in-the-usa-workforce-outlook-survey-report-2025.html",
+     "sha256": "9ef5645d6e92b7efd5dab7e65bd508441b9f1f45bacdea54f4adf70fb79d3ea6"
+    },
+    "processed_at": "2026-12-01T06:58:35+00:00",
+    "processing_time": {
+     "wall_s": 3.372,
+     "cpu_s": 3.137,
+     "parse_s": 1.581,
+     "render_s": 0.764,
+     "check_s": 1.021,
+     "pages": 98,
+     "s_per_page": 0.0344,
+     "recorded_at": "2026-12-01T06:56:36+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p84: word order 0.944 < 0.95",
+     "p86: word order 0.930 < 0.95",
+     "p88: word order 0.948 < 0.95"
+    ],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.9303,
+    "blocks": 1617,
+    "images": 123,
+    "ocr_pages": [
+     43,
+     52,
+     95,
+     98
+    ],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     34,
+     35,
+     37,
+     39,
+     40,
+     41,
+     44,
+     54,
+     68,
+     72,
+     75,
+     78,
+     82,
+     83,
+     90,
+     91
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 94,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93,
+     94,
+     96,
+     97
+    ],
+    "pages_without_html_needing_ocr": [
+     43,
+     52,
+     95,
+     98
+    ],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "CO-CHP-Network-Report-Q1-Y22-23",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-CHP-Network-Report-Q1-Y22-23.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/CO-CHP-Network-Report-Q1-Y22-23.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "7f176c7025a150fa45ebf21e114b38ac3471f82141e78660cd7322cbd9883e00",
+    "source_bytes": 946882,
+    "source_modified": "2026-09-20T22:20:34+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 22.1.149",
+     "creator": "Acrobat PDFMaker 22 for Word",
+     "creationDate": "D:20230303130838-07'00'",
+     "modDate": "D:20230303130854-07'00'",
+     "title": "CO Network Adequacy Quarterly Report"
+    },
+    "pages": 21,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/CO-CHP-Network-Report-Q1-Y22-23.json",
+     "sha256": "ca383e80e0eba359abf108aa0baa61c54075b8bb2016f37efaacd4bc5a9263ea",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/CO-CHP-Network-Report-Q1-Y22-23.html",
+     "sha256": "b29833281409ffbaedbc2d0a85835b7bfbbf62db40eddbcbf632ab91180e3286"
+    },
+    "processed_at": "2026-12-01T06:58:22+00:00",
+    "processing_time": {
+     "wall_s": 0.787,
+     "cpu_s": 0.737,
+     "parse_s": 0.363,
+     "render_s": 0.149,
+     "check_s": 0.274,
+     "pages": 21,
+     "s_per_page": 0.0375,
+     "recorded_at": "2026-12-01T06:56:48+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 313,
+    "images": 56,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     3,
+     19
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 21,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "CO-PRIME-RAE-CHP-Quality-Improvement-Report",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-PRIME-RAE-CHP-Quality-Improvement-Report.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/CO-PRIME-RAE-CHP-Quality-Improvement-Report.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "e6f53a21087f17730b7497f3f7d0d4ce75e4685a7885d33f81fdf08dc0c68c7b",
+    "source_bytes": 1895994,
+    "source_modified": "2026-09-20T22:20:44+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 25.1.213",
+     "creator": "Acrobat PDFMaker 25 for Word",
+     "creationDate": "D:20260501141017-06'00'",
+     "modDate": "D:20260501141023-06'00'",
+     "title": ""
+    },
+    "pages": 22,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/CO-PRIME-RAE-CHP-Quality-Improvement-Report.json",
+     "sha256": "dd15ab3d8a1ee6efb9cf6e0460265a968d5421a29ba49407989cdd97d81fa870",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/CO-PRIME-RAE-CHP-Quality-Improvement-Report.html",
+     "sha256": "20bccb8ed08938035b1528e5d9c3f094b36711ccf6e315c02c36193b4d59d9bc"
+    },
+    "processed_at": "2026-12-01T06:59:01+00:00",
+    "processing_time": {
+     "wall_s": 1.284,
+     "cpu_s": 1.194,
+     "parse_s": 0.599,
+     "render_s": 0.323,
+     "check_s": 0.361,
+     "pages": 22,
+     "s_per_page": 0.0584,
+     "recorded_at": "2026-12-01T06:56:40+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 236,
+    "images": 27,
+    "ocr_pages": [
+     20
+    ],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 21,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     21,
+     22
+    ],
+    "pages_without_html_needing_ocr": [
+     20
+    ],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "CO-RAE-Annual-Quality-Report",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO/CO-RAE-Annual-Quality-Report.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/CO/CO-RAE-Annual-Quality-Report.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "e6f53a21087f17730b7497f3f7d0d4ce75e4685a7885d33f81fdf08dc0c68c7b",
+    "source_bytes": 1895994,
+    "source_modified": "2026-09-20T22:20:24+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 25.1.213",
+     "creator": "Acrobat PDFMaker 25 for Word",
+     "creationDate": "D:20260501141017-06'00'",
+     "modDate": "D:20260501141023-06'00'",
+     "title": ""
+    },
+    "pages": 22,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/CO-RAE-Annual-Quality-Report.json",
+     "sha256": "69d3f1e4314c9098bd84520f46fd8623b4aabc879a0a549201c847e2d2461512",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/CO-RAE-Annual-Quality-Report.html",
+     "sha256": "8fe5d260633fbde4468c1d599e0c66695cc5828f71b14d8151dda6aa05c356b8"
+    },
+    "processed_at": "2026-12-01T06:58:26+00:00",
+    "processing_time": {
+     "wall_s": 1.16,
+     "cpu_s": 1.115,
+     "parse_s": 0.55,
+     "render_s": 0.293,
+     "check_s": 0.314,
+     "pages": 22,
+     "s_per_page": 0.0527,
+     "recorded_at": "2026-12-01T06:56:46+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 236,
+    "images": 27,
+    "ocr_pages": [
+     20
+    ],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 21,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     21,
+     22
+    ],
+    "pages_without_html_needing_ocr": [
+     20
+    ],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "FL-Private-Duty-Nursing-Services-Time-Reporting",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL-Private-Duty-Nursing-Services-Time-Reporting.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/misc/FL-Private-Duty-Nursing-Services-Time-Reporting.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "4ff0f608370dd2ee838f939f95f8fbbbda03aee05cb6bc94130e439e6c3ce627",
+    "source_bytes": 412444,
+    "source_modified": "2026-09-20T22:21:26+00:00",
+    "pdf_metadata": {
+     "producer": "Microsoft® Word for Microsoft 365",
+     "creator": "Microsoft® Word for Microsoft 365",
+     "creationDate": "D:20230928124954-04'00'",
+     "modDate": "D:20230928130725-04'00'",
+     "title": "Word-template"
+    },
+    "pages": 1,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/FL-Private-Duty-Nursing-Services-Time-Reporting.json",
+     "sha256": "dbc4514f6c43d91c634fec2eec7c413f8af50982cfc78b1bdf90b6bd74836d79",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/FL-Private-Duty-Nursing-Services-Time-Reporting.html",
+     "sha256": "2fad781b317f5e446099d5c4ae1f7e34388d74d205b0a5297509e299bb1a66ed"
+    },
+    "processed_at": "2026-12-01T06:58:26+00:00",
+    "processing_time": {
+     "wall_s": 0.039,
+     "cpu_s": 0.038,
+     "parse_s": 0.023,
+     "render_s": 0.01,
+     "check_s": 0.006,
+     "pages": 1,
+     "s_per_page": 0.0394,
+     "recorded_at": "2026-12-01T06:56:39+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 18,
+    "images": 3,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 1,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "real-appeal-employer-case-study-slide",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/real-appeal-employer-case-study-slide.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/real-appeal-employer-case-study-slide.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "c5d786e1f5813a8c62ab25a5150be9e4e65f793478061028a72464b82ad54c43",
+    "source_bytes": 142178,
+    "source_modified": "2026-09-20T22:17:56+00:00",
+    "pdf_metadata": {
+     "producer": "Microsoft® PowerPoint® for Microsoft 365",
+     "creator": "Microsoft® PowerPoint® for Microsoft 365",
+     "creationDate": "D:20230223150247-06'00'",
+     "modDate": "D:20230223142517-07'00'",
+     "title": "Health Management | Real Appeal - Employer slide"
+    },
+    "pages": 1,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/real-appeal-employer-case-study-slide.json",
+     "sha256": "5a465f31789507f84825e2bb19877cfd48360d0c3a33288654fad5d6ef468a7c",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/real-appeal-employer-case-study-slide.html",
+     "sha256": "253b9dc2d7f6f24244991011a90d3f7b6dd9e8f36cc75f38b69f0987b3b96dfb"
+    },
+    "processed_at": "2026-12-01T06:58:45+00:00",
+    "processing_time": {
+     "wall_s": 0.055,
+     "cpu_s": 0.052,
+     "parse_s": 0.015,
+     "render_s": 0.033,
+     "check_s": 0.006,
+     "pages": 1,
+     "s_per_page": 0.0547,
+     "recorded_at": "2026-12-01T06:56:43+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.9545,
+    "blocks": 13,
+    "images": 4,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 1,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "trimester-member-experience-behavioral-white-paper",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/trimester-member-experience-behavioral-white-paper.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/trimester-member-experience-behavioral-white-paper.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "55a1c40688bc145975adacdc3934928d5bfb755afb31d2038926651d7983ee32",
+    "source_bytes": 1542391,
+    "source_modified": "2026-09-20T22:46:44+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.3 (Macintosh)",
+     "creationDate": "D:20240502211746Z",
+     "modDate": "D:20240502214919Z",
+     "title": "EI211194087_Whole-Person-Health-Behavioral-Support_Article"
+    },
+    "pages": 7,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/trimester-member-experience-behavioral-white-paper.json",
+     "sha256": "5916cea403d0b7463b669bbcfc082740505169482e5dd8772b62e97800658e47",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/trimester-member-experience-behavioral-white-paper.html",
+     "sha256": "6837c62bd9801e5e2f793a951eb1deb4710ff1a24b4d24ae58320a93a0c710b0"
+    },
+    "processed_at": "2026-12-01T06:59:07+00:00",
+    "processing_time": {
+     "wall_s": 0.712,
+     "cpu_s": 0.674,
+     "parse_s": 0.348,
+     "render_s": 0.164,
+     "check_s": 0.198,
+     "pages": 7,
+     "s_per_page": 0.1018,
+     "recorded_at": "2026-12-01T06:56:50+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9971,
+    "min_word_precision": 0.9971,
+    "min_word_order": 0.9971,
+    "blocks": 122,
+    "images": 3,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 7,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "UHC-College-Student-and-Graduate-BH-Report",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/UHC-College-Student-and-Graduate-BH-Report.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/UHC-College-Student-and-Graduate-BH-Report.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "ed8ccc9a753f41ea5f6ee2f9b6ceb0f2ee1cc41499c8fbbf330e91515c385655",
+    "source_bytes": 3514750,
+    "source_modified": "2026-09-20T22:17:44+00:00",
+    "pdf_metadata": {
+     "producer": "",
+     "creator": "Google",
+     "creationDate": "D:20260403160009-06'00'",
+     "modDate": "D:20260403160009-06'00'",
+     "title": "UHC 2025 Adult Behavioral Health Report - 04.03.26"
+    },
+    "pages": 24,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/UHC-College-Student-and-Graduate-BH-Report.json",
+     "sha256": "c4ed0bb8ec67b90206802ca6f36e0d378cc17f452b11b92a279073b397bff9f3",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/UHC-College-Student-and-Graduate-BH-Report.html",
+     "sha256": "0cc93600fb62c24c30638e08b920e8d000ae78c2b3f78c9910f7e6580b2cc409"
+    },
+    "processed_at": "2026-12-01T06:59:19+00:00",
+    "processing_time": {
+     "wall_s": 1.753,
+     "cpu_s": 1.66,
+     "parse_s": 0.624,
+     "render_s": 1.039,
+     "check_s": 0.089,
+     "pages": 24,
+     "s_per_page": 0.073,
+     "recorded_at": "2026-12-01T06:57:00+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p2: word order 0.848 < 0.95",
+     "p3: word order 0.935 < 0.95",
+     "p8: word order 0.935 < 0.95",
+     "p14: word order 0.949 < 0.95"
+    ],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.8485,
+    "blocks": 308,
+    "images": 69,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     4,
+     5,
+     11,
+     12,
+     13,
+     19,
+     21,
+     22
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 24,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "UHC-Young-Adult-and-College-Student-BH-Report",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/UHC-Young-Adult-and-College-Student-BH-Report.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/UHC-Young-Adult-and-College-Student-BH-Report.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "103b75c64f45ec62c5330cf0ec92222ed9e06952b6eb1a2e931e7a43c829b143",
+    "source_bytes": 2974299,
+    "source_modified": "2026-09-20T22:16:17+00:00",
+    "pdf_metadata": {
+     "producer": "",
+     "creator": "Google",
+     "creationDate": "D:20260421101155-04'00'",
+     "modDate": "D:20260421101155-04'00'",
+     "title": "UHC 2025 Adult Behavioral Health Report - 04.03.26"
+    },
+    "pages": 24,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/UHC-Young-Adult-and-College-Student-BH-Report.json",
+     "sha256": "225781e7fe38b2da793bf98f89bcee08156602fdfc03379c0e337895fdb1102c",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/UHC-Young-Adult-and-College-Student-BH-Report.html",
+     "sha256": "fe7e2b89496f7dd4b302e5a94cb43c0c156743f712b1aaa75bbb889eb38c1d92"
+    },
+    "processed_at": "2026-12-01T06:58:48+00:00",
+    "processing_time": {
+     "wall_s": 1.673,
+     "cpu_s": 1.607,
+     "parse_s": 0.576,
+     "render_s": 1.005,
+     "check_s": 0.091,
+     "pages": 24,
+     "s_per_page": 0.0697,
+     "recorded_at": "2026-12-01T06:56:57+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p2: word order 0.848 < 0.95",
+     "p3: word order 0.935 < 0.95",
+     "p8: word order 0.935 < 0.95",
+     "p14: word order 0.949 < 0.95"
+    ],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.8485,
+    "blocks": 310,
+    "images": 69,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     4,
+     5,
+     11,
+     12,
+     13,
+     19,
+     21,
+     22
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 24,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "costmgmt-white-paper",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/costmgmt-white-paper.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/costmgmt-white-paper.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "f0c510132e267fa1cb143972406c79139298bb30806958f49e01df14d81ac1f9",
+    "source_bytes": 83545,
+    "source_modified": "2026-09-20T22:16:22+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Macintosh)",
+     "creationDate": "D:20260311103600-05'00'",
+     "modDate": "D:20260311103600-05'00'",
+     "title": "EI21635040_Trimester-Cost-Management_White-Paper.indd"
+    },
+    "pages": 6,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/costmgmt-white-paper.json",
+     "sha256": "5f5f351d8821dfd8360fc025bba7feb4cf62e9755d0987e53f2dc533c6acb647",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/costmgmt-white-paper.html",
+     "sha256": "a79f7d7881630dbaa83c58c772735d6d503b9edc72deda3a86d9b7a039098097"
+    },
+    "processed_at": "2026-12-01T06:58:43+00:00",
+    "processing_time": {
+     "wall_s": 0.908,
+     "cpu_s": 0.892,
+     "parse_s": 0.435,
+     "render_s": 0.359,
+     "check_s": 0.113,
+     "pages": 6,
+     "s_per_page": 0.1514,
+     "recorded_at": "2026-12-01T06:56:55+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 128,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 6,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "data-capture-and-analysis-lay-the-foundation-for-innovation",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/data-capture-and-analysis-lay-the-foundation-for-innovation.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/data-capture-and-analysis-lay-the-foundation-for-innovation.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "2ebdbc0645575596b47bb1efa6b852fb96d236114583316340f0bbfc0905e03f",
+    "source_bytes": 5698580,
+    "source_modified": "2026-09-20T22:16:32+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.5 (Macintosh)",
+     "creationDate": "D:20251231202630Z",
+     "modDate": "D:20260102155253Z",
+     "title": "EI221713618_TL-Innovation-Leveraging-Data_Article_lr.pdf"
+    },
+    "pages": 4,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/data-capture-and-analysis-lay-the-foundation-for-innovation.json",
+     "sha256": "c1a0d939f483af344be7fbfca5fd3a261279e9bd6860d8cbe1826152f2a8743b",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/data-capture-and-analysis-lay-the-foundation-for-innovation.html",
+     "sha256": "e39ecc525999510f332541e88d1b0aa233f1ff973c33d5463e9521c6a3bdba60"
+    },
+    "processed_at": "2026-12-01T06:58:46+00:00",
+    "processing_time": {
+     "wall_s": 2.794,
+     "cpu_s": 2.729,
+     "parse_s": 1.407,
+     "render_s": 0.839,
+     "check_s": 0.545,
+     "pages": 4,
+     "s_per_page": 0.6984,
+     "recorded_at": "2026-12-01T06:56:55+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 60,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 4,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "digital-experience-article",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/digital-experience-article.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/digital-experience-article.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "6c406953691b5c2054045857bee035c8b4a5e9815590bb4909304da84abe8552",
+    "source_bytes": 1459445,
+    "source_modified": "2026-09-20T22:17:31+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.5 (Macintosh)",
+     "creationDate": "D:20260909132303-05'00'",
+     "modDate": "D:20260910113636-04'00'",
+     "title": "A better digital journey for a better benefits experience"
+    },
+    "pages": 4,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/digital-experience-article.json",
+     "sha256": "34a2bc7c9a64c31993ecb08c7a35073401de78edd05e00f66ab02c033e6541b3",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/digital-experience-article.html",
+     "sha256": "79471ccae92a7e6a258b2ef85b74ef352eaac643a5451b48788d8a679d8c7873"
+    },
+    "processed_at": "2026-12-01T06:59:21+00:00",
+    "processing_time": {
+     "wall_s": 0.755,
+     "cpu_s": 0.73,
+     "parse_s": 0.39,
+     "render_s": 0.194,
+     "check_s": 0.171,
+     "pages": 4,
+     "s_per_page": 0.1889,
+     "recorded_at": "2026-12-01T06:56:59+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.9564,
+    "blocks": 75,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 4,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "innovation-care-delivery-article",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/innovation-care-delivery-article.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/innovation-care-delivery-article.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "9a1e92df4b03c9d5ed2e2f1dc07e3d32baf02b8a514ad6d07304eeb8cdb5e053",
+    "source_bytes": 758281,
+    "source_modified": "2026-09-20T22:16:19+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.2 (Macintosh)",
+     "creationDate": "D:20250410200945Z",
+     "modDate": "D:20250410202417Z",
+     "title": "EI232546311_Tri3-Care-Delivery-Models_Article"
+    },
+    "pages": 3,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/innovation-care-delivery-article.json",
+     "sha256": "44d98c6de5e8ab5e983b71200ad0800921d92a795b95a211c3ce3b77ca082acf",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/innovation-care-delivery-article.html",
+     "sha256": "eebcceaf266cdeb9a6cf2d9c1f83f953e68c177dc4df9738ccba41afb4b4b8b9"
+    },
+    "processed_at": "2026-12-01T06:59:21+00:00",
+    "processing_time": {
+     "wall_s": 0.508,
+     "cpu_s": 0.501,
+     "parse_s": 0.249,
+     "render_s": 0.174,
+     "check_s": 0.084,
+     "pages": 3,
+     "s_per_page": 0.1694,
+     "recorded_at": "2026-12-01T06:56:54+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 56,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 3,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "innovation-strategic-collaboration-article",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/innovation-strategic-collaboration-article.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/innovation-strategic-collaboration-article.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "0647251f3c6c9b28719b83025f862ac1fb841558bf1c19d42211a694698a790f",
+    "source_bytes": 1200741,
+    "source_modified": "2026-09-20T22:17:21+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.0 (Macintosh)",
+     "creationDate": "D:20251230224631Z",
+     "modDate": "D:20251230224954Z",
+     "title": "EI221713619_TL-Innovation-Strategic-Collaboration_Article.pdf"
+    },
+    "pages": 4,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/innovation-strategic-collaboration-article.json",
+     "sha256": "ff3d6f944f862c41e4dcc2ae30e2fabc1c14eccc5572c550975def6b3fa5e3f6",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/innovation-strategic-collaboration-article.html",
+     "sha256": "2a1037ad51a3469b4af3949aeaa6c6b172feb938ef3066594a9153c8c6927617"
+    },
+    "processed_at": "2026-12-01T06:59:25+00:00",
+    "processing_time": {
+     "wall_s": 0.663,
+     "cpu_s": 0.644,
+     "parse_s": 0.335,
+     "render_s": 0.18,
+     "check_s": 0.147,
+     "pages": 4,
+     "s_per_page": 0.1659,
+     "recorded_at": "2026-12-01T06:57:06+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9978,
+    "min_word_precision": 0.9978,
+    "min_word_order": 0.9968,
+    "blocks": 61,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 4,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "member-exp-next-level-care-journeys-article",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/member-exp-next-level-care-journeys-article.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/member-exp-next-level-care-journeys-article.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "a5fd984e135e0ffd58a7708bbfdbb37288928060feb5110070aeea7dbf475952",
+    "source_bytes": 88731,
+    "source_modified": "2026-09-20T22:16:51+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Windows)",
+     "creationDate": "D:20260724130102-05'00'",
+     "modDate": "D:20260724143137-04'00'",
+     "title": ""
+    },
+    "pages": 5,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/member-exp-next-level-care-journeys-article.json",
+     "sha256": "667df10de8fe04f0780f6b0bfd7d37562496159d038769b95fbfbf9836fc3c7e",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/member-exp-next-level-care-journeys-article.html",
+     "sha256": "21eeb1b27f50869e332ebad589af1a5f0c88b17bb02839ead018cddc97f574ac"
+    },
+    "processed_at": "2026-12-01T06:58:53+00:00",
+    "processing_time": {
+     "wall_s": 1.115,
+     "cpu_s": 1.104,
+     "parse_s": 0.556,
+     "render_s": 0.469,
+     "check_s": 0.088,
+     "pages": 5,
+     "s_per_page": 0.2229,
+     "recorded_at": "2026-12-01T06:57:17+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.9974,
+    "blocks": 84,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 5,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "member-exp-womens-health-article",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/member-exp-womens-health-article.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/member-exp-womens-health-article.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "f3ed880fae0355f7ca70d7168a98ad8ebb06aec4d7432759a9c76f96b65c3b4d",
+    "source_bytes": 799097,
+    "source_modified": "2026-09-20T22:17:15+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Macintosh)",
+     "creationDate": "D:20260514212457Z",
+     "modDate": "D:20260515124115-04'00'",
+     "title": "Women’s health:supporting women at every stage"
+    },
+    "pages": 6,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/member-exp-womens-health-article.json",
+     "sha256": "5592a246f5a85e5c13291632048272ab81c7fa2135df543aa377cfb2c9c4fb32",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/member-exp-womens-health-article.html",
+     "sha256": "8da01127314ea989b325820a0387426f6e04e53f77b05229e749641d8cbd7625"
+    },
+    "processed_at": "2026-12-01T06:59:00+00:00",
+    "processing_time": {
+     "wall_s": 2.264,
+     "cpu_s": 2.164,
+     "parse_s": 1.13,
+     "render_s": 0.984,
+     "check_s": 0.149,
+     "pages": 6,
+     "s_per_page": 0.3774,
+     "recorded_at": "2026-12-01T06:57:12+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 115,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 6,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "member-experience-provider-role-article",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/member-experience-provider-role-article.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/member-experience-provider-role-article.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "45560bd60efa1fb076e275b3dfd8e65f703c8beb8f3ace009e475a113fb235d0",
+    "source_bytes": 1458073,
+    "source_modified": "2026-09-20T22:17:22+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.3 (Macintosh)",
+     "creationDate": "D:20250715215438Z",
+     "modDate": "D:20250826133644-05'00'",
+     "title": "EI232423788_TL-MemberExp-Provider-Role_Article_lr.pdf"
+    },
+    "pages": 4,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/member-experience-provider-role-article.json",
+     "sha256": "e64d652f23557b6e2e15fd994b763fa150d7d3a695875859fb3340a820701fa8",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/member-experience-provider-role-article.html",
+     "sha256": "421c5ea11263357b209343f7774c2363c5fdf5687ad5de282c867e50ea9d4d26"
+    },
+    "processed_at": "2026-12-01T06:59:41+00:00",
+    "processing_time": {
+     "wall_s": 1.066,
+     "cpu_s": 1.017,
+     "parse_s": 0.514,
+     "render_s": 0.381,
+     "check_s": 0.17,
+     "pages": 4,
+     "s_per_page": 0.2664,
+     "recorded_at": "2026-12-01T06:57:10+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 71,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 4,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "power-of-choice-article",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/power-of-choice-article.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/power-of-choice-article.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "97a52da4153ce5d64bf9930279e96f3d6835772bccd885f7431665ccc2075048",
+    "source_bytes": 1608177,
+    "source_modified": "2026-09-20T22:16:38+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.4 (Macintosh)",
+     "creationDate": "D:20260813200546Z",
+     "modDate": "D:20260824093025-04'00'",
+     "title": "Championing employee choice for better benefits experiences"
+    },
+    "pages": 4,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/power-of-choice-article.json",
+     "sha256": "217b135847ad19fdd001f563463be6dc65c8ba0c2efb12685eaca4b5e0ed15c2",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/power-of-choice-article.html",
+     "sha256": "cf6d6a2cdc31746b7fe190f435a2360c4d778f4c015970c587dbbe8d0a9362be"
+    },
+    "processed_at": "2026-12-01T06:59:11+00:00",
+    "processing_time": {
+     "wall_s": 1.341,
+     "cpu_s": 1.241,
+     "parse_s": 0.681,
+     "render_s": 0.489,
+     "check_s": 0.169,
+     "pages": 4,
+     "s_per_page": 0.3352,
+     "recorded_at": "2026-12-01T06:57:22+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p3: word order 0.948 < 0.95"
+    ],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.948,
+    "blocks": 61,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 4,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "thought-leadership-cost-management-glp1-article",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/thought-leadership-cost-management-glp1-article.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/thought-leadership-cost-management-glp1-article.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "d82c153e28dd0975c19b54d28ab8458fe0ac71c124332a5a57ac7dff52872412",
+    "source_bytes": 1450926,
+    "source_modified": "2026-09-20T22:16:33+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.5 (Macintosh)",
+     "creationDate": "D:20251009182638Z",
+     "modDate": "D:20251009183652Z",
+     "title": "EI243527526_TL-CostMgmt-GLP-1_Article.indd"
+    },
+    "pages": 3,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/thought-leadership-cost-management-glp1-article.json",
+     "sha256": "2f5f6c4cdb7e3b9112fffda5c58c1937c5534450f012672700337d5c148f29b7",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/thought-leadership-cost-management-glp1-article.html",
+     "sha256": "f2d55edb19cdae081d6fbbbd7d5bf5e8e8a87000463f658d05151f6da6f606e2"
+    },
+    "processed_at": "2026-12-01T06:59:16+00:00",
+    "processing_time": {
+     "wall_s": 1.605,
+     "cpu_s": 1.489,
+     "parse_s": 0.788,
+     "render_s": 0.615,
+     "check_s": 0.2,
+     "pages": 3,
+     "s_per_page": 0.535,
+     "recorded_at": "2026-12-01T06:57:23+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 66,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 3,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "thought-leadership-member-experience-aging-workforces-article",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/thought-leadership-member-experience-aging-workforces-article.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/thought-leadership-member-experience-aging-workforces-article.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "a41a4a2a4edb5d81919d1032906c0a6103963209c0a439ffb6812c6dd8b7e677",
+    "source_bytes": 581945,
+    "source_modified": "2026-09-20T22:17:43+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Windows)",
+     "creationDate": "D:20260622142047-05'00'",
+     "modDate": "D:20260622144634-05'00'",
+     "title": ""
+    },
+    "pages": 5,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/thought-leadership-member-experience-aging-workforces-article.json",
+     "sha256": "d8c48e069514aa83f91c782a8a5377c70b2dc91bc131d0c27a2168bcd36e202c",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/thought-leadership-member-experience-aging-workforces-article.html",
+     "sha256": "735dd900369dcf60fc49010592bfdcdab3a3e84387c93c17d3812997875d151d"
+    },
+    "processed_at": "2026-12-01T06:59:22+00:00",
+    "processing_time": {
+     "wall_s": 1.882,
+     "cpu_s": 1.824,
+     "parse_s": 0.959,
+     "render_s": 0.801,
+     "check_s": 0.121,
+     "pages": 5,
+     "s_per_page": 0.3765,
+     "recorded_at": "2026-12-01T06:57:25+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9856,
+    "min_word_precision": 0.9856,
+    "min_word_order": 0.9808,
+    "blocks": 70,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     3
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 5,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "thought-leadership-member-experience-health-family-centric-cenefits-article-lr",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/thought-leadership-member-experience-health-family-centric-cenefits-article-lr.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/thought-leadership-member-experience-health-family-centric-cenefits-article-lr.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "b3c1e60904ee9a6d18ef0a10869e2ed8649f111a08d21fdc45b86e81d45f6f8a",
+    "source_bytes": 3268609,
+    "source_modified": "2026-09-20T22:17:01+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Windows)",
+     "creationDate": "D:20260625191612Z",
+     "modDate": "D:20260626102559-04'00'",
+     "title": "How family-focused benefits support employee well-being"
+    },
+    "pages": 6,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/thought-leadership-member-experience-health-family-centric-cenefits-article-lr.json",
+     "sha256": "147bd2741ef96e612a04d9e941427a26e1957e8ce6a585cc3f75132d9c3c6cd1",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/thought-leadership-member-experience-health-family-centric-cenefits-article-lr.html",
+     "sha256": "1e334d8c4b217363970538c9f4990caf21df8005c652c339390b0ed1bc14a745"
+    },
+    "processed_at": "2026-12-01T06:59:57+00:00",
+    "processing_time": {
+     "wall_s": 4.063,
+     "cpu_s": 3.86,
+     "parse_s": 2.033,
+     "render_s": 1.637,
+     "check_s": 0.392,
+     "pages": 6,
+     "s_per_page": 0.6772,
+     "recorded_at": "2026-12-01T06:57:32+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 0.9975,
+    "min_word_precision": 0.9975,
+    "min_word_order": 0.9747,
+    "blocks": 90,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 6,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "thought-leadership-member-experience-white-paper_lr",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/thought-leadership-member-experience-white-paper_lr.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/thought-leadership-member-experience-white-paper_lr.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "ed0096911ff12d57d7cb340452f195737db683b0e7417651a085d13af44e1dbc",
+    "source_bytes": 127622,
+    "source_modified": "2026-09-20T22:17:16+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.4 (Macintosh)",
+     "creationDate": "D:20260812012624+05'30'",
+     "modDate": "D:20260812012624+05'30'",
+     "title": "EI221607784_TL_MemberExp_White-Paper"
+    },
+    "pages": 7,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/thought-leadership-member-experience-white-paper_lr.json",
+     "sha256": "561a247dc049bd75b4f57e5b27536e3265f72e8417925c1679b733a6f4261b60",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/thought-leadership-member-experience-white-paper_lr.html",
+     "sha256": "dd7d9635c41bc2be6a6dd05636d801e820b44d284e58aeaaf2f341fc3458f148"
+    },
+    "processed_at": "2026-12-01T06:59:23+00:00",
+    "processing_time": {
+     "wall_s": 1.471,
+     "cpu_s": 1.438,
+     "parse_s": 0.733,
+     "render_s": 0.629,
+     "check_s": 0.107,
+     "pages": 7,
+     "s_per_page": 0.2101,
+     "recorded_at": "2026-12-01T06:57:33+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 133,
+    "images": 2,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 7,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "tl-costmgmt-pharmacy-costs-article-lr",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-costmgmt-pharmacy-costs-article-lr.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-costmgmt-pharmacy-costs-article-lr.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "2694015e7c637dfbc35904b74d32da2ee4e0ff49e78f35558a26ba4ea9c89a9b",
+    "source_bytes": 2977198,
+    "source_modified": "2026-09-20T22:17:25+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.5 (Macintosh)",
+     "creationDate": "D:20250918111858-05'00'",
+     "modDate": "D:20250918111859-05'00'",
+     "title": "EI232140150_TL-CostMgmt_Pharmacy-Costs_Article.indd"
+    },
+    "pages": 4,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/tl-costmgmt-pharmacy-costs-article-lr.json",
+     "sha256": "7a12fd0ca031449f4daffceb92b2c91d1abc4e351444acc66e05ab5618b00293",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/tl-costmgmt-pharmacy-costs-article-lr.html",
+     "sha256": "9915c9fe8bed0d75dcbac8230b8610a589dd009fafbb58b51c5e5326f02a968f"
+    },
+    "processed_at": "2026-12-01T06:59:58+00:00",
+    "processing_time": {
+     "wall_s": 1.152,
+     "cpu_s": 1.122,
+     "parse_s": 0.563,
+     "render_s": 0.258,
+     "check_s": 0.33,
+     "pages": 4,
+     "s_per_page": 0.288,
+     "recorded_at": "2026-12-01T06:57:45+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.9972,
+    "blocks": 72,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     3
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 4,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "tl-costmgmt-spousal-cost-impact-article-lr",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-costmgmt-spousal-cost-impact-article-lr.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-costmgmt-spousal-cost-impact-article-lr.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "e0ee1328f4b809ba50ae40861c8af219cdcfc1cdb99db28cd2f68d550ba22322",
+    "source_bytes": 1475182,
+    "source_modified": "2026-09-20T22:17:38+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Windows)",
+     "creationDate": "D:20260625194938Z",
+     "modDate": "D:20260625195736Z",
+     "title": ""
+    },
+    "pages": 4,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/tl-costmgmt-spousal-cost-impact-article-lr.json",
+     "sha256": "7e1408e7bfd00bbc0065d7e1fe09df9989d2f18e63a0c59256f54a27a4a818c0",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/tl-costmgmt-spousal-cost-impact-article-lr.html",
+     "sha256": "8fc084c26f0bbdd2d056fb13c3748e6692c7f7e1c246f3299a6bbee418ccd344"
+    },
+    "processed_at": "2026-12-01T06:59:57+00:00",
+    "processing_time": {
+     "wall_s": 0.652,
+     "cpu_s": 0.634,
+     "parse_s": 0.332,
+     "render_s": 0.182,
+     "check_s": 0.137,
+     "pages": 4,
+     "s_per_page": 0.163,
+     "recorded_at": "2026-12-01T06:57:26+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.9945,
+    "blocks": 44,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     3
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 4,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "tl-member-exp-driving-wellness-article-lr",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-member-exp-driving-wellness-article-lr.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-member-exp-driving-wellness-article-lr.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "50996db0c5f7c2e4ff8f9c202d06a80f6a01ae4693db6c58f1daa98b319e11e3",
+    "source_bytes": 1218640,
+    "source_modified": "2026-09-20T22:17:46+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Macintosh)",
+     "creationDate": "D:20260423210029Z",
+     "modDate": "D:20260429113451-04'00'",
+     "title": "Turn wellness investments into real results"
+    },
+    "pages": 4,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/tl-member-exp-driving-wellness-article-lr.json",
+     "sha256": "7086bc7ff556da2c2332b3ba04df85a648299516b8013afe1f6d176e5ce5b422",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/tl-member-exp-driving-wellness-article-lr.html",
+     "sha256": "22f29d121aa15601bd73052441331748e3271fdbf0f5a9c2b20519f6cefd5fce"
+    },
+    "processed_at": "2026-12-01T06:59:32+00:00",
+    "processing_time": {
+     "wall_s": 2.487,
+     "cpu_s": 2.399,
+     "parse_s": 1.227,
+     "render_s": 1.106,
+     "check_s": 0.153,
+     "pages": 4,
+     "s_per_page": 0.6218,
+     "recorded_at": "2026-12-01T06:57:42+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 71,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 4,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "tl-wholeperson-behavhlth-networks-article-lr",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-wholeperson-behavhlth-networks-article-lr.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-wholeperson-behavhlth-networks-article-lr.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "347e224de5728375aad364b5190cb52a9a2e156859948206544467356b0767cf",
+    "source_bytes": 421218,
+    "source_modified": "2026-09-20T22:16:14+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Macintosh)",
+     "creationDate": "D:20260417133952-05'00'",
+     "modDate": "D:20260428143429-04'00'",
+     "title": "Redefining behavioral health access in employer plans"
+    },
+    "pages": 3,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/tl-wholeperson-behavhlth-networks-article-lr.json",
+     "sha256": "9e97d469648b437395ff68ade36fb3f2470b3ba3d232c73b9a46789d3e9d79c8",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/tl-wholeperson-behavhlth-networks-article-lr.html",
+     "sha256": "d66928d23ec92ac084d85545c56010224eddd1926b8dff407bc57ba69855ea5f"
+    },
+    "processed_at": "2026-12-01T06:59:58+00:00",
+    "processing_time": {
+     "wall_s": 0.76,
+     "cpu_s": 0.738,
+     "parse_s": 0.368,
+     "render_s": 0.285,
+     "check_s": 0.106,
+     "pages": 3,
+     "s_per_page": 0.2535,
+     "recorded_at": "2026-12-01T06:57:50+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.9948,
+    "blocks": 45,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 3,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "tl-wholeperson-wellness-article",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-wholeperson-wellness-article.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-wholeperson-wellness-article.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "65ebd58ed1e89a0e7c0beedffb8e872254c7ae75d4ab56a06d15a4989d875dd8",
+    "source_bytes": 646989,
+    "source_modified": "2026-09-20T22:17:49+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Macintosh)",
+     "creationDate": "D:20260417185327Z",
+     "modDate": "D:20260421124631-04'00'",
+     "title": "5 steps to building a culture of well-being"
+    },
+    "pages": 5,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/tl-wholeperson-wellness-article.json",
+     "sha256": "b8e7151fcb87765d6affd75d658c11c81da2c61b9dd9ec319e8a3bc4c3b29f88",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/tl-wholeperson-wellness-article.html",
+     "sha256": "01eecdd3502de709a1e2fb409ac150ad2283d39c74832b0c1e31eea11fd7a704"
+    },
+    "processed_at": "2026-12-01T06:59:36+00:00",
+    "processing_time": {
+     "wall_s": 2.12,
+     "cpu_s": 2.023,
+     "parse_s": 1.047,
+     "render_s": 0.861,
+     "check_s": 0.21,
+     "pages": 5,
+     "s_per_page": 0.424,
+     "recorded_at": "2026-12-01T06:57:34+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 92,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 5,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "tr3-innovation-in-health-care-white-paper",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tr3-innovation-in-health-care-white-paper.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tr3-innovation-in-health-care-white-paper.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "f685854df2a8723c5f455d9ff8be84f19a6fec467addc9e1a3294e4f2f80a7d3",
+    "source_bytes": 102918,
+    "source_modified": "2026-09-20T22:17:49+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.0 (Macintosh)",
+     "creationDate": "D:20251226191902Z",
+     "modDate": "D:20251226192539Z",
+     "title": "EI221713614_TL-Innovation_White-Paper.pdf"
+    },
+    "pages": 6,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/tr3-innovation-in-health-care-white-paper.json",
+     "sha256": "c511d2e4060f3a171cb41eb928f6feb006bd5e1c0f19db5e7793049854d5213f",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/tr3-innovation-in-health-care-white-paper.html",
+     "sha256": "e4d1b8c2dc486594f4d1808c9e3b7e5f7a6d50ca572c709f4562e4b29d75e6bc"
+    },
+    "processed_at": "2026-12-01T06:59:35+00:00",
+    "processing_time": {
+     "wall_s": 0.585,
+     "cpu_s": 0.53,
+     "parse_s": 0.288,
+     "render_s": 0.22,
+     "check_s": 0.075,
+     "pages": 6,
+     "s_per_page": 0.0974,
+     "recorded_at": "2026-12-01T06:57:51+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 0.9961,
+    "min_word_order": 1.0,
+    "blocks": 146,
+    "images": 2,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 6,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "tri-member-experience-price-transparency-article",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tri-member-experience-price-transparency-article.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tri-member-experience-price-transparency-article.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "8248c755f19e7b3a5b9aea2f2b9ef3572e9b74e173bbc45fd01f6fd725e9d6fc",
+    "source_bytes": 1778023,
+    "source_modified": "2026-09-20T22:17:05+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Windows)",
+     "creationDate": "D:20260813160206Z",
+     "modDate": "D:20260821120652-04'00'",
+     "title": "Taking the guesswork out of employee health care costs"
+    },
+    "pages": 4,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/tri-member-experience-price-transparency-article.json",
+     "sha256": "8576d9275f4723a2066a8bc93fa3c03b4ba65ce7e18dfae401dcb61bfec5d3c6",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/tri-member-experience-price-transparency-article.html",
+     "sha256": "0a59adc571a88383f8a7739aeb5b594f4ade807a317aab3ede577e87d2e8e611"
+    },
+    "processed_at": "2026-12-01T06:59:43+00:00",
+    "processing_time": {
+     "wall_s": 1.936,
+     "cpu_s": 1.86,
+     "parse_s": 0.957,
+     "render_s": 0.784,
+     "check_s": 0.194,
+     "pages": 4,
+     "s_per_page": 0.4839,
+     "recorded_at": "2026-12-01T06:57:39+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 80,
+    "images": 1,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     3
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 4,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "trimester-Innovation-health-plan-designs-article",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/trimester-Innovation-health-plan-designs-article.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/trimester-Innovation-health-plan-designs-article.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "174646f7c24eedcf0e0a26bef13a096abca85fdabad51e02e04d04639ffd5c3f",
+    "source_bytes": 1109549,
+    "source_modified": "2026-09-20T22:17:20+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 19.0 (Macintosh)",
+     "creationDate": "D:20240118175219Z",
+     "modDate": "D:20250307210033Z",
+     "title": "EI232544675_Trimester-Innovation-Health-Plan-Designs_Article.indd"
+    },
+    "pages": 5,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/trimester-Innovation-health-plan-designs-article.json",
+     "sha256": "58f46b79c7ee259d2f3422a047f3f9361cf55280bb760439042f67ed71ebd425",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/trimester-Innovation-health-plan-designs-article.html",
+     "sha256": "38f272b675bd72dcab0af5097a22ff2189168f5eb66be601b28fb4688d50fb38"
+    },
+    "processed_at": "2026-12-01T07:00:03+00:00",
+    "processing_time": {
+     "wall_s": 0.746,
+     "cpu_s": 0.711,
+     "parse_s": 0.346,
+     "render_s": 0.24,
+     "check_s": 0.16,
+     "pages": 5,
+     "s_per_page": 0.1492,
+     "recorded_at": "2026-12-01T06:57:53+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 99,
+    "images": 2,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 5,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "trimester-cost-mgnt-empowering-health-care-decisions-article",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/trimester-cost-mgnt-empowering-health-care-decisions-article.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/trimester-cost-mgnt-empowering-health-care-decisions-article.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "b64bb222485acb27f98ca3ce1bbaddcdcf5d58992c58a4e0b4be9ce316d1f835",
+    "source_bytes": 1460772,
+    "source_modified": "2026-09-20T22:16:40+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 17.0",
+     "creator": "Adobe InDesign 20.5 (Macintosh)",
+     "creationDate": "D:20251015175606Z",
+     "modDate": "D:20251027092315-04'00'",
+     "title": "Empowering employees to make informed healthcare choices"
+    },
+    "pages": 4,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/trimester-cost-mgnt-empowering-health-care-decisions-article.json",
+     "sha256": "ec7cf2c35adbc8d2fa90246205e6bc3c7c159f9fa9e3f74ca1b2d58361944ab1",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/trimester-cost-mgnt-empowering-health-care-decisions-article.html",
+     "sha256": "ff482919b750e52cb9e5da11e964131b3f31ede18dec1171308f26373edf61c8"
+    },
+    "processed_at": "2026-12-01T07:00:05+00:00",
+    "processing_time": {
+     "wall_s": 1.503,
+     "cpu_s": 1.422,
+     "parse_s": 0.758,
+     "render_s": 0.583,
+     "check_s": 0.161,
+     "pages": 4,
+     "s_per_page": 0.3758,
+     "recorded_at": "2026-12-01T06:57:43+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 58,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 4,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "trusted-experiences-article",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/trusted-experiences-article.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/trusted-experiences-article.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "e53df2e332377b0b8ccf7cc90cca8a98e0a890b7417e90cd208258596b7d97b1",
+    "source_bytes": 308285,
+    "source_modified": "2026-09-20T22:16:19+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.2 (Windows)",
+     "creationDate": "D:20260810145906Z",
+     "modDate": "D:20260814110955-04'00'",
+     "title": "Building more trusted health care experiences"
+    },
+    "pages": 4,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/trusted-experiences-article.json",
+     "sha256": "db26467accc6bc2710fdf0666c8d37366096a631a8f859f69d2be3bb7a6171d2",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/trusted-experiences-article.html",
+     "sha256": "d3b119af98fb446e996e22fdc58e8b253255899540a549dd5a020c6872d4b2f8"
+    },
+    "processed_at": "2026-12-01T06:59:50+00:00",
+    "processing_time": {
+     "wall_s": 0.936,
+     "cpu_s": 0.903,
+     "parse_s": 0.479,
+     "render_s": 0.363,
+     "check_s": 0.092,
+     "pages": 4,
+     "s_per_page": 0.2341,
+     "recorded_at": "2026-12-01T06:57:46+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.991,
+    "blocks": 70,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 4,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "whole-person-health-rx-integration-article",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/whole-person-health-rx-integration-article.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/whole-person-health-rx-integration-article.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "afb4df4763f42def7c7795056ef4352462af74e07bfc507787193c2afafd7377",
+    "source_bytes": 3377524,
+    "source_modified": "2026-09-20T22:17:16+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.3 (Macintosh)",
+     "creationDate": "D:20260505004726+05'30'",
+     "modDate": "D:20260507095028-04'00'",
+     "title": "Why medical-pharmacy integration delivers real results"
+    },
+    "pages": 4,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/whole-person-health-rx-integration-article.json",
+     "sha256": "807bc0029c75d619cd9a3d3e04901c846c89fb8670283d2039cae74d7688e48d",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/whole-person-health-rx-integration-article.html",
+     "sha256": "fafdecb35b3ba2decd41de9e75cfbedad7b77a5dc5ca20837f632e04a9e9e6d7"
+    },
+    "processed_at": "2026-12-01T06:59:50+00:00",
+    "processing_time": {
+     "wall_s": 1.791,
+     "cpu_s": 1.682,
+     "parse_s": 0.903,
+     "render_s": 0.59,
+     "check_s": 0.297,
+     "pages": 4,
+     "s_per_page": 0.4478,
+     "recorded_at": "2026-12-01T06:57:49+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 72,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1,
+     2,
+     3
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 4,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "whole-person-health-specialty-integration-article",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/whole-person-health-specialty-integration-article.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/whole-person-health-specialty-integration-article.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "186abb50ef1260e92450a799791f89d80e2819d72f18ff794ea5136025a83992",
+    "source_bytes": 130771,
+    "source_modified": "2026-09-20T22:17:12+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.4 (Macintosh)",
+     "creationDate": "D:20260728125004-05'00'",
+     "modDate": "D:20260729120014-04'00'",
+     "title": "Redefining “essential” in employee benegits"
+    },
+    "pages": 4,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/whole-person-health-specialty-integration-article.json",
+     "sha256": "d7ffb3d542e71488260518a4619d63a0dba144254dcfa19232cdfcc4be752bfe",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/whole-person-health-specialty-integration-article.html",
+     "sha256": "69f4a7760c85bbe212b25733cd7fc064dc4038fac08bf9b947a19e4062938265"
+    },
+    "processed_at": "2026-12-01T07:00:06+00:00",
+    "processing_time": {
+     "wall_s": 0.79,
+     "cpu_s": 0.762,
+     "parse_s": 0.38,
+     "render_s": 0.346,
+     "check_s": 0.063,
+     "pages": 4,
+     "s_per_page": 0.1975,
+     "recorded_at": "2026-12-01T06:58:03+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 81,
+    "images": 26,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     4
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 4,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "whole-person-white-paper",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/whole-person-white-paper.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/whole-person-white-paper.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "61ed4d9b85ced3899fae59b36dc48ffa639a49f9d7396a46d9632c1a5eb4ddfe",
+    "source_bytes": 115076,
+    "source_modified": "2026-09-20T22:17:50+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 18.0",
+     "creator": "Adobe InDesign 21.4 (Macintosh)",
+     "creationDate": "D:20260728124837-05'00'",
+     "modDate": "D:20260729132748-04'00'",
+     "title": "A whole-person approach to employee benefits"
+    },
+    "pages": 10,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/whole-person-white-paper.json",
+     "sha256": "28f8aaf594f72b41c6a4be0824468c9591b801ecfb4a9f2cd5f71e83d25d1ebc",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/whole-person-white-paper.html",
+     "sha256": "0e70091cf287f4551acdcc526281275c0af0b31eaace7abaf41ec500168b5060"
+    },
+    "processed_at": "2026-12-01T07:00:01+00:00",
+    "processing_time": {
+     "wall_s": 2.77,
+     "cpu_s": 2.654,
+     "parse_s": 1.426,
+     "render_s": 1.196,
+     "check_s": 0.147,
+     "pages": 10,
+     "s_per_page": 0.277,
+     "recorded_at": "2026-12-01T06:57:52+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 0.9961,
+    "blocks": 174,
+    "images": 2,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 10,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "UHC%20Surest%20Impact%20Study%20Infographic",
+   "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/foundation/blog/newsroom/UHC%20Surest%20Impact%20Study%20Infographic.pdf",
+   "provenance": {
+    "source_url": "https://www.uhc.com/content/dam/uhcdotcom/foundation/blog/newsroom/UHC%20Surest%20Impact%20Study%20Infographic.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "63226658527b270548579bbd36536e29ea3eadaa5b36430c07e17aef40f6325b",
+    "source_bytes": 216153,
+    "source_modified": "2026-09-20T22:53:51+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF library 17.00",
+     "creator": "Adobe Illustrator 27.9 (Windows)",
+     "creationDate": "D:20231005160533-04'00'",
+     "modDate": "D:20231005161103-04'00'",
+     "title": "UHC Surest Impact Study Infographic - 10.05.23"
+    },
+    "pages": 1,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/UHC%20Surest%20Impact%20Study%20Infographic.json",
+     "sha256": "cbcd094e4d9eeb5e7e2ae2e02fd54d8496e5e92dd54bbe370f65d1f9bf31eb66",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/UHC%20Surest%20Impact%20Study%20Infographic.html",
+     "sha256": "d6e1f50ae11f835a534375e9d3ffbb537b888401b23d3160a60c85d579f94fec"
+    },
+    "processed_at": "2026-12-01T06:59:59+00:00",
+    "processing_time": {
+     "wall_s": 0.091,
+     "cpu_s": 0.049,
+     "parse_s": 0.025,
+     "render_s": 0.0,
+     "check_s": 0.063,
+     "pages": 1,
+     "s_per_page": 0.0911,
+     "recorded_at": "2026-12-01T06:58:03+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 31,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     1
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 1,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "UNH-Reports-Q1-2025-Results-Revises-Full-Year-Guidance",
+   "source": "pdfs/www.unitedhealthgroup.com/content/dam/UHG/PDF/investors/2025/UNH-Reports-Q1-2025-Results-Revises-Full-Year-Guidance.pdf",
+   "provenance": {
+    "source_url": "https://www.unitedhealthgroup.com/content/dam/UHG/PDF/investors/2025/UNH-Reports-Q1-2025-Results-Revises-Full-Year-Guidance.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "5fd2c6a2edc678afd6588c1e903b25241bc389da2544cd3292039a035f7f34ee",
+    "source_bytes": 318884,
+    "source_modified": "2026-09-20T22:16:28+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe Acrobat Pro (32-bit) 25.1.20432",
+     "creator": "Adobe Acrobat Pro (32-bit) 25.1.20432",
+     "creationDate": "D:20250416201252-05'00'",
+     "modDate": "D:20250416215046-04'00'",
+     "title": "UnitedHealth Group Reports First Quarter 2025 Results and Revises Full Year Guidance"
+    },
+    "pages": 14,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/UNH-Reports-Q1-2025-Results-Revises-Full-Year-Guidance.json",
+     "sha256": "cfe89b9007bd1f0845a22a44cf02ed3a6b81e209eee0229f7b82f42cad549fa9",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/UNH-Reports-Q1-2025-Results-Revises-Full-Year-Guidance.html",
+     "sha256": "eb1dce63d283b06000477f8b37d803be5ef15eaaf75428182eeeed1e1e4cda23"
+    },
+    "processed_at": "2026-12-01T06:59:59+00:00",
+    "processing_time": {
+     "wall_s": 0.594,
+     "cpu_s": 0.55,
+     "parse_s": 0.299,
+     "render_s": 0.094,
+     "check_s": 0.199,
+     "pages": 14,
+     "s_per_page": 0.0424,
+     "recorded_at": "2026-12-01T06:57:47+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "pass",
+    "errors": [],
+    "min_word_recall": 1.0,
+    "min_word_precision": 1.0,
+    "min_word_order": 1.0,
+    "blocks": 351,
+    "images": 4,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     12,
+     14
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 14,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  },
+  {
+   "document_id": "Special-Health-Care-Needs-Improves-Experiences-While-Lowering-Costs",
+   "source": "pdfs/www.unitedhealthgroup.com/content/dam/UHG/PDF/research/Special-Health-Care-Needs-Improves-Experiences-While-Lowering-Costs.pdf",
+   "provenance": {
+    "source_url": "https://www.unitedhealthgroup.com/content/dam/UHG/PDF/research/Special-Health-Care-Needs-Improves-Experiences-While-Lowering-Costs.pdf",
+    "source_download_status": "downloaded",
+    "source_sha256": "3ea7eeb12c6c949f7b33358df29aa78800ed8d80981ec5a9b6857cf4f1866d05",
+    "source_bytes": 115925,
+    "source_modified": "2026-09-20T22:53:53+00:00",
+    "pdf_metadata": {
+     "producer": "Adobe PDF Library 16.0.7",
+     "creator": "Adobe InDesign 17.3 (Macintosh)",
+     "creationDate": "D:20220629130526-05'00'",
+     "modDate": "D:20220729150803+01'00'",
+     "title": "Comprehensive Programming for Families of Children with Special Health Care Needs Improves Experiences while Lowering Costs"
+    },
+    "pages": 4,
+    "harness_sha256": "1dfe9682e35eb6864e0d8eeb6157fc9797086780efab049abea01ddae3b01c3e",
+    "spec": {
+     "file": "specs/Special-Health-Care-Needs-Improves-Experiences-While-Lowering-Costs.json",
+     "sha256": "bde5943520eea1beb05a721fd9fc8591d5ad1c40e00029cdd221eea7b6837ee1",
+     "status": "draft-unreviewed"
+    },
+    "html": {
+     "file": "out/html/Special-Health-Care-Needs-Improves-Experiences-While-Lowering-Costs.html",
+     "sha256": "1619f0067b6c71f44a176383e9b04e8cdbf9145d8cbd97aa7ddd90bbe7ee6aa7"
+    },
+    "processed_at": "2026-12-01T07:00:01+00:00",
+    "processing_time": {
+     "wall_s": 0.628,
+     "cpu_s": 0.625,
+     "parse_s": 0.315,
+     "render_s": 0.253,
+     "check_s": 0.058,
+     "pages": 4,
+     "s_per_page": 0.157,
+     "recorded_at": "2026-12-01T06:58:06+00:00"
+    }
+   },
+   "harness_result": {
+    "status": "fail",
+    "errors": [
+     "p4: word recall 0.973 < 0.98",
+     "p4: word precision 0.949 < 0.98"
+    ],
+    "min_word_recall": 0.9729,
+    "min_word_precision": 0.9489,
+    "min_word_order": 0.9607,
+    "blocks": 75,
+    "images": 0,
+    "ocr_pages": [],
+    "blank_pages": [],
+    "rtl_pages": [],
+    "two_column_pages": [
+     2,
+     3
+    ],
+    "character_metric_pages": []
+   },
+   "approval": {
+    "status": "pending",
+    "approvable_pages": 4,
+    "approved_pages": 0,
+    "stale_pages": [],
+    "unapproved_pages": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "pages_without_html_needing_ocr": [],
+    "approval_file": null,
+    "first_approved_at": null,
+    "last_approved_at": null,
+    "reviewers": [],
+    "approved_pages_with_open_flags": []
+   },
+   "review_flags": {
+    "flags_file": null,
+    "total": 0,
+    "open": 0,
+    "resolved": 0,
+    "open_by_type": {},
+    "pages_with_open_flags": []
+   }
+  }
+ ]
+}

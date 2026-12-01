@@ -1,0 +1,83 @@
+{
+ "document_id": "19-42952-b-ei1953919-fsa-california-letter",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/19-42952-b-ei1953919-fsa-california-letter.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "B2C EI1953919.0 1/20 ©2019 United HealthCare Services, Inc. 19-42952-B"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "FSA California Templates: Letter",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Want to send an FSA reminder to your employees?",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Here’s the step-by-step for helping to keep them in the know",
+     11
+    ],
+    [
+     "item",
+     1,
+     "1. Identify which employees you’ve determined need this noti",
+     14
+    ],
+    [
+     "item",
+     1,
+     "2. Fill in the suggested copy we’ve included here with their",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Letter [headline, if applicable] Now’s a good time to check ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "[body copy] Dear <MemberFirstName>, Your flexible spending a",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "Check your balance at myuhc.com® so you know what’s left to ",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "[CTA] To learn more, call the member number on your health p",
+     14
+    ],
+    [
+     "item",
+     1,
+     "3. Send the communication.",
+     4
+    ]
+   ]
+  }
+ ]
+}
