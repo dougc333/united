@@ -1,0 +1,36 @@
+"""Discover the document categories (group-NN-* folders) that have a runnable harness."""
+import importlib.util
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+ADDRESS, QUEUE = "127.0.0.1:7243", "united-categories"
+
+
+def categories() -> list[dict]:
+    out = []
+    for d in sorted(ROOT.glob("group-*")):
+        m = re.match(r"group-(\d+)-(.*)", d.name)
+        if m and (d / "src" / "harness_text.py").exists() and (d / "files.txt").exists():
+            n = sum(1 for l in (d / "files.txt").read_text().splitlines() if l.strip())
+            out.append({"id": d.name, "rank": int(m.group(1)), "name": m.group(2).replace("-", " "), "pdfs": n})
+    return out
+
+
+def read_qc(group: str) -> dict:
+    p = ROOT / group / "qc-result.json"
+    return json.loads(p.read_text())["summary"] if p.exists() else {}
+
+
+_MODS: dict = {}
+
+
+def harness(group: str):
+    """Import the group's own src/harness_text.py under a unique module name (each group ships its own copy)."""
+    if group not in _MODS:
+        spec = importlib.util.spec_from_file_location("ht_" + group.replace("-", "_"), ROOT / group / "src" / "harness_text.py")
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        _MODS[group] = mod
+    return _MODS[group]

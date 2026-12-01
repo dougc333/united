@@ -1,0 +1,6 @@
+body{font:14px system-ui;margin:0;padding:16px 24px;color:#1b1f24}h1{font-size:18px;margin:0 16px 0 0}
+header{display:flex;align-items:center;margin-bottom:12px}nav button{margin-right:6px}nav .on{background:#1b1f24;color:#fff}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #e3e6ea;vertical-align:top}
+.bar{display:flex;height:8px;background:#e3e6ea;border-radius:4px;overflow:hidden}.ok{background:#2da44e}.bad{background:#cf222e}
+.pill{padding:1px 8px;border-radius:10px;background:#e3e6ea;font-size:12px}.RUNNING{background:#ddf4ff}.COMPLETED{background:#dafbe1}.FAILED{background:#ffebe9}
+.mono{font-family:ui-monospace,monospace;font-size:12px}.dim{color:#6e7781}.warn{color:#cf222e}pre{background:#f6f8fa;padding:12px;overflow:auto}
