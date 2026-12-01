@@ -31,6 +31,7 @@ import harness_text as ht
 BASE, ROOT = ht.BASE, ht.ROOT
 APPROVALS = BASE / "approvals"
 QC = BASE / "qc-result.json"
+FLAGS = BASE / "flags"
 BASE_CACHE = ht.OUT / "qc-base.json"
 MANIFEST = ROOT / "manifest.csv"
 SCHEMA = "qc-result/1"
@@ -146,6 +147,42 @@ def save_approval(stem: str, pages: dict, base_doc: dict, harness: dict) -> dict
     if clean or approval_path(stem).exists():
         write_json(approval_path(stem), rec)
     return rec
+
+
+def flags_path(stem: str) -> Path:
+    return FLAGS / f"{stem}.flags.json"
+
+
+def load_flags(stem: str) -> list[dict]:
+    p = flags_path(stem)
+    return json.loads(p.read_text())["flags"] if p.exists() else []
+
+
+FLAG_FIELDS = ("id", "page", "bbox_pdf", "type", "note", "resolved", "created_at", "reviewer", "html_hash")
+
+
+def save_flags(stem: str, flags: list, base_doc: dict, harness: dict) -> dict:
+    """Write flags/<stem>.flags.json (the document's whole flag list). bbox_pdf is [x0, y0, x1, y1] in PDF points,
+    origin top-left, the same coordinates PyMuPDF uses."""
+    clean = []
+    for f in flags[:500]:
+        try:
+            bb = [round(float(v), 1) for v in f["bbox_pdf"]][:4]
+            if len(bb) != 4 or not str(f["id"]):
+                continue
+            clean.append({"id": str(f["id"])[:40], "page": int(f["page"]), "bbox_pdf": bb, "type": str(f.get("type") or "")[:40],
+                          "note": str(f.get("note") or "")[:2000], "resolved": bool(f.get("resolved")),
+                          "created_at": str(f.get("created_at") or now())[:40],
+                          "reviewer": (str(f["reviewer"])[:80] if f.get("reviewer") else None),
+                          "html_hash": (str(f["html_hash"])[:64] if f.get("html_hash") else None)})
+            if f.get("side") == "html":      # box drawn on the extracted-HTML pane: CSS px in the page's HTML at 100% zoom
+                clean[-1].update({"side": "html", "bbox_html": [round(float(v), 1) for v in f["bbox_html"]][:4],
+                                  "html_text": str(f.get("html_text") or "")[:400]})
+        except (KeyError, TypeError, ValueError):
+            continue
+    rec = {"document_id": stem, "source": base_doc["source"], "updated_at": now(),
+           "source_sha256": base_doc["provenance"]["source_sha256"], "harness_sha256": harness["sha256"],
+           "flags": sorted(clean, key=lambda f: (f["page"], f["created_at"]))}
 
 
 def approval_summary(doc: dict, appr: dict) -> dict:

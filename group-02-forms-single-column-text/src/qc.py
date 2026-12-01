@@ -179,6 +179,9 @@ def save_flags(stem: str, flags: list, base_doc: dict, harness: dict) -> dict:
                           "created_at": str(f.get("created_at") or now())[:40],
                           "reviewer": (str(f["reviewer"])[:80] if f.get("reviewer") else None),
                           "html_hash": (str(f["html_hash"])[:64] if f.get("html_hash") else None)})
+            if f.get("side") == "html":      # box drawn on the extracted-HTML pane: CSS px in the page's HTML at 100% zoom
+                clean[-1].update({"side": "html", "bbox_html": [round(float(v), 1) for v in f["bbox_html"]][:4],
+                                  "html_text": str(f.get("html_text") or "")[:400]})
         except (KeyError, TypeError, ValueError):
             continue
     rec = {"document_id": stem, "source": base_doc["source"], "updated_at": now(),
