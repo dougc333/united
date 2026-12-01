@@ -1,0 +1,391 @@
+{
+ "document_id": "Health-Tip-Understanding-Diabetes",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Understanding-Diabetes.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "continued"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare | Health Tip",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Health tip: Understanding diabetes",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "What is diabetes?1,",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "A condition in which the pancreas is unable to process sugar",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "Type 1 diabetes is due to an autoimmune process that destroy",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "With type 2 diabetes, your body cannot properly use insulin ",
+     118
+    ],
+    [
+     "paragraph",
+     0,
+     "Having pre-diabetes means your blood glucose (sugar) levels ",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "Pre-diabetes may often be reversed by making healthier lifes",
+     10
+    ],
+    [
+     "heading",
+     1,
+     "Why is it important to understand",
+     6
+    ],
+    [
+     "heading",
+     1,
+     "pre-diabetes and diabetes?2,",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "40.1 million people in the U.S. have diabetes -",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "1 in 8",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "1 in 4 do not know they have diabetes",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "More than 8 in 10 adults don’t know",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "they have pre-diabetes",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Pre-diabetic patients who lose weight and",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "increase their physical activity may have a",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "58% reduction in their chance of developing",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "type 2 diabetes.2,",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "People living with",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "diabetes are at higher",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "risk of serious health",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "complications:",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• Blindness",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Kidney Failure",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Heart Disease",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Stroke",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Loss of toes, feet or leg",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "The information provided in this flier is for general informational purposes only and is not intended nor should be construed as medical advice. Individuals should",
+    "consult an appropriate medical professional to determine what may be right for them.",
+    "B2C M57233-F 6/26 © 2026 United HealthCare Services, Inc. All Rights Reserved."
+   ],
+   "watermark": [],
+   "links": [
+    "https://www.cdc.gov/diabetes/about/about-type-2-diabetes.html",
+    "https://www.cdc.gov/diabetes/about/index.html",
+    "https://www.cdc.gov/diabetes/communication-resources/diabetes-statistics.html",
+    "https://www.cdc.gov/diabetes/prevention-type-2/prediabetes-prevent-type-2.html?CDC_AAref_Val=https://www.cdc.gov/diabetes/basics/prediabetes.html",
+    "https://www.cdc.gov/diabetes/signs-symptoms/index.html"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Diabetes signs",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "and symptoms4,",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Fatigue",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Frequent urination",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Increased thirst and hunger",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Weight loss",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Blurred vision",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Slow healing of wounds or sores If you have any of these s",
+     24
+    ],
+    [
+     "heading",
+     2,
+     "Diabetes risk factors5,",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Risk factors you cannot change:",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Age",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Gender",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Race",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Family history of diabetes",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Risk factors you may impact:",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Being overweight",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Being physically inactive",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Having high blood pressure",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Having high cholesterol",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Managing diabetes and reducing your risk",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Eat healthier by including a diet with lots of non- starchy ",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "Get daily exercise by aiming for 30 minutes of moderate phys",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Maintain or obtain a healthy weight defined as a body mass i",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Monitor blood glucose regularly. Most people with diabetes s",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Take medications as prescribed.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Don’t smoke.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Learn ways to lower your stress.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Obtain routine care with your health care provider.",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "According to a CDC study, reducing your body weight by 5–7% ",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "1 CDC. https://www.cdc.gov/diabetes/about/index.html. 2026. ",
+     35
+    ]
+   ]
+  }
+ ]
+}

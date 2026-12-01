@@ -1,0 +1,179 @@
+{
+ "document_id": "Health-Tip-Healthier-Travel",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Healthier-Travel.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "continued"
+   ],
+   "watermark": [],
+   "links": [
+    "http://travel.state.gov"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Health tip:",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Healthier travel",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Before you travel1,",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Schedule an appointment with your PCP to get destination s",
+     21
+    ],
+    [
+     "item",
+     1,
+     "• Make sure you are up to date on your routine vaccines incl",
+     27
+    ],
+    [
+     "item",
+     1,
+     "• Consider travel insurance if your health insurance does no",
+     35
+    ],
+    [
+     "item",
+     1,
+     "• Check travel advisories for destination specific health ri",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Pack smart. A travel health kit is a good idea to bring with",
+     77
+    ],
+    [
+     "heading",
+     1,
+     "During your trip1,",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare | Health Tip",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "The CDC recommends not drinking tap water while traveling in",
+     45
+    ],
+    [
+     "item",
+     1,
+     "• Wash your hands regularly. If soap and water are not avail",
+     36
+    ],
+    [
+     "item",
+     1,
+     "• Make sure to drink plenty of water to prevent dehydration.",
+     24
+    ],
+    [
+     "item",
+     1,
+     "• Choose food that has been fully cooked and served hot, as ",
+     27
+    ],
+    [
+     "item",
+     1,
+     "• Get quality rest to stay healthy and feel energized during",
+     31
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2. Mayo clinic. https://www.mayoclinic.org/diseases-conditions/jet-lag/symptoms-causes/syc-20374027. 2022. Accessed June 2024.",
+    "6/24 © 2024 United HealthCare Services, Inc. All Rights Reserved. M57233-HH"
+   ],
+   "watermark": [],
+   "links": [
+    "https://www.mayoclinic.org/diseases-conditions/jet-lag/symptoms-causes/syc-20374027",
+    "https://wwwnc.cdc.gov/travel/page/survival-guide"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Tips to help reduce jet lag2,",
+     6
+    ],
+    [
+     "item",
+     2,
+     "• Arrive early. Try to arrive at your destination 1 or 2 day",
+     26
+    ],
+    [
+     "item",
+     2,
+     "• Get quality sleep at least a few nights before your trip, ",
+     33
+    ],
+    [
+     "item",
+     2,
+     "• Adjust to local time by not sleeping until local nighttime",
+     34
+    ],
+    [
+     "item",
+     2,
+     "• Eat small meals to avoid stomach problems. Time your meals",
+     15
+    ],
+    [
+     "item",
+     2,
+     "• Hydrate with plenty of water before, during and after your",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "Sources:",
+     1
+    ],
+    [
+     "item",
+     1,
+     "1. CDC. https://wwwnc.cdc.gov/travel/page/survival-guide. 20",
+     7
+    ]
+   ]
+  }
+ ]
+}

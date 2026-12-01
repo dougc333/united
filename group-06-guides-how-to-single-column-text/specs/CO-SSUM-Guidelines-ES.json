@@ -1,0 +1,1263 @@
+{
+ "document_id": "CO-SSUM-Guidelines-ES",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-SSUM-Guidelines-ES.pdf",
+ "status": "draft-unreviewed",
+ "pages": 14,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "1570 Grant Street Denver, CO 80203",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Pautas estandarizadas de gestión de",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "utilización en todo el estado (SSUM) de",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "Colorado",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "para jóvenes menores de 21 años",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "En vigor desde el 1 de julio de 2023",
+     9
+    ],
+    [
+     "item",
+     1,
+     "1. Resumen para familias y tutores",
+     6
+    ],
+    [
+     "item",
+     1,
+     "2. Introducción y objetivo",
+     4
+    ],
+    [
+     "item",
+     1,
+     "3. Definición de necesidad médica",
+     5
+    ],
+    [
+     "item",
+     1,
+     "4. Unidad de Estabilización de Crisis (CSU, en inglés)",
+     9
+    ],
+    [
+     "item",
+     1,
+     "5. Hospitalización de pacientes psiquiátricos",
+     5
+    ],
+    [
+     "item",
+     1,
+     "6. Centro de tratamiento residencial psiquiátrico (PRTF, en",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "inglés)",
+     1
+    ],
+    [
+     "item",
+     1,
+     "7. Programa de tratamiento residencial calificado (QRTP, en",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "inglés)",
+     1
+    ],
+    [
+     "item",
+     1,
+     "8. Servicios intensivos en la comunidad",
+     6
+    ],
+    [
+     "item",
+     1,
+     "9. Servicios ambulatorios",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2"
+   ],
+   "watermark": [],
+   "links": [
+    "https://hcpf.colorado.gov/early-and-periodic-screening-diagnostic-and-treatment-epsdt"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "1. Resumen para familias y tutores",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "El Departamento de Políticas y Financiamiento de Atención Mé",
+     172
+    ],
+    [
+     "heading",
+     4,
+     "Información importante sobre los cuidados de salud del compo",
+     9
+    ],
+    [
+     "item",
+     1,
+     "● El tratamiento debe ajustarse a las necesidades. En genera",
+     62
+    ],
+    [
+     "item",
+     1,
+     "● Los cuidados tienen prioridad sobre los costos. Las RAE pu",
+     28
+    ],
+    [
+     "item",
+     1,
+     "● Colaboración. Las pautas de este documento pueden ayudarle",
+     57
+    ],
+    [
+     "item",
+     1,
+     "● Necesidad médica. Health First Colorado debe seguir las re",
+     60
+    ],
+    [
+     "item",
+     1,
+     "● ¡Usted no está solo! Usted no tiene que navegar solo por e",
+     41
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "3"
+   ],
+   "watermark": [],
+   "links": [
+    "https://www.healthfirstcolorado.com/health-first-colorado-regional-organizations/"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "encontrar la información de contacto de su RAE en https://ww",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Entornos/Servicios de salud del comportamiento A continuació",
+     74
+    ],
+    [
+     "paragraph",
+     0,
+     "Unidad de Estabilización de Crisis (CSU) El contenido se agr",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Hospitalización de pacientes psiquiátricos El contenido se a",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Centro de tratamiento residencial psiquiátrico (PRTF) Los PR",
+     107
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicios Los siguientes servicios se proporcionan en un PRT",
+     48
+    ],
+    [
+     "item",
+     1,
+     "● Terapia individual",
+     3
+    ],
+    [
+     "item",
+     1,
+     "● Terapia grupal",
+     3
+    ],
+    [
+     "item",
+     1,
+     "● Terapia familiar con el miembro, a menos que no se recomie",
+     19
+    ],
+    [
+     "item",
+     1,
+     "● Servicios de emergencia",
+     4
+    ],
+    [
+     "item",
+     1,
+     "● Administración de medicamentos",
+     4
+    ],
+    [
+     "item",
+     1,
+     "● Cuarto/Alojamiento y comida",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "4"
+   ],
+   "watermark": [],
+   "links": [
+    "https://www.healthfirstcolorado.com/health-first-colorado-regional-organizations/"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Programa de tratamiento residencial calificado (QRTP) Los QR",
+     60
+    ],
+    [
+     "paragraph",
+     0,
+     "Los QRTP proporcionan tratamiento basado en trauma para enfe",
+     78
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicios Los siguientes servicios se proporcionan en un QRT",
+     23
+    ],
+    [
+     "item",
+     1,
+     "● Apoyo y servicios individualizados las 24 horas del día",
+     10
+    ],
+    [
+     "item",
+     1,
+     "● Servicios psiquiátricos",
+     3
+    ],
+    [
+     "item",
+     1,
+     "● Servicios de salud mental (terapia individual, grupal y fa",
+     10
+    ],
+    [
+     "item",
+     1,
+     "● Gestión de casos",
+     4
+    ],
+    [
+     "item",
+     1,
+     "● Participación familiar",
+     3
+    ],
+    [
+     "item",
+     1,
+     "● Gestión intensiva de casos para coordinar servicios en el ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicios intensivos en la comunidad El contenido se agregar",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicios ambulatorios El contenido se agregará en una fecha",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Próximos pasos para usted y su familia No lo olvide: ¡Usted ",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "Si desea leer la definición completa de necesidad médica y l",
+     26
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "5"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "2. Introducción y objetivo",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Debido a la falta de estándares de gestión de utilización un",
+     176
+    ],
+    [
+     "paragraph",
+     0,
+     "Estas pautas de nivel de cuidados (LOC, en inglés) fueron de",
+     208
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "6"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "3. Definición de necesidad médica",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Debido a que Medicaid solo puede pagar los servicios médicam",
+     150
+    ],
+    [
+     "paragraph",
+     0,
+     "Esta definición de necesidad médica se ajusta al lenguaje de",
+     54
+    ],
+    [
+     "paragraph",
+     0,
+     "De acuerdo con 10 CCR 2505-10 sección 8.076.1.8, un servicio",
+     15
+    ],
+    [
+     "item",
+     2,
+     "1. Prevendrá, diagnosticará, curará, corregirá, reducirá o m",
+     93
+    ],
+    [
+     "item",
+     2,
+     "2. Se proporciona de acuerdo con los estándares profesionale",
+     20
+    ],
+    [
+     "item",
+     1,
+     "3. Es clínicamente apropiado en términos de tipo, frecuencia",
+     13
+    ],
+    [
+     "item",
+     1,
+     "4. No es principalmente para el beneficio económico del prov",
+     20
+    ],
+    [
+     "item",
+     2,
+     "5. Se proporciona en el(los) entorno(s) más apropiado(s) que",
+     14
+    ],
+    [
+     "item",
+     2,
+     "6. No es experimental ni de investigación; y",
+     8
+    ],
+    [
+     "item",
+     2,
+     "7. No es más costoso que otras opciones de tratamiento que t",
+     15
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "7"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "4. Unidad de Estabilización de Crisis (CSU)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "El contenido se añadirá en una fecha futura.",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "5. Hospitalización de pacientes psiquiátricos",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "El contenido se añadirá en una fecha futura.",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "6. Centro de tratamiento residencial psiquiátrico (PRTF)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Descripción Un PRTF está definido por el Código de Reglament",
+     183
+    ],
+    [
+     "paragraph",
+     0,
+     "Objetivo de los cuidados Los jóvenes en este nivel de cuidad",
+     111
+    ],
+    [
+     "paragraph",
+     0,
+     "Según CFR Sección 441.152 todas las admisiones a un PRTF req",
+     24
+    ],
+    [
+     "item",
+     1,
+     "1. Los recursos de atención ambulatoria disponibles en la co",
+     19
+    ],
+    [
+     "item",
+     1,
+     "2. El tratamiento adecuado de la enfermedad psiquiátrica de ",
+     21
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "8"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "3. Se puede esperar razonablemente que los servicios mejoren",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "NOTA: Cuando el equipo interdisciplinario (IDT) en el PRTF d",
+     116
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicios Los siguientes servicios se proporcionan al nivel ",
+     42
+    ],
+    [
+     "item",
+     1,
+     "1. Terapia individual",
+     3
+    ],
+    [
+     "item",
+     1,
+     "2. Terapia grupal",
+     3
+    ],
+    [
+     "item",
+     1,
+     "3. Terapia familiar o conjunta realizada con el cliente pres",
+     22
+    ],
+    [
+     "item",
+     1,
+     "4. Servicios de emergencia",
+     4
+    ],
+    [
+     "item",
+     1,
+     "5. Servicios de administración de medicamentos",
+     6
+    ],
+    [
+     "item",
+     1,
+     "6. Cuarto/Alojamiento y comida *Los requisitos de educación ",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Resultados esperados Se pueden esperar los siguientes logros",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "Criterios de admisión Todo lo siguiente es necesario para la",
+     14
+    ],
+    [
+     "item",
+     1,
+     "● El joven debe ser diagnosticado con una enfermedad psiquiá",
+     10
+    ],
+    [
+     "item",
+     1,
+     "● El joven no está lo suficientemente estable para ser trata",
+     20
+    ],
+    [
+     "item",
+     1,
+     "● Se han considerado y/o determinado inapropiadas las interv",
+     11
+    ],
+    [
+     "item",
+     1,
+     "● El IDT del PRTF está de acuerdo en que el joven cumple con",
+     17
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "9"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "la certificación de la necesidad.",
+     5
+    ],
+    [
+     "item",
+     1,
+     "● La presentación del joven cumple con la definición de nece",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "Criterios de exclusión Cualquiera de los siguientes criterio",
+     18
+    ],
+    [
+     "item",
+     1,
+     "● El joven es menor de 3 años o mayor de 21 años.",
+     13
+    ],
+    [
+     "item",
+     1,
+     "● La intensidad/agudeza de los síntomas del joven requieren ",
+     13
+    ],
+    [
+     "item",
+     1,
+     "● El joven se puede mantener a salvo y su enfermedad psiquiá",
+     21
+    ],
+    [
+     "item",
+     1,
+     "● El joven tiene problemas médicos o deficiencias médicas qu",
+     17
+    ],
+    [
+     "item",
+     1,
+     "● El problema principal es social, económico (es decir, vivi",
+     43
+    ],
+    [
+     "item",
+     1,
+     "● La presentación del joven no cumple con los requisitos de ",
+     16
+    ],
+    [
+     "item",
+     1,
+     "● El cuidador de un menor (de menos de 18 años) no da su con",
+     22
+    ],
+    [
+     "item",
+     1,
+     "● La presentación del joven no cumple con la definición de n",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Criterios de estadía continua Todos los siguientes criterios",
+     17
+    ],
+    [
+     "item",
+     1,
+     "● El tratamiento del joven no requiere un LOC más intensivo,",
+     19
+    ],
+    [
+     "item",
+     1,
+     "● La planificación del tratamiento es individualizada y apro",
+     24
+    ],
+    [
+     "item",
+     1,
+     "● La planificación del tratamiento debe incluir una familia ",
+     15
+    ],
+    [
+     "item",
+     1,
+     "● Un programa integrado de terapias, actividades y experienc",
+     25
+    ],
+    [
+     "item",
+     1,
+     "● El progreso en relación con síntomas o deficiencias especí",
+     26
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "10"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "objetivos del tratamiento O son evidentes los ajustes en el ",
+     19
+    ],
+    [
+     "item",
+     1,
+     "● Los cuidados se proporcionan de una manera clínicamente ap",
+     30
+    ],
+    [
+     "item",
+     1,
+     "● A menos que esté contraindicado, la familia, el tutor y/o ",
+     25
+    ],
+    [
+     "item",
+     1,
+     "● Cuando sea médicamente necesario, se ha prescrito y/o eval",
+     14
+    ],
+    [
+     "item",
+     1,
+     "● Existe documentación de planificación activa del alta.",
+     8
+    ],
+    [
+     "item",
+     1,
+     "● Hay un intento activo documentado de coordinación de los c",
+     24
+    ],
+    [
+     "item",
+     1,
+     "● La presentación del joven continúa cumpliendo con la defin",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Criterios de alta Cualquiera de los siguientes criterios es ",
+     16
+    ],
+    [
+     "item",
+     1,
+     "● Las metas y los objetivos documentados del plan de tratami",
+     17
+    ],
+    [
+     "item",
+     1,
+     "● El joven cumple con los criterios para un LOC alternativo.",
+     11
+    ],
+    [
+     "item",
+     1,
+     "● El joven, la familia, el tutor o el custodio no está sigui",
+     27
+    ],
+    [
+     "item",
+     1,
+     "● El joven, la familia, el tutor o el custodio no está parti",
+     26
+    ],
+    [
+     "item",
+     1,
+     "● El joven no está progresando hacia las metas del tratamien",
+     25
+    ],
+    [
+     "item",
+     1,
+     "● Se retira el consentimiento del padre/tutor para el tratam",
+     44
+    ],
+    [
+     "item",
+     1,
+     "● Se han explorado a fondo y/u obtenido sistemas de apoyo qu",
+     23
+    ],
+    [
+     "item",
+     1,
+     "● La presentación del joven ya no cumple con la definición d",
+     37
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "11"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "7. Programa de tratamiento residencial calificado (QRTP)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Descripción El QRTP se define en la Ley Revisada de Colorado",
+     124
+    ],
+    [
+     "paragraph",
+     0,
+     "Objetivo de los cuidados Los jóvenes en este nivel de cuidad",
+     252
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicios Se proporcionarán los siguientes servicios en un Q",
+     24
+    ],
+    [
+     "item",
+     1,
+     "● Apoyo y servicios individualizados las veinticuatro (24) h",
+     11
+    ],
+    [
+     "item",
+     1,
+     "● Servicios psiquiátricos",
+     3
+    ],
+    [
+     "item",
+     1,
+     "● Servicios de salud mental (terapia individual, grupal y fa",
+     10
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "12"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "item",
+     1,
+     "● Gestión de casos",
+     4
+    ],
+    [
+     "item",
+     1,
+     "● Participación familiar *Los requisitos de educación se pue",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "Resultados esperados Se pueden esperar los siguientes logros",
+     16
+    ],
+    [
+     "item",
+     1,
+     "● El joven y/o el cuidador reportarán un aumento de las fort",
+     18
+    ],
+    [
+     "item",
+     1,
+     "● El joven y/o el cuidador reportarán una mayor estabilidad ",
+     54
+    ],
+    [
+     "item",
+     1,
+     "● El joven y el cuidador se reunirán y utilizarán las habili",
+     25
+    ],
+    [
+     "item",
+     1,
+     "● El joven y el cuidador estarán conectados con los sistemas",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "Criterios de admisión Todo lo siguiente es necesario para la",
+     14
+    ],
+    [
+     "item",
+     1,
+     "● El joven muestra síntomas que corresponden con un diagnóst",
+     27
+    ],
+    [
+     "item",
+     1,
+     "● El joven no está lo suficientemente estable para ser trata",
+     20
+    ],
+    [
+     "item",
+     1,
+     "● El joven demuestra la capacidad de responder favorablement",
+     58
+    ],
+    [
+     "item",
+     1,
+     "● La situación familiar y los niveles de funcionamiento son ",
+     30
+    ],
+    [
+     "item",
+     1,
+     "● Se han considerado y/o determinado inapropiadas las interv",
+     11
+    ],
+    [
+     "item",
+     1,
+     "● El padre/tutor acepta participar plenamente en todos los a",
+     15
+    ],
+    [
+     "item",
+     1,
+     "● La presentación del joven cumple con la definición de nece",
+     12
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "13"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "como se detalla en la introducción, Y estas pautas SSUM Y la",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Criterios de exclusión Cualquiera de los siguientes criterio",
+     18
+    ],
+    [
+     "item",
+     1,
+     "● El joven es menor de 5 años o mayor de 18 años.",
+     13
+    ],
+    [
+     "item",
+     1,
+     "● El joven muestra síntomas suicidas, homicidas o del estado",
+     21
+    ],
+    [
+     "item",
+     1,
+     "● El padre/tutor del joven no da su consentimiento voluntari",
+     16
+    ],
+    [
+     "item",
+     1,
+     "● El joven se puede mantener a salvo y se puede tratar efica",
+     18
+    ],
+    [
+     "item",
+     1,
+     "● El joven tiene problemas médicos o deficiencias médicas qu",
+     24
+    ],
+    [
+     "item",
+     1,
+     "● El problema principal es social, económico (es decir vivie",
+     42
+    ],
+    [
+     "item",
+     1,
+     "● La presentación del joven no cumple con la definición de n",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Criterios de estadía continua Todos los siguientes criterios",
+     17
+    ],
+    [
+     "item",
+     1,
+     "● El tratamiento del joven no requiere un LOC más intensivo,",
+     19
+    ],
+    [
+     "item",
+     1,
+     "● La planificación del tratamiento es individualizada y apro",
+     25
+    ],
+    [
+     "item",
+     1,
+     "● La planificación del tratamiento debe incluir una familia ",
+     15
+    ],
+    [
+     "item",
+     1,
+     "● Todos los servicios y tratamientos están cuidadosamente es",
+     29
+    ],
+    [
+     "item",
+     1,
+     "● El progreso en relación con síntomas o deficiencias especí",
+     45
+    ],
+    [
+     "item",
+     1,
+     "● Los cuidados se proporcionan de una manera clínicamente ap",
+     21
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "14"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "joven/adolescente, como se describe en el plan de alta.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "● A menos que esté contraindicado, la familia, el tutor y/o ",
+     25
+    ],
+    [
+     "item",
+     1,
+     "● Cuando sea médicamente necesario, se ha prescrito y/o eval",
+     14
+    ],
+    [
+     "item",
+     1,
+     "● Existe documentación de planificación activa del alta.",
+     8
+    ],
+    [
+     "item",
+     1,
+     "● Hay un intento activo documentado de coordinación de los c",
+     27
+    ],
+    [
+     "item",
+     1,
+     "● La presentación del joven continúa cumpliendo con la defin",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Criterios de alta Cualquiera de los siguientes criterios es ",
+     16
+    ],
+    [
+     "item",
+     1,
+     "● Las metas y los objetivos documentados del plan de tratami",
+     17
+    ],
+    [
+     "item",
+     1,
+     "● El joven cumple con los criterios para un LOC alternativo.",
+     11
+    ],
+    [
+     "item",
+     1,
+     "● El joven, la familia, el tutor o el custodio no está sigui",
+     27
+    ],
+    [
+     "item",
+     1,
+     "● El joven, la familia, el tutor o el custodio no está parti",
+     26
+    ],
+    [
+     "item",
+     1,
+     "● El joven no está progresando hacia las metas del tratamien",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "obligado a mantener el nivel actual de funcionamiento del jo",
+     10
+    ],
+    [
+     "item",
+     1,
+     "● Se retira el consentimiento del padre/tutor para el tratam",
+     43
+    ],
+    [
+     "item",
+     1,
+     "● Se han explorado a fondo y/u obtenido sistemas de apoyo qu",
+     23
+    ],
+    [
+     "item",
+     1,
+     "● La presentación del joven ya no cumple con la definición d",
+     37
+    ],
+    [
+     "heading",
+     4,
+     "8. Servicios intensivos en la comunidad",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "El contenido se agregará en una fecha futura.",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "9. Servicios ambulatorios",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "El contenido se añadirá en una fecha futura.",
+     8
+    ]
+   ]
+  }
+ ]
+}

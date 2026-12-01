@@ -1,0 +1,341 @@
+{
+ "document_id": "Health-Tip-Popular-Diets",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Popular-Diets.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "continued"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare | Health Tip",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Health tip:",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Popular diets—myths and facts",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Food is an important contributor to our overall health. Eati",
+     70
+    ],
+    [
+     "heading",
+     4,
+     "Ketogenic Diet",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The “keto diet” is a high-fat, low-carb diet that puts the b",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Myth: High-fat foods contain all the nutrients the body need",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Fact: The Ketogenic diet eliminates many high-fiber vegetabl",
+     45
+    ],
+    [
+     "heading",
+     4,
+     "Paleo Diet",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The Paleo diet, low in carbohydrates and rich in meats, fish",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Myth: The paleo diet covers all necessary food groups.",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Fact: Studies show that the paleo diet may help lower blood ",
+     26
+    ],
+    [
+     "heading",
+     4,
+     "Plant-Based Diet",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The plant-based diet consists of getting all or most of your",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Myth: You cannot get the necessary amount of protein, carboh",
+     16
+    ],
+    [
+     "heading",
+     1,
+     "Fact",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "The USDA’s 2020-2025 Dietary Guidelines for Americans recomm",
+     14
+    ],
+    [
+     "item",
+     1,
+     "1. Follow a healthy dietary pattern at every life stage",
+     10
+    ],
+    [
+     "item",
+     1,
+     "2. Customize and enjoy nutrient- dense food and beverage cho",
+     19
+    ],
+    [
+     "item",
+     1,
+     "3. Focus on meeting food group needs with nutrient-dense foo",
+     17
+    ],
+    [
+     "item",
+     1,
+     "4. Limit foods and beverages higher in added sugars, saturat",
+     17
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "9. Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/expert-answers/intermittent-fasting/faq-20441303. 2022. Accessed October 2024.",
+    "10/24 © 2024 United HealthCare Services, Inc. All Rights Reserved. M57233-RR"
+   ],
+   "watermark": [],
+   "links": [
+    "https://www.cdc.gov/chronic-disease/prevention/index.html",
+    "https://www.dietaryguidelines.gov/sites/default/files/2020-12/Dietary_Guidelines_for_Americans_2020-2025.pdf",
+    "https://www.health.harvard.edu/blog/what-is-a-plant-based-diet-and-why-should-you-try-it-2018092614760",
+    "https://www.health.harvard.edu/staying-healthy/should-you-try-the-keto-diet",
+    "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/expert-answers/intermittent-fasting/faq-20441303",
+    "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/dash-diet/art-20048456",
+    "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/mediterranean-diet/art-20047801",
+    "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/paleo-diet/art-20111182",
+    "https://www.myplate.gov/",
+    "https://www.myplate.gov/eat-healthy/what-is-myplate"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Fact: Many people supplement plant-based diets with eggs, da",
+     24
+    ],
+    [
+     "heading",
+     4,
+     "My Plate",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "MyPlate.gov is a tool offered by the USDA that suggests what",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "Myth: It is impossible to customize one’s food choices using",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Fact: The MyPlate template encourages choosing healthier foo",
+     13
+    ],
+    [
+     "heading",
+     4,
+     "Mediterranean Diet",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The Mediterranean diet is rich in vegetables, fruits, whole ",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Myth: There are no health benefits to eating the Mediterrane",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Fact: The Mediterranean diet is the only diet that has consi",
+     21
+    ],
+    [
+     "heading",
+     4,
+     "DASH Diet",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "The DASH diet stands for “Dietary Approach to Stop Hypertens",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "Myth: The DASH diet is restrictive and does not allow for va",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Fact: Each person’s DASH diet plan will look different. Usin",
+     25
+    ],
+    [
+     "heading",
+     4,
+     "Intermittent Fasting",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Intermittent Fasting is an eating pattern that cycles betwee",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "Myth: Intermittent fasting is a quick way to lose weight and",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Fact: Intermittent fasting may be one component of living a ",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "Sources:",
+     1
+    ],
+    [
+     "item",
+     1,
+     "1. CDC. https://www.cdc.gov/chronic-disease/prevention/index",
+     8
+    ],
+    [
+     "item",
+     1,
+     "2. USDA. https://www.dietaryguidelines.gov/sites/default/fil",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     ". 2020. Accessed October 2024.",
+     5
+    ],
+    [
+     "item",
+     1,
+     "3. Harvard Health. https://www.health.harvard.edu/staying-he",
+     8
+    ],
+    [
+     "item",
+     1,
+     "4. Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle",
+     8
+    ],
+    [
+     "item",
+     1,
+     "5. Harvard Health. https://www.health.harvard.edu/blog/what-",
+     8
+    ],
+    [
+     "item",
+     1,
+     "6. USDA. https://www.myplate.gov/eat-healthy/what-is-myplate",
+     8
+    ],
+    [
+     "item",
+     1,
+     "7. Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle",
+     9
+    ],
+    [
+     "item",
+     1,
+     "8. Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     ". 2023. Accessed October 2024.",
+     5
+    ]
+   ]
+  }
+ ]
+}

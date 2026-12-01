@@ -1,0 +1,263 @@
+{
+ "document_id": "Health-Tip-Strength-for-Health",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Strength-for-Health.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "continued"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare | Health Tip",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Health tip:",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Strength for health",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Resistance training is a key component of a healthier lifest",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "increases bone density, strengthens muscle, and may help red",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "of osteoporosis.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Physical activity recommendations1,",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• At least 150 minutes per week",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Add moderate to high-intensity resistance training",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Spend less time sitting",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Additional benefits by being active at least 5 hours per w",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Increase over time",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Program design 2",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "When developing a program, be sure to consult an appropriate",
+     32
+    ],
+    [
+     "item",
+     1,
+     "• Repetition: One repetition, or “rep”, is one complete move",
+     29
+    ],
+    [
+     "item",
+     1,
+     "• Sets: One set is a group of consecutive repetitions of a p",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• Intensity: Defined as a level of muscular activity that is",
+     21
+    ],
+    [
+     "item",
+     1,
+     "• Variety: Referred to as switching around your routine, suc",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• Rest interval: The time taken to recuperate between sets o",
+     26
+    ],
+    [
+     "heading",
+     2,
+     "FITT Principle4,",
+     2
+    ],
+    [
+     "item",
+     2,
+     "F. Frequency: number of times per week you are planning to e",
+     12
+    ],
+    [
+     "item",
+     2,
+     "I. Intensity: how difficult the exercise is or will be.",
+     10
+    ],
+    [
+     "item",
+     2,
+     "T. Time, or duration, refers to how many minutes or repetiti",
+     15
+    ],
+    [
+     "item",
+     2,
+     "T. Type refers to what kind of exercises (aerobic, muscle- s",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "4. Cleveland Clinic. https://health.clevelandclinic.org/fitt-principle. 2023. Accessed October 2024.",
+    "10/24 © 2024 United HealthCare Services, Inc. All Rights Reserved. M57233-SS"
+   ],
+   "watermark": [],
+   "links": [
+    "https://blog.nasm.org/resistance-training",
+    "https://health.clevelandclinic.org/fitt-principle",
+    "https://www.cdc.gov/physical-activity-basics/guidelines/adults.html?CDC_AAref_Val=",
+    "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/strength-training/art-20046670"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Strength training tips3,",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Warm up and cool down",
+     6
+    ],
+    [
+     "item",
+     2,
+     "• Add hand/ankle weights, or try circuit training",
+     8
+    ],
+    [
+     "item",
+     2,
+     "• 10 to 12 repetitions = 1 set",
+     8
+    ],
+    [
+     "item",
+     2,
+     "• Complete 1 to 2 sets of each exercise",
+     9
+    ],
+    [
+     "item",
+     2,
+     "• Exhale on exertion, inhale on recovery",
+     7
+    ],
+    [
+     "item",
+     2,
+     "• Avoid working a sore or injured muscle",
+     8
+    ],
+    [
+     "item",
+     2,
+     "• Rest for 1 to 2 days between workouts",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Sources:",
+     1
+    ],
+    [
+     "item",
+     1,
+     "1. CDC. https://www.cdc.gov/physical-activity-basics/guideli",
+     7
+    ],
+    [
+     "item",
+     1,
+     "2. NASM. https://blog.nasm.org/resistance-training. 2024. Ac",
+     7
+    ],
+    [
+     "item",
+     1,
+     "3. Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     ". 2023. Accessed October 2024.",
+     5
+    ]
+   ]
+  }
+ ]
+}

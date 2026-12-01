@@ -1,0 +1,309 @@
+{
+ "document_id": "Health-Tip-Self-Care",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Self-Care.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare | Health Tip",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Health tip: Self-care",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "Invest in yourself",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "What is self-care?",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "The National Institute of Mental Health defines",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "self-care as taking the time to do things that help you",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "live well and improve both your physical and mental health.",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "These acts can help you manage stress, lower your risk of il",
+     12
+    ],
+    [
+     "heading",
+     2,
+     "and increase your energy.1,",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "The 8 key investments to self-care",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Below are the 8 “R”s or investments of self-care. Choose one",
+     13
+    ],
+    [
+     "heading",
+     2,
+     "that resonate with you for prioritizing your self-care goals",
+     9
+    ],
+    [
+     "heading",
+     1,
+     "1",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Rest — Sleep is often low on the priority list when we have ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "However, getting adequate sleep may help enhance your curren",
+     39
+    ],
+    [
+     "heading",
+     1,
+     "2",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Recharge — Take mental and physical breaks to avoid burnout.",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "recognize when stress is building is crucial. When this occu",
+     41
+    ],
+    [
+     "heading",
+     1,
+     "3",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Refuel — Caring for your physical well-being includes fuelin",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "adequately. Eating balanced meals and snacks at regular inte",
+     37
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "4.",
+    "8. National Institutes of Health. https://www.nih.gov/health-information/physical-wellness-toolkit.",
+    "August 2023. Accessed May 2024.",
+    "9/24 © 2024 United HealthCare Services, Inc. All Rights Reserved. M57233-LL"
+   ],
+   "watermark": [],
+   "links": [
+    "https://medlineplus.gov/ency/article/001942.htm",
+    "https://www.cdc.gov/physical-activity-basics/benefits/?CDC_AAref_Val=",
+    "https://www.helpguide.org/articles/stress/stress-management.htm",
+    "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes?dkrd=/health-information/diabetes/overview/diet-eating-physical-activity",
+    "https://www.nih.gov/health-information/physical-wellness-toolkit",
+    "https://www.nih.gov/health-information/social-wellness-toolkit",
+    "https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "4",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Reframe — The way we view potential stress has a major effec",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "experience it. The physical responses to stress are triggere",
+     62
+    ],
+    [
+     "heading",
+     1,
+     "5",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Relax — Scheduling regular time for relaxing activities such",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "walks, deep breathing, exercise, massage, reading or calming",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "3,",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "6",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Relationships — Positive social habits can help you build su",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "stay healthier mentally and physically. Carve time for actua",
+     45
+    ],
+    [
+     "heading",
+     1,
+     "7",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Recreation — Moving more and sitting less may have major hea",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Regular exercise boosts mood and energy, lowers stress respo",
+     47
+    ],
+    [
+     "heading",
+     1,
+     "8",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Routine — Select one or more areas of self care that resonat",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "a successful routine. Plan ahead with achievable goals, ask ",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "Sources:",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "1.",
+     1
+    ],
+    [
+     "item",
+     1,
+     "2. National Heart, Lung and Blood Institute. https://www.nhl",
+     14
+    ],
+    [
+     "item",
+     1,
+     "3. Medline Plus. https://medlineplus.gov/ency/article/001942",
+     9
+    ],
+    [
+     "item",
+     2,
+     "5. Help Guide. https://www.helpguide.org/articles/stress/str",
+     9
+    ],
+    [
+     "item",
+     2,
+     "6. National Institutes of Health. https://www.nih.gov/health",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "7.",
+     1
+    ]
+   ]
+  }
+ ]
+}
