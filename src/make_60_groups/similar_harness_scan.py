@@ -1,0 +1,135 @@
+"""Fingerprint every PDF under /Users/dc/united/pdfs for harness grouping (PyMuPDF only, no LLM).
+
+    python similar_harness_scan.py            # writes similar_harness_features.json
+
+Per PDF it samples up to 3 pages (first, middle, last) and records page-content features. Complexity is a mean over
+the sampled pages, so page count does not enter the score.
+"""
+import json
+import multiprocessing as mp
+import re
+import signal
+import sys
+import time
+from pathlib import Path
+
+import pymupdf
+
+ROOT = Path("/Users/dc/united/pdfs")
+OUT = Path("/Users/dc/united/similar_harness_features.json")
+GAP = 14.0          # pt: gap inside a text line that separates cells/columns
+SAMPLE = 3
+TIMEOUT = 90
+
+
+def family(meta: dict) -> str:
+    p = ((meta.get("producer") or "") + " " + (meta.get("creator") or "")).lower()
+    for key, name in [("word", "word"), ("indesign", "indesign"), ("acrobat", "adobe"), ("adobe", "adobe"),
+                      ("pdfium", "pdfium"), ("print to pdf", "print-to-pdf"), ("skia", "chrome-skia"),
+                      ("quartz", "macos-quartz"), ("libreoffice", "libreoffice"), ("prince", "prince"),
+                      ("itext", "itext"), ("wkhtml", "wkhtml"), ("ghostscript", "ghostscript"),
+                      ("tcpdf", "tcpdf"), ("fop", "fop"), ("scan", "scanner"), ("xerox", "scanner"),
+                      ("canon", "scanner"), ("hp ", "scanner")]:
+        if key in p:
+            return name
+    return "other" if p.strip() else "none"
+
+
+def page_features(page) -> dict:
+    area = page.rect.width * page.rect.height
+    d = page.get_text("dict")
+    lines, sizes, words = [], set(), 0
+    for b in d["blocks"]:
+        if b.get("type") != 0:
+            continue
+        for ln in b["lines"]:
+            sp = [s for s in ln["spans"] if s["text"].strip()]
+            if not sp:
+                continue
+            words += sum(len(s["text"].split()) for s in sp)
+            sizes.update(round(s["size"]) for s in sp)
+            segs = 1 + sum(1 for a, b2 in zip(sp, sp[1:]) if b2["bbox"][0] - a["bbox"][2] > GAP)
+            lines.append((ln["bbox"], segs))
+    img_area = sum(max(0, min(i["bbox"][2], page.rect.x1) - max(i["bbox"][0], page.rect.x0)) *
+                   max(0, min(i["bbox"][3], page.rect.y1) - max(i["bbox"][1], page.rect.y0)) for i in page.get_image_info())
+    mid = page.rect.width / 2
+    # two-column rows: a gap near mid-page splits the line, both halves hold text
+    twocol = sum(1 for bb, segs in lines if segs >= 2 and bb[0] < mid - GAP and bb[2] > mid + GAP) if False else 0
+    left = [bb for bb, _ in lines if bb[2] <= mid + 4 and bb[2] - bb[0] > 40]
+    right = [bb for bb, _ in lines if bb[0] >= mid - 4 and bb[2] - bb[0] > 40]
+    cross = [bb for bb, _ in lines if bb[0] < mid - 30 and bb[2] > mid + 30]
+    two_col = len(left) >= 6 and len(right) >= 6 and len(cross) <= 0.25 * len(lines)
+    multi_seg = sum(1 for _, s in lines if s >= 3)
+    n_draw = len(page.get_cdrawings())
+    tables = 0
+    if n_draw >= 8 and words:
+        try:
+            tables = len(page.find_tables().tables)
+        except Exception:
+            tables = 0
+    return dict(words=words, lines=len(lines), has_text=words >= 20, images=len(page.get_image_info()),
+                img_ratio=round(min(img_area / area, 1.0), 3) if area else 0, drawings=n_draw, tables=tables,
+                table_like=round(multi_seg / max(len(lines), 1), 3), two_col=bool(two_col),
+                widgets=len(list(page.widgets() or [])), links=len(page.get_links()),
+                size_variety=len(sizes), fonts=len(page.get_fonts()))
+
+
+def page_score(f: dict) -> float:
+    if not f["has_text"]:
+        return 6 + min(f["img_ratio"] * 2, 2)
+    s = 1.0
+    s += 1.0 if f["two_col"] else 0
+    s += min(f["drawings"] / 150, 2.0)
+    s += (1.5 + min(f["tables"], 3) * 0.5) if (f["tables"] or f["table_like"] > 0.25) else 0
+    s += 2.0 if f["widgets"] else 0
+    s += min(f["img_ratio"] * 4, 3.0) + (0.5 if f["images"] > 3 else 0)
+    s += min(f["size_variety"] / 8, 1.0)
+    return round(s, 2)
+
+
+class Timeout(Exception):
+    pass
+
+
+def _alarm(*_):
+    raise Timeout()
+
+
+def scan(path: str) -> dict:
+    rec = dict(path=path, host=Path(path).relative_to(ROOT).parts[0], bytes=Path(path).stat().st_size)
+    signal.signal(signal.SIGALRM, _alarm)
+    signal.alarm(TIMEOUT)
+    try:
+        with pymupdf.open(path) as doc:
+            n = len(doc)
+            rec.update(pages=n, producer=family(doc.metadata), encrypted=bool(doc.is_encrypted),
+                       page_size=[round(doc[0].rect.width), round(doc[0].rect.height)] if n else [0, 0])
+            idx = sorted({0, n // 2, n - 1}) if n else []
+            feats = [page_features(doc[i]) for i in idx[:SAMPLE]]
+            rec["sampled"] = idx
+            rec["feat"] = feats
+            rec["score"] = round(sum(page_score(f) for f in feats) / max(len(feats), 1), 2)
+    except Timeout:
+        rec["error"] = "timeout"
+    except Exception as e:  # noqa: BLE001
+        rec["error"] = f"{type(e).__name__}: {str(e)[:80]}"
+    finally:
+        signal.alarm(0)
+    return rec
+
+
+def main() -> None:
+    paths = sorted(str(p) for p in ROOT.rglob("*") if p.suffix.lower() == ".pdf")
+    t0, out = time.time(), []
+    with mp.Pool(9) as pool:
+        for i, rec in enumerate(pool.imap_unordered(scan, paths, chunksize=4), 1):
+            out.append(rec)
+            if i % 200 == 0:
+                print(f"{i}/{len(paths)} {time.time() - t0:.0f}s", flush=True)
+    out.sort(key=lambda r: r["path"])
+    OUT.write_text(json.dumps(out))
+    print(f"wrote {OUT} ({len(out)} PDFs, {sum('error' in r for r in out)} errors) in {time.time() - t0:.0f}s")
+
+
+if __name__ == "__main__":
+    main()
