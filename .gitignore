@@ -11,3 +11,11 @@ pdf_inventory.checkpoint.json
 *.log
 # Local Claude Code preview configuration (machine-specific paths)
 .claude/
+
+# MCP background job logs
+mcp-jobs/
+page-html/
+
+# local Temporal dev-server database
+.temporal/
+.venv-united/

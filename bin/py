@@ -1,0 +1,8 @@
+#!/bin/sh
+# Run a Python script with the right interpreter: $UNITED_PY, else united/.venv-united, else the geha venvs (legacy), else python3.
+#   bin/py src/mcp_server.py
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+for p in "$UNITED_PY" "$ROOT/.venv-united/bin/python" /Users/dc/geha/temporal_crawler/src/.venv/bin/python /Users/dc/geha/.venv/bin/python; do
+  if [ -n "$p" ] && [ -x "$p" ]; then cd "$ROOT" && exec "$p" "$@"; fi
+done
+cd "$ROOT" && exec python3 "$@"
