@@ -36,6 +36,20 @@ from extract_tables import clean_rows, to_csv, to_html, to_md  # noqa: E402
 from merge_tables import norm, repeated_header_rows  # noqa: E402
 app = FastAPI()
 
+LAYOUTS = ROOT / "pdf-layouts.json"   # from src/make_60_groups/write_pdf_layouts.py
+_LAY: dict = {"mtime": None, "by_path": {}}
+
+
+def layout_info(source: str) -> dict | None:
+    """The PDF's layout class and the sampled pages the two-column test flagged; source is the path relative to the project root."""
+    if not LAYOUTS.exists():
+        return None
+    if _LAY["mtime"] != LAYOUTS.stat().st_mtime:
+        _LAY["by_path"] = {r["path"]: r for r in json.loads(LAYOUTS.read_text())}
+        _LAY["mtime"] = LAYOUTS.stat().st_mtime
+    r = _LAY["by_path"].get(source)
+    return {"layout": r["layout"], "two_col_pages": r["two_col_pages"], "sampled": r["sampled_pages"]} if r else None
+
 
 def key(group: str, pdf: str, page: int) -> str:
     return f"{group}/{pdf}/p{page:04d}"
@@ -138,6 +152,7 @@ def items():
     done = {eng: {p.parent.parent.name + "/" + p.parent.name for p in (EXT / eng).glob("*/*/tables.json")} for eng in ENGINES}
     out = sorted(found.values(), key=lambda i: (i["group"], i["pdf"], i["page"], i["top"] or 0))
     for i in out:
+        i["layout"] = layout_info(i["source"])
         i["docling_done"] = f"{i['group']}/{i['pdf']}" in done["docling"]
     mark_duplicates(out)
     bm = json.loads(BOOKMARK.read_text()) if BOOKMARK.exists() else None

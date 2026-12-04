@@ -45,3 +45,4 @@ input.goto{width:4.5em}
 .legend i.mineru{border-color:#9c36b5;border-style:double;border-width:4px;width:6px;height:6px}
 .legend i.man{border-color:#0c8599;border-style:dotted}
 .tabs button.on{font-weight:700}
+.colbar{padding:4px 10px;background:#d0ebff;border-bottom:1px solid #1c7ed6;font-size:13px}

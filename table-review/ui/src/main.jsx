@@ -314,6 +314,12 @@ function App() {
       </header>
       {!item ? <div className="empty">No tables match the filters.</div> : (
         <>
+          {item.layout && (item.layout.layout === "two-column text" || item.layout.two_col_pages.length > 0) && (
+            <div className="colbar" title="two_col test in src/make_60_groups/similar_harness_scan.py page_features(): 6+ lines in each half, few crossing the midline; only 3 pages per PDF are sampled">
+              ▥ two-column: {item.layout.layout === "two-column text" ? "classified as two-column text" : `a sampled page matched the test but the PDF is classed ${item.layout.layout}`} · sampled pages flagged: {item.layout.two_col_pages.join(", ") || "none"} (sampled {item.layout.sampled.join(", ")})
+              {item.layout.two_col_pages.includes(item.page) && <b> · this page is flagged</b>}
+            </div>
+          )}
           {item.dup_total > 1 && (
             <div className="dupbar">
               {item.dup_of
@@ -350,7 +356,7 @@ function App() {
             <button onClick={() => save(null)} disabled={!saved}>clear</button>
             <input ref={noteRef} placeholder="note (saved with the next choice)" value={note} onChange={(e) => setNote(e.target.value)} />
             <span className="saved">{saved ? `saved: ${LABEL[saved.better]}` : "not reviewed"} · keys: ←/→ move, 1-5 choose, e engine, f format</span>
-            <div className="footpath" title="click to select"><b>PDF:</b> <code>{item.source_abs}</code> · page {item.page}</div>
+            <div className="footpath" title="click to select"><b>PDF:</b> <code>{item.source_abs}</code> · page {item.page}{item.layout && <> · layout: {item.layout.layout}</>}</div>
           </footer>
         </>
       )}
