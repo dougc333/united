@@ -500,14 +500,14 @@ _IDS: dict[str, str] = {}
 
 
 def doc_id(pdf: Path) -> str:
-    """File stem; if two listed PDFs share a stem, a short hash of the path keeps their outputs apart."""
+    """File stem; path hash disambiguates collisions, including case-insensitive filesystems."""
     if not _IDS:
         rels = files()
-        stems = Counter(Path(r).stem for r in rels)
+        stems = Counter(Path(r).stem.casefold() for r in rels)
         import hashlib
         for r in rels:
             st = Path(r).stem
-            _IDS[r] = st if stems[st] == 1 else f"{st}__{hashlib.sha1(r.encode()).hexdigest()[:6]}"
+            _IDS[r] = st if stems[st.casefold()] == 1 else f"{st}__{hashlib.sha1(r.encode()).hexdigest()[:6]}"
     rel = str(pdf.relative_to(ROOT)) if pdf.is_absolute() else str(pdf)
     return _IDS.get(rel, pdf.stem)
 
