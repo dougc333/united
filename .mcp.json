@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "united-src": {
+      "command": "/bin/sh",
+      "args": ["bin/py", "src/mcp_server.py"]
+    },
+    "united-batch": {
+      "command": "/bin/sh",
+      "args": ["bin/py", "temporal/mcp_server.py"]
+    }
+  }
+}

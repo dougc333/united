@@ -1,0 +1,9 @@
+# Python 3.12. Versions are the ones the scripts were run with. Build the venv with bin/setup-venv.sh.
+# MinerU (optional engine) lives in its own environment: `uv tool install mineru` provides `mineru-kit`.
+pymupdf==1.28.2          # PyMuPDF table detection, page rendering, page_html
+docling==2.126.0         # Docling layout + TableFormer
+fastapi==0.150.0         # table-review server, temporal/api.py
+uvicorn==0.53.0
+temporalio==1.32.0       # workflows, workers, MCP client
+mcp==2.3.0               # src/mcp_server.py, temporal/mcp_server.py
+pillow==12.3.0

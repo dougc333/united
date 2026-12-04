@@ -1,5 +1,5 @@
 """Worker for all categories: python temporal/worker.py   (task queue united-categories, 8 processes).
-Run with geha/temporal_crawler/src/.venv/bin/python (has temporalio, pymupdf, fastapi)."""
+Run with bin/py (has temporalio, pymupdf, fastapi)."""
 import asyncio
 import multiprocessing as mp
 import sys
