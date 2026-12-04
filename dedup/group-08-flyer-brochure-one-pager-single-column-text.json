@@ -1,0 +1,332 @@
+{
+ "pdfs": 33,
+ "errors": 0,
+ "duplicate_groups": 1,
+ "duplicates_removable": 1,
+ "by_signal": {
+  "tables": 1,
+  "shingles": 0
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/MA-SHOP-Brochure-2025.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/MA-SHOP-Brochure-2025.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/MA-SHOP-Brochure-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/www.aging.senate.gov/imo/media/doc/the_senior_hunger_prevention_act_one_pager.pdf",
+   "pages": 1,
+   "words": 555,
+   "shingles": 524,
+   "tables": 0,
+   "shingle_hash": "e7648110341cefcc",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/ABA-Guide-Flyer-ES.pdf",
+   "pages": 2,
+   "words": 1017,
+   "shingles": 942,
+   "tables": 0,
+   "shingle_hash": "9ff0945625fe055c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/ABA-Guide-Flyer.pdf",
+   "pages": 2,
+   "words": 768,
+   "shingles": 754,
+   "tables": 0,
+   "shingle_hash": "05f4839abf3522f6",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-FTS-Benefits-Flyer-EN.pdf",
+   "pages": 3,
+   "words": 740,
+   "shingles": 724,
+   "tables": 0,
+   "shingle_hash": "599b75c033009cc5",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-FTS-Benefits-Flyer-ES.pdf",
+   "pages": 3,
+   "words": 860,
+   "shingles": 838,
+   "tables": 0,
+   "shingle_hash": "c2d06aa88a735ccd",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-FTS-Benefits-Flyer-HAI.pdf",
+   "pages": 3,
+   "words": 868,
+   "shingles": 814,
+   "tables": 0,
+   "shingle_hash": "640bdc0e6bc206a3",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-FTS-Breastfeeding-Flyer-EN.pdf",
+   "pages": 3,
+   "words": 840,
+   "shingles": 816,
+   "tables": 0,
+   "shingle_hash": "fc62c87611e0f706",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-FTS-Breastfeeding-Flyer-ES.pdf",
+   "pages": 3,
+   "words": 909,
+   "shingles": 872,
+   "tables": 0,
+   "shingle_hash": "8c0ae06fcdc8b81e",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-FTS-Breastfeeding-Flyer-HAI.pdf",
+   "pages": 3,
+   "words": 963,
+   "shingles": 888,
+   "tables": 0,
+   "shingle_hash": "90872d91e51f67b3",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/LA-Crisis-BH-Response-System-Flyer.pdf",
+   "pages": 1,
+   "words": 256,
+   "shingles": 252,
+   "tables": 0,
+   "shingle_hash": "e0937597d319dde7",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-Flyer-Annual-Checkup-Adult-EN.pdf",
+   "pages": 2,
+   "words": 428,
+   "shingles": 424,
+   "tables": 0,
+   "shingle_hash": "ecbc44b110182a2c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-Flyer-Regular-Checkup-for-Kids-EN.pdf",
+   "pages": 2,
+   "words": 510,
+   "shingles": 506,
+   "tables": 0,
+   "shingle_hash": "ab52b01d39dccdb9",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-Flyer-Wellness-Visit-Checklist-EN.pdf",
+   "pages": 2,
+   "words": 311,
+   "shingles": 307,
+   "tables": 0,
+   "shingle_hash": "f3fef3a37f583a6e",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MO-MTM-Transportation-Flyer-bf469f55a7.pdf",
+   "pages": 2,
+   "words": 333,
+   "shingles": 322,
+   "tables": 0,
+   "shingle_hash": "bf2153b811db1d9d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/VA-Cardinal-Care-Meeting-Invite-Member-Flyer-EN.pdf",
+   "pages": 1,
+   "words": 132,
+   "shingles": 126,
+   "tables": 0,
+   "shingle_hash": "b044fe3eb1cf2eb4",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/UHC_Employee-Navigator_Flier_hr.pdf",
+   "pages": 2,
+   "words": 826,
+   "shingles": 695,
+   "tables": 0,
+   "shingle_hash": "8779337896dfdb2a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/UnitedHealthcare-Innovation-Brochure.pdf",
+   "pages": 5,
+   "words": 2013,
+   "shingles": 1943,
+   "tables": 0,
+   "shingle_hash": "69b5fcb70f859776",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Dependent_Care_Flier.pdf",
+   "pages": 2,
+   "words": 675,
+   "shingles": 664,
+   "tables": 0,
+   "shingle_hash": "85abcc54e9b0eabf",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/HRA-Comparison-Brochure-SP.pdf",
+   "pages": 4,
+   "words": 890,
+   "shingles": 842,
+   "tables": 2,
+   "shingle_hash": "86224f1e361909c0",
+   "table_hash": "549bf8e5e4cbad46"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/HRA_HIA_Flier.pdf",
+   "pages": 2,
+   "words": 720,
+   "shingles": 707,
+   "tables": 0,
+   "shingle_hash": "05acef33396b0ff2",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/How_HSA+FSA_Work_Together_Flier.pdf",
+   "pages": 2,
+   "words": 613,
+   "shingles": 595,
+   "tables": 0,
+   "shingle_hash": "ad1780841928739f",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/uhc-fsa-only-registration-flier.pdf",
+   "pages": 1,
+   "words": 157,
+   "shingles": 153,
+   "tables": 0,
+   "shingle_hash": "3df98057c5102aad",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/M57233-A3-E-cigs-and-Vaping-Health-tip-flier.pdf",
+   "pages": 2,
+   "words": 519,
+   "shingles": 493,
+   "tables": 0,
+   "shingle_hash": "1270ff5e2478c9b5",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/M57233-J-Understanding-Preventive-Care-health-tip-flier.pdf",
+   "pages": 2,
+   "words": 551,
+   "shingles": 541,
+   "tables": 0,
+   "shingle_hash": "192a6fcf610fb2f1",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/M57233-Opioid-addiction-and-drug-misuse_health-tip-flier.pdf",
+   "pages": 2,
+   "words": 578,
+   "shingles": 563,
+   "tables": 0,
+   "shingle_hash": "596e3a522f482132",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/M57233-Prediabetes-health-tip-flier.pdf",
+   "pages": 2,
+   "words": 566,
+   "shingles": 532,
+   "tables": 0,
+   "shingle_hash": "f167ca57ae55dda1",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Mindful-Eating-health-tipflier-Sp.pdf",
+   "pages": 1,
+   "words": 595,
+   "shingles": 550,
+   "tables": 0,
+   "shingle_hash": "7b7f8c9a5360de3d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/2025-CO-Gender-affirming-Therapy-Flyer-ES.pdf",
+   "pages": 4,
+   "words": 850,
+   "shingles": 670,
+   "tables": 0,
+   "shingle_hash": "34c03645c548666b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/ei3405651-lf-proposal-output-flier-int.pdf",
+   "pages": 2,
+   "words": 527,
+   "shingles": 512,
+   "tables": 0,
+   "shingle_hash": "bfa4fde4b08f25f6",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/ei3701300-oxf-lf-proposal-output-flier-int.pdf",
+   "pages": 2,
+   "words": 519,
+   "shingles": 504,
+   "tables": 0,
+   "shingle_hash": "a6cc1ecf7af83cc0",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/uhc-eblf-leave-behind-brochure.pdf",
+   "pages": 12,
+   "words": 2647,
+   "shingles": 2457,
+   "tables": 1,
+   "shingle_hash": "8cdcd269cfc5e079",
+   "table_hash": "3fab20f912e189de"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/MA-SHOP-Brochure-2025.pdf",
+   "pages": 8,
+   "words": 1726,
+   "shingles": 1590,
+   "tables": 1,
+   "shingle_hash": "affd2bede4ab2a4f",
+   "table_hash": "6adb780d621eb4fa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/MA-SHOP-Brochure-2026.pdf",
+   "pages": 8,
+   "words": 1773,
+   "shingles": 1653,
+   "tables": 1,
+   "shingle_hash": "ddc597ae178ad019",
+   "table_hash": "6adb780d621eb4fa"
+  }
+ ]
+}

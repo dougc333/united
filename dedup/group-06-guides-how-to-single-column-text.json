@@ -1,0 +1,598 @@
+{
+ "pdfs": 65,
+ "errors": 0,
+ "duplicate_groups": 0,
+ "duplicates_removable": 0,
+ "by_signal": {
+  "tables": 0,
+  "shingles": 0
+ },
+ "groups": [],
+ "records": [
+  {
+   "path": "pdfs/med.stanford.edu/content/dam/sm/pain/documents/ACPA-Stanford-Resource-Guide-to-Chronic-Pain-Management-2021-Edition-4-18-21-.pdf",
+   "pages": 212,
+   "words": 72806,
+   "shingles": 68405,
+   "tables": 19,
+   "shingle_hash": "e411216e8ab40b4a",
+   "table_hash": "fc60567edba8773a"
+  },
+  {
+   "path": "pdfs/www.apa.org/obesity-guideline/estimated-calorie-needs.pdf",
+   "pages": 4,
+   "words": 1057,
+   "shingles": 832,
+   "tables": 4,
+   "shingle_hash": "b494b13eb2672a2f",
+   "table_hash": "d4f5f240ee0eb0e9"
+  },
+  {
+   "path": "pdfs/www.cms.gov/cciio/resources/Files/Downloads/ehb-faq-508.pdf",
+   "pages": 7,
+   "words": 3341,
+   "shingles": 3174,
+   "tables": 0,
+   "shingle_hash": "68d4e70db08fd50c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.energy.gov/sites/prod/files/guide_to_air_sealing.pdf",
+   "pages": 2,
+   "words": 1086,
+   "shingles": 1064,
+   "tables": 0,
+   "shingle_hash": "78d9e64ddae20ecc",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.hca.wa.gov/assets/free-or-low-cost/doula-client-faq.pdf",
+   "pages": 2,
+   "words": 393,
+   "shingles": 380,
+   "tables": 0,
+   "shingle_hash": "47793b7a190f868b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.medicaid.gov/sites/default/files/2019-12/epsdt-care-coordination-strategy-guide.pdf",
+   "pages": 30,
+   "words": 9152,
+   "shingles": 8613,
+   "tables": 9,
+   "shingle_hash": "e2f94d1ce3b672ba",
+   "table_hash": "b1a6bf5577ec45ba"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/faq/Florida-English-Medicaid.pdf",
+   "pages": 13,
+   "words": 3416,
+   "shingles": 3279,
+   "tables": 0,
+   "shingle_hash": "847cc58ca14a2c18",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/faq/WA-Appeals-Griev-Proces.pdf",
+   "pages": 4,
+   "words": 2084,
+   "shingles": 1893,
+   "tables": 0,
+   "shingle_hash": "0d0720eb6a8092b4",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/AZ-ABC-Out-Of-Network-FAQs.pdf",
+   "pages": 2,
+   "words": 629,
+   "shingles": 612,
+   "tables": 0,
+   "shingle_hash": "d56a55bc63348fe8",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-SSUM-Guidelines-EN.pdf",
+   "pages": 14,
+   "words": 4195,
+   "shingles": 3414,
+   "tables": 2,
+   "shingle_hash": "a84a5476b2985a6d",
+   "table_hash": "76ca54064cc314e4"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-SSUM-Guidelines-ES.pdf",
+   "pages": 14,
+   "words": 5414,
+   "shingles": 4223,
+   "tables": 2,
+   "shingle_hash": "20241206f05f4a54",
+   "table_hash": "9d0fc16c91196a2d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/UHCCP-CA-Decommission-FAQ.pdf",
+   "pages": 2,
+   "words": 897,
+   "shingles": 761,
+   "tables": 0,
+   "shingle_hash": "d7d63840c0fc18ae",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/At-A-Glance-Tips-for-Engaging-Men.pdf",
+   "pages": 2,
+   "words": 952,
+   "shingles": 915,
+   "tables": 0,
+   "shingle_hash": "f5e87c53557d1e1e",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/FAQ_HSA_UHC_07142026.pdf",
+   "pages": 4,
+   "words": 1501,
+   "shingles": 1478,
+   "tables": 0,
+   "shingle_hash": "242a08699c206c77",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Health-practice-Tips-for-a-healthy-back.pdf",
+   "pages": 2,
+   "words": 356,
+   "shingles": 351,
+   "tables": 0,
+   "shingle_hash": "1947f8ffa88aa431",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Investment_Guide_3-options-HYHSA_UHC.pdf",
+   "pages": 4,
+   "words": 1409,
+   "shingles": 1372,
+   "tables": 1,
+   "shingle_hash": "cc68699594470600",
+   "table_hash": "b7c66ace2ade694f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/OHC-HSA-Quick-Guide.pdf",
+   "pages": 4,
+   "words": 762,
+   "shingles": 758,
+   "tables": 1,
+   "shingle_hash": "5fa5cd42b5c005b5",
+   "table_hash": "fd13b575afffd92a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-A-Mindful-Eating.pdf",
+   "pages": 1,
+   "words": 518,
+   "shingles": 484,
+   "tables": 0,
+   "shingle_hash": "4436d3e09cbaf8ab",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Alcohol-use-and-misuse-Spanish.pdf",
+   "pages": 2,
+   "words": 987,
+   "shingles": 855,
+   "tables": 0,
+   "shingle_hash": "ef92e3193a645771",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Back-for-health-Spanish.pdf",
+   "pages": 2,
+   "words": 817,
+   "shingles": 742,
+   "tables": 0,
+   "shingle_hash": "6ed687a75e827ca6",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Cold-weather-health-Spanish.pdf",
+   "pages": 2,
+   "words": 629,
+   "shingles": 613,
+   "tables": 0,
+   "shingle_hash": "ad86b70f75f773ab",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Cold-weather-health.pdf",
+   "pages": 2,
+   "words": 575,
+   "shingles": 525,
+   "tables": 0,
+   "shingle_hash": "79ee316d8d4c4344",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-E-cigs-and-Vaping-Health-Spanish.pdf",
+   "pages": 2,
+   "words": 761,
+   "shingles": 672,
+   "tables": 0,
+   "shingle_hash": "24a80c0330eacc8c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Ergonomics-and-you-Spanish.pdf",
+   "pages": 2,
+   "words": 740,
+   "shingles": 687,
+   "tables": 0,
+   "shingle_hash": "a6d042579ba821b9",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Everyday-nutrition-Spanish.pdf",
+   "pages": 2,
+   "words": 907,
+   "shingles": 890,
+   "tables": 0,
+   "shingle_hash": "f6ad477ef88e9329",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Get-Up-and-Go.pdf",
+   "pages": 2,
+   "words": 857,
+   "shingles": 824,
+   "tables": 0,
+   "shingle_hash": "0da266142c4fa6d5",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Healthier-Dental-Habits-Spanish.pdf",
+   "pages": 1,
+   "words": 523,
+   "shingles": 505,
+   "tables": 0,
+   "shingle_hash": "daf86726e1399e2a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Healthier-Dental-Habits.pdf",
+   "pages": 1,
+   "words": 376,
+   "shingles": 368,
+   "tables": 0,
+   "shingle_hash": "17d0eecf141b0a96",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Healthier-Travel.pdf",
+   "pages": 2,
+   "words": 594,
+   "shingles": 574,
+   "tables": 0,
+   "shingle_hash": "fa0a8b3bb12bbb35",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Healthier-Ways-for-the-Holidays.pdf",
+   "pages": 2,
+   "words": 769,
+   "shingles": 742,
+   "tables": 0,
+   "shingle_hash": "ba8bc21db790f625",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Healthy-Heart.pdf",
+   "pages": 2,
+   "words": 513,
+   "shingles": 500,
+   "tables": 0,
+   "shingle_hash": "1875492db56b4c7d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Healthy-Pregnancy.pdf",
+   "pages": 2,
+   "words": 996,
+   "shingles": 934,
+   "tables": 0,
+   "shingle_hash": "4c2f971840a0f676",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Infertility-and-Pregnancy-Loss.pdf",
+   "pages": 2,
+   "words": 420,
+   "shingles": 416,
+   "tables": 0,
+   "shingle_hash": "3065faf7b466672d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Living-Tobacco-Free-Spanish.pdf",
+   "pages": 2,
+   "words": 873,
+   "shingles": 813,
+   "tables": 0,
+   "shingle_hash": "4b06caefcf2e18aa",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Living-Tobacco-Free.pdf",
+   "pages": 2,
+   "words": 851,
+   "shingles": 812,
+   "tables": 0,
+   "shingle_hash": "4a6834e23a99389d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Mammogram-screening-SP.pdf",
+   "pages": 2,
+   "words": 684,
+   "shingles": 656,
+   "tables": 0,
+   "shingle_hash": "eb462b25efd1ab2f",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Mammogram-screening.pdf",
+   "pages": 2,
+   "words": 521,
+   "shingles": 505,
+   "tables": 0,
+   "shingle_hash": "42fd74075ab96616",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Mental-Health-Spanish.pdf",
+   "pages": 2,
+   "words": 1015,
+   "shingles": 974,
+   "tables": 0,
+   "shingle_hash": "41ff772273678c8f",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Mental-Health.pdf",
+   "pages": 2,
+   "words": 964,
+   "shingles": 905,
+   "tables": 0,
+   "shingle_hash": "21d76d5adba7b7c4",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Metabolic-Syndrome-SP.pdf",
+   "pages": 1,
+   "words": 475,
+   "shingles": 420,
+   "tables": 0,
+   "shingle_hash": "7f4f4a5abc480d4a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Metabolic-Syndrome.pdf",
+   "pages": 1,
+   "words": 384,
+   "shingles": 354,
+   "tables": 0,
+   "shingle_hash": "a46cbd81cd78775d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Opioid-addiction-and-drug-misuse-Spanish.pdf",
+   "pages": 2,
+   "words": 828,
+   "shingles": 709,
+   "tables": 0,
+   "shingle_hash": "2da066e551daf0cb",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Popular-Diets.pdf",
+   "pages": 2,
+   "words": 985,
+   "shingles": 901,
+   "tables": 0,
+   "shingle_hash": "7768b1371f47b4ac",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Recognizing-Burnout-Spanish.pdf",
+   "pages": 2,
+   "words": 1328,
+   "shingles": 1238,
+   "tables": 0,
+   "shingle_hash": "502535562393c5ea",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Recognizing-Burnout.pdf",
+   "pages": 2,
+   "words": 872,
+   "shingles": 844,
+   "tables": 0,
+   "shingle_hash": "c3c1c529e93754f4",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Screen-time-and-brain-health-health-Spanish.pdf",
+   "pages": 2,
+   "words": 747,
+   "shingles": 686,
+   "tables": 0,
+   "shingle_hash": "75c74d0506b835cd",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Self-Care-SP.pdf",
+   "pages": 2,
+   "words": 947,
+   "shingles": 852,
+   "tables": 0,
+   "shingle_hash": "be2b5b464f92f162",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Self-Care.pdf",
+   "pages": 2,
+   "words": 707,
+   "shingles": 656,
+   "tables": 0,
+   "shingle_hash": "07dc7e6e245bae67",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Soothing-Stress-Spanish.pdf",
+   "pages": 2,
+   "words": 764,
+   "shingles": 712,
+   "tables": 0,
+   "shingle_hash": "6502bdbe1d62843b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Soothing-Stress.pdf",
+   "pages": 2,
+   "words": 799,
+   "shingles": 774,
+   "tables": 0,
+   "shingle_hash": "84699078f74181c7",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Strength-for-Health.pdf",
+   "pages": 2,
+   "words": 420,
+   "shingles": 406,
+   "tables": 0,
+   "shingle_hash": "3cecef1d49c8bb44",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Stretch-for-Health-SP.pdf",
+   "pages": 2,
+   "words": 914,
+   "shingles": 888,
+   "tables": 0,
+   "shingle_hash": "f8067f926576f654",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Stretch-for-Health.pdf",
+   "pages": 2,
+   "words": 836,
+   "shingles": 783,
+   "tables": 0,
+   "shingle_hash": "dfad5eb682308c58",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Supplementation-101.pdf",
+   "pages": 2,
+   "words": 809,
+   "shingles": 760,
+   "tables": 0,
+   "shingle_hash": "c33ff7d8fd93ed5d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Understanding-Colds-and-Flu-Spanish.pdf",
+   "pages": 2,
+   "words": 1398,
+   "shingles": 1324,
+   "tables": 0,
+   "shingle_hash": "03d8ecf85a568b2b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Understanding-Colds-and-Flu.pdf",
+   "pages": 2,
+   "words": 1131,
+   "shingles": 1089,
+   "tables": 0,
+   "shingle_hash": "b57aedad46ccdb01",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Understanding-Diabetes.pdf",
+   "pages": 2,
+   "words": 768,
+   "shingles": 723,
+   "tables": 0,
+   "shingle_hash": "c188403dd8bfe913",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Understanding-Grief-and-Loss.pdf",
+   "pages": 2,
+   "words": 586,
+   "shingles": 561,
+   "tables": 0,
+   "shingle_hash": "e41a7063af242bda",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Understanding-menopause.pdf",
+   "pages": 2,
+   "words": 1156,
+   "shingles": 1075,
+   "tables": 0,
+   "shingle_hash": "05c75e4e63f98f7b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Womens-Health-Spanish.pdf",
+   "pages": 2,
+   "words": 1184,
+   "shingles": 1090,
+   "tables": 0,
+   "shingle_hash": "4b2f72794807eaa0",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Womens-Health.pdf",
+   "pages": 2,
+   "words": 1011,
+   "shingles": 958,
+   "tables": 0,
+   "shingle_hash": "4d7c499829b0eef1",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/UHC_Broker_Compensation_Guide.pdf",
+   "pages": 3,
+   "words": 1129,
+   "shingles": 1050,
+   "tables": 1,
+   "shingle_hash": "2ad755bc8df9253a",
+   "table_hash": "d99ec18bf320615c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/OBM-Employer-Admin-Guide.pdf",
+   "pages": 8,
+   "words": 2106,
+   "shingles": 1942,
+   "tables": 1,
+   "shingle_hash": "3171ae47f599087b",
+   "table_hash": "fd346ec59231277d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/MRD/documents/medicare-education/en/medicare-guide.pdf",
+   "pages": 64,
+   "words": 15014,
+   "shingles": 13334,
+   "tables": 4,
+   "shingle_hash": "4a2a7d3be7533cc3",
+   "table_hash": "76ea426454046ef1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/MRD/documents/medicare-education/en/tips.pdf",
+   "pages": 2,
+   "words": 777,
+   "shingles": 761,
+   "tables": 0,
+   "shingle_hash": "0fc9217d730a7827",
+   "table_hash": null
+  }
+ ]
+}

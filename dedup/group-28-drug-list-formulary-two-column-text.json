@@ -1,0 +1,2102 @@
+{
+ "pdfs": 171,
+ "errors": 0,
+ "duplicate_groups": 15,
+ "duplicates_removable": 54,
+ "by_signal": {
+  "tables": 15,
+  "shingles": 0
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-AL-PDL.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 15,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-AL-PDL.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-AZ-PDL.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-GA-PDL.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-IN-PDL.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-MI-PDL.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-MO-PDL.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-MS-PDL.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-NE-PDL.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-OH-PDL.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-OK-PDL.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-SC-PDL.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-TN-PDL.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-VA-PDL.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-WI-PDL.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-WY-PDL.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-AL.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 14,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-AL.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-AZ.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-IN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-MI.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-MO.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-MS.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-NE.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-OH.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-OK.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-SC.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-TN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-VA.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-WI.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-WY.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-AL_UHC_IFP_PY26.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 14,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-AL_UHC_IFP_PY26.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-AZ_UHC_IFP_PY26.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-IN_UHC_IFP_PY26.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-MI_UHC_IFP_PY26.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-MO_UHC_IFP_PY26.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-MS_UHC_IFP_PY26.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-NE_UHC_IFP_PY26.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-OH_UHC_IFP_PY26.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-OK_UHC_IFP_PY26.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-SC_UHC_IFP_PY26.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-TN_UHC_IFP_PY26.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-VA_UHC_IFP_PY26.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-WI_UHC_IFP_PY26.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550_WY_UHC_IFP_PY26.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-3t-traditional-member-update-summary-may-2026.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 4,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-3t-traditional-member-update-summary-may-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-advantage-member-update-summary-may-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-special-rx-member-update-summary-may-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-traditional-member-update-summary-may-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-3t-advantage-member-update-summary-jan-2026.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-3t-advantage-member-update-summary-jan-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-3t-traditional-member-update-summary-jan-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-advantage-member-update-summary-jan-2026.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-advantage-member-update-summary-jan-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-traditional-member-update-summary-jan-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-la-access-3t-sept-2026.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-la-access-3t-sept-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-tx-access-3t-sept-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-la-access-4t-sept-2026.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-la-access-4t-sept-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-tx-access-4t-sept-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-la-advantage-3t-sept-2026.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-la-advantage-3t-sept-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-texas-advantage-3t-sept-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-la-essential-4t-may-2026.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-la-essential-4t-may-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-texas-essential-4t-may-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-la-essential-4t-sept-2026.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-la-essential-4t-sept-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-texas-essential-4t-sept-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-louisiana-3t-adv-jan-2026.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-louisiana-3t-adv-jan-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-texas-3t-adv-jan-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-louisiana-essential-4t-jan-2026.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-louisiana-essential-4t-jan-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-texas-essential-4t-jan-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-AZ-PDL-ES.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-AZ-PDL-ES.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-VA-PDL-ES.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-KS_UHC_IFP_PY26.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-KS_UHC_IFP_PY26.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-NC_UHC_IFP_PY26.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/idaho/ID-PDL.pdf",
+   "pages": 9,
+   "words": 2630,
+   "shingles": 2328,
+   "tables": 0,
+   "shingle_hash": "c051e13e8c92b519",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/tn-pdl/TN-CoverKids-PDL.pdf",
+   "pages": 175,
+   "words": 45538,
+   "shingles": 40550,
+   "tables": 276,
+   "shingle_hash": "cdeacc73100a1fe4",
+   "table_hash": "e79fbe44da99b47f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthReform/PDF/Provisions/reform-umr-caa-prescription-drug-data-collection-survey-worksheet.pdf",
+   "pages": 3,
+   "words": 1471,
+   "shingles": 1188,
+   "tables": 2,
+   "shingle_hash": "aee4228be44ee4d3",
+   "table_hash": "e0b2b0eab0aea99c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/IndividualAndFamilies/PDF/UASPRJ55147-prescription-drugs-staying-on-top-of-medication-schedules.pdf",
+   "pages": 3,
+   "words": 774,
+   "shingles": 759,
+   "tables": 0,
+   "shingle_hash": "6abf8705ee6651e7",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/Copay-Card-Solutions-Variable-copay-drug-list-May-2023.pdf",
+   "pages": 3,
+   "words": 465,
+   "shingles": 455,
+   "tables": 0,
+   "shingle_hash": "11142e9cd5d22659",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-CO.pdf",
+   "pages": 17,
+   "words": 5199,
+   "shingles": 3338,
+   "tables": 2,
+   "shingle_hash": "0574213d2e10044f",
+   "table_hash": "352e924033084a0b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-IL.pdf",
+   "pages": 27,
+   "words": 7927,
+   "shingles": 4982,
+   "tables": 1,
+   "shingle_hash": "b3365c46589a488e",
+   "table_hash": "2b1ed5723c5e4521"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-NC.pdf",
+   "pages": 22,
+   "words": 7122,
+   "shingles": 4583,
+   "tables": 18,
+   "shingle_hash": "5ee3a3a38ffbe7ce",
+   "table_hash": "d97df78504d60bca"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-NJ06052025.pdf",
+   "pages": 26,
+   "words": 6505,
+   "shingles": 4240,
+   "tables": 3,
+   "shingle_hash": "0291c153e3982e94",
+   "table_hash": "0d27012f69ab268e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-NM06052025.pdf",
+   "pages": 24,
+   "words": 5588,
+   "shingles": 3765,
+   "tables": 2,
+   "shingle_hash": "25136995d32bd230",
+   "table_hash": "28e11ea9eaed0f20"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-AL.pdf",
+   "pages": 11,
+   "words": 2309,
+   "shingles": 1888,
+   "tables": 7,
+   "shingle_hash": "a4af6337cb9fd81b",
+   "table_hash": "60caeb954581d709"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-AZ.pdf",
+   "pages": 11,
+   "words": 2309,
+   "shingles": 1888,
+   "tables": 7,
+   "shingle_hash": "82b8e9585974abed",
+   "table_hash": "60caeb954581d709"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-FL.pdf",
+   "pages": 10,
+   "words": 2054,
+   "shingles": 1727,
+   "tables": 4,
+   "shingle_hash": "ea65d11aa1c0660d",
+   "table_hash": "50a8c3bc55109ac8"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-IN.pdf",
+   "pages": 11,
+   "words": 2309,
+   "shingles": 1888,
+   "tables": 7,
+   "shingle_hash": "d0a2a7524956a9c2",
+   "table_hash": "60caeb954581d709"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-LA.pdf",
+   "pages": 10,
+   "words": 2014,
+   "shingles": 1664,
+   "tables": 5,
+   "shingle_hash": "7ceadf4efad33e55",
+   "table_hash": "ddbb067947b68d86"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-MD.pdf",
+   "pages": 10,
+   "words": 2033,
+   "shingles": 1698,
+   "tables": 6,
+   "shingle_hash": "d16399e13aca0e4c",
+   "table_hash": "74ca2832e850d133"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-MI.pdf",
+   "pages": 11,
+   "words": 2309,
+   "shingles": 1888,
+   "tables": 7,
+   "shingle_hash": "328f35511fc1eca7",
+   "table_hash": "60caeb954581d709"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-MO.pdf",
+   "pages": 11,
+   "words": 2309,
+   "shingles": 1888,
+   "tables": 7,
+   "shingle_hash": "7e3682a1938ae711",
+   "table_hash": "60caeb954581d709"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-MS.pdf",
+   "pages": 11,
+   "words": 2309,
+   "shingles": 1888,
+   "tables": 7,
+   "shingle_hash": "e34dfcb202facd06",
+   "table_hash": "60caeb954581d709"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-NC.pdf",
+   "pages": 10,
+   "words": 1919,
+   "shingles": 1597,
+   "tables": 5,
+   "shingle_hash": "9ea8f7ddeabffe0f",
+   "table_hash": "5eadc5d62bf88118"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-NE.pdf",
+   "pages": 11,
+   "words": 2309,
+   "shingles": 1888,
+   "tables": 7,
+   "shingle_hash": "d5fc9eb3433ae838",
+   "table_hash": "60caeb954581d709"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-NM.pdf",
+   "pages": 10,
+   "words": 1938,
+   "shingles": 1600,
+   "tables": 5,
+   "shingle_hash": "032a977417aa4107",
+   "table_hash": "87795e9b8e3b48d9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-OH.pdf",
+   "pages": 11,
+   "words": 2309,
+   "shingles": 1888,
+   "tables": 7,
+   "shingle_hash": "cc2001b0c3b1d944",
+   "table_hash": "60caeb954581d709"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-OK.pdf",
+   "pages": 11,
+   "words": 2309,
+   "shingles": 1888,
+   "tables": 7,
+   "shingle_hash": "f9855779ad177f71",
+   "table_hash": "60caeb954581d709"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-SC.pdf",
+   "pages": 11,
+   "words": 2310,
+   "shingles": 1889,
+   "tables": 7,
+   "shingle_hash": "2c62e0259f67dfdb",
+   "table_hash": "60caeb954581d709"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-TN.pdf",
+   "pages": 11,
+   "words": 2309,
+   "shingles": 1888,
+   "tables": 7,
+   "shingle_hash": "fb9b214f5b6bd08a",
+   "table_hash": "60caeb954581d709"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-VA.pdf",
+   "pages": 11,
+   "words": 2309,
+   "shingles": 1888,
+   "tables": 7,
+   "shingle_hash": "5eaf0c61bf4e4bb5",
+   "table_hash": "60caeb954581d709"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-WI.pdf",
+   "pages": 11,
+   "words": 2309,
+   "shingles": 1888,
+   "tables": 7,
+   "shingle_hash": "49b46a62dfcdf29f",
+   "table_hash": "60caeb954581d709"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-WY.pdf",
+   "pages": 11,
+   "words": 2309,
+   "shingles": 1888,
+   "tables": 7,
+   "shingle_hash": "8675a5b889d7ea7d",
+   "table_hash": "60caeb954581d709"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-3t-access-member-update-summary-may-2026.pdf",
+   "pages": 9,
+   "words": 1783,
+   "shingles": 1702,
+   "tables": 7,
+   "shingle_hash": "54e22aeae2c19e40",
+   "table_hash": "8cf36c01eafa605f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-3t-access-member-update-summary-sept-2026.pdf",
+   "pages": 10,
+   "words": 1674,
+   "shingles": 1583,
+   "tables": 8,
+   "shingle_hash": "5fb574056c2a5b11",
+   "table_hash": "3b3821c024bab6a1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-3t-adv-jan-2027.pdf",
+   "pages": 68,
+   "words": 25831,
+   "shingles": 20875,
+   "tables": 71,
+   "shingle_hash": "e70f1acb5b7370d2",
+   "table_hash": "12f5ac468edbd562"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-3t-adv-may-2026.pdf",
+   "pages": 68,
+   "words": 26216,
+   "shingles": 22664,
+   "tables": 72,
+   "shingle_hash": "bfa41cd76f2d2125",
+   "table_hash": "fe879ecadd47c5c3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-3t-adv-sept-2026.pdf",
+   "pages": 63,
+   "words": 25053,
+   "shingles": 23452,
+   "tables": 65,
+   "shingle_hash": "7cd528c219a5b393",
+   "table_hash": "aba5965f838b4e9c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-3t-advantage-member-update-summary-jan-2026.pdf",
+   "pages": 8,
+   "words": 1483,
+   "shingles": 1437,
+   "tables": 4,
+   "shingle_hash": "95ece647db99f75c",
+   "table_hash": "246db4f8a267c118"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-3t-advantage-member-update-summary-may-2026.pdf",
+   "pages": 8,
+   "words": 1589,
+   "shingles": 1522,
+   "tables": 5,
+   "shingle_hash": "992b3e1fded3814b",
+   "table_hash": "5923b1eb351912a0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-3t-trad-jan-2027.pdf",
+   "pages": 67,
+   "words": 25083,
+   "shingles": 20495,
+   "tables": 69,
+   "shingle_hash": "c05b70bd6f83eb58",
+   "table_hash": "c49ef692ce6ecd5d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-3t-trad-may-2026.pdf",
+   "pages": 68,
+   "words": 25333,
+   "shingles": 21958,
+   "tables": 71,
+   "shingle_hash": "8a38270e576ed73e",
+   "table_hash": "d0f27085fae55b61"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-3t-trad-sept-2026.pdf",
+   "pages": 62,
+   "words": 24153,
+   "shingles": 22671,
+   "tables": 63,
+   "shingle_hash": "783839bfef2a1173",
+   "table_hash": "8777690f3d9d3b60"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-3t-traditional-member-update-summary-jan-2026.pdf",
+   "pages": 8,
+   "words": 1483,
+   "shingles": 1437,
+   "tables": 4,
+   "shingle_hash": "09cce85cb4472857",
+   "table_hash": "246db4f8a267c118"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-3t-traditional-member-update-summary-may-2026.pdf",
+   "pages": 8,
+   "words": 1588,
+   "shingles": 1521,
+   "tables": 5,
+   "shingle_hash": "08cd8d7c9770c3e6",
+   "table_hash": "9114d2764b243fc5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-access-member-update-summary-may-2026.pdf",
+   "pages": 9,
+   "words": 1773,
+   "shingles": 1692,
+   "tables": 7,
+   "shingle_hash": "09cb52ed079ea48f",
+   "table_hash": "bcaad9f06a7a9f54"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-access-member-update-summary-sept-2026.pdf",
+   "pages": 10,
+   "words": 1664,
+   "shingles": 1573,
+   "tables": 8,
+   "shingle_hash": "afad77370cfa6dcf",
+   "table_hash": "acc2fecc72eb3fa0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-adv-jan-2027.pdf",
+   "pages": 68,
+   "words": 25814,
+   "shingles": 20853,
+   "tables": 71,
+   "shingle_hash": "75304cfa69cb8b03",
+   "table_hash": "dfe72042a21a4616"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-adv-may-2026.pdf",
+   "pages": 68,
+   "words": 26254,
+   "shingles": 22637,
+   "tables": 72,
+   "shingle_hash": "66d66b0bc3ec813b",
+   "table_hash": "2f317579ec0ef9e4"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-adv-sept-2026.pdf",
+   "pages": 63,
+   "words": 25082,
+   "shingles": 23481,
+   "tables": 65,
+   "shingle_hash": "cd3ff5fac0863076",
+   "table_hash": "bcadaa809388d8e8"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-advantage-member-update-summary-jan-2026.pdf",
+   "pages": 8,
+   "words": 1485,
+   "shingles": 1439,
+   "tables": 4,
+   "shingle_hash": "4c973fafa6ac98f4",
+   "table_hash": "c33f83148417effb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-advantage-member-update-summary-may-2026.pdf",
+   "pages": 8,
+   "words": 1578,
+   "shingles": 1511,
+   "tables": 5,
+   "shingle_hash": "527360b2842c14fd",
+   "table_hash": "9114d2764b243fc5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-essential-member-update-summary-jan-2026.pdf",
+   "pages": 8,
+   "words": 1447,
+   "shingles": 1403,
+   "tables": 4,
+   "shingle_hash": "7212acf2b130c618",
+   "table_hash": "e6ba664b89797f29"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-essential-member-update-summary-may-2026.pdf",
+   "pages": 8,
+   "words": 1565,
+   "shingles": 1498,
+   "tables": 5,
+   "shingle_hash": "1ee9b3b4af91f5a3",
+   "table_hash": "ecdb9542ab0e67ec"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-special-rx-member-update-summary-may-2026.pdf",
+   "pages": 8,
+   "words": 1513,
+   "shingles": 1438,
+   "tables": 5,
+   "shingle_hash": "111c1d727be824d9",
+   "table_hash": "9114d2764b243fc5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-trad-jan-2027.pdf",
+   "pages": 67,
+   "words": 25059,
+   "shingles": 20506,
+   "tables": 69,
+   "shingle_hash": "1ce850bd0a85ebf9",
+   "table_hash": "5db8a06bd070a497"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-trad-may-2026.pdf",
+   "pages": 68,
+   "words": 25312,
+   "shingles": 21975,
+   "tables": 71,
+   "shingle_hash": "20c1af3676e7b148",
+   "table_hash": "9115fdbcc643a3da"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-trad-sept-2026.pdf",
+   "pages": 62,
+   "words": 24168,
+   "shingles": 22713,
+   "tables": 63,
+   "shingle_hash": "0840bd62f31bf37d",
+   "table_hash": "628c550a40e39ad2"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-traditional-member-update-summary-jan-2026.pdf",
+   "pages": 8,
+   "words": 1485,
+   "shingles": 1439,
+   "tables": 4,
+   "shingle_hash": "4ca3d889b23115c1",
+   "table_hash": "c33f83148417effb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-traditional-member-update-summary-may-2026.pdf",
+   "pages": 8,
+   "words": 1578,
+   "shingles": 1511,
+   "tables": 5,
+   "shingle_hash": "1db6bf43c0bf7c46",
+   "table_hash": "9114d2764b243fc5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-access-3t-jan-2027.pdf",
+   "pages": 69,
+   "words": 25767,
+   "shingles": 20900,
+   "tables": 72,
+   "shingle_hash": "e3eab9ab5614d2ec",
+   "table_hash": "96916cf3be47c653"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-access-3t-may-2026.pdf",
+   "pages": 68,
+   "words": 25873,
+   "shingles": 22360,
+   "tables": 72,
+   "shingle_hash": "55c604702e58d4c8",
+   "table_hash": "5219349b069709dc"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-access-3t-member-update-summary-jan-2026.pdf",
+   "pages": 10,
+   "words": 1907,
+   "shingles": 1799,
+   "tables": 7,
+   "shingle_hash": "b2b787b4031a4337",
+   "table_hash": "b922af9d0477ad68"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-access-3t-sept-2026.pdf",
+   "pages": 63,
+   "words": 24768,
+   "shingles": 23250,
+   "tables": 66,
+   "shingle_hash": "7b9cba534766ca28",
+   "table_hash": "0f1859d3c67acfad"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-access-4t-jan-2027.pdf",
+   "pages": 69,
+   "words": 25782,
+   "shingles": 20927,
+   "tables": 72,
+   "shingle_hash": "d0bb756a2109ad29",
+   "table_hash": "128335c5a2fd1c0d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-access-4t-may-2026.pdf",
+   "pages": 68,
+   "words": 25928,
+   "shingles": 22423,
+   "tables": 72,
+   "shingle_hash": "070e1b41cbcf3340",
+   "table_hash": "19a602a3c5f5c93a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-access-4t-member-update-summary-jan-2026.pdf",
+   "pages": 10,
+   "words": 1909,
+   "shingles": 1801,
+   "tables": 7,
+   "shingle_hash": "e802c64790ce8cf2",
+   "table_hash": "e76e087d6bebba43"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-access-4t-sept-2026.pdf",
+   "pages": 63,
+   "words": 24823,
+   "shingles": 23338,
+   "tables": 66,
+   "shingle_hash": "121b3e02a3ac1b2b",
+   "table_hash": "f0d6db9705640334"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-essential-4t-jan-2027.pdf",
+   "pages": 67,
+   "words": 25316,
+   "shingles": 20469,
+   "tables": 70,
+   "shingle_hash": "547bbdb4f39e3c12",
+   "table_hash": "84e23cf7a3a09194"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-essential-4t-may-2026.pdf",
+   "pages": 68,
+   "words": 26226,
+   "shingles": 22599,
+   "tables": 72,
+   "shingle_hash": "f3cb32000b7bbc6b",
+   "table_hash": "c735a9ac49faa100"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-essential-4t-sept-2026.pdf",
+   "pages": 64,
+   "words": 23717,
+   "shingles": 19451,
+   "tables": 66,
+   "shingle_hash": "5c20130a5647cce0",
+   "table_hash": "261e74faf30c8194"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-illinois-essential-4t-large-group-aug-2026.pdf",
+   "pages": 324,
+   "words": 151881,
+   "shingles": 55837,
+   "tables": 293,
+   "shingle_hash": "d7faa6d9b6577b3d",
+   "table_hash": "76a2f9361156e4cc"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-illinois-essential-4t-small-group-sept-2026.pdf",
+   "pages": 327,
+   "words": 152829,
+   "shingles": 56150,
+   "tables": 295,
+   "shingle_hash": "70f9c748a6ef46fa",
+   "table_hash": "031c22d4e96f29b6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-la-access-3t-sept-2026.pdf",
+   "pages": 63,
+   "words": 24553,
+   "shingles": 23044,
+   "tables": 66,
+   "shingle_hash": "f364c5a92a08c501",
+   "table_hash": "56e982594674770d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-la-access-4t-sept-2026.pdf",
+   "pages": 63,
+   "words": 24608,
+   "shingles": 23130,
+   "tables": 66,
+   "shingle_hash": "b9b534fd6c935822",
+   "table_hash": "7ebc0c946c4025ac"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-la-advantage-3t-may-2026.pdf",
+   "pages": 68,
+   "words": 26090,
+   "shingles": 22547,
+   "tables": 72,
+   "shingle_hash": "8ebf50a55f7d76ec",
+   "table_hash": "290304c953394632"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-la-advantage-3t-sept-2026.pdf",
+   "pages": 63,
+   "words": 24722,
+   "shingles": 23134,
+   "tables": 65,
+   "shingle_hash": "625ef68a84772ef2",
+   "table_hash": "6a0e5742ae980e5b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-la-essential-4t-may-2026.pdf",
+   "pages": 68,
+   "words": 26021,
+   "shingles": 22395,
+   "tables": 72,
+   "shingle_hash": "51fc718dcf60cc6c",
+   "table_hash": "2f182b65bce63ee0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-la-essential-4t-sept-2026.pdf",
+   "pages": 64,
+   "words": 25176,
+   "shingles": 23549,
+   "tables": 66,
+   "shingle_hash": "0d9d8cc1a6344110",
+   "table_hash": "633e04ae3256bfed"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-la-trad-3t-sept-2026.pdf",
+   "pages": 62,
+   "words": 23899,
+   "shingles": 22428,
+   "tables": 63,
+   "shingle_hash": "84409eb690a2131c",
+   "table_hash": "de2cf7351ec78f60"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-louisiana-3t-adv-jan-2026.pdf",
+   "pages": 84,
+   "words": 33348,
+   "shingles": 28442,
+   "tables": 90,
+   "shingle_hash": "6e1f8f2336c407c4",
+   "table_hash": "64b903f45d03d269"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-louisiana-essential-4t-jan-2026.pdf",
+   "pages": 84,
+   "words": 33291,
+   "shingles": 28316,
+   "tables": 90,
+   "shingle_hash": "4f6ec8876809ab22",
+   "table_hash": "62c88c1efb136d3d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-preventive-medications-core-list-jan-2026.pdf",
+   "pages": 11,
+   "words": 1911,
+   "shingles": 1810,
+   "tables": 0,
+   "shingle_hash": "1c81742be59b65c2",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-preventive-medications-core-list-may-2026.pdf",
+   "pages": 11,
+   "words": 1926,
+   "shingles": 1813,
+   "tables": 0,
+   "shingle_hash": "f2920589e1085aa8",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-preventive-medications-core-list-sept-2026.pdf",
+   "pages": 11,
+   "words": 1912,
+   "shingles": 1809,
+   "tables": 0,
+   "shingle_hash": "5a7eb7b1c8d07c17",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-preventive-medications-core-plus-list-jan-2026.pdf",
+   "pages": 14,
+   "words": 2657,
+   "shingles": 2438,
+   "tables": 0,
+   "shingle_hash": "1ae71f7bf12d5745",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-preventive-medications-core-plus-list-may-2026.pdf",
+   "pages": 14,
+   "words": 2758,
+   "shingles": 2485,
+   "tables": 0,
+   "shingle_hash": "c7d48649ca9bef7e",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-preventive-medications-core-plus-list-sept-2026.pdf",
+   "pages": 14,
+   "words": 2754,
+   "shingles": 2490,
+   "tables": 0,
+   "shingle_hash": "edb59044a4ae7719",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-preventive-medications-expanded-list-jan-2026.pdf",
+   "pages": 16,
+   "words": 3091,
+   "shingles": 2790,
+   "tables": 0,
+   "shingle_hash": "f0c70e87f34d7b70",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-preventive-medications-expanded-list-may-2026.pdf",
+   "pages": 16,
+   "words": 3195,
+   "shingles": 2857,
+   "tables": 0,
+   "shingle_hash": "9a22178f7de64543",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-preventive-medications-expanded-list-sept-2026.pdf",
+   "pages": 16,
+   "words": 3171,
+   "shingles": 2816,
+   "tables": 0,
+   "shingle_hash": "f94644ca3b98c628",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-preventive-medications-federal-guided-list-jan-2026.pdf",
+   "pages": 9,
+   "words": 1680,
+   "shingles": 1620,
+   "tables": 0,
+   "shingle_hash": "06b4b0bd705dcac3",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-preventive-medications-federal-guided-list-may-2026.pdf",
+   "pages": 9,
+   "words": 1764,
+   "shingles": 1700,
+   "tables": 0,
+   "shingle_hash": "643f6c8fc30ad8dd",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-preventive-medications-federal-guided-list-sept-2026.pdf",
+   "pages": 9,
+   "words": 1731,
+   "shingles": 1654,
+   "tables": 0,
+   "shingle_hash": "55db7573ab1f5fc6",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-preventive-medications-universal-list-jan-2026.pdf",
+   "pages": 6,
+   "words": 1025,
+   "shingles": 998,
+   "tables": 0,
+   "shingle_hash": "348c71b91c3f6398",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-preventive-medications-universal-list-may-2026.pdf",
+   "pages": 6,
+   "words": 1078,
+   "shingles": 1058,
+   "tables": 0,
+   "shingle_hash": "89e403b22536d922",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-surest-3t-advantage-member-update-summary-sept-2026.pdf",
+   "pages": 8,
+   "words": 1625,
+   "shingles": 1553,
+   "tables": 4,
+   "shingle_hash": "86a2763d4dfcbade",
+   "table_hash": "0952d796264bb7ab"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-texas-3t-adv-jan-2026.pdf",
+   "pages": 84,
+   "words": 33331,
+   "shingles": 28441,
+   "tables": 90,
+   "shingle_hash": "1fe84f979719b259",
+   "table_hash": "64b903f45d03d269"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-texas-advantage-3t-may-2026.pdf",
+   "pages": 68,
+   "words": 26086,
+   "shingles": 22545,
+   "tables": 72,
+   "shingle_hash": "3d457d00791686ce",
+   "table_hash": "f97a61dcfbbe8873"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-texas-advantage-3t-sept-2026.pdf",
+   "pages": 63,
+   "words": 24714,
+   "shingles": 23131,
+   "tables": 65,
+   "shingle_hash": "a0b673c5324af1e4",
+   "table_hash": "6a0e5742ae980e5b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-texas-essential-4t-jan-2026.pdf",
+   "pages": 84,
+   "words": 33293,
+   "shingles": 28316,
+   "tables": 90,
+   "shingle_hash": "7cd44961aa4badb9",
+   "table_hash": "62c88c1efb136d3d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-texas-essential-4t-may-2026.pdf",
+   "pages": 68,
+   "words": 26021,
+   "shingles": 22395,
+   "tables": 72,
+   "shingle_hash": "fa80fa5befe7b606",
+   "table_hash": "2f182b65bce63ee0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-texas-essential-4t-sept-2026.pdf",
+   "pages": 64,
+   "words": 25176,
+   "shingles": 23549,
+   "tables": 66,
+   "shingle_hash": "2a9aba5f5a495b42",
+   "table_hash": "633e04ae3256bfed"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-tx-access-3t-sept-2026.pdf",
+   "pages": 63,
+   "words": 24541,
+   "shingles": 23032,
+   "tables": 66,
+   "shingle_hash": "eb7ad2eff501e4e7",
+   "table_hash": "56e982594674770d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-tx-access-4t-sept-2026.pdf",
+   "pages": 63,
+   "words": 24595,
+   "shingles": 23117,
+   "tables": 66,
+   "shingle_hash": "0d34477c96de8ca7",
+   "table_hash": "7ebc0c946c4025ac"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-tx-trad-3t-sept-2026.pdf",
+   "pages": 62,
+   "words": 23890,
+   "shingles": 22424,
+   "tables": 63,
+   "shingle_hash": "ab4f5c82a17bf83d",
+   "table_hash": "c8d72cd1008cc965"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-tx-trad-4t-sept-2026.pdf",
+   "pages": 62,
+   "words": 23925,
+   "shingles": 22468,
+   "tables": 63,
+   "shingle_hash": "c01942f523cd6dce",
+   "table_hash": "a3d4372b688c594a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/general/nm-2027-ifp-pdl-booklet.pdf",
+   "pages": 198,
+   "words": 104690,
+   "shingles": 65030,
+   "tables": 179,
+   "shingle_hash": "33089d0622ea034a",
+   "table_hash": "da0ed937dcffa143"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP-M58646-UHC-IFP-PY25-IL-PDL-12012025.pdf",
+   "pages": 90,
+   "words": 34421,
+   "shingles": 26245,
+   "tables": 60,
+   "shingle_hash": "b14f590e6942c7c7",
+   "table_hash": "3fd5cf380935effb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP-PY26-Multi-State-Zero-cost-meds-list.pdf",
+   "pages": 7,
+   "words": 809,
+   "shingles": 790,
+   "tables": 0,
+   "shingle_hash": "043d51925266067a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-AL-PDL.pdf",
+   "pages": 53,
+   "words": 22494,
+   "shingles": 19600,
+   "tables": 55,
+   "shingle_hash": "704edcf95c6a6030",
+   "table_hash": "051b85db4592f030"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-AZ-PDL-ES.pdf",
+   "pages": 53,
+   "words": 24429,
+   "shingles": 21062,
+   "tables": 56,
+   "shingle_hash": "72aa2f2bb82d8c6e",
+   "table_hash": "e2cd364162a4d1c6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-AZ-PDL.pdf",
+   "pages": 53,
+   "words": 22494,
+   "shingles": 19600,
+   "tables": 55,
+   "shingle_hash": "2e73e18a7220fd70",
+   "table_hash": "051b85db4592f030"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-CO-PDL-ES.pdf",
+   "pages": 47,
+   "words": 21797,
+   "shingles": 18536,
+   "tables": 48,
+   "shingle_hash": "47b49bb37a0a2edb",
+   "table_hash": "0047d8859b18a70b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-CO-PDL.pdf",
+   "pages": 47,
+   "words": 19949,
+   "shingles": 17249,
+   "tables": 49,
+   "shingle_hash": "5484a4711a386db0",
+   "table_hash": "f78af66f58b2f18d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-CO_UHC_IFP_PY26-Spanish.pdf",
+   "pages": 48,
+   "words": 22620,
+   "shingles": 18835,
+   "tables": 50,
+   "shingle_hash": "bac1ff20d97dcbce",
+   "table_hash": "50fe6786e076bb38"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-CO_UHC_IFP_PY26.pdf",
+   "pages": 48,
+   "words": 20778,
+   "shingles": 17657,
+   "tables": 50,
+   "shingle_hash": "c415654cc4aa688d",
+   "table_hash": "bc80a7536bcecdad"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-FL-PDL-ES.pdf",
+   "pages": 53,
+   "words": 24581,
+   "shingles": 20912,
+   "tables": 56,
+   "shingle_hash": "15a5b093bb914959",
+   "table_hash": "702fa4ed46d01888"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-FL-PDL.pdf",
+   "pages": 53,
+   "words": 22654,
+   "shingles": 19594,
+   "tables": 55,
+   "shingle_hash": "0bc1d82715721a6e",
+   "table_hash": "8c38c5e37568020f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-GA-PDL.pdf",
+   "pages": 53,
+   "words": 22494,
+   "shingles": 19600,
+   "tables": 55,
+   "shingle_hash": "6385ec81e9691266",
+   "table_hash": "051b85db4592f030"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-IA-PDL.pdf",
+   "pages": 53,
+   "words": 22692,
+   "shingles": 19889,
+   "tables": 55,
+   "shingle_hash": "1980770b06877bb7",
+   "table_hash": "17c14b051cfec4fb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-IN-PDL.pdf",
+   "pages": 53,
+   "words": 22494,
+   "shingles": 19600,
+   "tables": 55,
+   "shingle_hash": "4374cd13c202e77c",
+   "table_hash": "051b85db4592f030"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-KS-PDL.pdf",
+   "pages": 53,
+   "words": 22564,
+   "shingles": 19687,
+   "tables": 55,
+   "shingle_hash": "c157b6aa6018205a",
+   "table_hash": "1954cac33ac2573d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-LA-PDL.pdf",
+   "pages": 53,
+   "words": 22663,
+   "shingles": 19862,
+   "tables": 55,
+   "shingle_hash": "173c006b114e4cfe",
+   "table_hash": "bb170ed04487d99e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-MI-PDL.pdf",
+   "pages": 53,
+   "words": 22494,
+   "shingles": 19600,
+   "tables": 55,
+   "shingle_hash": "7a489a04ced45815",
+   "table_hash": "051b85db4592f030"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-MO-PDL.pdf",
+   "pages": 53,
+   "words": 22494,
+   "shingles": 19600,
+   "tables": 55,
+   "shingle_hash": "d3e84fbb2f302f62",
+   "table_hash": "051b85db4592f030"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-MS-PDL.pdf",
+   "pages": 53,
+   "words": 22494,
+   "shingles": 19600,
+   "tables": 55,
+   "shingle_hash": "599fc894ccf56037",
+   "table_hash": "051b85db4592f030"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-NC-PDL-ES.pdf",
+   "pages": 53,
+   "words": 24495,
+   "shingles": 21079,
+   "tables": 56,
+   "shingle_hash": "8162436101b0155b",
+   "table_hash": "87840e16a71c588e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-NC-PDL.pdf",
+   "pages": 53,
+   "words": 22960,
+   "shingles": 19716,
+   "tables": 55,
+   "shingle_hash": "6b352978f5618242",
+   "table_hash": "542b32a42c11a635"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-NE-PDL.pdf",
+   "pages": 53,
+   "words": 22494,
+   "shingles": 19600,
+   "tables": 55,
+   "shingle_hash": "13bb0b45da0c9ba8",
+   "table_hash": "051b85db4592f030"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-OH-PDL.pdf",
+   "pages": 53,
+   "words": 22494,
+   "shingles": 19600,
+   "tables": 55,
+   "shingle_hash": "539be8f05ef9c721",
+   "table_hash": "051b85db4592f030"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-OK-PDL.pdf",
+   "pages": 53,
+   "words": 22494,
+   "shingles": 19600,
+   "tables": 55,
+   "shingle_hash": "156ae7402a793633",
+   "table_hash": "051b85db4592f030"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-SC-PDL.pdf",
+   "pages": 53,
+   "words": 22495,
+   "shingles": 19601,
+   "tables": 55,
+   "shingle_hash": "9f39863ef3c2baa8",
+   "table_hash": "051b85db4592f030"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-TN-PDL.pdf",
+   "pages": 53,
+   "words": 22494,
+   "shingles": 19600,
+   "tables": 55,
+   "shingle_hash": "4a8cb7b88ed32de1",
+   "table_hash": "051b85db4592f030"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-VA-PDL-ES.pdf",
+   "pages": 53,
+   "words": 24292,
+   "shingles": 20925,
+   "tables": 56,
+   "shingle_hash": "a8ee1558b05ffaef",
+   "table_hash": "e2cd364162a4d1c6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-VA-PDL.pdf",
+   "pages": 53,
+   "words": 22494,
+   "shingles": 19600,
+   "tables": 55,
+   "shingle_hash": "442e9c618f70e3f1",
+   "table_hash": "051b85db4592f030"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-WI-PDL.pdf",
+   "pages": 53,
+   "words": 22494,
+   "shingles": 19600,
+   "tables": 55,
+   "shingle_hash": "2781bca684eeaad7",
+   "table_hash": "051b85db4592f030"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1432766-WY-PDL.pdf",
+   "pages": 53,
+   "words": 22494,
+   "shingles": 19600,
+   "tables": 55,
+   "shingle_hash": "c3334e8553f9bc47",
+   "table_hash": "051b85db4592f030"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1558000-MD-PDL.pdf",
+   "pages": 53,
+   "words": 22422,
+   "shingles": 19523,
+   "tables": 54,
+   "shingle_hash": "6dc334e77b19e51d",
+   "table_hash": "7a37bbcad23db874"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1558003-NJ-PDL.pdf",
+   "pages": 53,
+   "words": 22961,
+   "shingles": 20062,
+   "tables": 56,
+   "shingle_hash": "1036c63c519b94cf",
+   "table_hash": "b13bbdb4fc7b32ad"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1558007-WA-PDL-ES.pdf",
+   "pages": 52,
+   "words": 24120,
+   "shingles": 20888,
+   "tables": 55,
+   "shingle_hash": "309216ff203a8dac",
+   "table_hash": "49fd370eba616b47"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1558007-WA-PDL.pdf",
+   "pages": 52,
+   "words": 22443,
+   "shingles": 19664,
+   "tables": 54,
+   "shingle_hash": "3706a08b86833f79",
+   "table_hash": "2b247eb1293c5b52"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1576103-TX-PDL-ES.pdf",
+   "pages": 59,
+   "words": 27323,
+   "shingles": 22554,
+   "tables": 59,
+   "shingle_hash": "42c7828ec4700654",
+   "table_hash": "05b382d52fdccc37"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1576103-TX-PDL.pdf",
+   "pages": 59,
+   "words": 26584,
+   "shingles": 21881,
+   "tables": 60,
+   "shingle_hash": "8393dfc34e057a02",
+   "table_hash": "496b2856e15f608c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-AL_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 23842,
+   "shingles": 20687,
+   "tables": 57,
+   "shingle_hash": "0a4b15f162d74c2a",
+   "table_hash": "48d6c80107a32065"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-AZ_UHC_IFP_PY26-Spanish.pdf",
+   "pages": 53,
+   "words": 25274,
+   "shingles": 21398,
+   "tables": 57,
+   "shingle_hash": "815410de1bbd2289",
+   "table_hash": "a244af8d08801bf9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-AZ_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 23842,
+   "shingles": 20687,
+   "tables": 57,
+   "shingle_hash": "298553a4d3ea5d02",
+   "table_hash": "48d6c80107a32065"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-FL_UHC_IFP_PY26-Spanish.pdf",
+   "pages": 53,
+   "words": 25503,
+   "shingles": 21465,
+   "tables": 57,
+   "shingle_hash": "2e80fd0fae9f0215",
+   "table_hash": "dfa15bf2a5909432"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-FL_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 24029,
+   "shingles": 20746,
+   "tables": 57,
+   "shingle_hash": "cb567a62d4c239d5",
+   "table_hash": "d5475b888b717211"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-GA_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 23842,
+   "shingles": 20688,
+   "tables": 57,
+   "shingle_hash": "e72161fcf547a378",
+   "table_hash": "c09cf1c4ec4b6b7d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-IA_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 24073,
+   "shingles": 20906,
+   "tables": 57,
+   "shingle_hash": "8b2b0ae72e6255e9",
+   "table_hash": "492f785fba68e159"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-IN_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 23842,
+   "shingles": 20687,
+   "tables": 57,
+   "shingle_hash": "74b141de35121a40",
+   "table_hash": "48d6c80107a32065"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-KS_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 23869,
+   "shingles": 20711,
+   "tables": 57,
+   "shingle_hash": "b844f91028807e89",
+   "table_hash": "29d3809b49c73f57"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-LA_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 24171,
+   "shingles": 20976,
+   "tables": 57,
+   "shingle_hash": "427749bdfad6332e",
+   "table_hash": "40b2a0e7f3b54b2f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-MA_UHC_IFP_PY26.pdf",
+   "pages": 69,
+   "words": 31311,
+   "shingles": 27048,
+   "tables": 75,
+   "shingle_hash": "b0f32d1ef96ca793",
+   "table_hash": "52d2f627c68a47d1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-MD_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 24049,
+   "shingles": 20843,
+   "tables": 57,
+   "shingle_hash": "81fbf0fb39b9e3b3",
+   "table_hash": "bb6ff3e411739d6f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-MI_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 23842,
+   "shingles": 20687,
+   "tables": 57,
+   "shingle_hash": "1ae110dbecdcce78",
+   "table_hash": "48d6c80107a32065"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-MO_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 24089,
+   "shingles": 20922,
+   "tables": 57,
+   "shingle_hash": "dbf64ff6a1a2d328",
+   "table_hash": "48d6c80107a32065"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-MS_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 23842,
+   "shingles": 20687,
+   "tables": 57,
+   "shingle_hash": "9b184dc2d9ec2bd8",
+   "table_hash": "48d6c80107a32065"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-NC_UHC_IFP_PY26-Spanish.pdf",
+   "pages": 53,
+   "words": 25301,
+   "shingles": 21428,
+   "tables": 57,
+   "shingle_hash": "e9c0178126d22402",
+   "table_hash": "f9a4e90dacbf4c0d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-NC_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 23870,
+   "shingles": 20712,
+   "tables": 57,
+   "shingle_hash": "bb6076df8d61d72e",
+   "table_hash": "29d3809b49c73f57"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-NE_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 23842,
+   "shingles": 20687,
+   "tables": 57,
+   "shingle_hash": "349cfd548f897a9a",
+   "table_hash": "48d6c80107a32065"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-NJ_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 24164,
+   "shingles": 21071,
+   "tables": 57,
+   "shingle_hash": "406cb7b19ce676f4",
+   "table_hash": "3734426687434bf7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-OH_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 23842,
+   "shingles": 20687,
+   "tables": 57,
+   "shingle_hash": "f15649ae3cbd866c",
+   "table_hash": "48d6c80107a32065"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-OK_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 23842,
+   "shingles": 20687,
+   "tables": 57,
+   "shingle_hash": "3bd8313edc3e73fb",
+   "table_hash": "48d6c80107a32065"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-SC_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 23843,
+   "shingles": 20688,
+   "tables": 57,
+   "shingle_hash": "6a0dbd9f4e8eb738",
+   "table_hash": "48d6c80107a32065"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-TN_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 23842,
+   "shingles": 20687,
+   "tables": 57,
+   "shingle_hash": "6a83f15422155dfb",
+   "table_hash": "48d6c80107a32065"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-TX_UHC_IFP_PY26-ES.pdf",
+   "pages": 63,
+   "words": 30783,
+   "shingles": 23597,
+   "tables": 58,
+   "shingle_hash": "be977f4f0801cb6b",
+   "table_hash": "55c988a093965f80"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-TX_UHC_IFP_PY26.pdf",
+   "pages": 63,
+   "words": 29312,
+   "shingles": 22924,
+   "tables": 63,
+   "shingle_hash": "b1c0efa00daa2dbe",
+   "table_hash": "57bfa16eb672ab9e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-VA_UHC_IFP_PY26-Spanish.pdf",
+   "pages": 53,
+   "words": 25274,
+   "shingles": 21388,
+   "tables": 57,
+   "shingle_hash": "28ba7ed4bb7e3e6b",
+   "table_hash": "f6faca76e97769e8"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-VA_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 23842,
+   "shingles": 20687,
+   "tables": 57,
+   "shingle_hash": "8921185d998a5135",
+   "table_hash": "48d6c80107a32065"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-WA_UHC_IFP_PY26-Spanish.pdf",
+   "pages": 57,
+   "words": 25799,
+   "shingles": 21741,
+   "tables": 65,
+   "shingle_hash": "96db160021790b93",
+   "table_hash": "6d8c1e4462c1f4ed"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-WA_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 24226,
+   "shingles": 21033,
+   "tables": 57,
+   "shingle_hash": "5bf1b0a153481b1b",
+   "table_hash": "1c9016c6926ca7db"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550-WI_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 23842,
+   "shingles": 20687,
+   "tables": 57,
+   "shingle_hash": "0731094f6d6aee54",
+   "table_hash": "48d6c80107a32065"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP2895550_WY_UHC_IFP_PY26.pdf",
+   "pages": 53,
+   "words": 23842,
+   "shingles": 20687,
+   "tables": 57,
+   "shingle_hash": "af14381e70982213",
+   "table_hash": "48d6c80107a32065"
+  }
+ ]
+}

@@ -1,0 +1,761 @@
+{
+ "pdfs": 52,
+ "errors": 0,
+ "duplicate_groups": 9,
+ "duplicates_removable": 24,
+ "by_signal": {
+  "tables": 9,
+  "shingles": 0
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/3309_Pre-Sale.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 9,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/3309_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/6003_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/6006_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9109_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9203_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9206_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9503_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9506_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9609_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4006v2_Pre-sale.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 4,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4006v2_Pre-sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9806_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/INBND06_DTC_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/TRANS06_DTC_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4009v2_Pre-Sale.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 4,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4009v2_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5009_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9409_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9709_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5006_Pre-Sale.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 4,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5006_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9006_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9406_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9706_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/3303_Pre-Sale.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 3,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/3303_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/6009_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9209_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5003_Pre-Sale.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 3,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5003_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9403_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9703_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4003v2_Pre-sale.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4003v2_Pre-sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9603_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/7003_Pre-sale.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/7003_Pre-sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/7006_Pre-sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9309_Pre-Sale.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9309_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9809_Pre-Sale.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/3303_Pre-Sale.pdf",
+   "pages": 25,
+   "words": 14923,
+   "shingles": 12624,
+   "tables": 1,
+   "shingle_hash": "80f581be4126b051",
+   "table_hash": "746a81b1219b56b4"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/3306_Pre-Sale.pdf",
+   "pages": 19,
+   "words": 11143,
+   "shingles": 10035,
+   "tables": 1,
+   "shingle_hash": "4a6a8581fa4dbe46",
+   "table_hash": "69440b0d3e35dc39"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/3309_Pre-Sale.pdf",
+   "pages": 16,
+   "words": 9317,
+   "shingles": 8167,
+   "tables": 1,
+   "shingle_hash": "754b8d4600c6e70b",
+   "table_hash": "9cf2a00eb42a8022"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4003v1_Pre-Sale.pdf",
+   "pages": 50,
+   "words": 28814,
+   "shingles": 17781,
+   "tables": 6,
+   "shingle_hash": "3a543c639a2df23a",
+   "table_hash": "f033983ed2c4dc56"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4003v2_Pre-sale.pdf",
+   "pages": 25,
+   "words": 15278,
+   "shingles": 12911,
+   "tables": 2,
+   "shingle_hash": "932974453210d195",
+   "table_hash": "264864cdf3d9d801"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4006v1_Pre-Sale.pdf",
+   "pages": 46,
+   "words": 25287,
+   "shingles": 15390,
+   "tables": 5,
+   "shingle_hash": "47d4b6c5fd5806e0",
+   "table_hash": "1e57de2aab3a1789"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4006v2_Pre-sale.pdf",
+   "pages": 21,
+   "words": 11774,
+   "shingles": 10325,
+   "tables": 1,
+   "shingle_hash": "4a7d6898104bc4c0",
+   "table_hash": "861bc264aa4ef7de"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4009v1_Pre-Sale.pdf",
+   "pages": 44,
+   "words": 23940,
+   "shingles": 14531,
+   "tables": 5,
+   "shingle_hash": "d3dad5296559654d",
+   "table_hash": "55bd4debbacbbf47"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4009v2_Pre-Sale.pdf",
+   "pages": 18,
+   "words": 9855,
+   "shingles": 8328,
+   "tables": 2,
+   "shingle_hash": "645eded061b8d3a1",
+   "table_hash": "bc59f29e47ff7891"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5003_Pre-Sale.pdf",
+   "pages": 30,
+   "words": 17048,
+   "shingles": 13803,
+   "tables": 1,
+   "shingle_hash": "5c7ae599b31cbd41",
+   "table_hash": "2cccef7e36317aeb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5006_Pre-Sale.pdf",
+   "pages": 23,
+   "words": 13103,
+   "shingles": 11205,
+   "tables": 1,
+   "shingle_hash": "92f6d83197cd6e97",
+   "table_hash": "0732480d6d921d77"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5009_Pre-Sale.pdf",
+   "pages": 22,
+   "words": 11928,
+   "shingles": 9982,
+   "tables": 2,
+   "shingle_hash": "394080eca1d3f4f4",
+   "table_hash": "bc59f29e47ff7891"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/6003_Pre-Sale.pdf",
+   "pages": 30,
+   "words": 18588,
+   "shingles": 12886,
+   "tables": 1,
+   "shingle_hash": "e8b646c9da9cdee8",
+   "table_hash": "9cf2a00eb42a8022"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/6006_Pre-Sale.pdf",
+   "pages": 25,
+   "words": 15061,
+   "shingles": 10286,
+   "tables": 1,
+   "shingle_hash": "5dd18b8827e44a36",
+   "table_hash": "9cf2a00eb42a8022"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/6009_Pre-Sale.pdf",
+   "pages": 24,
+   "words": 13298,
+   "shingles": 9115,
+   "tables": 1,
+   "shingle_hash": "7a92a6df50f88f60",
+   "table_hash": "746a81b1219b56b4"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/7003_Pre-sale.pdf",
+   "pages": 36,
+   "words": 19410,
+   "shingles": 13587,
+   "tables": 2,
+   "shingle_hash": "06934f8a4d9d455c",
+   "table_hash": "b1d03acd52e157e7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/7006_Pre-sale.pdf",
+   "pages": 29,
+   "words": 16471,
+   "shingles": 11650,
+   "tables": 2,
+   "shingle_hash": "a9069f921d7f410e",
+   "table_hash": "b1d03acd52e157e7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/7009_Pre-sale.pdf",
+   "pages": 27,
+   "words": 13425,
+   "shingles": 9209,
+   "tables": 2,
+   "shingle_hash": "2dc976a4cc8e0d18",
+   "table_hash": "6c280e69f3c6c667"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9003_Pre-Sale.pdf",
+   "pages": 28,
+   "words": 15707,
+   "shingles": 13231,
+   "tables": 1,
+   "shingle_hash": "c3157f22e98e80c8",
+   "table_hash": "15c6868e7f212833"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9006_Pre-Sale.pdf",
+   "pages": 21,
+   "words": 11805,
+   "shingles": 10523,
+   "tables": 1,
+   "shingle_hash": "f9e00b1ff36babf5",
+   "table_hash": "0732480d6d921d77"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9009_Pre-Sale.pdf",
+   "pages": 20,
+   "words": 10904,
+   "shingles": 9510,
+   "tables": 1,
+   "shingle_hash": "6aedff58a9affabe",
+   "table_hash": "7b5b15d10a6329c6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9103_Pre-Sale.pdf",
+   "pages": 22,
+   "words": 14423,
+   "shingles": 12532,
+   "tables": 2,
+   "shingle_hash": "e5ed8a32a1746494",
+   "table_hash": "eb631f8e71b4d860"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9106_Pre-Sale.pdf",
+   "pages": 18,
+   "words": 10842,
+   "shingles": 9867,
+   "tables": 1,
+   "shingle_hash": "4845a47df7ef4806",
+   "table_hash": "0c35ae9dfcf70340"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9109_Pre-Sale.pdf",
+   "pages": 16,
+   "words": 9564,
+   "shingles": 8491,
+   "tables": 1,
+   "shingle_hash": "b349cb70d356142b",
+   "table_hash": "9cf2a00eb42a8022"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9203_Pre-Sale.pdf",
+   "pages": 42,
+   "words": 24476,
+   "shingles": 13979,
+   "tables": 1,
+   "shingle_hash": "a32f6589aff56a64",
+   "table_hash": "9cf2a00eb42a8022"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9206_Pre-Sale.pdf",
+   "pages": 37,
+   "words": 20815,
+   "shingles": 11470,
+   "tables": 1,
+   "shingle_hash": "10a38714c66bd9e9",
+   "table_hash": "9cf2a00eb42a8022"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9209_Pre-Sale.pdf",
+   "pages": 35,
+   "words": 18884,
+   "shingles": 12096,
+   "tables": 1,
+   "shingle_hash": "50d167cedb034303",
+   "table_hash": "746a81b1219b56b4"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9303_Pre-Sale.pdf",
+   "pages": 22,
+   "words": 14521,
+   "shingles": 12651,
+   "tables": 2,
+   "shingle_hash": "56dcb6ec6c634eea",
+   "table_hash": "dfc0f90cc295040d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9306_Pre-Sale.pdf",
+   "pages": 18,
+   "words": 11060,
+   "shingles": 10063,
+   "tables": 1,
+   "shingle_hash": "bde13c25153467ef",
+   "table_hash": "a2dacc962c571ea1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9309_Pre-Sale.pdf",
+   "pages": 16,
+   "words": 9753,
+   "shingles": 8662,
+   "tables": 2,
+   "shingle_hash": "13b66848a2383a78",
+   "table_hash": "c11dfb9e3ce2c362"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9403_Pre-Sale.pdf",
+   "pages": 26,
+   "words": 14810,
+   "shingles": 12504,
+   "tables": 1,
+   "shingle_hash": "46417a60d0f24716",
+   "table_hash": "2cccef7e36317aeb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9406_Pre-Sale.pdf",
+   "pages": 19,
+   "words": 10892,
+   "shingles": 9802,
+   "tables": 1,
+   "shingle_hash": "840c7e1be91b9179",
+   "table_hash": "0732480d6d921d77"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9409_Pre-Sale.pdf",
+   "pages": 18,
+   "words": 9727,
+   "shingles": 8539,
+   "tables": 2,
+   "shingle_hash": "1f9b593b6a864521",
+   "table_hash": "bc59f29e47ff7891"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9503_Pre-Sale.pdf",
+   "pages": 30,
+   "words": 18523,
+   "shingles": 13178,
+   "tables": 1,
+   "shingle_hash": "310b956cd288633b",
+   "table_hash": "9cf2a00eb42a8022"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9506_Pre-Sale.pdf",
+   "pages": 26,
+   "words": 14931,
+   "shingles": 10592,
+   "tables": 1,
+   "shingle_hash": "fb45fdfe96849d29",
+   "table_hash": "9cf2a00eb42a8022"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9509_Pre-Sale.pdf",
+   "pages": 24,
+   "words": 13305,
+   "shingles": 9198,
+   "tables": 1,
+   "shingle_hash": "2fff6c814f2646fe",
+   "table_hash": "eca6c4c313100213"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9603_Pre-Sale.pdf",
+   "pages": 25,
+   "words": 15061,
+   "shingles": 12985,
+   "tables": 2,
+   "shingle_hash": "861a41c85b671957",
+   "table_hash": "264864cdf3d9d801"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9606_Pre-Sale.pdf",
+   "pages": 21,
+   "words": 11549,
+   "shingles": 10386,
+   "tables": 1,
+   "shingle_hash": "b883e0c645d775a9",
+   "table_hash": "aa6310eec27b46c5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9609_Pre-Sale.pdf",
+   "pages": 19,
+   "words": 10172,
+   "shingles": 8908,
+   "tables": 1,
+   "shingle_hash": "aab4497ee6b3b3dc",
+   "table_hash": "9cf2a00eb42a8022"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9703_Pre-Sale.pdf",
+   "pages": 28,
+   "words": 16135,
+   "shingles": 13234,
+   "tables": 1,
+   "shingle_hash": "c9bdf0a177529bca",
+   "table_hash": "2cccef7e36317aeb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9706_Pre-Sale.pdf",
+   "pages": 21,
+   "words": 12197,
+   "shingles": 10534,
+   "tables": 1,
+   "shingle_hash": "19ea5e67ab96241b",
+   "table_hash": "0732480d6d921d77"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9709_Pre-Sale.pdf",
+   "pages": 20,
+   "words": 10980,
+   "shingles": 9230,
+   "tables": 2,
+   "shingle_hash": "a7c46683b708e981",
+   "table_hash": "bc59f29e47ff7891"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9803_Pre-Sale.pdf",
+   "pages": 23,
+   "words": 14931,
+   "shingles": 13005,
+   "tables": 2,
+   "shingle_hash": "65ca5e1c7b47a26f",
+   "table_hash": "4cc4a153bb9ff266"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9806_Pre-Sale.pdf",
+   "pages": 19,
+   "words": 11448,
+   "shingles": 10451,
+   "tables": 1,
+   "shingle_hash": "3aa4f5bee694e023",
+   "table_hash": "861bc264aa4ef7de"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9809_Pre-Sale.pdf",
+   "pages": 17,
+   "words": 10099,
+   "shingles": 8996,
+   "tables": 2,
+   "shingle_hash": "077f688f12da5c1a",
+   "table_hash": "c11dfb9e3ce2c362"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9903_Pre-Sale.pdf",
+   "pages": 31,
+   "words": 12920,
+   "shingles": 10842,
+   "tables": 0,
+   "shingle_hash": "aa2ef4618fc50fdb",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9906_Pre-Sale.pdf",
+   "pages": 26,
+   "words": 9399,
+   "shingles": 8409,
+   "tables": 0,
+   "shingle_hash": "523739d00083296b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9909_Pre-Sale.pdf",
+   "pages": 23,
+   "words": 8963,
+   "shingles": 7639,
+   "tables": 0,
+   "shingle_hash": "14577320628accc1",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/INBND03_DTC_Pre-Sale.pdf",
+   "pages": 23,
+   "words": 14926,
+   "shingles": 12891,
+   "tables": 2,
+   "shingle_hash": "4f23e0b3ccd07314",
+   "table_hash": "7fb0001f9de7fccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/INBND06_DTC_Pre-Sale.pdf",
+   "pages": 18,
+   "words": 11396,
+   "shingles": 10286,
+   "tables": 1,
+   "shingle_hash": "85b3bef8bc6f835e",
+   "table_hash": "861bc264aa4ef7de"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/TRANS03_DTC_Pre-Sale.pdf",
+   "pages": 23,
+   "words": 14962,
+   "shingles": 12908,
+   "tables": 2,
+   "shingle_hash": "c7aab17b84757a6b",
+   "table_hash": "266694594876cb99"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/TRANS06_DTC_Pre-Sale.pdf",
+   "pages": 18,
+   "words": 11433,
+   "shingles": 10301,
+   "tables": 1,
+   "shingle_hash": "996aa8424f92228a",
+   "table_hash": "861bc264aa4ef7de"
+  }
+ ]
+}

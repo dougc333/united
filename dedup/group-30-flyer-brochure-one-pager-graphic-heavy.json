@@ -1,0 +1,290 @@
+{
+ "pdfs": 26,
+ "errors": 0,
+ "duplicate_groups": 2,
+ "duplicates_removable": 2,
+ "by_signal": {
+  "tables": 0,
+  "shingles": 2
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/HI-MaluKou-Brochure-bf469f55a7.pdf",
+   "signals": [
+    "shingles"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/HI-MaluKou-Brochure-bf469f55a7.pdf",
+     "signals": [
+      "shingles"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/HI-MaluKou-Brochure.pdf",
+     "signals": [
+      "shingles"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-DentalVirtual-Flyer.pdf",
+   "signals": [
+    "shingles"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-DentalVirtual-Flyer.pdf",
+     "signals": [
+      "shingles"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MO-Virtual-Dental-Flyer.pdf",
+     "signals": [
+      "shingles"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-BC-Before-Pregnancy-Flyer-EN.pdf",
+   "pages": 2,
+   "words": 771,
+   "shingles": 749,
+   "tables": 0,
+   "shingle_hash": "b01959bd28e2e92d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-BC-Before-Pregnancy-Flyer-ES.pdf",
+   "pages": 2,
+   "words": 796,
+   "shingles": 760,
+   "tables": 0,
+   "shingle_hash": "bc50108f2bcdb0df",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-BC-Before-Pregnancy-Flyer-HAI.pdf",
+   "pages": 2,
+   "words": 863,
+   "shingles": 806,
+   "tables": 0,
+   "shingle_hash": "61022c4819fbbc39",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/HI-MaluKou-Brochure-bf469f55a7.pdf",
+   "pages": 2,
+   "words": 453,
+   "shingles": 436,
+   "tables": 0,
+   "shingle_hash": "718c51c80ec0e6e8",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/HI-MaluKou-Brochure.pdf",
+   "pages": 2,
+   "words": 453,
+   "shingles": 436,
+   "tables": 0,
+   "shingle_hash": "718c51c80ec0e6e8",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-DentalVirtual-Flyer.pdf",
+   "pages": 2,
+   "words": 307,
+   "shingles": 296,
+   "tables": 0,
+   "shingle_hash": "e0cc1777537fa545",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MO-One-Pass-Flyer-bf469f55a7.pdf",
+   "pages": 2,
+   "words": 324,
+   "shingles": 308,
+   "tables": 0,
+   "shingle_hash": "6dc0129b00c22047",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MO-Virtual-Dental-Flyer.pdf",
+   "pages": 2,
+   "words": 307,
+   "shingles": 296,
+   "tables": 0,
+   "shingle_hash": "e0cc1777537fa545",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/OH-OHRise-Flyer.pdf",
+   "pages": 1,
+   "words": 228,
+   "shingles": 222,
+   "tables": 0,
+   "shingle_hash": "4c05f64e73764526",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/why-register-for-myuhc-com-flier.pdf",
+   "pages": 2,
+   "words": 560,
+   "shingles": 540,
+   "tables": 0,
+   "shingle_hash": "b7bd22dffb58a954",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/PDF/Digital-Tools-Flier.pdf",
+   "pages": 2,
+   "words": 325,
+   "shingles": 320,
+   "tables": 0,
+   "shingle_hash": "3a1abef4e76f6058",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/PDF/Products-Solutions-Complex-Care-Flier.pdf",
+   "pages": 2,
+   "words": 524,
+   "shingles": 518,
+   "tables": 0,
+   "shingle_hash": "f6c5e15d6684fef0",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/FSA_California_Flier_hr_20-303639-A_EI20303215.0_2.0.pdf",
+   "pages": 1,
+   "words": 209,
+   "shingles": 203,
+   "tables": 0,
+   "shingle_hash": "2711307ba173b961",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/FSA_Direct_Deposit_Flier.pdf",
+   "pages": 1,
+   "words": 271,
+   "shingles": 264,
+   "tables": 0,
+   "shingle_hash": "fb3b1638367ac08b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/FSA_Gonzalez%20Family%20Saves_Flier.pdf",
+   "pages": 2,
+   "words": 357,
+   "shingles": 353,
+   "tables": 0,
+   "shingle_hash": "8d4f1296aef6740f",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/FSA_Limited_Purpose_Flier.pdf",
+   "pages": 2,
+   "words": 756,
+   "shingles": 745,
+   "tables": 0,
+   "shingle_hash": "b69bfa22e9739486",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/PDF-UA%20HDHP-HSA-flier_hr_21-651110_EI21651109.0_6.1.pdf",
+   "pages": 2,
+   "words": 652,
+   "shingles": 637,
+   "tables": 0,
+   "shingle_hash": "7bb235bc40232ca4",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Quit For Life_FI Member Program Brochure_Optum 73220 (4).pdf",
+   "pages": 2,
+   "words": 508,
+   "shingles": 504,
+   "tables": 0,
+   "shingle_hash": "1df3a8f55b8ef309",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Tier1_Blue%20Dot%20Intro_Flier_MT-1105397.0.pdf",
+   "pages": 1,
+   "words": 297,
+   "shingles": 288,
+   "tables": 0,
+   "shingle_hash": "90e13533eb8baf0c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/myuhc.com_Brochure_MT1031389.pdf",
+   "pages": 1,
+   "words": 400,
+   "shingles": 395,
+   "tables": 0,
+   "shingle_hash": "1d899943944cc4a5",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/MedicalRX-Advisor-Flyer-Member-Medical.pdf",
+   "pages": 1,
+   "words": 258,
+   "shingles": 250,
+   "tables": 0,
+   "shingle_hash": "ba67f05ecd050a2c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/broker-app-uhc-partner-portal-flier.pdf",
+   "pages": 1,
+   "words": 214,
+   "shingles": 210,
+   "tables": 0,
+   "shingle_hash": "b8c3ed1857bccb38",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/lf-surest-level-funded-ai-b2b-flier.pdf",
+   "pages": 1,
+   "words": 239,
+   "shingles": 235,
+   "tables": 0,
+   "shingle_hash": "ca11241e748aa850",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/uhc-member-id-card-with-image-flier.pdf",
+   "pages": 1,
+   "words": 316,
+   "shingles": 309,
+   "tables": 0,
+   "shingle_hash": "c820de73199930b6",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/general/eyesafe-filter-b2b-flier.pdf",
+   "pages": 1,
+   "words": 328,
+   "shingles": 314,
+   "tables": 0,
+   "shingle_hash": "3605078203d48e5b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/2025-NY-SHOP-Exchange-Brochure.pdf",
+   "pages": 9,
+   "words": 1887,
+   "shingles": 1682,
+   "tables": 1,
+   "shingle_hash": "7045d1253a4e1d29",
+   "table_hash": "a3774feac62be58d"
+  }
+ ]
+}

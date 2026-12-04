@@ -1,0 +1,58 @@
+{
+ "pdfs": 5,
+ "errors": 0,
+ "duplicate_groups": 0,
+ "duplicates_removable": 0,
+ "by_signal": {
+  "tables": 0,
+  "shingles": 0
+ },
+ "groups": [],
+ "records": [
+  {
+   "path": "pdfs/www.medicare.gov/Pubs/pdf/12026-Understanding-Medicare-Advantage-Plans.pdf",
+   "pages": 32,
+   "words": 8403,
+   "shingles": 7279,
+   "tables": 7,
+   "shingle_hash": "e57edd0e7a3a9d57",
+   "table_hash": "f0507fab59f1e6bd"
+  },
+  {
+   "path": "pdfs/www.medicare.gov/publications/02110-choosing-a-medigap-policy.pdf",
+   "pages": 48,
+   "words": 12715,
+   "shingles": 10710,
+   "tables": 9,
+   "shingle_hash": "84a1a24f40967e13",
+   "table_hash": "2502361407295623"
+  },
+  {
+   "path": "pdfs/www.medicare.gov/publications/10050-Medicare-and-You.pdf",
+   "pages": 128,
+   "words": 51113,
+   "shingles": 43793,
+   "tables": 13,
+   "shingle_hash": "055db06d16e137c9",
+   "table_hash": "5f46cc440869e506"
+  },
+  {
+   "path": "pdfs/www.medicare.gov/publications/11525-medicare-appeals.pdf",
+   "pages": 48,
+   "words": 15499,
+   "shingles": 11530,
+   "tables": 0,
+   "shingle_hash": "9cf37f16aadf5b8c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.medicare.gov/publications/12172-3-things-to-know-about-medicare-insulin-costs.pdf",
+   "pages": 1,
+   "words": 411,
+   "shingles": 390,
+   "tables": 0,
+   "shingle_hash": "3cd216f8822ee250",
+   "table_hash": null
+  }
+ ]
+}

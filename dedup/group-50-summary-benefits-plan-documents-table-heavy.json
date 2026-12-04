@@ -1,0 +1,401 @@
+{
+ "pdfs": 33,
+ "errors": 0,
+ "duplicate_groups": 4,
+ "duplicates_removable": 4,
+ "by_signal": {
+  "tables": 4,
+  "shingles": 2
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-UnderstandingDentalCoverage-EN-bf469f55a7.pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-UnderstandingDentalCoverage-EN-bf469f55a7.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-UnderstandingDentalCoverage-EN.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-UnderstandingDentalCoverage-ES-bf469f55a7.pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-UnderstandingDentalCoverage-ES-bf469f55a7.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-UnderstandingDentalCoverage-ES.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/1P887-Options-PPO-20-Passive-Contrib-FS19%20100-17966.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/1P887-Options-PPO-20-Passive-Contrib-FS19%20100-17966.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/1P893-Options-PPO-20-Passive-Contrib-FS19-100-17970.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/1P888-Options-PPO-20-Passive-Contrib-FS19-100-17967.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/1P888-Options-PPO-20-Passive-Contrib-FS19-100-17967.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/1P894-Options-PPO-20-Passive-Contrib-FS19-100-17971.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/kynect.ky.gov/benefits/resource/1656714089000/SBE_Assert/Revised_KYState_MedicaidKCHIPQHPAppForFamily.pdf",
+   "pages": 16,
+   "words": 5855,
+   "shingles": 3597,
+   "tables": 15,
+   "shingle_hash": "54f3e08ed7dbb885",
+   "table_hash": "465829ae09e38125"
+  },
+  {
+   "path": "pdfs/kynect.ky.gov/benefits/resource/1656714089000/SBE_Assert/Revised_KYState_MedicaidKCHIPQHPAppForOnePerson.pdf",
+   "pages": 7,
+   "words": 2864,
+   "shingles": 2562,
+   "tables": 5,
+   "shingle_hash": "68d078ab74cac315",
+   "table_hash": "069dd739e215b5d5"
+  },
+  {
+   "path": "pdfs/www.ey.com/content/dam/ey-unified-site/ey-com/en-us/insights/insurance/documents/ey-limra-workforce-benefits-study-final-2025_page_10.pdf",
+   "pages": 1,
+   "words": 267,
+   "shingles": 263,
+   "tables": 1,
+   "shingle_hash": "f104bcbd72a3560b",
+   "table_hash": "579d8c352482b57e"
+  },
+  {
+   "path": "pdfs/www.ey.com/content/dam/ey-unified-site/ey-com/en-us/insights/insurance/documents/ey-limra-workforce-benefits-study-final-2025_page_17.pdf",
+   "pages": 1,
+   "words": 539,
+   "shingles": 533,
+   "tables": 1,
+   "shingle_hash": "148558eee9830806",
+   "table_hash": "37da38e284287f5c"
+  },
+  {
+   "path": "pdfs/www.ey.com/content/dam/ey-unified-site/ey-com/en-us/insights/insurance/documents/ey-limra-workforce-benefits-study-final-2025_page_19.pdf",
+   "pages": 1,
+   "words": 285,
+   "shingles": 281,
+   "tables": 0,
+   "shingle_hash": "c0d44c86f0ebdf12",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.ey.com/content/dam/ey-unified-site/ey-com/en-us/insights/insurance/documents/ey-limra-workforce-benefits-study-final-2025_page_22.pdf",
+   "pages": 1,
+   "words": 331,
+   "shingles": 327,
+   "tables": 1,
+   "shingle_hash": "15953eabce3c9e45",
+   "table_hash": "e1032607ffe2f361"
+  },
+  {
+   "path": "pdfs/www.ey.com/content/dam/ey-unified-site/ey-com/en-us/insights/insurance/documents/ey-limra-workforce-benefits-study-final-2025_page_24.pdf",
+   "pages": 1,
+   "words": 317,
+   "shingles": 313,
+   "tables": 2,
+   "shingle_hash": "b274baa4d11e318d",
+   "table_hash": "3b2298c9a523bf41"
+  },
+  {
+   "path": "pdfs/www.ey.com/content/dam/ey-unified-site/ey-com/en-us/insights/insurance/documents/ey-limra-workforce-benefits-study-final-2025_page_4.pdf",
+   "pages": 1,
+   "words": 327,
+   "shingles": 318,
+   "tables": 1,
+   "shingle_hash": "ce2aaf6261015f96",
+   "table_hash": "3e36214807188f17"
+  },
+  {
+   "path": "pdfs/www.ey.com/content/dam/ey-unified-site/ey-com/en-us/insights/insurance/documents/ey-limra-workforce-benefits-study-final-2025_page_5.pdf",
+   "pages": 1,
+   "words": 518,
+   "shingles": 509,
+   "tables": 1,
+   "shingle_hash": "bfe9da0600b00170",
+   "table_hash": "ee467aa0d92e5931"
+  },
+  {
+   "path": "pdfs/www.tn.gov/content/dam/tn/tenncare/documents/MemberBenefitTable.pdf",
+   "pages": 17,
+   "words": 2641,
+   "shingles": 1993,
+   "tables": 21,
+   "shingle_hash": "337d32aa52ae489e",
+   "table_hash": "b057f5ce5b3bff63"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/NJ-PPP-Program-EN.pdf",
+   "pages": 2,
+   "words": 627,
+   "shingles": 617,
+   "tables": 1,
+   "shingle_hash": "08d23f119651ec99",
+   "table_hash": "bbbe9ce3c06aed17"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/NJ-PPP-Program-ES.pdf",
+   "pages": 2,
+   "words": 792,
+   "shingles": 776,
+   "tables": 1,
+   "shingle_hash": "cd8bcfec1e1311c5",
+   "table_hash": "249cb95721640ae4"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/PA-Medicaid-benefits.pdf",
+   "pages": 14,
+   "words": 2289,
+   "shingles": 1334,
+   "tables": 13,
+   "shingle_hash": "8daf0abaf703762f",
+   "table_hash": "2045e5729556b3e2"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-UnderstandingDentalCoverage-EN-bf469f55a7.pdf",
+   "pages": 1,
+   "words": 347,
+   "shingles": 343,
+   "tables": 1,
+   "shingle_hash": "a7eb99459dd06ddf",
+   "table_hash": "2c84f20dde215645"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-UnderstandingDentalCoverage-EN.pdf",
+   "pages": 1,
+   "words": 347,
+   "shingles": 343,
+   "tables": 1,
+   "shingle_hash": "a7eb99459dd06ddf",
+   "table_hash": "2c84f20dde215645"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-UnderstandingDentalCoverage-ES-bf469f55a7.pdf",
+   "pages": 1,
+   "words": 407,
+   "shingles": 403,
+   "tables": 1,
+   "shingle_hash": "3191761f22ed4e40",
+   "table_hash": "ce81509dc93ad3c9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-UnderstandingDentalCoverage-ES.pdf",
+   "pages": 1,
+   "words": 407,
+   "shingles": 403,
+   "tables": 1,
+   "shingle_hash": "3191761f22ed4e40",
+   "table_hash": "ce81509dc93ad3c9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/IndividualAndFamilies/PDF/2020-SBC-Sample.pdf",
+   "pages": 5,
+   "words": 2375,
+   "shingles": 2116,
+   "tables": 9,
+   "shingle_hash": "9f0e03406a4ed1f6",
+   "table_hash": "d36632695625239a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/1P887-Options-PPO-20-Passive-Contrib-FS19%20100-17966.pdf",
+   "pages": 12,
+   "words": 5727,
+   "shingles": 5216,
+   "tables": 10,
+   "shingle_hash": "6987fa3476728c7f",
+   "table_hash": "a4dcadae60511667"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/1P888-Options-PPO-20-Passive-Contrib-FS19-100-17967.pdf",
+   "pages": 12,
+   "words": 5574,
+   "shingles": 5078,
+   "tables": 10,
+   "shingle_hash": "a5fccd84b9ef1b8b",
+   "table_hash": "cc28a9f76a3451eb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/1P889-Options-PPO-20-Passive-Contrib-FS20-100-17968.pdf",
+   "pages": 13,
+   "words": 6049,
+   "shingles": 5503,
+   "tables": 12,
+   "shingle_hash": "e0f3b535580c3a80",
+   "table_hash": "fa6c431db84c18e8"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/1P890-Options-PPO-20-Passive-Contrib-FS20-100-17969.pdf",
+   "pages": 13,
+   "words": 5951,
+   "shingles": 5413,
+   "tables": 12,
+   "shingle_hash": "46c529aa2699a825",
+   "table_hash": "72f7fa11770fb6a6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/1P893-Options-PPO-20-Passive-Contrib-FS19-100-17970.pdf",
+   "pages": 12,
+   "words": 5727,
+   "shingles": 5216,
+   "tables": 10,
+   "shingle_hash": "ad8e2489d96b0d98",
+   "table_hash": "a4dcadae60511667"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/1P894-Options-PPO-20-Passive-Contrib-FS19-100-17971.pdf",
+   "pages": 12,
+   "words": 5574,
+   "shingles": 5078,
+   "tables": 10,
+   "shingle_hash": "bd9022f149007588",
+   "table_hash": "cc28a9f76a3451eb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/1P896-Options-PPO-20-Passive-Contrib-FS20-100-17973.pdf",
+   "pages": 13,
+   "words": 5951,
+   "shingles": 5413,
+   "tables": 12,
+   "shingle_hash": "6f1f0b3a0dd28c7d",
+   "table_hash": "a58ef079afb25757"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/1P897-Options-PPO-20-Incentive-Vol-FS13-100-17982.pdf",
+   "pages": 12,
+   "words": 5614,
+   "shingles": 5123,
+   "tables": 10,
+   "shingle_hash": "4573a11bc4c48c23",
+   "table_hash": "279988b17b9bbe21"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/1P898-Options-PPO-20-Incentive-Vol-FS16-100-17984.pdf",
+   "pages": 12,
+   "words": 5748,
+   "shingles": 5234,
+   "tables": 11,
+   "shingle_hash": "c88485952db141de",
+   "table_hash": "234fe8dc937ceed1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/1P940-Options-PPO-20-Passive-Contrib-FS10-100-17975.pdf",
+   "pages": 13,
+   "words": 5575,
+   "shingles": 5076,
+   "tables": 10,
+   "shingle_hash": "e637c95ed9ebf289",
+   "table_hash": "4e4b6f93eb1d71e3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/1P946-Options-PPO-20-Passive-Contrib-FS20-100-17972.pdf",
+   "pages": 13,
+   "words": 6049,
+   "shingles": 5504,
+   "tables": 12,
+   "shingle_hash": "2c87f1be75021ba4",
+   "table_hash": "3140aa009dd70456"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/1P953-Options-PPO-20-Passive-Contrib-FS10-100-17974.pdf",
+   "pages": 13,
+   "words": 5727,
+   "shingles": 5217,
+   "tables": 11,
+   "shingle_hash": "a00fdd0124c8f0ff",
+   "table_hash": "516ef0d48f526684"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/1P957-Options-PPO-20-Passive-Contrib-FS10-100-17979.pdf",
+   "pages": 13,
+   "words": 5574,
+   "shingles": 5079,
+   "tables": 11,
+   "shingle_hash": "dcde3dfb4f5fb4d9",
+   "table_hash": "cf3576de83b4c776"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/1P961-Options-PPO-20-Passive-Contrib-FS10-100-17978.pdf",
+   "pages": 13,
+   "words": 5727,
+   "shingles": 5217,
+   "tables": 11,
+   "shingle_hash": "7d23ede2597b557d",
+   "table_hash": "9ec59206928c8472"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-cost-mgmt-milliman-study-summary.pdf",
+   "pages": 2,
+   "words": 584,
+   "shingles": 570,
+   "tables": 1,
+   "shingle_hash": "86fdd060bcfb646a",
+   "table_hash": "efbec617400af559"
+  }
+ ]
+}

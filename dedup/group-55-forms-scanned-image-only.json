@@ -1,0 +1,332 @@
+{
+ "pdfs": 33,
+ "errors": 0,
+ "duplicate_groups": 1,
+ "duplicates_removable": 1,
+ "by_signal": {
+  "tables": 0,
+  "shingles": 1
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/reform-caa-healthscope-aso-gag-clause-confirmation-of-compliance.pdf",
+   "signals": [
+    "shingles"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/reform-caa-healthscope-aso-gag-clause-confirmation-of-compliance.pdf",
+     "signals": [
+      "shingles"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/reform-caa-umr-aso-gag-clause-confirmation-of-compliance.pdf",
+     "signals": [
+      "shingles"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/member.uhc.com/myuhc/content/dam/myuhc/pdfs/claim-forms/HRA_ClaimForm_cams.pdf",
+   "pages": 3,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/reimbursement-forms/Medical_Reimbursement_Form.pdf",
+   "pages": 6,
+   "words": 53,
+   "shingles": 46,
+   "tables": 0,
+   "shingle_hash": "227845e5aaac2c51",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/dmr/ID-Drug-Reimbursement-Form-EN.pdf",
+   "pages": 5,
+   "words": 549,
+   "shingles": 498,
+   "tables": 1,
+   "shingle_hash": "171a442a60367bef",
+   "table_hash": "52ca5265204f7552"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/dmr/OH-Drug-Reimbursement-Form.pdf",
+   "pages": 5,
+   "words": 529,
+   "shingles": 481,
+   "tables": 0,
+   "shingle_hash": "93d58362374a12ac",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-HCC-Behavioral-Health-Flyer-EN.pdf",
+   "pages": 1,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-HCC-Behavioral-Health-Flyer-ES.pdf",
+   "pages": 1,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-HCC-UHC-QI-Program-ExecSummary-EN.pdf",
+   "pages": 2,
+   "words": 450,
+   "shingles": 444,
+   "tables": 0,
+   "shingle_hash": "606ab55d412a8677",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Pathways-Behavioral-Health-Flyer-EN.pdf",
+   "pages": 1,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Pathways-Behavioral-Health-Flyer-ES.pdf",
+   "pages": 1,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/MI-Medicaid-Hep-C-Disease-Management-EN.pdf",
+   "pages": 12,
+   "words": 1383,
+   "shingles": 1363,
+   "tables": 1,
+   "shingle_hash": "a1f0209babe94b0f",
+   "table_hash": "e671c8f2c529b0da"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NJ-UtilityBills-Help.pdf",
+   "pages": 1,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-Institution%20for%20Mental%20Disease%20In%20Lieu%20of%20Service%20Benefit.pdf",
+   "pages": 2,
+   "words": 194,
+   "shingles": 190,
+   "tables": 0,
+   "shingle_hash": "4a6516aee15d3d4e",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-MCD-SBHC%20Reversal-Member-Notice.pdf",
+   "pages": 2,
+   "words": 192,
+   "shingles": 173,
+   "tables": 0,
+   "shingle_hash": "dbd9f8bb70b75c73",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-MCDMMC-Guidance-Member-Notice.pdf",
+   "pages": 6,
+   "words": 335,
+   "shingles": 318,
+   "tables": 0,
+   "shingle_hash": "3543e98d9f7453b9",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY_EnterovirusD68.pdf",
+   "pages": 2,
+   "words": 325,
+   "shingles": 320,
+   "tables": 0,
+   "shingle_hash": "3379e1e716caf6e8",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/OH-Advance-Directive-EN.pdf",
+   "pages": 48,
+   "words": 16268,
+   "shingles": 13505,
+   "tables": 1,
+   "shingle_hash": "2402cbb05139a98d",
+   "table_hash": "9a27bc487a128220"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TN-AdvanceDirectivesLivingWill.pdf",
+   "pages": 5,
+   "words": 506,
+   "shingles": 456,
+   "tables": 0,
+   "shingle_hash": "d5cb3a8cebd13fbb",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TX-Family-Planning-Addendum-EN.pdf",
+   "pages": 2,
+   "words": 366,
+   "shingles": 355,
+   "tables": 0,
+   "shingle_hash": "25b9fdae9305f573",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TX-Family-Planning-Addendum-ES.pdf",
+   "pages": 2,
+   "words": 464,
+   "shingles": 446,
+   "tables": 0,
+   "shingle_hash": "6eed99b5881fb721",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TX_STAR_Kids_Referral_Auth_EN.pdf",
+   "pages": 2,
+   "words": 488,
+   "shingles": 458,
+   "tables": 0,
+   "shingle_hash": "13a8de98216f7cda",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TX_STAR_Kids_Referral_Auth_ES.pdf",
+   "pages": 2,
+   "words": 605,
+   "shingles": 564,
+   "tables": 0,
+   "shingle_hash": "00ac7950241b9961",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/newyork/NY_Mammogram_CHI.pdf",
+   "pages": 1,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-CHP-Authorization-Release-Information-ES.pdf",
+   "pages": 6,
+   "words": 703,
+   "shingles": 623,
+   "tables": 0,
+   "shingle_hash": "103c8dac04f34220",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-CHP-Revocation-Authorization-Release-Information-EN.pdf",
+   "pages": 4,
+   "words": 263,
+   "shingles": 242,
+   "tables": 0,
+   "shingle_hash": "5ec502f875ca74a9",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-CHP-Revocation-Authorization-Release-Information-ES.pdf",
+   "pages": 4,
+   "words": 309,
+   "shingles": 284,
+   "tables": 0,
+   "shingle_hash": "2a74d0f7af0bb659",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-MCD-Revocation-Authorization-Release-Information-EN.pdf",
+   "pages": 4,
+   "words": 260,
+   "shingles": 236,
+   "tables": 0,
+   "shingle_hash": "d8d361078e2620aa",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-MCD-Revocation-Authorization-Release-Information-ES.pdf",
+   "pages": 4,
+   "words": 297,
+   "shingles": 274,
+   "tables": 0,
+   "shingle_hash": "fed2cced966e0765",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/HI-Quest-COIVD-19-Test-Reimbusement-Form.pdf",
+   "pages": 3,
+   "words": 371,
+   "shingles": 363,
+   "tables": 0,
+   "shingle_hash": "35a5eef97b74d670",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/OH-Grievance-Appeal-Form.pdf",
+   "pages": 1,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/reform-caa-healthscope-aso-gag-clause-confirmation-of-compliance.pdf",
+   "pages": 2,
+   "words": 77,
+   "shingles": 69,
+   "tables": 0,
+   "shingle_hash": "887b678ebf10a10e",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/reform-caa-umr-aso-gag-clause-confirmation-of-compliance.pdf",
+   "pages": 2,
+   "words": 77,
+   "shingles": 69,
+   "tables": 0,
+   "shingle_hash": "887b678ebf10a10e",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/shared/documents/Medical_Reimbursement_Form.pdf",
+   "pages": 6,
+   "words": 54,
+   "shingles": 47,
+   "tables": 0,
+   "shingle_hash": "cfb479a88fa2ff86",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/shared/documents/Medicare_Appeals_Grievances_Form.pdf",
+   "pages": 4,
+   "words": 870,
+   "shingles": 848,
+   "tables": 1,
+   "shingle_hash": "685c36d11aa715ee",
+   "table_hash": "efca676c2111d22a"
+  }
+ ]
+}

@@ -1,0 +1,2619 @@
+{
+ "pdfs": 173,
+ "errors": 0,
+ "duplicate_groups": 23,
+ "duplicates_removable": 116,
+ "by_signal": {
+  "tables": 23,
+  "shingles": 1
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Clallam-Jefferson-Kitsap-CHI.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 24,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Clallam-Jefferson-Kitsap-CHI.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Clallam-Jefferson-Kitsap-RU.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Clallam-Jefferson-Kitsap-UKR.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Eastern-CHI.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Eastern-RU.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Eastern-UKR.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-King-CHI.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-King-RU.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-King-UKR.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-North-of-King-CHI.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-North-of-King-RU.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-North-of-King-UKR.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Pierce-CHI.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Pierce-RU.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Pierce-UKR.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-SW-of-Pierce-CHI.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-SW-of-Pierce-RU.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-SW-of-Pierce-UKR.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Southwest-CHI.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Southwest-RU.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Southwest-UKR.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Thurston-Mason-CHI.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Thurston-Mason-RU.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Thurston-Mason-UKR.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-Clallam-Jefferson-Kitsap.pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 11,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-Clallam-Jefferson-Kitsap.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-Eastern.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-King.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-North-of-King.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-Pierce.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-SW-of-Pierce.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-Southwest.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-Thurston-Mason.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/content/dam/communityplan/plandocuments/providerdirectory/WA-Provider-Directory-King.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/content/dam/communityplan/plandocuments/providerdirectory/WA-Provider-Directory-SW-of-Pierce.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/content/dam/communityplan/plandocuments/providerdirectory/WA-Provider-Directory-Thurston-Mason.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-EP-Provider-Directory-Bronx.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 10,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-EP-Provider-Directory-Bronx.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-EP-Provider-Directory-Hudson-Valley.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-EP-Provider-Directory-Kings.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-EP-Provider-Directory-Nassau.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-EP-Provider-Directory-New-York.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-EP-Provider-Directory-Queens.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-EP-Provider-Directory-Suffolk.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-EP-Provider-Directory-Upstate-Central.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-EP-Provider-Directory-Upstate-East.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-EP-Provider-Directory-Upstate-West.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Medicaid-Provider-Directory-Bronx.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 9,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Medicaid-Provider-Directory-Bronx.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Medicaid-Provider-Directory-Hudson-Valley.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Medicaid-Provider-Directory-Kings.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Medicaid-Provider-Directory-Nassau.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Medicaid-Provider-Directory-New-York.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Medicaid-Provider-Directory-Queens.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Medicaid-Provider-Directory-Richmond.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Medicaid-Provider-Directory-Suffolk.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Medicaid-Provider-Directory-Upstate-West.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Central.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 8,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Central.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Maricopa.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Phoenix.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Southern.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-DD-CRS-Provider-Directory-Maricopa.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-DD-CRS-Provider-Directory-Northern.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-DD-CRS-Provider-Directory-Phoenix.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-DD-CRS-Provider-Directory-Southern.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-Clallam-Jefferson-Kitsap.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 8,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-Clallam-Jefferson-Kitsap.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-Eastern.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-King.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-North-of-King.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-Pierce.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-SW-of-Pierce.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-Southwest.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-Thurston-Mason.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Clallam-Jefferson-Kitsap-VT.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 8,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Clallam-Jefferson-Kitsap-VT.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Eastern-VT.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-King-VT.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-North-of-King-VT.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Pierce-VT.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-SW-of-Pierce-VT.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Southwest-VT.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Thurston-Mason-VT.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-1.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 6,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-1.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-2.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-3.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-4.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-5.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-6.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Clallam-Jefferson-Kitsap-KO.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 6,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Clallam-Jefferson-Kitsap-KO.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Eastern-KO.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-North-of-King-KO.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-SW-of-Pierce-KO.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Southwest-KO.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Thurston-Mason-KO.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-Central.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 5,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-Central.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North-Central.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-Southeast.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-Southwest.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Wellness4Me-Provider-Directory-Hudson-Valley.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 5,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Wellness4Me-Provider-Directory-Hudson-Valley.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Wellness4Me-Provider-Directory-Kings.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Wellness4Me-Provider-Directory-Queens.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Wellness4Me-Provider-Directory-Richmond.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Wellness4Me-Provider-Directory-Suffolk.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Central.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 5,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Central.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Charlottesville-Western.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Northern-Winchester.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Roanoke-Alleghany.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Southwest.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MO-HealthNet-Provider-Directory-Central.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 4,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MO-HealthNet-Provider-Directory-Central.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MO-HealthNet-Provider-Directory-Eastern.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MO-HealthNet-Provider-Directory-Southwest.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MO-HealthNet-Provider-Directory-Western.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MS-CAN-Provider-Directory-Central-EN.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 4,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MS-CAN-Provider-Directory-Central-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MS-CAN-Provider-Directory-South-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MS-CHIP-Provider-Directory-Central-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MS-CHIP-Provider-Directory-South-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/OH-Provider-Directory-Central-Southeast-EN.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 4,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/OH-Provider-Directory-Central-Southeast-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/OH-Provider-Directory-Cuyahoga-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/OH-Provider-Directory-Northeast-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/OH-Provider-Directory-West-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WI-NEandCentralProvDir.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 4,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WI-NEandCentralProvDir.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WI-NWProvDir.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WI_SE_Provider_Directory.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WI_SW_Provider_Directory.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/KS-Eastern-Service-Area-Provider-Directory.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 3,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/KS-Eastern-Service-Area-Provider-Directory.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/KS-Northern-Service-Area-Provider-Directory.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/KS-Western-Service-Area-Provider-Directory.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-LTC-Provider-Directory-Region-B.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 3,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-LTC-Provider-Directory-Region-B.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-LTC-Provider-Directory-Region-D.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-LTC-Provider-Directory-Region-I.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-B.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 3,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-B.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-I.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NM-Provider-Directory-NE.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 3,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NM-Provider-Directory-NE.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NM-Provider-Directory-NW.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NM-Provider-Directory-SE.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-DIrectory-Phoenix.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-DIrectory-Phoenix.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-Directory-MaricopaNoPhoenix.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-CHOICESProviderDirectory-Middle.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-CHOICESProviderDirectory-Middle.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-CHOICESProviderDirectory-West.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-King-KO.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-King-KO.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Pierce-KO.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-Dental-Age-Between-12-and-35-Months-Directory.pdf",
+   "pages": 117,
+   "words": 22874,
+   "shingles": 14243,
+   "tables": 179,
+   "shingle_hash": "d12c80f1da0cad1f",
+   "table_hash": "1326338daf0cb7c6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-Dental-Age-Between-36-and-71-Months-Directory.pdf",
+   "pages": 126,
+   "words": 24754,
+   "shingles": 15426,
+   "tables": 187,
+   "shingle_hash": "839c8e8bc5d71d7b",
+   "table_hash": "ddbde2cbba5bcd8f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-Dental-Age-Under-12-Months-Directory.pdf",
+   "pages": 112,
+   "words": 21352,
+   "shingles": 13452,
+   "tables": 160,
+   "shingle_hash": "c935da6b13c46de1",
+   "table_hash": "4e8579163da8ed0f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-Dental-IDD-Adult-Directory.pdf",
+   "pages": 143,
+   "words": 29397,
+   "shingles": 16107,
+   "tables": 168,
+   "shingle_hash": "21c6035adcf99339",
+   "table_hash": "279d8f5d994e030a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-Dental-IDD-Children-Directory.pdf",
+   "pages": 145,
+   "words": 30317,
+   "shingles": 16658,
+   "tables": 169,
+   "shingle_hash": "be2fd04dd70559b5",
+   "table_hash": "ce24484ca9f3be0d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-Mobile-Dental-Directory.pdf",
+   "pages": 12,
+   "words": 1502,
+   "shingles": 828,
+   "tables": 6,
+   "shingle_hash": "fdfa872be646fb59",
+   "table_hash": "e5c82a39330ace08"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-Smiles-Directory.pdf",
+   "pages": 475,
+   "words": 95841,
+   "shingles": 40726,
+   "tables": 246,
+   "shingle_hash": "e86afee72bbb05bd",
+   "table_hash": "26dfc95a7e3383a1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/KS-Eastern-Service-Area-Provider-Directory.pdf",
+   "pages": 1992,
+   "words": 1263103,
+   "shingles": 260467,
+   "tables": 12,
+   "shingle_hash": "5ad80367624ee32d",
+   "table_hash": "e3256f57602f3480"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/KS-HCBS-Provider-Directory.pdf",
+   "pages": 1928,
+   "words": 1357996,
+   "shingles": 54101,
+   "tables": 8,
+   "shingle_hash": "1125ffb375ed9678",
+   "table_hash": "070a039a8fd0febc"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/KS-Northern-Service-Area-Provider-Directory.pdf",
+   "pages": 1464,
+   "words": 975041,
+   "shingles": 165650,
+   "tables": 12,
+   "shingle_hash": "cadc3160fcc5877e",
+   "table_hash": "e3256f57602f3480"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/KS-Western-Service-Area-Provider-Directory.pdf",
+   "pages": 1036,
+   "words": 688515,
+   "shingles": 93429,
+   "tables": 12,
+   "shingle_hash": "3854c0a57b01e208",
+   "table_hash": "e3256f57602f3480"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/WI_SE_Provider_Directory.pdf",
+   "pages": 1140,
+   "words": 646002,
+   "shingles": 205542,
+   "tables": 10,
+   "shingle_hash": "b000cc9f1be26860",
+   "table_hash": "ee150db27b56d74d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NJ-Senior-Centers-Directory.pdf",
+   "pages": 11,
+   "words": 2745,
+   "shingles": 2737,
+   "tables": 0,
+   "shingle_hash": "2388cb2b98207112",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Central.pdf",
+   "pages": 460,
+   "words": 190438,
+   "shingles": 68707,
+   "tables": 13,
+   "shingle_hash": "5081594d4a500e2e",
+   "table_hash": "16294248dd2ecc03"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Maricopa.pdf",
+   "pages": 4188,
+   "words": 1813260,
+   "shingles": 407678,
+   "tables": 13,
+   "shingle_hash": "97383a3dbc78086e",
+   "table_hash": "16294248dd2ecc03"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Phoenix.pdf",
+   "pages": 2308,
+   "words": 1017748,
+   "shingles": 274320,
+   "tables": 13,
+   "shingle_hash": "4c7d8ac0bb1c1a7e",
+   "table_hash": "16294248dd2ecc03"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Southern.pdf",
+   "pages": 1512,
+   "words": 662689,
+   "shingles": 170907,
+   "tables": 13,
+   "shingle_hash": "d615901dcc081f07",
+   "table_hash": "16294248dd2ecc03"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-Autism-Spectrum-Diagnosing-Providers.pdf",
+   "pages": 4,
+   "words": 2001,
+   "shingles": 930,
+   "tables": 0,
+   "shingle_hash": "4b13297a25bef9bf",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-DD-CRS-Provider-Directory-Maricopa.pdf",
+   "pages": 4132,
+   "words": 1790678,
+   "shingles": 401556,
+   "tables": 13,
+   "shingle_hash": "c761b3a9c087aa39",
+   "table_hash": "16294248dd2ecc03"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-DD-CRS-Provider-Directory-Northern.pdf",
+   "pages": 1372,
+   "words": 591200,
+   "shingles": 169774,
+   "tables": 13,
+   "shingle_hash": "58f6ae59c8f29f64",
+   "table_hash": "16294248dd2ecc03"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-DD-CRS-Provider-Directory-Phoenix.pdf",
+   "pages": 2276,
+   "words": 1003234,
+   "shingles": 270701,
+   "tables": 13,
+   "shingle_hash": "bb352bc9d56215a2",
+   "table_hash": "16294248dd2ecc03"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-DD-CRS-Provider-Directory-Southern.pdf",
+   "pages": 1724,
+   "words": 753205,
+   "shingles": 193831,
+   "tables": 13,
+   "shingle_hash": "230f45576700a726",
+   "table_hash": "16294248dd2ecc03"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-DIrectory-Phoenix.pdf",
+   "pages": 2008,
+   "words": 880365,
+   "shingles": 236716,
+   "tables": 9,
+   "shingle_hash": "adae22e5672a590a",
+   "table_hash": "1062bde74911463e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-Directory-MaricopaNoPhoenix.pdf",
+   "pages": 3784,
+   "words": 1633836,
+   "shingles": 364129,
+   "tables": 9,
+   "shingle_hash": "6ec4e44a3057bc14",
+   "table_hash": "1062bde74911463e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Skilled-Nursing-Assisted-Living-Facilities-EN.pdf",
+   "pages": 28,
+   "words": 21611,
+   "shingles": 18990,
+   "tables": 0,
+   "shingle_hash": "c782c73655daea4d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/CO-NHP-Provider-Directory.pdf",
+   "pages": 2224,
+   "words": 1036817,
+   "shingles": 242879,
+   "tables": 0,
+   "shingle_hash": "bc65cbc86b44672d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-LTC-Provider-Directory-Region-B.pdf",
+   "pages": 492,
+   "words": 210574,
+   "shingles": 64935,
+   "tables": 7,
+   "shingle_hash": "4049cec4a82937f6",
+   "table_hash": "cdda7d12bc6dba78"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-LTC-Provider-Directory-Region-D.pdf",
+   "pages": 284,
+   "words": 119334,
+   "shingles": 41648,
+   "tables": 7,
+   "shingle_hash": "c2d1543451d9610e",
+   "table_hash": "cdda7d12bc6dba78"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-LTC-Provider-Directory-Region-I.pdf",
+   "pages": 688,
+   "words": 298182,
+   "shingles": 89189,
+   "tables": 7,
+   "shingle_hash": "ebca6496794dbb32",
+   "table_hash": "cdda7d12bc6dba78"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-B.pdf",
+   "pages": 3848,
+   "words": 1830190,
+   "shingles": 459833,
+   "tables": 7,
+   "shingle_hash": "82bf748e9119348c",
+   "table_hash": "406f8af0887b041a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf",
+   "pages": 2396,
+   "words": 1137013,
+   "shingles": 306456,
+   "tables": 7,
+   "shingle_hash": "1953cd38a1e0618e",
+   "table_hash": "406f8af0887b041a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-I.pdf",
+   "pages": 3368,
+   "words": 1617019,
+   "shingles": 392871,
+   "tables": 7,
+   "shingle_hash": "1be6ca41d5ef5fd0",
+   "table_hash": "406f8af0887b041a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/ID-IMPlus-Provider-Directory-EN.pdf",
+   "pages": 728,
+   "words": 436530,
+   "shingles": 126429,
+   "tables": 3,
+   "shingle_hash": "d2bc61fc4c6a3cb5",
+   "table_hash": "1fb80afd42ad4c38"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-Central.pdf",
+   "pages": 3296,
+   "words": 1849258,
+   "shingles": 337633,
+   "tables": 14,
+   "shingle_hash": "be10f330bfbfae03",
+   "table_hash": "6513fc79d904af5b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North-Central.pdf",
+   "pages": 1700,
+   "words": 946250,
+   "shingles": 217681,
+   "tables": 14,
+   "shingle_hash": "b6344deb4f1704b5",
+   "table_hash": "6513fc79d904af5b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf",
+   "pages": 1228,
+   "words": 681893,
+   "shingles": 176688,
+   "tables": 14,
+   "shingle_hash": "439b25af727958c2",
+   "table_hash": "6513fc79d904af5b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-Southeast.pdf",
+   "pages": 1540,
+   "words": 840199,
+   "shingles": 192635,
+   "tables": 14,
+   "shingle_hash": "ef3442742f5f67ef",
+   "table_hash": "6513fc79d904af5b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-Southwest.pdf",
+   "pages": 848,
+   "words": 468008,
+   "shingles": 119643,
+   "tables": 14,
+   "shingle_hash": "bbb723d7fb678909",
+   "table_hash": "6513fc79d904af5b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-PathWays-Provider-Directory-Central.pdf",
+   "pages": 4592,
+   "words": 2474875,
+   "shingles": 374699,
+   "tables": 17,
+   "shingle_hash": "df226b04d933f1bd",
+   "table_hash": "2de0a1434d298b99"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-PathWays-Provider-Directory-North-Central.pdf",
+   "pages": 1832,
+   "words": 969432,
+   "shingles": 204936,
+   "tables": 17,
+   "shingle_hash": "6265840731f65698",
+   "table_hash": "5d614907eb78114a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/KY-Provider-Directory-Community-Plan.pdf",
+   "pages": 4524,
+   "words": 1835186,
+   "shingles": 554358,
+   "tables": 11,
+   "shingle_hash": "1344fe0ab8300e3b",
+   "table_hash": "aa4e0097d70ca0ff"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MO-HealthNet-Provider-Directory-Central.pdf",
+   "pages": 2212,
+   "words": 911251,
+   "shingles": 251041,
+   "tables": 2,
+   "shingle_hash": "53a8a13280bc71b0",
+   "table_hash": "b81655accfbb47de"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MO-HealthNet-Provider-Directory-Eastern.pdf",
+   "pages": 4284,
+   "words": 1744240,
+   "shingles": 384574,
+   "tables": 2,
+   "shingle_hash": "0e5dace89d97c390",
+   "table_hash": "b81655accfbb47de"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MO-HealthNet-Provider-Directory-Southwest.pdf",
+   "pages": 1436,
+   "words": 592125,
+   "shingles": 157995,
+   "tables": 2,
+   "shingle_hash": "046d0a9e2be4753e",
+   "table_hash": "b81655accfbb47de"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MO-HealthNet-Provider-Directory-Western.pdf",
+   "pages": 2104,
+   "words": 886438,
+   "shingles": 221314,
+   "tables": 2,
+   "shingle_hash": "f0dbb59d4ab2c5dc",
+   "table_hash": "b81655accfbb47de"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MS-CAN-Provider-Directory-Central-EN.pdf",
+   "pages": 928,
+   "words": 518928,
+   "shingles": 146454,
+   "tables": 12,
+   "shingle_hash": "a7df2ee0c261eeea",
+   "table_hash": "beab0d193418cff7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MS-CAN-Provider-Directory-South-EN.pdf",
+   "pages": 756,
+   "words": 416696,
+   "shingles": 124807,
+   "tables": 12,
+   "shingle_hash": "af9689807f0c051f",
+   "table_hash": "beab0d193418cff7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MS-CHIP-Provider-Directory-Central-EN.pdf",
+   "pages": 940,
+   "words": 533777,
+   "shingles": 151385,
+   "tables": 12,
+   "shingle_hash": "ccfc2ec9405bb152",
+   "table_hash": "beab0d193418cff7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MS-CHIP-Provider-Directory-South-EN.pdf",
+   "pages": 748,
+   "words": 418070,
+   "shingles": 126271,
+   "tables": 12,
+   "shingle_hash": "29db50e3546c2f15",
+   "table_hash": "beab0d193418cff7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-1.pdf",
+   "pages": 2984,
+   "words": 1159988,
+   "shingles": 226262,
+   "tables": 11,
+   "shingle_hash": "8cf4654342d20a18",
+   "table_hash": "c53da130b4b82202"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-2.pdf",
+   "pages": 4152,
+   "words": 1605736,
+   "shingles": 328129,
+   "tables": 11,
+   "shingle_hash": "28606e495885c3d6",
+   "table_hash": "c53da130b4b82202"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-3.pdf",
+   "pages": 7184,
+   "words": 2805349,
+   "shingles": 526218,
+   "tables": 11,
+   "shingle_hash": "b82a15281d98e1c5",
+   "table_hash": "c53da130b4b82202"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-4.pdf",
+   "pages": 7420,
+   "words": 2827794,
+   "shingles": 516610,
+   "tables": 11,
+   "shingle_hash": "77312b60bf4e5efa",
+   "table_hash": "c53da130b4b82202"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-5.pdf",
+   "pages": 3152,
+   "words": 1229859,
+   "shingles": 277388,
+   "tables": 11,
+   "shingle_hash": "d673bc8641be25e5",
+   "table_hash": "c53da130b4b82202"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-6.pdf",
+   "pages": 2588,
+   "words": 985667,
+   "shingles": 213348,
+   "tables": 11,
+   "shingle_hash": "0c6939f9ddd2ef36",
+   "table_hash": "c53da130b4b82202"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NJ-Applied-Behavioral-Analysis-Providers.pdf",
+   "pages": 23,
+   "words": 2894,
+   "shingles": 2140,
+   "tables": 1,
+   "shingle_hash": "2c162bb546adb216",
+   "table_hash": "aed933c6c6a9b16c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NJ-Doula-Directory.pdf",
+   "pages": 2,
+   "words": 1226,
+   "shingles": 1149,
+   "tables": 0,
+   "shingle_hash": "86a6fb055ed6774c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NM-Provider-Directory-NE.pdf",
+   "pages": 632,
+   "words": 320238,
+   "shingles": 102064,
+   "tables": 12,
+   "shingle_hash": "10b7a759aa14ea3a",
+   "table_hash": "49a60ab583b3457e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NM-Provider-Directory-NW.pdf",
+   "pages": 240,
+   "words": 109034,
+   "shingles": 42415,
+   "tables": 12,
+   "shingle_hash": "80f53ed4de4dbaef",
+   "table_hash": "49a60ab583b3457e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NM-Provider-Directory-SE.pdf",
+   "pages": 696,
+   "words": 339815,
+   "shingles": 97599,
+   "tables": 12,
+   "shingle_hash": "ef31dcc8682badef",
+   "table_hash": "49a60ab583b3457e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-EP-Provider-Directory-Bronx.pdf",
+   "pages": 2076,
+   "words": 879951,
+   "shingles": 201349,
+   "tables": 13,
+   "shingle_hash": "78d4f7852389cbe5",
+   "table_hash": "9be18afefb766be9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-EP-Provider-Directory-Hudson-Valley.pdf",
+   "pages": 1828,
+   "words": 800674,
+   "shingles": 233963,
+   "tables": 13,
+   "shingle_hash": "7e7df0194b91ad23",
+   "table_hash": "9be18afefb766be9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-EP-Provider-Directory-Kings.pdf",
+   "pages": 2432,
+   "words": 1062465,
+   "shingles": 293893,
+   "tables": 13,
+   "shingle_hash": "7b4a344bf33a1e46",
+   "table_hash": "9be18afefb766be9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-EP-Provider-Directory-Nassau.pdf",
+   "pages": 1152,
+   "words": 512062,
+   "shingles": 163773,
+   "tables": 13,
+   "shingle_hash": "0927fa51c4bf40e2",
+   "table_hash": "9be18afefb766be9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-EP-Provider-Directory-New-York.pdf",
+   "pages": 2068,
+   "words": 917065,
+   "shingles": 253757,
+   "tables": 13,
+   "shingle_hash": "cce130ceb062f752",
+   "table_hash": "9be18afefb766be9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-EP-Provider-Directory-Queens.pdf",
+   "pages": 1708,
+   "words": 749500,
+   "shingles": 239849,
+   "tables": 13,
+   "shingle_hash": "e5b091103e33e8ab",
+   "table_hash": "9be18afefb766be9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-EP-Provider-Directory-Suffolk.pdf",
+   "pages": 1272,
+   "words": 561765,
+   "shingles": 165572,
+   "tables": 13,
+   "shingle_hash": "276869fd40041bea",
+   "table_hash": "9be18afefb766be9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-EP-Provider-Directory-Upstate-Central.pdf",
+   "pages": 1692,
+   "words": 740213,
+   "shingles": 209474,
+   "tables": 13,
+   "shingle_hash": "c87d30cb617e49de",
+   "table_hash": "9be18afefb766be9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-EP-Provider-Directory-Upstate-East.pdf",
+   "pages": 1792,
+   "words": 792754,
+   "shingles": 238753,
+   "tables": 13,
+   "shingle_hash": "be17b90714838975",
+   "table_hash": "9be18afefb766be9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-EP-Provider-Directory-Upstate-West.pdf",
+   "pages": 2804,
+   "words": 1236500,
+   "shingles": 317710,
+   "tables": 13,
+   "shingle_hash": "c94e99a165f8b799",
+   "table_hash": "9be18afefb766be9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Medicaid-Provider-Directory-Bronx.pdf",
+   "pages": 2188,
+   "words": 952084,
+   "shingles": 206800,
+   "tables": 11,
+   "shingle_hash": "d73796d513d7adf3",
+   "table_hash": "937dac1766170235"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Medicaid-Provider-Directory-Hudson-Valley.pdf",
+   "pages": 2224,
+   "words": 985192,
+   "shingles": 257808,
+   "tables": 11,
+   "shingle_hash": "227abc9eb2a92539",
+   "table_hash": "937dac1766170235"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Medicaid-Provider-Directory-Kings.pdf",
+   "pages": 2964,
+   "words": 1307890,
+   "shingles": 326655,
+   "tables": 11,
+   "shingle_hash": "a18f676bb68d2167",
+   "table_hash": "937dac1766170235"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Medicaid-Provider-Directory-Nassau.pdf",
+   "pages": 1352,
+   "words": 607132,
+   "shingles": 178548,
+   "tables": 11,
+   "shingle_hash": "271a5b948077511c",
+   "table_hash": "937dac1766170235"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Medicaid-Provider-Directory-New-York.pdf",
+   "pages": 2324,
+   "words": 1043539,
+   "shingles": 270353,
+   "tables": 11,
+   "shingle_hash": "a3f2b562ac962da5",
+   "table_hash": "937dac1766170235"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Medicaid-Provider-Directory-Queens.pdf",
+   "pages": 2020,
+   "words": 896076,
+   "shingles": 260044,
+   "tables": 11,
+   "shingle_hash": "9316b10912f1a6c2",
+   "table_hash": "937dac1766170235"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Medicaid-Provider-Directory-Richmond.pdf",
+   "pages": 364,
+   "words": 153922,
+   "shingles": 54337,
+   "tables": 11,
+   "shingle_hash": "c79f80915a3a702b",
+   "table_hash": "937dac1766170235"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Medicaid-Provider-Directory-Suffolk.pdf",
+   "pages": 1708,
+   "words": 756604,
+   "shingles": 193692,
+   "tables": 11,
+   "shingle_hash": "4a2cf687548ef22e",
+   "table_hash": "937dac1766170235"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Medicaid-Provider-Directory-Upstate-Central.pdf",
+   "pages": 1992,
+   "words": 886637,
+   "shingles": 226117,
+   "tables": 12,
+   "shingle_hash": "78e61faeb855f087",
+   "table_hash": "d636e406bdb816c1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Medicaid-Provider-Directory-Upstate-West.pdf",
+   "pages": 3432,
+   "words": 1533951,
+   "shingles": 346581,
+   "tables": 11,
+   "shingle_hash": "ffdf36916c482410",
+   "table_hash": "937dac1766170235"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Wellness4Me-Provider-Directory-Hudson-Valley.pdf",
+   "pages": 1804,
+   "words": 768731,
+   "shingles": 225315,
+   "tables": 13,
+   "shingle_hash": "34727cb78e97c852",
+   "table_hash": "74a910fea67ff033"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Wellness4Me-Provider-Directory-Kings.pdf",
+   "pages": 2364,
+   "words": 1007789,
+   "shingles": 279406,
+   "tables": 13,
+   "shingle_hash": "a6151fd764354075",
+   "table_hash": "74a910fea67ff033"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Wellness4Me-Provider-Directory-Queens.pdf",
+   "pages": 1692,
+   "words": 727770,
+   "shingles": 230769,
+   "tables": 13,
+   "shingle_hash": "781700bf6a40b63f",
+   "table_hash": "74a910fea67ff033"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Wellness4Me-Provider-Directory-Richmond.pdf",
+   "pages": 324,
+   "words": 131828,
+   "shingles": 50274,
+   "tables": 13,
+   "shingle_hash": "32a7f412c3243b93",
+   "table_hash": "74a910fea67ff033"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Wellness4Me-Provider-Directory-Suffolk.pdf",
+   "pages": 1500,
+   "words": 639015,
+   "shingles": 178323,
+   "tables": 13,
+   "shingle_hash": "b9aa1fc83daeff34",
+   "table_hash": "74a910fea67ff033"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Wellness4Me-Provider-Directory-Upstate-Central.pdf",
+   "pages": 1716,
+   "words": 738499,
+   "shingles": 209767,
+   "tables": 16,
+   "shingle_hash": "cbdaa01846f7f4fc",
+   "table_hash": "1cd4ad908407bd24"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/OH-MRSS-Provider-Directory-EN.pdf",
+   "pages": 2,
+   "words": 499,
+   "shingles": 364,
+   "tables": 0,
+   "shingle_hash": "d4cfe4eaf02f3dc2",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/OH-OhioRISE-CANS-Provider-Directory-EN.pdf",
+   "pages": 19,
+   "words": 7679,
+   "shingles": 5119,
+   "tables": 0,
+   "shingle_hash": "0377b4924f2c6f7a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/OH-Provider-Directory-Central-Southeast-EN.pdf",
+   "pages": 2930,
+   "words": 1436629,
+   "shingles": 436437,
+   "tables": 15,
+   "shingle_hash": "ac59a8f224c614a2",
+   "table_hash": "82f10889a6edaead"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/OH-Provider-Directory-Cuyahoga-EN.pdf",
+   "pages": 1624,
+   "words": 779166,
+   "shingles": 228424,
+   "tables": 15,
+   "shingle_hash": "8a5e224d35880912",
+   "table_hash": "82f10889a6edaead"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/OH-Provider-Directory-Northeast-EN.pdf",
+   "pages": 2471,
+   "words": 1214019,
+   "shingles": 373048,
+   "tables": 15,
+   "shingle_hash": "e53d8939cd2518fc",
+   "table_hash": "82f10889a6edaead"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/OH-Provider-Directory-West-EN.pdf",
+   "pages": 4195,
+   "words": 2024722,
+   "shingles": 554664,
+   "tables": 15,
+   "shingle_hash": "f920e70f9603a2c0",
+   "table_hash": "82f10889a6edaead"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-CHOICESProviderDirectory-East.pdf",
+   "pages": 116,
+   "words": 39864,
+   "shingles": 13914,
+   "tables": 10,
+   "shingle_hash": "06a2dbf49db06349",
+   "table_hash": "542a35d5c5baf949"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-CHOICESProviderDirectory-Middle.pdf",
+   "pages": 128,
+   "words": 44535,
+   "shingles": 14173,
+   "tables": 10,
+   "shingle_hash": "6d6142f68a5cd5aa",
+   "table_hash": "c85b4152300d281c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-CHOICESProviderDirectory-West.pdf",
+   "pages": 100,
+   "words": 32545,
+   "shingles": 11848,
+   "tables": 10,
+   "shingle_hash": "ba9b8837c50f992f",
+   "table_hash": "c85b4152300d281c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-CoverKidsProviderDirectory-East.pdf",
+   "pages": 3340,
+   "words": 1776311,
+   "shingles": 467516,
+   "tables": 10,
+   "shingle_hash": "bc10f1a0e6b08271",
+   "table_hash": "9afcb84370f96a9a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-CoverKidsProviderDirectory-Middle.pdf",
+   "pages": 3164,
+   "words": 1671779,
+   "shingles": 453218,
+   "tables": 11,
+   "shingle_hash": "e21fcde7d6e5262a",
+   "table_hash": "228050c5a9fa3267"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-CoverKidsProviderDirectory-West.pdf",
+   "pages": 1512,
+   "words": 782427,
+   "shingles": 229169,
+   "tables": 11,
+   "shingle_hash": "a7e81490da3f8083",
+   "table_hash": "f60246a477a54e09"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-ECF-CHOICESProviderDirectory-East.pdf",
+   "pages": 3220,
+   "words": 1420100,
+   "shingles": 31025,
+   "tables": 10,
+   "shingle_hash": "1c079f5c1ba1d7de",
+   "table_hash": "48fc37b6d48b1e4b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-ECF-CHOICESProviderDirectory-Middle.pdf",
+   "pages": 2924,
+   "words": 1285877,
+   "shingles": 30375,
+   "tables": 10,
+   "shingle_hash": "2f710daefc58b1c9",
+   "table_hash": "fe45e31ff33cc7ef"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-ECF-CHOICESProviderDirectory-West.pdf",
+   "pages": 1380,
+   "words": 606236,
+   "shingles": 19287,
+   "tables": 10,
+   "shingle_hash": "2326928f7daff550",
+   "table_hash": "4dab2f11b8ad7c52"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-GeneralProviderDirectory-East.pdf",
+   "pages": 3320,
+   "words": 1780748,
+   "shingles": 474664,
+   "tables": 10,
+   "shingle_hash": "80491b6568378c75",
+   "table_hash": "2e8c511a75d9fd86"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-GeneralProviderDirectory-Middle.pdf",
+   "pages": 3164,
+   "words": 1691345,
+   "shingles": 461519,
+   "tables": 10,
+   "shingle_hash": "12aa1308cd1a0ae0",
+   "table_hash": "16843b64a7359f8a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-GeneralProviderDirectory-West.pdf",
+   "pages": 1504,
+   "words": 786097,
+   "shingles": 233057,
+   "tables": 10,
+   "shingle_hash": "d35286abcf226fc1",
+   "table_hash": "9c17461e307d4ef1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Central.pdf",
+   "pages": 3112,
+   "words": 1368477,
+   "shingles": 429017,
+   "tables": 17,
+   "shingle_hash": "b3f4de3b0ba737b5",
+   "table_hash": "865e49b0e702ec57"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Charlottesville-Western.pdf",
+   "pages": 1396,
+   "words": 599825,
+   "shingles": 184352,
+   "tables": 17,
+   "shingle_hash": "9e15c70e3654d9af",
+   "table_hash": "865e49b0e702ec57"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Northern-Winchester.pdf",
+   "pages": 3828,
+   "words": 1694964,
+   "shingles": 452550,
+   "tables": 17,
+   "shingle_hash": "e188d22dd4698943",
+   "table_hash": "865e49b0e702ec57"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Roanoke-Alleghany.pdf",
+   "pages": 1400,
+   "words": 595147,
+   "shingles": 176028,
+   "tables": 17,
+   "shingle_hash": "80234cb5372e19ac",
+   "table_hash": "865e49b0e702ec57"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Southwest.pdf",
+   "pages": 520,
+   "words": 218410,
+   "shingles": 76038,
+   "tables": 17,
+   "shingle_hash": "50447fe9fd716fc1",
+   "table_hash": "865e49b0e702ec57"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-Clallam-Jefferson-Kitsap.pdf",
+   "pages": 268,
+   "words": 128526,
+   "shingles": 49158,
+   "tables": 13,
+   "shingle_hash": "952819b5ac7d2f9b",
+   "table_hash": "5dc4ab1df28dd3e7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-Eastern.pdf",
+   "pages": 1508,
+   "words": 778540,
+   "shingles": 220038,
+   "tables": 13,
+   "shingle_hash": "098486a9eec01139",
+   "table_hash": "5dc4ab1df28dd3e7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-King.pdf",
+   "pages": 2408,
+   "words": 1238056,
+   "shingles": 321925,
+   "tables": 13,
+   "shingle_hash": "456d657dfbd4d35f",
+   "table_hash": "5dc4ab1df28dd3e7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-North-of-King.pdf",
+   "pages": 1136,
+   "words": 611487,
+   "shingles": 173397,
+   "tables": 13,
+   "shingle_hash": "f5dacd84af26f0d7",
+   "table_hash": "5dc4ab1df28dd3e7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-Pierce.pdf",
+   "pages": 1080,
+   "words": 550275,
+   "shingles": 140578,
+   "tables": 13,
+   "shingle_hash": "27cd0085731df83c",
+   "table_hash": "5dc4ab1df28dd3e7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-SW-of-Pierce.pdf",
+   "pages": 280,
+   "words": 136779,
+   "shingles": 53913,
+   "tables": 13,
+   "shingle_hash": "dbbb570df38aa33c",
+   "table_hash": "5dc4ab1df28dd3e7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-Southwest.pdf",
+   "pages": 672,
+   "words": 345317,
+   "shingles": 92103,
+   "tables": 13,
+   "shingle_hash": "55310c7b512379d1",
+   "table_hash": "5dc4ab1df28dd3e7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-Thurston-Mason.pdf",
+   "pages": 544,
+   "words": 296508,
+   "shingles": 103735,
+   "tables": 13,
+   "shingle_hash": "ab442e2b98c34dbe",
+   "table_hash": "5dc4ab1df28dd3e7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-Clallam-Jefferson-Kitsap.pdf",
+   "pages": 308,
+   "words": 147468,
+   "shingles": 55671,
+   "tables": 11,
+   "shingle_hash": "4b8008ef25708b87",
+   "table_hash": "c3c7d56c91fd8f2b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-Eastern.pdf",
+   "pages": 1680,
+   "words": 854058,
+   "shingles": 239966,
+   "tables": 11,
+   "shingle_hash": "f3048ea271ec52a5",
+   "table_hash": "c3c7d56c91fd8f2b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-King.pdf",
+   "pages": 2556,
+   "words": 1285971,
+   "shingles": 338143,
+   "tables": 11,
+   "shingle_hash": "4e31d9d945771d8b",
+   "table_hash": "c3c7d56c91fd8f2b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-North-of-King.pdf",
+   "pages": 1160,
+   "words": 613951,
+   "shingles": 178887,
+   "tables": 11,
+   "shingle_hash": "45e317384124361a",
+   "table_hash": "c3c7d56c91fd8f2b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-Pierce.pdf",
+   "pages": 1164,
+   "words": 580704,
+   "shingles": 152811,
+   "tables": 11,
+   "shingle_hash": "9324a822379699b0",
+   "table_hash": "c3c7d56c91fd8f2b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-SW-of-Pierce.pdf",
+   "pages": 308,
+   "words": 147893,
+   "shingles": 58560,
+   "tables": 11,
+   "shingle_hash": "bdbbe86ee2997423",
+   "table_hash": "c3c7d56c91fd8f2b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-Southwest.pdf",
+   "pages": 676,
+   "words": 340197,
+   "shingles": 95151,
+   "tables": 11,
+   "shingle_hash": "3316db9fea8a59eb",
+   "table_hash": "c3c7d56c91fd8f2b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-Thurston-Mason.pdf",
+   "pages": 580,
+   "words": 305709,
+   "shingles": 108146,
+   "tables": 11,
+   "shingle_hash": "73ab96c7df088770",
+   "table_hash": "c3c7d56c91fd8f2b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-West.pdf",
+   "pages": 4496,
+   "words": 2003200,
+   "shingles": 576385,
+   "tables": 13,
+   "shingle_hash": "d8d7f6389d1cf5e1",
+   "table_hash": "837fa4bf06e4dfe4"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WI-NEandCentralProvDir.pdf",
+   "pages": 1832,
+   "words": 1031171,
+   "shingles": 329830,
+   "tables": 10,
+   "shingle_hash": "88cc413fa3c77743",
+   "table_hash": "b77ef05269e24344"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WI-NWProvDir.pdf",
+   "pages": 1188,
+   "words": 654323,
+   "shingles": 195947,
+   "tables": 10,
+   "shingle_hash": "8045cab3d25aefcb",
+   "table_hash": "b77ef05269e24344"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WI_SE_Provider_Directory.pdf",
+   "pages": 1344,
+   "words": 750849,
+   "shingles": 235709,
+   "tables": 10,
+   "shingle_hash": "c024ed7f6d8dfee1",
+   "table_hash": "b77ef05269e24344"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WI_SW_Provider_Directory.pdf",
+   "pages": 524,
+   "words": 293175,
+   "shingles": 102008,
+   "tables": 10,
+   "shingle_hash": "e4670c14fbb9e5b6",
+   "table_hash": "b77ef05269e24344"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Clallam-Jefferson-Kitsap-CHI.pdf",
+   "pages": 308,
+   "words": 144108,
+   "shingles": 52778,
+   "tables": 10,
+   "shingle_hash": "cf79682afb204905",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Clallam-Jefferson-Kitsap-KO.pdf",
+   "pages": 308,
+   "words": 145020,
+   "shingles": 53666,
+   "tables": 11,
+   "shingle_hash": "3ec4197c0cb558d4",
+   "table_hash": "f7493283cbca8332"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Clallam-Jefferson-Kitsap-RU.pdf",
+   "pages": 308,
+   "words": 144137,
+   "shingles": 52786,
+   "tables": 10,
+   "shingle_hash": "c35e02e5e79c2089",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Clallam-Jefferson-Kitsap-UKR.pdf",
+   "pages": 308,
+   "words": 144146,
+   "shingles": 52804,
+   "tables": 10,
+   "shingle_hash": "1aeb8c3cb28875cf",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Clallam-Jefferson-Kitsap-VT.pdf",
+   "pages": 308,
+   "words": 150213,
+   "shingles": 57275,
+   "tables": 11,
+   "shingle_hash": "6ba5e909e7b7f67d",
+   "table_hash": "7a9284e5a4115820"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Eastern-CHI.pdf",
+   "pages": 1680,
+   "words": 850698,
+   "shingles": 237072,
+   "tables": 10,
+   "shingle_hash": "ad3a35147a1d24ac",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Eastern-KO.pdf",
+   "pages": 1680,
+   "words": 851610,
+   "shingles": 237961,
+   "tables": 11,
+   "shingle_hash": "540265402695c7f9",
+   "table_hash": "f7493283cbca8332"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Eastern-RU.pdf",
+   "pages": 1680,
+   "words": 850727,
+   "shingles": 237081,
+   "tables": 10,
+   "shingle_hash": "eddd9396b4b1073e",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Eastern-UKR.pdf",
+   "pages": 1680,
+   "words": 850733,
+   "shingles": 237096,
+   "tables": 10,
+   "shingle_hash": "5f2fdae79d778b2f",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Eastern-VT.pdf",
+   "pages": 1680,
+   "words": 856801,
+   "shingles": 241568,
+   "tables": 11,
+   "shingle_hash": "279016fbcf0ef7ee",
+   "table_hash": "7a9284e5a4115820"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-King-CHI.pdf",
+   "pages": 2556,
+   "words": 1282607,
+   "shingles": 335244,
+   "tables": 10,
+   "shingle_hash": "fe005e1f51000139",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-King-KO.pdf",
+   "pages": 2556,
+   "words": 1283644,
+   "shingles": 336255,
+   "tables": 11,
+   "shingle_hash": "c6d8c43c040296cb",
+   "table_hash": "8767dcfa405005d9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-King-RU.pdf",
+   "pages": 2556,
+   "words": 1282636,
+   "shingles": 335255,
+   "tables": 10,
+   "shingle_hash": "40c4414e9d676c97",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-King-UKR.pdf",
+   "pages": 2556,
+   "words": 1282642,
+   "shingles": 335270,
+   "tables": 10,
+   "shingle_hash": "f91f9cabea4f4b11",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-King-VT.pdf",
+   "pages": 2556,
+   "words": 1288709,
+   "shingles": 339740,
+   "tables": 11,
+   "shingle_hash": "ab66a215837fe231",
+   "table_hash": "7a9284e5a4115820"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-North-of-King-CHI.pdf",
+   "pages": 1160,
+   "words": 610591,
+   "shingles": 175990,
+   "tables": 10,
+   "shingle_hash": "0d16e72d9fda26fa",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-North-of-King-KO.pdf",
+   "pages": 1160,
+   "words": 611508,
+   "shingles": 176885,
+   "tables": 11,
+   "shingle_hash": "4427b4b0a962c269",
+   "table_hash": "f7493283cbca8332"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-North-of-King-RU.pdf",
+   "pages": 1160,
+   "words": 610620,
+   "shingles": 176002,
+   "tables": 10,
+   "shingle_hash": "90bb3497410f1426",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-North-of-King-UKR.pdf",
+   "pages": 1160,
+   "words": 610631,
+   "shingles": 176021,
+   "tables": 10,
+   "shingle_hash": "2dc4d7267b69ff99",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-North-of-King-VT.pdf",
+   "pages": 1160,
+   "words": 616696,
+   "shingles": 180490,
+   "tables": 11,
+   "shingle_hash": "008444a0ebe5402e",
+   "table_hash": "7a9284e5a4115820"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Pierce-CHI.pdf",
+   "pages": 1164,
+   "words": 577345,
+   "shingles": 149918,
+   "tables": 10,
+   "shingle_hash": "54bf994f400069da",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Pierce-KO.pdf",
+   "pages": 1164,
+   "words": 578382,
+   "shingles": 150930,
+   "tables": 11,
+   "shingle_hash": "65269c0dc47993d1",
+   "table_hash": "8767dcfa405005d9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Pierce-RU.pdf",
+   "pages": 1164,
+   "words": 577374,
+   "shingles": 149927,
+   "tables": 10,
+   "shingle_hash": "6f8384c52143feac",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Pierce-UKR.pdf",
+   "pages": 1164,
+   "words": 577380,
+   "shingles": 149942,
+   "tables": 10,
+   "shingle_hash": "d7604c349b8d9cbe",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Pierce-VT.pdf",
+   "pages": 1164,
+   "words": 583447,
+   "shingles": 154413,
+   "tables": 11,
+   "shingle_hash": "c028b9f4a19dbd58",
+   "table_hash": "7a9284e5a4115820"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-SW-of-Pierce-CHI.pdf",
+   "pages": 308,
+   "words": 144533,
+   "shingles": 55667,
+   "tables": 10,
+   "shingle_hash": "58855c207028acd5",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-SW-of-Pierce-KO.pdf",
+   "pages": 308,
+   "words": 145445,
+   "shingles": 56558,
+   "tables": 11,
+   "shingle_hash": "39c3de5450c4fb81",
+   "table_hash": "f7493283cbca8332"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-SW-of-Pierce-RU.pdf",
+   "pages": 308,
+   "words": 144562,
+   "shingles": 55675,
+   "tables": 10,
+   "shingle_hash": "ae7fe09348b88407",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-SW-of-Pierce-UKR.pdf",
+   "pages": 308,
+   "words": 144576,
+   "shingles": 55694,
+   "tables": 10,
+   "shingle_hash": "70d44160177e51e9",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-SW-of-Pierce-VT.pdf",
+   "pages": 308,
+   "words": 150638,
+   "shingles": 60164,
+   "tables": 11,
+   "shingle_hash": "b920f0dd2cd759ac",
+   "table_hash": "7a9284e5a4115820"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Southwest-CHI.pdf",
+   "pages": 676,
+   "words": 336837,
+   "shingles": 92258,
+   "tables": 10,
+   "shingle_hash": "dd98fe31b97dac75",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Southwest-KO.pdf",
+   "pages": 676,
+   "words": 337749,
+   "shingles": 93149,
+   "tables": 11,
+   "shingle_hash": "aea6fbcc4ff9e3da",
+   "table_hash": "f7493283cbca8332"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Southwest-RU.pdf",
+   "pages": 676,
+   "words": 336866,
+   "shingles": 92266,
+   "tables": 10,
+   "shingle_hash": "2d577833140245c9",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Southwest-UKR.pdf",
+   "pages": 676,
+   "words": 336876,
+   "shingles": 92285,
+   "tables": 10,
+   "shingle_hash": "a07cff7cf209acd7",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Southwest-VT.pdf",
+   "pages": 676,
+   "words": 342942,
+   "shingles": 96755,
+   "tables": 11,
+   "shingle_hash": "add2a5f6ccf8aeb3",
+   "table_hash": "7a9284e5a4115820"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Thurston-Mason-CHI.pdf",
+   "pages": 580,
+   "words": 302348,
+   "shingles": 105252,
+   "tables": 10,
+   "shingle_hash": "aead203605c65977",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Thurston-Mason-KO.pdf",
+   "pages": 580,
+   "words": 303261,
+   "shingles": 106144,
+   "tables": 11,
+   "shingle_hash": "7d66c09047ac3221",
+   "table_hash": "f7493283cbca8332"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Thurston-Mason-RU.pdf",
+   "pages": 580,
+   "words": 302378,
+   "shingles": 105261,
+   "tables": 10,
+   "shingle_hash": "e397168bd326a8ab",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Thurston-Mason-UKR.pdf",
+   "pages": 580,
+   "words": 302385,
+   "shingles": 105277,
+   "tables": 10,
+   "shingle_hash": "259708327af6fea9",
+   "table_hash": "8d8ede3a7b8f9ccb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/other/WA-Provider-Directory-Thurston-Mason-VT.pdf",
+   "pages": 580,
+   "words": 308454,
+   "shingles": 109750,
+   "tables": 11,
+   "shingle_hash": "45d61e1b26142991",
+   "table_hash": "7a9284e5a4115820"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/content/dam/communityplan/plandocuments/providerdirectory/WA-Provider-Directory-King.pdf",
+   "pages": 2556,
+   "words": 1285971,
+   "shingles": 338143,
+   "tables": 11,
+   "shingle_hash": "4e31d9d945771d8b",
+   "table_hash": "c3c7d56c91fd8f2b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/content/dam/communityplan/plandocuments/providerdirectory/WA-Provider-Directory-SW-of-Pierce.pdf",
+   "pages": 308,
+   "words": 147893,
+   "shingles": 58560,
+   "tables": 11,
+   "shingle_hash": "bdbbe86ee2997423",
+   "table_hash": "c3c7d56c91fd8f2b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/content/dam/communityplan/plandocuments/providerdirectory/WA-Provider-Directory-Thurston-Mason.pdf",
+   "pages": 580,
+   "words": 305709,
+   "shingles": 108146,
+   "tables": 11,
+   "shingle_hash": "73ab96c7df088770",
+   "table_hash": "c3c7d56c91fd8f2b"
+  }
+ ]
+}

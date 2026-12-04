@@ -1,0 +1,188 @@
+{
+ "pdfs": 17,
+ "errors": 0,
+ "duplicate_groups": 1,
+ "duplicates_removable": 1,
+ "by_signal": {
+  "tables": 1,
+  "shingles": 0
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/Engesser-Notice-of-Class-Action-Settlement-EN.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/Engesser-Notice-of-Class-Action-Settlement-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/Engesser-Notice-of-Class-Action-Settlement-ES.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/www.optum.com/content/dam/noindex-resources/corporate/legal-notices/provider-notice-of-privacy-practices.pdf",
+   "pages": 8,
+   "words": 3311,
+   "shingles": 3177,
+   "tables": 0,
+   "shingle_hash": "416092a29fed7ede",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-CHP-Member-Welcome-Letter-ES.pdf",
+   "pages": 10,
+   "words": 2598,
+   "shingles": 2357,
+   "tables": 0,
+   "shingle_hash": "736f43312fd924ba",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-NHP-Annual-Notice-EN.pdf",
+   "pages": 9,
+   "words": 3830,
+   "shingles": 3609,
+   "tables": 3,
+   "shingle_hash": "d846b08c98fdfc3c",
+   "table_hash": "16c8c5f64f67eaf8"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/Engesser-Notice-of-Class-Action-Settlement-EN.pdf",
+   "pages": 8,
+   "words": 2271,
+   "shingles": 2052,
+   "tables": 1,
+   "shingle_hash": "a2e9280eb3d5de6f",
+   "table_hash": "2670eb5d8e35a83a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/Engesser-Notice-of-Class-Action-Settlement-ES.pdf",
+   "pages": 9,
+   "words": 2535,
+   "shingles": 2250,
+   "tables": 1,
+   "shingle_hash": "cc6adafd19511ab2",
+   "table_hash": "2670eb5d8e35a83a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/IN-Pathways-Welcome-Letter-EN.pdf",
+   "pages": 9,
+   "words": 2568,
+   "shingles": 2367,
+   "tables": 0,
+   "shingle_hash": "b48f7e31b36cee09",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/IN-Pathways-Welcome-Letter-ES.pdf",
+   "pages": 9,
+   "words": 3016,
+   "shingles": 2705,
+   "tables": 0,
+   "shingle_hash": "69c75c714be9b418",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/IN-Welcome-Letter-EN.pdf",
+   "pages": 9,
+   "words": 2475,
+   "shingles": 2172,
+   "tables": 0,
+   "shingle_hash": "f0a9bd507c4ba1e3",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/IN-Welcome-Letter-ES.pdf",
+   "pages": 9,
+   "words": 3365,
+   "shingles": 2709,
+   "tables": 0,
+   "shingle_hash": "057b1c1536de5980",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/NY-Medicare-BH-Wait-Times-Addendum-EN.pdf",
+   "pages": 1,
+   "words": 289,
+   "shingles": 260,
+   "tables": 0,
+   "shingle_hash": "7c51017447c51758",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/NY_Member%20Rewards_Letter_EP.pdf",
+   "pages": 6,
+   "words": 1792,
+   "shingles": 1615,
+   "tables": 3,
+   "shingle_hash": "1d523622341cf31a",
+   "table_hash": "0a1aa3a9b3834a7b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/OH-OHRise-NewMemberLetter.pdf",
+   "pages": 8,
+   "words": 1900,
+   "shingles": 1730,
+   "tables": 0,
+   "shingle_hash": "b228860584551d8a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/19-42952-b-ei1953919-fsa-california-letter.pdf",
+   "pages": 1,
+   "words": 179,
+   "shingles": 175,
+   "tables": 0,
+   "shingle_hash": "fb91c9e181f1987b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/Care-and-Disease-Mgt-Program-Alerts-Tiger-Connect-Texting-Terms-of-Use.pdf",
+   "pages": 3,
+   "words": 851,
+   "shingles": 795,
+   "tables": 0,
+   "shingle_hash": "12d452186c14072a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/MD_Continuity_of_Health_Care_Notice.pdf",
+   "pages": 2,
+   "words": 1342,
+   "shingles": 1088,
+   "tables": 0,
+   "shingle_hash": "925ca458bc2ffce2",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/UHCA25MP0272640_000_CA-LAP-1557-Taglines-Combined.pdf",
+   "pages": 5,
+   "words": 1364,
+   "shingles": 1276,
+   "tables": 0,
+   "shingle_hash": "a7b33c3223160117",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhcprovider.com/content/dam/provider/docs/public/commplan/fl/bulletins/FL-UHCCP-from-the-start-maternal-health-initiative.pdf",
+   "pages": 1,
+   "words": 437,
+   "shingles": 433,
+   "tables": 0,
+   "shingle_hash": "ce40d6ea0382c973",
+   "table_hash": null
+  }
+ ]
+}

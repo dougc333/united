@@ -67,13 +67,25 @@ HARNESS = {
 LAYOUT_RANK = list(HARNESS)  # complexity order of layout classes, used only to break ties
 
 
+def load_features() -> list[dict]:
+    """similar_harness_features.json as written by similar_harness_scan.py (features of EVERY page). The group rules use the 3 sampled
+    pages, so each record gets "feat" = the features of its sampled pages (as before) and "all_feat" = every page."""
+    out = []
+    for r in json.loads(FEATS.read_text()):
+        f = r.get("feat")
+        if f and len(f) == r.get("pages") and len(f) >= len(r["sampled"]):   # every page scanned (also a PDF of <= 3 pages)
+            r["all_feat"], r["feat"] = f, [f[i] for i in r["sampled"]]
+        out.append(r)
+    return out
+
+
 def pct(xs, q):
     xs = sorted(xs)
     return xs[min(int(len(xs) * q), len(xs) - 1)]
 
 
 def main() -> None:
-    R = [r for r in json.loads(FEATS.read_text()) if "error" not in r and r.get("feat")]
+    R = [r for r in load_features() if "error" not in r and r.get("feat")]
     for r in R:
         r["type"], r["lay"] = doc_type(r), layout(r)
     groups = collections.defaultdict(list)

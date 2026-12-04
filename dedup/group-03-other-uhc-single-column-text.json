@@ -1,0 +1,1295 @@
+{
+ "pdfs": 127,
+ "errors": 0,
+ "duplicate_groups": 6,
+ "duplicates_removable": 8,
+ "by_signal": {
+  "tables": 3,
+  "shingles": 3
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/WA-BHSO-Advance-Directives-EN.pdf",
+   "signals": [
+    "shingles"
+   ],
+   "size": 3,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/WA-BHSO-Advance-Directives-EN.pdf",
+     "signals": [
+      "shingles"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/WA-IMC-Advance-Directives-EN.pdf",
+     "signals": [
+      "shingles"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/content/dam/uhccp/plandocuments/misc/WA-IMC-Advance-Directives-EN-bf469f55a7.pdf",
+     "signals": [
+      "shingles"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/WA-BHSO-Advance-Directives-ES.pdf",
+   "signals": [
+    "shingles"
+   ],
+   "size": 3,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/WA-BHSO-Advance-Directives-ES.pdf",
+     "signals": [
+      "shingles"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/WA-IMC-Advance-Directives-ES.pdf",
+     "signals": [
+      "shingles"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/content/dam/uhccp/plandocuments/misc/WA-IMC-Advance-Directives-ES-bf469f55a7.pdf",
+     "signals": [
+      "shingles"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/online_documents/ovation/pdf/mapd/en/2026/Step_Therapy_MCORE_2026.pdf",
+   "signals": [
+    "shingles"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/online_documents/ovation/pdf/mapd/en/2026/Step_Therapy_MCORE_2026.pdf",
+     "signals": [
+      "shingles"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/medicare/online_documents/ovation/pdf/mapd/en/2026/Step_Therapy_MCORE_2026.pdf",
+     "signals": [
+      "shingles"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-surest-adv-essential-ppaca-prevent-med-list-sept26.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-surest-adv-essential-ppaca-prevent-med-list-sept26.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-advantage-essential-ppaca-preventive-med-list-sept-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-NY-advantage-essential-ppaca-preventive-med-list-jan-2026.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-NY-advantage-essential-ppaca-preventive-med-list-jan-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-multistate-adv-essential-ppaca-preventive-med-list-jan-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-NY-advantage-essential-ppaca-preventive-med-list-may-2026.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-NY-advantage-essential-ppaca-preventive-med-list-may-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-multistate-adv-essential-ppaca-preventive-med-list-may-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/MS_Eligible_MSCAN.pdf",
+   "pages": 1,
+   "words": 78,
+   "shingles": 74,
+   "tables": 0,
+   "shingle_hash": "3a0cae61d9fc2c25",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findapharmacy/Ohio-list-of-flu-pharmacies-Fall-2011(1).pdf",
+   "pages": 37,
+   "words": 17198,
+   "shingles": 16105,
+   "tables": 0,
+   "shingle_hash": "3f7e21720046d420",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/FL_Behavioral_Health_Provider_Search_Crosswalk.pdf",
+   "pages": 2,
+   "words": 596,
+   "shingles": 402,
+   "tables": 0,
+   "shingle_hash": "9f985ffec5fcfee6",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/HI_Choosing_PCP.pdf",
+   "pages": 1,
+   "words": 274,
+   "shingles": 266,
+   "tables": 0,
+   "shingle_hash": "9d85b49e879d3704",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/glossary/Florida-English-Medicaid-2007-1.pdf",
+   "pages": 13,
+   "words": 3416,
+   "shingles": 3279,
+   "tables": 0,
+   "shingle_hash": "847cc58ca14a2c18",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/AZ-AHCCCS-Syphilis-Outbreak.pdf",
+   "pages": 1,
+   "words": 190,
+   "shingles": 180,
+   "tables": 0,
+   "shingle_hash": "0b3239b69ac9081c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/AZ-Press-Release-Coronavirus-03-2020.pdf",
+   "pages": 1,
+   "words": 528,
+   "shingles": 521,
+   "tables": 0,
+   "shingle_hash": "d05df453cdff3c8c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-Designation-of-Client-Representative-NHP-EN.pdf",
+   "pages": 1,
+   "words": 91,
+   "shingles": 87,
+   "tables": 0,
+   "shingle_hash": "9ae79d90821dbaff",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-Designation-of-Client-Representative-NHP-ES.pdf",
+   "pages": 1,
+   "words": 106,
+   "shingles": 102,
+   "tables": 0,
+   "shingle_hash": "dc2f939c7a09c511",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-Designation-of-Client-Representative-RMHP-EN.pdf",
+   "pages": 1,
+   "words": 91,
+   "shingles": 87,
+   "tables": 0,
+   "shingle_hash": "69075b2bad0b9043",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-Designation-of-Client-Representative-RMHP-ES.pdf",
+   "pages": 1,
+   "words": 106,
+   "shingles": 102,
+   "tables": 0,
+   "shingle_hash": "36b5b4bb615625ad",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-PRIME-Welcome-ES.pdf",
+   "pages": 10,
+   "words": 2501,
+   "shingles": 2267,
+   "tables": 0,
+   "shingle_hash": "d4941ea0ac669d78",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO/CO-RAE-Governance-Plan.pdf",
+   "pages": 6,
+   "words": 2105,
+   "shingles": 2066,
+   "tables": 0,
+   "shingle_hash": "fb9ce042ef05c5ea",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL-Cultural-Competency-Plan.pdf",
+   "pages": 16,
+   "words": 5134,
+   "shingles": 4738,
+   "tables": 3,
+   "shingle_hash": "c6fcc4039ce2b02c",
+   "table_hash": "9d5d32e94d39c479"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL_Healthy_Behaviors_program.pdf",
+   "pages": 2,
+   "words": 583,
+   "shingles": 576,
+   "tables": 0,
+   "shingle_hash": "d537df88b8fa887c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/LA-Grievance-Appeals.pdf",
+   "pages": 1,
+   "words": 141,
+   "shingles": 133,
+   "tables": 0,
+   "shingle_hash": "ce40050bcf4c940b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/NC-NEMT-Policy.pdf",
+   "pages": 1,
+   "words": 206,
+   "shingles": 194,
+   "tables": 0,
+   "shingle_hash": "ca2642715bf265be",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/NY-Medicaid-HARP-Interoperability-ServiceAuth-TimeframeChange-Insert-EN.pdf",
+   "pages": 1,
+   "words": 181,
+   "shingles": 105,
+   "tables": 0,
+   "shingle_hash": "83ed1cca89191cd1",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/NY-Medicaid-HARP-Interoperability-ServiceAuth-TimeframeChange-Insert-ES.pdf",
+   "pages": 1,
+   "words": 243,
+   "shingles": 147,
+   "tables": 0,
+   "shingle_hash": "438fe6ff6dbe9536",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/NY-Medicare-Interoperability-ServiceAuth-TimeframeChange-Insert-EN.pdf",
+   "pages": 1,
+   "words": 83,
+   "shingles": 79,
+   "tables": 0,
+   "shingle_hash": "4929db3d0a019f9a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/NY-Medicare-Interoperability-ServiceAuth-TimeframeChange-Insert-ES.pdf",
+   "pages": 1,
+   "words": 106,
+   "shingles": 102,
+   "tables": 0,
+   "shingle_hash": "edb35f9b762010ac",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/OH-Medicaid-Healthchek-bf469f55a7.pdf",
+   "pages": 2,
+   "words": 392,
+   "shingles": 386,
+   "tables": 0,
+   "shingle_hash": "179d14295750b682",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/OH-Medicaid-Welcome-EN.pdf",
+   "pages": 9,
+   "words": 2538,
+   "shingles": 2331,
+   "tables": 0,
+   "shingle_hash": "a6ec48efd8d9b826",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/RI-COVID19.pdf",
+   "pages": 1,
+   "words": 214,
+   "shingles": 210,
+   "tables": 0,
+   "shingle_hash": "7e61646a86db89b2",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/TX-CHIP-VAS-EN.pdf",
+   "pages": 6,
+   "words": 1192,
+   "shingles": 995,
+   "tables": 0,
+   "shingle_hash": "7521e75af4fd114e",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/TX-CHIP-VAS-ES.pdf",
+   "pages": 6,
+   "words": 1493,
+   "shingles": 1241,
+   "tables": 0,
+   "shingle_hash": "46d24bb7639c0670",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/TX-HHSC-Policy-Flexibility.pdf",
+   "pages": 2,
+   "words": 1068,
+   "shingles": 673,
+   "tables": 0,
+   "shingle_hash": "c423e34cf25986fe",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/TX-Star-VAS-EN-bf469f55a7.pdf",
+   "pages": 6,
+   "words": 1266,
+   "shingles": 1059,
+   "tables": 0,
+   "shingle_hash": "0d22de45daf3d114",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/TX-Star-VAS-ES-bf469f55a7.pdf",
+   "pages": 7,
+   "words": 1688,
+   "shingles": 1368,
+   "tables": 0,
+   "shingle_hash": "df5e6f5b8ee2e30d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/TX-StarKids-VAS-ES-bf469f55a7.pdf",
+   "pages": 8,
+   "words": 1989,
+   "shingles": 1606,
+   "tables": 0,
+   "shingle_hash": "e5bf538d58e858bb",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/TX-StarPlus-Nursing-Facility-EN-bf469f55a7.pdf",
+   "pages": 5,
+   "words": 897,
+   "shingles": 773,
+   "tables": 0,
+   "shingle_hash": "055a3217dd126ecd",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/TX-StarPlus-Nursing-Facility-ES-bf469f55a7.pdf",
+   "pages": 5,
+   "words": 1169,
+   "shingles": 967,
+   "tables": 0,
+   "shingle_hash": "42cb824e04f7c76f",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/TX-StarPlus-VAS-EN-bf469f55a7.pdf",
+   "pages": 9,
+   "words": 1953,
+   "shingles": 1555,
+   "tables": 0,
+   "shingle_hash": "f9e3f835d9c35ac6",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/TX-StarPlus-VAS-ES-bf469f55a7.pdf",
+   "pages": 9,
+   "words": 2472,
+   "shingles": 1921,
+   "tables": 0,
+   "shingle_hash": "90bb71ee7fa18ae2",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/WA-BHSO-Advance-Directives-EN.pdf",
+   "pages": 2,
+   "words": 495,
+   "shingles": 488,
+   "tables": 0,
+   "shingle_hash": "191f4a49541769cd",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/WA-BHSO-Advance-Directives-ES.pdf",
+   "pages": 2,
+   "words": 623,
+   "shingles": 584,
+   "tables": 0,
+   "shingle_hash": "7925c9e5f489fb0a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/WA-IMC-Advance-Directives-EN.pdf",
+   "pages": 2,
+   "words": 495,
+   "shingles": 488,
+   "tables": 0,
+   "shingle_hash": "191f4a49541769cd",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/WA-IMC-Advance-Directives-ES.pdf",
+   "pages": 2,
+   "words": 623,
+   "shingles": 584,
+   "tables": 0,
+   "shingle_hash": "7925c9e5f489fb0a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/content/dam/uhccp/plandocuments/misc/WA-IMC-Advance-Directives-EN-bf469f55a7.pdf",
+   "pages": 2,
+   "words": 495,
+   "shingles": 488,
+   "tables": 0,
+   "shingle_hash": "191f4a49541769cd",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/content/dam/uhccp/plandocuments/misc/WA-IMC-Advance-Directives-ES-bf469f55a7.pdf",
+   "pages": 2,
+   "words": 623,
+   "shingles": 584,
+   "tables": 0,
+   "shingle_hash": "7925c9e5f489fb0a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/online_documents/ovation/pdf/mapd/en/2026/Step_Therapy_MCORE_2026.pdf",
+   "pages": 12,
+   "words": 424,
+   "shingles": 371,
+   "tables": 0,
+   "shingle_hash": "23969c4642a41939",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/online_documents/ovation/pdf/mapd/en/2026/Step_Therapy_MOHIO_2026.pdf",
+   "pages": 12,
+   "words": 424,
+   "shingles": 371,
+   "tables": 0,
+   "shingle_hash": "cc9cbb50e20f794a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/oregon-broker-employer-fact-sheet.pdf",
+   "pages": 3,
+   "words": 946,
+   "shingles": 846,
+   "tables": 0,
+   "shingle_hash": "6e2c3bede28242e6",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/supporting-employees-with-a-simpler-health-care-experience.pdf",
+   "pages": 7,
+   "words": 3306,
+   "shingles": 3193,
+   "tables": 0,
+   "shingle_hash": "88b2c058ab065a3f",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/PDF/United-At-Work-Catalog-ES.pdf",
+   "pages": 6,
+   "words": 2443,
+   "shingles": 2359,
+   "tables": 0,
+   "shingle_hash": "d08ea17649064163",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/PDF/United-At-Work-Catalog.pdf",
+   "pages": 10,
+   "words": 4142,
+   "shingles": 3967,
+   "tables": 8,
+   "shingle_hash": "15d547bea21cf8c7",
+   "table_hash": "36e9325af6dba7b1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/At-A-Glance-Effective-Incentive-Strategy.pdf",
+   "pages": 1,
+   "words": 282,
+   "shingles": 278,
+   "tables": 0,
+   "shingle_hash": "cda61d472b31f901",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/At-A-Glance_Social-Drivers-of-Health.pdf",
+   "pages": 3,
+   "words": 860,
+   "shingles": 835,
+   "tables": 0,
+   "shingle_hash": "be67200d03a5c3b8",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Creating-Resiliency-in-the-Workplace.pdf",
+   "pages": 2,
+   "words": 743,
+   "shingles": 733,
+   "tables": 0,
+   "shingle_hash": "ed5eb405192a7ba4",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Cultivating-Mental-Well-being-in-the-Workplace.pdf",
+   "pages": 2,
+   "words": 608,
+   "shingles": 597,
+   "tables": 0,
+   "shingle_hash": "c6a038bfa09db798",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Health-practice-Breathing-exercises.pdf",
+   "pages": 1,
+   "words": 296,
+   "shingles": 266,
+   "tables": 0,
+   "shingle_hash": "0d57dd658c40fd8b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Health-practice-Stretching-at-your-workstation.pdf",
+   "pages": 2,
+   "words": 384,
+   "shingles": 379,
+   "tables": 0,
+   "shingle_hash": "79da6b0e01188d63",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/OHC-HSA-Common-Questions.pdf",
+   "pages": 4,
+   "words": 1387,
+   "shingles": 1367,
+   "tables": 0,
+   "shingle_hash": "620e7de50696b976",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/OHC-Optum-UHC_HSA_Tax_Time.pdf",
+   "pages": 2,
+   "words": 767,
+   "shingles": 751,
+   "tables": 0,
+   "shingle_hash": "794c451ea9b540b7",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Optum-Bank-High-Yield-HSA.pdf",
+   "pages": 2,
+   "words": 697,
+   "shingles": 663,
+   "tables": 0,
+   "shingle_hash": "9d6b9a6160049333",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Pharmacy-engagement-resources.pdf",
+   "pages": 7,
+   "words": 1685,
+   "shingles": 1615,
+   "tables": 1,
+   "shingle_hash": "3376b6628c77beb7",
+   "table_hash": "a9dbb9f72065f052"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Supporting-Employee-Financial-Well-Being.pdf",
+   "pages": 2,
+   "words": 668,
+   "shingles": 655,
+   "tables": 0,
+   "shingle_hash": "bc397e98a3f58b92",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/UHC_Mobile_App.pdf",
+   "pages": 1,
+   "words": 332,
+   "shingles": 328,
+   "tables": 0,
+   "shingle_hash": "19a03989b2b45523",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/fsa-california-email-19-42952-a-ei1953920.pdf",
+   "pages": 1,
+   "words": 220,
+   "shingles": 216,
+   "tables": 0,
+   "shingle_hash": "21cb15d78daf3964",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/Infographics/Prenatal-visit-checklist-2026.pdf",
+   "pages": 1,
+   "words": 100,
+   "shingles": 96,
+   "tables": 0,
+   "shingle_hash": "dead676d13b4e2c6",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/At-A-Glance-Engaging-school-district-employees-in-well-being.pdf",
+   "pages": 2,
+   "words": 946,
+   "shingles": 938,
+   "tables": 0,
+   "shingle_hash": "eacd380f3972d7a5",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Conversation%20Starters_Mobile.pdf",
+   "pages": 29,
+   "words": 1897,
+   "shingles": 1841,
+   "tables": 0,
+   "shingle_hash": "143ce612f602000d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/PDF_Healthier-Travel_SP.pdf",
+   "pages": 2,
+   "words": 762,
+   "shingles": 717,
+   "tables": 0,
+   "shingle_hash": "417b154247addd90",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/PD_Understanding-Diabetes_SP.pdf",
+   "pages": 2,
+   "words": 863,
+   "shingles": 829,
+   "tables": 0,
+   "shingle_hash": "f4ee593b564a819b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/IndividualAndFamilies/PDF/UA_SPRJ55109-advance-care-planning.pdf",
+   "pages": 3,
+   "words": 757,
+   "shingles": 749,
+   "tables": 0,
+   "shingle_hash": "0b87dee09e5449f1",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/IndividualAndFamilies/PDF/UA_SPRJ55128-managing-a-doctors-visit-as-a-caregiver.pdf",
+   "pages": 2,
+   "words": 660,
+   "shingles": 646,
+   "tables": 0,
+   "shingle_hash": "3c1be8d07a222473",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/Bulk-Recovery-Process.pdf",
+   "pages": 7,
+   "words": 2979,
+   "shingles": 2874,
+   "tables": 0,
+   "shingle_hash": "7693be3d3656ba59",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/Complex-Case-Management-Program.pdf",
+   "pages": 1,
+   "words": 196,
+   "shingles": 192,
+   "tables": 0,
+   "shingle_hash": "3ff2cc2eef0d3b8b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/FHIRLayerEXchange-ReleaseNotes-3.13.pdf",
+   "pages": 2,
+   "words": 195,
+   "shingles": 159,
+   "tables": 0,
+   "shingle_hash": "7eceb695e0d25192",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/FHIRLayerEXchange-ReleaseNotes-3.14.pdf",
+   "pages": 3,
+   "words": 498,
+   "shingles": 455,
+   "tables": 0,
+   "shingle_hash": "442ebdd7752276b0",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/FHIRLayerEXchange-ReleaseNotes-3.15.pdf",
+   "pages": 2,
+   "words": 268,
+   "shingles": 223,
+   "tables": 0,
+   "shingle_hash": "a5eef7208aa4c725",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/FHIRLayerEXchange-ReleaseNotes-3.16.pdf",
+   "pages": 2,
+   "words": 144,
+   "shingles": 107,
+   "tables": 0,
+   "shingle_hash": "6f0fcccebbf41d8a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/FHIRLayerEXchange-ReleaseNotes-3.17.pdf",
+   "pages": 2,
+   "words": 144,
+   "shingles": 107,
+   "tables": 0,
+   "shingle_hash": "2b29857ecf9ad031",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/FHIRLayerEXchange-ReleaseNotes-3.18.pdf",
+   "pages": 2,
+   "words": 409,
+   "shingles": 326,
+   "tables": 0,
+   "shingle_hash": "ffc71cd32186e7db",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/FHIRLayerEXchange-ReleaseNotes-3.21.pdf",
+   "pages": 2,
+   "words": 231,
+   "shingles": 186,
+   "tables": 0,
+   "shingle_hash": "fa4afae688703392",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/FHIRLayerEXchange-ReleaseNotes-4.10.pdf",
+   "pages": 2,
+   "words": 185,
+   "shingles": 145,
+   "tables": 0,
+   "shingle_hash": "186b459e87b7aea4",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/FHIRLayerEXchange-ReleaseNotes-4.20.pdf",
+   "pages": 3,
+   "words": 374,
+   "shingles": 311,
+   "tables": 0,
+   "shingle_hash": "a1a4fc4cb14e9594",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/FHIRLayerEXchange-ReleaseNotes-4.3.pdf",
+   "pages": 2,
+   "words": 197,
+   "shingles": 165,
+   "tables": 0,
+   "shingle_hash": "63f007ca27063eec",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/FHIRLayerEXchange-ReleaseNotes-4.5.pdf",
+   "pages": 2,
+   "words": 226,
+   "shingles": 169,
+   "tables": 0,
+   "shingle_hash": "660afc020b298faf",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/GA-BA-Provider-Future-Term-Date-Aug-2026.pdf",
+   "pages": 1,
+   "words": 103,
+   "shingles": 96,
+   "tables": 0,
+   "shingle_hash": "af3b791bb6fdfc51",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/GA-Medical-Providers-Who-May-Leave-Network-July-2026.pdf",
+   "pages": 1,
+   "words": 41,
+   "shingles": 37,
+   "tables": 0,
+   "shingle_hash": "9be023a5b1912abb",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/PDF_UA_MD_Rate_PY26.pdf",
+   "pages": 2,
+   "words": 616,
+   "shingles": 607,
+   "tables": 0,
+   "shingle_hash": "1d27e8bdf047fe8a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/Trellus-Health-Customer-Terms-of-Use.pdf",
+   "pages": 18,
+   "words": 6159,
+   "shingles": 5728,
+   "tables": 0,
+   "shingle_hash": "955b0c9489bb862c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/WV-OCI-Accessplan_py2022.pdf",
+   "pages": 84,
+   "words": 28232,
+   "shingles": 25376,
+   "tables": 6,
+   "shingle_hash": "0a176e03bc3cd04f",
+   "table_hash": "17dc4146f198c0ee"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/WV-UHIC-Accessplan_py2022.pdf",
+   "pages": 95,
+   "words": 29157,
+   "shingles": 26300,
+   "tables": 2,
+   "shingle_hash": "ca3501354b47d6c2",
+   "table_hash": "bdbfab72805ac397"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/user-documentation-for-IAL2-access.pdf",
+   "pages": 5,
+   "words": 1392,
+   "shingles": 1271,
+   "tables": 1,
+   "shingle_hash": "895be7babff40ea8",
+   "table_hash": "2e6920fab8f14c16"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/ExternalProducerCredentialingPackageInstructions.pdf",
+   "pages": 6,
+   "words": 3112,
+   "shingles": 2819,
+   "tables": 3,
+   "shingle_hash": "f87a5c4e633c610e",
+   "table_hash": "1ac48652c30b36ae"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/CA_Your_Right_to_Request_an_Exclusion_Exception.pdf",
+   "pages": 1,
+   "words": 246,
+   "shingles": 199,
+   "tables": 0,
+   "shingle_hash": "e02c16a149d2ef7d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/NM-Medical-Contraceptive-Services-List.pdf",
+   "pages": 6,
+   "words": 870,
+   "shingles": 863,
+   "tables": 0,
+   "shingle_hash": "62d9bd44d71b0f2d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/NM-PPACA-Pharmacy-Contraceptive-List.pdf",
+   "pages": 12,
+   "words": 3236,
+   "shingles": 2410,
+   "tables": 6,
+   "shingle_hash": "70156b3031f2d74f",
+   "table_hash": "350167bfba8860a8"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/UHC-MA-Chronic-medications-list-Jan2026.pdf",
+   "pages": 6,
+   "words": 1042,
+   "shingles": 1033,
+   "tables": 1,
+   "shingle_hash": "574c37915e550005",
+   "table_hash": "49b6f5af254aba06"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF22400121-E-UHC-Member-Summaries-JAN27-Access-3-Tier.pdf",
+   "pages": 8,
+   "words": 1655,
+   "shingles": 1563,
+   "tables": 3,
+   "shingle_hash": "1b67b114d205e2da",
+   "table_hash": "a96e6a4e04d2126a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF22400121-F-UHC-Member-Summaries-JAN27-Access-4-Tier.pdf",
+   "pages": 9,
+   "words": 1729,
+   "shingles": 1626,
+   "tables": 4,
+   "shingle_hash": "8274c0ae1811d63c",
+   "table_hash": "2d8f21911e7cf084"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-surest-adv-essential-ppaca-prevent-med-list-sept26.pdf",
+   "pages": 14,
+   "words": 4490,
+   "shingles": 3965,
+   "tables": 3,
+   "shingle_hash": "0f8c36cb41af3bc8",
+   "table_hash": "34bcad3a7a2859f3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-NY-advantage-essential-ppaca-preventive-med-list-jan-2026.pdf",
+   "pages": 13,
+   "words": 4268,
+   "shingles": 3779,
+   "tables": 3,
+   "shingle_hash": "a694f101c5802d6d",
+   "table_hash": "ceae74b7bc70e4e8"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-NY-advantage-essential-ppaca-preventive-med-list-may-2026.pdf",
+   "pages": 13,
+   "words": 4269,
+   "shingles": 3778,
+   "tables": 3,
+   "shingle_hash": "027d17011d935ddd",
+   "table_hash": "234b54535ed6f523"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-NY-advantage-essential-ppaca-preventive-med-list-sept-2026.pdf",
+   "pages": 13,
+   "words": 4268,
+   "shingles": 3777,
+   "tables": 3,
+   "shingle_hash": "34f2431d9377e2a9",
+   "table_hash": "2361157822284391"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-NY-traditional-access-enhanced-ppaca-preventive-med-list-jan-2026.pdf",
+   "pages": 13,
+   "words": 4318,
+   "shingles": 3832,
+   "tables": 3,
+   "shingle_hash": "c72ebe901abf17b4",
+   "table_hash": "c22137be8dac8dfd"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-NY-traditional-access-enhanced-ppaca-preventive-med-list-may-2026.pdf",
+   "pages": 13,
+   "words": 4319,
+   "shingles": 3831,
+   "tables": 3,
+   "shingle_hash": "f2f3d8a4634fa654",
+   "table_hash": "6c841e29508a0dcf"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-NY-traditional-access-enhanced-ppaca-preventive-med-list-sept-2026.pdf",
+   "pages": 13,
+   "words": 4318,
+   "shingles": 3830,
+   "tables": 3,
+   "shingle_hash": "a16c1c32275e2d03",
+   "table_hash": "8a2f6e275f699c80"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-advantage-essential-ppaca-preventive-med-list-jan-2026.pdf",
+   "pages": 14,
+   "words": 4449,
+   "shingles": 3926,
+   "tables": 3,
+   "shingle_hash": "66a8ffddc22270c6",
+   "table_hash": "81a7f6b3a6bbc1bb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-advantage-essential-ppaca-preventive-med-list-may-2026.pdf",
+   "pages": 14,
+   "words": 4479,
+   "shingles": 3948,
+   "tables": 3,
+   "shingle_hash": "05564badf16cbad2",
+   "table_hash": "b86c37cf2f04cbb7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-advantage-essential-ppaca-preventive-med-list-sept-2026.pdf",
+   "pages": 14,
+   "words": 4479,
+   "shingles": 3948,
+   "tables": 3,
+   "shingle_hash": "d95c53d81a36971a",
+   "table_hash": "34bcad3a7a2859f3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-multistate-adv-essential-ppaca-preventive-med-list-jan-2026.pdf",
+   "pages": 15,
+   "words": 4637,
+   "shingles": 4094,
+   "tables": 3,
+   "shingle_hash": "fb05f26ae13b1d37",
+   "table_hash": "ceae74b7bc70e4e8"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-multistate-adv-essential-ppaca-preventive-med-list-may-2026.pdf",
+   "pages": 15,
+   "words": 4641,
+   "shingles": 4094,
+   "tables": 3,
+   "shingle_hash": "5ec9306e072a21e0",
+   "table_hash": "234b54535ed6f523"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-multistate-adv-essential-ppaca-preventive-med-list-sept-2026.pdf",
+   "pages": 15,
+   "words": 4640,
+   "shingles": 4093,
+   "tables": 3,
+   "shingle_hash": "05251beac92e3a03",
+   "table_hash": "4dc956460f0871e3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-multistate-trad-access-enhanced-ppaca-preventive-med-list-jan-2026.pdf",
+   "pages": 15,
+   "words": 4658,
+   "shingles": 4119,
+   "tables": 3,
+   "shingle_hash": "b288ef4d72bb22e0",
+   "table_hash": "cb18cf98ef95e560"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-multistate-trad-access-enhanced-ppaca-preventive-med-list-may-2026.pdf",
+   "pages": 15,
+   "words": 4666,
+   "shingles": 4122,
+   "tables": 3,
+   "shingle_hash": "85d05b4728bbc100",
+   "table_hash": "fd90d75da63db299"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-multistate-trad-access-enhanced-ppaca-preventive-med-list-sept-2026.pdf",
+   "pages": 15,
+   "words": 4665,
+   "shingles": 4121,
+   "tables": 3,
+   "shingle_hash": "855aa906fa096e2e",
+   "table_hash": "ec2dc79c94aeade4"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-trad-access-enhanced-ppaca-prev-med-list-sept-2026.pdf",
+   "pages": 15,
+   "words": 4529,
+   "shingles": 4002,
+   "tables": 3,
+   "shingle_hash": "15ed1c9ca72c2aec",
+   "table_hash": "4591bf64532803b3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-traditional-access-enhanced-ppaca-preventive-med-list-jan-2026.pdf",
+   "pages": 15,
+   "words": 4500,
+   "shingles": 3985,
+   "tables": 3,
+   "shingle_hash": "3dce211039633d81",
+   "table_hash": "6072a06220d8e707"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-traditional-access-enhanced-ppaca-preventive-med-list-may-2026.pdf",
+   "pages": 15,
+   "words": 4530,
+   "shingles": 4003,
+   "tables": 3,
+   "shingle_hash": "57018df027b09a5b",
+   "table_hash": "58987fc2c0cdeec3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/npp/ACAPNS-UHC-CSP-EX-EN.pdf",
+   "pages": 3,
+   "words": 1384,
+   "shingles": 1334,
+   "tables": 0,
+   "shingle_hash": "a696852db27fe0ca",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/npp/NDN-NOA-UHC-EI-PLANS-EN.pdf",
+   "pages": 5,
+   "words": 1174,
+   "shingles": 1115,
+   "tables": 0,
+   "shingle_hash": "c9b87ff424a4cf19",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/npp/NPP-UHC-CS-Medical-EN.pdf",
+   "pages": 5,
+   "words": 2079,
+   "shingles": 1995,
+   "tables": 0,
+   "shingle_hash": "3e8e12223bbc24d8",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/npp/NPP-UHC-CS-Medical-SP.pdf",
+   "pages": 6,
+   "words": 2646,
+   "shingles": 2407,
+   "tables": 0,
+   "shingle_hash": "10774b15cfdfe8d7",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/npp/NPP-UHC-CSP-EX-EN.pdf",
+   "pages": 8,
+   "words": 2587,
+   "shingles": 2489,
+   "tables": 0,
+   "shingle_hash": "e6f685fd67fa7302",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/npp/NPP-UHC-CSP-EX-ES.pdf",
+   "pages": 9,
+   "words": 2682,
+   "shingles": 2423,
+   "tables": 0,
+   "shingle_hash": "fe900f6402a2bf1a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/npp/NPP-UHC-EI-Medical-EN.pdf",
+   "pages": 11,
+   "words": 3554,
+   "shingles": 3385,
+   "tables": 0,
+   "shingle_hash": "5ee2e4e320b5b984",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/npp/NPP-UHC-EI-Medical-SP.pdf",
+   "pages": 11,
+   "words": 3848,
+   "shingles": 3532,
+   "tables": 0,
+   "shingle_hash": "e5652ed79d95e7c3",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/npp/NPP-UHC-MR-AARPMP-EN.pdf",
+   "pages": 9,
+   "words": 2589,
+   "shingles": 2469,
+   "tables": 0,
+   "shingle_hash": "0ad7a0935045db26",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/npp/WPP-UHC-CSP-EX-EN.pdf",
+   "pages": 3,
+   "words": 888,
+   "shingles": 833,
+   "tables": 0,
+   "shingle_hash": "cf6f93b016988753",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/foundation/blog/pdf/UHC-PDF-9-medications.pdf",
+   "pages": 4,
+   "words": 985,
+   "shingles": 969,
+   "tables": 0,
+   "shingle_hash": "fc2d6a7e273cd715",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/MRD/documents/medicare-education/en/medicare-basics.pdf",
+   "pages": 16,
+   "words": 1488,
+   "shingles": 1438,
+   "tables": 0,
+   "shingle_hash": "e18d11a99997352c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/MRD/documents/medicare-education/es/consejos-practicos-de-medicare.pdf",
+   "pages": 2,
+   "words": 1015,
+   "shingles": 960,
+   "tables": 0,
+   "shingle_hash": "8fff0c73fee44215",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/MRD/documents/medicare-education/es/trabajar-despues-de-los-65-anos-consejos-y-preguntas-frecuentes-sobre-medicare.pdf",
+   "pages": 2,
+   "words": 568,
+   "shingles": 536,
+   "tables": 0,
+   "shingle_hash": "ff1f40ff2be3c672",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/online_documents/ovation/pdf/mapd/en/2026/Step_Therapy_MCORE_2026.pdf",
+   "pages": 12,
+   "words": 424,
+   "shingles": 371,
+   "tables": 0,
+   "shingle_hash": "23969c4642a41939",
+   "table_hash": null
+  }
+ ]
+}

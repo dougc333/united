@@ -1,0 +1,58 @@
+{
+ "pdfs": 5,
+ "errors": 0,
+ "duplicate_groups": 0,
+ "duplicates_removable": 0,
+ "by_signal": {
+  "tables": 0,
+  "shingles": 0
+ },
+ "groups": [],
+ "records": [
+  {
+   "path": "pdfs/assets.americashealthrankings.org/ahr_2025hwc_comprehensivereport_final-web.pdf",
+   "pages": 64,
+   "words": 33371,
+   "shingles": 26518,
+   "tables": 37,
+   "shingle_hash": "4592c162a8f21f7f",
+   "table_hash": "563bf0f65b814e9d"
+  },
+  {
+   "path": "pdfs/www.fm-house.com/wp-content/uploads/2023/07/2023-Gen-Z-and-Millennial-Survey.pdf",
+   "pages": 38,
+   "words": 13433,
+   "shingles": 12347,
+   "tables": 5,
+   "shingle_hash": "ac765205452d212f",
+   "table_hash": "b1664db28512a140"
+  },
+  {
+   "path": "pdfs/www.mercer.com/assets/global/en/shared-assets/local/attachments/pdf-2024-global-talent-trends-report-en.pdf",
+   "pages": 68,
+   "words": 24875,
+   "shingles": 23193,
+   "tables": 7,
+   "shingle_hash": "422b6f248a68269c",
+   "table_hash": "89dc102e4874ed5c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/trimester-member-experience-engagement-ebook.pdf",
+   "pages": 15,
+   "words": 5173,
+   "shingles": 3732,
+   "tables": 7,
+   "shingle_hash": "3c91e4b8d9bbe9f4",
+   "table_hash": "570fcd42671c437b"
+  },
+  {
+   "path": "pdfs/www.uhcglobal.com/content/dam/uhcglobal/download-documents/Special%20Report_Dakar%202026%20International%20Youth%20Games.pdf",
+   "pages": 7,
+   "words": 1436,
+   "shingles": 1405,
+   "tables": 6,
+   "shingle_hash": "083ac42db63562c8",
+   "table_hash": "7de3acc1d0f93cfd"
+  }
+ ]
+}

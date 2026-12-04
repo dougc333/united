@@ -1,0 +1,458 @@
+{
+ "pdfs": 44,
+ "errors": 0,
+ "duplicate_groups": 2,
+ "duplicates_removable": 2,
+ "by_signal": {
+  "tables": 2,
+  "shingles": 2
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/KY-Medicaid-Handbook-EN-bf469f55a7.pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/KY-Medicaid-Handbook-EN-bf469f55a7.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/KY-Medicaid-Handbook-EN.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/KY-Medicaid-Handbook-ES-bf469f55a7.pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/KY-Medicaid-Handbook-ES-bf469f55a7.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/KY-Medicaid-Handbook-ES.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/FL-SMMC-Handbook-EN.pdf",
+   "pages": 132,
+   "words": 29682,
+   "shingles": 22976,
+   "tables": 53,
+   "shingle_hash": "7957ff8dbfff264e",
+   "table_hash": "59e724b94846b4a6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/IN-Medicaid-Handbook-EN.pdf",
+   "pages": 92,
+   "words": 24721,
+   "shingles": 21858,
+   "tables": 16,
+   "shingle_hash": "102e4e4be498d1c7",
+   "table_hash": "23a74a5cc62b3112"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/KS-MemberHandbook.pdf",
+   "pages": 116,
+   "words": 29135,
+   "shingles": 24736,
+   "tables": 16,
+   "shingle_hash": "143e4b073bdcb728",
+   "table_hash": "ffbfa7c24395d08c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/KY-Medicaid-Handbook-EN-bf469f55a7.pdf",
+   "pages": 72,
+   "words": 19514,
+   "shingles": 17169,
+   "tables": 3,
+   "shingle_hash": "cf56f2054972aa4d",
+   "table_hash": "a4ac44e2966a693a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/KY-Medicaid-Handbook-EN.pdf",
+   "pages": 72,
+   "words": 19514,
+   "shingles": 17169,
+   "tables": 3,
+   "shingle_hash": "cf56f2054972aa4d",
+   "table_hash": "a4ac44e2966a693a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/LA-Integrated-Health-Services-Handbook-EN.pdf",
+   "pages": 104,
+   "words": 23851,
+   "shingles": 20440,
+   "tables": 27,
+   "shingle_hash": "1694849ac559cecd",
+   "table_hash": "60a9d9aa91aa79da"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/LA-Medicaid-Mental-Health-Substance-Handbook-EN.pdf",
+   "pages": 72,
+   "words": 17461,
+   "shingles": 15083,
+   "tables": 11,
+   "shingle_hash": "0abf83b6efe1f3fd",
+   "table_hash": "968d7c50d4f083df"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/LA_Handbook_EN.pdf",
+   "pages": 92,
+   "words": 20511,
+   "shingles": 17632,
+   "tables": 17,
+   "shingle_hash": "cfe1f2c7e359ee63",
+   "table_hash": "358dae4b6ba933aa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/MI_Medicaid_Member_Handbook.pdf",
+   "pages": 84,
+   "words": 23310,
+   "shingles": 20329,
+   "tables": 8,
+   "shingle_hash": "8dd815e1ee9a4c0e",
+   "table_hash": "6604a908e792e135"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/NE_Heritage_Health_Member_Handbook_EN.pdf",
+   "pages": 132,
+   "words": 32181,
+   "shingles": 27092,
+   "tables": 20,
+   "shingle_hash": "58dd976c8d3d59e6",
+   "table_hash": "a259bdc494e7fe7d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/NJ-MemberHandbook-En.pdf",
+   "pages": 152,
+   "words": 44153,
+   "shingles": 31032,
+   "tables": 51,
+   "shingle_hash": "6556b15ccb0d764c",
+   "table_hash": "a7704746d426b621"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/NY_Medicaid_BH_Handbook_EN.pdf",
+   "pages": 108,
+   "words": 32785,
+   "shingles": 26962,
+   "tables": 3,
+   "shingle_hash": "132690f168dc5df0",
+   "table_hash": "bde353e778197b70"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/PA-Medicaid-Member-Handbook.pdf",
+   "pages": 152,
+   "words": 39920,
+   "shingles": 30163,
+   "tables": 48,
+   "shingle_hash": "46411370f407bd09",
+   "table_hash": "6586fbe259722ca7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/RI-MemHandbook.pdf",
+   "pages": 57,
+   "words": 16679,
+   "shingles": 14788,
+   "tables": 8,
+   "shingle_hash": "4f5d9e20d3ba902c",
+   "table_hash": "ddde51ba476f4774"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/TN-CoverKids-Handbook-EN.pdf",
+   "pages": 124,
+   "words": 20584,
+   "shingles": 18599,
+   "tables": 30,
+   "shingle_hash": "d3d904426c23a9b9",
+   "table_hash": "f7b36d8694f8ccd5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/TN-MemberHandbook-EN.pdf",
+   "pages": 248,
+   "words": 62964,
+   "shingles": 45895,
+   "tables": 154,
+   "shingle_hash": "e4c9262bee98a7cb",
+   "table_hash": "d67a7bfedbeecc74"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/VA-Cardinal-Care-Contact-Info.pdf",
+   "pages": 3,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/WA-BHSO-Handbook-EN.pdf",
+   "pages": 60,
+   "words": 14349,
+   "shingles": 12634,
+   "tables": 11,
+   "shingle_hash": "6597dcb9f3801de9",
+   "table_hash": "db687840c503e45d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/WI-BadgerCarePlus-Handbook-EN.pdf",
+   "pages": 56,
+   "words": 13717,
+   "shingles": 11661,
+   "tables": 4,
+   "shingle_hash": "84fd7c8f3a9424b0",
+   "table_hash": "8998e3a0ce4140fb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/WI-Medicaid-SSI-Handbook-EN.pdf",
+   "pages": 56,
+   "words": 13543,
+   "shingles": 11601,
+   "tables": 4,
+   "shingle_hash": "a7045060d2b4b5c9",
+   "table_hash": "8e3663d263e67ad7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/FL-SMMC-Handbook-ES.pdf",
+   "pages": 140,
+   "words": 37851,
+   "shingles": 26572,
+   "tables": 59,
+   "shingle_hash": "3a710d2693f08f9f",
+   "table_hash": "d442e10716ff5abc"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/KY-Medicaid-Handbook-Addendum-ES-bf469f55a7.pdf",
+   "pages": 68,
+   "words": 22809,
+   "shingles": 18854,
+   "tables": 2,
+   "shingle_hash": "788d0cda798fbe98",
+   "table_hash": "1666082eb3f19466"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/KY-Medicaid-Handbook-ES-bf469f55a7.pdf",
+   "pages": 72,
+   "words": 23533,
+   "shingles": 19785,
+   "tables": 3,
+   "shingle_hash": "7d3c09705bd1e977",
+   "table_hash": "19c6948806259ecf"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/KY-Medicaid-Handbook-ES.pdf",
+   "pages": 72,
+   "words": 23533,
+   "shingles": 19785,
+   "tables": 3,
+   "shingle_hash": "7d3c09705bd1e977",
+   "table_hash": "19c6948806259ecf"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/LA-Integrated-Health-Services-Handbook-ES.pdf",
+   "pages": 108,
+   "words": 30064,
+   "shingles": 24539,
+   "tables": 29,
+   "shingle_hash": "fa5d9886c110b3f3",
+   "table_hash": "c8302fc06a0ea980"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/LA_Handbook_ES.pdf",
+   "pages": 96,
+   "words": 25700,
+   "shingles": 21039,
+   "tables": 18,
+   "shingle_hash": "ade4dee1b2430b85",
+   "table_hash": "5b3f90f6f3f9c0ba"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/NE_Heritage_Health_Member_Handbook_ES.pdf",
+   "pages": 132,
+   "words": 40458,
+   "shingles": 32555,
+   "tables": 20,
+   "shingle_hash": "6924662bb560bf0c",
+   "table_hash": "8dd727b9ab84bfd7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/NJ-MemberHandbook-SP.pdf",
+   "pages": 150,
+   "words": 53397,
+   "shingles": 36026,
+   "tables": 54,
+   "shingle_hash": "d8a8d15cbbe6d0b8",
+   "table_hash": "7993fc44afd533e7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/TN-CoverKids-Handbook-ES.pdf",
+   "pages": 132,
+   "words": 39360,
+   "shingles": 31863,
+   "tables": 70,
+   "shingle_hash": "460ea100a5031956",
+   "table_hash": "1dbce5553ce3176a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/TN-MemberHandbook-ES.pdf",
+   "pages": 281,
+   "words": 90122,
+   "shingles": 63218,
+   "tables": 158,
+   "shingle_hash": "d9aa88373c8c5a77",
+   "table_hash": "a53b44782f32017a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/VA-Cardinal-Care-Contact-Info-ES.pdf",
+   "pages": 4,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/WA-BHSO-Handbook-ES.pdf",
+   "pages": 60,
+   "words": 18433,
+   "shingles": 15354,
+   "tables": 11,
+   "shingle_hash": "793cab39a86f0ac9",
+   "table_hash": "e92f757a2010d13f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/other/FL-SMMC-Handbook-CRE.pdf",
+   "pages": 132,
+   "words": 35557,
+   "shingles": 26116,
+   "tables": 53,
+   "shingle_hash": "e659d90eb4f0e690",
+   "table_hash": "bf9e6193f1979046"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/other/HI-QUEST-Integration-Handbook-CHI.pdf",
+   "pages": 172,
+   "words": 9135,
+   "shingles": 6466,
+   "tables": 56,
+   "shingle_hash": "41781306d95362b8",
+   "table_hash": "fcda284814faee2e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/other/IN-Pathways-Handbook-BUR.pdf",
+   "pages": 153,
+   "words": 5321,
+   "shingles": 3465,
+   "tables": 20,
+   "shingle_hash": "8f849df12ee887c4",
+   "table_hash": "558af6bba0acae1f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/other/NY-CHPlus-Handbook-CHI.pdf",
+   "pages": 68,
+   "words": 3028,
+   "shingles": 2178,
+   "tables": 1,
+   "shingle_hash": "078a00322abafb79",
+   "table_hash": "d88fb43b4febff8c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/other/NY_Medicaid_BH_Handbook_CH.pdf",
+   "pages": 103,
+   "words": 5302,
+   "shingles": 4345,
+   "tables": 1,
+   "shingle_hash": "02e99b07e24c615d",
+   "table_hash": "d0a4b2e8bd112d69"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/other/TN-CoverKids-Handbook-AR.pdf",
+   "pages": 116,
+   "words": 4982,
+   "shingles": 4354,
+   "tables": 104,
+   "shingle_hash": "367453c44e5efa19",
+   "table_hash": "1063f3b8346c7b43"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/other/TN-MemberHandbook-AR.pdf",
+   "pages": 220,
+   "words": 9040,
+   "shingles": 7314,
+   "tables": 101,
+   "shingle_hash": "b2075be698fe5247",
+   "table_hash": "65cd46411d934f6f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/other/WA-BHSO-Handbook-CHI.pdf",
+   "pages": 60,
+   "words": 3638,
+   "shingles": 2890,
+   "tables": 7,
+   "shingle_hash": "5aff1d1deddb0345",
+   "table_hash": "8c7cdb386ae24b9d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/other/WA-BHSO-Handbook-KO.pdf",
+   "pages": 60,
+   "words": 3770,
+   "shingles": 3018,
+   "tables": 10,
+   "shingle_hash": "ce391e5c9c3036ee",
+   "table_hash": "4ea2a4c2e5af3a44"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/other/WA-IMC-AHE-Handbook-CHI.pdf",
+   "pages": 80,
+   "words": 4757,
+   "shingles": 3688,
+   "tables": 24,
+   "shingle_hash": "36aecc5809747400",
+   "table_hash": "15d77e6520dac9df"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/ID-Medicaid-Getting-Started-Guide-EN.pdf",
+   "pages": 8,
+   "words": 1336,
+   "shingles": 1271,
+   "tables": 0,
+   "shingle_hash": "7e8d3d24de1b15a7",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/OhioRISE-Member-Handbook-Insert-EN.pdf",
+   "pages": 36,
+   "words": 10400,
+   "shingles": 9590,
+   "tables": 9,
+   "shingle_hash": "333996e376ee7b0a",
+   "table_hash": "d692918696357735"
+  }
+ ]
+}

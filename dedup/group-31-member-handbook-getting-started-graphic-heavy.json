@@ -1,0 +1,85 @@
+{
+ "pdfs": 8,
+ "errors": 0,
+ "duplicate_groups": 0,
+ "duplicates_removable": 0,
+ "by_signal": {
+  "tables": 0,
+  "shingles": 0
+ },
+ "groups": [],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/MI-Appeals-Enclosure.pdf",
+   "pages": 9,
+   "words": 3685,
+   "shingles": 3270,
+   "tables": 4,
+   "shingle_hash": "c0d8303f5e159448",
+   "table_hash": "fbb28931d467f4e1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-CHP-Handbook-Addendum-ES.pdf",
+   "pages": 1,
+   "words": 247,
+   "shingles": 243,
+   "tables": 0,
+   "shingle_hash": "c05a77f2780ebd4c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-CHP-Getting-Started-Guide-EN.pdf",
+   "pages": 12,
+   "words": 2469,
+   "shingles": 2354,
+   "tables": 1,
+   "shingle_hash": "88d3e864fe1aa826",
+   "table_hash": "f6fa183992df753c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-CHP-Getting-Started-Guide-ES.pdf",
+   "pages": 12,
+   "words": 3127,
+   "shingles": 2869,
+   "tables": 1,
+   "shingle_hash": "2db14aba2793b193",
+   "table_hash": "fb896e0152d9ad99"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-PRIME-Getting-Started-Guide-EN.pdf",
+   "pages": 12,
+   "words": 2229,
+   "shingles": 2155,
+   "tables": 0,
+   "shingle_hash": "5e4be8b3813e7ca6",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-PRIME-Getting-Started-Guide-ES.pdf",
+   "pages": 12,
+   "words": 2582,
+   "shingles": 2409,
+   "tables": 0,
+   "shingle_hash": "683dbd160a82f353",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-RAE-Getting-Started-Guide-EN.pdf",
+   "pages": 8,
+   "words": 1703,
+   "shingles": 1630,
+   "tables": 0,
+   "shingle_hash": "09b68818ef3e0198",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-RAE-Getting-Started-Guide-ES.pdf",
+   "pages": 8,
+   "words": 2025,
+   "shingles": 1862,
+   "tables": 0,
+   "shingle_hash": "d3b7744d6d0d4009",
+   "table_hash": null
+  }
+ ]
+}

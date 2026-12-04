@@ -1,0 +1,427 @@
+{
+ "pdfs": 46,
+ "errors": 0,
+ "duplicate_groups": 0,
+ "duplicates_removable": 0,
+ "by_signal": {
+  "tables": 0,
+  "shingles": 0
+ },
+ "groups": [],
+ "records": [
+  {
+   "path": "pdfs/www.health.ny.gov/health_care/medicaid/program/longterm/cdpap/docs/cdpap_registration_flyer.pdf",
+   "pages": 1,
+   "words": 71,
+   "shingles": 67,
+   "tables": 1,
+   "shingle_hash": "deb14db04f3bd183",
+   "table_hash": "3eb7c4ba437a525d"
+  },
+  {
+   "path": "pdfs/www.health.ny.gov/health_care/medicaid/program/longterm/cdpap/docs/cdpap_registration_flyer_es.pdf",
+   "pages": 1,
+   "words": 99,
+   "shingles": 91,
+   "tables": 1,
+   "shingle_hash": "f4f31c5671c43fbb",
+   "table_hash": "1a4a68557a40c5f4"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/MO-VAB-Brochure-ES.pdf",
+   "pages": 2,
+   "words": 1270,
+   "shingles": 1227,
+   "tables": 1,
+   "shingle_hash": "f89eb8ce89961362",
+   "table_hash": "fa44757fb3e99a9d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/MO-VAB-Brochure.pdf",
+   "pages": 2,
+   "words": 927,
+   "shingles": 907,
+   "tables": 1,
+   "shingle_hash": "dbd0cae757525e27",
+   "table_hash": "22e25d0d1bb4b1e7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MO-Provider-QRG-Brochure.pdf",
+   "pages": 2,
+   "words": 441,
+   "shingles": 408,
+   "tables": 1,
+   "shingle_hash": "900410d3f07b5ce3",
+   "table_hash": "f08efde8bde145ce"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/NJ-ER-Brochure-FamilyCare-EN.pdf",
+   "pages": 2,
+   "words": 920,
+   "shingles": 888,
+   "tables": 2,
+   "shingle_hash": "3d323ab040a97acf",
+   "table_hash": "1b2934a0a41714fb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/EI253937950_UHC_ADP_Benefit-Ecosystem_Flier_lr.pdf",
+   "pages": 1,
+   "words": 414,
+   "shingles": 410,
+   "tables": 0,
+   "shingle_hash": "c51eae157a0a8979",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/benefit-ally-b2b-plan-flier.pdf",
+   "pages": 2,
+   "words": 610,
+   "shingles": 596,
+   "tables": 1,
+   "shingle_hash": "6925f9ad138a7620",
+   "table_hash": "5b9a292e639f87ea"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/fmla-absence-mgmt-quick-reference-guide-B2B-%20flier.pdf",
+   "pages": 2,
+   "words": 718,
+   "shingles": 689,
+   "tables": 1,
+   "shingle_hash": "44f4341d781f9e5d",
+   "table_hash": "c2a78a357e6127bb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/uhc-life-portfolio-employer-flier.pdf",
+   "pages": 2,
+   "words": 903,
+   "shingles": 891,
+   "tables": 1,
+   "shingle_hash": "35426aadc934739a",
+   "table_hash": "60df9d05ef33abda"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/PDF/EI20433504-OXF_HSA-FSA_FAQ_Flier_hr.pdf",
+   "pages": 3,
+   "words": 1321,
+   "shingles": 1210,
+   "tables": 3,
+   "shingle_hash": "fac0b3671f7399d0",
+   "table_hash": "3277b74735dc1dfc"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/PDF/EI20436993_Choice-Plus_Brochure.pdf",
+   "pages": 8,
+   "words": 1793,
+   "shingles": 1745,
+   "tables": 2,
+   "shingle_hash": "a928f653268bdae5",
+   "table_hash": "3ebfdba5d4904219"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/PDF/EI243420405-OXF_HSA-Guidelines_Flier_hr.pdf",
+   "pages": 2,
+   "words": 915,
+   "shingles": 652,
+   "tables": 1,
+   "shingle_hash": "0952498bf56f0fb3",
+   "table_hash": "0d9046868208e79b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/PDF/EI3428066_Why-LF-up-to-50_Flier_lr.pdf",
+   "pages": 2,
+   "words": 2099,
+   "shingles": 1896,
+   "tables": 1,
+   "shingle_hash": "1112b426dffc5ad4",
+   "table_hash": "c33ab6d1fe765ae7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/PDF/EI3428067_Why-LF-51 _Flier_lr.pdf",
+   "pages": 2,
+   "words": 2015,
+   "shingles": 1820,
+   "tables": 1,
+   "shingle_hash": "395637f066a3a428",
+   "table_hash": "4799f3a66fb52f7e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/PDF/disability-bridge2health-employer-flier.pdf",
+   "pages": 2,
+   "words": 730,
+   "shingles": 720,
+   "tables": 2,
+   "shingle_hash": "0faeaa6c13cc434a",
+   "table_hash": "0f9a6c135fc80a19"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/PDF/fmla-absence-mgmt-quick-reference-guide-B2B- flier.pdf",
+   "pages": 2,
+   "words": 773,
+   "shingles": 744,
+   "tables": 1,
+   "shingle_hash": "a197c7ef9e5fd520",
+   "table_hash": "d96da0d8cfceffb5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/PDF/packaged-savings-2-99-employer-flier.pdf",
+   "pages": 2,
+   "words": 1030,
+   "shingles": 914,
+   "tables": 1,
+   "shingle_hash": "df9855798e515fb7",
+   "table_hash": "642aeae3a1442ee9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Aligning-the-Worksite-to-Focus-on-Health-Flier.pdf",
+   "pages": 1,
+   "words": 346,
+   "shingles": 340,
+   "tables": 1,
+   "shingle_hash": "7cf3a924f9199a4d",
+   "table_hash": "201c143fdfc48ae2"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/FSA_How%20HSA%20and%20FSA%20work%20together_Flier_MT1165790.0.pdf",
+   "pages": 2,
+   "words": 522,
+   "shingles": 504,
+   "tables": 3,
+   "shingle_hash": "0bbb820d16e919e1",
+   "table_hash": "d313a6acd3e3c684"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/GST_At-A-Glance-Employer_Flier_MT1157853.0.pdf",
+   "pages": 2,
+   "words": 431,
+   "shingles": 409,
+   "tables": 2,
+   "shingle_hash": "8657a484baa8dbee",
+   "table_hash": "c09b23a913692b96"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/HRA-ChoicePlus-Brochure-SP.pdf",
+   "pages": 4,
+   "words": 1698,
+   "shingles": 1637,
+   "tables": 2,
+   "shingle_hash": "5b3ceea9bb064de3",
+   "table_hash": "cd3eb149b6481156"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/HRA-How-the-plan-works-Brochure-SP.pdf",
+   "pages": 2,
+   "words": 1178,
+   "shingles": 1132,
+   "tables": 2,
+   "shingle_hash": "d65e24e36f94e362",
+   "table_hash": "69b13a02375ecc2e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/HRA-How-the-plan-works-brochure.pdf",
+   "pages": 2,
+   "words": 937,
+   "shingles": 910,
+   "tables": 1,
+   "shingle_hash": "1ae48dce4b4576d0",
+   "table_hash": "cb5ee2612ecd44c8"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/HRA_ChoicePlus_Brochure.pdf",
+   "pages": 4,
+   "words": 1334,
+   "shingles": 1321,
+   "tables": 2,
+   "shingle_hash": "d36501c19db7cf3c",
+   "table_hash": "71316165cb33a07d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/HRA_Combined%20Medical%20and%20Pharmacy_Flier_MT1158993.1.pdf",
+   "pages": 2,
+   "words": 608,
+   "shingles": 599,
+   "tables": 0,
+   "shingle_hash": "41d1b7c20a4095cc",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/HRA_Comparison_Brochure.pdf",
+   "pages": 4,
+   "words": 688,
+   "shingles": 675,
+   "tables": 3,
+   "shingle_hash": "992ba47d591ccdf1",
+   "table_hash": "a6cc1180de2e916c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/OHC-Optum-Bank-UHC-MobileApp_Flyer.pdf",
+   "pages": 1,
+   "words": 345,
+   "shingles": 341,
+   "tables": 1,
+   "shingle_hash": "8ae87c37a0ad9dbc",
+   "table_hash": "c8eb6ad3df712067"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/PDF-UA-M57233-J-Understanding-Preventive-Care-health-tip-flier-Spanish.pdf",
+   "pages": 2,
+   "words": 667,
+   "shingles": 645,
+   "tables": 0,
+   "shingle_hash": "a2534f0195ea5d15",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/PDF-UA-M57233-R-Financial-Well-Being-flier-Spanish.pdf",
+   "pages": 2,
+   "words": 1225,
+   "shingles": 1174,
+   "tables": 1,
+   "shingle_hash": "4d37767879bf7e28",
+   "table_hash": "a6587d8b701e6dde"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/PDF-UA_CDH_HRA_SplitDeductable_flier_hr_21-643804-A_EI21645000.0_1.2.pdf",
+   "pages": 2,
+   "words": 470,
+   "shingles": 465,
+   "tables": 1,
+   "shingle_hash": "38f4bd2bce91b6c4",
+   "table_hash": "53be503a56df86c3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Premium%20Designation_Program_Brochure_SP_MT1140653.1SP.pdf",
+   "pages": 2,
+   "words": 822,
+   "shingles": 779,
+   "tables": 0,
+   "shingle_hash": "aad518387d5eefa1",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Tier-1-Preferred-Labs-Flier-8884054.0.pdf",
+   "pages": 1,
+   "words": 309,
+   "shingles": 303,
+   "tables": 1,
+   "shingle_hash": "766b6abb146c7db4",
+   "table_hash": "afd45783a5619cc7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Tier-1_Freestanding-Facility_Flier_MT1105533.1.pdf",
+   "pages": 1,
+   "words": 412,
+   "shingles": 408,
+   "tables": 0,
+   "shingle_hash": "da179da4ee783364",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Unitedhealthcare_app_member_flier.pdf",
+   "pages": 1,
+   "words": 320,
+   "shingles": 308,
+   "tables": 1,
+   "shingle_hash": "a95b6e6adbad8e39",
+   "table_hash": "54b65e2d0aaaa4f5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/M57233-B3-Power-of-Positivity-Health-tip-flier.pdf",
+   "pages": 2,
+   "words": 506,
+   "shingles": 502,
+   "tables": 1,
+   "shingle_hash": "0e62e3800a02f816",
+   "table_hash": "165bc80fd514b5f5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/M57233-C-DASH-health-tip-flier.pdf",
+   "pages": 2,
+   "words": 1148,
+   "shingles": 1100,
+   "tables": 4,
+   "shingle_hash": "9ecef044a07054eb",
+   "table_hash": "ac94f8be11a91989"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/M57233-D-Know-Your-Numbers-health-tip-flier.pdf",
+   "pages": 2,
+   "words": 725,
+   "shingles": 665,
+   "tables": 1,
+   "shingle_hash": "5705327152f96416",
+   "table_hash": "0c88b786e2f2710c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/M57233-H-Sleep-for-Health-health-tip-flier.pdf",
+   "pages": 1,
+   "words": 492,
+   "shingles": 488,
+   "tables": 1,
+   "shingle_hash": "214f4c63dad95194",
+   "table_hash": "40d1492803f39c2b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF2994466-B_UHC_B2C_Variable-Copay_Flyer.pdf",
+   "pages": 2,
+   "words": 228,
+   "shingles": 224,
+   "tables": 1,
+   "shingle_hash": "2255f59fb98b7156",
+   "table_hash": "868d2e985e701b87"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/lf-b2b-51-plus-customization-flier.pdf",
+   "pages": 2,
+   "words": 751,
+   "shingles": 725,
+   "tables": 1,
+   "shingle_hash": "9438dd7bd2d13be2",
+   "table_hash": "c60fda56c5c4275a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-wholeperson-chronic-condition-digestive-disorders-flier.pdf",
+   "pages": 2,
+   "words": 925,
+   "shingles": 889,
+   "tables": 1,
+   "shingle_hash": "ba4870a9331badd8",
+   "table_hash": "9edaebfe57b92b5d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/general/understanding-your-eob-flier.pdf",
+   "pages": 3,
+   "words": 1542,
+   "shingles": 1481,
+   "tables": 1,
+   "shingle_hash": "858914fb7f919454",
+   "table_hash": "f30d353ab1246cb1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/Congress-SHOP-Brochure-2025.pdf",
+   "pages": 28,
+   "words": 10643,
+   "shingles": 8583,
+   "tables": 16,
+   "shingle_hash": "1a2b07b64c27a9af",
+   "table_hash": "3e69022e50fbe013"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/Congress-SHOP-Brochure-2026.pdf",
+   "pages": 28,
+   "words": 9192,
+   "shingles": 7660,
+   "tables": 16,
+   "shingle_hash": "a4d9b94c72570be0",
+   "table_hash": "162a03e23b5972fa"
+  },
+  {
+   "path": "pdfs/www.uhceservices.com/content/dam/bne-portal/eep/UHC-Compare-HSA-FSA-HRA-Flier.pdf",
+   "pages": 3,
+   "words": 1583,
+   "shingles": 1391,
+   "tables": 3,
+   "shingle_hash": "38a0410b731a31a8",
+   "table_hash": "e3e44e104de5c753"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "pdfs": 5,
+ "errors": 0,
+ "duplicate_groups": 0,
+ "duplicates_removable": 0,
+ "by_signal": {
+  "tables": 0,
+  "shingles": 0
+ },
+ "groups": [],
+ "records": [
+  {
+   "path": "pdfs/files.kff.org/attachment/Employer-Health-Benefits-Survey-2025-Annual-Survey.pdf",
+   "pages": 226,
+   "words": 32708,
+   "shingles": 25233,
+   "tables": 1,
+   "shingle_hash": "163e557df34b5b9c",
+   "table_hash": "9819cf4cfa6cebc2"
+  },
+  {
+   "path": "pdfs/www.ey.com/content/dam/ey-unified-site/ey-com/en-us/insights/insurance/documents/ey-limra-workforce-benefits-study-final-2025_page_1.pdf",
+   "pages": 1,
+   "words": 12,
+   "shingles": 8,
+   "tables": 0,
+   "shingle_hash": "d15eae6f2e774e41",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/FL-HHC-Managed-Care-Waiver-Letter-CR.PDF",
+   "pages": 1,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/FL-HHC-Managed-Care-Waiver-Letter-EN.PDF",
+   "pages": 1,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/FL-HHC-Managed-Care-Waiver-Letter-ES.PDF",
+   "pages": 1,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  }
+ ]
+}

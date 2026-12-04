@@ -1,0 +1,743 @@
+{
+ "pdfs": 69,
+ "errors": 0,
+ "duplicate_groups": 5,
+ "duplicates_removable": 5,
+ "by_signal": {
+  "tables": 4,
+  "shingles": 2
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/reimbursement-forms/Medicare-Part-D-Claim-Drug-Reimbursement-Form.pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/reimbursement-forms/Medicare-Part-D-Claim-Drug-Reimbursement-Form.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/medicare/content/dam/shared/documents/Medicare-Part-D-Claim-Form.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Alternative-Healing-Reimbursement.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Alternative-Healing-Reimbursement.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-PathWays-Alternative-Healing-Reimbursement-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/ms-member-information/MS-Advance-Health-Care-Directive-bf469f55a7.pdf",
+   "signals": [
+    "shingles"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/ms-member-information/MS-Advance-Health-Care-Directive-bf469f55a7.pdf",
+     "signals": [
+      "shingles"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/ms-member-information/MS-Advance-Health-Care-Directive.pdf",
+     "signals": [
+      "shingles"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/CA-Surest-UHCBPCA-Grievance-Form-UHCCA1736368429643_003-CHINESE-Fillable.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/CA-Surest-UHCBPCA-Grievance-Form-UHCCA1736368429643_003-CHINESE-Fillable.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/CA-UHCBPCA-Grievance-Form-PCA1717612535419_002-CHINESE-Fillable.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/Connecticut-Network-Prior-Authorization-Gap-Exception-Request-Form.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/Connecticut-Network-Prior-Authorization-Gap-Exception-Request-Form.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/Maryland-Network-Prior-Authorization-Gap-Exception-Request-Form.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/dam.assets.ohio.gov/image/upload/medicaid.ohio.gov/Resources/Publications/Forms/ODM06723fillx.pdf",
+   "pages": 3,
+   "words": 1210,
+   "shingles": 1152,
+   "tables": 1,
+   "shingle_hash": "9257d6bf3f2a41ab",
+   "table_hash": "9b1f071e1e2e44e0"
+  },
+  {
+   "path": "pdfs/kpmg.com/kpmg-us/content/dam/kpmg/pdf/2024/future-proofing-banking-enterprise-transformation-imperative.pdf",
+   "pages": 32,
+   "words": 11776,
+   "shingles": 8636,
+   "tables": 6,
+   "shingle_hash": "25df6f81483efc98",
+   "table_hash": "a8e8b774821b55f1"
+  },
+  {
+   "path": "pdfs/member.uhc.com/myuhc/content/dam/myuhc/pdfs/claim-forms/CMS1500ClaimForm010402.pdf",
+   "pages": 2,
+   "words": 785,
+   "shingles": 756,
+   "tables": 2,
+   "shingle_hash": "c81a676bcf50aca2",
+   "table_hash": "912cbbad56ccd5ed"
+  },
+  {
+   "path": "pdfs/www.cms.gov/Medicare/CMS-Forms/CMS-Forms/downloads/CMS20027.pdf",
+   "pages": 1,
+   "words": 398,
+   "shingles": 391,
+   "tables": 3,
+   "shingle_hash": "5adafff7dcbdf995",
+   "table_hash": "381835b5c6b5bbdc"
+  },
+  {
+   "path": "pdfs/www.cms.gov/Medicare/CMS-Forms/CMS-Forms/downloads/cms10106.pdf",
+   "pages": 3,
+   "words": 1206,
+   "shingles": 991,
+   "tables": 5,
+   "shingle_hash": "c6cd0c03a4be53aa",
+   "table_hash": "676432c49578a691"
+  },
+  {
+   "path": "pdfs/www.cms.gov/Medicare/CMS-Forms/CMS-Forms/downloads/cms1696.pdf",
+   "pages": 2,
+   "words": 1315,
+   "shingles": 1242,
+   "tables": 4,
+   "shingle_hash": "15ac291df5e84acb",
+   "table_hash": "1cfb53a7ade8af86"
+  },
+  {
+   "path": "pdfs/www.cms.gov/Medicare/CMS-Forms/CMS-Forms/downloads/sf5510english-5cc8da7eb0.pdf",
+   "pages": 3,
+   "words": 1068,
+   "shingles": 1032,
+   "tables": 3,
+   "shingle_hash": "44d101b546ca3130",
+   "table_hash": "4ae500e8046fb975"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/authorization-forms-and-information/Auth_to_Share_Personal_Info_MA.pdf",
+   "pages": 3,
+   "words": 895,
+   "shingles": 851,
+   "tables": 1,
+   "shingle_hash": "d539bf2c73d03462",
+   "table_hash": "d4fc73e8e04013e2"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/authorization-forms-and-information/CMS%201696%20Spanish_2018Final508.pdf",
+   "pages": 2,
+   "words": 1339,
+   "shingles": 1264,
+   "tables": 2,
+   "shingle_hash": "4558225a15adc9e5",
+   "table_hash": "f42effc954528a3b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/other-resources-and-plan-information/MedicareSupplementTerminationLetter.pdf",
+   "pages": 2,
+   "words": 218,
+   "shingles": 213,
+   "tables": 0,
+   "shingle_hash": "31459d7622975d9e",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/reimbursement-forms/Medicare-Part-D-Claim-Drug-Reimbursement-Form.pdf",
+   "pages": 3,
+   "words": 1070,
+   "shingles": 1059,
+   "tables": 2,
+   "shingle_hash": "cfeeb27196c4675d",
+   "table_hash": "5e1271f7af3163cd"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/MO-Managed-Care-PCP-Change-with-Disclaimer-EN.pdf",
+   "pages": 2,
+   "words": 186,
+   "shingles": 180,
+   "tables": 0,
+   "shingle_hash": "c8463a2827e86b62",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/MO-Managed-Care-PCP-Change-with-Disclaimer-ES.pdf",
+   "pages": 2,
+   "words": 253,
+   "shingles": 242,
+   "tables": 0,
+   "shingle_hash": "9df8b9646e0a0b34",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/linkshealthinformation/MI-Hepatitis-C-Testing.pdf",
+   "pages": 1,
+   "words": 479,
+   "shingles": 465,
+   "tables": 2,
+   "shingle_hash": "30992c2fe1356b70",
+   "table_hash": "0ef6a1a1e0dcd201"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/linkshealthinformation/MI-Medicaid-Doula-Info-Request-Fillable-Form-EN.pdf",
+   "pages": 1,
+   "words": 137,
+   "shingles": 133,
+   "tables": 1,
+   "shingle_hash": "f85f11dd108a8f6e",
+   "table_hash": "931ce2c058738360"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/AZ-BH-School-based-referral-form.pdf",
+   "pages": 1,
+   "words": 145,
+   "shingles": 141,
+   "tables": 0,
+   "shingle_hash": "93dfacc8d886f7fc",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Alternative-Healing-Reimbursement.pdf",
+   "pages": 1,
+   "words": 143,
+   "shingles": 139,
+   "tables": 1,
+   "shingle_hash": "591c3d24431e2ac7",
+   "table_hash": "f62552629dbfda77"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-PathWays-Alternative-Healing-Reimbursement-EN.pdf",
+   "pages": 1,
+   "words": 145,
+   "shingles": 141,
+   "tables": 1,
+   "shingle_hash": "618bf0c9b8966cd9",
+   "table_hash": "f62552629dbfda77"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Release-of-Info-EN.pdf",
+   "pages": 4,
+   "words": 700,
+   "shingles": 644,
+   "tables": 0,
+   "shingle_hash": "b8b6737e0fd653bd",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/KS-Mental-Health-Support-Guide-EN.pdf",
+   "pages": 2,
+   "words": 678,
+   "shingles": 649,
+   "tables": 0,
+   "shingle_hash": "28debf23bcf8df41",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/KS-Mental-Health-Wallet-Card-EN.pdf",
+   "pages": 2,
+   "words": 107,
+   "shingles": 101,
+   "tables": 0,
+   "shingle_hash": "63d519e67b73b8b7",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NJ-Appointment-Assistance-Form-EN.pdf",
+   "pages": 1,
+   "words": 153,
+   "shingles": 148,
+   "tables": 0,
+   "shingle_hash": "ba111408e5963497",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-Medicaid-Member-Renewal.pdf",
+   "pages": 4,
+   "words": 1136,
+   "shingles": 890,
+   "tables": 0,
+   "shingle_hash": "6d03c05777dd04cc",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/OH-caregiver-resource-guide-EN.pdf",
+   "pages": 2,
+   "words": 645,
+   "shingles": 623,
+   "tables": 2,
+   "shingle_hash": "6e5f1495e2cf5fb2",
+   "table_hash": "6943058609955177"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/OH-caregiver-wallet-card-EN.pdf",
+   "pages": 2,
+   "words": 135,
+   "shingles": 129,
+   "tables": 0,
+   "shingle_hash": "bf09577c8bd8e4dc",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TX-Medication-Reconciliation-Form-EN.pdf",
+   "pages": 1,
+   "words": 68,
+   "shingles": 64,
+   "tables": 1,
+   "shingle_hash": "b79e19cb7725e624",
+   "table_hash": "ff709ba5a66b2bf3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TX-Medication-Reconciliation-Form-ES.pdf",
+   "pages": 1,
+   "words": 95,
+   "shingles": 91,
+   "tables": 1,
+   "shingle_hash": "fd608ea1beab2550",
+   "table_hash": "b280e314e1bb0059"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/ms-member-information/MS-Advance-Health-Care-Directive-bf469f55a7.pdf",
+   "pages": 7,
+   "words": 1827,
+   "shingles": 1563,
+   "tables": 0,
+   "shingle_hash": "942c22fbb6324896",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/ms-member-information/MS-Advance-Health-Care-Directive.pdf",
+   "pages": 7,
+   "words": 1827,
+   "shingles": 1563,
+   "tables": 0,
+   "shingle_hash": "942c22fbb6324896",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-MCD-Authorization-Release-Information-EN.pdf",
+   "pages": 3,
+   "words": 779,
+   "shingles": 747,
+   "tables": 3,
+   "shingle_hash": "ecacade92e149d75",
+   "table_hash": "65e310732c10a882"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-MCD-Authorization-Release-Information-ES.pdf",
+   "pages": 3,
+   "words": 1061,
+   "shingles": 993,
+   "tables": 2,
+   "shingle_hash": "df8df6604ebe032d",
+   "table_hash": "6e932a0953368659"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-FTS-Form-EN.pdf",
+   "pages": 2,
+   "words": 393,
+   "shingles": 380,
+   "tables": 1,
+   "shingle_hash": "880a738674ff06fc",
+   "table_hash": "e942f15cef2a2c6c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-FTS-Form-ES.pdf",
+   "pages": 2,
+   "words": 466,
+   "shingles": 456,
+   "tables": 1,
+   "shingle_hash": "ed4f5175757ebf2e",
+   "table_hash": "d935e8c2538e16f1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL-Maternity-FTS-Form-HAI.pdf",
+   "pages": 2,
+   "words": 514,
+   "shingles": 490,
+   "tables": 1,
+   "shingle_hash": "b91a15709f1713e4",
+   "table_hash": "11455339e3ee50a0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthReform/PDF/Provisions/Disabled-Dependent-Child-Certification-Form-Fillable.pdf",
+   "pages": 4,
+   "words": 1659,
+   "shingles": 1507,
+   "tables": 3,
+   "shingle_hash": "0b488a4f187de897",
+   "table_hash": "77454b9cb39bb7cd"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthReform/PDF/Provisions/IRS_SB_HC_TaxCredit.pdf",
+   "pages": 2,
+   "words": 816,
+   "shingles": 759,
+   "tables": 0,
+   "shingle_hash": "a6641856bda87afb",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/IndividualAndFamilies/PDF/CA-Grievance-Form-for-Cancellations-Rescissions-Etc.pdf",
+   "pages": 4,
+   "words": 1092,
+   "shingles": 1009,
+   "tables": 0,
+   "shingle_hash": "4fcbeb89156b57ac",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/IndividualAndFamilies/PDF/M57332-PA-Medical-Claim-Form-v1-fillable.pdf",
+   "pages": 2,
+   "words": 741,
+   "shingles": 726,
+   "tables": 0,
+   "shingle_hash": "2e036e5b6fb250c9",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/IndividualAndFamilies/PDF/Ox-NJ-CT-ASO-Medical-Claim-Form.pdf",
+   "pages": 2,
+   "words": 781,
+   "shingles": 765,
+   "tables": 0,
+   "shingle_hash": "621a0dde52fb2f4d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/IndividualAndFamilies/PDF/Ox-NY-Medical-Claim-Form.pdf",
+   "pages": 2,
+   "words": 788,
+   "shingles": 774,
+   "tables": 0,
+   "shingle_hash": "f5c7db0782a613e8",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/UHIC-Life-Claim-Form-for-Beneficiaries-residing-in-AR-CO-KS-MD-NC-ND-NV-NY.pdf",
+   "pages": 5,
+   "words": 2305,
+   "shingles": 1658,
+   "tables": 7,
+   "shingle_hash": "a59f369c52cc2c56",
+   "table_hash": "189b066ae4c158eb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/UIC-Life-Claim-Form-for-all-other-states.pdf",
+   "pages": 6,
+   "words": 2692,
+   "shingles": 1978,
+   "tables": 8,
+   "shingle_hash": "17ca87eee022f6fe",
+   "table_hash": "391e0f8bf5d067f6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/ASO-TOC-COC-Form-English.pdf",
+   "pages": 6,
+   "words": 3360,
+   "shingles": 3008,
+   "tables": 2,
+   "shingle_hash": "37963710c0a9fc15",
+   "table_hash": "28f6d762397cc00b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/ASO-TOC-COC-Fully-Insured-form.pdf",
+   "pages": 6,
+   "words": 3009,
+   "shingles": 2698,
+   "tables": 2,
+   "shingle_hash": "b571aa844eda2947",
+   "table_hash": "f82cbf3bfbed0059"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/CA-FI-TOC-COC-Form-English-WEB.pdf",
+   "pages": 6,
+   "words": 3455,
+   "shingles": 3051,
+   "tables": 2,
+   "shingle_hash": "255440b1c0c83657",
+   "table_hash": "d12dd48da11c0062"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/CA-HMO-Grievance-Form-PCA383386_009-Fillable.pdf",
+   "pages": 2,
+   "words": 716,
+   "shingles": 707,
+   "tables": 2,
+   "shingle_hash": "bd69ef4364097253",
+   "table_hash": "04c004681ea8936a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/CA-HMO-Grievance-Form-PCA387473_008-SPANISH-Fillable.pdf",
+   "pages": 3,
+   "words": 1622,
+   "shingles": 1565,
+   "tables": 2,
+   "shingle_hash": "76bee659f6e17d57",
+   "table_hash": "63f9280fed46c957"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/CA-HMO-Grievance-Form-PCA387475_008-CHINESE-Fillable.pdf",
+   "pages": 3,
+   "words": 806,
+   "shingles": 778,
+   "tables": 2,
+   "shingle_hash": "20a5b756b7a3f5b9",
+   "table_hash": "594f04e30c67cd8b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/CA-Surest-UHCBPCA-Grievance-Form-UHCCA1736368161340_003-Fillable.pdf",
+   "pages": 2,
+   "words": 755,
+   "shingles": 749,
+   "tables": 2,
+   "shingle_hash": "06da162f03693da1",
+   "table_hash": "36b7de4fc90855a4"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/CA-Surest-UHCBPCA-Grievance-Form-UHCCA1736368394684_003-SPANISH-Fillable.pdf",
+   "pages": 3,
+   "words": 1712,
+   "shingles": 1657,
+   "tables": 2,
+   "shingle_hash": "e261f9b01cc154f8",
+   "table_hash": "4e60e1314f69bcda"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/CA-Surest-UHCBPCA-Grievance-Form-UHCCA1736368429643_003-CHINESE-Fillable.pdf",
+   "pages": 3,
+   "words": 849,
+   "shingles": 825,
+   "tables": 2,
+   "shingle_hash": "cac31e844754b973",
+   "table_hash": "734bd8e6d7d91acb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/CA-UHCBPCA-Grievance-Form-PCA1717610801139_002-Fillable.pdf",
+   "pages": 2,
+   "words": 756,
+   "shingles": 750,
+   "tables": 2,
+   "shingle_hash": "75a913e782eff389",
+   "table_hash": "824d7af10986200e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/CA-UHCBPCA-Grievance-Form-PCA1717612492237_002-SPANISH-fillable.pdf",
+   "pages": 3,
+   "words": 1715,
+   "shingles": 1660,
+   "tables": 2,
+   "shingle_hash": "0fad8e46497149d9",
+   "table_hash": "4be79368ed043cf1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/CA-UHCBPCA-Grievance-Form-PCA1717612535419_002-CHINESE-Fillable.pdf",
+   "pages": 3,
+   "words": 838,
+   "shingles": 829,
+   "tables": 2,
+   "shingle_hash": "aa64b503b386b0ed",
+   "table_hash": "734bd8e6d7d91acb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/Connecticut-Network-Prior-Authorization-Gap-Exception-Request-Form.pdf",
+   "pages": 3,
+   "words": 590,
+   "shingles": 544,
+   "tables": 1,
+   "shingle_hash": "28f82a8603afea74",
+   "table_hash": "f3e2075828418179"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/Maryland-Network-Prior-Authorization-Gap-Exception-Request-Form.pdf",
+   "pages": 3,
+   "words": 590,
+   "shingles": 544,
+   "tables": 1,
+   "shingle_hash": "3268c3d5a557c704",
+   "table_hash": "f3e2075828418179"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/N-Carolina-FI-TOC-COC-Form.pdf",
+   "pages": 6,
+   "words": 3029,
+   "shingles": 2710,
+   "tables": 2,
+   "shingle_hash": "20bff6793beabea2",
+   "table_hash": "139599a93c0ecd7e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/Transfer-of-Prior-Authorization-form-for-SUREST-plans-ALL-STATES.pdf",
+   "pages": 2,
+   "words": 1024,
+   "shingles": 942,
+   "tables": 2,
+   "shingle_hash": "b8716f57cb76ca07",
+   "table_hash": "281d8b456cb3d55f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/Transfer-of-Prior-Authorization-form-for-UHC-plans-ALL-STATES.pdf",
+   "pages": 2,
+   "words": 962,
+   "shingles": 907,
+   "tables": 2,
+   "shingle_hash": "eadcb2429b10114b",
+   "table_hash": "fa75a32386255a4c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/direct-member-reimbursement-form-new-york.pdf",
+   "pages": 2,
+   "words": 907,
+   "shingles": 889,
+   "tables": 0,
+   "shingle_hash": "878421cd7b744db9",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/oxford-level-funded-continuity-of-care-form.pdf",
+   "pages": 6,
+   "words": 2413,
+   "shingles": 2131,
+   "tables": 3,
+   "shingle_hash": "c9c78088ea96ecff",
+   "table_hash": "051017d7b5d5f40c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/SFT-MBR-Claims-AD-D-Claim-Form.pdf",
+   "pages": 4,
+   "words": 1326,
+   "shingles": 1106,
+   "tables": 4,
+   "shingle_hash": "2ab5a835a369d252",
+   "table_hash": "628b6db90e837870"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/SFT-MBR-Claims-BPE-Baggage-Claim-Form.pdf",
+   "pages": 4,
+   "words": 1306,
+   "shingles": 1063,
+   "tables": 2,
+   "shingle_hash": "5268e30d6068e981",
+   "table_hash": "4fcd7a1524a51d93"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/SFT-MBR-Claims-CD-Collision-Damage-Claim-Form.pdf",
+   "pages": 4,
+   "words": 1166,
+   "shingles": 950,
+   "tables": 1,
+   "shingle_hash": "d5cba09e59597581",
+   "table_hash": "2e47e26bdf7228f7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/SFT-MBR-Claims-TC-Trip-Cancellation-Claim-Form.pdf",
+   "pages": 5,
+   "words": 1798,
+   "shingles": 1430,
+   "tables": 5,
+   "shingle_hash": "999e444600a63372",
+   "table_hash": "1daab76c6e6c27b1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/SFT-MBR-Claims-TD-Trip-Delay-Claim-Form.pdf",
+   "pages": 4,
+   "words": 1437,
+   "shingles": 1182,
+   "tables": 2,
+   "shingle_hash": "46b7a48818b82a6d",
+   "table_hash": "f36156039a32722a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/SFT-MBR-Claims-TI-Trip-Interruption-Claim-Form.pdf",
+   "pages": 5,
+   "words": 1769,
+   "shingles": 1434,
+   "tables": 6,
+   "shingle_hash": "0a9db49d8c24de0a",
+   "table_hash": "5589da22c9658bc7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/SFT-MBR-Claims-TM-Travel-Medical-Expense-Claim-Form.pdf",
+   "pages": 4,
+   "words": 1440,
+   "shingles": 1205,
+   "tables": 4,
+   "shingle_hash": "b75c9d8a85b63946",
+   "table_hash": "205896b191be8784"
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/shared/documents/Medicare-Part-D-Claim-Form.pdf",
+   "pages": 3,
+   "words": 1070,
+   "shingles": 1059,
+   "tables": 2,
+   "shingle_hash": "cfeeb27196c4675d",
+   "table_hash": "5e1271f7af3163cd"
+  }
+ ]
+}

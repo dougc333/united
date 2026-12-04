@@ -1,0 +1,2165 @@
+{
+ "pdfs": 165,
+ "errors": 0,
+ "duplicate_groups": 16,
+ "duplicates_removable": 69,
+ "by_signal": {
+  "tables": 16,
+  "shingles": 4
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P0091.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 16,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P0091.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P0095.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2919.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2925.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2931.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2937.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3167.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3402.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3404.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3406.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3408.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3438.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3450.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3452.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P5265.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P5267.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P0015.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 10,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P0015.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P0019.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P0101.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P1266.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2917.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2923.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2929.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2935.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3375.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P5263.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P1258.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 9,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P1258.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P1259.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2924.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2930.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2936.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2942.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2948.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3179.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3181.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P0092.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 8,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P0092.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2922.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2934.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3172.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3403.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3407.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3451.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P5266.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2928.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 8,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2928.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2940.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3400.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3405.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3409.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3410.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3435.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P5268.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P0006.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 5,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P0006.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2926.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2938.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2950.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3376.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P0014.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 5,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P0014.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P1223.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2920.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2932.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P5264.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P1256.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 5,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P1256.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2921.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2933.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2945.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3180.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-capemay-smiles.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 4,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-capemay-smiles.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-salem-smiles.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-somerset-smiles.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-sussex-smiles.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2927.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 3,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2927.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2939.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3221.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Adults-EN-bf469f55a7.pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Adults-EN-bf469f55a7.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Adults-EN.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/online_documents/ovation/pdf/mapd/en/2026/Prior_Auth_MCORE_2026.pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/online_documents/ovation/pdf/mapd/en/2026/Prior_Auth_MCORE_2026.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/medicare/online_documents/ovation/pdf/mapd/en/2026/Prior_Auth_MCORE_2026.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/25k-Basic-Life-Ben-Summ-CT-and-NJ.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/25k-Basic-Life-Ben-Summ-CT-and-NJ.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/25k-Basic-Life-Ben-Summ-NY.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P1257.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P1257.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3182.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/FRDM-NG-1525100-EPO-26-PLATINUM-NS-INN-DEP-25-Calendar-Year-2026.pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/FRDM-NG-1525100-EPO-26-PLATINUM-NS-INN-DEP-25-Calendar-Year-2026.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/FRDM-NG-1525100-EPO-26-PLATINUM-NS-INN-DEP-25-Policy-Year-2026.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-50100100-EPO-ZD-26-SILVER-NS-INN-DEP-25-Calendar-Year-2026.pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-50100100-EPO-ZD-26-SILVER-NS-INN-DEP-25-Calendar-Year-2026.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-50100100-EPO-ZD-26-SILVER-NS-INN-DEP-25-Policy-Year-2026.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/AZ-Citizenship-Fact-Sheet-Families.pdf",
+   "pages": 2,
+   "words": 706,
+   "shingles": 689,
+   "tables": 1,
+   "shingle_hash": "ddd23a07f22e6229",
+   "table_hash": "5fbab0b8d6c25f2a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/MS-Beneficiary-Workshop-2020-Fall-Schedule.pdf",
+   "pages": 1,
+   "words": 217,
+   "shingles": 199,
+   "tables": 1,
+   "shingle_hash": "ea43fa92069d2c06",
+   "table_hash": "4ceb5072d93331b3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/MS-Beneficiary-Workshop-2020-Spring-Schedule.pdf",
+   "pages": 1,
+   "words": 245,
+   "shingles": 221,
+   "tables": 1,
+   "shingle_hash": "77d2f33507ad66c5",
+   "table_hash": "3f81fe2ef71e2d69"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/MS-Beneficiary-Workshop-2021-Fall-Schedule.pdf",
+   "pages": 1,
+   "words": 216,
+   "shingles": 204,
+   "tables": 1,
+   "shingle_hash": "07ed7605cb80fcb0",
+   "table_hash": "4acd95aa036f158d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/MS-Beneficiary-Workshop-2021-Spring-Schedule.pdf",
+   "pages": 1,
+   "words": 202,
+   "shingles": 190,
+   "tables": 1,
+   "shingle_hash": "d6f9445bf57b7352",
+   "table_hash": "08b6eba71d9cc093"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/MS-Beneficiary-Workshop-Schedule-2019-Fall.pdf",
+   "pages": 1,
+   "words": 263,
+   "shingles": 232,
+   "tables": 1,
+   "shingle_hash": "f271a7ae736c32ef",
+   "table_hash": "bc179b2678e9e92f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/MS-Beneficiary-Workshop-Schedule-2019.pdf",
+   "pages": 1,
+   "words": 258,
+   "shingles": 238,
+   "tables": 1,
+   "shingle_hash": "6b7f9c7ef696faeb",
+   "table_hash": "5c2e0422e83536bc"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/MS-Beneficiary-Workshop-Schedule-2022.pdf",
+   "pages": 1,
+   "words": 351,
+   "shingles": 310,
+   "tables": 1,
+   "shingle_hash": "e4748d2383435f5b",
+   "table_hash": "e733b1b19894397e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/MS-Beneficiary-Workshop-Schedule-2023.pdf",
+   "pages": 1,
+   "words": 200,
+   "shingles": 194,
+   "tables": 1,
+   "shingle_hash": "6daf7cee668caea5",
+   "table_hash": "d6833efbb32780cd"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/RI_Federal_Poverty_Level_Chart.pdf",
+   "pages": 1,
+   "words": 736,
+   "shingles": 713,
+   "tables": 2,
+   "shingle_hash": "2e230673f691222c",
+   "table_hash": "23879704d6bc8a24"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/AZ-DD-InNetwork-Dental-Providers-Sedation-Services-Child.pdf",
+   "pages": 3,
+   "words": 2180,
+   "shingles": 1884,
+   "tables": 3,
+   "shingle_hash": "e4ede33edf1296ae",
+   "table_hash": "f4681cdf41b09198"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/AZ-LTC-InNetwork-Dental-Providers-Preventative-General-Dentistry-Adult.pdf",
+   "pages": 3,
+   "words": 5846,
+   "shingles": 4860,
+   "tables": 3,
+   "shingle_hash": "ff222a54e31e576d",
+   "table_hash": "6a2ae496155ea14d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/AZ-LTC-InNetwork-Dental-Providers-Sedation-Services-Adult.pdf",
+   "pages": 1,
+   "words": 793,
+   "shingles": 690,
+   "tables": 1,
+   "shingle_hash": "205ffd149f92cda1",
+   "table_hash": "838defd824c0634d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/AZ-LTC-InNetwork-Dental-Providers-Sedation-Services-Child.pdf",
+   "pages": 1,
+   "words": 1983,
+   "shingles": 1687,
+   "tables": 1,
+   "shingle_hash": "d0c8cc5d86ee7e79",
+   "table_hash": "23395c6250631752"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-capemay-smiles.pdf",
+   "pages": 2,
+   "words": 596,
+   "shingles": 502,
+   "tables": 2,
+   "shingle_hash": "11c981574a57404e",
+   "table_hash": "8b5df8bc3f0e31fa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-salem-smiles.pdf",
+   "pages": 2,
+   "words": 580,
+   "shingles": 502,
+   "tables": 2,
+   "shingle_hash": "134d930275f509c1",
+   "table_hash": "8b5df8bc3f0e31fa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-somerset-smiles.pdf",
+   "pages": 2,
+   "words": 761,
+   "shingles": 713,
+   "tables": 2,
+   "shingle_hash": "d23d90b47667a2e4",
+   "table_hash": "8b5df8bc3f0e31fa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-sussex-smiles.pdf",
+   "pages": 2,
+   "words": 673,
+   "shingles": 558,
+   "tables": 2,
+   "shingle_hash": "dada26d9e4955061",
+   "table_hash": "8b5df8bc3f0e31fa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/MTM_Personal_Medication_List.pdf",
+   "pages": 3,
+   "words": 535,
+   "shingles": 314,
+   "tables": 9,
+   "shingle_hash": "a2847d1acb2faed1",
+   "table_hash": "ffdbc279592843e0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/RI-uhcri-otc-list.pdf",
+   "pages": 2,
+   "words": 565,
+   "shingles": 560,
+   "tables": 2,
+   "shingle_hash": "a19194c702fbc73e",
+   "table_hash": "177c80c4b01542f9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findapharmacy/FL_North_Pharmacies_New_FL_Network.pdf",
+   "pages": 2,
+   "words": 370,
+   "shingles": 363,
+   "tables": 2,
+   "shingle_hash": "1ccf3eacfff5ef8d",
+   "table_hash": "252d51afd3e8cf1f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findapharmacy/FL_Region11_Pharmacies_New_FL%20Network.pdf",
+   "pages": 4,
+   "words": 1096,
+   "shingles": 1089,
+   "tables": 4,
+   "shingle_hash": "dd517bfd5f56da7f",
+   "table_hash": "a6bac3db8b7276bf"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findapharmacy/FL_Region3_Pharmacies_New_FL_Network.pdf",
+   "pages": 2,
+   "words": 643,
+   "shingles": 632,
+   "tables": 2,
+   "shingle_hash": "34eeced8c92a92e2",
+   "table_hash": "efdc36cc237b96e8"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findapharmacy/FL_Region4_Pharmacies_New_FL_Network.pdf",
+   "pages": 2,
+   "words": 662,
+   "shingles": 656,
+   "tables": 2,
+   "shingle_hash": "9c517fb10ae10819",
+   "table_hash": "563f0b3a85cf110a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findapharmacy/FL_Region7_Pharmacies_New_FL_Network.pdf",
+   "pages": 3,
+   "words": 727,
+   "shingles": 721,
+   "tables": 3,
+   "shingle_hash": "35b49d0d3c70cfaf",
+   "table_hash": "67d69ead0e3c8c21"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findapharmacy/FL_South_PharmaciesNew_FL_Network.pdf",
+   "pages": 4,
+   "words": 1130,
+   "shingles": 1116,
+   "tables": 4,
+   "shingle_hash": "c4f670f069c1452d",
+   "table_hash": "18d49be089381592"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findapharmacy/FL_West_Pharmacies_New_FL_%20Network.pdf",
+   "pages": 2,
+   "words": 311,
+   "shingles": 301,
+   "tables": 2,
+   "shingle_hash": "f4bff86df1a213ca",
+   "table_hash": "767ef5fa93e3bdfd"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/AZ-Coronavirus-Member-Instructions.pdf",
+   "pages": 2,
+   "words": 582,
+   "shingles": 515,
+   "tables": 2,
+   "shingle_hash": "019fa44df4ab324e",
+   "table_hash": "8d78d080e9ce6362"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-CHP-Network-Adequacy-Plan.pdf",
+   "pages": 28,
+   "words": 12266,
+   "shingles": 7371,
+   "tables": 26,
+   "shingle_hash": "393051feb593304d",
+   "table_hash": "edcb79f6d616ae43"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/HI-Transition-Into-Out-Plan.pdf",
+   "pages": 6,
+   "words": 2034,
+   "shingles": 1760,
+   "tables": 7,
+   "shingle_hash": "492931ca47929896",
+   "table_hash": "f7aefdcfd60a36a1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/HI-Website-Review-Approval-Process.pdf",
+   "pages": 10,
+   "words": 3798,
+   "shingles": 3281,
+   "tables": 11,
+   "shingle_hash": "6debb64e429f9cac",
+   "table_hash": "2762c1faa47527c0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Adults-EN-bf469f55a7.pdf",
+   "pages": 6,
+   "words": 4703,
+   "shingles": 4391,
+   "tables": 6,
+   "shingle_hash": "9de5c43f8387286f",
+   "table_hash": "ceae5f75889084b1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Adults-EN.pdf",
+   "pages": 6,
+   "words": 4703,
+   "shingles": 4391,
+   "tables": 6,
+   "shingle_hash": "9de5c43f8387286f",
+   "table_hash": "ceae5f75889084b1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-Community-Plan-Network-Adequacy-EN.pdf",
+   "pages": 6,
+   "words": 1183,
+   "shingles": 996,
+   "tables": 6,
+   "shingle_hash": "3aef2e1eff925f90",
+   "table_hash": "6f964f8f31dd0bee"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-Provider-QRG.pdf",
+   "pages": 11,
+   "words": 6529,
+   "shingles": 2715,
+   "tables": 11,
+   "shingle_hash": "71c5e627187b0955",
+   "table_hash": "47f8f7d269453d03"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-UHCCP-PA-Medicaid-Health-CSHCS-2-1-2026.pdf",
+   "pages": 21,
+   "words": 3714,
+   "shingles": 3013,
+   "tables": 52,
+   "shingle_hash": "f90ba8d6d0b527da",
+   "table_hash": "45bbc5aa398c3d22"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MO-Transportation-GMR-Trip-Logs-bf469f55a7.pdf",
+   "pages": 2,
+   "words": 967,
+   "shingles": 578,
+   "tables": 2,
+   "shingle_hash": "c223736109c3540a",
+   "table_hash": "e96971919c2289e7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/NJ-Designation-of-Authorized-Representative-ES.pdf",
+   "pages": 1,
+   "words": 383,
+   "shingles": 370,
+   "tables": 2,
+   "shingle_hash": "b11208a32ed3b6d8",
+   "table_hash": "0fb269352ed3b646"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/NJ-PPP-Participant-Info-EN.pdf",
+   "pages": 2,
+   "words": 627,
+   "shingles": 617,
+   "tables": 1,
+   "shingle_hash": "08d23f119651ec99",
+   "table_hash": "bbbe9ce3c06aed17"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/TX-Member-Advisory-Committee-Meetings-2026.pdf",
+   "pages": 1,
+   "words": 200,
+   "shingles": 118,
+   "tables": 1,
+   "shingle_hash": "320d119813229b7c",
+   "table_hash": "fb1b0303d05d03c6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/VA-State-Press-Release-COVID.pdf",
+   "pages": 3,
+   "words": 896,
+   "shingles": 881,
+   "tables": 0,
+   "shingle_hash": "4f7fc97023e56a84",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/WA-2026-Scheduled-NonBusiness-Days.pdf",
+   "pages": 1,
+   "words": 57,
+   "shingles": 53,
+   "tables": 1,
+   "shingle_hash": "08e79475710bd54b",
+   "table_hash": "181dcb08d8b0a25c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/online_documents/ovation/pdf/mapd/en/2026/Prior_Auth_MCORE_2026.pdf",
+   "pages": 350,
+   "words": 52455,
+   "shingles": 25720,
+   "tables": 307,
+   "shingle_hash": "83b2fab36b160788",
+   "table_hash": "61551e428eb512f5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/online_documents/ovation/pdf/mapd/en/2026/Prior_Auth_MOHIO_2026.pdf",
+   "pages": 350,
+   "words": 52533,
+   "shingles": 25732,
+   "tables": 308,
+   "shingle_hash": "8afa7f2fd8efe058",
+   "table_hash": "6348c00cdfd32a14"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/Advocate4Me-special_needs-employer-sell_sheet.pdf",
+   "pages": 2,
+   "words": 478,
+   "shingles": 474,
+   "tables": 1,
+   "shingle_hash": "e79e1b4734487723",
+   "table_hash": "4f084a5c13bf980c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/behavioral-health-solutions-placemat.pdf",
+   "pages": 2,
+   "words": 1176,
+   "shingles": 1149,
+   "tables": 1,
+   "shingle_hash": "58ca27d85001c480",
+   "table_hash": "76bfb02075e145db"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/medical-plan-portfolio-b2b-placemat.pdf",
+   "pages": 2,
+   "words": 1730,
+   "shingles": 1460,
+   "tables": 2,
+   "shingle_hash": "2f248d67e683ad0a",
+   "table_hash": "08f3fb698f59cd14"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Common/PDF/CC_2026v1_Examples.pdf",
+   "pages": 11,
+   "words": 907,
+   "shingles": 473,
+   "tables": 1,
+   "shingle_hash": "a9069a8a30e9f58f",
+   "table_hash": "8f1a6b79b6498d05"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Common/PDF/Surest_CC_2026v1_Examples.pdf",
+   "pages": 8,
+   "words": 717,
+   "shingles": 437,
+   "tables": 0,
+   "shingle_hash": "576744076d4635dd",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/At-A-Glance-Evaluating-Health-Well-Being-Program-M57369-H.pdf",
+   "pages": 2,
+   "words": 432,
+   "shingles": 428,
+   "tables": 2,
+   "shingle_hash": "ac8c1a4b0a5e862d",
+   "table_hash": "e0884e289d431afd"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/At-A-Glance-Health-Well-Being-Challenges.pdf",
+   "pages": 2,
+   "words": 700,
+   "shingles": 696,
+   "tables": 1,
+   "shingle_hash": "97db38c8fb2da540",
+   "table_hash": "b80e6539fe0181d7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/At-A-Glance-Maximizing-Leadership-Engagement.pdf",
+   "pages": 2,
+   "words": 345,
+   "shingles": 340,
+   "tables": 1,
+   "shingle_hash": "31ffdf855f9fcc68",
+   "table_hash": "b0aa0b5681367bc9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/At-A-Glance_Maximizing-Engagement-UHC-Rewards.pdf",
+   "pages": 3,
+   "words": 908,
+   "shingles": 900,
+   "tables": 3,
+   "shingle_hash": "53de03daceeb60a4",
+   "table_hash": "2b9c01fd3eac4591"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/CRC-Virtual-Visits-Plans-w-0cost-Overview-English.pdf",
+   "pages": 1,
+   "words": 389,
+   "shingles": 381,
+   "tables": 1,
+   "shingle_hash": "466b8675b1c1ef82",
+   "table_hash": "ab9e8ddb054e3fc8"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/CRC-Virtual-Visits-Plans-w-50cost-Overview-English.pdf",
+   "pages": 1,
+   "words": 485,
+   "shingles": 475,
+   "tables": 1,
+   "shingle_hash": "ba3453259294a271",
+   "table_hash": "baba34d3dd5419a2"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/HSA-Plan-Mgt-Compare-HSA-FSA-HRA.pdf",
+   "pages": 3,
+   "words": 1583,
+   "shingles": 1391,
+   "tables": 3,
+   "shingle_hash": "38a0410b731a31a8",
+   "table_hash": "e3e44e104de5c753"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/HSA-communications-calendar.pdf",
+   "pages": 2,
+   "words": 388,
+   "shingles": 332,
+   "tables": 2,
+   "shingle_hash": "3c2ad96f0b1b0281",
+   "table_hash": "29fc7ab9c9b43809"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/M57221-A-At-A-Glance-5Cs.pdf",
+   "pages": 1,
+   "words": 253,
+   "shingles": 249,
+   "tables": 2,
+   "shingle_hash": "be7d48ccd515bd5a",
+   "table_hash": "1399fa40555d8685"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/M57221-B-At-A-Glance-Wellness-to-Well-Being.pdf",
+   "pages": 2,
+   "words": 570,
+   "shingles": 566,
+   "tables": 3,
+   "shingle_hash": "1827282ae4741757",
+   "table_hash": "ab65a0f765019ceb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/a-managers-role-in-building-a-culture-of-health.pdf",
+   "pages": 2,
+   "words": 828,
+   "shingles": 815,
+   "tables": 1,
+   "shingle_hash": "e518a7d0bf8677ca",
+   "table_hash": "fe05442b1b853376"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/2026-Health-Wellness-Resource-Calendar.pdf",
+   "pages": 6,
+   "words": 1165,
+   "shingles": 1011,
+   "tables": 5,
+   "shingle_hash": "5d72fd646c58aea9",
+   "table_hash": "cc2dc5db3f0b8472"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/At-a-glace-Wellness-Program-Participation.pdf",
+   "pages": 2,
+   "words": 487,
+   "shingles": 483,
+   "tables": 3,
+   "shingle_hash": "0549892e2d5d93c2",
+   "table_hash": "7c0477c7df82f370"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/MADSNP-MemberResources-AnnualCareChecklist.pdf",
+   "pages": 2,
+   "words": 635,
+   "shingles": 623,
+   "tables": 2,
+   "shingle_hash": "567139ec898192b7",
+   "table_hash": "f871e1f282e8957b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/PDF_Sleep-for-Health_SP.pdf",
+   "pages": 1,
+   "words": 594,
+   "shingles": 588,
+   "tables": 1,
+   "shingle_hash": "b1935a0cb76b8b52",
+   "table_hash": "5e3be40b1cdea79d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Pregnancy-Substance-Use.pdf",
+   "pages": 1,
+   "words": 427,
+   "shingles": 416,
+   "tables": 1,
+   "shingle_hash": "0dceb0340d4de79e",
+   "table_hash": "ec695028e0af92e8"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/spam-email-or-phishing-attack-infographic.pdf",
+   "pages": 1,
+   "words": 162,
+   "shingles": 158,
+   "tables": 1,
+   "shingle_hash": "7b12aa66fc1a1810",
+   "table_hash": "bf71b12c7c7580e7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/IndividualAndFamilies/PDF/Quick-Care-Chart-without-Virtual-Visits.pdf",
+   "pages": 2,
+   "words": 433,
+   "shingles": 424,
+   "tables": 2,
+   "shingle_hash": "c12609f075fa792b",
+   "table_hash": "f5bd62f2afa18b68"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/IndividualAndFamilies/PDF/Quick-Care-Chart.pdf",
+   "pages": 2,
+   "words": 576,
+   "shingles": 528,
+   "tables": 1,
+   "shingle_hash": "a6dd0a10dec1ed52",
+   "table_hash": "52aaacfd066cc3dd"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/Network_Adequacy_Online_Tool_072116.pdf",
+   "pages": 2,
+   "words": 795,
+   "shingles": 543,
+   "tables": 2,
+   "shingle_hash": "7f7f77fccd28e316",
+   "table_hash": "633aa21686d6e04a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/Retrospective-Review-Surest.pdf",
+   "pages": 3,
+   "words": 1103,
+   "shingles": 870,
+   "tables": 8,
+   "shingle_hash": "50baa6ffda9581a9",
+   "table_hash": "654ab41affde1ff9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/hi_54179_UHIC_off_lg_Accessplan_V02_5-31-18.pdf",
+   "pages": 11,
+   "words": 3725,
+   "shingles": 3304,
+   "tables": 19,
+   "shingle_hash": "1565aa54037f3f90",
+   "table_hash": "684b13e1fda51f96"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/hi_54179_UHIC_off_sg_Accessplan_V02_5-21-18.pdf",
+   "pages": 12,
+   "words": 3900,
+   "shingles": 3459,
+   "tables": 17,
+   "shingle_hash": "76fcdae9bbcd8ff5",
+   "table_hash": "36a8b1d52a587b7c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/25k-Basic-Life-Ben-Summ-CT-and-NJ.pdf",
+   "pages": 2,
+   "words": 769,
+   "shingles": 752,
+   "tables": 1,
+   "shingle_hash": "8204dadd1ef52fc5",
+   "table_hash": "71b93dbd311d6afd"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/25k-Basic-Life-Ben-Summ-NY.pdf",
+   "pages": 1,
+   "words": 290,
+   "shingles": 279,
+   "tables": 1,
+   "shingle_hash": "c30a659216b0c75e",
+   "table_hash": "71b93dbd311d6afd"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/B846.pdf",
+   "pages": 2,
+   "words": 1411,
+   "shingles": 1380,
+   "tables": 2,
+   "shingle_hash": "4b97fa3477c2e204",
+   "table_hash": "01f90ed2fc27fb76"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/ICKQ.pdf",
+   "pages": 2,
+   "words": 1403,
+   "shingles": 1367,
+   "tables": 1,
+   "shingle_hash": "490c945cfcf99df0",
+   "table_hash": "8a4bf1cc88960bce"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/ICKR.pdf",
+   "pages": 2,
+   "words": 1538,
+   "shingles": 1509,
+   "tables": 2,
+   "shingle_hash": "df7bd2e5f4d98d06",
+   "table_hash": "a08164bad49bc9aa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/OBM-Beneficiary-Designation-for-Life-Insurance-CT-NJ.pdf",
+   "pages": 1,
+   "words": 215,
+   "shingles": 193,
+   "tables": 2,
+   "shingle_hash": "1386179568be10a6",
+   "table_hash": "e76784f9c5a9f4eb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/OBM-Beneficiary-Designation-for-Life-Insurance-NY.pdf",
+   "pages": 1,
+   "words": 301,
+   "shingles": 279,
+   "tables": 2,
+   "shingle_hash": "4d31d8d30ca7de2a",
+   "table_hash": "682b507a460e552f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P0006.pdf",
+   "pages": 2,
+   "words": 2229,
+   "shingles": 1937,
+   "tables": 2,
+   "shingle_hash": "85bce20e02e6c906",
+   "table_hash": "186de2a9c6781a5a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P0014.pdf",
+   "pages": 2,
+   "words": 2229,
+   "shingles": 1933,
+   "tables": 2,
+   "shingle_hash": "f9061a9886bb4973",
+   "table_hash": "9d9684d6cea4f35b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P0015.pdf",
+   "pages": 2,
+   "words": 2127,
+   "shingles": 1845,
+   "tables": 1,
+   "shingle_hash": "4bdd8bfadc7376b2",
+   "table_hash": "cb24bbc903f40e53"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P0019.pdf",
+   "pages": 2,
+   "words": 2127,
+   "shingles": 1845,
+   "tables": 1,
+   "shingle_hash": "f2c5f7ed6976f193",
+   "table_hash": "cb24bbc903f40e53"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P0091.pdf",
+   "pages": 2,
+   "words": 2036,
+   "shingles": 1762,
+   "tables": 1,
+   "shingle_hash": "94bf4abdbf564070",
+   "table_hash": "8a85a1a83cc3455a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P0092.pdf",
+   "pages": 2,
+   "words": 2136,
+   "shingles": 1848,
+   "tables": 2,
+   "shingle_hash": "54b1d799f6813006",
+   "table_hash": "0c20efedcfe3a91e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P0095.pdf",
+   "pages": 2,
+   "words": 2036,
+   "shingles": 1762,
+   "tables": 1,
+   "shingle_hash": "00f838cb1fc3fd46",
+   "table_hash": "8a85a1a83cc3455a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P0101.pdf",
+   "pages": 2,
+   "words": 2127,
+   "shingles": 1849,
+   "tables": 1,
+   "shingle_hash": "524ef6ad6c2443c6",
+   "table_hash": "cb24bbc903f40e53"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P1223.pdf",
+   "pages": 2,
+   "words": 2231,
+   "shingles": 1939,
+   "tables": 2,
+   "shingle_hash": "ddca64831bb23861",
+   "table_hash": "9d9684d6cea4f35b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P1256.pdf",
+   "pages": 2,
+   "words": 2236,
+   "shingles": 1951,
+   "tables": 2,
+   "shingle_hash": "c7ef5fe4bd827e58",
+   "table_hash": "680423c6861cdcba"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P1257.pdf",
+   "pages": 2,
+   "words": 2236,
+   "shingles": 1957,
+   "tables": 2,
+   "shingle_hash": "64fc8ef117e56911",
+   "table_hash": "751f4f8d333e1574"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P1258.pdf",
+   "pages": 2,
+   "words": 2134,
+   "shingles": 1863,
+   "tables": 1,
+   "shingle_hash": "e35031704bb03e2f",
+   "table_hash": "d15f17d49619cf6a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P1259.pdf",
+   "pages": 2,
+   "words": 2134,
+   "shingles": 1863,
+   "tables": 1,
+   "shingle_hash": "0c987e7efdb751d6",
+   "table_hash": "d15f17d49619cf6a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P1266.pdf",
+   "pages": 2,
+   "words": 2129,
+   "shingles": 1851,
+   "tables": 1,
+   "shingle_hash": "b4d0bcc190a6021c",
+   "table_hash": "cb24bbc903f40e53"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2917.pdf",
+   "pages": 2,
+   "words": 2127,
+   "shingles": 1845,
+   "tables": 1,
+   "shingle_hash": "99c16100ea72e34a",
+   "table_hash": "cb24bbc903f40e53"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2919.pdf",
+   "pages": 2,
+   "words": 2036,
+   "shingles": 1762,
+   "tables": 1,
+   "shingle_hash": "34579488e9bcdfe3",
+   "table_hash": "8a85a1a83cc3455a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2920.pdf",
+   "pages": 2,
+   "words": 2230,
+   "shingles": 1934,
+   "tables": 2,
+   "shingle_hash": "f9359147e4ac280f",
+   "table_hash": "9d9684d6cea4f35b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2921.pdf",
+   "pages": 2,
+   "words": 2235,
+   "shingles": 1946,
+   "tables": 2,
+   "shingle_hash": "18f3f5843a29320f",
+   "table_hash": "680423c6861cdcba"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2922.pdf",
+   "pages": 2,
+   "words": 2137,
+   "shingles": 1849,
+   "tables": 2,
+   "shingle_hash": "ec255c015410bd93",
+   "table_hash": "0c20efedcfe3a91e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2923.pdf",
+   "pages": 2,
+   "words": 2127,
+   "shingles": 1845,
+   "tables": 1,
+   "shingle_hash": "24156724fe837a1f",
+   "table_hash": "cb24bbc903f40e53"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2924.pdf",
+   "pages": 2,
+   "words": 2132,
+   "shingles": 1857,
+   "tables": 1,
+   "shingle_hash": "58541aaa6fd3145d",
+   "table_hash": "d15f17d49619cf6a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2925.pdf",
+   "pages": 2,
+   "words": 2036,
+   "shingles": 1762,
+   "tables": 1,
+   "shingle_hash": "4f4cc27c7c116c8a",
+   "table_hash": "8a85a1a83cc3455a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2926.pdf",
+   "pages": 2,
+   "words": 2230,
+   "shingles": 1934,
+   "tables": 2,
+   "shingle_hash": "5c728248996f076c",
+   "table_hash": "186de2a9c6781a5a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2927.pdf",
+   "pages": 2,
+   "words": 2235,
+   "shingles": 1946,
+   "tables": 2,
+   "shingle_hash": "e6d170e41045f3fe",
+   "table_hash": "4674c91e7d3cf938"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2928.pdf",
+   "pages": 2,
+   "words": 2137,
+   "shingles": 1849,
+   "tables": 2,
+   "shingle_hash": "38c1dee7bbfbeb85",
+   "table_hash": "c07f727e2c2bad1c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2929.pdf",
+   "pages": 2,
+   "words": 2127,
+   "shingles": 1845,
+   "tables": 1,
+   "shingle_hash": "aaf46fa71d38e107",
+   "table_hash": "cb24bbc903f40e53"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2930.pdf",
+   "pages": 2,
+   "words": 2132,
+   "shingles": 1857,
+   "tables": 1,
+   "shingle_hash": "121fa5ea05bf2958",
+   "table_hash": "d15f17d49619cf6a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2931.pdf",
+   "pages": 2,
+   "words": 2036,
+   "shingles": 1762,
+   "tables": 1,
+   "shingle_hash": "d235a2ab01a78969",
+   "table_hash": "8a85a1a83cc3455a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2932.pdf",
+   "pages": 2,
+   "words": 2230,
+   "shingles": 1934,
+   "tables": 2,
+   "shingle_hash": "2e83158392ef7004",
+   "table_hash": "9d9684d6cea4f35b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2933.pdf",
+   "pages": 2,
+   "words": 2235,
+   "shingles": 1946,
+   "tables": 2,
+   "shingle_hash": "0180c6d67fc0363c",
+   "table_hash": "680423c6861cdcba"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2934.pdf",
+   "pages": 2,
+   "words": 2137,
+   "shingles": 1849,
+   "tables": 2,
+   "shingle_hash": "8931b659cc7585d9",
+   "table_hash": "0c20efedcfe3a91e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2935.pdf",
+   "pages": 2,
+   "words": 2127,
+   "shingles": 1845,
+   "tables": 1,
+   "shingle_hash": "84c96659aa3e1e04",
+   "table_hash": "cb24bbc903f40e53"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2936.pdf",
+   "pages": 2,
+   "words": 2132,
+   "shingles": 1857,
+   "tables": 1,
+   "shingle_hash": "89f5c5bc9de042ba",
+   "table_hash": "d15f17d49619cf6a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2937.pdf",
+   "pages": 2,
+   "words": 2036,
+   "shingles": 1762,
+   "tables": 1,
+   "shingle_hash": "5fcca4639bf13103",
+   "table_hash": "8a85a1a83cc3455a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2938.pdf",
+   "pages": 2,
+   "words": 2230,
+   "shingles": 1934,
+   "tables": 2,
+   "shingle_hash": "346c84ce3bbc3c59",
+   "table_hash": "186de2a9c6781a5a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2939.pdf",
+   "pages": 2,
+   "words": 2235,
+   "shingles": 1946,
+   "tables": 2,
+   "shingle_hash": "307b84d99e76d227",
+   "table_hash": "4674c91e7d3cf938"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2940.pdf",
+   "pages": 2,
+   "words": 2137,
+   "shingles": 1849,
+   "tables": 2,
+   "shingle_hash": "a4f70ec20315c7df",
+   "table_hash": "c07f727e2c2bad1c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2942.pdf",
+   "pages": 2,
+   "words": 2132,
+   "shingles": 1857,
+   "tables": 1,
+   "shingle_hash": "b24f4a9e9bcac38b",
+   "table_hash": "d15f17d49619cf6a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2945.pdf",
+   "pages": 2,
+   "words": 2235,
+   "shingles": 1946,
+   "tables": 2,
+   "shingle_hash": "a05f352d946c4848",
+   "table_hash": "680423c6861cdcba"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2948.pdf",
+   "pages": 2,
+   "words": 2132,
+   "shingles": 1857,
+   "tables": 1,
+   "shingle_hash": "38b195797f6b106f",
+   "table_hash": "d15f17d49619cf6a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2950.pdf",
+   "pages": 2,
+   "words": 2229,
+   "shingles": 1933,
+   "tables": 2,
+   "shingle_hash": "7550ecaaaa3a7bdd",
+   "table_hash": "186de2a9c6781a5a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3167.pdf",
+   "pages": 2,
+   "words": 2044,
+   "shingles": 1774,
+   "tables": 1,
+   "shingle_hash": "8df6080e1002de7d",
+   "table_hash": "8a85a1a83cc3455a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3172.pdf",
+   "pages": 2,
+   "words": 2144,
+   "shingles": 1860,
+   "tables": 2,
+   "shingle_hash": "74f0a4bc328e6720",
+   "table_hash": "0c20efedcfe3a91e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3179.pdf",
+   "pages": 2,
+   "words": 2132,
+   "shingles": 1861,
+   "tables": 1,
+   "shingle_hash": "91d1eb970a97e5db",
+   "table_hash": "d15f17d49619cf6a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3180.pdf",
+   "pages": 2,
+   "words": 2234,
+   "shingles": 1949,
+   "tables": 2,
+   "shingle_hash": "ce58c89aa7e47c60",
+   "table_hash": "680423c6861cdcba"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3181.pdf",
+   "pages": 2,
+   "words": 2132,
+   "shingles": 1861,
+   "tables": 1,
+   "shingle_hash": "c5d31dbe1502ed33",
+   "table_hash": "d15f17d49619cf6a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3182.pdf",
+   "pages": 2,
+   "words": 2234,
+   "shingles": 1955,
+   "tables": 2,
+   "shingle_hash": "add81e9e8802df84",
+   "table_hash": "751f4f8d333e1574"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3221.pdf",
+   "pages": 2,
+   "words": 2234,
+   "shingles": 1945,
+   "tables": 2,
+   "shingle_hash": "ee6fee8525ba1bf2",
+   "table_hash": "4674c91e7d3cf938"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3375.pdf",
+   "pages": 2,
+   "words": 2156,
+   "shingles": 1880,
+   "tables": 1,
+   "shingle_hash": "64f64cddf6f08b0b",
+   "table_hash": "cb24bbc903f40e53"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3376.pdf",
+   "pages": 2,
+   "words": 2258,
+   "shingles": 1968,
+   "tables": 2,
+   "shingle_hash": "118b1f53eb5f75c9",
+   "table_hash": "186de2a9c6781a5a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3400.pdf",
+   "pages": 2,
+   "words": 2136,
+   "shingles": 1848,
+   "tables": 2,
+   "shingle_hash": "6498ef7b3301c37e",
+   "table_hash": "c07f727e2c2bad1c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3402.pdf",
+   "pages": 2,
+   "words": 2044,
+   "shingles": 1770,
+   "tables": 1,
+   "shingle_hash": "6c875b8693a9fc0b",
+   "table_hash": "8a85a1a83cc3455a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3403.pdf",
+   "pages": 2,
+   "words": 2145,
+   "shingles": 1857,
+   "tables": 2,
+   "shingle_hash": "441490a623bb14f5",
+   "table_hash": "0c20efedcfe3a91e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3404.pdf",
+   "pages": 2,
+   "words": 2044,
+   "shingles": 1770,
+   "tables": 1,
+   "shingle_hash": "e2dd71bd254fc64c",
+   "table_hash": "8a85a1a83cc3455a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3405.pdf",
+   "pages": 2,
+   "words": 2145,
+   "shingles": 1857,
+   "tables": 2,
+   "shingle_hash": "da59648bf128685c",
+   "table_hash": "c07f727e2c2bad1c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3406.pdf",
+   "pages": 2,
+   "words": 2036,
+   "shingles": 1762,
+   "tables": 1,
+   "shingle_hash": "86a41714f8823fad",
+   "table_hash": "8a85a1a83cc3455a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3407.pdf",
+   "pages": 2,
+   "words": 2136,
+   "shingles": 1848,
+   "tables": 2,
+   "shingle_hash": "791df8adeab9bcb6",
+   "table_hash": "0c20efedcfe3a91e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3408.pdf",
+   "pages": 2,
+   "words": 2044,
+   "shingles": 1770,
+   "tables": 1,
+   "shingle_hash": "c67c5b36f8f5f27b",
+   "table_hash": "8a85a1a83cc3455a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3409.pdf",
+   "pages": 2,
+   "words": 2136,
+   "shingles": 1848,
+   "tables": 2,
+   "shingle_hash": "fa6654a3f1e08145",
+   "table_hash": "c07f727e2c2bad1c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3410.pdf",
+   "pages": 2,
+   "words": 2136,
+   "shingles": 1848,
+   "tables": 2,
+   "shingle_hash": "8462017ff9bf0020",
+   "table_hash": "c07f727e2c2bad1c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3435.pdf",
+   "pages": 2,
+   "words": 2163,
+   "shingles": 1881,
+   "tables": 2,
+   "shingle_hash": "bdd651fdc56fd6f2",
+   "table_hash": "c07f727e2c2bad1c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3438.pdf",
+   "pages": 2,
+   "words": 2063,
+   "shingles": 1795,
+   "tables": 1,
+   "shingle_hash": "2ccce1465fe80c76",
+   "table_hash": "8a85a1a83cc3455a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3450.pdf",
+   "pages": 2,
+   "words": 2044,
+   "shingles": 1770,
+   "tables": 1,
+   "shingle_hash": "230b071bcc5c87df",
+   "table_hash": "8a85a1a83cc3455a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3451.pdf",
+   "pages": 2,
+   "words": 2144,
+   "shingles": 1856,
+   "tables": 2,
+   "shingle_hash": "d71a0238469344d0",
+   "table_hash": "0c20efedcfe3a91e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3452.pdf",
+   "pages": 2,
+   "words": 2044,
+   "shingles": 1770,
+   "tables": 1,
+   "shingle_hash": "3a8f36b764e1b3bb",
+   "table_hash": "8a85a1a83cc3455a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P5263.pdf",
+   "pages": 2,
+   "words": 2154,
+   "shingles": 1878,
+   "tables": 1,
+   "shingle_hash": "adf903602d8c9734",
+   "table_hash": "cb24bbc903f40e53"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P5264.pdf",
+   "pages": 2,
+   "words": 2256,
+   "shingles": 1966,
+   "tables": 2,
+   "shingle_hash": "a67a89091ca592d9",
+   "table_hash": "9d9684d6cea4f35b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P5265.pdf",
+   "pages": 2,
+   "words": 2063,
+   "shingles": 1795,
+   "tables": 1,
+   "shingle_hash": "03814add173070ec",
+   "table_hash": "8a85a1a83cc3455a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P5266.pdf",
+   "pages": 2,
+   "words": 2163,
+   "shingles": 1881,
+   "tables": 2,
+   "shingle_hash": "96b5b2fd9b1e60ce",
+   "table_hash": "0c20efedcfe3a91e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P5267.pdf",
+   "pages": 2,
+   "words": 2071,
+   "shingles": 1803,
+   "tables": 1,
+   "shingle_hash": "28d70507cafa207a",
+   "table_hash": "8a85a1a83cc3455a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P5268.pdf",
+   "pages": 2,
+   "words": 2171,
+   "shingles": 1889,
+   "tables": 2,
+   "shingle_hash": "c449febcf28c6d46",
+   "table_hash": "c07f727e2c2bad1c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/FRDM-NG-1525100-EPO-26-PLATINUM-NS-INN-DEP-25-Calendar-Year-2026.pdf",
+   "pages": 7,
+   "words": 2458,
+   "shingles": 2043,
+   "tables": 9,
+   "shingle_hash": "1a4f3b05fe375f1f",
+   "table_hash": "be282144adca725b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/FRDM-NG-1525100-EPO-26-PLATINUM-NS-INN-DEP-25-Policy-Year-2026.pdf",
+   "pages": 7,
+   "words": 2458,
+   "shingles": 2043,
+   "tables": 9,
+   "shingle_hash": "1a4f3b05fe375f1f",
+   "table_hash": "be282144adca725b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-2540125080-EPO-ME-26-GOLD-NS-INN-DEP-25-Calendar-Year-2026.pdf",
+   "pages": 6,
+   "words": 2431,
+   "shingles": 2143,
+   "tables": 8,
+   "shingle_hash": "b1d551dd89753d1c",
+   "table_hash": "7c773570998905e3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-2540125080-EPO-ME-26-GOLD-NS-INN-DEP-25-Policy-Year-2026.pdf",
+   "pages": 6,
+   "words": 2431,
+   "shingles": 2143,
+   "tables": 8,
+   "shingle_hash": "154e8470eae9bc3b",
+   "table_hash": "38993432880661b7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-3080375060-EPO-ME-26-SILVER-NS-INN-DEP-25-Calendar-Year-2026.pdf",
+   "pages": 6,
+   "words": 2411,
+   "shingles": 2130,
+   "tables": 8,
+   "shingle_hash": "37d2cfc06b78db79",
+   "table_hash": "4e7ffa6ac23c1052"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-3080375060-EPO-ME-26-SILVER-NS-INN-DEP-25-Policy-Year-2026.pdf",
+   "pages": 6,
+   "words": 2411,
+   "shingles": 2130,
+   "tables": 8,
+   "shingle_hash": "8ac217a2b0cd9f84",
+   "table_hash": "f7b4b8321916ec5a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-3550400070-EPO-HSA-26-SILVER-NS-INN-DEP-25-Calendar-Year-2026.pdf",
+   "pages": 6,
+   "words": 2339,
+   "shingles": 2099,
+   "tables": 8,
+   "shingle_hash": "c366b8acf2fb33b5",
+   "table_hash": "12870ba5551e84b2"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-3550400070-EPO-HSA-26-SILVER-NS-INN-DEP-25-Policy-Year-2026.pdf",
+   "pages": 6,
+   "words": 2339,
+   "shingles": 2099,
+   "tables": 8,
+   "shingle_hash": "86f9fee20b834685",
+   "table_hash": "86d31c50e0c86cfb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-4075650050-EPO-HSA-26-BRONZE-NS-INN-DEP-25-Calendar-Year-2026.pdf",
+   "pages": 6,
+   "words": 2319,
+   "shingles": 2082,
+   "tables": 8,
+   "shingle_hash": "e3d9e57c960f967b",
+   "table_hash": "cbf4e40afabf8c8a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-4075650050-EPO-HSA-26-BRONZE-NS-INN-DEP-25-Policy-Year-2026.pdf",
+   "pages": 6,
+   "words": 2319,
+   "shingles": 2082,
+   "tables": 8,
+   "shingle_hash": "d4735491af9476a6",
+   "table_hash": "6db979cdff0573ef"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-50100100-EPO-ZD-26-SILVER-NS-INN-DEP-25-Calendar-Year-2026.pdf",
+   "pages": 7,
+   "words": 2513,
+   "shingles": 2062,
+   "tables": 9,
+   "shingle_hash": "468d7b2452f7b82f",
+   "table_hash": "94dcfcf0781ed0b6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-50100100-EPO-ZD-26-SILVER-NS-INN-DEP-25-Policy-Year-2026.pdf",
+   "pages": 7,
+   "words": 2513,
+   "shingles": 2062,
+   "tables": 9,
+   "shingle_hash": "468d7b2452f7b82f",
+   "table_hash": "94dcfcf0781ed0b6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/MRD/documents/medicare-education/es/lista-de-verificacion-del-periodo-de-inscripcion-inicial-de-medicare.pdf",
+   "pages": 2,
+   "words": 542,
+   "shingles": 515,
+   "tables": 1,
+   "shingle_hash": "9b224da72b9550e7",
+   "table_hash": "6114ae46eacb279e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/shared/documents/Personal_Medication_List.pdf",
+   "pages": 3,
+   "words": 190,
+   "shingles": 156,
+   "tables": 5,
+   "shingle_hash": "6933545c95896d8f",
+   "table_hash": "9f8d038d0e1f6432"
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/online_documents/ovation/pdf/mapd/en/2026/Prior_Auth_MCORE_2026.pdf",
+   "pages": 350,
+   "words": 52455,
+   "shingles": 25720,
+   "tables": 307,
+   "shingle_hash": "83b2fab36b160788",
+   "table_hash": "61551e428eb512f5"
+  }
+ ]
+}

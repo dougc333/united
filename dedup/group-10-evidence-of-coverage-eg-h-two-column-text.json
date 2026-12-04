@@ -1,0 +1,416 @@
+{
+ "pdfs": 42,
+ "errors": 0,
+ "duplicate_groups": 1,
+ "duplicates_removable": 1,
+ "by_signal": {
+  "tables": 1,
+  "shingles": 1
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-MA-EG-H4610-001-000-EN.pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-MA-EG-H4610-001-000-EN.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-MA-EG-H4610-002-000-EN.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-CT-EG-H2001-066-000-EN.pdf",
+   "pages": 52,
+   "words": 11343,
+   "shingles": 9798,
+   "tables": 24,
+   "shingle_hash": "49b8888e79603c59",
+   "table_hash": "f84c81c2ce3dc69f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-DC-EG-H2406-053-000-EN.pdf",
+   "pages": 68,
+   "words": 16711,
+   "shingles": 12598,
+   "tables": 34,
+   "shingle_hash": "d4be02334af4a31e",
+   "table_hash": "9d4503b53875e75e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-FL-EG-H1045-012-000-EN.pdf",
+   "pages": 68,
+   "words": 12541,
+   "shingles": 10133,
+   "tables": 18,
+   "shingle_hash": "ccc7a9ef3bd3118f",
+   "table_hash": "ecfe8bf5be92c70d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-FL-EG-H1045-038-000-EN.pdf",
+   "pages": 68,
+   "words": 12481,
+   "shingles": 10096,
+   "tables": 16,
+   "shingle_hash": "04174f4cc549cc0a",
+   "table_hash": "a178f5278d5aebe4"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-FL-EG-H5420-006-000-EN.pdf",
+   "pages": 68,
+   "words": 12508,
+   "shingles": 10114,
+   "tables": 18,
+   "shingle_hash": "5363dafdea5db9a1",
+   "table_hash": "05e5804af2361d2c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-GA-EG-H3256-004-002-EN.pdf",
+   "pages": 68,
+   "words": 13239,
+   "shingles": 10983,
+   "tables": 27,
+   "shingle_hash": "d7ba5ec78a4b80db",
+   "table_hash": "02fa0512f9df4e1a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-GA-EG-H3256-005-001-EN.pdf",
+   "pages": 68,
+   "words": 13032,
+   "shingles": 10891,
+   "tables": 27,
+   "shingle_hash": "bbbd8715b8eb950b",
+   "table_hash": "70ea6c1c832c0caa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-GA-EG-H3256-005-002-EN.pdf",
+   "pages": 68,
+   "words": 13306,
+   "shingles": 11032,
+   "tables": 27,
+   "shingle_hash": "d0ec37433b5a07d0",
+   "table_hash": "d20e7d87f0ae5c50"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-IA-EG-H0169-001-000-EN.pdf",
+   "pages": 52,
+   "words": 11294,
+   "shingles": 9772,
+   "tables": 19,
+   "shingle_hash": "d8f754c742ec6444",
+   "table_hash": "10317d69a78c836c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-KY-EG-H6595-004-000-EN.pdf",
+   "pages": 52,
+   "words": 11112,
+   "shingles": 9619,
+   "tables": 18,
+   "shingle_hash": "0451dbefcb72fe4b",
+   "table_hash": "645d900b5c047118"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-KY-EG-H6595-005-000-EN.pdf",
+   "pages": 52,
+   "words": 11043,
+   "shingles": 9581,
+   "tables": 18,
+   "shingle_hash": "2396c79dae77861c",
+   "table_hash": "58e702b9c8ad98e9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-MA-EG-H4610-001-000-EN.pdf",
+   "pages": 52,
+   "words": 13772,
+   "shingles": 10960,
+   "tables": 9,
+   "shingle_hash": "9b6541f120ec57c0",
+   "table_hash": "3f0770a9dfa56cf1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-MA-EG-H4610-002-000-EN.pdf",
+   "pages": 52,
+   "words": 13772,
+   "shingles": 10960,
+   "tables": 9,
+   "shingle_hash": "9b6541f120ec57c0",
+   "table_hash": "3f0770a9dfa56cf1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-MI-EG-H2247-001-000-EN.pdf",
+   "pages": 52,
+   "words": 10995,
+   "shingles": 9560,
+   "tables": 18,
+   "shingle_hash": "6ce4b31ba5902b08",
+   "table_hash": "f51ed427842ee2f7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-MI-EG-H2247-005-000-EN.pdf",
+   "pages": 68,
+   "words": 15560,
+   "shingles": 11867,
+   "tables": 12,
+   "shingle_hash": "1aa74bc00064382b",
+   "table_hash": "2daf36edbbba9192"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-MS-EG-H5008-011-000-EN.pdf",
+   "pages": 52,
+   "words": 11234,
+   "shingles": 9710,
+   "tables": 19,
+   "shingle_hash": "72ac9c5a67977f80",
+   "table_hash": "fc4d304719c4156b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-MS-EG-H5008-017-000-EN.pdf",
+   "pages": 52,
+   "words": 11171,
+   "shingles": 9680,
+   "tables": 19,
+   "shingle_hash": "02c660b3a4efd5ab",
+   "table_hash": "977632d62e508777"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-NE-EG-H0169-003-000-EN.pdf",
+   "pages": 52,
+   "words": 11016,
+   "shingles": 9555,
+   "tables": 18,
+   "shingle_hash": "3bcd47461dd6a53d",
+   "table_hash": "490b9c80d8ac1895"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-NE-EG-H2802-053-000-EN.pdf",
+   "pages": 52,
+   "words": 11006,
+   "shingles": 9545,
+   "tables": 18,
+   "shingle_hash": "442808f4e37adb77",
+   "table_hash": "c1e22054964c3b70"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-NV-EG-H1360-001-000-EN.pdf",
+   "pages": 52,
+   "words": 11017,
+   "shingles": 9599,
+   "tables": 18,
+   "shingle_hash": "2eaa9e26f757095f",
+   "table_hash": "c72959d1975c55e2"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-NV-EG-H1360-002-000-EN.pdf",
+   "pages": 52,
+   "words": 11062,
+   "shingles": 9643,
+   "tables": 18,
+   "shingle_hash": "5e090fff78a08ab1",
+   "table_hash": "2b195514e3797e96"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-OK-EG-H5322-033-000-EN.pdf",
+   "pages": 52,
+   "words": 11117,
+   "shingles": 9622,
+   "tables": 17,
+   "shingle_hash": "76905fedbac4d65a",
+   "table_hash": "3ac0fc6d137a5b99"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-PA-EG-H3113-009-000-EN.pdf",
+   "pages": 52,
+   "words": 10988,
+   "shingles": 9540,
+   "tables": 18,
+   "shingle_hash": "a670961d2ece19d5",
+   "table_hash": "ac389481761ad594"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-PA-EG-H3113-016-000-EN.pdf",
+   "pages": 52,
+   "words": 10857,
+   "shingles": 9475,
+   "tables": 18,
+   "shingle_hash": "9852aff04a5049cd",
+   "table_hash": "6a80213bd7287a15"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-TN-EG-H0251-002-000-EN.pdf",
+   "pages": 52,
+   "words": 11210,
+   "shingles": 9603,
+   "tables": 19,
+   "shingle_hash": "2bc21edbb77c6c0d",
+   "table_hash": "7d20aba43c0f6c8d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-TX-EG-H4514-021-000-EN.pdf",
+   "pages": 52,
+   "words": 11159,
+   "shingles": 9638,
+   "tables": 17,
+   "shingle_hash": "80bcfd5f6d428a56",
+   "table_hash": "152b5dca6326eeff"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-TX-EG-H4527-054-000-EN.pdf",
+   "pages": 52,
+   "words": 10966,
+   "shingles": 9546,
+   "tables": 18,
+   "shingle_hash": "4c5192d9c640eb3c",
+   "table_hash": "16c38ba7f9c17998"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-TX-EG-H5322-046-000-EN.pdf",
+   "pages": 52,
+   "words": 11055,
+   "shingles": 9585,
+   "tables": 17,
+   "shingle_hash": "105dfb0c973fb425",
+   "table_hash": "5d341f6512cf3323"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-VA-EG-H0421-001-000-EN.pdf",
+   "pages": 68,
+   "words": 16837,
+   "shingles": 12626,
+   "tables": 13,
+   "shingle_hash": "6d7de77d906e9772",
+   "table_hash": "16d4955dab3f6ff1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-VA-EG-H2445-003-000-EN.pdf",
+   "pages": 68,
+   "words": 16725,
+   "shingles": 12519,
+   "tables": 12,
+   "shingle_hash": "3cb414a74aef2710",
+   "table_hash": "467f76b1b0909ff9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-VA-EG-H2445-005-000-EN.pdf",
+   "pages": 68,
+   "words": 16786,
+   "shingles": 12569,
+   "tables": 12,
+   "shingle_hash": "293c3bdfac1e25b9",
+   "table_hash": "4b93472e6d48cf9a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-DC-EG-H2406-053-000-ES.pdf",
+   "pages": 68,
+   "words": 20640,
+   "shingles": 14416,
+   "tables": 36,
+   "shingle_hash": "dbab7d31a3fd56c3",
+   "table_hash": "e80b6149e9c555f6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-DC-EG-H7464-010-000-ES.pdf",
+   "pages": 68,
+   "words": 18764,
+   "shingles": 13966,
+   "tables": 29,
+   "shingle_hash": "105a4c63c0e87d4a",
+   "table_hash": "a51d6e9722ce01c2"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-IN-EG-H2385-004-000-ES.pdf",
+   "pages": 68,
+   "words": 20644,
+   "shingles": 14390,
+   "tables": 17,
+   "shingle_hash": "0d125a757d9dc90e",
+   "table_hash": "f88a9193c1b034ab"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-MI-EG-H2247-005-000-ES.pdf",
+   "pages": 68,
+   "words": 19879,
+   "shingles": 14113,
+   "tables": 15,
+   "shingle_hash": "abe07c6c15ed4ca4",
+   "table_hash": "1903cc48700eb901"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-NM-EG-H0294-049-000-ES.pdf",
+   "pages": 68,
+   "words": 19729,
+   "shingles": 14258,
+   "tables": 17,
+   "shingle_hash": "289587ce1124805b",
+   "table_hash": "88277a7838fcd899"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-VA-EG-H0421-001-000-ES.pdf",
+   "pages": 68,
+   "words": 21413,
+   "shingles": 15010,
+   "tables": 17,
+   "shingle_hash": "d056593fd3e09327",
+   "table_hash": "30cfb83b1083982c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-VA-EG-H2445-001-000-ES.pdf",
+   "pages": 84,
+   "words": 21871,
+   "shingles": 15006,
+   "tables": 15,
+   "shingle_hash": "1bac31348cee90a1",
+   "table_hash": "2dec7f5cb8a40599"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-VA-EG-H2445-003-000-ES.pdf",
+   "pages": 84,
+   "words": 21747,
+   "shingles": 14988,
+   "tables": 16,
+   "shingle_hash": "3d66fccefe87c90e",
+   "table_hash": "178a9a66eac2f220"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-VA-EG-H2445-005-000-ES.pdf",
+   "pages": 84,
+   "words": 22151,
+   "shingles": 15192,
+   "tables": 16,
+   "shingle_hash": "1b2cec3c82c5c76d",
+   "table_hash": "08b0efda4f80868d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/other/2026-MA-EG-H2226-001-000-CHI.pdf",
+   "pages": 68,
+   "words": 3163,
+   "shingles": 2395,
+   "tables": 7,
+   "shingle_hash": "4fd284e44840de57",
+   "table_hash": "8ae3d3fe0d353df9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/other/2026-NY-EG-H3387-014-002-CHI.pdf",
+   "pages": 52,
+   "words": 1756,
+   "shingles": 1543,
+   "tables": 11,
+   "shingle_hash": "95ac42cc219aae8d",
+   "table_hash": "8c10b6864af11a1a"
+  }
+ ]
+}

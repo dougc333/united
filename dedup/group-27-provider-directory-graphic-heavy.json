@@ -1,0 +1,224 @@
+{
+ "pdfs": 17,
+ "errors": 0,
+ "duplicate_groups": 1,
+ "duplicates_removable": 7,
+ "by_signal": {
+  "tables": 1,
+  "shingles": 0
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-Star-Plus-Provider-Directory-Austin.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 8,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-Star-Plus-Provider-Directory-Austin.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-Star-Plus-Provider-Directory-Central.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-Star-Plus-Provider-Directory-Dallas.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-Star-Plus-Provider-Directory-FtWorth.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-Star-Plus-Provider-Directory-Houston.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-Star-Plus-Provider-Directory-McAllen.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-Star-Plus-Provider-Directory-Northeast.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-Star-Plus-Provider-Directory-SanAntonio.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-STAR-Kids-Provider-Directory-Beaumont.pdf",
+   "pages": 200,
+   "words": 73935,
+   "shingles": 32352,
+   "tables": 0,
+   "shingle_hash": "32c9049d9355d803",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-STAR-Kids-Provider-Directory-Central.pdf",
+   "pages": 616,
+   "words": 247341,
+   "shingles": 83496,
+   "tables": 0,
+   "shingle_hash": "0698be9e81154dcf",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-STAR-Kids-Provider-Directory-Houston.pdf",
+   "pages": 2392,
+   "words": 978857,
+   "shingles": 307369,
+   "tables": 0,
+   "shingle_hash": "c25ca96c2ff092f3",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-STAR-Kids-Provider-Directory-McAllen.pdf",
+   "pages": 668,
+   "words": 271550,
+   "shingles": 95581,
+   "tables": 0,
+   "shingle_hash": "18b674b0f7cc403c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-STAR-Kids-Provider-Directory-Northeast.pdf",
+   "pages": 672,
+   "words": 266258,
+   "shingles": 95866,
+   "tables": 0,
+   "shingle_hash": "939dba0f30c20e33",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-STAR-Provider-Directory-Corpus-Christi.pdf",
+   "pages": 312,
+   "words": 132652,
+   "shingles": 36676,
+   "tables": 0,
+   "shingle_hash": "1ff84af3fed057f8",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-Star-Plus-Provider-Directory-Austin.pdf",
+   "pages": 1272,
+   "words": 584007,
+   "shingles": 123636,
+   "tables": 2,
+   "shingle_hash": "c119ea7fc06d022c",
+   "table_hash": "6f21818ea8e49ae5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-Star-Plus-Provider-Directory-Central.pdf",
+   "pages": 780,
+   "words": 346910,
+   "shingles": 86525,
+   "tables": 2,
+   "shingle_hash": "304e80e221bf754d",
+   "table_hash": "6f21818ea8e49ae5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-Star-Plus-Provider-Directory-Dallas.pdf",
+   "pages": 2076,
+   "words": 964843,
+   "shingles": 189389,
+   "tables": 2,
+   "shingle_hash": "1eed54ce49a69dd1",
+   "table_hash": "6f21818ea8e49ae5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-Star-Plus-Provider-Directory-FtWorth.pdf",
+   "pages": 1504,
+   "words": 703695,
+   "shingles": 150908,
+   "tables": 2,
+   "shingle_hash": "ca6898f94629fbdd",
+   "table_hash": "6f21818ea8e49ae5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-Star-Plus-Provider-Directory-Houston.pdf",
+   "pages": 3596,
+   "words": 1704016,
+   "shingles": 284204,
+   "tables": 2,
+   "shingle_hash": "f7be0e56fa3ef73a",
+   "table_hash": "6f21818ea8e49ae5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-Star-Plus-Provider-Directory-McAllen.pdf",
+   "pages": 1064,
+   "words": 463265,
+   "shingles": 106801,
+   "tables": 2,
+   "shingle_hash": "c7183647e1c2ba53",
+   "table_hash": "6f21818ea8e49ae5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-Star-Plus-Provider-Directory-Northeast.pdf",
+   "pages": 940,
+   "words": 416627,
+   "shingles": 100151,
+   "tables": 2,
+   "shingle_hash": "94ee3b5deba726db",
+   "table_hash": "6f21818ea8e49ae5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-Star-Plus-Provider-Directory-SanAntonio.pdf",
+   "pages": 1480,
+   "words": 686360,
+   "shingles": 134084,
+   "tables": 2,
+   "shingle_hash": "dc123364b469f430",
+   "table_hash": "6f21818ea8e49ae5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-Star-Provider-Directory-Beaumont.pdf",
+   "pages": 268,
+   "words": 110873,
+   "shingles": 35480,
+   "tables": 0,
+   "shingle_hash": "451296f68be3ac65",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-Star-Provider-Directory-Houston.pdf",
+   "pages": 4264,
+   "words": 1989830,
+   "shingles": 299829,
+   "tables": 0,
+   "shingle_hash": "559371caf837346d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-Star-Provider-Directory-McAllen.pdf",
+   "pages": 1048,
+   "words": 482124,
+   "shingles": 95392,
+   "tables": 0,
+   "shingle_hash": "1750c9a89bfeaddb",
+   "table_hash": null
+  }
+ ]
+}

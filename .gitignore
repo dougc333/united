@@ -38,3 +38,9 @@ group-*/out/
 aws/terraform/.terraform/
 .scratch/
 temporal_test/
+
+# feature-scan chunk results (temporal/scan_activities.py)
+scan-chunks/
+
+# duplicate-detection chunk results (temporal/dedup_activities.py); dedup/<group>.json are the results
+dedup/chunks/

@@ -15,6 +15,8 @@ from mcp.server.mcpserver import MCPServer
 from temporalio.client import Client, WorkflowExecutionStatus
 
 import categories as C
+from dedup_workflow import QUEUE as DEDUP_QUEUE, DedupParams, DedupWorkflow
+from scan_workflow import QUEUE as SCAN_QUEUE, FeatureScanWorkflow, ScanParams
 from table_workflow import QUEUE as TABLE_QUEUE, TableExtractionWorkflow, TableParams
 from workflows import AllCategoriesWorkflow, CategoryWorkflow, QCWorkflow
 
@@ -273,6 +275,173 @@ async def _table_signal(engine: str, groups: str, name: str) -> str:
     except Exception as e:  # noqa: BLE001
         return f"{name} failed: {str(e)[:200]}"
     return f"{name} sent to {table_id(engine, g)}"
+
+# ---------- feature scan (temporal/scan_workflow.py, task queue united-scan, worker: temporal/scan_worker.py) ----------
+SCAN_DOWN = DOWN + " ; and for the scan: " + str(Path(__file__).resolve().parent.parent) + "/bin/py temporal/scan_worker.py"
+
+
+def scan_id(all_pages: bool, limit: int) -> str:
+    return f"united-scan-{'all' if all_pages else 'sample'}" + (f"-limit{limit}" if limit else "")
+
+
+def scan_brief(r: dict) -> str:
+    if not r:
+        return "not started"
+    s = r.get("state")
+    if isinstance(s, dict):
+        line = f"{r['status']} phase={s['phase']} {s['done']}/{s['total']} pdfs_scanned={s['pdfs']} errors={s['errors']} " \
+               f"retried={s['retried']} failed_chunks={s['failed']}"
+        if s.get("result"):
+            line += f" -> {s['result']['out']} ({s['result']['pdfs']} PDFs)"
+        if s.get("failures"):
+            line += "\nfailures: " + "; ".join(f"{f['chunk']}: {f['error'][:80]}" for f in s["failures"][:5])
+        return line
+    return f"{r['status']} {s if s is not None else ''}".strip()
+
+
+@mcp.tool()
+async def start_scan(all_pages: bool = False, limit: int = 0, force: bool = False, overwrite: bool = False, out: str = "") -> str:
+    """Start the PDF feature scan (writes similar_harness_features.json). all_pages: every page (about 40 min) instead of 3 sampled pages
+    (about 1 min). limit: only the first N PDFs (0 = all). force: scan chunks again even if their result file exists (default: resume).
+    overwrite: let a 3-page run replace an all-pages file. out: another output path. Poll with check_scan. Needs the dev server and
+    temporal/scan_worker.py."""
+    wid = scan_id(all_pages, limit)
+    try:
+        await (await client()).start_workflow(FeatureScanWorkflow.run, ScanParams(all_pages=all_pages, limit=limit, force=force,
+                                              overwrite=overwrite, out=out), id=wid, task_queue=SCAN_QUEUE)
+    except (asyncio.TimeoutError, ConnectionError):
+        return SCAN_DOWN.format(a=C.ADDRESS)
+    except Exception as e:  # noqa: BLE001 - usually "already started"
+        return f"not started: {str(e)[:200]}. Use check_scan({all_pages}, {limit})."
+    return f"started {wid}. Poll with check_scan({all_pages}, {limit})."
+
+
+@mcp.tool()
+async def check_scan(all_pages: bool = False, limit: int = 0) -> str:
+    """Non-blocking status of a feature-scan run: phase, chunks done/total, PDFs scanned, errors, output file when finished."""
+    try:
+        wid = scan_id(all_pages, limit)
+        r = await status_of(wid)
+        if r.get("status") == "COMPLETED":
+            try:
+                r["state"] = await (await client()).get_workflow_handle(wid).result()
+            except Exception as e:  # noqa: BLE001
+                r["state"] = f"result unavailable: {str(e)[:120]}"
+        return scan_brief(r)
+    except (asyncio.TimeoutError, ConnectionError):
+        return SCAN_DOWN.format(a=C.ADDRESS)
+
+
+@mcp.tool()
+async def pause_scan(all_pages: bool = False, limit: int = 0) -> str:
+    """Pause a scan run between chunks (running chunks finish)."""
+    return await _scan_signal(all_pages, limit, "pause")
+
+
+@mcp.tool()
+async def resume_scan(all_pages: bool = False, limit: int = 0) -> str:
+    """Resume a paused scan run."""
+    return await _scan_signal(all_pages, limit, "resume")
+
+
+async def _scan_signal(all_pages: bool, limit: int, name: str) -> str:
+    try:
+        await (await client()).get_workflow_handle(scan_id(all_pages, limit)).signal(name)
+    except (asyncio.TimeoutError, ConnectionError):
+        return SCAN_DOWN.format(a=C.ADDRESS)
+    except Exception as e:  # noqa: BLE001
+        return f"{name} failed: {str(e)[:200]}"
+    return f"{name} sent to {scan_id(all_pages, limit)}"
+
+
+# ---------- duplicate detection (temporal/dedup_workflow.py, task queue united-dedup, worker: temporal/dedup_worker.py) ----------
+DEDUP_DOWN = DOWN + " ; and for duplicates: " + str(Path(__file__).resolve().parent.parent) + "/bin/py temporal/dedup_worker.py"
+
+
+def dedup_id(groups: list[str], limit: int) -> str:
+    return "united-dedup-" + ("-".join(groups) if groups else "all") + (f"-limit{limit}" if limit else "")
+
+
+def dedup_brief(r: dict) -> str:
+    if not r:
+        return "not started"
+    s = r.get("state")
+    if isinstance(s, dict):
+        res = s["results"].values()
+        line = (f"{r['status']} phase={s['phase']} groups {s['groups_done']}/{s['groups_total']} chunks {s['chunks_done']}/{s['chunks_total']} "
+                f"pdfs={s['pdfs']} duplicate_groups={sum(x['duplicate_groups'] for x in res)} "
+                f"removable={sum(x['duplicates_removable'] for x in res)} failed_chunks={s['failed']}")
+        if s.get("all"):
+            line += f"\nacross groups: {s['all']['duplicate_groups']} duplicate groups, {s['all']['duplicates_removable']} removable"
+        if s.get("failures"):
+            line += "\nfailures: " + "; ".join(f"{f['group']}/{f['chunk']}: {f['error'][:80]}" for f in s["failures"][:5])
+        return line
+    return f"{r['status']} {s if s is not None else ''}".strip()
+
+
+@mcp.tool()
+async def start_dedup(groups: str = "", limit: int = 0, force: bool = False, across_groups: bool = False, out: str = "") -> str:
+    """Start the duplicate-PDF detection (same tables or same shingle hash) inside each group. Writes dedup/<group-folder>.json per group.
+    groups: comma-separated two-digit group numbers, e.g. '21,30' (empty = every group). limit: only the first N PDFs of each group.
+    force: fingerprint chunks again (default: resume). across_groups: also compare PDFs between groups (dedup/_all.json). out: another
+    output folder. Poll with check_dedup. Needs the dev server and temporal/dedup_worker.py."""
+    g = parse_groups(groups) if groups else []
+    if g is None:
+        return "groups like '21,30' (or empty for all)"
+    wid = dedup_id(g, limit)
+    try:
+        await (await client()).start_workflow(DedupWorkflow.run, DedupParams(groups=g, limit=limit, force=force, across_groups=across_groups,
+                                              out=out), id=wid, task_queue=DEDUP_QUEUE)
+    except (asyncio.TimeoutError, ConnectionError):
+        return DEDUP_DOWN.format(a=C.ADDRESS)
+    except Exception as e:  # noqa: BLE001 - usually "already started"
+        return f"not started: {str(e)[:200]}. Use check_dedup('{groups}', {limit})."
+    return f"started {wid}. Poll with check_dedup('{groups}', {limit})."
+
+
+@mcp.tool()
+async def check_dedup(groups: str = "", limit: int = 0) -> str:
+    """Non-blocking status of a duplicate-detection run: phase, groups and chunks done, duplicate groups found, removable PDFs."""
+    g = parse_groups(groups) if groups else []
+    if g is None:
+        return "groups like '21,30' (or empty for all)"
+    try:
+        wid = dedup_id(g, limit)
+        r = await status_of(wid)
+        if r.get("status") == "COMPLETED":
+            try:
+                r["state"] = await (await client()).get_workflow_handle(wid).result()
+            except Exception as e:  # noqa: BLE001
+                r["state"] = f"result unavailable: {str(e)[:120]}"
+        return dedup_brief(r)
+    except (asyncio.TimeoutError, ConnectionError):
+        return DEDUP_DOWN.format(a=C.ADDRESS)
+
+
+@mcp.tool()
+async def pause_dedup(groups: str = "", limit: int = 0) -> str:
+    """Pause a duplicate-detection run between chunks (running chunks finish)."""
+    return await _dedup_signal(groups, limit, "pause")
+
+
+@mcp.tool()
+async def resume_dedup(groups: str = "", limit: int = 0) -> str:
+    """Resume a paused duplicate-detection run."""
+    return await _dedup_signal(groups, limit, "resume")
+
+
+async def _dedup_signal(groups: str, limit: int, name: str) -> str:
+    g = parse_groups(groups) if groups else []
+    if g is None:
+        return "groups like '21,30' (or empty for all)"
+    try:
+        await (await client()).get_workflow_handle(dedup_id(g, limit)).signal(name)
+    except (asyncio.TimeoutError, ConnectionError):
+        return DEDUP_DOWN.format(a=C.ADDRESS)
+    except Exception as e:  # noqa: BLE001
+        return f"{name} failed: {str(e)[:200]}"
+    return f"{name} sent to {dedup_id(g, limit)}"
+
 
 if __name__ == "__main__":
     mcp.run()

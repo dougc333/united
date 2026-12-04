@@ -1,0 +1,2279 @@
+{
+ "pdfs": 201,
+ "errors": 0,
+ "duplicate_groups": 19,
+ "duplicates_removable": 28,
+ "by_signal": {
+  "tables": 19,
+  "shingles": 1
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/NY-Medicaid-Newsletter-Fall-2022-ES.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 10,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/NY-Medicaid-Newsletter-Fall-2022-ES.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/spring/NY-Medicaid-Newsletter-Spring-2022-CHI.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/NY-Medicaid-Newsletter-Winter-2022-CHI.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/NY-Medicaid-Newsletter-Winter-2022-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/NY-Medicaid-Newsletter-Winter-2022-ES.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/NY-Medicaid-Newsletter-Winter-2022-RU.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/NY-Medicaid-Newsletter-Spring-2024-CHI.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/NY-Medicaid-Newsletter-Spring-2024-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/NY-Medicaid-Newsletter-Spring-2024-ES.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/NY-Medicaid-Newsletter-Spring-2025-RU.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/WA-Medicaid-Newsletter-Fall-2022-CHI.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 3,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/WA-Medicaid-Newsletter-Fall-2022-CHI.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/WA-Medicaid-Newsletter-Fall-2022-KO.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/WA-Medicaid-Newsletter-Fall-2022-RU.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2021/spring/KS-CHIP-Newsletter-Spring-2021-EN.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2021/spring/KS-CHIP-Newsletter-Spring-2021-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2021/spring/KS-Senior-Newsletter-Spring-2021-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/RI-Medicaid-Newsletter-Fall-2022-EN.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/RI-Medicaid-Newsletter-Fall-2022-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/WA-Medicaid-Newsletter-Fall-2022-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/spring/MO-AMC-Medicaid-Newsletter-Spring-2022-EN.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/spring/MO-AMC-Medicaid-Newsletter-Spring-2022-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/spring/VA-ABD-Newsletter-Spring-2022-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/MS-CHIP-Newsletter-Summer-2022-EN.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/MS-CHIP-Newsletter-Summer-2022-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/MS-Medicaid-Newsletter-Summer-2022-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/AZ-Medicaid-Newsletter-Spring-2023-EN.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/AZ-Medicaid-Newsletter-Spring-2023-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/TN-Chip-Newsletter-Spring-2023-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/MI-Medicaid-Newsletter-Spring-2023-EN.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/MI-Medicaid-Newsletter-Spring-2023-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/TN-Medicaid-Newsletter-Spring-2023-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/fall/HI-Medicaid-Newsletter-Fall-2024-CHI.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/fall/HI-Medicaid-Newsletter-Fall-2024-CHI.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/fall/HI-Medicaid-Newsletter-Fall-2024-KO.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/AZ-ABD-Newsletter-Spring-2024-ES.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/AZ-ABD-Newsletter-Spring-2024-ES.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/AZ-Medicaid-Newsletter-Spring-2024-ES.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/TX-ABD-Newsletter-Spring-2024-EN.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/TX-ABD-Newsletter-Spring-2024-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/TX-Medicaid-Newsletter-Spring-2024-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/AZ-ABD-Newsletter-Summer-2024-EN.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/AZ-ABD-Newsletter-Summer-2024-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/AZ-DD-Newsletter-Summer-2024-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/AZ-ABD-Newsletter-Summer-2024-ES.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/AZ-ABD-Newsletter-Summer-2024-ES.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/AZ-DD-Newsletter-Summer-2024-ES.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/HI-Medicaid-Newsletter-Summer-2024-CHI.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/HI-Medicaid-Newsletter-Summer-2024-CHI.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/HI-Medicaid-Newsletter-Summer-2024-KO.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/fall/MD-Medicaid-Newsletter-Fall-2025-EN.pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/fall/MD-Medicaid-Newsletter-Fall-2025-EN.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/fall/MD-Medicaid-Newsletter-Fall-2025-ES.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/AZ-ABD-Newsletter-Spring-2025-EN.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/AZ-ABD-Newsletter-Spring-2025-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/AZ-DD-Newsletter-Spring-2025-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/AZ-ABD-Newsletter-Spring-2025-ES.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/AZ-ABD-Newsletter-Spring-2025-ES.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/AZ-DD-Newsletter-Spring-2025-ES.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/WA-Medicaid-Newsletter-Spring-2025-CHI.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/WA-Medicaid-Newsletter-Spring-2025-CHI.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/WA-Medicaid-Newsletter-Spring-2025-KO.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/summer/NY-Medicaid-Newsletter-Summer-2026-EN.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/summer/NY-Medicaid-Newsletter-Summer-2026-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/summer/NY-Medicaid-Newsletter-Summer-2026-ES.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/KS-membernewsletter-winter2013-SP.pdf",
+   "pages": 6,
+   "words": 2880,
+   "shingles": 2783,
+   "tables": 0,
+   "shingle_hash": "b398ed57a67df298",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/KS-membernewsletter-winter2013.pdf",
+   "pages": 6,
+   "words": 2437,
+   "shingles": 2393,
+   "tables": 0,
+   "shingle_hash": "4aac9939788829ac",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/Summer-2013-Newsletter-KS-CAID-EN.pdf",
+   "pages": 4,
+   "words": 1414,
+   "shingles": 1400,
+   "tables": 0,
+   "shingle_hash": "e65a7683eeff4373",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/Summer-2013-Newsletter-KS-CAID-SP.pdf",
+   "pages": 4,
+   "words": 1720,
+   "shingles": 1700,
+   "tables": 0,
+   "shingle_hash": "4b706624c3d5ff52",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/newsletters/KS_CAID_Spring_2014_Newsletter_EN.pdf",
+   "pages": 4,
+   "words": 1507,
+   "shingles": 1449,
+   "tables": 1,
+   "shingle_hash": "e080f7c7856324a4",
+   "table_hash": "b1ceaf695417b674"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/newsletters/KS_CAID_Spring_2014_Newsletter_SP.pdf",
+   "pages": 4,
+   "words": 1896,
+   "shingles": 1798,
+   "tables": 1,
+   "shingle_hash": "86d833e95b6eadce",
+   "table_hash": "0b651c71c7c8a07a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/newsletters/KS_Medicaid_Newsletter_Winter_2014_EN.pdf",
+   "pages": 4,
+   "words": 1542,
+   "shingles": 1517,
+   "tables": 0,
+   "shingle_hash": "d76bbfb0ed8ea9e1",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2014/KS-Medicaid-Newsletter-Fall-2014-ES.pdf",
+   "pages": 4,
+   "words": 1778,
+   "shingles": 1753,
+   "tables": 0,
+   "shingle_hash": "afabb4d68bbdab66",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2014/KS-Medicaid-Newsletter-Fall-2014.pdf",
+   "pages": 4,
+   "words": 1416,
+   "shingles": 1395,
+   "tables": 0,
+   "shingle_hash": "510b59e136609d94",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2014/KS-Medicaid-Newsletter-Summer-2014-EN.pdf",
+   "pages": 4,
+   "words": 1485,
+   "shingles": 1469,
+   "tables": 1,
+   "shingle_hash": "cb09346a523fd431",
+   "table_hash": "a39715512d690839"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2014/KS-Medicaid-Newsletter-Summer-2014-ES.pdf",
+   "pages": 4,
+   "words": 1856,
+   "shingles": 1812,
+   "tables": 1,
+   "shingle_hash": "2f6c409352950030",
+   "table_hash": "1630c20af22f6cea"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2015/KS_ABD_Newsletter_Winter_2015_EN.pdf",
+   "pages": 4,
+   "words": 1390,
+   "shingles": 1362,
+   "tables": 0,
+   "shingle_hash": "51bd5e4dab848364",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2015/KS_ABD_Newsletter_Winter_2015_ES.pdf",
+   "pages": 4,
+   "words": 1690,
+   "shingles": 1630,
+   "tables": 0,
+   "shingle_hash": "75de005582752d5e",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2015/spring/KS-Medicaid-Newsletter-Spring-2015-EN.pdf",
+   "pages": 4,
+   "words": 1553,
+   "shingles": 1536,
+   "tables": 0,
+   "shingle_hash": "34fac6df03f1c0b0",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2017/fall/KS-CHIP-Newsletter-Fall-2017-EN.pdf",
+   "pages": 4,
+   "words": 1338,
+   "shingles": 1291,
+   "tables": 1,
+   "shingle_hash": "36435192a312082f",
+   "table_hash": "a4110890fbe11669"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2017/fall/KS-Medicaid-Newsletter-Fall-2017-ES.pdf",
+   "pages": 4,
+   "words": 1659,
+   "shingles": 1593,
+   "tables": 1,
+   "shingle_hash": "b0343dc3dc47c49d",
+   "table_hash": "69b5198a020c99b3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2017/spring/KS-Senior-Newsletter-Spring-2017-EN.pdf",
+   "pages": 4,
+   "words": 1457,
+   "shingles": 1437,
+   "tables": 0,
+   "shingle_hash": "b586bd016dee2fee",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2017/summer/KS-CHIP-Newsletter-Summer-2017-EN.pdf",
+   "pages": 4,
+   "words": 1215,
+   "shingles": 1205,
+   "tables": 0,
+   "shingle_hash": "af2a528c627c2322",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2017/summer/KS-CHIP-Newsletter-Summer-2017-ES.pdf",
+   "pages": 4,
+   "words": 1479,
+   "shingles": 1460,
+   "tables": 0,
+   "shingle_hash": "8107442fafc12dc0",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2017/summer/KS-Medicaid-Newsletter-Summer-2017-EN.pdf",
+   "pages": 4,
+   "words": 1355,
+   "shingles": 1334,
+   "tables": 0,
+   "shingle_hash": "85209c4a7d737052",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2017/summer/KS-Senior-Newsletter-Summer-2017-EN.pdf",
+   "pages": 4,
+   "words": 1329,
+   "shingles": 1301,
+   "tables": 0,
+   "shingle_hash": "0aa6af5245c3913a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2017/winter/KS-ABD-Newsletter-Winter-2017-EN.pdf",
+   "pages": 4,
+   "words": 1550,
+   "shingles": 1509,
+   "tables": 0,
+   "shingle_hash": "daf3c866d5b30e38",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2017/winter/KS-CHIP-Newsletter-Winter-2017-EN.pdf",
+   "pages": 4,
+   "words": 1643,
+   "shingles": 1608,
+   "tables": 0,
+   "shingle_hash": "882f99b116d276f8",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2017/winter/KS-Medicaid-Newsletter-Winter-2017-EN.pdf",
+   "pages": 4,
+   "words": 1553,
+   "shingles": 1524,
+   "tables": 0,
+   "shingle_hash": "df57da9056f7677e",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2018/Spring/KS-Medicaid-Newsletter-Spring-2018-EN.pdf",
+   "pages": 8,
+   "words": 3658,
+   "shingles": 3483,
+   "tables": 1,
+   "shingle_hash": "d4817f51e4e364c2",
+   "table_hash": "77fb0322fcecae3d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2018/fall/KS-Senior-Newsletter-Fall-2018-EN.pdf",
+   "pages": 6,
+   "words": 2114,
+   "shingles": 1943,
+   "tables": 1,
+   "shingle_hash": "08df3d8044087f21",
+   "table_hash": "c3ef71e34e3c9c23"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2018/winter/KS-CHIP-Newsletter-Winter-2018-ES.pdf",
+   "pages": 4,
+   "words": 1570,
+   "shingles": 1546,
+   "tables": 1,
+   "shingle_hash": "fa5039877f201629",
+   "table_hash": "c029800504a6fcef"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2018/winter/KS-Senior-Newsletter-Winter-2018-EN.pdf",
+   "pages": 4,
+   "words": 1405,
+   "shingles": 1378,
+   "tables": 1,
+   "shingle_hash": "0f3d499b4b1e283b",
+   "table_hash": "9a296a5c24801e43"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2018/winter/KS-Senior-Newsletter-Winter-2018-ES.pdf",
+   "pages": 4,
+   "words": 1711,
+   "shingles": 1667,
+   "tables": 1,
+   "shingle_hash": "30accdad807e8fe1",
+   "table_hash": "83365c6610f43c2a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2019/summer/KS-Senior-Newsletter-Summer-2019-EN.pdf",
+   "pages": 6,
+   "words": 2170,
+   "shingles": 1980,
+   "tables": 1,
+   "shingle_hash": "31651434d2a419c0",
+   "table_hash": "685d014c2606b505"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2020/fall/KS-Senior-Newsletter-Fall-2020-EN.pdf",
+   "pages": 7,
+   "words": 2245,
+   "shingles": 2158,
+   "tables": 2,
+   "shingle_hash": "418a79e988526bad",
+   "table_hash": "2c6d64214883c5ac"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2020/spring/KS-CHIP-Newsletter-Spring-2020-EN.pdf",
+   "pages": 9,
+   "words": 2890,
+   "shingles": 2745,
+   "tables": 0,
+   "shingle_hash": "fda3d45ff614bf84",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2020/spring/KS-Senior-Newsletter-Spring-2020-EN.pdf",
+   "pages": 9,
+   "words": 2896,
+   "shingles": 2749,
+   "tables": 0,
+   "shingle_hash": "01e5e52cad5646b8",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2020/summer/KS-CHIP-Newsletter-Summer-2020-EN.pdf",
+   "pages": 7,
+   "words": 2045,
+   "shingles": 1968,
+   "tables": 1,
+   "shingle_hash": "acf3951ba7899bb6",
+   "table_hash": "15dacbca116637bc"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2020/summer/KS-CHIP-Newsletter-Summer-2020-ES.pdf",
+   "pages": 7,
+   "words": 2408,
+   "shingles": 2305,
+   "tables": 1,
+   "shingle_hash": "6e149674425d3592",
+   "table_hash": "152ea10e975a0096"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2020/summer/KS-Senior-Newsletter-Summer-2020-EN.pdf",
+   "pages": 7,
+   "words": 2068,
+   "shingles": 1972,
+   "tables": 0,
+   "shingle_hash": "e1522022d6e082a5",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2020/summer/KS-Senior-Newsletter-Summer-2020-ES.pdf",
+   "pages": 7,
+   "words": 2424,
+   "shingles": 2276,
+   "tables": 1,
+   "shingle_hash": "2826e35ca2893c26",
+   "table_hash": "255ea7f644b4d1d8"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2020/winter/KS-CHIP-Newsletter-Winter-2020-EN.pdf",
+   "pages": 5,
+   "words": 1609,
+   "shingles": 1515,
+   "tables": 0,
+   "shingle_hash": "c6046c852fd4e67d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2020/winter/KS-Senior-Newsletter-Winter-2020-EN.pdf",
+   "pages": 5,
+   "words": 1479,
+   "shingles": 1379,
+   "tables": 2,
+   "shingle_hash": "6180751652d3b117",
+   "table_hash": "e153bdbfc881c506"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2020/winter/KS-Senior-Newsletter-Winter-2020-ES.pdf",
+   "pages": 5,
+   "words": 1751,
+   "shingles": 1607,
+   "tables": 2,
+   "shingle_hash": "3017ce523d636c32",
+   "table_hash": "0be362dac3e29fd4"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2021/spring/KS-CHIP-Newsletter-Spring-2021-EN.pdf",
+   "pages": 8,
+   "words": 2305,
+   "shingles": 2168,
+   "tables": 2,
+   "shingle_hash": "37932270fdec8bce",
+   "table_hash": "0284fdc16ad94be0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2021/spring/KS-Senior-Newsletter-Spring-2021-EN.pdf",
+   "pages": 8,
+   "words": 2305,
+   "shingles": 2168,
+   "tables": 2,
+   "shingle_hash": "c85aaea23a949c78",
+   "table_hash": "0284fdc16ad94be0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2021/winter/KS-CHIP-Newsletter-Winter-2021-EN.pdf",
+   "pages": 8,
+   "words": 2107,
+   "shingles": 2019,
+   "tables": 0,
+   "shingle_hash": "027c39ff2c5272d5",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2021/winter/KS-CHIP-Newsletter-Winter-2021-ES.pdf",
+   "pages": 8,
+   "words": 2393,
+   "shingles": 2280,
+   "tables": 0,
+   "shingle_hash": "136fe147e43d01ac",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2021/winter/KS-Senior-Newsletter-Winter-2021-EN.pdf",
+   "pages": 8,
+   "words": 2059,
+   "shingles": 1965,
+   "tables": 1,
+   "shingle_hash": "85afd4910a1899bd",
+   "table_hash": "9339e0c3a9f5ac74"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2021/winter/KS-Senior-Newsletter-Winter-2021-ES.pdf",
+   "pages": 8,
+   "words": 2336,
+   "shingles": 2220,
+   "tables": 1,
+   "shingle_hash": "17e008be56acee24",
+   "table_hash": "b534b5c0c409124f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/HI-Medicaid-Newsletter-Fall-2022-CHI.pdf",
+   "pages": 6,
+   "words": 790,
+   "shingles": 758,
+   "tables": 1,
+   "shingle_hash": "8ae2dc08275cd654",
+   "table_hash": "13da7a5c43b949f6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/HI-Medicaid-Newsletter-Fall-2022-EN.pdf",
+   "pages": 6,
+   "words": 1840,
+   "shingles": 1806,
+   "tables": 1,
+   "shingle_hash": "e86e9a98676a74b4",
+   "table_hash": "9674dc38a7a0732e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/KS-ABD-Newsletter-Fall-2022-EN.pdf",
+   "pages": 6,
+   "words": 1617,
+   "shingles": 1530,
+   "tables": 1,
+   "shingle_hash": "636c76a1b7757bff",
+   "table_hash": "c7b29762ddf10203"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/KS-ABD-Newsletter-Fall-2022-ES.pdf",
+   "pages": 6,
+   "words": 1869,
+   "shingles": 1768,
+   "tables": 0,
+   "shingle_hash": "c58e999f4070fb3d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/KS-CHIP-Newsletter-Fall-2022-EN.pdf",
+   "pages": 6,
+   "words": 1606,
+   "shingles": 1520,
+   "tables": 1,
+   "shingle_hash": "4103a22c156e4bea",
+   "table_hash": "b903d766352236ca"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/KS-CHIP-Newsletter-Fall-2022-ES.pdf",
+   "pages": 6,
+   "words": 1866,
+   "shingles": 1761,
+   "tables": 0,
+   "shingle_hash": "7ce1d21cd5aa4a7c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/KY-Medicaid-Newsletter-Fall-2022-EN.pdf",
+   "pages": 7,
+   "words": 1963,
+   "shingles": 1891,
+   "tables": 1,
+   "shingle_hash": "309289c04a37aff2",
+   "table_hash": "7542845a71a3b5d7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/NY-Medicaid-Newsletter-Fall-2022-ES.pdf",
+   "pages": 6,
+   "words": 1856,
+   "shingles": 1769,
+   "tables": 1,
+   "shingle_hash": "1c07d2d16265247c",
+   "table_hash": "d0a4b2e8bd112d69"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/PA-Medicaid-Newsletter-Fall-2022-EN.pdf",
+   "pages": 6,
+   "words": 1823,
+   "shingles": 1646,
+   "tables": 4,
+   "shingle_hash": "cf1861dfce629e15",
+   "table_hash": "a046a98286909205"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/RI-Medicaid-Newsletter-Fall-2022-EN.pdf",
+   "pages": 6,
+   "words": 1497,
+   "shingles": 1422,
+   "tables": 1,
+   "shingle_hash": "0faf2ac5b11dfe44",
+   "table_hash": "d2dd1db4d468b2e7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/RI-Medicaid-Newsletter-Fall-2022-ES.pdf",
+   "pages": 6,
+   "words": 1739,
+   "shingles": 1651,
+   "tables": 0,
+   "shingle_hash": "b1a4a6fee3ed668c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/RI-Medicaid-Newsletter-Fall-2022-PO.pdf",
+   "pages": 6,
+   "words": 1722,
+   "shingles": 1631,
+   "tables": 0,
+   "shingle_hash": "f9c9b5bca58a57f9",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/TN-Chip-Newsletter-Fall-2022-EN.pdf",
+   "pages": 5,
+   "words": 1254,
+   "shingles": 1205,
+   "tables": 1,
+   "shingle_hash": "2a373d8df4c0018a",
+   "table_hash": "2c5e88c19b582cc6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/WA-Medicaid-Newsletter-Fall-2022-CHI.pdf",
+   "pages": 7,
+   "words": 828,
+   "shingles": 737,
+   "tables": 1,
+   "shingle_hash": "f7decb037f4e6c1e",
+   "table_hash": "83095ad5734358d0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/WA-Medicaid-Newsletter-Fall-2022-EN.pdf",
+   "pages": 7,
+   "words": 1720,
+   "shingles": 1616,
+   "tables": 1,
+   "shingle_hash": "681e2ec867c896b8",
+   "table_hash": "d2dd1db4d468b2e7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/WA-Medicaid-Newsletter-Fall-2022-ES.pdf",
+   "pages": 7,
+   "words": 2001,
+   "shingles": 1871,
+   "tables": 0,
+   "shingle_hash": "2f7e99794241610c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/WA-Medicaid-Newsletter-Fall-2022-KO.pdf",
+   "pages": 7,
+   "words": 841,
+   "shingles": 752,
+   "tables": 1,
+   "shingle_hash": "48fa6865cbc30a48",
+   "table_hash": "83095ad5734358d0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/WA-Medicaid-Newsletter-Fall-2022-RU.pdf",
+   "pages": 7,
+   "words": 827,
+   "shingles": 740,
+   "tables": 1,
+   "shingle_hash": "69fedd80003de362",
+   "table_hash": "83095ad5734358d0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/WA-Medicaid-Newsletter-Fall-2022-VT.pdf",
+   "pages": 7,
+   "words": 3225,
+   "shingles": 2760,
+   "tables": 0,
+   "shingle_hash": "2dbd3ec55937a5a6",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/spring/MO-AMC-Medicaid-Newsletter-Spring-2022-EN.pdf",
+   "pages": 10,
+   "words": 2576,
+   "shingles": 2446,
+   "tables": 1,
+   "shingle_hash": "337af1090b44dc97",
+   "table_hash": "8b9adda7a4cc4cd1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/spring/NY-Medicaid-Newsletter-Spring-2022-CHI.pdf",
+   "pages": 8,
+   "words": 842,
+   "shingles": 779,
+   "tables": 1,
+   "shingle_hash": "84cea5a3c97358b4",
+   "table_hash": "d0a4b2e8bd112d69"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/spring/VA-ABD-Newsletter-Spring-2022-EN.pdf",
+   "pages": 10,
+   "words": 2545,
+   "shingles": 2408,
+   "tables": 1,
+   "shingle_hash": "96a8f36ef5dcb446",
+   "table_hash": "8b9adda7a4cc4cd1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/spring/WA-Medicaid-Newsletter-Spring-2022-CHI.pdf",
+   "pages": 9,
+   "words": 903,
+   "shingles": 817,
+   "tables": 0,
+   "shingle_hash": "3aba155184990633",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/HI-Medicaid-Newsletter-Summer-2022-CHI.pdf",
+   "pages": 6,
+   "words": 775,
+   "shingles": 749,
+   "tables": 1,
+   "shingle_hash": "c123c579ca30c9f1",
+   "table_hash": "dddb3add140856c2"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/MS-CHIP-Newsletter-Summer-2022-EN.pdf",
+   "pages": 8,
+   "words": 2174,
+   "shingles": 2131,
+   "tables": 2,
+   "shingle_hash": "5076a3acd46cc29c",
+   "table_hash": "3ba3f3bc2f9be637"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/MS-Medicaid-Newsletter-Summer-2022-EN.pdf",
+   "pages": 8,
+   "words": 2244,
+   "shingles": 2164,
+   "tables": 2,
+   "shingle_hash": "e2a266b8ceff460e",
+   "table_hash": "3ba3f3bc2f9be637"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/PA-Medicaid-Newsletter-Summer-2022-EN.pdf",
+   "pages": 6,
+   "words": 1960,
+   "shingles": 1800,
+   "tables": 2,
+   "shingle_hash": "c49b298655c10749",
+   "table_hash": "d211c66f0d3b386a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/PA-Medicaid-Newsletter-Summer-2022-ES.pdf",
+   "pages": 6,
+   "words": 2398,
+   "shingles": 2200,
+   "tables": 2,
+   "shingle_hash": "751ef5e3a0f93a26",
+   "table_hash": "52798ff3803c1231"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/TN-Medicaid-Newsletter-Summer-2022-EN.pdf",
+   "pages": 12,
+   "words": 2753,
+   "shingles": 2654,
+   "tables": 1,
+   "shingle_hash": "73081ea60d4bc45b",
+   "table_hash": "14b313dec2259b33"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/TN-Medicaid-Newsletter-Summer-2022-ES.pdf",
+   "pages": 12,
+   "words": 3250,
+   "shingles": 3089,
+   "tables": 1,
+   "shingle_hash": "5a88b062f04d17fe",
+   "table_hash": "0e98cb52e5df499f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/summer/TX-ABD-Newsletter-Summer-2022-EN.pdf",
+   "pages": 7,
+   "words": 1619,
+   "shingles": 1568,
+   "tables": 3,
+   "shingle_hash": "9d7dabd988e7ee72",
+   "table_hash": "33b6b2e1cd52981b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/AZ-DD-Newsletter-Winter-2022-EN.pdf",
+   "pages": 10,
+   "words": 3408,
+   "shingles": 3063,
+   "tables": 0,
+   "shingle_hash": "252d539812f3b6f2",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/KS-CHIP-Newsletter-Winter-2022-EN.pdf",
+   "pages": 6,
+   "words": 1709,
+   "shingles": 1631,
+   "tables": 0,
+   "shingle_hash": "3a01c82a3338e2fb",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/KS-CHIP-Newsletter-Winter-2022-ES.pdf",
+   "pages": 6,
+   "words": 2000,
+   "shingles": 1904,
+   "tables": 1,
+   "shingle_hash": "950a49b47d829def",
+   "table_hash": "c466eb6549a6103b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/KS-Senior-Newsletter-Winter-2022-EN.pdf",
+   "pages": 6,
+   "words": 1578,
+   "shingles": 1499,
+   "tables": 0,
+   "shingle_hash": "a174bc9f67eea69c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/KS-Senior-Newsletter-Winter-2022-ES.pdf",
+   "pages": 6,
+   "words": 1834,
+   "shingles": 1728,
+   "tables": 0,
+   "shingle_hash": "fafe2b8623fcae84",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/MD-Medicaid-Newsletter-Winter-2022-EN.pdf",
+   "pages": 5,
+   "words": 1323,
+   "shingles": 1297,
+   "tables": 0,
+   "shingle_hash": "357cb93d7d375ca7",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/MI-Medicaid-Newsletter-Winter-2022-EN.pdf",
+   "pages": 6,
+   "words": 1677,
+   "shingles": 1577,
+   "tables": 0,
+   "shingle_hash": "f079403393866091",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/NY-Medicaid-Newsletter-Winter-2022-CHI.pdf",
+   "pages": 6,
+   "words": 759,
+   "shingles": 695,
+   "tables": 1,
+   "shingle_hash": "5db98be320263854",
+   "table_hash": "d0a4b2e8bd112d69"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/NY-Medicaid-Newsletter-Winter-2022-EN.pdf",
+   "pages": 6,
+   "words": 1740,
+   "shingles": 1670,
+   "tables": 1,
+   "shingle_hash": "cc94418a302f1761",
+   "table_hash": "d0a4b2e8bd112d69"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/NY-Medicaid-Newsletter-Winter-2022-ES.pdf",
+   "pages": 6,
+   "words": 1974,
+   "shingles": 1897,
+   "tables": 1,
+   "shingle_hash": "f1ecfe66a59ef261",
+   "table_hash": "d0a4b2e8bd112d69"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/NY-Medicaid-Newsletter-Winter-2022-RU.pdf",
+   "pages": 6,
+   "words": 755,
+   "shingles": 689,
+   "tables": 1,
+   "shingle_hash": "eed162958c2eaf24",
+   "table_hash": "d0a4b2e8bd112d69"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/OH-Medicaid-Newsletter-Winter-2022-EN.pdf",
+   "pages": 5,
+   "words": 1368,
+   "shingles": 1351,
+   "tables": 0,
+   "shingle_hash": "5a6a215528a208a7",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/PA-Medicaid-Newsletter-Winter-2022-EN.pdf",
+   "pages": 6,
+   "words": 1831,
+   "shingles": 1670,
+   "tables": 0,
+   "shingle_hash": "e505f6f9d703f90e",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/winter/WA-Medicaid-Newsletter-Winter-2022-CHI.pdf",
+   "pages": 7,
+   "words": 828,
+   "shingles": 738,
+   "tables": 0,
+   "shingle_hash": "02c7f33801dcbb72",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/fall/MI-Medicaid-Newsletter-Fall-2023-EN.pdf",
+   "pages": 6,
+   "words": 1664,
+   "shingles": 1556,
+   "tables": 1,
+   "shingle_hash": "941c79c965799a00",
+   "table_hash": "c6a4b467633e2947"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/fall/PA-Medicaid-Newsletter-Fall-2023-EN.pdf",
+   "pages": 6,
+   "words": 2046,
+   "shingles": 1856,
+   "tables": 1,
+   "shingle_hash": "01e65f7e324ff3ae",
+   "table_hash": "bade3e3c05e53edf"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/fall/PA-Medicaid-Newsletter-Fall-2023-ES.pdf",
+   "pages": 6,
+   "words": 2381,
+   "shingles": 2198,
+   "tables": 2,
+   "shingle_hash": "c5be76a1457edd5a",
+   "table_hash": "67062ac52e4e8aed"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/AZ-Medicaid-Newsletter-Spring-2023-EN.pdf",
+   "pages": 9,
+   "words": 2588,
+   "shingles": 2426,
+   "tables": 1,
+   "shingle_hash": "b0b3e2693b716317",
+   "table_hash": "79f45e03062b814f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/AZ-Medicaid-Newsletter-Spring-2023-ES.pdf",
+   "pages": 9,
+   "words": 3086,
+   "shingles": 2845,
+   "tables": 0,
+   "shingle_hash": "9e68fa9560050036",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/FL-Medicaid-Newsletter-Spring-2023-CRE.pdf",
+   "pages": 9,
+   "words": 2818,
+   "shingles": 2701,
+   "tables": 2,
+   "shingle_hash": "38d245da7c81cd68",
+   "table_hash": "a160d34f8ea01c15"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/FL-Medicaid-Newsletter-Spring-2023-EN.pdf",
+   "pages": 9,
+   "words": 2365,
+   "shingles": 2273,
+   "tables": 2,
+   "shingle_hash": "4ee1fcff69694f50",
+   "table_hash": "93637b87e01e1c95"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/HI-Medicaid-Newsletter-Spring-2023-CHI.pdf",
+   "pages": 8,
+   "words": 788,
+   "shingles": 764,
+   "tables": 1,
+   "shingle_hash": "3e8d8039558de0cb",
+   "table_hash": "41dfccacae9f74d5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/MI-Medicaid-Newsletter-Spring-2023-EN.pdf",
+   "pages": 10,
+   "words": 2747,
+   "shingles": 2543,
+   "tables": 1,
+   "shingle_hash": "c91c7e261a54e733",
+   "table_hash": "a45411a60ca65074"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/MO-Medicaid-Newsletter-Spring-2023-EN.pdf",
+   "pages": 10,
+   "words": 2322,
+   "shingles": 2199,
+   "tables": 0,
+   "shingle_hash": "fa5e14dea3992927",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/NJ-Medicaid-Newsletter-Spring-2023-ES.pdf",
+   "pages": 9,
+   "words": 3133,
+   "shingles": 2894,
+   "tables": 0,
+   "shingle_hash": "453448526fd10d7b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/NY-Medicaid-Newsletter-Spring-2023-CHI.pdf",
+   "pages": 9,
+   "words": 1216,
+   "shingles": 1076,
+   "tables": 2,
+   "shingle_hash": "6e0cd5cbaa845cbc",
+   "table_hash": "e911df494f481289"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/OH-Medicaid-Newsletter-Spring-2023-EN.pdf",
+   "pages": 10,
+   "words": 2766,
+   "shingles": 2686,
+   "tables": 1,
+   "shingle_hash": "06f6502f93ab25ea",
+   "table_hash": "6db9bcc5eba104ed"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/OH-Medicaid-Newsletter-Spring-2023-ES.pdf",
+   "pages": 10,
+   "words": 3277,
+   "shingles": 3136,
+   "tables": 0,
+   "shingle_hash": "f7a282fb4c28c739",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/TN-Chip-Newsletter-Spring-2023-EN.pdf",
+   "pages": 9,
+   "words": 2397,
+   "shingles": 2280,
+   "tables": 1,
+   "shingle_hash": "fe42a579cd301980",
+   "table_hash": "79f45e03062b814f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/TN-Chip-Newsletter-Spring-2023-ES.pdf",
+   "pages": 9,
+   "words": 2829,
+   "shingles": 2648,
+   "tables": 1,
+   "shingle_hash": "16ca858fbae3d01d",
+   "table_hash": "ac3bd9065c4b96ab"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/TN-Medicaid-Newsletter-Spring-2023-EN.pdf",
+   "pages": 9,
+   "words": 2616,
+   "shingles": 2491,
+   "tables": 1,
+   "shingle_hash": "3e06e6145a7d1312",
+   "table_hash": "a45411a60ca65074"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/TN-Medicaid-Newsletter-Spring-2023-ES.pdf",
+   "pages": 9,
+   "words": 3102,
+   "shingles": 2892,
+   "tables": 1,
+   "shingle_hash": "001de19a1e40d770",
+   "table_hash": "ea8554c7be14e478"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/summer/KS-CHIP-Newsletter-Summer-2023-EN.pdf",
+   "pages": 6,
+   "words": 1720,
+   "shingles": 1624,
+   "tables": 2,
+   "shingle_hash": "3e07659af9035aaa",
+   "table_hash": "1a5fb4661909876c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/summer/KS-Senior-Newsletter-Summer-2023-EN.pdf",
+   "pages": 6,
+   "words": 1746,
+   "shingles": 1649,
+   "tables": 1,
+   "shingle_hash": "f17364e3430905d4",
+   "table_hash": "4c96e4e5508b2b39"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/summer/RI-Medicaid-Newsletter-Summer-2023-ES.pdf",
+   "pages": 6,
+   "words": 1685,
+   "shingles": 1604,
+   "tables": 2,
+   "shingle_hash": "a2c9a27c3bae8269",
+   "table_hash": "f84940846a64941f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/winter/KS-ABD-Newsletter-WInter-2023-EN.pdf",
+   "pages": 6,
+   "words": 1730,
+   "shingles": 1622,
+   "tables": 0,
+   "shingle_hash": "91227bedadbfae4d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/winter/KS-CHIP-Newsletter-Winter-2023-EN.pdf",
+   "pages": 6,
+   "words": 1754,
+   "shingles": 1647,
+   "tables": 0,
+   "shingle_hash": "a771fbd1ec198e38",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/winter/PA-Medicaid-Newsletter-Winter-2023-EN.pdf",
+   "pages": 6,
+   "words": 1871,
+   "shingles": 1687,
+   "tables": 1,
+   "shingle_hash": "695beffa8e63edb4",
+   "table_hash": "040b7d38b0fa4058"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/winter/PA-Medicaid-Newsletter-Winter-2023-ES.pdf",
+   "pages": 6,
+   "words": 2193,
+   "shingles": 2017,
+   "tables": 0,
+   "shingle_hash": "1aa89f4dbf685288",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/winter/RI-Medicaid-Newsletter-Winter-2023-EN.pdf",
+   "pages": 6,
+   "words": 1666,
+   "shingles": 1578,
+   "tables": 0,
+   "shingle_hash": "3f1486c3d0432de7",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/fall/AZ-DD-Newsletter-Fall-2024-EN.pdf",
+   "pages": 8,
+   "words": 2257,
+   "shingles": 2223,
+   "tables": 1,
+   "shingle_hash": "fb6f1c000474fc1b",
+   "table_hash": "f03487f16a128c02"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/fall/AZ-DD-Newsletter-Fall-2024-ES.pdf",
+   "pages": 8,
+   "words": 2745,
+   "shingles": 2687,
+   "tables": 1,
+   "shingle_hash": "2a7b026e3b5c65a3",
+   "table_hash": "df98e8e996c0d270"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/fall/HI-Medicaid-Newsletter-Fall-2024-CHI.pdf",
+   "pages": 6,
+   "words": 477,
+   "shingles": 450,
+   "tables": 1,
+   "shingle_hash": "6310027a7c7e640e",
+   "table_hash": "57388db1a0aee4e7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/fall/HI-Medicaid-Newsletter-Fall-2024-EN.pdf",
+   "pages": 6,
+   "words": 1570,
+   "shingles": 1475,
+   "tables": 1,
+   "shingle_hash": "6ead00cacdd129c9",
+   "table_hash": "9f4390aebb2486e3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/fall/HI-Medicaid-Newsletter-Fall-2024-ILO.pdf",
+   "pages": 6,
+   "words": 1866,
+   "shingles": 1760,
+   "tables": 1,
+   "shingle_hash": "852bd9c49ec2030d",
+   "table_hash": "9ba15608651baa80"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/fall/HI-Medicaid-Newsletter-Fall-2024-KO.pdf",
+   "pages": 6,
+   "words": 473,
+   "shingles": 446,
+   "tables": 1,
+   "shingle_hash": "8666f76bede7125e",
+   "table_hash": "57388db1a0aee4e7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/fall/HI-Medicaid-Newsletter-Fall-2024-VT.pdf",
+   "pages": 6,
+   "words": 3088,
+   "shingles": 2611,
+   "tables": 1,
+   "shingle_hash": "0193c3af55682d11",
+   "table_hash": "c48c55e0365aa768"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/fall/PA-Medicaid-Newsletter-Fall-2024-ES.pdf",
+   "pages": 8,
+   "words": 2644,
+   "shingles": 2521,
+   "tables": 1,
+   "shingle_hash": "56f9ca5d22a33c9a",
+   "table_hash": "6e5fb8f845c7d88f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/AZ-ABD-Newsletter-Spring-2024-EN.pdf",
+   "pages": 11,
+   "words": 2839,
+   "shingles": 2696,
+   "tables": 1,
+   "shingle_hash": "5c01fabb12f6659c",
+   "table_hash": "c014842bd1c11dc1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/AZ-ABD-Newsletter-Spring-2024-ES.pdf",
+   "pages": 11,
+   "words": 3415,
+   "shingles": 3193,
+   "tables": 1,
+   "shingle_hash": "9a3247eb8ab84f5f",
+   "table_hash": "eef3b7af0ab7ba8f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/AZ-Medicaid-Newsletter-Spring-2024-EN.pdf",
+   "pages": 11,
+   "words": 2885,
+   "shingles": 2744,
+   "tables": 0,
+   "shingle_hash": "488d14ed57d07114",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/AZ-Medicaid-Newsletter-Spring-2024-ES.pdf",
+   "pages": 11,
+   "words": 3456,
+   "shingles": 3244,
+   "tables": 1,
+   "shingle_hash": "2839b2d7f1c5a94c",
+   "table_hash": "eef3b7af0ab7ba8f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/CO-CHIP-Newsletter-Spring-2024-EN.pdf",
+   "pages": 8,
+   "words": 2171,
+   "shingles": 2079,
+   "tables": 0,
+   "shingle_hash": "54fc76d852cfa54f",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/CO-Medicaid_Newsletter-Spring-2024-EN.pdf",
+   "pages": 8,
+   "words": 2226,
+   "shingles": 2131,
+   "tables": 0,
+   "shingle_hash": "78c73b231092ccce",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/FL-Medicaid-Newsletter-Spring-2024-CRE.pdf",
+   "pages": 9,
+   "words": 2914,
+   "shingles": 2804,
+   "tables": 1,
+   "shingle_hash": "0f76fd810d8acf67",
+   "table_hash": "f5523f35e4a9a12f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/FL-Medicaid-Newsletter-Spring-2024-EN.pdf",
+   "pages": 9,
+   "words": 2462,
+   "shingles": 2366,
+   "tables": 1,
+   "shingle_hash": "f7b49245d8985dc4",
+   "table_hash": "9948c97ee64e63b2"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/FL-Medicaid-Newsletter-Spring-2024-ES.pdf",
+   "pages": 9,
+   "words": 2911,
+   "shingles": 2732,
+   "tables": 3,
+   "shingle_hash": "f23a82a779d7e7c4",
+   "table_hash": "5789905d97268505"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/HI-Medicaid-Newsletter-Spring-2024-CHI.pdf",
+   "pages": 9,
+   "words": 652,
+   "shingles": 625,
+   "tables": 0,
+   "shingle_hash": "f1eae664c1901e36",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/HI-Medicaid-Newsletter-Spring-2024-EN.pdf",
+   "pages": 9,
+   "words": 2325,
+   "shingles": 2227,
+   "tables": 0,
+   "shingle_hash": "f52f0cae6d72890a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/HI-Medicaid-Newsletter-Spring-2024-KO.pdf",
+   "pages": 9,
+   "words": 660,
+   "shingles": 627,
+   "tables": 0,
+   "shingle_hash": "a48761501f9f7fa7",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/IN-ABD-Newsletter-Spring-2024-EN.pdf",
+   "pages": 8,
+   "words": 2286,
+   "shingles": 2172,
+   "tables": 0,
+   "shingle_hash": "8b654b25db80732d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/KS-ABD-Newsletter-Spring-2024-EN.pdf",
+   "pages": 8,
+   "words": 2279,
+   "shingles": 2124,
+   "tables": 0,
+   "shingle_hash": "caa15fdd81f79eaf",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/KS-CHIP-Newsletter-Spring-2024-EN.pdf",
+   "pages": 8,
+   "words": 2302,
+   "shingles": 2149,
+   "tables": 0,
+   "shingle_hash": "e377247d0330ff2c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/KY-Medicaid-Newsletter-Spring-2024-EN.pdf",
+   "pages": 8,
+   "words": 2362,
+   "shingles": 2268,
+   "tables": 0,
+   "shingle_hash": "93ae72ade10f5fdb",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/LA-Medicaid-Newsletter-Spring-2024-EN.pdf",
+   "pages": 9,
+   "words": 2343,
+   "shingles": 2192,
+   "tables": 0,
+   "shingle_hash": "700de63a9f539ff2",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/MD-Medicaid-Newsletter-Spring-2024-EN.pdf",
+   "pages": 6,
+   "words": 1959,
+   "shingles": 1848,
+   "tables": 0,
+   "shingle_hash": "abaf3fd3b3f32e65",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/MI-Medicaid-Newsletter-Spring-2024-EN.pdf",
+   "pages": 10,
+   "words": 2775,
+   "shingles": 2584,
+   "tables": 0,
+   "shingle_hash": "3b48e205c1ee2d29",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/MS-Medicaid-Newsletter-Spring-2024-EN.pdf",
+   "pages": 11,
+   "words": 2819,
+   "shingles": 2639,
+   "tables": 0,
+   "shingle_hash": "178c3de82a9eb711",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/NY-Medicaid-Newsletter-Spring-2024-CHI.pdf",
+   "pages": 10,
+   "words": 1011,
+   "shingles": 931,
+   "tables": 1,
+   "shingle_hash": "621d553ac78ce7a2",
+   "table_hash": "d0a4b2e8bd112d69"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/NY-Medicaid-Newsletter-Spring-2024-EN.pdf",
+   "pages": 10,
+   "words": 2544,
+   "shingles": 2421,
+   "tables": 1,
+   "shingle_hash": "d16a2b06d3113d12",
+   "table_hash": "d0a4b2e8bd112d69"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/NY-Medicaid-Newsletter-Spring-2024-ES.pdf",
+   "pages": 10,
+   "words": 2988,
+   "shingles": 2824,
+   "tables": 1,
+   "shingle_hash": "3de216c7d2f44a46",
+   "table_hash": "d0a4b2e8bd112d69"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/NY-Medicaid-Newsletter-Spring-2024-RU.pdf",
+   "pages": 10,
+   "words": 1006,
+   "shingles": 926,
+   "tables": 2,
+   "shingle_hash": "e9f3717ae245a90d",
+   "table_hash": "55a2d39277136026"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/PA-Medicaid-Newsletter-Spring-2024-EN.pdf",
+   "pages": 10,
+   "words": 2998,
+   "shingles": 2769,
+   "tables": 0,
+   "shingle_hash": "0f9cfc7da6121727",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/PA-Medicaid-Newsletter-Spring-2024-ES.pdf",
+   "pages": 10,
+   "words": 3577,
+   "shingles": 3286,
+   "tables": 2,
+   "shingle_hash": "ca2c4e05b7922b28",
+   "table_hash": "da1cd04d238b896a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/RI-Medicaid-Newsletter-Spring-2024-EN.pdf",
+   "pages": 8,
+   "words": 2254,
+   "shingles": 2105,
+   "tables": 0,
+   "shingle_hash": "5d833946b244fe21",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/TN-Chip-Newsletter-Spring-2024-AR.pdf",
+   "pages": 9,
+   "words": 666,
+   "shingles": 630,
+   "tables": 1,
+   "shingle_hash": "ef7cdc9e9e6285fb",
+   "table_hash": "009f480b91a15b61"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/TN-Chip-Newsletter-Spring-2024-EN.pdf",
+   "pages": 9,
+   "words": 2300,
+   "shingles": 2185,
+   "tables": 0,
+   "shingle_hash": "712af721e736c0a2",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/TN-Medicaid-Newsletter-Spring-2024-EN.pdf",
+   "pages": 11,
+   "words": 3018,
+   "shingles": 2903,
+   "tables": 1,
+   "shingle_hash": "bc74157bd1338e1a",
+   "table_hash": "78e10d76a1683975"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/TX-ABD-Newsletter-Spring-2024-EN.pdf",
+   "pages": 9,
+   "words": 2335,
+   "shingles": 2219,
+   "tables": 2,
+   "shingle_hash": "b426e8a2682611c9",
+   "table_hash": "9048900cc7f96dd7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/TX-Medicaid-Newsletter-Spring-2024-EN.pdf",
+   "pages": 9,
+   "words": 2408,
+   "shingles": 2280,
+   "tables": 2,
+   "shingle_hash": "c0a6b2794c0aec48",
+   "table_hash": "9048900cc7f96dd7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/WI-Medicaid-Newsletter-Spring-2024-EN.pdf",
+   "pages": 10,
+   "words": 2548,
+   "shingles": 2368,
+   "tables": 0,
+   "shingle_hash": "5d526bf4870ebf52",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/WI-Medicaid-Newsletter-Spring-2024-ES.pdf",
+   "pages": 10,
+   "words": 2983,
+   "shingles": 2743,
+   "tables": 1,
+   "shingle_hash": "c31f5e4973b3cde4",
+   "table_hash": "c0c60517dcf4ef96"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/AZ-ABD-Newsletter-Summer-2024-EN.pdf",
+   "pages": 9,
+   "words": 2152,
+   "shingles": 2080,
+   "tables": 1,
+   "shingle_hash": "d8614af66cd514e7",
+   "table_hash": "b54affe74f16e5e7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/AZ-ABD-Newsletter-Summer-2024-ES.pdf",
+   "pages": 9,
+   "words": 2790,
+   "shingles": 2662,
+   "tables": 1,
+   "shingle_hash": "d998dc93aadf053b",
+   "table_hash": "8f571413be78a96a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/AZ-DD-Newsletter-Summer-2024-EN.pdf",
+   "pages": 10,
+   "words": 2376,
+   "shingles": 2298,
+   "tables": 1,
+   "shingle_hash": "f356919d17984c66",
+   "table_hash": "b54affe74f16e5e7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/AZ-DD-Newsletter-Summer-2024-ES.pdf",
+   "pages": 10,
+   "words": 3019,
+   "shingles": 2889,
+   "tables": 1,
+   "shingle_hash": "56e74efe0a06aa9a",
+   "table_hash": "8f571413be78a96a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/HI-Medicaid-Newsletter-Summer-2024-CHI.pdf",
+   "pages": 6,
+   "words": 448,
+   "shingles": 429,
+   "tables": 1,
+   "shingle_hash": "57188aa512ab2f91",
+   "table_hash": "6368b400b3d4186c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/HI-Medicaid-Newsletter-Summer-2024-EN.pdf",
+   "pages": 6,
+   "words": 1463,
+   "shingles": 1393,
+   "tables": 1,
+   "shingle_hash": "943b87b60bc1539e",
+   "table_hash": "6a8b58ade924694b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/HI-Medicaid-Newsletter-Summer-2024-ILO.pdf",
+   "pages": 6,
+   "words": 1697,
+   "shingles": 1596,
+   "tables": 2,
+   "shingle_hash": "6d9887da8b78128b",
+   "table_hash": "80bd144337cc9689"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/HI-Medicaid-Newsletter-Summer-2024-KO.pdf",
+   "pages": 6,
+   "words": 468,
+   "shingles": 451,
+   "tables": 1,
+   "shingle_hash": "b7744e98b0566734",
+   "table_hash": "6368b400b3d4186c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/HI-Medicaid-Newsletter-Summer-2024-VT.pdf",
+   "pages": 6,
+   "words": 3030,
+   "shingles": 2641,
+   "tables": 1,
+   "shingle_hash": "265506ca1ac19139",
+   "table_hash": "0bac41b634896515"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/TN-Chip-Newsletter-Summer-2024-AR.pdf",
+   "pages": 11,
+   "words": 627,
+   "shingles": 585,
+   "tables": 0,
+   "shingle_hash": "2046073c5fdd0ef9",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/TN-Chip-Newsletter-Summer-2024-EN.pdf",
+   "pages": 11,
+   "words": 2190,
+   "shingles": 2122,
+   "tables": 1,
+   "shingle_hash": "9c362b5327d11a1b",
+   "table_hash": "ef5f302368bcbaa6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/TN-Chip-Newsletter-Summer-2024-ES.pdf",
+   "pages": 11,
+   "words": 2610,
+   "shingles": 2499,
+   "tables": 2,
+   "shingle_hash": "1afe0252ae166dde",
+   "table_hash": "d8e84ce15c093b45"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/TN-Medicaid-Newsletter-Summer-2024-EN.pdf",
+   "pages": 11,
+   "words": 2307,
+   "shingles": 2218,
+   "tables": 2,
+   "shingle_hash": "9a0536ed6cbb95eb",
+   "table_hash": "c17c4eed5aa6ad6d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/TN-Medicaid-Newsletter-Summer-2024-ES.pdf",
+   "pages": 11,
+   "words": 2829,
+   "shingles": 2655,
+   "tables": 2,
+   "shingle_hash": "3fe8a1e08322b6bf",
+   "table_hash": "7ecb14b22c636832"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/winter/AZ-ABD-Newsletter-Winter-2024-EN.pdf",
+   "pages": 5,
+   "words": 1536,
+   "shingles": 1480,
+   "tables": 0,
+   "shingle_hash": "11816ec80eb608cc",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/winter/AZ-DD-Newsletter-Winter-2024-EN.pdf",
+   "pages": 6,
+   "words": 1662,
+   "shingles": 1600,
+   "tables": 1,
+   "shingle_hash": "2bcc4bce78177c41",
+   "table_hash": "beac10c9130be8b6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/winter/KS-ABD-Newsletter-WInter-2024-EN.pdf",
+   "pages": 6,
+   "words": 1648,
+   "shingles": 1547,
+   "tables": 0,
+   "shingle_hash": "bd3a11870ab4722a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/winter/KS-CHIP-Newsletter-Winter-2024-EN.pdf",
+   "pages": 6,
+   "words": 1578,
+   "shingles": 1480,
+   "tables": 2,
+   "shingle_hash": "0537ff590cb2262d",
+   "table_hash": "e5b3f06095784c1c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/winter/PA-Medicaid-Newsletter-Winter-2024-EN.pdf",
+   "pages": 6,
+   "words": 2022,
+   "shingles": 1818,
+   "tables": 0,
+   "shingle_hash": "a7fb8a083e3fbfc5",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/winter/PA-Medicaid-Newsletter-Winter-2024-ES.pdf",
+   "pages": 6,
+   "words": 2426,
+   "shingles": 2182,
+   "tables": 0,
+   "shingle_hash": "58a924bbc931286b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/winter/RI-Medicaid-Newsletter-Winter-2024-EN.pdf",
+   "pages": 6,
+   "words": 1678,
+   "shingles": 1595,
+   "tables": 1,
+   "shingle_hash": "8a1fb91f6949a068",
+   "table_hash": "93244ca411bf18e4"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/fall/MD-Medicaid-Newsletter-Fall-2025-EN.pdf",
+   "pages": 14,
+   "words": 4141,
+   "shingles": 3508,
+   "tables": 2,
+   "shingle_hash": "20a7304ddb583fb3",
+   "table_hash": "580a63083e1af7a8"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/fall/MD-Medicaid-Newsletter-Fall-2025-ES.pdf",
+   "pages": 14,
+   "words": 4141,
+   "shingles": 3508,
+   "tables": 2,
+   "shingle_hash": "20a7304ddb583fb3",
+   "table_hash": "580a63083e1af7a8"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/AZ-ABD-Newsletter-Spring-2025-EN.pdf",
+   "pages": 12,
+   "words": 3087,
+   "shingles": 3000,
+   "tables": 2,
+   "shingle_hash": "f4b9d9073fc8939c",
+   "table_hash": "d2f01a02d9b17c7e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/AZ-ABD-Newsletter-Spring-2025-ES.pdf",
+   "pages": 12,
+   "words": 3781,
+   "shingles": 3575,
+   "tables": 2,
+   "shingle_hash": "b7ac3c5c487c4ff8",
+   "table_hash": "40d0952867743e11"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/AZ-DD-Newsletter-Spring-2025-EN.pdf",
+   "pages": 12,
+   "words": 3048,
+   "shingles": 2989,
+   "tables": 2,
+   "shingle_hash": "5533156bb67a73ae",
+   "table_hash": "d2f01a02d9b17c7e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/AZ-DD-Newsletter-Spring-2025-ES.pdf",
+   "pages": 12,
+   "words": 3724,
+   "shingles": 3515,
+   "tables": 2,
+   "shingle_hash": "ac6bf3d91ceec23f",
+   "table_hash": "40d0952867743e11"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/AZ-Medicaid-Newsletter-Spring-2025-EN.pdf",
+   "pages": 12,
+   "words": 3042,
+   "shingles": 2955,
+   "tables": 2,
+   "shingle_hash": "331b06fb856e0665",
+   "table_hash": "0571c2611ffd2fb1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/NY-Medicaid-Newsletter-Spring-2025-RU.pdf",
+   "pages": 10,
+   "words": 1458,
+   "shingles": 777,
+   "tables": 1,
+   "shingle_hash": "a9adb69fd05b99a6",
+   "table_hash": "d0a4b2e8bd112d69"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/WA-Medicaid-Newsletter-Spring-2025-CHI.pdf",
+   "pages": 11,
+   "words": 961,
+   "shingles": 923,
+   "tables": 1,
+   "shingle_hash": "46ba50072ffafd19",
+   "table_hash": "a59e3309564a4a8d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/WA-Medicaid-Newsletter-Spring-2025-EN.pdf",
+   "pages": 11,
+   "words": 2644,
+   "shingles": 2568,
+   "tables": 1,
+   "shingle_hash": "8ed0ffd4b52cddfc",
+   "table_hash": "25ebb6d9afdc2a00"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/WA-Medicaid-Newsletter-Spring-2025-ES.pdf",
+   "pages": 11,
+   "words": 3175,
+   "shingles": 3016,
+   "tables": 2,
+   "shingle_hash": "af75c49483d1c644",
+   "table_hash": "862f51edcc36f68e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/WA-Medicaid-Newsletter-Spring-2025-KO.pdf",
+   "pages": 11,
+   "words": 965,
+   "shingles": 928,
+   "tables": 1,
+   "shingle_hash": "8ef5febc558cd945",
+   "table_hash": "a59e3309564a4a8d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/WA-Medicaid-Newsletter-Spring-2025-RUS.pdf",
+   "pages": 11,
+   "words": 935,
+   "shingles": 912,
+   "tables": 0,
+   "shingle_hash": "d1fa28a5bd62d38e",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/WA-Medicaid-Newsletter-Spring-2025-UKRAN.pdf",
+   "pages": 11,
+   "words": 941,
+   "shingles": 913,
+   "tables": 0,
+   "shingle_hash": "17df78ac2a2db85a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/WA-Medicaid-Newsletter-Spring-2025-VT.pdf",
+   "pages": 11,
+   "words": 5490,
+   "shingles": 4494,
+   "tables": 1,
+   "shingle_hash": "b6c0db2bf2f4d5de",
+   "table_hash": "cf613983fa39d147"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/summer/NY-Medicaid-Newsletter-Summer-2026-EN.pdf",
+   "pages": 7,
+   "words": 1376,
+   "shingles": 1328,
+   "tables": 1,
+   "shingle_hash": "d0ebb0f76f582baa",
+   "table_hash": "2160d374339e5fce"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/summer/NY-Medicaid-Newsletter-Summer-2026-ES.pdf",
+   "pages": 7,
+   "words": 1671,
+   "shingles": 1618,
+   "tables": 1,
+   "shingle_hash": "7cbf5f83f32b9a0e",
+   "table_hash": "2160d374339e5fce"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/winter/MO-Medicaid-Newsletter-Winter-2026-EN.pdf",
+   "pages": 11,
+   "words": 2488,
+   "shingles": 2133,
+   "tables": 2,
+   "shingle_hash": "33edef34b9d10b7d",
+   "table_hash": "3dfb65f9dde4000f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/winter/MO-Medicaid-Newsletter-Winter-2026-ES.pdf",
+   "pages": 11,
+   "words": 2851,
+   "shingles": 2722,
+   "tables": 1,
+   "shingle_hash": "d7d4011375c8e698",
+   "table_hash": "218b7033259e68d0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/winter/TN-Medicaid-Newsletter-Winter-2026-AR.pdf",
+   "pages": 16,
+   "words": 1445,
+   "shingles": 1266,
+   "tables": 4,
+   "shingle_hash": "57036164f5bf8efe",
+   "table_hash": "ad302c5769a03028"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/winter/TN-Medicaid-Newsletter-Winter-2026-EN.pdf",
+   "pages": 16,
+   "words": 3720,
+   "shingles": 3514,
+   "tables": 4,
+   "shingle_hash": "216ee86e5bd65219",
+   "table_hash": "a937d2d465918c71"
+  }
+ ]
+}

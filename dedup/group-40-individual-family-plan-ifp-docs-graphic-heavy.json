@@ -1,0 +1,58 @@
+{
+ "pdfs": 5,
+ "errors": 0,
+ "duplicate_groups": 0,
+ "duplicates_removable": 0,
+ "by_signal": {
+  "tables": 0,
+  "shingles": 0
+ },
+ "groups": [],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/2025-IFP-Plans-Contraceptives-Flyer-ES.pdf",
+   "pages": 5,
+   "words": 1724,
+   "shingles": 1678,
+   "tables": 1,
+   "shingle_hash": "5047b1de67422417",
+   "table_hash": "a93569304df416ce"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/2025-IFP-Plans-Contraceptives-Flyer.pdf",
+   "pages": 5,
+   "words": 1571,
+   "shingles": 1540,
+   "tables": 1,
+   "shingle_hash": "f455225a56aa3b67",
+   "table_hash": "c1354e5330467ac9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY26-MA-State-Contraceptives-Flyer.pdf",
+   "pages": 5,
+   "words": 1466,
+   "shingles": 1443,
+   "tables": 0,
+   "shingle_hash": "efbbe38ed53a6352",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY26-Multi-State-Contraceptives-Flyer-Spanish.pdf",
+   "pages": 5,
+   "words": 2059,
+   "shingles": 1637,
+   "tables": 0,
+   "shingle_hash": "186e1cf4907dfef3",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY26-Multi-State-Contraceptives-Flyer.pdf",
+   "pages": 5,
+   "words": 1527,
+   "shingles": 1504,
+   "tables": 0,
+   "shingle_hash": "76b1b2208f1b158e",
+   "table_hash": null
+  }
+ ]
+}

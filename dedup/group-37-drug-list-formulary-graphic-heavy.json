@@ -1,0 +1,488 @@
+{
+ "pdfs": 40,
+ "errors": 0,
+ "duplicate_groups": 2,
+ "duplicates_removable": 14,
+ "by_signal": {
+  "tables": 2,
+  "shingles": 0
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-AL.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 14,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-AL.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-AZ.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-FL.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-KS.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-LA.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-MD.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-MO.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-MS.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-OH.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-OK.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-SC.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-TN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-VA.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-WI.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-GA.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-GA.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-MI.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/PA-PDL/PA-Community-Plan-for-Families-Medicaid-PDL.pdf",
+   "pages": 67,
+   "words": 13027,
+   "shingles": 10565,
+   "tables": 49,
+   "shingle_hash": "47d9c637cdb6246b",
+   "table_hash": "4ba27530cc1917c2"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/2025-IFP-Zero-Dollar-Drug-List-Flyer-ES.pdf",
+   "pages": 9,
+   "words": 2446,
+   "shingles": 2026,
+   "tables": 5,
+   "shingle_hash": "ca23d37603e202ec",
+   "table_hash": "28e247046342716b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/2025-IFP-Zero-Dollar-Drug-List-Flyer.pdf",
+   "pages": 9,
+   "words": 2012,
+   "shingles": 1614,
+   "tables": 5,
+   "shingle_hash": "299d5e5de05641c1",
+   "table_hash": "5d47e5dbb832ab50"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-AL.pdf",
+   "pages": 21,
+   "words": 6743,
+   "shingles": 4381,
+   "tables": 1,
+   "shingle_hash": "322c51863fa5cd2f",
+   "table_hash": "2b1ed5723c5e4521"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-AZ.pdf",
+   "pages": 21,
+   "words": 6743,
+   "shingles": 4381,
+   "tables": 1,
+   "shingle_hash": "4b164d33e28d4255",
+   "table_hash": "2b1ed5723c5e4521"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-FL.pdf",
+   "pages": 23,
+   "words": 6550,
+   "shingles": 4227,
+   "tables": 1,
+   "shingle_hash": "9d19c13c46859f15",
+   "table_hash": "2b1ed5723c5e4521"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-GA.pdf",
+   "pages": 23,
+   "words": 6741,
+   "shingles": 4332,
+   "tables": 1,
+   "shingle_hash": "d63b19f45976245d",
+   "table_hash": "64abcdb3789f45d3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-KS.pdf",
+   "pages": 20,
+   "words": 6542,
+   "shingles": 4210,
+   "tables": 1,
+   "shingle_hash": "9820d646463d773c",
+   "table_hash": "2b1ed5723c5e4521"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-LA.pdf",
+   "pages": 21,
+   "words": 6477,
+   "shingles": 4212,
+   "tables": 1,
+   "shingle_hash": "486beb3363fc5eb3",
+   "table_hash": "2b1ed5723c5e4521"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-MD.pdf",
+   "pages": 21,
+   "words": 6772,
+   "shingles": 4411,
+   "tables": 1,
+   "shingle_hash": "40164e283e6ae302",
+   "table_hash": "2b1ed5723c5e4521"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-MI.pdf",
+   "pages": 23,
+   "words": 6827,
+   "shingles": 4359,
+   "tables": 1,
+   "shingle_hash": "e46ea51fe2fcafb5",
+   "table_hash": "64abcdb3789f45d3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-MO.pdf",
+   "pages": 22,
+   "words": 6691,
+   "shingles": 4297,
+   "tables": 1,
+   "shingle_hash": "2610bb1ae33d2ef4",
+   "table_hash": "2b1ed5723c5e4521"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-MS.pdf",
+   "pages": 22,
+   "words": 6691,
+   "shingles": 4297,
+   "tables": 1,
+   "shingle_hash": "b6808a263a05892d",
+   "table_hash": "2b1ed5723c5e4521"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-OH.pdf",
+   "pages": 21,
+   "words": 6743,
+   "shingles": 4381,
+   "tables": 1,
+   "shingle_hash": "6facbe03a3ce4057",
+   "table_hash": "2b1ed5723c5e4521"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-OK.pdf",
+   "pages": 22,
+   "words": 6691,
+   "shingles": 4297,
+   "tables": 1,
+   "shingle_hash": "2fdc472d4759840b",
+   "table_hash": "2b1ed5723c5e4521"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-SC.pdf",
+   "pages": 21,
+   "words": 6744,
+   "shingles": 4382,
+   "tables": 1,
+   "shingle_hash": "a18ef0e0197fb51b",
+   "table_hash": "2b1ed5723c5e4521"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-TN.pdf",
+   "pages": 22,
+   "words": 6691,
+   "shingles": 4297,
+   "tables": 1,
+   "shingle_hash": "778f3619d035d984",
+   "table_hash": "2b1ed5723c5e4521"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-VA.pdf",
+   "pages": 21,
+   "words": 6743,
+   "shingles": 4381,
+   "tables": 1,
+   "shingle_hash": "6d006846b202d0c5",
+   "table_hash": "2b1ed5723c5e4521"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-WA06052025.pdf",
+   "pages": 27,
+   "words": 6679,
+   "shingles": 4309,
+   "tables": 2,
+   "shingle_hash": "e6f9d859924cddbf",
+   "table_hash": "28e11ea9eaed0f20"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-WI.pdf",
+   "pages": 21,
+   "words": 6743,
+   "shingles": 4381,
+   "tables": 1,
+   "shingle_hash": "260b4106d0416f6c",
+   "table_hash": "2b1ed5723c5e4521"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-surest-3t-adv-jan-2027.pdf",
+   "pages": 64,
+   "words": 26176,
+   "shingles": 20875,
+   "tables": 72,
+   "shingle_hash": "bf75767a5df00736",
+   "table_hash": "c0f621fa2306c68f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-surest-3t-trad-jan-2027.pdf",
+   "pages": 60,
+   "words": 25674,
+   "shingles": 20892,
+   "tables": 66,
+   "shingle_hash": "ceaa98cec77d1390",
+   "table_hash": "a3b4d0bfeef2a537"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-surest-4t-adv-jan-2027.pdf",
+   "pages": 62,
+   "words": 26255,
+   "shingles": 20875,
+   "tables": 68,
+   "shingle_hash": "366ee0b2fc03b8ba",
+   "table_hash": "5b10a3110b6ec0e6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-surest-4t-trad-jan-2027.pdf",
+   "pages": 60,
+   "words": 25565,
+   "shingles": 20582,
+   "tables": 66,
+   "shingle_hash": "dd4ccb4a6fae1553",
+   "table_hash": "6976856b89a79b93"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/surest-advantage-3t-pdl-member-booklet-may26.pdf",
+   "pages": 62,
+   "words": 22769,
+   "shingles": 19913,
+   "tables": 69,
+   "shingle_hash": "c5ee327e89e2ec59",
+   "table_hash": "a928ae559f1bcd72"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/surest-advantage-3t-pdl-member-booklet-sept26.pdf",
+   "pages": 59,
+   "words": 23688,
+   "shingles": 21833,
+   "tables": 65,
+   "shingle_hash": "9bffc515ad822d14",
+   "table_hash": "a5053184569855af"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP-PY2025-CO-HSA-Plans-Diabetic-Supplies-flyer-ES.pdf",
+   "pages": 7,
+   "words": 1387,
+   "shingles": 1287,
+   "tables": 2,
+   "shingle_hash": "02089ed7d7924265",
+   "table_hash": "61809cf6b158e081"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP-PY2025-CO-HSA-Plans-Diabetic-Supplies-flyer.pdf",
+   "pages": 7,
+   "words": 1075,
+   "shingles": 992,
+   "tables": 0,
+   "shingle_hash": "1496380b9e1efd21",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP-PY2025-CO-Option-Plans-Diabetic-Supplies-flyer-ES.pdf",
+   "pages": 7,
+   "words": 1358,
+   "shingles": 1274,
+   "tables": 2,
+   "shingle_hash": "f09923e8a7103c3a",
+   "table_hash": "04b3820f08130d58"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP-PY2025-CO-Option-Plans-Diabetic-Supplies-flyer.pdf",
+   "pages": 7,
+   "words": 1064,
+   "shingles": 1005,
+   "tables": 0,
+   "shingle_hash": "75c54418a0757f8a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP-PY2025-Maryland-Diabetic-Supplies-flyer-ES.pdf",
+   "pages": 7,
+   "words": 1368,
+   "shingles": 1283,
+   "tables": 2,
+   "shingle_hash": "35f09a5f753a8778",
+   "table_hash": "07e7af35af9cc040"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP-PY2025-Maryland-Diabetic-Supplies-flyer.pdf",
+   "pages": 7,
+   "words": 1060,
+   "shingles": 999,
+   "tables": 0,
+   "shingle_hash": "a657e667c8eaf9e2",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP-PY2025-Multi-State-Diabetic-Supplies-flyer-ES.pdf",
+   "pages": 7,
+   "words": 1399,
+   "shingles": 1305,
+   "tables": 2,
+   "shingle_hash": "3b014e5c9db0d1cb",
+   "table_hash": "666d63acc8aaa746"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP-PY2025-Multi-State-Diabetic-Supplies-flyer.pdf",
+   "pages": 7,
+   "words": 1093,
+   "shingles": 1021,
+   "tables": 0,
+   "shingle_hash": "43d8681ea61b05b7",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP-PY26-CO-Option-Plans-Diabetic-supplies-flyer.pdf",
+   "pages": 7,
+   "words": 1136,
+   "shingles": 1079,
+   "tables": 0,
+   "shingle_hash": "445d24f41382edc0",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP-PY26-IL-Diabetic-supplies-flyer.pdf",
+   "pages": 7,
+   "words": 1094,
+   "shingles": 1043,
+   "tables": 0,
+   "shingle_hash": "2e517c40aedc62ce",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP-PY26-MA-Preventive-Meds-Zero-cost-list.pdf",
+   "pages": 8,
+   "words": 1588,
+   "shingles": 1436,
+   "tables": 0,
+   "shingle_hash": "8614a40d0bf02d85",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP-PY26-Multi-State-Diabetic-supplies-flyer.pdf",
+   "pages": 7,
+   "words": 1106,
+   "shingles": 1055,
+   "tables": 0,
+   "shingle_hash": "31642661f4f9ead1",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP-PY26-Multi-State-Preventive-Meds-Zero-cost-list.pdf",
+   "pages": 8,
+   "words": 1661,
+   "shingles": 1509,
+   "tables": 0,
+   "shingle_hash": "44c9319bc328fe21",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP-PY26-NY-Diabetic-supplies-flyer.pdf",
+   "pages": 7,
+   "words": 1096,
+   "shingles": 1038,
+   "tables": 0,
+   "shingle_hash": "5f80559564caa64c",
+   "table_hash": null
+  }
+ ]
+}

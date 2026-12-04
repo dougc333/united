@@ -1,0 +1,121 @@
+{
+ "pdfs": 12,
+ "errors": 0,
+ "duplicate_groups": 0,
+ "duplicates_removable": 0,
+ "by_signal": {
+  "tables": 0,
+  "shingles": 0
+ },
+ "groups": [],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/MI-Food-Services-Directory.pdf",
+   "pages": 2,
+   "words": 351,
+   "shingles": 322,
+   "tables": 2,
+   "shingle_hash": "5f67aa839eb384a1",
+   "table_hash": "175342995ae82e6b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AAC-Provider-List-AHCCCS_LTC.pdf",
+   "pages": 2,
+   "words": 327,
+   "shingles": 266,
+   "tables": 3,
+   "shingle_hash": "c68a959183abd9c2",
+   "table_hash": "01d7d960cf851e1c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AAC-Provider-List-DD.pdf",
+   "pages": 2,
+   "words": 454,
+   "shingles": 425,
+   "tables": 4,
+   "shingle_hash": "6d5c4934e59b612e",
+   "table_hash": "1af027a7a62df01f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-Autism-Spectrum-Disorder-Providers.pdf",
+   "pages": 94,
+   "words": 40207,
+   "shingles": 11204,
+   "tables": 1,
+   "shingle_hash": "ee38e4d18c3473d4",
+   "table_hash": "71f230753dee3aa7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-Autism-Spectrum-Treatment-Providers.pdf",
+   "pages": 92,
+   "words": 40194,
+   "shingles": 11194,
+   "tables": 0,
+   "shingle_hash": "0d732a6d4e53b1a6",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/LA-Doula-Directory.pdf",
+   "pages": 1,
+   "words": 61,
+   "shingles": 57,
+   "tables": 1,
+   "shingle_hash": "3616e4cd6b5042ac",
+   "table_hash": "fa2abeb8c7803dcb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MI-Doula-Directory.pdf",
+   "pages": 11,
+   "words": 3329,
+   "shingles": 2628,
+   "tables": 10,
+   "shingle_hash": "f3dfb54d148200cd",
+   "table_hash": "71fa5869cdbf647d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MO-DoulaDirectory.pdf",
+   "pages": 4,
+   "words": 959,
+   "shingles": 911,
+   "tables": 3,
+   "shingle_hash": "3569c4c1131a9908",
+   "table_hash": "e633af34a2b34830"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NJ_MLTSS_Provider_List_by_County.pdf",
+   "pages": 373,
+   "words": 261077,
+   "shingles": 45541,
+   "tables": 373,
+   "shingle_hash": "5831dc635f1f1dbe",
+   "table_hash": "de66ae46f4bb0bfb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Doula-directory-upstate.pdf",
+   "pages": 1,
+   "words": 704,
+   "shingles": 675,
+   "tables": 1,
+   "shingle_hash": "23a77ca0875b7efc",
+   "table_hash": "a6487b1ce384fbdf"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Doula-directory.pdf",
+   "pages": 1,
+   "words": 1241,
+   "shingles": 1160,
+   "tables": 1,
+   "shingle_hash": "2c835f368d500c05",
+   "table_hash": "9275fdd683454731"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/OH-Provider-Directory-Doula-EN.pdf",
+   "pages": 5,
+   "words": 1133,
+   "shingles": 905,
+   "tables": 4,
+   "shingle_hash": "2036b24bf916ac44",
+   "table_hash": "49e6669606c2fe55"
+  }
+ ]
+}

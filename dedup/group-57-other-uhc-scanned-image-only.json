@@ -1,0 +1,302 @@
+{
+ "pdfs": 29,
+ "errors": 0,
+ "duplicate_groups": 1,
+ "duplicates_removable": 2,
+ "by_signal": {
+  "tables": 0,
+  "shingles": 1
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/online_documents/ovation/pdf/mapd/en/2026/Deletions_MCORE_2026.pdf",
+   "signals": [
+    "shingles"
+   ],
+   "size": 3,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/online_documents/ovation/pdf/mapd/en/2026/Deletions_MCORE_2026.pdf",
+     "signals": [
+      "shingles"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/online_documents/ovation/pdf/mapd/en/2026/Deletions_MOHIO_2026.pdf",
+     "signals": [
+      "shingles"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/medicare/online_documents/ovation/pdf/mapd/en/2026/Deletions_MCORE_2026.pdf",
+     "signals": [
+      "shingles"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/images/grandparents-day/Grandparents-Activity-Passport-ES.pdf",
+   "pages": 12,
+   "words": 973,
+   "shingles": 942,
+   "tables": 2,
+   "shingle_hash": "d477555d7a06a757",
+   "table_hash": "a114f86d75d6418e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/images/grandparents-day/Grandparents-Activity-Passport.pdf",
+   "pages": 12,
+   "words": 834,
+   "shingles": 817,
+   "tables": 1,
+   "shingle_hash": "0b21c68b7b8f0958",
+   "table_hash": "748f69c07c883954"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/images/grandparents-day/Grandparents-Bookmark-Checkup-EN-ES.pdf",
+   "pages": 2,
+   "words": 26,
+   "shingles": 22,
+   "tables": 0,
+   "shingle_hash": "30a703981c201d39",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/images/grandparents-day/Grandparents-Bookmark-Dental-EN-ES.pdf",
+   "pages": 2,
+   "words": 21,
+   "shingles": 17,
+   "tables": 0,
+   "shingle_hash": "4c710a1197b59d18",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/images/grandparents-day/Grandparents-Bookmark-Exercise-EN-ES.pdf",
+   "pages": 2,
+   "words": 26,
+   "shingles": 22,
+   "tables": 0,
+   "shingle_hash": "dff17eb13b28c3be",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/images/grandparents-day/Grandparents-Bookmark-Nutrition-EN-ES.pdf",
+   "pages": 2,
+   "words": 19,
+   "shingles": 15,
+   "tables": 0,
+   "shingle_hash": "a58a96cc27f23fad",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/Coming-Soon.pdf",
+   "pages": 1,
+   "words": 2,
+   "shingles": 1,
+   "tables": 0,
+   "shingle_hash": "f5ba46db9a85c681",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/AZ-DD-InNetwork-Dental-Providers-Sedation-Services-Adult.pdf",
+   "pages": 2,
+   "words": 706,
+   "shingles": 602,
+   "tables": 1,
+   "shingle_hash": "56fe6f4328f07a89",
+   "table_hash": "eae2cf4acc6a90ed"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/AZ-LTC-InNetwork-Dental-Providers-Preventative-General-Dentistry-Child.pdf",
+   "pages": 3,
+   "words": 1111,
+   "shingles": 1018,
+   "tables": 1,
+   "shingle_hash": "00e34539438cf89c",
+   "table_hash": "58393c1cfe27b2b7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/DMR_English.pdf",
+   "pages": 4,
+   "words": 527,
+   "shingles": 481,
+   "tables": 1,
+   "shingle_hash": "441a5b98e399c12e",
+   "table_hash": "9dea336b8403314e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/AZ-Medicaid-Supplemental-Clinical-Criteria.pdf",
+   "pages": 15,
+   "words": 368,
+   "shingles": 196,
+   "tables": 1,
+   "shingle_hash": "45de5feb5bf639c9",
+   "table_hash": "324cc36840c0cb7e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL_TranPlan_HCB_Settings_Rule_CR.pdf",
+   "pages": 1,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL_TranPlan_HCB_Settings_Rule_EN.pdf",
+   "pages": 1,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL_TranPlan_HCB_Settings_Rule_ES.pdf",
+   "pages": 1,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/ID-coming-soon.pdf",
+   "pages": 1,
+   "words": 9,
+   "shingles": 5,
+   "tables": 0,
+   "shingle_hash": "9a108f91333d6443",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/LA-HurricanePrep.pdf",
+   "pages": 2,
+   "words": 524,
+   "shingles": 516,
+   "tables": 1,
+   "shingle_hash": "20ccaf07dbdf130d",
+   "table_hash": "8aba1239452bb842"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/Live%20Heart%20Smart-Session%201-Know%20Your%20Numbers.pdf",
+   "pages": 15,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/Live%20Heart%20Smart-Session%202-Walking%20Workout.pdf",
+   "pages": 8,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/Live%20Heart%20Smart-Session%203-Healthy%20Eating.pdf",
+   "pages": 8,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/NJ-Designation-of-Authorized-Representative.pdf",
+   "pages": 1,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/online_documents/ovation/pdf/mapd/en/2026/Deletions_MCORE_2026.pdf",
+   "pages": 1,
+   "words": 8,
+   "shingles": 4,
+   "tables": 0,
+   "shingle_hash": "441a40b22db9d5f0",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/online_documents/ovation/pdf/mapd/en/2026/Deletions_MOHIO_2026.pdf",
+   "pages": 1,
+   "words": 8,
+   "shingles": 4,
+   "tables": 0,
+   "shingle_hash": "441a40b22db9d5f0",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/Language-Interpreter.pdf",
+   "pages": 1,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/npp/NPP-UHC-EI-UHOne-EN.pdf",
+   "pages": 6,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/foundation/blog/newsroom/H.156_S.218%20-%20Delivering%20Access%20and%20Savings%20for%20Small%20Businesses.pdf",
+   "pages": 2,
+   "words": 27,
+   "shingles": 23,
+   "tables": 0,
+   "shingle_hash": "267064b28045d980",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/MRD/documents/medicare-education/es/Como-empezar-con-medicare.pdf",
+   "pages": 32,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/MRD/documents/medicare-education/es/Guia-sencilla-sobre-medicare.pdf",
+   "pages": 64,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/MRD/documents/medicare-education/es/conceptos-basicos-de-medicare.pdf",
+   "pages": 16,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/online_documents/ovation/pdf/mapd/en/2026/Deletions_MCORE_2026.pdf",
+   "pages": 1,
+   "words": 8,
+   "shingles": 4,
+   "tables": 0,
+   "shingle_hash": "441a40b22db9d5f0",
+   "table_hash": null
+  }
+ ]
+}

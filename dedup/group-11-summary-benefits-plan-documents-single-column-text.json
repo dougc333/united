@@ -1,0 +1,326 @@
+{
+ "pdfs": 30,
+ "errors": 0,
+ "duplicate_groups": 2,
+ "duplicates_removable": 2,
+ "by_signal": {
+  "tables": 1,
+  "shingles": 1
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI-Medicaid-ANOC-EN.pdf",
+   "signals": [
+    "shingles"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI-Medicaid-ANOC-EN.pdf",
+     "signals": [
+      "shingles"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI-Medicaid-ANOC-ES.PDF",
+     "signals": [
+      "shingles"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI_RIte_Care_Benefit_Summary_English_072013.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI_RIte_Care_Benefit_Summary_English_072013.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI_Rhody_Health_Partners_Benefit_Summary_English_072013.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/go.vivvi.com/hubfs/The-R.O.I.-of-Caregiving-Benefits_WhitePaper_Vivvi_The-Fifth-Trimester_2024.pdf",
+   "pages": 14,
+   "words": 5704,
+   "shingles": 5376,
+   "tables": 2,
+   "shingle_hash": "abaa80f807f863d1",
+   "table_hash": "fa8df5e6d94dccb4"
+  },
+  {
+   "path": "pdfs/healthlaw.org/wp-content/uploads/2024/01/2024-01-22-BixbyNHeLP-Cost-Benefit-Analysis-of-Doula-Care.pdf",
+   "pages": 16,
+   "words": 5387,
+   "shingles": 5002,
+   "tables": 4,
+   "shingle_hash": "002ef882881bae67",
+   "table_hash": "a9e75314e5fb837d"
+  },
+  {
+   "path": "pdfs/www.alz.org/getmedia/56994659-c2ce-4fb7-b916-388101aa2f62/alzheimers-dementia-medicare-benefits-outline-ts.pdf",
+   "pages": 8,
+   "words": 2356,
+   "shingles": 1982,
+   "tables": 0,
+   "shingle_hash": "9cae52c22a8882e2",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.cms.gov/Medicare/health-plans/healthplansgeninfo/downloads/supplemental_benefits_chronically_ill_hpms_042419.pdf",
+   "pages": 5,
+   "words": 2281,
+   "shingles": 2100,
+   "tables": 0,
+   "shingle_hash": "e0b7ae30caeb3ebf",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.ey.com/content/dam/ey-unified-site/ey-com/en-us/insights/insurance/documents/ey-limra-workforce-benefits-study-final-2025_page_14.pdf",
+   "pages": 1,
+   "words": 346,
+   "shingles": 341,
+   "tables": 0,
+   "shingle_hash": "af83d00c33fac0de",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.ey.com/content/dam/ey-unified-site/ey-com/en-us/insights/insurance/documents/ey-limra-workforce-benefits-study-final-2025_page_18.pdf",
+   "pages": 1,
+   "words": 345,
+   "shingles": 314,
+   "tables": 0,
+   "shingle_hash": "c940e88839e47157",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.ey.com/content/dam/ey-unified-site/ey-com/en-us/insights/insurance/documents/ey-limra-workforce-benefits-study-final-2025_page_21.pdf",
+   "pages": 1,
+   "words": 264,
+   "shingles": 256,
+   "tables": 0,
+   "shingle_hash": "c44d632588cb25d7",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.ey.com/content/dam/ey-unified-site/ey-com/en-us/insights/insurance/documents/ey-limra-workforce-benefits-study-final-2025_page_26.pdf",
+   "pages": 1,
+   "words": 221,
+   "shingles": 208,
+   "tables": 0,
+   "shingle_hash": "e5b8661d6632616c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.ey.com/content/dam/ey-unified-site/ey-com/en-us/insights/insurance/documents/ey-limra-workforce-benefits-study-final-2025_page_3.pdf",
+   "pages": 1,
+   "words": 547,
+   "shingles": 543,
+   "tables": 0,
+   "shingle_hash": "d7ebc4ff1f9a7bd9",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.medicare.gov/publications/11931-medicare-coverage-of-cancer-treatment-services.pdf",
+   "pages": 12,
+   "words": 2793,
+   "shingles": 2606,
+   "tables": 0,
+   "shingle_hash": "f6410a89ba93121c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/HI_EPSDT_Notice.pdf",
+   "pages": 1,
+   "words": 226,
+   "shingles": 217,
+   "tables": 0,
+   "shingle_hash": "27a56ab06bfbe7ab",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/NY-Medicaid-Children-Family-Support-Services-01012020.pdf",
+   "pages": 1,
+   "words": 250,
+   "shingles": 240,
+   "tables": 0,
+   "shingle_hash": "aad683c6031d42e6",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/NY-Medicaid-HarmReduction-EN.pdf",
+   "pages": 1,
+   "words": 245,
+   "shingles": 237,
+   "tables": 0,
+   "shingle_hash": "b52d2b0bbde8362f",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/NY-Medicaid-HarmReduction-ES.pdf",
+   "pages": 1,
+   "words": 316,
+   "shingles": 293,
+   "tables": 0,
+   "shingle_hash": "a77ff43cefce1b5b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/PA_Chip_Application_ES.pdf",
+   "pages": 20,
+   "words": 9258,
+   "shingles": 7301,
+   "tables": 21,
+   "shingle_hash": "821083e9a3d75f2f",
+   "table_hash": "2e8195dd6ac724b5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI-Medicaid-ANOC-EN.pdf",
+   "pages": 27,
+   "words": 8585,
+   "shingles": 7964,
+   "tables": 0,
+   "shingle_hash": "987152870081e1ba",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI-Medicaid-ANOC-ES.PDF",
+   "pages": 27,
+   "words": 8585,
+   "shingles": 7964,
+   "tables": 0,
+   "shingle_hash": "987152870081e1ba",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI-Medicaid-ANOC-PO.PDF",
+   "pages": 28,
+   "words": 10876,
+   "shingles": 9465,
+   "tables": 0,
+   "shingle_hash": "73e812ec75a87b8b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI_RIteCare_SOB_PO.pdf",
+   "pages": 8,
+   "words": 2667,
+   "shingles": 2423,
+   "tables": 4,
+   "shingle_hash": "d6738ae9285c2114",
+   "table_hash": "ffd992e4da5c41b8"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI_RIte_Care_Benefit_Summary_English_072013.pdf",
+   "pages": 6,
+   "words": 1151,
+   "shingles": 1100,
+   "tables": 1,
+   "shingle_hash": "de8b684dd4550c82",
+   "table_hash": "01d6e7f782de9490"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI_RIte_Care_Benefit_Summary_Spanish_072013.pdf",
+   "pages": 6,
+   "words": 1575,
+   "shingles": 1492,
+   "tables": 0,
+   "shingle_hash": "eabc2034997d2921",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI_Rhody_Health_Partners_ACA_Expansion_Benefit_Summary_EN.pdf",
+   "pages": 5,
+   "words": 941,
+   "shingles": 894,
+   "tables": 1,
+   "shingle_hash": "b5b70ddf3ba542c0",
+   "table_hash": "69ebe868cc4dd9aa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI_Rhody_Health_Partners_ACA_Expansion_Benefit_Summary_ES.pdf",
+   "pages": 5,
+   "words": 1323,
+   "shingles": 1251,
+   "tables": 1,
+   "shingle_hash": "3121ba9786f99fa2",
+   "table_hash": "1478d2774398ef37"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI_Rhody_Health_Partners_Benefit_Summary_English_072013.pdf",
+   "pages": 5,
+   "words": 985,
+   "shingles": 938,
+   "tables": 1,
+   "shingle_hash": "01a178a6289e1cb5",
+   "table_hash": "01d6e7f782de9490"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI_Rhody_Health_Partners_Benefit_Summary_Spanish_072013.pdf",
+   "pages": 5,
+   "words": 1344,
+   "shingles": 1270,
+   "tables": 0,
+   "shingle_hash": "4c609b006816e298",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI_Rhody_Health_Partners_SOB_PO.pdf",
+   "pages": 13,
+   "words": 3620,
+   "shingles": 1861,
+   "tables": 5,
+   "shingle_hash": "7d75276f524c1bea",
+   "table_hash": "8fb815fa81046f62"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/TX_Zika_Benefit_Notice.pdf",
+   "pages": 1,
+   "words": 370,
+   "shingles": 366,
+   "tables": 0,
+   "shingle_hash": "3b41d7d88e40e7a9",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/HI-Dental-Value-Added-Services-Benefit-Change.pdf",
+   "pages": 1,
+   "words": 124,
+   "shingles": 119,
+   "tables": 0,
+   "shingle_hash": "94c3383d8b60e6f5",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/badgercare-plus-covered-benefits-chart.pdf",
+   "pages": 5,
+   "words": 875,
+   "shingles": 787,
+   "tables": 1,
+   "shingle_hash": "30cd76875be55d59",
+   "table_hash": "0cd2543a19f56339"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/medicaid-ssi-covered-benefits-chart.pdf",
+   "pages": 5,
+   "words": 737,
+   "shingles": 670,
+   "tables": 1,
+   "shingle_hash": "5207a41d9380f60c",
+   "table_hash": "23a479c5eaeaba45"
+  }
+ ]
+}

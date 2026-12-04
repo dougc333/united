@@ -1,0 +1,263 @@
+{
+ "pdfs": 25,
+ "errors": 0,
+ "duplicate_groups": 1,
+ "duplicates_removable": 1,
+ "by_signal": {
+  "tables": 1,
+  "shingles": 1
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/images/grandparents-day/_Grandfamilies-Guide-bf469f55a7.pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/images/grandparents-day/_Grandfamilies-Guide-bf469f55a7.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/images/grandparents-day/_Grandfamilies-Guide.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/www.aapd.org/globalassets/media/policies_guidelines/bp_adoleshealth.pdf",
+   "pages": 12,
+   "words": 10375,
+   "shingles": 9612,
+   "tables": 0,
+   "shingle_hash": "1ab3877212661872",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.aoa.org/AOA/Documents/About%20the%20AOA/Get%20Involved/AOA%20Pediatric%20Guidelines%20for%20GPs%20and%20FPs%202.19.21%5B1%5D.pdf",
+   "pages": 4,
+   "words": 1725,
+   "shingles": 1693,
+   "tables": 1,
+   "shingle_hash": "4c5bd509e59fd617",
+   "table_hash": "b409194ba1370373"
+  },
+  {
+   "path": "pdfs/www.optum.com/content/dam/o4-dam/resources/pdfs/guides/isnp-nursing-home-guide.pdf",
+   "pages": 8,
+   "words": 1417,
+   "shingles": 1365,
+   "tables": 2,
+   "shingle_hash": "4aa4d6d82c78e21e",
+   "table_hash": "fa1b41eae26e52e1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/images/grandparents-day/Grandfamilies-Guide-ES.pdf",
+   "pages": 16,
+   "words": 3595,
+   "shingles": 3536,
+   "tables": 2,
+   "shingle_hash": "d9ca480fa23efaa8",
+   "table_hash": "80412054653ea8a6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/images/grandparents-day/_Grandfamilies-Guide-bf469f55a7.pdf",
+   "pages": 16,
+   "words": 3047,
+   "shingles": 3037,
+   "tables": 2,
+   "shingle_hash": "e6bafebbd26f81f4",
+   "table_hash": "1f9f0bed101e7e56"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/images/grandparents-day/_Grandfamilies-Guide.pdf",
+   "pages": 16,
+   "words": 3047,
+   "shingles": 3037,
+   "tables": 2,
+   "shingle_hash": "e6bafebbd26f81f4",
+   "table_hash": "1f9f0bed101e7e56"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/PDF/EI20436994-OXF_Choice-Plus-with-HSA_FAQ_hr.pdf",
+   "pages": 5,
+   "words": 2365,
+   "shingles": 2252,
+   "tables": 1,
+   "shingle_hash": "8790779343b0c227",
+   "table_hash": "03f881f074d89dc0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/PDF/EI20436994_Choice-Plus-with-HSA_FAQ_hr.pdf",
+   "pages": 4,
+   "words": 2362,
+   "shingles": 2283,
+   "tables": 1,
+   "shingle_hash": "2d25943ac49a68d5",
+   "table_hash": "ad78f466a86ff84b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/At-a-Glance-Tips-for-engaging-municipality-employees.pdf",
+   "pages": 2,
+   "words": 697,
+   "shingles": 692,
+   "tables": 0,
+   "shingle_hash": "f91e706555ab1f4d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/UHC_HSA_Quick_Guide__07092026_low.pdf",
+   "pages": 3,
+   "words": 921,
+   "shingles": 916,
+   "tables": 1,
+   "shingle_hash": "ab225824b1e9441c",
+   "table_hash": "ed016d189dcaee3f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Cooking-for-better-health.pdf",
+   "pages": 2,
+   "words": 613,
+   "shingles": 557,
+   "tables": 0,
+   "shingle_hash": "2c2f48a4316fd16e",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Digital-Eye-Strain.pdf",
+   "pages": 2,
+   "words": 443,
+   "shingles": 421,
+   "tables": 0,
+   "shingle_hash": "ef9604061c61cf28",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Ergonomics-and-You.pdf",
+   "pages": 2,
+   "words": 547,
+   "shingles": 519,
+   "tables": 0,
+   "shingle_hash": "17ad9312fe5d7f2e",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Everyday-Nutrition.pdf",
+   "pages": 2,
+   "words": 722,
+   "shingles": 714,
+   "tables": 0,
+   "shingle_hash": "d194f5907856402b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Everyday-mindfulness.pdf",
+   "pages": 2,
+   "words": 464,
+   "shingles": 425,
+   "tables": 0,
+   "shingle_hash": "75c2a1c39e65533a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Mens-Health.pdf",
+   "pages": 2,
+   "words": 1026,
+   "shingles": 981,
+   "tables": 0,
+   "shingle_hash": "dce21d704d806389",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Natural-Disasters-Prepardeness-Resources.pdf",
+   "pages": 4,
+   "words": 1143,
+   "shingles": 1080,
+   "tables": 1,
+   "shingle_hash": "354b39952bea3634",
+   "table_hash": "4bc93ca2c114c9bb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Stand-for-Health.pdf",
+   "pages": 2,
+   "words": 466,
+   "shingles": 444,
+   "tables": 0,
+   "shingle_hash": "788dbb7031621281",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Stand-for-health-Spanish.pdf",
+   "pages": 2,
+   "words": 703,
+   "shingles": 653,
+   "tables": 0,
+   "shingle_hash": "8e17eda34c0f0ef0",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Strength-for-Health-SP.pdf",
+   "pages": 2,
+   "words": 504,
+   "shingles": 485,
+   "tables": 0,
+   "shingle_hash": "dec961788597758c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Summertime.pdf",
+   "pages": 2,
+   "words": 735,
+   "shingles": 730,
+   "tables": 0,
+   "shingle_hash": "c4b68ef517e6a693",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/United-Healthcare-a-beginners-guide-to-myopia-in-children.pdf",
+   "pages": 4,
+   "words": 1333,
+   "shingles": 1308,
+   "tables": 0,
+   "shingle_hash": "dd6f4ba05900276e",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/foundation/blog/newsroom/pdf/UHC-Eyesafe-Employer-Guide-01.10.2022.pdf",
+   "pages": 4,
+   "words": 995,
+   "shingles": 988,
+   "tables": 1,
+   "shingle_hash": "56c20c92df2f000d",
+   "table_hash": "065de1efe6564de3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/foundation/blog/newsroom/pdf/UHC-Eyesafe-Parents-Guide-01.10.2022.pdf",
+   "pages": 4,
+   "words": 1168,
+   "shingles": 1150,
+   "tables": 0,
+   "shingle_hash": "075b6ae348b88506",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uspreventiveservicestaskforce.org/files/breast-cancer/Breast_Cancer_DRS_Consumer_Guide.pdf",
+   "pages": 4,
+   "words": 1437,
+   "shingles": 1350,
+   "tables": 1,
+   "shingle_hash": "6f771d29aac3c730",
+   "table_hash": "f2abba03ae7028f3"
+  }
+ ]
+}

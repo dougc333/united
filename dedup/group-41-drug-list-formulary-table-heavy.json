@@ -1,0 +1,512 @@
+{
+ "pdfs": 44,
+ "errors": 0,
+ "duplicate_groups": 4,
+ "duplicates_removable": 7,
+ "by_signal": {
+  "tables": 4,
+  "shingles": 0
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/ny-traditional-FI-pdl-update-summary-dec-2026.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 4,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/ny-traditional-FI-pdl-update-summary-dec-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/ny-traditional-FI-pdl-update-summary-nov-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/ny-traditional-non-erisa-pdl-update-summary-dec-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/ny-traditional-non-erisa-pdl-update-summary-nov-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/CO-Small-Grp-Medical-PDL-Eff-Sept2026.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 3,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/CO-Small-Grp-Medical-PDL-Eff-Sept2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/mdl/CA_Medical_PDL_20260828.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/mdl/NM_Medical_PDL_20260828.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/ny-advantage-pdl-update-summary-dec-2026.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/ny-advantage-pdl-update-summary-dec-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/ny-advantage-pdl-update-summary-nov-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/ny-traditional-non-erisa-pdl-update-summary-october-2026.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/ny-traditional-non-erisa-pdl-update-summary-october-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/ny-traditional-pdl-update-summary-october-2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/aspe.hhs.gov/sites/default/files/documents/485edf2a2d4870f88a456df61c8ff471/prescription-drug-affordability.pdf",
+   "pages": 7,
+   "words": 3042,
+   "shingles": 2764,
+   "tables": 2,
+   "shingle_hash": "a72adc57081af514",
+   "table_hash": "51f28cb158f3b03f"
+  },
+  {
+   "path": "pdfs/contenthub-aem.optumrx.com/content/dam/contenthub/onboarding/assets/Tenncare/Tenncare-PDL.pdf",
+   "pages": 77,
+   "words": 17271,
+   "shingles": 14710,
+   "tables": 396,
+   "shingle_hash": "5b964ec41a673440",
+   "table_hash": "28f18e59e27a325f"
+  },
+  {
+   "path": "pdfs/ldh.la.gov/assets/HealthyLa/Pharmacy/PDL.pdf",
+   "pages": 72,
+   "words": 18025,
+   "shingles": 14735,
+   "tables": 74,
+   "shingle_hash": "6ab8a1ad72aa12e4",
+   "table_hash": "875ee0bb15edd3ed"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/prescription-drug-mail-order-forms/Optum_Home_Delivery_Form.pdf",
+   "pages": 1,
+   "words": 333,
+   "shingles": 327,
+   "tables": 1,
+   "shingle_hash": "e282869ac5000ac9",
+   "table_hash": "9c52cde6add5616e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/Community-Plan-Q1-2026-PDL-Updates.pdf",
+   "pages": 4,
+   "words": 1031,
+   "shingles": 811,
+   "tables": 5,
+   "shingle_hash": "220248b8a9c7b5dd",
+   "table_hash": "e16a167403e4c73f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/Community-Plan-Q2-2026-PDL-Updates.pdf",
+   "pages": 3,
+   "words": 920,
+   "shingles": 706,
+   "tables": 3,
+   "shingle_hash": "ec1d966aae856519",
+   "table_hash": "24c03c488284c184"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/Community-Plan-Q3-2026-PDL-Updates.pdf",
+   "pages": 4,
+   "words": 1016,
+   "shingles": 778,
+   "tables": 4,
+   "shingle_hash": "a5fdbcf32c05e935",
+   "table_hash": "dd35933406981147"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/Community-Plan-Q4-2026-PDL-Updates.pdf",
+   "pages": 6,
+   "words": 1542,
+   "shingles": 980,
+   "tables": 7,
+   "shingle_hash": "74f4688f756d4569",
+   "table_hash": "d4cc1b8b8aeacfe5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/FL-PDL/FL_Reimbursement_Policy_ES.pdf",
+   "pages": 1,
+   "words": 473,
+   "shingles": 462,
+   "tables": 1,
+   "shingle_hash": "d29d38f2774ee8bc",
+   "table_hash": "5283cfff684219ff"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/NJ-PDL/NJ-PDL-Update.pdf",
+   "pages": 3,
+   "words": 1935,
+   "shingles": 1244,
+   "tables": 3,
+   "shingle_hash": "29a5a169affccdc9",
+   "table_hash": "ef464a8baab4d56d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/NJ-PDL/NJ_Managed_Long_Term_Services_Supports_MLTSS_PDL_ES.pdf",
+   "pages": 132,
+   "words": 40325,
+   "shingles": 24058,
+   "tables": 42,
+   "shingle_hash": "a63988e93241f46e",
+   "table_hash": "1af32010a486b1d0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/PA-PDL/PA-CHIP-PDL-Update-Q1-2026.pdf",
+   "pages": 3,
+   "words": 514,
+   "shingles": 462,
+   "tables": 2,
+   "shingle_hash": "aeae3544752f3609",
+   "table_hash": "0938685232d709c5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/PA-PDL/PA-CHIP-PDL-Update-Q3-2026.pdf",
+   "pages": 3,
+   "words": 627,
+   "shingles": 593,
+   "tables": 3,
+   "shingle_hash": "4a366d0bb1dbc1eb",
+   "table_hash": "7e206fc8e0a48abe"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/PA-PDL/PA-CHIP-PDL-Update-Q4-2025.pdf",
+   "pages": 6,
+   "words": 1031,
+   "shingles": 823,
+   "tables": 7,
+   "shingle_hash": "f0b520eaebe40cc3",
+   "table_hash": "b0753fa244cd1097"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/co/CO-RMHP-PDL-Q1-2026.pdf",
+   "pages": 3,
+   "words": 661,
+   "shingles": 599,
+   "tables": 4,
+   "shingle_hash": "a689b9622374a846",
+   "table_hash": "8bbf776881290948"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/co/CO-RMHP-PDL-Q2-2026.pdf",
+   "pages": 3,
+   "words": 596,
+   "shingles": 540,
+   "tables": 2,
+   "shingle_hash": "6af5669b245d37d4",
+   "table_hash": "8201fc0006d6f03f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/co/CO-RMHP-PDL-Q3-2026.pdf",
+   "pages": 3,
+   "words": 667,
+   "shingles": 622,
+   "tables": 3,
+   "shingle_hash": "70af138e09c54e0d",
+   "table_hash": "54817f84ba529c2d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/co/CO-RMHP-PDL-Q4-2026.pdf",
+   "pages": 4,
+   "words": 1046,
+   "shingles": 829,
+   "tables": 5,
+   "shingle_hash": "57e3a61051c74232",
+   "table_hash": "0e93db109a77926d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/Large-Group-Aggregate-Rate-and-Prescription-Drug-Cost-Data-UHCBPCA-2023.pdf",
+   "pages": 19,
+   "words": 5743,
+   "shingles": 4617,
+   "tables": 22,
+   "shingle_hash": "a35d90d0a5f68a21",
+   "table_hash": "41f1df1e5d8fce7b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/Large-Group-Aggregate-Rate-and-Prescription-Drug-Cost-Data-UHCCA-2023.pdf",
+   "pages": 19,
+   "words": 5648,
+   "shingles": 4521,
+   "tables": 22,
+   "shingle_hash": "40463b6e6c6c56c0",
+   "table_hash": "c4f4159bf8e6bfd0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/CO-Small-Grp-Medical-PDL-Eff-Sept2026.pdf",
+   "pages": 34,
+   "words": 6393,
+   "shingles": 4970,
+   "tables": 34,
+   "shingle_hash": "8e9ae5c2b0ab8c1b",
+   "table_hash": "29722bc75f6f0ab1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-MidYr-Updates-to-your-Prescription-Drug-List.pdf",
+   "pages": 2,
+   "words": 331,
+   "shingles": 252,
+   "tables": 4,
+   "shingle_hash": "48016a0ab2db8a3f",
+   "table_hash": "13955064f662a112"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-Eff02012026.pdf",
+   "pages": 2,
+   "words": 197,
+   "shingles": 190,
+   "tables": 1,
+   "shingle_hash": "3910d2f5a256ea87",
+   "table_hash": "09b4c77ac1d6e194"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-Eff05012026.pdf",
+   "pages": 1,
+   "words": 201,
+   "shingles": 194,
+   "tables": 2,
+   "shingle_hash": "b5523f794c0ca338",
+   "table_hash": "cccc31a10994e109"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-Eff07012026.pdf",
+   "pages": 1,
+   "words": 214,
+   "shingles": 199,
+   "tables": 1,
+   "shingle_hash": "026d09891adb2617",
+   "table_hash": "dbccbfac4078350c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-IA.pdf",
+   "pages": 7,
+   "words": 1554,
+   "shingles": 1302,
+   "tables": 3,
+   "shingle_hash": "6654083f980d6ae1",
+   "table_hash": "d54a626ab34cbba9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-KS.pdf",
+   "pages": 10,
+   "words": 1857,
+   "shingles": 1536,
+   "tables": 5,
+   "shingle_hash": "5c2b72d7e2b5bd57",
+   "table_hash": "34ee57a723b1e190"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/PDL-Tracker-Aug-2026_For-NH-Regulatory.pdf",
+   "pages": 6,
+   "words": 1778,
+   "shingles": 1225,
+   "tables": 16,
+   "shingle_hash": "ecc7137b400bdd8f",
+   "table_hash": "1ed05db27968f697"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/PDL-Tracker-July-2026_For-NH-Regulatory.pdf",
+   "pages": 6,
+   "words": 1485,
+   "shingles": 1117,
+   "tables": 12,
+   "shingle_hash": "d92c8ce9749bb34c",
+   "table_hash": "dc98d01726a62cf0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/PDL-Tracker-June-2026_For-NH-Regulatory.pdf",
+   "pages": 5,
+   "words": 1420,
+   "shingles": 1073,
+   "tables": 15,
+   "shingle_hash": "ba9a7bbabaa14f83",
+   "table_hash": "3935e74f1144bb64"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/ny-advantage-pdl-update-summary-dec-2026.pdf",
+   "pages": 11,
+   "words": 2307,
+   "shingles": 2121,
+   "tables": 7,
+   "shingle_hash": "5b0bc46302d4fb77",
+   "table_hash": "3f365c5aa638b5c7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/ny-advantage-pdl-update-summary-nov-2026.pdf",
+   "pages": 11,
+   "words": 2307,
+   "shingles": 2121,
+   "tables": 7,
+   "shingle_hash": "c91f9faa9184a0b1",
+   "table_hash": "3f365c5aa638b5c7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/ny-advantage-pdl-update-summary-october-2026.pdf",
+   "pages": 11,
+   "words": 2312,
+   "shingles": 2126,
+   "tables": 7,
+   "shingle_hash": "0071dd3de81bd0b0",
+   "table_hash": "acb36a690b3a5db1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/ny-traditional-FI-pdl-update-summary-dec-2026.pdf",
+   "pages": 11,
+   "words": 2308,
+   "shingles": 2122,
+   "tables": 7,
+   "shingle_hash": "09fd21aadac8e326",
+   "table_hash": "fa751b4489b99f54"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/ny-traditional-FI-pdl-update-summary-nov-2026.pdf",
+   "pages": 11,
+   "words": 2308,
+   "shingles": 2122,
+   "tables": 7,
+   "shingle_hash": "b57a768ce6c445f3",
+   "table_hash": "fa751b4489b99f54"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/ny-traditional-non-erisa-pdl-update-summary-dec-2026.pdf",
+   "pages": 11,
+   "words": 2307,
+   "shingles": 2121,
+   "tables": 7,
+   "shingle_hash": "eab7c9d8c9fb1001",
+   "table_hash": "fa751b4489b99f54"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/ny-traditional-non-erisa-pdl-update-summary-nov-2026.pdf",
+   "pages": 11,
+   "words": 2307,
+   "shingles": 2121,
+   "tables": 7,
+   "shingle_hash": "81d2b5f080f813dd",
+   "table_hash": "fa751b4489b99f54"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/ny-traditional-non-erisa-pdl-update-summary-october-2026.pdf",
+   "pages": 11,
+   "words": 2312,
+   "shingles": 2126,
+   "tables": 7,
+   "shingle_hash": "6687375335a0d143",
+   "table_hash": "625a7a4f2285fb54"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/ny-traditional-pdl-update-summary-october-2026.pdf",
+   "pages": 11,
+   "words": 2313,
+   "shingles": 2127,
+   "tables": 7,
+   "shingle_hash": "299d7f8417c39214",
+   "table_hash": "625a7a4f2285fb54"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/mdl/CA_Medical_PDL_20260828.pdf",
+   "pages": 34,
+   "words": 6427,
+   "shingles": 4971,
+   "tables": 34,
+   "shingle_hash": "182ae292b75426b7",
+   "table_hash": "29722bc75f6f0ab1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/mdl/CT_Medical_PDL_20260828.pdf",
+   "pages": 34,
+   "words": 6439,
+   "shingles": 4989,
+   "tables": 34,
+   "shingle_hash": "d425d658d0a8aa97",
+   "table_hash": "8b4125eabc1e6b86"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/mdl/HI_Medical_PDL_20260828.pdf",
+   "pages": 34,
+   "words": 6405,
+   "shingles": 4953,
+   "tables": 34,
+   "shingle_hash": "053e010f9cb771b5",
+   "table_hash": "366f08d4a7204822"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/mdl/NM_Medical_PDL_20260828.pdf",
+   "pages": 34,
+   "words": 6427,
+   "shingles": 4971,
+   "tables": 34,
+   "shingle_hash": "5a79a0ff336be006",
+   "table_hash": "29722bc75f6f0ab1"
+  },
+  {
+   "path": "pdfs/www.unitedhealthgroup.com/content/dam/UHG/PDF/2026/2026-07-UHG-Prescription-Drugs-Drove-2025-Cost-Increases.pdf",
+   "pages": 2,
+   "words": 757,
+   "shingles": 741,
+   "tables": 1,
+   "shingle_hash": "7a1f1dd56622c6ab",
+   "table_hash": "a81eeebb644c77a3"
+  }
+ ]
+}

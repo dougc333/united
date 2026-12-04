@@ -1,0 +1,590 @@
+{
+ "pdfs": 57,
+ "errors": 0,
+ "duplicate_groups": 3,
+ "duplicates_removable": 3,
+ "by_signal": {
+  "tables": 0,
+  "shingles": 3
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/energy-analysis.pdf",
+   "signals": [
+    "shingles"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/energy-analysis.pdf",
+     "signals": [
+      "shingles"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/energy-snapshot.pdf",
+     "signals": [
+      "shingles"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/financial-analysis-snapshot.pdf",
+   "signals": [
+    "shingles"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/financial-analysis-snapshot.pdf",
+     "signals": [
+      "shingles"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/financial-analysis.pdf",
+     "signals": [
+      "shingles"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/high-tech-snapshot.pdf",
+   "signals": [
+    "shingles"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/high-tech-snapshot.pdf",
+     "signals": [
+      "shingles"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/industrial-snapshot-high-tech.pdf",
+     "signals": [
+      "shingles"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/hcup-us.ahrq.gov/reports/statbriefs/sb311-ED-visit-costs-2021.pdf",
+   "pages": 13,
+   "words": 5187,
+   "shingles": 4458,
+   "tables": 3,
+   "shingle_hash": "7997dec61e4b8f9a",
+   "table_hash": "32f6ebb7a88d5adf"
+  },
+  {
+   "path": "pdfs/healthcostinstitute.org/wp-content/uploads/images/pdfs/HCCI_2022_Health_Care_Cost_and_Utilization_Report.pdf",
+   "pages": 29,
+   "words": 11384,
+   "shingles": 9928,
+   "tables": 29,
+   "shingle_hash": "879d9fd205d7fce6",
+   "table_hash": "4d0e9526180e6316"
+  },
+  {
+   "path": "pdfs/themengesgroup.com/wp-content/uploads/2022/06/medicaid_expansion_impacts_report_menges_group_august_2021_final.pdf",
+   "pages": 28,
+   "words": 10561,
+   "shingles": 9599,
+   "tables": 17,
+   "shingle_hash": "c3e99d599fe0c0b4",
+   "table_hash": "3242fe13d6e8ad6f"
+  },
+  {
+   "path": "pdfs/www.deloitte.com/content/dam/assets-shared/docs/campaigns/2025/2025-genz-millennial-survey.pdf",
+   "pages": 51,
+   "words": 13656,
+   "shingles": 11751,
+   "tables": 36,
+   "shingle_hash": "c2ff5221ae149b4f",
+   "table_hash": "0f2c620b98f30a7b"
+  },
+  {
+   "path": "pdfs/www.ebri.org/docs/default-source/cehcs/2025-cehcs-report-f26f454303.pdf",
+   "pages": 42,
+   "words": 4926,
+   "shingles": 4183,
+   "tables": 1,
+   "shingle_hash": "d6b2c39724cf83fa",
+   "table_hash": "f8264e251e009bff"
+  },
+  {
+   "path": "pdfs/www.ebri.org/docs/default-source/wbs/wws-2024/wws-2024_short-report.pdf",
+   "pages": 40,
+   "words": 6736,
+   "shingles": 5886,
+   "tables": 11,
+   "shingle_hash": "0e44e0a226fd544e",
+   "table_hash": "6e253f02cefb6223"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/AZ-UHC-Applied-Behavior-Analysis-ABA-Provider-List-EN.pdf",
+   "pages": 148,
+   "words": 38714,
+   "shingles": 7778,
+   "tables": 0,
+   "shingle_hash": "86661ab0912cddb4",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/UnitedHealthcare-Screen-Time-Report-2020.pdf",
+   "pages": 20,
+   "words": 3455,
+   "shingles": 2602,
+   "tables": 13,
+   "shingle_hash": "93b89987f10b8f20",
+   "table_hash": "eb12261d23b24be5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/power-of-integration-white-paper.pdf",
+   "pages": 6,
+   "words": 2794,
+   "shingles": 2740,
+   "tables": 1,
+   "shingle_hash": "8cc120339f152013",
+   "table_hash": "2f7ff5bccb1b4e91"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/tri1-2023-cost-zs-case-study-lr.pdf",
+   "pages": 2,
+   "words": 662,
+   "shingles": 645,
+   "tables": 0,
+   "shingle_hash": "930329206453ca7a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Child-Well-Visit-Article-Questions-to-Ask.pdf",
+   "pages": 1,
+   "words": 758,
+   "shingles": 737,
+   "tables": 0,
+   "shingle_hash": "c6e1bf4395f14231",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/River-Valley-90-100-Day-Supply-List-effective-Jan-2023.pdf",
+   "pages": 2,
+   "words": 719,
+   "shingles": 706,
+   "tables": 0,
+   "shingle_hash": "043edc5c1adf3e34",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/advanced-analytics-article.pdf",
+   "pages": 4,
+   "words": 1561,
+   "shingles": 1548,
+   "tables": 1,
+   "shingle_hash": "0a8c4195d7388a91",
+   "table_hash": "e215c2bdba493d8f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/call-for-greater-convenience-article.pdf",
+   "pages": 4,
+   "words": 1439,
+   "shingles": 1426,
+   "tables": 0,
+   "shingle_hash": "85a20ed71b376adc",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/case-study-gurley-leep-automotive-family.pdf",
+   "pages": 2,
+   "words": 1137,
+   "shingles": 1105,
+   "tables": 0,
+   "shingle_hash": "017cd2d3d8dc2e1f",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/chronic-condition-snapshots-catalog.pdf",
+   "pages": 17,
+   "words": 7384,
+   "shingles": 5438,
+   "tables": 1,
+   "shingle_hash": "ce9e08c679e0ee94",
+   "table_hash": "9edaebfe57b92b5d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/conversation-starters.pdf",
+   "pages": 8,
+   "words": 1897,
+   "shingles": 1837,
+   "tables": 0,
+   "shingle_hash": "1832ad0ab4fcfea2",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/cost-management-biosimilars-article.pdf",
+   "pages": 3,
+   "words": 1418,
+   "shingles": 1371,
+   "tables": 1,
+   "shingle_hash": "982136e9090c90c0",
+   "table_hash": "83db9bc385e9bed7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/costmgmt-er-redirection-article.pdf",
+   "pages": 4,
+   "words": 1842,
+   "shingles": 1818,
+   "tables": 0,
+   "shingle_hash": "010c639260b744c9",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/ei221457473-tl-memberexp-sioux-city-comm-schools-casestudy.pdf",
+   "pages": 2,
+   "words": 1491,
+   "shingles": 1449,
+   "tables": 0,
+   "shingle_hash": "eff7beec04c774bc",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/energy-analysis.pdf",
+   "pages": 2,
+   "words": 1067,
+   "shingles": 1040,
+   "tables": 0,
+   "shingle_hash": "81318ffce1c3b8fb",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/energy-snapshot.pdf",
+   "pages": 2,
+   "words": 1067,
+   "shingles": 1040,
+   "tables": 0,
+   "shingle_hash": "81318ffce1c3b8fb",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/engaged-workforce-ebook.pdf",
+   "pages": 15,
+   "words": 5289,
+   "shingles": 3864,
+   "tables": 7,
+   "shingle_hash": "821d9c804078f943",
+   "table_hash": "e73363e05b245bbb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/entertainment-multimedia-analysis.pdf",
+   "pages": 2,
+   "words": 1007,
+   "shingles": 975,
+   "tables": 0,
+   "shingle_hash": "1c16c2dc4981ca96",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/financial-analysis-snapshot.pdf",
+   "pages": 2,
+   "words": 993,
+   "shingles": 987,
+   "tables": 0,
+   "shingle_hash": "f415fbb508640f9a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/financial-analysis.pdf",
+   "pages": 2,
+   "words": 993,
+   "shingles": 987,
+   "tables": 0,
+   "shingle_hash": "f415fbb508640f9a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/high-tech-snapshot.pdf",
+   "pages": 2,
+   "words": 1303,
+   "shingles": 1270,
+   "tables": 0,
+   "shingle_hash": "613907a1ddde2698",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/industrial-manufacturing-analysis.pdf",
+   "pages": 2,
+   "words": 1185,
+   "shingles": 1180,
+   "tables": 0,
+   "shingle_hash": "045693f782a03cd9",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/industrial-snapshot-high-tech.pdf",
+   "pages": 2,
+   "words": 1303,
+   "shingles": 1270,
+   "tables": 0,
+   "shingle_hash": "613907a1ddde2698",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/innovation-administrative-burden-article.pdf",
+   "pages": 4,
+   "words": 1726,
+   "shingles": 1675,
+   "tables": 0,
+   "shingle_hash": "dfbce4dabfb83039",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/innovation-ai-article.pdf",
+   "pages": 5,
+   "words": 1570,
+   "shingles": 1535,
+   "tables": 0,
+   "shingle_hash": "deb65e4956f02b67",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/innovation-health-plan-designs-placemat.pdf",
+   "pages": 2,
+   "words": 1054,
+   "shingles": 1013,
+   "tables": 0,
+   "shingle_hash": "24a17a1159fc5b77",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/innovation-rethinking-health-plans-article-lr.pdf",
+   "pages": 4,
+   "words": 2310,
+   "shingles": 2211,
+   "tables": 0,
+   "shingle_hash": "a924c745fa1a3de6",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/innovation-value-based-care-article.pdf",
+   "pages": 3,
+   "words": 1744,
+   "shingles": 1601,
+   "tables": 1,
+   "shingle_hash": "a51e97962027cc55",
+   "table_hash": "bb01e701054a2ee0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/member-exp-advocacy-article.pdf",
+   "pages": 4,
+   "words": 1832,
+   "shingles": 1819,
+   "tables": 0,
+   "shingle_hash": "f2df1acf1d71df43",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/multigenerational-workforce-article.pdf",
+   "pages": 6,
+   "words": 3416,
+   "shingles": 3346,
+   "tables": 0,
+   "shingle_hash": "3c6e39a0a601ff50",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/public-sector-analysis.pdf",
+   "pages": 2,
+   "words": 1110,
+   "shingles": 1086,
+   "tables": 0,
+   "shingle_hash": "0adc0895f2e7d5f0",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/seminole-county-case-study.pdf",
+   "pages": 2,
+   "words": 1287,
+   "shingles": 1253,
+   "tables": 0,
+   "shingle_hash": "9650dac621150b87",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/telecom-analysis.pdf",
+   "pages": 2,
+   "words": 936,
+   "shingles": 930,
+   "tables": 0,
+   "shingle_hash": "c1b5a964373d445c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/thought-leadership-cost-management-digital-provider-tools-article.pdf",
+   "pages": 3,
+   "words": 1131,
+   "shingles": 1124,
+   "tables": 0,
+   "shingle_hash": "9d117b5c60b3163e",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-cost-management-payment-integrity-article.pdf",
+   "pages": 3,
+   "words": 1122,
+   "shingles": 1105,
+   "tables": 0,
+   "shingle_hash": "e48fd2c65369785f",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-cost-mgmt-lf-article.pdf",
+   "pages": 4,
+   "words": 1692,
+   "shingles": 1657,
+   "tables": 0,
+   "shingle_hash": "60b6b6acac3180cb",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-costmgmt-responding-to-cost-trends-article.pdf",
+   "pages": 2,
+   "words": 943,
+   "shingles": 933,
+   "tables": 0,
+   "shingle_hash": "fa9a942ed0ce65dc",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-costmgmt-rubber-and-accessories-case-study.pdf",
+   "pages": 2,
+   "words": 1011,
+   "shingles": 981,
+   "tables": 0,
+   "shingle_hash": "0bc9d4559b367fe7",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-innovation-flexibility-choice-article-lr.pdf",
+   "pages": 3,
+   "words": 1382,
+   "shingles": 1350,
+   "tables": 0,
+   "shingle_hash": "28fb3af0b4d3481b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-innovation-isg-case-study.pdf",
+   "pages": 2,
+   "words": 1159,
+   "shingles": 1142,
+   "tables": 0,
+   "shingle_hash": "97f980100cfe7062",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-innovation-placemat.pdf",
+   "pages": 2,
+   "words": 952,
+   "shingles": 948,
+   "tables": 0,
+   "shingle_hash": "eff23eb5691877c4",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-innovation-unified-govt-case-study-lr.pdf",
+   "pages": 2,
+   "words": 1040,
+   "shingles": 992,
+   "tables": 0,
+   "shingle_hash": "df70831fedce0315",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-trustedadv-account-management-article.pdf",
+   "pages": 5,
+   "words": 1970,
+   "shingles": 1950,
+   "tables": 1,
+   "shingle_hash": "8781c7fbdb6ad0ca",
+   "table_hash": "e8a983f8f6d80039"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-trustedadv-change-management-article.pdf",
+   "pages": 4,
+   "words": 1626,
+   "shingles": 1599,
+   "tables": 0,
+   "shingle_hash": "d91f017675e7a5f5",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-trustedadv-enterprise-enabled-caps-article-hr.pdf",
+   "pages": 5,
+   "words": 2191,
+   "shingles": 2182,
+   "tables": 1,
+   "shingle_hash": "d58e3f5a53b0c3a3",
+   "table_hash": "efb9ca3ad3422a88"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-whole-person-health-financial-wellness-article_lr.pdf",
+   "pages": 5,
+   "words": 3512,
+   "shingles": 3110,
+   "tables": 1,
+   "shingle_hash": "f098a11d26cd0cf9",
+   "table_hash": "031e36a3b8808d58"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-wholeperson-behavioral-integration-article.pdf",
+   "pages": 4,
+   "words": 1590,
+   "shingles": 1548,
+   "tables": 0,
+   "shingle_hash": "13b24b33dc966257",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tri-member-experience-advanced-analytics-article.pdf",
+   "pages": 4,
+   "words": 1526,
+   "shingles": 1511,
+   "tables": 1,
+   "shingle_hash": "face6a2daf765fec",
+   "table_hash": "f0aa1d4cb38ec3e7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/whole-person-behavioral-support-article.pdf",
+   "pages": 5,
+   "words": 2282,
+   "shingles": 2185,
+   "tables": 0,
+   "shingle_hash": "e2e92bf84495219f",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/general/100-at-100-Final-Report-Aug2025.pdf",
+   "pages": 24,
+   "words": 4605,
+   "shingles": 4302,
+   "tables": 20,
+   "shingle_hash": "703543e0bb496a5c",
+   "table_hash": "80f4eb69bbfd33fb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/foundation/blog/newsroom/Cost-Management-Level-Funded_Article_Newsoom.pdf",
+   "pages": 4,
+   "words": 1720,
+   "shingles": 1686,
+   "tables": 0,
+   "shingle_hash": "17bd21c770a2f7f1",
+   "table_hash": null
+  }
+ ]
+}
