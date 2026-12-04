@@ -1,0 +1,40 @@
+{
+ "document_id": "United-At-Work-Catalog-ES",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/PDF/United-At-Work-Catalog-ES.pdf",
+ "updated_at": "2026-12-02T01:51:32+00:00",
+ "source_sha256": "0b5bb01c12ef51b4cdf53ae163f89fd36f9d41a9f795edb785dcf05cb921ae67",
+ "harness_sha256": "08ae0ee1f52b0f3d60ab10f50943983cde4f5eb5237c16d02d862b046f4f7f97",
+ "spec_sha256": "d80d245f2905d1af776906ecc6d33258b624f3cafcead893ba754d4f739d5f70",
+ "pages": {
+  "1": {
+   "hash": "8e84ad646b127ac3",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "ff1e56f1040719dd",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "0fb8a4341d609a5a",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  },
+  "4": {
+   "hash": "96332490297f8faf",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  },
+  "5": {
+   "hash": "4c05b6aaf73d29a3",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  },
+  "6": {
+   "hash": "2158108f3cb8073f",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  }
+ }
+}

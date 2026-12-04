@@ -1,0 +1,25 @@
+{
+ "document_id": "Redetermination_Request_Form",
+ "source": "pdfs/www.uhc.com/medicare/content/dam/shared/documents/Redetermination_Request_Form.pdf",
+ "updated_at": "2026-12-02T02:25:28+00:00",
+ "source_sha256": "0106d47c3d3e694708c55aae1611fb08839c145f5125e16e7438d7555438236c",
+ "harness_sha256": "7b381d2796e44f816fac22fa88edd0f037f81f0f38daefc47b7d2f9d1ba3b6a0",
+ "spec_sha256": "57a6cacce7239ff3d9fa3e32c3e69ea243def30997fed2f772e74d1aee213ccd",
+ "pages": {
+  "1": {
+   "hash": "0682d9cae562b10a",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "86089c1d018d9fa8",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "92ce2aefc0e29235",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  }
+ }
+}

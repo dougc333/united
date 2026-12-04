@@ -1,0 +1,20 @@
+{
+ "document_id": "PDF_UA_MD_Rate_PY26",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/PDF_UA_MD_Rate_PY26.pdf",
+ "updated_at": "2026-12-02T01:51:33+00:00",
+ "source_sha256": "a80eae174f4485f5c00f952a5204095c5119d4d7d97a6353535c951d38f80e35",
+ "harness_sha256": "08ae0ee1f52b0f3d60ab10f50943983cde4f5eb5237c16d02d862b046f4f7f97",
+ "spec_sha256": "86d5b671c809167c10975946b2077915b61781a14a56aeb6cb37dd655ead3abf",
+ "pages": {
+  "1": {
+   "hash": "7cb4c0da0ba094aa",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "f1dd153e070f4236",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  }
+ }
+}

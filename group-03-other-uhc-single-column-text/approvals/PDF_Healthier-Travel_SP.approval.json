@@ -1,0 +1,20 @@
+{
+ "document_id": "PDF_Healthier-Travel_SP",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/PDF_Healthier-Travel_SP.pdf",
+ "updated_at": "2026-12-02T01:51:32+00:00",
+ "source_sha256": "3edd798e3a663c7b7d11dafb2508b25fd2ab1dea838ac6512e845c98b0a6ef97",
+ "harness_sha256": "08ae0ee1f52b0f3d60ab10f50943983cde4f5eb5237c16d02d862b046f4f7f97",
+ "spec_sha256": "51d9c6e534e92cb71f5f99ea5a47e46bdb708f14984cdbf0e40eb114fff5d1b1",
+ "pages": {
+  "1": {
+   "hash": "d4f54f2a0bc4db6e",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "45d3df881e8c6ea6",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  }
+ }
+}

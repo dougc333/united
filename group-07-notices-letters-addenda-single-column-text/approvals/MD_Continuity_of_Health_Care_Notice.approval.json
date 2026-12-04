@@ -1,0 +1,20 @@
+{
+ "document_id": "MD_Continuity_of_Health_Care_Notice",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/MD_Continuity_of_Health_Care_Notice.pdf",
+ "updated_at": "2026-12-02T02:35:02+00:00",
+ "source_sha256": "15aa8d7d8dd05afeb6a46f87a175dbcc119c97de5074739f550dea87b31cb756",
+ "harness_sha256": "4d00747e2152cfa82c9eee6bcec9f752de9e96d0985ccd22167e24046df04ff3",
+ "spec_sha256": "63f23cf39806df542a43645c9e396696a22c5978912c1874ef4737f909cc50ea",
+ "pages": {
+  "1": {
+   "hash": "43b297d7fe5dbcc0",
+   "approved_at": "2026-12-02T02:35:02.402Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "0f7a9d7befcc5553",
+   "approved_at": "2026-12-02T02:35:02.402Z",
+   "reviewer": null
+  }
+ }
+}

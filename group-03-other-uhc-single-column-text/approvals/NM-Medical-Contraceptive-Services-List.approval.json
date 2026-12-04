@@ -1,0 +1,40 @@
+{
+ "document_id": "NM-Medical-Contraceptive-Services-List",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/NM-Medical-Contraceptive-Services-List.pdf",
+ "updated_at": "2026-12-02T01:51:33+00:00",
+ "source_sha256": "a73411ab12a690534a6df09488f0b21b675588d608e15a593caa46e458063676",
+ "harness_sha256": "08ae0ee1f52b0f3d60ab10f50943983cde4f5eb5237c16d02d862b046f4f7f97",
+ "spec_sha256": "99631039f3d1767b774f9a2db547e0094cc23e6c3f86d908a24b47e31f415758",
+ "pages": {
+  "1": {
+   "hash": "c2d76de8d40a9664",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "a30ca586a17b3441",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "3a9d324f651633cb",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  },
+  "4": {
+   "hash": "20038a09a3f38b85",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  },
+  "5": {
+   "hash": "b18057879fa2c296",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  },
+  "6": {
+   "hash": "edbc25e05579f988",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  }
+ }
+}

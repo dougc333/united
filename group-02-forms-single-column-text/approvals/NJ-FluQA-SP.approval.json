@@ -1,0 +1,20 @@
+{
+ "document_id": "NJ-FluQA-SP",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NJ-FluQA-SP.pdf",
+ "updated_at": "2026-12-02T02:25:16+00:00",
+ "source_sha256": "145316d063f81e5db3cc765dc81fc27cb3314cd6e765f38402ba25c8fe735297",
+ "harness_sha256": "7b381d2796e44f816fac22fa88edd0f037f81f0f38daefc47b7d2f9d1ba3b6a0",
+ "spec_sha256": "58bca71283287c24b67ee49e8449e4deadb08c791a74d8687e7afdbecc6281c1",
+ "pages": {
+  "1": {
+   "hash": "418c03947a9d21e8",
+   "approved_at": "2026-12-02T02:25:07.119Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "958744d686cd68e3",
+   "approved_at": "2026-12-02T02:25:07.119Z",
+   "reviewer": null
+  }
+ }
+}

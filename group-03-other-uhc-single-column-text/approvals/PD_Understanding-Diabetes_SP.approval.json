@@ -1,0 +1,20 @@
+{
+ "document_id": "PD_Understanding-Diabetes_SP",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/PD_Understanding-Diabetes_SP.pdf",
+ "updated_at": "2026-12-02T01:51:32+00:00",
+ "source_sha256": "58ef5be31fae67d29861aebe6a8cb967eaf7d2ee9d35ed37038162035702f1d6",
+ "harness_sha256": "08ae0ee1f52b0f3d60ab10f50943983cde4f5eb5237c16d02d862b046f4f7f97",
+ "spec_sha256": "0012e1fbb5b933f55edacf30462c4912f918a048a0a59aa5f4fa1929ce2fa347",
+ "pages": {
+  "1": {
+   "hash": "432f4d0de05f0375",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "0fbe0c54091126ed",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  }
+ }
+}

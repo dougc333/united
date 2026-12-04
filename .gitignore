@@ -19,3 +19,22 @@ page-html/
 # local Temporal dev-server database
 .temporal/
 .venv-united/
+
+# review UI build and dependencies, personal review state
+table-review/ui/node_modules/
+table-review/ui/dist/
+table-review/bookmark.json
+table-review/choices.json
+
+# generated table extraction output (rebuild with src/table/extract_tables.py)
+table-extraction/
+pymupdf-table-scan/
+table-page-continuations.md
+
+# per-group harness output (GBs in groups 21-30)
+group-*/out/
+
+# terraform provider cache, local scratch
+aws/terraform/.terraform/
+.scratch/
+temporal_test/

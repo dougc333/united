@@ -1,0 +1,30 @@
+{
+ "document_id": "IN-Drug-Reimbursement-Form-ES",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/dmr/IN-Drug-Reimbursement-Form-ES.pdf",
+ "updated_at": "2026-12-02T02:25:08+00:00",
+ "source_sha256": "0ae3564986e7d6a21ffe7ac992dd33c4065319b9db11f4f5f5964e726d45e7ba",
+ "harness_sha256": "7b381d2796e44f816fac22fa88edd0f037f81f0f38daefc47b7d2f9d1ba3b6a0",
+ "spec_sha256": "bfba46145c45160fbff87cb6fd8c04ae6e8f14e431701b0e7187b8db4d04b252",
+ "pages": {
+  "1": {
+   "hash": "de035741d8e1ae60",
+   "approved_at": "2026-12-02T02:25:07.117Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "5d30ad030038d531",
+   "approved_at": "2026-12-02T02:25:07.117Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "3908433b9a6ee1d8",
+   "approved_at": "2026-12-02T02:25:07.117Z",
+   "reviewer": null
+  },
+  "4": {
+   "hash": "1b79e24e2523ece3",
+   "approved_at": "2026-12-02T02:25:07.117Z",
+   "reviewer": null
+  }
+ }
+}

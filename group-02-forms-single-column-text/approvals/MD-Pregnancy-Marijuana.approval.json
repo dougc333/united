@@ -1,0 +1,20 @@
+{
+ "document_id": "MD-Pregnancy-Marijuana",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/MD-Pregnancy-Marijuana.pdf",
+ "updated_at": "2026-12-02T02:25:15+00:00",
+ "source_sha256": "6d26cc73f266b50fb072333281a6cb2887b2426be318a0f451ae675c20bd655d",
+ "harness_sha256": "7b381d2796e44f816fac22fa88edd0f037f81f0f38daefc47b7d2f9d1ba3b6a0",
+ "spec_sha256": "bbbdf2bf3e6fd69581a22f551b04df3489b2034087f3facef742e02052f2e6cd",
+ "pages": {
+  "1": {
+   "hash": "c848f2e1b963822c",
+   "approved_at": "2026-12-02T02:25:07.118Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "cea64468c3f18db4",
+   "approved_at": "2026-12-02T02:25:07.118Z",
+   "reviewer": null
+  }
+ }
+}

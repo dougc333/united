@@ -1,0 +1,25 @@
+{
+ "document_id": "epsdt-care-coordination-strategy-guide",
+ "source": "pdfs/www.medicaid.gov/sites/default/files/2019-12/epsdt-care-coordination-strategy-guide.pdf",
+ "updated_at": "2026-12-02T02:33:07+00:00",
+ "source_sha256": "69e032e55c80de2235671ac6fcf41953ea2bebe0870bdbbc6a4e66b757454979",
+ "harness_sha256": "5b8544f8a2249f9d4e5cae2b3467e9b3c5306fdc74edffefbd543d8a65d5bc06",
+ "flags": [
+  {
+   "id": "fmx5igho3jse6",
+   "page": 2,
+   "bbox_pdf": [
+    100.8,
+    312.0,
+    556.7,
+    409.5
+   ],
+   "type": "Wrong order",
+   "note": "text in wrong order! ",
+   "resolved": false,
+   "created_at": "2026-12-02T02:32:40.563Z",
+   "reviewer": null,
+   "html_hash": "8bf3ddd805503952"
+  }
+ ]
+}

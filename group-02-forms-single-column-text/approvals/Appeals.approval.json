@@ -1,0 +1,30 @@
+{
+ "document_id": "Appeals",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthReform/PDF/Provisions/Appeals.pdf",
+ "updated_at": "2026-12-02T02:25:24+00:00",
+ "source_sha256": "e7920aa8f8871edd472c6f0fcf56820befcc5914e9fbe630826345ea445aab21",
+ "harness_sha256": "7b381d2796e44f816fac22fa88edd0f037f81f0f38daefc47b7d2f9d1ba3b6a0",
+ "spec_sha256": "d1eb424d7d08185498a111be6ed3bab8852f0ac77e93d41fa43f798937cce68e",
+ "pages": {
+  "1": {
+   "hash": "6e07dc2bd020d52b",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "f90b6d11610b1161",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "4a0d7d39b0660610",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  },
+  "4": {
+   "hash": "9cbdaab886037a60",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "document_id": "tips",
+ "source": "pdfs/www.uhc.com/medicare/content/dam/MRD/documents/medicare-education/en/tips.pdf",
+ "updated_at": "2026-12-02T02:30:41+00:00",
+ "source_sha256": "99877e9f95e55a6354afc53c960067e002ce69e6d24f344d527a1b3caec5c6f2",
+ "harness_sha256": "5b8544f8a2249f9d4e5cae2b3467e9b3c5306fdc74edffefbd543d8a65d5bc06",
+ "spec_sha256": "fec9bdce6bf330a340ef8b656e892754a1d0d0eb521bc0fbeaa4e9287ef7292a",
+ "pages": {
+  "1": {
+   "hash": "99b0ef5f6037bb6d",
+   "approved_at": "2026-12-02T02:30:39.550Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "63838701b9265ebf",
+   "approved_at": "2026-12-02T02:30:39.550Z",
+   "reviewer": null
+  }
+ }
+}

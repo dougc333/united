@@ -1,0 +1,30 @@
+{
+ "document_id": "UHC-PDF-9-medications",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/foundation/blog/pdf/UHC-PDF-9-medications.pdf",
+ "updated_at": "2026-12-02T01:51:34+00:00",
+ "source_sha256": "0ceb794b4587bc163aece786e8c3b41a5ddc1ccdd205cc29b43f0756031c2865",
+ "harness_sha256": "08ae0ee1f52b0f3d60ab10f50943983cde4f5eb5237c16d02d862b046f4f7f97",
+ "spec_sha256": "37b00202b92e7f34f1dcb33c5bfe7ca18ee80a3ce4c60eee500ccf2c42a6d4d5",
+ "pages": {
+  "1": {
+   "hash": "24cd8666c3e1ec8a",
+   "approved_at": "2026-12-02T01:51:30.926Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "dca4b6f1b92204d3",
+   "approved_at": "2026-12-02T01:51:30.926Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "aca578b76b28883b",
+   "approved_at": "2026-12-02T01:51:30.926Z",
+   "reviewer": null
+  },
+  "4": {
+   "hash": "548a4fe0c364fd63",
+   "approved_at": "2026-12-02T01:51:30.926Z",
+   "reviewer": null
+  }
+ }
+}

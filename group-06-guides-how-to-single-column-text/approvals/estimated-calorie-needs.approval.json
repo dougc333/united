@@ -1,0 +1,30 @@
+{
+ "document_id": "estimated-calorie-needs",
+ "source": "pdfs/www.apa.org/obesity-guideline/estimated-calorie-needs.pdf",
+ "updated_at": "2026-12-02T02:30:39+00:00",
+ "source_sha256": "30c8114ff1901f6c03ed4bba07ac22bb789e3bc6cbd52a7714d9728be2e9f7a4",
+ "harness_sha256": "5b8544f8a2249f9d4e5cae2b3467e9b3c5306fdc74edffefbd543d8a65d5bc06",
+ "spec_sha256": "16c0f4d0995120fcfc9633c6e3ef7ec2801341af70d03d8b21acba89e41afdaa",
+ "pages": {
+  "1": {
+   "hash": "3d7010f0c1354f53",
+   "approved_at": "2026-12-02T02:30:39.549Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "7a6eb9190d76b27e",
+   "approved_at": "2026-12-02T02:30:39.549Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "a32ba9693249dc94",
+   "approved_at": "2026-12-02T02:30:39.549Z",
+   "reviewer": null
+  },
+  "4": {
+   "hash": "948cfd8f191ee328",
+   "approved_at": "2026-12-02T02:30:39.549Z",
+   "reviewer": null
+  }
+ }
+}

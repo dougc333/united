@@ -1,0 +1,25 @@
+{
+ "document_id": "NJ-Drug-Reimbursement-Form-ES",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/dmr/NJ-Drug-Reimbursement-Form-ES.pdf",
+ "updated_at": "2026-12-02T02:25:08+00:00",
+ "source_sha256": "98a2135158bc169cc72d272b27ab0512d89407995c9f8ecd754b7400df644171",
+ "harness_sha256": "7b381d2796e44f816fac22fa88edd0f037f81f0f38daefc47b7d2f9d1ba3b6a0",
+ "spec_sha256": "0cce2ae1c3f61114448afcc8bc1bd22ab07b2a94f348aad87a951858a6b729cf",
+ "pages": {
+  "1": {
+   "hash": "dce15afa02606e92",
+   "approved_at": "2026-12-02T02:25:07.117Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "0fb5d5fcb1a45a5d",
+   "approved_at": "2026-12-02T02:25:07.117Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "a8c0dbdd2e7cc52f",
+   "approved_at": "2026-12-02T02:25:07.117Z",
+   "reviewer": null
+  }
+ }
+}

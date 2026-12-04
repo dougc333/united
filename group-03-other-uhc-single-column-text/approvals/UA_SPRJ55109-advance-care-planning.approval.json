@@ -1,0 +1,25 @@
+{
+ "document_id": "UA_SPRJ55109-advance-care-planning",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/IndividualAndFamilies/PDF/UA_SPRJ55109-advance-care-planning.pdf",
+ "updated_at": "2026-12-02T01:51:32+00:00",
+ "source_sha256": "3e8e81fd388fc79977df8c85af48a0af43496c611657deb99799aa07bb2b166e",
+ "harness_sha256": "08ae0ee1f52b0f3d60ab10f50943983cde4f5eb5237c16d02d862b046f4f7f97",
+ "spec_sha256": "cac578704209aee81ae4ef36e3a0287d25fc7eb95bb14c0da99b8f42b89206c3",
+ "pages": {
+  "1": {
+   "hash": "d286743d6a58d130",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "9ad0b364fc8a7168",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "feea66dc611cd1e3",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  }
+ }
+}

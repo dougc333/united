@@ -1,0 +1,25 @@
+{
+ "document_id": "FHIRLayerEXchange-ReleaseNotes-3.14",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/FHIRLayerEXchange-ReleaseNotes-3.14.pdf",
+ "updated_at": "2026-12-02T01:51:32+00:00",
+ "source_sha256": "33991659c954ad88df1ff9c97538d24478914ed23316f20413ed42c608e35fa8",
+ "harness_sha256": "08ae0ee1f52b0f3d60ab10f50943983cde4f5eb5237c16d02d862b046f4f7f97",
+ "spec_sha256": "8c43bfd4875e0e48cb8abe8e8542dd8fba01b98d19b20a540a6e841aafefeaaf",
+ "pages": {
+  "1": {
+   "hash": "bbd4f1844ed9b240",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "9f33f7daed9b4755",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "b0cf5629393aa3f7",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  }
+ }
+}
