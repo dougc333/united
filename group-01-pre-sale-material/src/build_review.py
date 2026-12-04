@@ -204,7 +204,9 @@ def assemble(docs: list[dict]) -> None:
             f'{errs}{"".join(body)}</details>')
     n_pages = sum(d["rec"]["pages"] for d in docs)
     n_ocr = sum(len(d["rec"]["ocr_pages"]) for d in docs)
-    tools = ('<div class="tools"><button id="openall">Expand all</button><button id="closeall">Collapse all</button>'
+    tools = ('<div class="tools"><a href="http://localhost:5173/#review" '
+             'style="float:right;display:inline-block;padding:5px 12px;border:1px solid #5b7897;border-radius:6px;background:#eef6ff;color:#071f36;text-decoration:none;margin:0 0 6px 12px">← Back to 30 groups</a>'
+             '<button id="openall">Expand all</button><button id="closeall">Collapse all</button>'
              '<button id="approveall">Approve all</button><button id="clearall">Unapprove all</button>'
              '<button id="export">Export approvals</button><label class="imp"><button type="button">Import</button>'
              '<input id="import" type="file" accept="application/json" hidden></label><input id="reviewer" placeholder="reviewer (optional)" size="18"><span id="total" class="m"></span>'

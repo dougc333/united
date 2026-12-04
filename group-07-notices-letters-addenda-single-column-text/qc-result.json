@@ -1,7 +1,7 @@
 {
  "schema": "qc-result/1",
  "group": "group-07-notices-letters-addenda-single-column-text",
- "generated_at": "2026-12-01T06:57:58+00:00",
+ "generated_at": "2026-12-02T02:35:02+00:00",
  "base_built_at": "2026-12-01T06:57:58+00:00",
  "harness": {
   "file": "src/harness_text.py",
@@ -13,10 +13,10 @@
   "documents": 17,
   "pages": 107,
   "approvable_pages": 107,
-  "approved_pages": 0,
-  "documents_approved": 0,
+  "approved_pages": 101,
+  "documents_approved": 16,
   "documents_partially_approved": 0,
-  "documents_pending": 17,
+  "documents_pending": 1,
   "harness_pass": 13,
   "flags_total": 0,
   "flags_open": 0,
@@ -83,24 +83,15 @@
     ]
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 8,
-    "approved_pages": 0,
+    "approved_pages": 8,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/provider-notice-of-privacy-practices.approval.json",
+    "first_approved_at": "2026-12-02T02:35:02.401Z",
+    "last_approved_at": "2026-12-02T02:35:02.402Z",
     "reviewers": [],
     "approved_pages_with_open_flags": []
    },
@@ -174,26 +165,15 @@
     ]
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 10,
-    "approved_pages": 0,
+    "approved_pages": 10,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/CO-RMHP-CHP-Member-Welcome-Letter-ES.approval.json",
+    "first_approved_at": "2026-12-02T02:35:02.402Z",
+    "last_approved_at": "2026-12-02T02:35:02.402Z",
     "reviewers": [],
     "approved_pages_with_open_flags": []
    },
@@ -272,25 +252,15 @@
     ]
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 9,
-    "approved_pages": 0,
+    "approved_pages": 9,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/CO-RMHP-NHP-Annual-Notice-EN.approval.json",
+    "first_approved_at": "2026-12-02T02:35:02.402Z",
+    "last_approved_at": "2026-12-02T02:35:02.402Z",
     "reviewers": [],
     "approved_pages_with_open_flags": []
    },
@@ -361,24 +331,15 @@
     ]
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 8,
-    "approved_pages": 0,
+    "approved_pages": 8,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/Engesser-Notice-of-Class-Action-Settlement-EN.approval.json",
+    "first_approved_at": "2026-12-02T02:35:02.402Z",
+    "last_approved_at": "2026-12-02T02:35:02.402Z",
     "reviewers": [],
     "approved_pages_with_open_flags": []
    },
@@ -449,25 +410,15 @@
     ]
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 9,
-    "approved_pages": 0,
+    "approved_pages": 9,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/Engesser-Notice-of-Class-Action-Settlement-ES.approval.json",
+    "first_approved_at": "2026-12-02T02:35:02.402Z",
+    "last_approved_at": "2026-12-02T02:35:02.402Z",
     "reviewers": [],
     "approved_pages_with_open_flags": []
    },
@@ -538,25 +489,15 @@
     ]
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 9,
-    "approved_pages": 0,
+    "approved_pages": 9,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/IN-Pathways-Welcome-Letter-EN.approval.json",
+    "first_approved_at": "2026-12-02T02:35:02.402Z",
+    "last_approved_at": "2026-12-02T02:35:02.402Z",
     "reviewers": [],
     "approved_pages_with_open_flags": []
    },
@@ -627,25 +568,15 @@
     ]
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 9,
-    "approved_pages": 0,
+    "approved_pages": 9,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/IN-Pathways-Welcome-Letter-ES.approval.json",
+    "first_approved_at": "2026-12-02T02:35:02.402Z",
+    "last_approved_at": "2026-12-02T02:35:02.402Z",
     "reviewers": [],
     "approved_pages_with_open_flags": []
    },
@@ -720,25 +651,15 @@
     ]
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 9,
-    "approved_pages": 0,
+    "approved_pages": 9,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/IN-Welcome-Letter-EN.approval.json",
+    "first_approved_at": "2026-12-02T02:35:02.402Z",
+    "last_approved_at": "2026-12-02T02:35:02.402Z",
     "reviewers": [],
     "approved_pages_with_open_flags": []
    },
@@ -818,25 +739,15 @@
     "character_metric_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 9,
-    "approved_pages": 0,
+    "approved_pages": 9,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/IN-Welcome-Letter-ES.approval.json",
+    "first_approved_at": "2026-12-02T02:35:02.402Z",
+    "last_approved_at": "2026-12-02T02:35:02.402Z",
     "reviewers": [],
     "approved_pages_with_open_flags": []
    },
@@ -903,17 +814,15 @@
     "character_metric_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 1,
-    "approved_pages": 0,
+    "approved_pages": 1,
     "stale_pages": [],
-    "unapproved_pages": [
-     1
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/NY-Medicare-BH-Wait-Times-Addendum-EN.approval.json",
+    "first_approved_at": "2026-12-02T02:35:02.402Z",
+    "last_approved_at": "2026-12-02T02:35:02.402Z",
     "reviewers": [],
     "approved_pages_with_open_flags": []
    },
@@ -1075,24 +984,15 @@
     ]
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 8,
-    "approved_pages": 0,
+    "approved_pages": 8,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/OH-OHRise-NewMemberLetter.approval.json",
+    "first_approved_at": "2026-12-02T02:35:02.402Z",
+    "last_approved_at": "2026-12-02T02:35:02.402Z",
     "reviewers": [],
     "approved_pages_with_open_flags": []
    },
@@ -1161,17 +1061,15 @@
     "character_metric_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 1,
-    "approved_pages": 0,
+    "approved_pages": 1,
     "stale_pages": [],
-    "unapproved_pages": [
-     1
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/19-42952-b-ei1953919-fsa-california-letter.approval.json",
+    "first_approved_at": "2026-12-02T02:35:02.402Z",
+    "last_approved_at": "2026-12-02T02:35:02.402Z",
     "reviewers": [],
     "approved_pages_with_open_flags": []
    },
@@ -1238,19 +1136,15 @@
     "character_metric_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 3,
-    "approved_pages": 0,
+    "approved_pages": 3,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/Care-and-Disease-Mgt-Program-Alerts-Tiger-Connect-Texting-Terms-of-Use.approval.json",
+    "first_approved_at": "2026-12-02T02:35:02.402Z",
+    "last_approved_at": "2026-12-02T02:35:02.402Z",
     "reviewers": [],
     "approved_pages_with_open_flags": []
    },
@@ -1317,18 +1211,15 @@
     "character_metric_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 2,
-    "approved_pages": 0,
+    "approved_pages": 2,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/MD_Continuity_of_Health_Care_Notice.approval.json",
+    "first_approved_at": "2026-12-02T02:35:02.402Z",
+    "last_approved_at": "2026-12-02T02:35:02.402Z",
     "reviewers": [],
     "approved_pages_with_open_flags": []
    },
@@ -1403,21 +1294,15 @@
     "character_metric_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 5,
-    "approved_pages": 0,
+    "approved_pages": 5,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/UHCA25MP0272640_000_CA-LAP-1557-Taglines-Combined.approval.json",
+    "first_approved_at": "2026-12-02T02:35:02.402Z",
+    "last_approved_at": "2026-12-02T02:35:02.402Z",
     "reviewers": [],
     "approved_pages_with_open_flags": []
    },
@@ -1484,17 +1369,15 @@
     "character_metric_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 1,
-    "approved_pages": 0,
+    "approved_pages": 1,
     "stale_pages": [],
-    "unapproved_pages": [
-     1
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/FL-UHCCP-from-the-start-maternal-health-initiative.approval.json",
+    "first_approved_at": "2026-12-02T02:35:02.402Z",
+    "last_approved_at": "2026-12-02T02:35:02.402Z",
     "reviewers": [],
     "approved_pages_with_open_flags": []
    },
