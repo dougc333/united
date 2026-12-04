@@ -20,7 +20,9 @@
   "harness_pass": 4,
   "flags_total": 0,
   "flags_open": 0,
-  "documents_with_open_flags": 0
+  "documents_with_open_flags": 0,
+  "page_continuation_boundaries": 0,
+  "documents_with_page_continuations": 0
  },
  "documents": [
   {
@@ -711,5 +713,22 @@
     "pages_with_open_flags": []
    }
   }
- ]
+ ],
+ "page_continuations": {
+  "schema": "page-continuations/2",
+  "generated_at": "2026-12-01T17:28:54+00:00",
+  "detector": "src/detect_page_continuations.py",
+  "report": "../page-continuation.md",
+  "table_boundary_report": "../table-page-continuations.md",
+  "status": "deterministic-candidates-unreviewed",
+  "created_by": "ChatGPT",
+  "boundary_semantics": "N means page N may continue onto page N+1; ranges are inclusive boundary-page ranges",
+  "limitations": "Table blocks are not explicit in the current specs; table results require dense row structure plus integer evidence in a new-page heading and still require visual confirmation.",
+  "documents": [],
+  "documents_with_candidates": 0,
+  "bullet_item_boundaries": 0,
+  "bullet_wrapped_boundaries": 0,
+  "table_boundaries": 0,
+  "unique_boundaries": 0
+ }
 }

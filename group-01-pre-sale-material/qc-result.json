@@ -1,22 +1,22 @@
 {
  "schema": "qc-result/1",
  "group": "group-01-pre-sale-material",
- "generated_at": "2026-11-30T21:00:51+00:00",
- "base_built_at": "2026-11-30T20:58:51+00:00",
+ "generated_at": "2026-12-02T02:24:48+00:00",
+ "base_built_at": "2026-12-01T03:57:48+00:00",
  "harness": {
   "file": "src/harness_text.py",
   "sha256": "827011b07f9ba50c6e8da9a2249dd964844fa63440b304bf7a060e67df37e1e4",
   "pymupdf": "1.28.2",
-  "python": "3.13.14"
+  "python": "3.12.13"
  },
  "summary": {
   "documents": 52,
   "pages": 1303,
   "approvable_pages": 1274,
-  "approved_pages": 0,
-  "documents_approved": 0,
+  "approved_pages": 1274,
+  "documents_approved": 52,
   "documents_partially_approved": 0,
-  "documents_pending": 52,
+  "documents_pending": 0,
   "harness_pass": 52
  },
  "documents": [
@@ -47,7 +47,7 @@
      "file": "out/html/3303_Pre-Sale.html",
      "sha256": "3a4268482ced1986d416e1e862e09601827158e27f37fb0ceaedf05a72a87e26"
     },
-    "processed_at": "2026-11-30T20:58:39+00:00"
+    "processed_at": "2026-12-01T03:57:15+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -60,41 +60,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 25,
-    "approved_pages": 0,
+    "approved_pages": 25,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23,
-     24,
-     25
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/3303_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:26:42.785Z",
+    "last_approved_at": "2026-12-01T16:26:42.786Z",
     "reviewers": []
    }
   },
@@ -125,7 +99,7 @@
      "file": "out/html/3306_Pre-Sale.html",
      "sha256": "e5f91fda6648b3a2f68ca0b8e6d065b4a01d17c26c57ea06864fb96bc94b6181"
     },
-    "processed_at": "2026-11-30T20:58:40+00:00"
+    "processed_at": "2026-12-01T03:57:22+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -138,35 +112,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 19,
-    "approved_pages": 0,
+    "approved_pages": 19,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/3306_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:26:43.893Z",
+    "last_approved_at": "2026-12-01T16:26:43.893Z",
     "reviewers": []
    }
   },
@@ -197,7 +151,7 @@
      "file": "out/html/3309_Pre-Sale.html",
      "sha256": "4eb67e5d150b4ce22b5cd552b692ed2f33f8e2a6a4c5102484d1f917f60f7e0a"
     },
-    "processed_at": "2026-11-30T20:58:38+00:00"
+    "processed_at": "2026-12-01T03:57:15+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -210,32 +164,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 16,
-    "approved_pages": 0,
+    "approved_pages": 16,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/3309_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:26:44.575Z",
+    "last_approved_at": "2026-12-01T16:26:44.575Z",
     "reviewers": []
    }
   },
@@ -266,7 +203,7 @@
      "file": "out/html/4003v1_Pre-Sale.html",
      "sha256": "7635315be920da5134a162510b28f8bbec7c31aafb7a36015a8b41e4c9ef9178"
     },
-    "processed_at": "2026-11-30T20:58:41+00:00"
+    "processed_at": "2026-12-01T03:57:16+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -279,66 +216,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 50,
-    "approved_pages": 0,
+    "approved_pages": 50,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23,
-     24,
-     25,
-     26,
-     27,
-     28,
-     29,
-     30,
-     31,
-     32,
-     33,
-     34,
-     35,
-     36,
-     37,
-     38,
-     39,
-     40,
-     41,
-     42,
-     43,
-     44,
-     45,
-     46,
-     47,
-     48,
-     49,
-     50
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/4003v1_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:26:45.584Z",
+    "last_approved_at": "2026-12-01T16:26:45.584Z",
     "reviewers": []
    }
   },
@@ -369,7 +255,7 @@
      "file": "out/html/4003v2_Pre-sale.html",
      "sha256": "97ff0fcb08e52c28b11ee5cc6d160e1d3d9bc93b2038d3721a8420d88deef4fe"
     },
-    "processed_at": "2026-11-30T20:58:39+00:00"
+    "processed_at": "2026-12-01T03:57:22+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -382,41 +268,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 25,
-    "approved_pages": 0,
+    "approved_pages": 25,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23,
-     24,
-     25
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/4003v2_Pre-sale.approval.json",
+    "first_approved_at": "2026-12-01T16:26:46.366Z",
+    "last_approved_at": "2026-12-01T16:26:46.366Z",
     "reviewers": []
    }
   },
@@ -447,7 +307,7 @@
      "file": "out/html/4006v1_Pre-Sale.html",
      "sha256": "36203610d2ba84883f92023d52887f52223e8ab1e99d779cdb9ac1ae7d3e54d1"
     },
-    "processed_at": "2026-11-30T20:58:41+00:00"
+    "processed_at": "2026-12-01T03:57:22+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -460,62 +320,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 46,
-    "approved_pages": 0,
+    "approved_pages": 46,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23,
-     24,
-     25,
-     26,
-     27,
-     28,
-     29,
-     30,
-     31,
-     32,
-     33,
-     34,
-     35,
-     36,
-     37,
-     38,
-     39,
-     40,
-     41,
-     42,
-     43,
-     44,
-     45,
-     46
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/4006v1_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:26:47.384Z",
+    "last_approved_at": "2026-12-01T16:26:47.385Z",
     "reviewers": []
    }
   },
@@ -546,7 +359,7 @@
      "file": "out/html/4006v2_Pre-sale.html",
      "sha256": "1e91b130a60465483d1ba0476f0d88a9b1f6bc3a08c40f20428dfa4f9a5b5484"
     },
-    "processed_at": "2026-11-30T20:58:38+00:00"
+    "processed_at": "2026-12-01T03:57:15+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -559,37 +372,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 21,
-    "approved_pages": 0,
+    "approved_pages": 21,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/4006v2_Pre-sale.approval.json",
+    "first_approved_at": "2026-12-01T16:26:48.392Z",
+    "last_approved_at": "2026-12-01T16:26:48.392Z",
     "reviewers": []
    }
   },
@@ -620,7 +411,7 @@
      "file": "out/html/4009v1_Pre-Sale.html",
      "sha256": "9efed89b1d2dda0533a974f2f8d368d5db0b8471c38ab5421e985da371408249"
     },
-    "processed_at": "2026-11-30T20:58:40+00:00"
+    "processed_at": "2026-12-01T03:57:22+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -633,60 +424,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 44,
-    "approved_pages": 0,
+    "approved_pages": 44,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23,
-     24,
-     25,
-     26,
-     27,
-     28,
-     29,
-     30,
-     31,
-     32,
-     33,
-     34,
-     35,
-     36,
-     37,
-     38,
-     39,
-     40,
-     41,
-     42,
-     43,
-     44
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/4009v1_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:26:49.445Z",
+    "last_approved_at": "2026-12-01T16:26:49.445Z",
     "reviewers": []
    }
   },
@@ -717,7 +463,7 @@
      "file": "out/html/4009v2_Pre-Sale.html",
      "sha256": "423e314765acc0e0d5a8d9cf7e84e1997b79b38312ebc84902faae7b9b80fadb"
     },
-    "processed_at": "2026-11-30T20:58:38+00:00"
+    "processed_at": "2026-12-01T03:57:23+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -730,34 +476,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 18,
-    "approved_pages": 0,
+    "approved_pages": 18,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/4009v2_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:26:50.460Z",
+    "last_approved_at": "2026-12-01T16:26:50.460Z",
     "reviewers": []
    }
   },
@@ -788,7 +515,7 @@
      "file": "out/html/5003_Pre-Sale.html",
      "sha256": "edbe13a5a8cad83ccf2dc70d2c61c5f4145763c9017ca96f615eceb4d5758997"
     },
-    "processed_at": "2026-11-30T20:58:40+00:00"
+    "processed_at": "2026-12-01T03:57:17+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -801,46 +528,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 30,
-    "approved_pages": 0,
+    "approved_pages": 30,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23,
-     24,
-     25,
-     26,
-     27,
-     28,
-     29,
-     30
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/5003_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:26:51.259Z",
+    "last_approved_at": "2026-12-01T16:26:51.260Z",
     "reviewers": []
    }
   },
@@ -871,7 +567,7 @@
      "file": "out/html/5006_Pre-Sale.html",
      "sha256": "58ad93399401c660eb7160d5a77cb69e150c18bacd3d6bf04c25a15785b776e6"
     },
-    "processed_at": "2026-11-30T20:58:38+00:00"
+    "processed_at": "2026-12-01T03:57:19+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -884,39 +580,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 23,
-    "approved_pages": 0,
+    "approved_pages": 23,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/5006_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:26:52.383Z",
+    "last_approved_at": "2026-12-01T16:26:52.383Z",
     "reviewers": []
    }
   },
@@ -947,7 +619,7 @@
      "file": "out/html/5009_Pre-Sale.html",
      "sha256": "6324f0ebf19af0279eef4d06bacca8f1b5dac259276031150ada4325b16b78a8"
     },
-    "processed_at": "2026-11-30T20:58:39+00:00"
+    "processed_at": "2026-12-01T03:57:24+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -960,38 +632,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 22,
-    "approved_pages": 0,
+    "approved_pages": 22,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/5009_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:26:53.241Z",
+    "last_approved_at": "2026-12-01T16:26:53.241Z",
     "reviewers": []
    }
   },
@@ -1022,7 +671,7 @@
      "file": "out/html/6003_Pre-Sale.html",
      "sha256": "c0381a3cd792eb7d6cc11c8279bfec975109f461c43f94f9acb35fd11d50af85"
     },
-    "processed_at": "2026-11-30T20:58:39+00:00"
+    "processed_at": "2026-12-01T03:57:19+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -1035,46 +684,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 30,
-    "approved_pages": 0,
+    "approved_pages": 30,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23,
-     24,
-     25,
-     26,
-     27,
-     28,
-     29,
-     30
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/6003_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:26:54.800Z",
+    "last_approved_at": "2026-12-01T16:26:54.800Z",
     "reviewers": []
    }
   },
@@ -1105,7 +723,7 @@
      "file": "out/html/6006_Pre-Sale.html",
      "sha256": "4a3d59ab7a2f473df825190058ebcee19f1f10a688fcf062b6163b7b9fc1deee"
     },
-    "processed_at": "2026-11-30T20:58:40+00:00"
+    "processed_at": "2026-12-01T03:57:21+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -1118,41 +736,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 25,
-    "approved_pages": 0,
+    "approved_pages": 25,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23,
-     24,
-     25
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/6006_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:26:55.858Z",
+    "last_approved_at": "2026-12-01T16:26:55.858Z",
     "reviewers": []
    }
   },
@@ -1183,7 +775,7 @@
      "file": "out/html/6009_Pre-Sale.html",
      "sha256": "c72b8ce6e220e9eb2789ff592c941d01d18de2280d1455050f0162c6d4ca15e8"
     },
-    "processed_at": "2026-11-30T20:58:38+00:00"
+    "processed_at": "2026-12-01T03:57:26+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -1196,40 +788,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 24,
-    "approved_pages": 0,
+    "approved_pages": 24,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23,
-     24
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/6009_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:26:56.934Z",
+    "last_approved_at": "2026-12-01T16:26:56.934Z",
     "reviewers": []
    }
   },
@@ -1260,7 +827,7 @@
      "file": "out/html/7003_Pre-sale.html",
      "sha256": "be55050612b770c2a5282e7a9c8d5b4a93ab2e52aed4edfb9caee56b8d36c752"
     },
-    "processed_at": "2026-11-30T20:58:41+00:00"
+    "processed_at": "2026-12-01T03:57:24+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -1277,53 +844,19 @@
     ]
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 33,
-    "approved_pages": 0,
+    "approved_pages": 33,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     22,
-     23,
-     24,
-     25,
-     26,
-     27,
-     28,
-     29,
-     30,
-     31,
-     32,
-     33,
-     34,
-     35,
-     36
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [
      19,
      20,
      21
     ],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/7003_Pre-sale.approval.json",
+    "first_approved_at": "2026-12-01T16:29:02.474Z",
+    "last_approved_at": "2026-12-01T16:29:02.474Z",
     "reviewers": []
    }
   },
@@ -1354,7 +887,7 @@
      "file": "out/html/7006_Pre-sale.html",
      "sha256": "6b45a433d7ee57ca3a325faec5eb0ec5a81dd0427c3b9c5d73331892941039c0"
     },
-    "processed_at": "2026-11-30T20:58:41+00:00"
+    "processed_at": "2026-12-01T03:57:24+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -1367,45 +900,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 29,
-    "approved_pages": 0,
+    "approved_pages": 29,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23,
-     24,
-     25,
-     26,
-     27,
-     28,
-     29
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/7006_Pre-sale.approval.json",
+    "first_approved_at": "2026-12-01T16:26:59.193Z",
+    "last_approved_at": "2026-12-01T16:26:59.193Z",
     "reviewers": []
    }
   },
@@ -1436,7 +939,7 @@
      "file": "out/html/7009_Pre-sale.html",
      "sha256": "c5ec2751271385ca6752efcae24e938f756a8ac70bd70999e78e111471bb0b02"
     },
-    "processed_at": "2026-11-30T20:58:43+00:00"
+    "processed_at": "2026-12-01T03:57:29+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -1452,44 +955,18 @@
     ]
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 25,
-    "approved_pages": 0,
+    "approved_pages": 25,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23,
-     24,
-     25,
-     26,
-     27
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [
      15,
      16
     ],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/7009_Pre-sale.approval.json",
+    "first_approved_at": "2026-12-01T16:29:54.224Z",
+    "last_approved_at": "2026-12-01T16:29:54.224Z",
     "reviewers": []
    }
   },
@@ -1520,7 +997,7 @@
      "file": "out/html/9003_Pre-Sale.html",
      "sha256": "fe59b600c634c470f7b5f512581f0c8382ed95f78ef2e85340ef5985055aebb4"
     },
-    "processed_at": "2026-11-30T20:58:41+00:00"
+    "processed_at": "2026-12-01T03:57:29+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -1533,44 +1010,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 28,
-    "approved_pages": 0,
+    "approved_pages": 28,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23,
-     24,
-     25,
-     26,
-     27,
-     28
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9003_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-02T02:24:48.141Z",
+    "last_approved_at": "2026-12-02T02:24:48.142Z",
     "reviewers": []
    }
   },
@@ -1601,7 +1049,7 @@
      "file": "out/html/9006_Pre-Sale.html",
      "sha256": "a32232d8a2405686a0c9efcd680aa4440d1bf4dd685ea086d6c6a7cd8465bca7"
     },
-    "processed_at": "2026-11-30T20:58:42+00:00"
+    "processed_at": "2026-12-01T03:57:26+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -1614,37 +1062,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 21,
-    "approved_pages": 0,
+    "approved_pages": 21,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9006_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:27:01.375Z",
+    "last_approved_at": "2026-12-01T16:27:01.376Z",
     "reviewers": []
    }
   },
@@ -1675,7 +1101,7 @@
      "file": "out/html/9009_Pre-Sale.html",
      "sha256": "fe7dfc8b50a992b0eb16781242c453d24f891fef2f55b9d1720536c27431b529"
     },
-    "processed_at": "2026-11-30T20:58:41+00:00"
+    "processed_at": "2026-12-01T03:57:25+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -1688,36 +1114,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 20,
-    "approved_pages": 0,
+    "approved_pages": 20,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9009_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:27:02.408Z",
+    "last_approved_at": "2026-12-01T16:27:02.408Z",
     "reviewers": []
    }
   },
@@ -1748,7 +1153,7 @@
      "file": "out/html/9103_Pre-Sale.html",
      "sha256": "2f0b835e2651d7204ebe9e05f23342d9470a84d2164376de79ccc0420d1222a1"
     },
-    "processed_at": "2026-11-30T20:58:42+00:00"
+    "processed_at": "2026-12-01T03:57:29+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -1761,38 +1166,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 22,
-    "approved_pages": 0,
+    "approved_pages": 22,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9103_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:27:03.111Z",
+    "last_approved_at": "2026-12-01T16:27:03.111Z",
     "reviewers": []
    }
   },
@@ -1823,7 +1205,7 @@
      "file": "out/html/9106_Pre-Sale.html",
      "sha256": "601f45c7055003e8bf2894d7a4f9ebfa3ad1964dc86e1cb6cdcfd3c0a2b8a697"
     },
-    "processed_at": "2026-11-30T20:58:41+00:00"
+    "processed_at": "2026-12-01T03:57:31+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -1836,34 +1218,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 18,
-    "approved_pages": 0,
+    "approved_pages": 18,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9106_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:27:04.144Z",
+    "last_approved_at": "2026-12-01T16:27:04.144Z",
     "reviewers": []
    }
   },
@@ -1894,7 +1257,7 @@
      "file": "out/html/9109_Pre-Sale.html",
      "sha256": "322b7408297cdfcda7ff03c2cc379f2be638045ac9c9a73327e1a9933f16c265"
     },
-    "processed_at": "2026-11-30T20:58:42+00:00"
+    "processed_at": "2026-12-01T03:57:26+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -1907,32 +1270,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 16,
-    "approved_pages": 0,
+    "approved_pages": 16,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9109_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:27:05.201Z",
+    "last_approved_at": "2026-12-01T16:27:05.201Z",
     "reviewers": []
    }
   },
@@ -1963,7 +1309,7 @@
      "file": "out/html/9203_Pre-Sale.html",
      "sha256": "6e3ea0ae88e677d6357aa3b0f1e893611c6281be8d7b84416685e5de60b8a4c9"
     },
-    "processed_at": "2026-11-30T20:58:43+00:00"
+    "processed_at": "2026-12-01T03:57:28+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -1976,58 +1322,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 42,
-    "approved_pages": 0,
+    "approved_pages": 42,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23,
-     24,
-     25,
-     26,
-     27,
-     28,
-     29,
-     30,
-     31,
-     32,
-     33,
-     34,
-     35,
-     36,
-     37,
-     38,
-     39,
-     40,
-     41,
-     42
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9203_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:27:06.417Z",
+    "last_approved_at": "2026-12-01T16:27:06.417Z",
     "reviewers": []
    }
   },
@@ -2058,7 +1361,7 @@
      "file": "out/html/9206_Pre-Sale.html",
      "sha256": "68c762c9f577a43f55517196e7b956dc3741ef1eb0b36f5c093046a995dd967a"
     },
-    "processed_at": "2026-11-30T20:58:45+00:00"
+    "processed_at": "2026-12-01T03:57:34+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -2071,53 +1374,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 37,
-    "approved_pages": 0,
+    "approved_pages": 37,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23,
-     24,
-     25,
-     26,
-     27,
-     28,
-     29,
-     30,
-     31,
-     32,
-     33,
-     34,
-     35,
-     36,
-     37
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9206_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:27:07.384Z",
+    "last_approved_at": "2026-12-01T16:27:07.384Z",
     "reviewers": []
    }
   },
@@ -2148,7 +1413,7 @@
      "file": "out/html/9209_Pre-Sale.html",
      "sha256": "01e1322d333fcf3a0384111519945d8b30d66d6d8c3e03a217cce865df189e78"
     },
-    "processed_at": "2026-11-30T20:58:42+00:00"
+    "processed_at": "2026-12-01T03:57:29+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -2161,51 +1426,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 35,
-    "approved_pages": 0,
+    "approved_pages": 35,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23,
-     24,
-     25,
-     26,
-     27,
-     28,
-     29,
-     30,
-     31,
-     32,
-     33,
-     34,
-     35
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9209_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:27:08.575Z",
+    "last_approved_at": "2026-12-01T16:27:08.575Z",
     "reviewers": []
    }
   },
@@ -2236,7 +1465,7 @@
      "file": "out/html/9303_Pre-Sale.html",
      "sha256": "d761ba5b38116afd3636be26b94088f16a96e8c0be75d84720b4bb6bd9109be8"
     },
-    "processed_at": "2026-11-30T20:58:44+00:00"
+    "processed_at": "2026-12-01T03:57:30+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -2249,38 +1478,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 22,
-    "approved_pages": 0,
+    "approved_pages": 22,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9303_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:27:09.643Z",
+    "last_approved_at": "2026-12-01T16:27:09.643Z",
     "reviewers": []
    }
   },
@@ -2311,7 +1517,7 @@
      "file": "out/html/9306_Pre-Sale.html",
      "sha256": "1cd21184d942e43f9c2c88c9e2c340582adc2a9a9eb62c44479e7e7fe574ebc3"
     },
-    "processed_at": "2026-11-30T20:58:42+00:00"
+    "processed_at": "2026-12-01T03:57:33+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -2324,34 +1530,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 18,
-    "approved_pages": 0,
+    "approved_pages": 18,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9306_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:27:10.755Z",
+    "last_approved_at": "2026-12-01T16:27:10.755Z",
     "reviewers": []
    }
   },
@@ -2382,7 +1569,7 @@
      "file": "out/html/9309_Pre-Sale.html",
      "sha256": "bbcca18bf93c5f795559cfa051425c37298a5ed1d80a28d8618bdca23ea28be5"
     },
-    "processed_at": "2026-11-30T20:58:43+00:00"
+    "processed_at": "2026-12-01T03:57:30+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -2395,32 +1582,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 16,
-    "approved_pages": 0,
+    "approved_pages": 16,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9309_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:27:11.392Z",
+    "last_approved_at": "2026-12-01T16:27:11.392Z",
     "reviewers": []
    }
   },
@@ -2451,7 +1621,7 @@
      "file": "out/html/9403_Pre-Sale.html",
      "sha256": "589d9db05fc8d43fc0fb9f1e50b03b8b5d5895367e4fc8314a17128c97553029"
     },
-    "processed_at": "2026-11-30T20:58:43+00:00"
+    "processed_at": "2026-12-01T03:57:37+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -2464,42 +1634,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 26,
-    "approved_pages": 0,
+    "approved_pages": 26,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23,
-     24,
-     25,
-     26
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9403_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:27:12.591Z",
+    "last_approved_at": "2026-12-01T16:27:12.591Z",
     "reviewers": []
    }
   },
@@ -2530,7 +1673,7 @@
      "file": "out/html/9406_Pre-Sale.html",
      "sha256": "10c2220e7bce434107aaa49e2fcb09e6df299473e5e3ada726baaa6469c14618"
     },
-    "processed_at": "2026-11-30T20:58:44+00:00"
+    "processed_at": "2026-12-01T03:57:37+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -2543,35 +1686,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 19,
-    "approved_pages": 0,
+    "approved_pages": 19,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9406_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:27:14.783Z",
+    "last_approved_at": "2026-12-01T16:27:14.783Z",
     "reviewers": []
    }
   },
@@ -2602,7 +1725,7 @@
      "file": "out/html/9409_Pre-Sale.html",
      "sha256": "fa0f0eb532b05e27c75bf55822aa48ffbc7f6b705741b00260fa379e3405d6d8"
     },
-    "processed_at": "2026-11-30T20:58:43+00:00"
+    "processed_at": "2026-12-01T03:57:32+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -2615,34 +1738,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 18,
-    "approved_pages": 0,
+    "approved_pages": 18,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9409_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:27:16.255Z",
+    "last_approved_at": "2026-12-01T16:27:16.255Z",
     "reviewers": []
    }
   },
@@ -2673,7 +1777,7 @@
      "file": "out/html/9503_Pre-Sale.html",
      "sha256": "c8aaa5a572d31fc3dfea6fbc9c5f57cfb6e26984d942530f0f471af255b38eb7"
     },
-    "processed_at": "2026-11-30T20:58:45+00:00"
+    "processed_at": "2026-12-01T03:57:32+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -2686,46 +1790,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 30,
-    "approved_pages": 0,
+    "approved_pages": 30,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23,
-     24,
-     25,
-     26,
-     27,
-     28,
-     29,
-     30
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9503_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:27:17.372Z",
+    "last_approved_at": "2026-12-01T16:27:17.372Z",
     "reviewers": []
    }
   },
@@ -2756,7 +1829,7 @@
      "file": "out/html/9506_Pre-Sale.html",
      "sha256": "31c10444b0c35d5c5c7c8aaf3f05f18d28d0510f240757a6931785fd0f040388"
     },
-    "processed_at": "2026-11-30T20:58:44+00:00"
+    "processed_at": "2026-12-01T03:57:32+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -2769,42 +1842,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 26,
-    "approved_pages": 0,
+    "approved_pages": 26,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23,
-     24,
-     25,
-     26
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9506_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:27:18.613Z",
+    "last_approved_at": "2026-12-01T16:27:18.614Z",
     "reviewers": []
    }
   },
@@ -2835,7 +1881,7 @@
      "file": "out/html/9509_Pre-Sale.html",
      "sha256": "a6f138071a99dd60fec6ac2948bca5ad3a9dc64759dc9df4e8ff30ca169482d7"
     },
-    "processed_at": "2026-11-30T20:58:45+00:00"
+    "processed_at": "2026-12-01T03:57:33+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -2848,40 +1894,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 24,
-    "approved_pages": 0,
+    "approved_pages": 24,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23,
-     24
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9509_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-01T16:27:19.830Z",
+    "last_approved_at": "2026-12-01T16:27:19.830Z",
     "reviewers": []
    }
   },
@@ -2912,7 +1933,7 @@
      "file": "out/html/9603_Pre-Sale.html",
      "sha256": "03f8e0410025625c72f264c9031aa6d2bc2cb6e97e1f770583a8531c4663a857"
     },
-    "processed_at": "2026-11-30T20:58:44+00:00"
+    "processed_at": "2026-12-01T03:57:33+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -2925,41 +1946,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 25,
-    "approved_pages": 0,
+    "approved_pages": 25,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23,
-     24,
-     25
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9603_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-02T02:24:05.557Z",
+    "last_approved_at": "2026-12-02T02:24:05.558Z",
     "reviewers": []
    }
   },
@@ -2990,7 +1985,7 @@
      "file": "out/html/9606_Pre-Sale.html",
      "sha256": "6ae7a249b04741689aebcc26107ffe17120b8673049c017465a2de615b1093f5"
     },
-    "processed_at": "2026-11-30T20:58:45+00:00"
+    "processed_at": "2026-12-01T03:57:42+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -3003,37 +1998,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 21,
-    "approved_pages": 0,
+    "approved_pages": 21,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9606_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-02T02:24:06.290Z",
+    "last_approved_at": "2026-12-02T02:24:06.290Z",
     "reviewers": []
    }
   },
@@ -3064,7 +2037,7 @@
      "file": "out/html/9609_Pre-Sale.html",
      "sha256": "1ecefe3bead72552fb9a29135e939a0925e7b847d6199434fa803dee2107b462"
     },
-    "processed_at": "2026-11-30T20:58:44+00:00"
+    "processed_at": "2026-12-01T03:57:43+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -3077,35 +2050,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 19,
-    "approved_pages": 0,
+    "approved_pages": 19,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9609_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-02T02:24:07.324Z",
+    "last_approved_at": "2026-12-02T02:24:07.324Z",
     "reviewers": []
    }
   },
@@ -3136,7 +2089,7 @@
      "file": "out/html/9703_Pre-Sale.html",
      "sha256": "bc4cb9228d0db2c5e38f107c565502eaf8d53d30a244eb2c1207f96474555172"
     },
-    "processed_at": "2026-11-30T20:58:46+00:00"
+    "processed_at": "2026-12-01T03:57:35+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -3149,44 +2102,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 28,
-    "approved_pages": 0,
+    "approved_pages": 28,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23,
-     24,
-     25,
-     26,
-     27,
-     28
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9703_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-02T02:24:08.324Z",
+    "last_approved_at": "2026-12-02T02:24:08.324Z",
     "reviewers": []
    }
   },
@@ -3217,7 +2141,7 @@
      "file": "out/html/9706_Pre-Sale.html",
      "sha256": "454e8992bb47b024860f63f1d29c2e9a711077fdc829d7ac85e74e2df266ca3c"
     },
-    "processed_at": "2026-11-30T20:58:45+00:00"
+    "processed_at": "2026-12-01T03:57:36+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -3230,37 +2154,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 21,
-    "approved_pages": 0,
+    "approved_pages": 21,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9706_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-02T02:24:09.723Z",
+    "last_approved_at": "2026-12-02T02:24:09.723Z",
     "reviewers": []
    }
   },
@@ -3291,7 +2193,7 @@
      "file": "out/html/9709_Pre-Sale.html",
      "sha256": "a1c41b1291f96d8725ff85f748b2463d306853576716c2b691a3e6964a8786f9"
     },
-    "processed_at": "2026-11-30T20:58:46+00:00"
+    "processed_at": "2026-12-01T03:57:36+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -3304,36 +2206,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 20,
-    "approved_pages": 0,
+    "approved_pages": 20,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9709_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-02T02:24:10.448Z",
+    "last_approved_at": "2026-12-02T02:24:10.448Z",
     "reviewers": []
    }
   },
@@ -3364,7 +2245,7 @@
      "file": "out/html/9803_Pre-Sale.html",
      "sha256": "d6eebb8b3c46240bc6c425eaa88134470be6e0c292573a2633373dd35a6d4fc8"
     },
-    "processed_at": "2026-11-30T20:58:45+00:00"
+    "processed_at": "2026-12-01T03:57:37+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -3377,39 +2258,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 23,
-    "approved_pages": 0,
+    "approved_pages": 23,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9803_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-02T02:24:11.224Z",
+    "last_approved_at": "2026-12-02T02:24:11.224Z",
     "reviewers": []
    }
   },
@@ -3440,7 +2297,7 @@
      "file": "out/html/9806_Pre-Sale.html",
      "sha256": "07bc0cf27edf2b52ca5d8315867ef78d90293a48b7843efa0c3df0d745f2102a"
     },
-    "processed_at": "2026-11-30T20:58:46+00:00"
+    "processed_at": "2026-12-01T03:57:37+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -3453,35 +2310,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 19,
-    "approved_pages": 0,
+    "approved_pages": 19,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9806_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-02T02:24:12.559Z",
+    "last_approved_at": "2026-12-02T02:24:12.559Z",
     "reviewers": []
    }
   },
@@ -3512,7 +2349,7 @@
      "file": "out/html/9809_Pre-Sale.html",
      "sha256": "6d63c70fb8ad32e9ea947412f5fe9ee13b435556ca1c8678067a3ac262907c58"
     },
-    "processed_at": "2026-11-30T20:58:45+00:00"
+    "processed_at": "2026-12-01T03:57:38+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -3525,33 +2362,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 17,
-    "approved_pages": 0,
+    "approved_pages": 17,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9809_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-02T02:24:13.339Z",
+    "last_approved_at": "2026-12-02T02:24:13.339Z",
     "reviewers": []
    }
   },
@@ -3582,7 +2401,7 @@
      "file": "out/html/9903_Pre-Sale.html",
      "sha256": "fade4d636d927b0c4bca9bf18c4de146f91fb99cf6eb8958e6432301f361576b"
     },
-    "processed_at": "2026-11-30T20:58:49+00:00"
+    "processed_at": "2026-12-01T03:57:40+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -3605,34 +2424,11 @@
     ]
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 22,
-    "approved_pages": 0,
+    "approved_pages": 22,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     22,
-     30,
-     31
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [
      20,
      21,
@@ -3644,9 +2440,9 @@
      28,
      29
     ],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9903_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-02T02:24:14.048Z",
+    "last_approved_at": "2026-12-02T02:24:14.048Z",
     "reviewers": []
    }
   },
@@ -3677,7 +2473,7 @@
      "file": "out/html/9906_Pre-Sale.html",
      "sha256": "162cd08af2218aebad41515a1cdeb30ffdef2c36cc20cb2731db0675778f6b80"
     },
-    "processed_at": "2026-11-30T20:58:49+00:00"
+    "processed_at": "2026-12-01T03:57:42+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -3700,29 +2496,11 @@
     ]
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 17,
-    "approved_pages": 0,
+    "approved_pages": 17,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     17,
-     25,
-     26
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [
      15,
      16,
@@ -3734,9 +2512,9 @@
      23,
      24
     ],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9906_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-02T02:24:15.207Z",
+    "last_approved_at": "2026-12-02T02:24:15.207Z",
     "reviewers": []
    }
   },
@@ -3767,7 +2545,7 @@
      "file": "out/html/9909_Pre-Sale.html",
      "sha256": "95ad93c6105c3306cd82088e94c9ccc9d63f7a23933a0792852eedccb51c2cac"
     },
-    "processed_at": "2026-11-30T20:58:51+00:00"
+    "processed_at": "2026-12-01T03:57:40+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -3787,29 +2565,11 @@
     ]
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 17,
-    "approved_pages": 0,
+    "approved_pages": 17,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     22,
-     23
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [
      16,
      17,
@@ -3818,9 +2578,9 @@
      20,
      21
     ],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/9909_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-02T02:24:15.965Z",
+    "last_approved_at": "2026-12-02T02:24:15.965Z",
     "reviewers": []
    }
   },
@@ -3851,7 +2611,7 @@
      "file": "out/html/INBND03_DTC_Pre-Sale.html",
      "sha256": "234be4f9587417aa81e6351f5cec9eb47798d53f4a5d5b39e2c22f8cdfca8b8c"
     },
-    "processed_at": "2026-11-30T20:58:47+00:00"
+    "processed_at": "2026-12-01T03:57:40+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -3864,39 +2624,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 23,
-    "approved_pages": 0,
+    "approved_pages": 23,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/INBND03_DTC_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-02T02:24:17.207Z",
+    "last_approved_at": "2026-12-02T02:24:17.207Z",
     "reviewers": []
    }
   },
@@ -3927,7 +2663,7 @@
      "file": "out/html/INBND06_DTC_Pre-Sale.html",
      "sha256": "f352aa3bd8f02eea363f5ac4ca85987da42e30e98bacd8a68ec15e40aa92772f"
     },
-    "processed_at": "2026-11-30T20:58:48+00:00"
+    "processed_at": "2026-12-01T03:57:45+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -3940,34 +2676,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 18,
-    "approved_pages": 0,
+    "approved_pages": 18,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/INBND06_DTC_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-02T02:24:17.957Z",
+    "last_approved_at": "2026-12-02T02:24:17.957Z",
     "reviewers": []
    }
   },
@@ -3998,7 +2715,7 @@
      "file": "out/html/TRANS03_DTC_Pre-Sale.html",
      "sha256": "4a7fabec25d7f6db4adc83e4da66906a47a4e5bd28f47e9ffd2b82038fcbbdf6"
     },
-    "processed_at": "2026-11-30T20:58:47+00:00"
+    "processed_at": "2026-12-01T03:57:40+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -4011,39 +2728,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 23,
-    "approved_pages": 0,
+    "approved_pages": 23,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/TRANS03_DTC_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-02T02:24:19.073Z",
+    "last_approved_at": "2026-12-02T02:24:19.073Z",
     "reviewers": []
    }
   },
@@ -4074,7 +2767,7 @@
      "file": "out/html/TRANS06_DTC_Pre-Sale.html",
      "sha256": "3e50ca4c0daedc574731f7013264afb3cd8d5fa38b6d5e3dd49bd5e0db88a66a"
     },
-    "processed_at": "2026-11-30T20:58:48+00:00"
+    "processed_at": "2026-12-01T03:57:43+00:00"
    },
    "harness_result": {
     "status": "pass",
@@ -4087,34 +2780,15 @@
     "ocr_pages": []
    },
    "approval": {
-    "status": "pending",
+    "status": "approved",
     "approvable_pages": 18,
-    "approved_pages": 0,
+    "approved_pages": 18,
     "stale_pages": [],
-    "unapproved_pages": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18
-    ],
+    "unapproved_pages": [],
     "pages_without_html_needing_ocr": [],
-    "approval_file": null,
-    "first_approved_at": null,
-    "last_approved_at": null,
+    "approval_file": "approvals/TRANS06_DTC_Pre-Sale.approval.json",
+    "first_approved_at": "2026-12-02T02:24:20.340Z",
+    "last_approved_at": "2026-12-02T02:24:20.340Z",
     "reviewers": []
    }
   }

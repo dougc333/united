@@ -14,6 +14,11 @@ from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
+ROOT_SRC = Path(__file__).resolve().parents[2] / "src"
+if str(ROOT_SRC) not in sys.path:
+    sys.path.insert(0, str(ROOT_SRC))
+from review_diagnostics import handle_get as handle_diagnostic_get, handle_post as handle_diagnostic_post
+
 import harness_text as ht
 import qc
 
@@ -22,6 +27,10 @@ MAX_BODY = 1_000_000
 
 
 class Handler(SimpleHTTPRequestHandler):
+    def end_headers(self) -> None:
+        self.send_header("Cache-Control", "no-store")
+        super().end_headers()
+
     def _json(self, code: int, obj) -> None:
         data = json.dumps(obj).encode()
         self.send_response(code)
@@ -32,6 +41,8 @@ class Handler(SimpleHTTPRequestHandler):
         self.wfile.write(data)
 
     def do_GET(self):
+        if handle_diagnostic_get(self, ht, qc, STEMS):
+            return
         if self.path.split("?")[0] == "/api/flags":
             out = {s: qc.load_flags(s) for s in sorted(STEMS)}
             return self._json(200, {s: f for s, f in out.items() if f})
@@ -41,6 +52,8 @@ class Handler(SimpleHTTPRequestHandler):
         return super().do_GET()
 
     def do_POST(self):
+        if handle_diagnostic_post(self, ht, qc, STEMS):
+            return
         prefix, kind = "/api/approvals/", "approvals"
         if self.path.startswith("/api/flags/"):
             prefix, kind = "/api/flags/", "flags"

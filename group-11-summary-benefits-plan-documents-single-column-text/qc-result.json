@@ -20,7 +20,9 @@
   "harness_pass": 30,
   "flags_total": 0,
   "flags_open": 0,
-  "documents_with_open_flags": 0
+  "documents_with_open_flags": 0,
+  "page_continuation_boundaries": 5,
+  "documents_with_page_continuations": 3
  },
  "documents": [
   {
@@ -2637,5 +2639,66 @@
     "pages_with_open_flags": []
    }
   }
- ]
+ ],
+ "page_continuations": {
+  "schema": "page-continuations/2",
+  "generated_at": "2026-12-01T17:28:54+00:00",
+  "detector": "src/detect_page_continuations.py",
+  "report": "../page-continuation.md",
+  "table_boundary_report": "../table-page-continuations.md",
+  "status": "deterministic-candidates-unreviewed",
+  "created_by": "ChatGPT",
+  "boundary_semantics": "N means page N may continue onto page N+1; ranges are inclusive boundary-page ranges",
+  "limitations": "Table blocks are not explicit in the current specs; table results require dense row structure plus integer evidence in a new-page heading and still require visual confirmation.",
+  "documents": [
+   {
+    "document_id": "The-R.O.I.-of-Caregiving-Benefits_WhitePaper_Vivvi_The-Fifth-Trimester_2024",
+    "source": "pdfs/go.vivvi.com/hubfs/The-R.O.I.-of-Caregiving-Benefits_WhitePaper_Vivvi_The-Fifth-Trimester_2024.pdf",
+    "source_file_url": "../pdfs/go.vivvi.com/hubfs/The-R.O.I.-of-Caregiving-Benefits_WhitePaper_Vivvi_The-Fifth-Trimester_2024.pdf",
+    "bullet_item_after_page_ranges": [
+     [
+      7,
+      7
+     ]
+    ],
+    "bullet_wrapped_indented_after_page_ranges": [],
+    "table_candidate_after_page_ranges": []
+   },
+   {
+    "document_id": "alzheimers-dementia-medicare-benefits-outline-ts",
+    "source": "pdfs/www.alz.org/getmedia/56994659-c2ce-4fb7-b916-388101aa2f62/alzheimers-dementia-medicare-benefits-outline-ts.pdf",
+    "source_file_url": "../pdfs/www.alz.org/getmedia/56994659-c2ce-4fb7-b916-388101aa2f62/alzheimers-dementia-medicare-benefits-outline-ts.pdf",
+    "bullet_item_after_page_ranges": [
+     [
+      1,
+      2
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "bullet_wrapped_indented_after_page_ranges": [],
+    "table_candidate_after_page_ranges": []
+   },
+   {
+    "document_id": "supplemental_benefits_chronically_ill_hpms_042419",
+    "source": "pdfs/www.cms.gov/Medicare/health-plans/healthplansgeninfo/downloads/supplemental_benefits_chronically_ill_hpms_042419.pdf",
+    "source_file_url": "../pdfs/www.cms.gov/Medicare/health-plans/healthplansgeninfo/downloads/supplemental_benefits_chronically_ill_hpms_042419.pdf",
+    "bullet_item_after_page_ranges": [],
+    "bullet_wrapped_indented_after_page_ranges": [
+     [
+      3,
+      3
+     ]
+    ],
+    "table_candidate_after_page_ranges": []
+   }
+  ],
+  "documents_with_candidates": 3,
+  "bullet_item_boundaries": 4,
+  "bullet_wrapped_boundaries": 1,
+  "table_boundaries": 0,
+  "unique_boundaries": 5
+ }
 }
