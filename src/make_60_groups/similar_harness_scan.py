@@ -53,7 +53,6 @@ def page_features(page) -> dict:
     img_area = sum(max(0, min(i["bbox"][2], page.rect.x1) - max(i["bbox"][0], page.rect.x0)) *
                    max(0, min(i["bbox"][3], page.rect.y1) - max(i["bbox"][1], page.rect.y0)) for i in page.get_image_info())
     mid = page.rect.width / 2
-    # 
     # two-column rows: a gap near mid-page splits the line, both halves hold text
     twocol = sum(1 for bb, segs in lines if segs >= 2 and bb[0] < mid - GAP and bb[2] > mid + GAP) if False else 0
     left = [bb for bb, _ in lines if bb[2] <= mid + 4 and bb[2] - bb[0] > 40]
