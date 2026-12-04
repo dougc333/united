@@ -1,0 +1,67 @@
+{
+ "pdfs": 6,
+ "errors": 0,
+ "duplicate_groups": 0,
+ "duplicates_removable": 0,
+ "by_signal": {
+  "tables": 0,
+  "shingles": 0
+ },
+ "groups": [],
+ "records": [
+  {
+   "path": "pdfs/odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf",
+   "pages": 118,
+   "words": 41770,
+   "shingles": 35061,
+   "tables": 7,
+   "shingle_hash": "c397d84eea3ea946",
+   "table_hash": "cccc1d76b3fd5533"
+  },
+  {
+   "path": "pdfs/www.dietaryguidelines.gov/sites/default/files/2020-12/Dietary_Guidelines_for_Americans_2020-2025.pdf",
+   "pages": 164,
+   "words": 65194,
+   "shingles": 47167,
+   "tables": 48,
+   "shingle_hash": "e1cb9e652f5a4589",
+   "table_hash": "7c2eb35bff976d4b"
+  },
+  {
+   "path": "pdfs/www.dietaryguidelines.gov/sites/default/files/2021-03/Dietary_Guidelines_for_Americans-2020-2025.pdf",
+   "pages": 164,
+   "words": 65088,
+   "shingles": 47065,
+   "tables": 48,
+   "shingle_hash": "38fa184906633d87",
+   "table_hash": "fde909cfac6367d0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/Live%20Heart%20Smart-Session%204-12%20Tips.pdf",
+   "pages": 20,
+   "words": 0,
+   "shingles": 0,
+   "tables": 0,
+   "shingle_hash": null,
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/OBM_MemberWelcomeGuide.pdf",
+   "pages": 8,
+   "words": 1576,
+   "shingles": 1390,
+   "tables": 0,
+   "shingle_hash": "7b2824b39d83f8af",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhcprovider.com/content/dam/provider/docs/public/admin-guides/2026-UHC-Administrative-Guide.pdf",
+   "pages": 484,
+   "words": 205803,
+   "shingles": 171706,
+   "tables": 144,
+   "shingle_hash": "729e354d54e547b6",
+   "table_hash": "183663ab1161b618"
+  }
+ ]
+}

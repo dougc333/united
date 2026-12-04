@@ -1,0 +1,578 @@
+{
+ "pdfs": 58,
+ "errors": 0,
+ "duplicate_groups": 2,
+ "duplicates_removable": 2,
+ "by_signal": {
+  "tables": 1,
+  "shingles": 1
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/AMC-026-KS_CAID-ENG.pdf",
+   "signals": [
+    "shingles"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/AMC-026-KS_CAID-ENG.pdf",
+     "signals": [
+      "shingles"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/AMC-026-KS_CAID-SP.pdf",
+     "signals": [
+      "shingles"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/UHC-Sweat-Equity-Member-Reimbursement-Form-Lg-Grp-NJ-SP.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/UHC-Sweat-Equity-Member-Reimbursement-Form-Lg-Grp-NJ-SP.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/UHC-Sweat-Equity-Member-Reimbursement-Form-Lg-Sml-Grp-NY-SP.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/downloads.aap.org/AAP/PDF/CoE_one_pager_with_disclaimer.pdf",
+   "pages": 1,
+   "words": 476,
+   "shingles": 445,
+   "tables": 0,
+   "shingle_hash": "7ee3c2371f5660b3",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.cms.gov/cciio/resources/forms-reports-and-other-resources/downloads/uniform-glossary-final.pdf",
+   "pages": 4,
+   "words": 1985,
+   "shingles": 1754,
+   "tables": 0,
+   "shingle_hash": "b9324b508a2dbe07",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/other-resources-and-plan-information/Commitment_to_Quality.pdf",
+   "pages": 4,
+   "words": 1577,
+   "shingles": 1523,
+   "tables": 0,
+   "shingle_hash": "58d8b61ce5a4b09c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/dmr/TX-Drug-Reimbursement-Form-ES.pdf",
+   "pages": 4,
+   "words": 1587,
+   "shingles": 1527,
+   "tables": 4,
+   "shingle_hash": "ef9e887a1fe7c785",
+   "table_hash": "1ee417acbd7d8486"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/linkshealthinformation/AZ-Community-Resource-Guide-AHCCCS-ES.pdf",
+   "pages": 24,
+   "words": 9824,
+   "shingles": 9331,
+   "tables": 0,
+   "shingle_hash": "bcfe63b8af7e8213",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/linkshealthinformation/AZ-Community-Resource-Guide-AHCCCS.pdf",
+   "pages": 22,
+   "words": 7671,
+   "shingles": 7503,
+   "tables": 0,
+   "shingle_hash": "75c39a9c6758a498",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/linkshealthinformation/AZ-Community-Resource-Guide-DDD-ES.pdf",
+   "pages": 23,
+   "words": 9209,
+   "shingles": 8790,
+   "tables": 0,
+   "shingle_hash": "955e34e2aa76f6f9",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/linkshealthinformation/AZ-Community-Resource-Guide-DDD.pdf",
+   "pages": 22,
+   "words": 7237,
+   "shingles": 7109,
+   "tables": 0,
+   "shingle_hash": "2314fd00a1580dc7",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/linkshealthinformation/AZ-Community-Resource-Guide-LTC-ES.pdf",
+   "pages": 25,
+   "words": 9966,
+   "shingles": 9410,
+   "tables": 0,
+   "shingle_hash": "1870eed54b38900f",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/linkshealthinformation/AZ-Community-Resource-Guide-LTC.pdf",
+   "pages": 23,
+   "words": 7763,
+   "shingles": 7563,
+   "tables": 0,
+   "shingle_hash": "08a70bd83cf8fc62",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/linkshealthinformation/MI-Adult-Asthma-Taking-Charge-Brochure.pdf",
+   "pages": 9,
+   "words": 1359,
+   "shingles": 1326,
+   "tables": 4,
+   "shingle_hash": "a82ce845e71edc7e",
+   "table_hash": "53dbb3c60992f721"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/linkshealthinformation/MI-Child-Asthma-Taking-Charge-Brochure.pdf",
+   "pages": 9,
+   "words": 1590,
+   "shingles": 1520,
+   "tables": 4,
+   "shingle_hash": "61d617452334a96f",
+   "table_hash": "f27b08da52548f53"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/100-6093_TakingChargeOfYourHeartDisease.pdf",
+   "pages": 7,
+   "words": 1952,
+   "shingles": 1899,
+   "tables": 4,
+   "shingle_hash": "6e7a0dd77a7e08ec",
+   "table_hash": "2ba2911238b68b3d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/100-6093_TakingChargeOfYourHeartFailure.pdf",
+   "pages": 7,
+   "words": 1819,
+   "shingles": 1782,
+   "tables": 2,
+   "shingle_hash": "9e9670132b8fc622",
+   "table_hash": "33bfbebf4c31c740"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-NoticeofPrivacyPractices-FL.pdf",
+   "pages": 8,
+   "words": 5600,
+   "shingles": 4848,
+   "tables": 0,
+   "shingle_hash": "3b01b913a927a0d7",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/AMC-026-KS_CAID-ENG.pdf",
+   "pages": 8,
+   "words": 3442,
+   "shingles": 3342,
+   "tables": 0,
+   "shingle_hash": "3ebd72e1d2b115c3",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/AMC-026-KS_CAID-SP.pdf",
+   "pages": 8,
+   "words": 3442,
+   "shingles": 3342,
+   "tables": 0,
+   "shingle_hash": "3ebd72e1d2b115c3",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/AZ-School-Based-Provider-List.pdf",
+   "pages": 60,
+   "words": 8574,
+   "shingles": 4830,
+   "tables": 0,
+   "shingle_hash": "d2a7ab8347d3e1da",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/AZ-UHCCP-MAT-OUD-Providers.pdf",
+   "pages": 11,
+   "words": 9923,
+   "shingles": 7718,
+   "tables": 0,
+   "shingle_hash": "28ffe484e9449611",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/FL-Hurricane-Flyer-1.pdf",
+   "pages": 2,
+   "words": 765,
+   "shingles": 734,
+   "tables": 0,
+   "shingle_hash": "5cddcd7b1d5cc57d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/HI-Rights-Responsibilities.pdf",
+   "pages": 7,
+   "words": 3570,
+   "shingles": 3430,
+   "tables": 0,
+   "shingle_hash": "9e85bf696d9c7c0a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-6-Tips-to-Keep-Medicaid-EN.pdf",
+   "pages": 2,
+   "words": 302,
+   "shingles": 297,
+   "tables": 0,
+   "shingle_hash": "1de1d7017ad4f694",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-6-Tips-to-Keep-Medicaid-ES.pdf",
+   "pages": 2,
+   "words": 348,
+   "shingles": 341,
+   "tables": 0,
+   "shingle_hash": "1e652bea9a2c97b0",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-HCC-Member-Rewards-Program-Flyer-BUR.pdf",
+   "pages": 2,
+   "words": 78,
+   "shingles": 73,
+   "tables": 0,
+   "shingle_hash": "20d06222a6adda3a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-PathWays-Brochure-BUR.pdf",
+   "pages": 2,
+   "words": 197,
+   "shingles": 186,
+   "tables": 0,
+   "shingle_hash": "ba3abc1d72462d74",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Pathways-Member-Rewards-Catalog-BUR.pdf",
+   "pages": 4,
+   "words": 98,
+   "shingles": 93,
+   "tables": 1,
+   "shingle_hash": "335e77a58a8932be",
+   "table_hash": "36dc03186ccc9f74"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Pathways-Member-Rewards-Catalog-ES.pdf",
+   "pages": 4,
+   "words": 854,
+   "shingles": 828,
+   "tables": 1,
+   "shingle_hash": "d7723bad978d6553",
+   "table_hash": "298c9fe636d574ff"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Pathways-Member-Rewards-Program-BUR.pdf",
+   "pages": 4,
+   "words": 61,
+   "shingles": 57,
+   "tables": 0,
+   "shingle_hash": "20a8442c079cf708",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Release-of-Info-ES.pdf",
+   "pages": 4,
+   "words": 748,
+   "shingles": 666,
+   "tables": 0,
+   "shingle_hash": "58b3dcbfabfdce9a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/KS-Gas-Mileage-Reimbursement-Driver-Form-EN.pdf",
+   "pages": 5,
+   "words": 962,
+   "shingles": 939,
+   "tables": 2,
+   "shingle_hash": "aa42a56ff1018b46",
+   "table_hash": "14162cb892d6e9b9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/KS-Gas-Mileage-Reimbursement-Driver-Form-ES.pdf",
+   "pages": 5,
+   "words": 1197,
+   "shingles": 1058,
+   "tables": 3,
+   "shingle_hash": "0c70a2322b023280",
+   "table_hash": "7387a112b3a8bac3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/MD-Provider-Satisfaction-Report.pdf",
+   "pages": 74,
+   "words": 14104,
+   "shingles": 8716,
+   "tables": 45,
+   "shingle_hash": "a7b60f14ba7538d5",
+   "table_hash": "4a665028f67f5256"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/MD-QIProgramFacts.pdf",
+   "pages": 2,
+   "words": 1219,
+   "shingles": 1120,
+   "tables": 0,
+   "shingle_hash": "e3c9f9d1710b7cd6",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/OH-100-6093_Taking_Charge_of_Your_COPD.pdf",
+   "pages": 7,
+   "words": 2197,
+   "shingles": 2170,
+   "tables": 1,
+   "shingle_hash": "9cf8c780782b5264",
+   "table_hash": "77a3e6cf5a9d89c7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/OH-100-6093_Taking_Charge_of_your_Ashthma.pdf",
+   "pages": 9,
+   "words": 2717,
+   "shingles": 2652,
+   "tables": 4,
+   "shingle_hash": "e3b51e82e866c96e",
+   "table_hash": "eca265d7c6e1b61b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/OH-100-6093_Taking_Charge_of_your_Diabetes.pdf",
+   "pages": 9,
+   "words": 2786,
+   "shingles": 2737,
+   "tables": 2,
+   "shingle_hash": "c543e9cc9936ad29",
+   "table_hash": "1f31bf3a6bc425fe"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/OH-LeadPoisoning.pdf",
+   "pages": 2,
+   "words": 456,
+   "shingles": 451,
+   "tables": 0,
+   "shingle_hash": "7e85c5ea704cbc68",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/PA-Medicaid-Member-Quick-Reference-Guide-ES.pdf",
+   "pages": 13,
+   "words": 3991,
+   "shingles": 3316,
+   "tables": 0,
+   "shingle_hash": "3f913ef10e28e2a8",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/RI_Privacy_Practice_PO.pdf",
+   "pages": 8,
+   "words": 3466,
+   "shingles": 3096,
+   "tables": 3,
+   "shingle_hash": "c13c0bf9c3c62747",
+   "table_hash": "1f1772d847cf06be"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/RI_Privacy_Practices_ES.pdf",
+   "pages": 8,
+   "words": 3428,
+   "shingles": 3052,
+   "tables": 3,
+   "shingle_hash": "7d77379948d06abf",
+   "table_hash": "d721d7b40a24fe6a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TN-Revised-Notice-Privacy-Practices-2013.pdf",
+   "pages": 8,
+   "words": 2516,
+   "shingles": 2303,
+   "tables": 3,
+   "shingle_hash": "a5b66e036bde94b5",
+   "table_hash": "09f8accbdf822891"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TN-Tenncare-Transitions-Book1-AR.pdf",
+   "pages": 24,
+   "words": 1189,
+   "shingles": 961,
+   "tables": 4,
+   "shingle_hash": "436e343cbb31ec1d",
+   "table_hash": "8fe871cc1b981994"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TN-Tenncare-Transitions-Book2-AR.pdf",
+   "pages": 27,
+   "words": 1083,
+   "shingles": 833,
+   "tables": 5,
+   "shingle_hash": "6420d8c891311643",
+   "table_hash": "3f4142df580c8ad8"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TX-Disaster-Prep-ES.pdf",
+   "pages": 4,
+   "words": 900,
+   "shingles": 823,
+   "tables": 0,
+   "shingle_hash": "2ab080b14ed20547",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TX-Disaster-Prep.pdf",
+   "pages": 4,
+   "words": 762,
+   "shingles": 731,
+   "tables": 0,
+   "shingle_hash": "63e3999adbcf2ff2",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/CERA-commuter-expense-reimbursement-account-faq.pdf",
+   "pages": 2,
+   "words": 782,
+   "shingles": 776,
+   "tables": 0,
+   "shingle_hash": "2511a824583df90b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/CERA-commuter-expense-reimbursement-account.pdf",
+   "pages": 2,
+   "words": 678,
+   "shingles": 669,
+   "tables": 0,
+   "shingle_hash": "b7d732d6829dfddc",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthReform/PDF/Provisions/mentalhealthparity.pdf",
+   "pages": 5,
+   "words": 3191,
+   "shingles": 2971,
+   "tables": 0,
+   "shingle_hash": "dac2288ca85af1a8",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthReform/PDF/Provisions/reform-external-grid-regulatory-and-key-initiatives-summary.pdf",
+   "pages": 11,
+   "words": 4038,
+   "shingles": 3288,
+   "tables": 12,
+   "shingle_hash": "10ff801cbf0de488",
+   "table_hash": "22d03eb6ccd7305c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/obm_group_enrollment_checklist.pdf",
+   "pages": 3,
+   "words": 1064,
+   "shingles": 880,
+   "tables": 0,
+   "shingle_hash": "234d871a2472aa05",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/MI-Non-Opioid-Directive-Form-Arabic.pdf",
+   "pages": 1,
+   "words": 36,
+   "shingles": 29,
+   "tables": 0,
+   "shingle_hash": "1f706875161a8006",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-costmgmt-high-cost-claimants-article.pdf",
+   "pages": 5,
+   "words": 2347,
+   "shingles": 2309,
+   "tables": 0,
+   "shingle_hash": "4e955e6faf9219c3",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/CA-FI-TOC-COC-Form-Chinese-WEB.pdf",
+   "pages": 7,
+   "words": 1322,
+   "shingles": 1294,
+   "tables": 2,
+   "shingle_hash": "56868af5a4da86f9",
+   "table_hash": "15d7f6b0294edaa1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/CA-FI-TOC-COC-Form-Spanish-WEB.pdf",
+   "pages": 7,
+   "words": 5198,
+   "shingles": 4259,
+   "tables": 2,
+   "shingle_hash": "e7909fd0f569a845",
+   "table_hash": "b3a3023b06b8b39c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/DentalGrievanceForm-EN-CH.pdf",
+   "pages": 3,
+   "words": 671,
+   "shingles": 647,
+   "tables": 6,
+   "shingle_hash": "418c1ce7329da93b",
+   "table_hash": "4cefec3ad6055c4a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/Surest-COC-TOC-Fully-Insured-South-Carolina-Form.pdf",
+   "pages": 6,
+   "words": 2485,
+   "shingles": 2189,
+   "tables": 2,
+   "shingle_hash": "a7e505dd66833aba",
+   "table_hash": "7ba5bfa3428b488e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/UHC-Sweat-Equity-Member-Reimbursement-Form-Lg-Grp-NJ-SP.pdf",
+   "pages": 4,
+   "words": 2093,
+   "shingles": 1946,
+   "tables": 2,
+   "shingle_hash": "a9bf9d5316d1dc54",
+   "table_hash": "9bf4cc0230472bbe"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/UHC-Sweat-Equity-Member-Reimbursement-Form-Lg-Sml-Grp-NY-SP.pdf",
+   "pages": 4,
+   "words": 2288,
+   "shingles": 2022,
+   "tables": 2,
+   "shingle_hash": "ce23536c23ad5f4f",
+   "table_hash": "9bf4cc0230472bbe"
+  }
+ ]
+}

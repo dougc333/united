@@ -122,7 +122,7 @@ def main() -> None:
     ap.add_argument("--template", type=int, default=30)
     ap.add_argument("--tail", action="store_true", help="also create groups 59 and 60 from the long tail")
     a = ap.parse_args()
-    ranked, tail = grp.assign(json.loads(rep.FEATS.read_text()))
+    ranked, tail = grp.assign(rep.load_features())
     if a.tail:
         ranked = ranked + tail_groups(tail)
     build(ranked, a.template, a.write)

@@ -1,0 +1,1160 @@
+{
+ "pdfs": 89,
+ "errors": 0,
+ "duplicate_groups": 12,
+ "duplicates_removable": 27,
+ "by_signal": {
+  "tables": 11,
+  "shingles": 2
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-atlantic-smiles.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 17,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-atlantic-smiles.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-bergen-smiles.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-burlington-smiles.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-camden-smiles.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-cumberland-smiles.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-essex-smiles.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-gloucester-smiles.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-hudson-smiles.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-hunterdon-smiles.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-mercer-smiles.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-middlesex-smiles.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-monmouth-smiles.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-morris-smiles.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-ocean-smiles.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-passaic-smiles.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-union-smiles.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-warren-smiles.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/MS-ER-Diversion-MSCAN-bf469f55a7.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/MS-ER-Diversion-MSCAN-bf469f55a7.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/MS-ER-Diversion-MSCHIP.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/WI-NEandCentralProvDir.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/WI-NEandCentralProvDir.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/WI-NWProvDir.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Adults-ES-bf469f55a7.pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Adults-ES-bf469f55a7.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Adults-ES.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Children-EN-bf469f55a7.pdf",
+   "signals": [
+    "shingles"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Children-EN-bf469f55a7.pdf",
+     "signals": [
+      "shingles"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Children-EN.pdf",
+     "signals": [
+      "shingles"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Long_Term_HSA_Considerations_UHC_07212026.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Long_Term_HSA_Considerations_UHC_07212026.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/OHC-Optum-UHC_HSA_Financial_Plan.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/5946300_26-AI-61303222_FI-ALL-ALL-B2B2C_NewJerseyFITOC.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/5946300_26-AI-61303222_FI-ALL-ALL-B2B2C_NewJerseyFITOC.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/5946300_26-AI-61303450_FI-ALL-ALL-B2B2C_ConnecticutFITOC.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/UHC-Vital-Medication-Program-Jan2027.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/UHC-Vital-Medication-Program-Jan2027.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/surerest-Vital-Medication-Program-Jan2027.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/UHC-Vital-Medication-Program-Sept2026.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/UHC-Vital-Medication-Program-Sept2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/surerest-Vital-Medication-Program-Sept2026.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF22400121-A-UHC-Member-Summaries-JAN27-Adv-3-Tier.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF22400121-A-UHC-Member-Summaries-JAN27-Adv-3-Tier.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF22400121-B-UHC-Member-Summaries-JAN27-Trad-3-Tier.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF22400121-L-Surest-Member-Summaries-JAN27-Adv-3-Tier.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF22400121-L-Surest-Member-Summaries-JAN27-Adv-3-Tier.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF22400121-O-Surest-Member-Summaries-JAN27-Trad-3-Tier.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF22400121-N_Surest-Member-Summaries-JAN27-Adv-4-Tier.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF22400121-N_Surest-Member-Summaries-JAN27-Adv-4-Tier.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF22400121-P-Surest-Member-Summaries-JAN27-Trad-4-Tier.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/AZ-Citizenship-Fact-Sheet.pdf",
+   "pages": 2,
+   "words": 1007,
+   "shingles": 963,
+   "tables": 0,
+   "shingle_hash": "47f03bce5717bea3",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/MS-ER-Diversion-MSCAN-bf469f55a7.pdf",
+   "pages": 3,
+   "words": 686,
+   "shingles": 672,
+   "tables": 1,
+   "shingle_hash": "5d1951992c443062",
+   "table_hash": "f21a649a22e75c44"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/MS-ER-Diversion-MSCHIP.pdf",
+   "pages": 3,
+   "words": 686,
+   "shingles": 673,
+   "tables": 1,
+   "shingle_hash": "5a8594ac3eea7078",
+   "table_hash": "f21a649a22e75c44"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-atlantic-smiles.pdf",
+   "pages": 5,
+   "words": 2278,
+   "shingles": 1342,
+   "tables": 2,
+   "shingle_hash": "22a5c552902a2f19",
+   "table_hash": "8b5df8bc3f0e31fa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-bergen-smiles.pdf",
+   "pages": 10,
+   "words": 4499,
+   "shingles": 2750,
+   "tables": 2,
+   "shingle_hash": "6b2917505cb02764",
+   "table_hash": "8b5df8bc3f0e31fa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-burlington-smiles.pdf",
+   "pages": 5,
+   "words": 1912,
+   "shingles": 1255,
+   "tables": 2,
+   "shingle_hash": "4abb01158930e1de",
+   "table_hash": "8b5df8bc3f0e31fa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-camden-smiles.pdf",
+   "pages": 8,
+   "words": 3444,
+   "shingles": 2056,
+   "tables": 2,
+   "shingle_hash": "39e4cb8c160e3963",
+   "table_hash": "8b5df8bc3f0e31fa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-cumberland-smiles.pdf",
+   "pages": 5,
+   "words": 1977,
+   "shingles": 1210,
+   "tables": 2,
+   "shingle_hash": "086d55fd955ccdb1",
+   "table_hash": "8b5df8bc3f0e31fa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-essex-smiles.pdf",
+   "pages": 26,
+   "words": 11566,
+   "shingles": 5916,
+   "tables": 2,
+   "shingle_hash": "2c865120292bd48d",
+   "table_hash": "8b5df8bc3f0e31fa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-gloucester-smiles.pdf",
+   "pages": 6,
+   "words": 2509,
+   "shingles": 1433,
+   "tables": 2,
+   "shingle_hash": "84b093a061c252dc",
+   "table_hash": "8b5df8bc3f0e31fa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-hudson-smiles.pdf",
+   "pages": 16,
+   "words": 6917,
+   "shingles": 3765,
+   "tables": 2,
+   "shingle_hash": "ab8349e4b5e1cfa7",
+   "table_hash": "8b5df8bc3f0e31fa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-hunterdon-smiles.pdf",
+   "pages": 3,
+   "words": 1267,
+   "shingles": 796,
+   "tables": 2,
+   "shingle_hash": "98ab2139a38d9c0e",
+   "table_hash": "8b5df8bc3f0e31fa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-mercer-smiles.pdf",
+   "pages": 6,
+   "words": 2597,
+   "shingles": 1622,
+   "tables": 2,
+   "shingle_hash": "f3524800f970945b",
+   "table_hash": "8b5df8bc3f0e31fa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-middlesex-smiles.pdf",
+   "pages": 12,
+   "words": 5252,
+   "shingles": 3069,
+   "tables": 2,
+   "shingle_hash": "ef1e2d4a0934284e",
+   "table_hash": "8b5df8bc3f0e31fa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-monmouth-smiles.pdf",
+   "pages": 11,
+   "words": 4902,
+   "shingles": 2815,
+   "tables": 2,
+   "shingle_hash": "6143937fb76920f1",
+   "table_hash": "8b5df8bc3f0e31fa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-morris-smiles.pdf",
+   "pages": 9,
+   "words": 3562,
+   "shingles": 2088,
+   "tables": 2,
+   "shingle_hash": "77cbca23a35e2cec",
+   "table_hash": "8b5df8bc3f0e31fa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-ocean-smiles.pdf",
+   "pages": 10,
+   "words": 4531,
+   "shingles": 2420,
+   "tables": 2,
+   "shingle_hash": "76d49567a643f3bd",
+   "table_hash": "8b5df8bc3f0e31fa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-passaic-smiles.pdf",
+   "pages": 12,
+   "words": 5105,
+   "shingles": 2786,
+   "tables": 2,
+   "shingle_hash": "a9cf12f7d5a27ad5",
+   "table_hash": "8b5df8bc3f0e31fa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-union-smiles.pdf",
+   "pages": 11,
+   "words": 4893,
+   "shingles": 2757,
+   "tables": 2,
+   "shingle_hash": "b4f8c1e2be0af75d",
+   "table_hash": "8b5df8bc3f0e31fa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-warren-smiles.pdf",
+   "pages": 3,
+   "words": 1321,
+   "shingles": 832,
+   "tables": 2,
+   "shingle_hash": "ffb1f9d505117d51",
+   "table_hash": "8b5df8bc3f0e31fa"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/2011-EmergencyandUrgentCareList-(DD-DV)-AZ.pdf",
+   "pages": 6,
+   "words": 1995,
+   "shingles": 1403,
+   "tables": 0,
+   "shingle_hash": "9a72aa82f7d5c5bd",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/WI-NEandCentralProvDir.pdf",
+   "pages": 1500,
+   "words": 856860,
+   "shingles": 278610,
+   "tables": 10,
+   "shingle_hash": "804a3e7cea2e9f23",
+   "table_hash": "ee150db27b56d74d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/WI-NWProvDir.pdf",
+   "pages": 1040,
+   "words": 578060,
+   "shingles": 178180,
+   "tables": 10,
+   "shingle_hash": "269271449f8e3a70",
+   "table_hash": "ee150db27b56d74d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/AZ-Support-and-Rehabilitation-Provider-List-EN.pdf",
+   "pages": 12,
+   "words": 1718,
+   "shingles": 1358,
+   "tables": 0,
+   "shingle_hash": "24dda3fae7f9ac05",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-PRIME-Welcome-EN.pdf",
+   "pages": 10,
+   "words": 2109,
+   "shingles": 1967,
+   "tables": 0,
+   "shingle_hash": "a0e62cdae71e0609",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RHMP-PRIME-HCFA-Plan-EN.pdf",
+   "pages": 19,
+   "words": 8805,
+   "shingles": 7550,
+   "tables": 9,
+   "shingle_hash": "bcba1c174072b29a",
+   "table_hash": "0ef9b0edd9abdb24"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RHMP-RAE-HCFA-Plan-EN.pdf",
+   "pages": 18,
+   "words": 8389,
+   "shingles": 7206,
+   "tables": 9,
+   "shingle_hash": "03aedda69dd66594",
+   "table_hash": "a262ec435bb4a912"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Adults-ES-bf469f55a7.pdf",
+   "pages": 20,
+   "words": 8937,
+   "shingles": 8064,
+   "tables": 5,
+   "shingle_hash": "210e91e38d32eac6",
+   "table_hash": "a25668e834cdecd9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Adults-ES.pdf",
+   "pages": 20,
+   "words": 8937,
+   "shingles": 8064,
+   "tables": 5,
+   "shingle_hash": "210e91e38d32eac6",
+   "table_hash": "a25668e834cdecd9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Children-EN-bf469f55a7.pdf",
+   "pages": 8,
+   "words": 1252,
+   "shingles": 1186,
+   "tables": 0,
+   "shingle_hash": "1e96dce6c732896f",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Children-EN.pdf",
+   "pages": 8,
+   "words": 1252,
+   "shingles": 1186,
+   "tables": 0,
+   "shingle_hash": "1e96dce6c732896f",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-Annual-Care-Checklist-Child-EN.pdf",
+   "pages": 3,
+   "words": 682,
+   "shingles": 678,
+   "tables": 2,
+   "shingle_hash": "9d20254a84839837",
+   "table_hash": "e22ee5e3299bb742"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-Annual-Care-Checklist-Female-EN.pdf",
+   "pages": 3,
+   "words": 618,
+   "shingles": 614,
+   "tables": 2,
+   "shingle_hash": "6de6fa949bdcc2ab",
+   "table_hash": "5a3d22fdf54228df"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-Preventative-Checklist-Child-Checkup-EN.pdf",
+   "pages": 2,
+   "words": 396,
+   "shingles": 391,
+   "tables": 0,
+   "shingle_hash": "942f54a606adfca3",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-Transition-Care-EN.pdf",
+   "pages": 2,
+   "words": 700,
+   "shingles": 690,
+   "tables": 0,
+   "shingle_hash": "68dd0c1c4fd05b48",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/OH-Medicaid-Get-Started-EN.pdf",
+   "pages": 14,
+   "words": 3495,
+   "shingles": 3155,
+   "tables": 1,
+   "shingle_hash": "11568e360fa603e3",
+   "table_hash": "2b643b38ca43872d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Common/PDF/CC_2026v1_Step3Instructions.pdf",
+   "pages": 15,
+   "words": 2318,
+   "shingles": 1854,
+   "tables": 10,
+   "shingle_hash": "941af16ef75333b8",
+   "table_hash": "ec3a0c646b102b6c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Common/PDF/Surest_CC_2026v1_Step3Instructions.pdf",
+   "pages": 15,
+   "words": 2275,
+   "shingles": 1800,
+   "tables": 11,
+   "shingle_hash": "3f12adf9d4502d4f",
+   "table_hash": "05b56895b6c492b5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/HSA_Planning_for_Retirement_UHC.pdf",
+   "pages": 2,
+   "words": 935,
+   "shingles": 928,
+   "tables": 0,
+   "shingle_hash": "e66c283168f85937",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/HSA__Tax_Time_UHC_07142026.pdf",
+   "pages": 2,
+   "words": 638,
+   "shingles": 624,
+   "tables": 0,
+   "shingle_hash": "b3918d368b493f6b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Intro_to_HSA_UHC_07142026.pdf",
+   "pages": 2,
+   "words": 828,
+   "shingles": 819,
+   "tables": 0,
+   "shingle_hash": "4e69e0a93e74b47a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Long_Term_HSA_Considerations_UHC_07212026.pdf",
+   "pages": 4,
+   "words": 1103,
+   "shingles": 1098,
+   "tables": 1,
+   "shingle_hash": "0d40add12541425e",
+   "table_hash": "71a9874cfc0af9c6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/M57369-At-A-Glance-Mindful-Work-Environment.pdf",
+   "pages": 1,
+   "words": 424,
+   "shingles": 406,
+   "tables": 0,
+   "shingle_hash": "8549f89c39ea31f7",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/M57369-B_At-A-Glance_Enhancing%20Employee%20Social%20Well-Being.pdf",
+   "pages": 1,
+   "words": 377,
+   "shingles": 370,
+   "tables": 0,
+   "shingle_hash": "a7e4e0ce34692689",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/OHC-Optum-UHC_HSA_Financial_Plan.pdf",
+   "pages": 4,
+   "words": 1188,
+   "shingles": 1120,
+   "tables": 1,
+   "shingle_hash": "ccbac0f0bb34d3ba",
+   "table_hash": "71a9874cfc0af9c6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/OHC-Optum-UHC_HSA_Investing.pdf",
+   "pages": 2,
+   "words": 988,
+   "shingles": 960,
+   "tables": 0,
+   "shingle_hash": "8678597156d611d6",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/OHC-Optum-UHC_HSA_Planning_Retirement.pdf",
+   "pages": 2,
+   "words": 951,
+   "shingles": 945,
+   "tables": 0,
+   "shingle_hash": "7a1475d8e8911796",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/OHC-Optum-UHC_HSA_intro.pdf",
+   "pages": 2,
+   "words": 955,
+   "shingles": 947,
+   "tables": 0,
+   "shingle_hash": "4b87725449852a88",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/why-consider-hdhp-w-hsa-uhc.pdf",
+   "pages": 2,
+   "words": 714,
+   "shingles": 708,
+   "tables": 0,
+   "shingle_hash": "ea8dcd5c7382d5f4",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/At-A-Glance-Engaging-non-traditional-employees-in-well-being.pdf",
+   "pages": 1,
+   "words": 471,
+   "shingles": 460,
+   "tables": 0,
+   "shingle_hash": "ee8bc6cf0299a173",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Creating-a-Culture-of-Health-and-Well-Being-M57369-K.pdf",
+   "pages": 2,
+   "words": 547,
+   "shingles": 508,
+   "tables": 0,
+   "shingle_hash": "e522fdfcf11f8491",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/PDF_Digital-Eye-Strain_SP.pdf",
+   "pages": 2,
+   "words": 586,
+   "shingles": 540,
+   "tables": 0,
+   "shingle_hash": "913e0dc989a99d60",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Pregnancy-Resources-for-Moms-and-Babies.pdf",
+   "pages": 1,
+   "words": 538,
+   "shingles": 526,
+   "tables": 0,
+   "shingle_hash": "b1d696111650ec05",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/conversation-starters-print.pdf",
+   "pages": 8,
+   "words": 1897,
+   "shingles": 1837,
+   "tables": 0,
+   "shingle_hash": "1832ad0ab4fcfea2",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/2025-MD-Physician-Comp-Disclosure.pdf",
+   "pages": 4,
+   "words": 1870,
+   "shingles": 1533,
+   "tables": 0,
+   "shingle_hash": "90165a882d71fce4",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/5946300_26-AI-61303222_FI-ALL-ALL-B2B2C_NewJerseyFITOC.pdf",
+   "pages": 6,
+   "words": 2517,
+   "shingles": 2170,
+   "tables": 2,
+   "shingle_hash": "6279c8b0808fdbfb",
+   "table_hash": "6a9fee0b73c776da"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/5946300_26-AI-61303450_FI-ALL-ALL-B2B2C_ConnecticutFITOC.pdf",
+   "pages": 6,
+   "words": 2530,
+   "shingles": 2184,
+   "tables": 2,
+   "shingle_hash": "a04d2649fa74f8f2",
+   "table_hash": "6a9fee0b73c776da"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/GA-Dental-Providers-Who-May-Leave-Network-Sept-2026.pdf",
+   "pages": 3,
+   "words": 497,
+   "shingles": 468,
+   "tables": 0,
+   "shingle_hash": "565c52ed07f20654",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/NV-Recently-Termed-Medical-Providers-20260915.pdf",
+   "pages": 57,
+   "words": 32539,
+   "shingles": 22025,
+   "tables": 0,
+   "shingle_hash": "3b160fb17dd62f00",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/Nevada-Recently-Terminated-Dental-Providers-09-01-2026.pdf",
+   "pages": 11,
+   "words": 5026,
+   "shingles": 3552,
+   "tables": 0,
+   "shingle_hash": "b8bfa3f03f7c2ca3",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2916.pdf",
+   "pages": 2,
+   "words": 1825,
+   "shingles": 1643,
+   "tables": 0,
+   "shingle_hash": "a9fbbd91bc80f717",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2918.pdf",
+   "pages": 2,
+   "words": 2047,
+   "shingles": 1817,
+   "tables": 0,
+   "shingle_hash": "290cde53380bb368",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3401.pdf",
+   "pages": 2,
+   "words": 1916,
+   "shingles": 1726,
+   "tables": 0,
+   "shingle_hash": "085eec8a31defa17",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/UHC-Vital-Medication-Program-Jan2027.pdf",
+   "pages": 6,
+   "words": 1106,
+   "shingles": 1095,
+   "tables": 2,
+   "shingle_hash": "041f8b5c46c4fd30",
+   "table_hash": "28b6f9f03aab7c3b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/UHC-Vital-Medication-Program-May2026.pdf",
+   "pages": 6,
+   "words": 1105,
+   "shingles": 1098,
+   "tables": 2,
+   "shingle_hash": "eb934e25e93fd418",
+   "table_hash": "04f08927386c80c5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/UHC-Vital-Medication-Program-Sept2026.pdf",
+   "pages": 6,
+   "words": 1109,
+   "shingles": 1099,
+   "tables": 2,
+   "shingle_hash": "ce6809efa52018ed",
+   "table_hash": "d61b658330eb0666"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF22400121-A-UHC-Member-Summaries-JAN27-Adv-3-Tier.pdf",
+   "pages": 9,
+   "words": 1752,
+   "shingles": 1608,
+   "tables": 4,
+   "shingle_hash": "6b1e42a081a553fe",
+   "table_hash": "1738f3a871c80e90"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF22400121-B-UHC-Member-Summaries-JAN27-Trad-3-Tier.pdf",
+   "pages": 9,
+   "words": 1752,
+   "shingles": 1608,
+   "tables": 4,
+   "shingle_hash": "6a4031f035895c3a",
+   "table_hash": "1738f3a871c80e90"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF22400121-C-UHC-Member-Summaries-JAN27-Adv-4-Tier.pdf",
+   "pages": 9,
+   "words": 1810,
+   "shingles": 1663,
+   "tables": 4,
+   "shingle_hash": "9b7f63245272f90d",
+   "table_hash": "73306a32cdced40b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF22400121-D-UHC-Member-Summaries-JAN27-Trad-4-Tier.pdf",
+   "pages": 9,
+   "words": 1811,
+   "shingles": 1664,
+   "tables": 4,
+   "shingle_hash": "717b7b45dfe4e0dc",
+   "table_hash": "88e5e0393aa1db1d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF22400121-H-UHC-Member-Summaries-JAN27-Special-Savings-Rx-4-Tier.pdf",
+   "pages": 9,
+   "words": 1744,
+   "shingles": 1589,
+   "tables": 4,
+   "shingle_hash": "87354ec0fa4483ea",
+   "table_hash": "8dba3a9beb88dffd"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF22400121-K-UHC-Member-Summaries-JAN27-Essential-4-Tier.pdf",
+   "pages": 9,
+   "words": 1724,
+   "shingles": 1580,
+   "tables": 4,
+   "shingle_hash": "b2b677749521ec13",
+   "table_hash": "d814e43bdc5912e3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF22400121-L-Surest-Member-Summaries-JAN27-Adv-3-Tier.pdf",
+   "pages": 8,
+   "words": 1965,
+   "shingles": 1822,
+   "tables": 3,
+   "shingle_hash": "627b737aefb912c6",
+   "table_hash": "ce9c1d4f95d38bb9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF22400121-N_Surest-Member-Summaries-JAN27-Adv-4-Tier.pdf",
+   "pages": 9,
+   "words": 2058,
+   "shingles": 1915,
+   "tables": 4,
+   "shingle_hash": "a628478360470b88",
+   "table_hash": "b2fc451337194b2e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF22400121-O-Surest-Member-Summaries-JAN27-Trad-3-Tier.pdf",
+   "pages": 8,
+   "words": 1965,
+   "shingles": 1822,
+   "tables": 3,
+   "shingle_hash": "f209114efb81689e",
+   "table_hash": "ce9c1d4f95d38bb9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF22400121-P-Surest-Member-Summaries-JAN27-Trad-4-Tier.pdf",
+   "pages": 9,
+   "words": 2058,
+   "shingles": 1915,
+   "tables": 4,
+   "shingle_hash": "b4624a7caa71bc37",
+   "table_hash": "b2fc451337194b2e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-surest-multistate-adv-essential-ppaca-prevent-med-list-sept26.pdf",
+   "pages": 15,
+   "words": 4727,
+   "shingles": 4263,
+   "tables": 3,
+   "shingle_hash": "283959846596a73d",
+   "table_hash": "4dc956460f0871e3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-ca-advantage-essential-ppaca-preventive-med-list-jan-2026.pdf",
+   "pages": 15,
+   "words": 4595,
+   "shingles": 4131,
+   "tables": 4,
+   "shingle_hash": "8626d4c082efd3ea",
+   "table_hash": "a06e86498fd8d93c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-ca-advantage-essential-ppaca-preventive-med-list-may-2026.pdf",
+   "pages": 15,
+   "words": 4608,
+   "shingles": 4136,
+   "tables": 4,
+   "shingle_hash": "7be6588f1df03de4",
+   "table_hash": "27ee4ed72ffd84bf"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-ca-advantage-essential-ppaca-preventive-med-list-sept-2026.pdf",
+   "pages": 15,
+   "words": 4607,
+   "shingles": 4135,
+   "tables": 4,
+   "shingle_hash": "3ebe01aec15d3cdc",
+   "table_hash": "6b978e709adf912b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-ca-trad-access-enhanced-ppaca-preventive-med-list-jan-2026.pdf",
+   "pages": 15,
+   "words": 4620,
+   "shingles": 4156,
+   "tables": 4,
+   "shingle_hash": "d9fcdea6bb6bbdb1",
+   "table_hash": "763a437b8be6f825"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-ca-trad-access-enhanced-ppaca-preventive-med-list-may-2026.pdf",
+   "pages": 15,
+   "words": 4633,
+   "shingles": 4161,
+   "tables": 4,
+   "shingle_hash": "da77d83048074571",
+   "table_hash": "0bcdb76e5b7282c0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-uhc-ca-trad-access-enhanced-ppaca-preventive-med-list-sept-2026.pdf",
+   "pages": 15,
+   "words": 4632,
+   "shingles": 4160,
+   "tables": 4,
+   "shingle_hash": "4fcfeea6eb835037",
+   "table_hash": "3ade4d15c34f0aba"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/surerest-Vital-Medication-Program-Jan2027.pdf",
+   "pages": 6,
+   "words": 1399,
+   "shingles": 1303,
+   "tables": 2,
+   "shingle_hash": "0fd1e9297a60a97b",
+   "table_hash": "28b6f9f03aab7c3b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/surerest-Vital-Medication-Program-Sept2026.pdf",
+   "pages": 6,
+   "words": 1376,
+   "shingles": 1281,
+   "tables": 2,
+   "shingle_hash": "61dae53570ae9ad0",
+   "table_hash": "d61b658330eb0666"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/foundation/blog/pdf/UHC-PDF-at-home-fitness.pdf",
+   "pages": 6,
+   "words": 1807,
+   "shingles": 1735,
+   "tables": 1,
+   "shingle_hash": "31ca3d46395cbc00",
+   "table_hash": "e51f3e32ab53348b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/MRD/documents/medicare-education/es/Planilla-para-revisar-planes.pdf",
+   "pages": 1,
+   "words": 433,
+   "shingles": 419,
+   "tables": 0,
+   "shingle_hash": "a317e5406c1c8039",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/MRD/documents/medicare-education/es/lista-de-verificacion-del-periodo-de-inscripcion-anual-de-medicare.pdf",
+   "pages": 2,
+   "words": 742,
+   "shingles": 611,
+   "tables": 0,
+   "shingle_hash": "3400a70f8b7baeee",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/shared/documents/Commitment_to_Quality.pdf",
+   "pages": 2,
+   "words": 338,
+   "shingles": 330,
+   "tables": 0,
+   "shingle_hash": "d278665b21200ea3",
+   "table_hash": null
+  }
+ ]
+}

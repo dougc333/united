@@ -1,0 +1,428 @@
+{
+ "pdfs": 41,
+ "errors": 0,
+ "duplicate_groups": 2,
+ "duplicates_removable": 2,
+ "by_signal": {
+  "tables": 2,
+  "shingles": 1
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-Clinical-Practice-Guidelines-EN.pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-Clinical-Practice-Guidelines-EN.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhcprovider.com/content/dam/provider/docs/public/commplan/multi/clinical-guidelines/Clinical-Practice-Guidelines-UHCCP-Multi-States.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Financial-Well-Being-M57233.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Financial-Well-Being-M57233.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Financial-Well-Being.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/treasury.tn.gov/Portals/0/Documents/TIPS/TIPSReferenceGuide.pdf",
+   "pages": 2,
+   "words": 349,
+   "shingles": 341,
+   "tables": 0,
+   "shingle_hash": "9bade9296c899c7c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.atsdr.cdc.gov/community-stress-resource-center/media/pdfs/2024/07/stress_tips_fact_sheet-508.pdf",
+   "pages": 2,
+   "words": 816,
+   "shingles": 801,
+   "tables": 1,
+   "shingle_hash": "09e6945be62e743b",
+   "table_hash": "a73b819fa54fdfb8"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/HI-Disease-Specific_Guidelines-grid.pdf",
+   "pages": 9,
+   "words": 1902,
+   "shingles": 1606,
+   "tables": 8,
+   "shingle_hash": "bdae6c6973698981",
+   "table_hash": "c5efd75e03f83f45"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-Clinical-Practice-Guidelines-EN.pdf",
+   "pages": 4,
+   "words": 923,
+   "shingles": 846,
+   "tables": 4,
+   "shingle_hash": "8503f0a65e6ca832",
+   "table_hash": "091209111311c90c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/LA-Hurricane-Ida-FAQ.pdf",
+   "pages": 4,
+   "words": 1163,
+   "shingles": 866,
+   "tables": 5,
+   "shingle_hash": "3dcc273cf31e2b58",
+   "table_hash": "e4260c4ad7edb50b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/OHC-Optum-UHC_HSA_FAQs.pdf",
+   "pages": 3,
+   "words": 1507,
+   "shingles": 1481,
+   "tables": 2,
+   "shingle_hash": "6448067a55fc7a7c",
+   "table_hash": "4d2dbac4bc704375"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/health-savings-account-contributions-guidelines-6-20.pdf",
+   "pages": 1,
+   "words": 846,
+   "shingles": 614,
+   "tables": 1,
+   "shingle_hash": "b77255d8b79fdd46",
+   "table_hash": "00400f15db53fac4"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Choosing-foods-for-health.pdf",
+   "pages": 2,
+   "words": 473,
+   "shingles": 455,
+   "tables": 1,
+   "shingle_hash": "7d4b0d31718edf98",
+   "table_hash": "dee06dc5ac5e1cc7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Coping-with-Anxiety.pdf",
+   "pages": 2,
+   "words": 737,
+   "shingles": 667,
+   "tables": 1,
+   "shingle_hash": "7388a6f4deabaec5",
+   "table_hash": "e663ca449fc2e19e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-DASH-Spanish.pdf",
+   "pages": 2,
+   "words": 1322,
+   "shingles": 1257,
+   "tables": 4,
+   "shingle_hash": "846b88c68c48b348",
+   "table_hash": "c786c0c7d748a956"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-DASH.pdf",
+   "pages": 2,
+   "words": 1095,
+   "shingles": 1055,
+   "tables": 4,
+   "shingle_hash": "d92e66570e5aa08a",
+   "table_hash": "4041786ab75c0bef"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Dietary-Guidelines-Spanish.pdf",
+   "pages": 2,
+   "words": 882,
+   "shingles": 819,
+   "tables": 1,
+   "shingle_hash": "c38d0a393b9ded0a",
+   "table_hash": "38639ab5916420de"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Dietary-Guidelines.pdf",
+   "pages": 2,
+   "words": 755,
+   "shingles": 710,
+   "tables": 1,
+   "shingle_hash": "178a49a52a7d3469",
+   "table_hash": "a962291b2b6d0dda"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Exercise-Nutrition.pdf",
+   "pages": 2,
+   "words": 659,
+   "shingles": 620,
+   "tables": 1,
+   "shingle_hash": "6c77129ed61c3c8d",
+   "table_hash": "3431028151c3f30c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Financial-Well-Being-M57233.pdf",
+   "pages": 2,
+   "words": 1070,
+   "shingles": 1036,
+   "tables": 1,
+   "shingle_hash": "94d034e5954e2d95",
+   "table_hash": "943fb2493ac56bd3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Financial-Well-Being-Spanish.pdf",
+   "pages": 2,
+   "words": 1117,
+   "shingles": 1064,
+   "tables": 1,
+   "shingle_hash": "8ab354a3196a59aa",
+   "table_hash": "20697c99f4aab71e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Financial-Well-Being.pdf",
+   "pages": 2,
+   "words": 1076,
+   "shingles": 1041,
+   "tables": 1,
+   "shingle_hash": "acd1841551437b04",
+   "table_hash": "943fb2493ac56bd3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Healthier-Weight-SP.pdf",
+   "pages": 2,
+   "words": 845,
+   "shingles": 792,
+   "tables": 2,
+   "shingle_hash": "9a4f67704ff4302d",
+   "table_hash": "4292cf22ad388e79"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Healthier-Weight.pdf",
+   "pages": 2,
+   "words": 551,
+   "shingles": 546,
+   "tables": 2,
+   "shingle_hash": "9af97eedc0ccc38a",
+   "table_hash": "c49a88d5599376da"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Hydration-Healthier-Beverages.pdf",
+   "pages": 2,
+   "words": 590,
+   "shingles": 543,
+   "tables": 1,
+   "shingle_hash": "28422e677aafbfd6",
+   "table_hash": "6bd881dc7628b2bb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Insurance-101-SP.pdf",
+   "pages": 2,
+   "words": 940,
+   "shingles": 796,
+   "tables": 1,
+   "shingle_hash": "c2ee6a380eecaf85",
+   "table_hash": "477681172d7c87d7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Insurance-101.pdf",
+   "pages": 2,
+   "words": 778,
+   "shingles": 660,
+   "tables": 1,
+   "shingle_hash": "2a27ac47373dc027",
+   "table_hash": "65ed1c24478a9159"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Know-your-numbers-Spanish.pdf",
+   "pages": 2,
+   "words": 948,
+   "shingles": 843,
+   "tables": 1,
+   "shingle_hash": "f291766df856102e",
+   "table_hash": "eddd18644cfdcd59"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Power-of-Positivity-Health-Spanish.pdf",
+   "pages": 2,
+   "words": 625,
+   "shingles": 593,
+   "tables": 1,
+   "shingle_hash": "97784d5dd0367128",
+   "table_hash": "3543b02f46a415ce"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Prediabetes-Spanish.pdf",
+   "pages": 2,
+   "words": 800,
+   "shingles": 702,
+   "tables": 0,
+   "shingle_hash": "144387954a67b003",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Sleep-for-Health.pdf",
+   "pages": 1,
+   "words": 500,
+   "shingles": 496,
+   "tables": 1,
+   "shingle_hash": "5acc1230c8c1d841",
+   "table_hash": "40d1492803f39c2b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Stress-in-the-Workplace-SP.pdf",
+   "pages": 2,
+   "words": 795,
+   "shingles": 745,
+   "tables": 1,
+   "shingle_hash": "ff34f2dc8e44ca92",
+   "table_hash": "83fef32c92d8bb40"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Stress-in-the-Workplace.pdf",
+   "pages": 2,
+   "words": 639,
+   "shingles": 593,
+   "tables": 1,
+   "shingle_hash": "1e5eb4dc2565d8db",
+   "table_hash": "9c161814319ac508"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Understanding-Blood-Pressure.pdf",
+   "pages": 2,
+   "words": 791,
+   "shingles": 765,
+   "tables": 1,
+   "shingle_hash": "04d59997a24437d6",
+   "table_hash": "a0b47287b5ef7535"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Understanding-Digestive-Health-SP.pdf",
+   "pages": 2,
+   "words": 968,
+   "shingles": 881,
+   "tables": 1,
+   "shingle_hash": "5536f8bd5dd4dbdf",
+   "table_hash": "d0de20afcfd9e5c2"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Understanding-Digestive-Health.pdf",
+   "pages": 2,
+   "words": 796,
+   "shingles": 719,
+   "tables": 1,
+   "shingle_hash": "c16d5f4fcc699b39",
+   "table_hash": "54f419b3782f56d6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Understanding-Preventive-Care.pdf",
+   "pages": 2,
+   "words": 623,
+   "shingles": 608,
+   "tables": 1,
+   "shingle_hash": "5fa8ccb626ab9965",
+   "table_hash": "bacd8e5d34ca6846"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/Concurrent-Review-FAQ.pdf",
+   "pages": 4,
+   "words": 1373,
+   "shingles": 992,
+   "tables": 11,
+   "shingle_hash": "8344f7ef30d58cb1",
+   "table_hash": "270553d2bffcd00e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/Concurrent-Review-Surest-FAQ.pdf",
+   "pages": 4,
+   "words": 1454,
+   "shingles": 1009,
+   "tables": 11,
+   "shingle_hash": "4393c33b9f62452b",
+   "table_hash": "dd1d533ea38af437"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/Experimental-Investigational-Unproven-FAQ.pdf",
+   "pages": 1,
+   "words": 581,
+   "shingles": 536,
+   "tables": 4,
+   "shingle_hash": "656fa3d7c138e970",
+   "table_hash": "467ca109ff614033"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/Medical-Necessity-FAQ.pdf",
+   "pages": 2,
+   "words": 716,
+   "shingles": 617,
+   "tables": 4,
+   "shingle_hash": "5f155ca0731e6302",
+   "table_hash": "eb3022f541a41b85"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/Network-Adequacy-FAQ.pdf",
+   "pages": 2,
+   "words": 764,
+   "shingles": 638,
+   "tables": 5,
+   "shingle_hash": "902a79dbdfd7fb8e",
+   "table_hash": "84709a95450348b5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/Pharmacy-FAQ.pdf",
+   "pages": 2,
+   "words": 884,
+   "shingles": 743,
+   "tables": 6,
+   "shingle_hash": "168dccb911a9a0f7",
+   "table_hash": "9f05e4e19e6d65cb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/Retrospective-Review-FAQ.pdf",
+   "pages": 3,
+   "words": 1103,
+   "shingles": 868,
+   "tables": 8,
+   "shingle_hash": "dd5fa1bf4a5c40f0",
+   "table_hash": "654ab41affde1ff9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/OBM_BrokerUserGuide.pdf",
+   "pages": 16,
+   "words": 2712,
+   "shingles": 2269,
+   "tables": 8,
+   "shingle_hash": "ac14e9cba735bb49",
+   "table_hash": "522c91b959ad4970"
+  },
+  {
+   "path": "pdfs/www.uhcprovider.com/content/dam/provider/docs/public/commplan/multi/clinical-guidelines/Clinical-Practice-Guidelines-UHCCP-Multi-States.pdf",
+   "pages": 4,
+   "words": 923,
+   "shingles": 846,
+   "tables": 4,
+   "shingle_hash": "8503f0a65e6ca832",
+   "table_hash": "091209111311c90c"
+  }
+ ]
+}

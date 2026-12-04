@@ -315,8 +315,9 @@ function App() {
       {!item ? <div className="empty">No tables match the filters.</div> : (
         <>
           {item.layout && (item.layout.layout === "two-column text" || item.layout.two_col_pages.length > 0) && (
-            <div className="colbar" title="two_col test in src/make_60_groups/similar_harness_scan.py page_features(): 6+ lines in each half, few crossing the midline; only 3 pages per PDF are sampled">
-              ▥ two-column: {item.layout.layout === "two-column text" ? "classified as two-column text" : `a sampled page matched the test but the PDF is classed ${item.layout.layout}`} · sampled pages flagged: {item.layout.two_col_pages.join(", ") || "none"} (sampled {item.layout.sampled.join(", ")})
+            <div className="colbar" title="two_col test in src/make_60_groups/similar_harness_scan.py page_features(): 6+ lines in each half, few crossing the midline">
+              ▥ two-column: {item.layout.layout === "two-column text" ? "classified as two-column text" : `PDF is classed ${item.layout.layout}`} · {item.layout.two_col_pages.length} of {item.layout.pages} pages flagged{item.layout.scan === "sampled" ? " (3 sampled pages only)" : ""}
+              {item.layout.two_col_pages.length > 0 && item.layout.two_col_pages.length <= 12 ? `: p${item.layout.two_col_pages.join(", p")}` : ""}
               {item.layout.two_col_pages.includes(item.page) && <b> · this page is flagged</b>}
             </div>
           )}

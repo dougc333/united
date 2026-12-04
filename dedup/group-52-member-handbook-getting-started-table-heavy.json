@@ -1,0 +1,94 @@
+{
+ "pdfs": 9,
+ "errors": 0,
+ "duplicate_groups": 0,
+ "duplicates_removable": 0,
+ "by_signal": {
+  "tables": 0,
+  "shingles": 0
+ },
+ "groups": [],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/FL-SMMC-Expanded-Benefits-Handbook-Addendum-EN.pdf",
+   "pages": 20,
+   "words": 3036,
+   "shingles": 2207,
+   "tables": 19,
+   "shingle_hash": "c1b69c2298585003",
+   "table_hash": "6b5358b4414dc0ec"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/MI-CSHCS-Handbook-Addendum-EN.pdf",
+   "pages": 1,
+   "words": 262,
+   "shingles": 254,
+   "tables": 1,
+   "shingle_hash": "be648e2b9bbaa3df",
+   "table_hash": "ce5741e5f9aeaa17"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/MI_MIChild_CSHCS_Addendum.pdf",
+   "pages": 1,
+   "words": 262,
+   "shingles": 254,
+   "tables": 1,
+   "shingle_hash": "4f5d54dc6caeb952",
+   "table_hash": "a09b57e63f70be93"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/MO-Hospitals-with-ER-Services-EN.pdf",
+   "pages": 7,
+   "words": 1506,
+   "shingles": 1483,
+   "tables": 7,
+   "shingle_hash": "41543380f17736fe",
+   "table_hash": "fc27d80d9682922c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/FL-SMMC-Expanded-Benefits-Handbook-Addendum-ES.pdf",
+   "pages": 23,
+   "words": 4497,
+   "shingles": 3050,
+   "tables": 22,
+   "shingle_hash": "a540ef5151c896ce",
+   "table_hash": "118b22417a77d65c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/MO-Hospitals-with-ER-Services-ES.pdf",
+   "pages": 7,
+   "words": 1536,
+   "shingles": 1489,
+   "tables": 7,
+   "shingle_hash": "d7fbae12e7c3ff7d",
+   "table_hash": "cab34ef0f8a4ef76"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/other/FL-SMMC-Expanded-Benefits-Handbook-Addendum-HT.pdf",
+   "pages": 20,
+   "words": 4021,
+   "shingles": 2787,
+   "tables": 19,
+   "shingle_hash": "9cce3655a43ca685",
+   "table_hash": "e2b95ecbceb18613"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/other/OH-Medicaid-Handbook-AR.pdf",
+   "pages": 124,
+   "words": 19531,
+   "shingles": 13300,
+   "tables": 10,
+   "shingle_hash": "05a88eb28460f77a",
+   "table_hash": "9301c427aeed594a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-MCD-SCN-Handbook-Addendum-EN.pdf",
+   "pages": 3,
+   "words": 692,
+   "shingles": 687,
+   "tables": 2,
+   "shingle_hash": "3e1a7d22fb3f9943",
+   "table_hash": "20e34ecc6d4185f1"
+  }
+ ]
+}

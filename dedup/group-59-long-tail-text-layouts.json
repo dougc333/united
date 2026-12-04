@@ -1,0 +1,569 @@
+{
+ "pdfs": 59,
+ "errors": 0,
+ "duplicate_groups": 1,
+ "duplicates_removable": 1,
+ "by_signal": {
+  "tables": 1,
+  "shingles": 1
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhceservices.com/content/dam/bne-portal/eep/UHC%20Welcome%20-%20without%20Rx%20(ASO).pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhceservices.com/content/dam/bne-portal/eep/UHC%20Welcome%20-%20without%20Rx%20(ASO).pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhceservices.com/content/dam/bne-portal/eep/UHC%20Welcome%20-%20without%20Rx%20(Fully%20Insured).pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/ahiporg-production.s3.amazonaws.com/documents/AHIP_HealthCareDollar.pdf",
+   "pages": 5,
+   "words": 2011,
+   "shingles": 1907,
+   "tables": 2,
+   "shingle_hash": "be80fc35fa2dbd0b",
+   "table_hash": "d22c8638e3ad13b7"
+  },
+  {
+   "path": "pdfs/assets.americashealthrankings.org/AHR_2025Senior_ExecutiveBrief_FINAL-Web.pdf",
+   "pages": 8,
+   "words": 3036,
+   "shingles": 2864,
+   "tables": 6,
+   "shingle_hash": "c554205eedc15038",
+   "table_hash": "83984f3da16ab639"
+  },
+  {
+   "path": "pdfs/content.naic.org/sites/default/files/inline-files/PA%20white%20paper%2012.4.2025%20final.pdf",
+   "pages": 47,
+   "words": 22046,
+   "shingles": 20876,
+   "tables": 17,
+   "shingle_hash": "f56a5448b0dea206",
+   "table_hash": "6b7497cc8e45b46c"
+  },
+  {
+   "path": "pdfs/cri.georgetown.edu/wp-content/uploads/2025/12/CRI_WP_Rao_Burke_EmpBen_Dec2025.pdf",
+   "pages": 30,
+   "words": 6810,
+   "shingles": 5696,
+   "tables": 2,
+   "shingle_hash": "a325d5f0b2546077",
+   "table_hash": "c52c4d66ecb25540"
+  },
+  {
+   "path": "pdfs/diabetes.org/sites/default/files/2023-09/EyeHealth_Resource_Annual-Exam_rev-1.pdf",
+   "pages": 3,
+   "words": 961,
+   "shingles": 901,
+   "tables": 0,
+   "shingle_hash": "6690ea96959c3069",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/diabetes.org/sites/default/files/2023-09/EyeHealth_Resource_Dry-Eye_rev-1.pdf",
+   "pages": 3,
+   "words": 959,
+   "shingles": 929,
+   "tables": 0,
+   "shingle_hash": "1f0ab7619b8f908a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/diabetes.org/sites/default/files/2023-09/EyeHealth_Resources_Retinopathy_rev-1.pdf",
+   "pages": 4,
+   "words": 1282,
+   "shingles": 1235,
+   "tables": 0,
+   "shingle_hash": "dfaa1a6325bf5156",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/es.medicare.gov/publications/10050-s-medicare-and-you.pdf",
+   "pages": 128,
+   "words": 55789,
+   "shingles": 47606,
+   "tables": 10,
+   "shingle_hash": "c733a48482a5bf9b",
+   "table_hash": "d294446d5464bf5b"
+  },
+  {
+   "path": "pdfs/files.consumerfinance.gov/f/documents/201709_cfpb_financial-well-being-in-America.pdf",
+   "pages": 112,
+   "words": 28332,
+   "shingles": 23590,
+   "tables": 28,
+   "shingle_hash": "efa51184a29afb5f",
+   "table_hash": "92bc984bdbbb24b1"
+  },
+  {
+   "path": "pdfs/menopause.org/wp-content/uploads/press-release/lack-of-menopause-education-for-residents.pdf",
+   "pages": 2,
+   "words": 618,
+   "shingles": 613,
+   "tables": 0,
+   "shingle_hash": "cd564a9c3d47d2e0",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/myoms.org/assets/uploads/documents/Ebook_Wisdom_Teeth_R.pdf",
+   "pages": 3,
+   "words": 1195,
+   "shingles": 1118,
+   "tables": 0,
+   "shingle_hash": "d050e7d7da29efb9",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/store.samhsa.gov/sites/default/files/pep12-recdef.pdf",
+   "pages": 8,
+   "words": 1354,
+   "shingles": 1331,
+   "tables": 0,
+   "shingle_hash": "c2274ab5ba48c9b3",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.aarp.org/content/dam/aarp/ppi/2021/09/trends-retail-prices-specialty-drugs.doi.10.26419-2Fppi.00073.006.pdf",
+   "pages": 34,
+   "words": 16046,
+   "shingles": 12352,
+   "tables": 17,
+   "shingle_hash": "230214d3d768ea0c",
+   "table_hash": "4bc09f80a37da3b4"
+  },
+  {
+   "path": "pdfs/www.accessdata.fda.gov/scripts/interactivenutritionfactslabel/assets/InteractiveNFL_DietaryFiber_October2021.pdf",
+   "pages": 3,
+   "words": 1277,
+   "shingles": 1234,
+   "tables": 0,
+   "shingle_hash": "0ec85a09e0b1898d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.ada.org/-/media/project/ada-organization/ada/ada-org/files/resources/public-programs/give-kids-a-smile/ada-gkasts-eng_dental_professionals-d90a7756a9.pdf",
+   "pages": 7,
+   "words": 2647,
+   "shingles": 1838,
+   "tables": 3,
+   "shingle_hash": "1acd02b7d78e685e",
+   "table_hash": "ccda2e64a88e1d41"
+  },
+  {
+   "path": "pdfs/www.alz.org/getmedia/ef8f48f9-ad36-48ea-87f9-b74034635c1e/alzheimers-facts-and-figures.pdf",
+   "pages": 146,
+   "words": 106089,
+   "shingles": 97519,
+   "tables": 48,
+   "shingle_hash": "1891cf1d8b88e654",
+   "table_hash": "5a099a74b1ab1d0b"
+  },
+  {
+   "path": "pdfs/www.aoa.org/AOA/Documents/Healthy%20Eyes/For%20Teachers/Online%20Eye%20Tests_Infographic.pdf",
+   "pages": 1,
+   "words": 338,
+   "shingles": 333,
+   "tables": 0,
+   "shingle_hash": "d0eca5b5b6bfa21c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.aoa.org/AOA/Documents/Healthy%20Eyes/aoa_online_vision_tests.pdf",
+   "pages": 1,
+   "words": 455,
+   "shingles": 449,
+   "tables": 0,
+   "shingle_hash": "1cb6ae62f0fbf385",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.apa.org/ed/schools/primer/stress-health-primer.pdf",
+   "pages": 3,
+   "words": 957,
+   "shingles": 922,
+   "tables": 1,
+   "shingle_hash": "8ea5d27221b50b59",
+   "table_hash": "3f867b82c301987f"
+  },
+  {
+   "path": "pdfs/www.bls.gov/news.release/pdf/ebs2.pdf",
+   "pages": 18,
+   "words": 7906,
+   "shingles": 6167,
+   "tables": 6,
+   "shingle_hash": "fdb1dec53cb6ee11",
+   "table_hash": "c4a2009e91e9c08d"
+  },
+  {
+   "path": "pdfs/www.bls.gov/news.release/pdf/ecec.pdf",
+   "pages": 19,
+   "words": 15419,
+   "shingles": 13478,
+   "tables": 0,
+   "shingle_hash": "0bf57de4d94265f9",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.bls.gov/news.release/pdf/famee.pdf",
+   "pages": 14,
+   "words": 6878,
+   "shingles": 5696,
+   "tables": 0,
+   "shingle_hash": "720fd1106e55749a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.cdc.gov/tobacco/patient-care/care-settings/pdfs/cdc-osh-hcp-cardio-factsheet-508.pdf",
+   "pages": 2,
+   "words": 866,
+   "shingles": 854,
+   "tables": 0,
+   "shingle_hash": "8362af9d577f55dc",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.cms.gov/files/document/2025-star-ratings-technical-notes.pdf",
+   "pages": 214,
+   "words": 77739,
+   "shingles": 51709,
+   "tables": 204,
+   "shingle_hash": "59d98ef004813578",
+   "table_hash": "331a7c243365a6d3"
+  },
+  {
+   "path": "pdfs/www.cms.gov/files/document/nsa-health-insurance-basics.pdf",
+   "pages": 7,
+   "words": 2766,
+   "shingles": 2582,
+   "tables": 5,
+   "shingle_hash": "971e01ff6a73aab8",
+   "table_hash": "492d7f2aeab9ace0"
+  },
+  {
+   "path": "pdfs/www.crohnscolitisfoundation.org/sites/default/files/legacy/assets/pdfs/eyes.pdf",
+   "pages": 2,
+   "words": 608,
+   "shingles": 575,
+   "tables": 0,
+   "shingle_hash": "ae8e967b79f488ec",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.dol.gov/sites/dolgov/files/EBSA/about-ebsa/our-activities/resource-center/publications/life-changes-require-health-choices.pdf",
+   "pages": 6,
+   "words": 1184,
+   "shingles": 1128,
+   "tables": 0,
+   "shingle_hash": "47161f1ddaf64c66",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.ebri.org/docs/default-source/fast-facts-(public)/ff-417-wwshealth-6jan22-c360e9905c.pdf",
+   "pages": 3,
+   "words": 1031,
+   "shingles": 974,
+   "tables": 0,
+   "shingle_hash": "9ae2afccee0fc50f",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.ebri.org/docs/default-source/fast-facts-(public)/ff-556-cehcs4-4jun26-8620dfac17.pdf",
+   "pages": 3,
+   "words": 659,
+   "shingles": 619,
+   "tables": 0,
+   "shingle_hash": "cdf0a19da2bb3cf0",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.hbs.edu/ris/Publication%20Files/20061013%20LDI%2010122006%20-%20Final_78032d07-6359-4145-9ec8-17ef1dad2c82.pdf",
+   "pages": 30,
+   "words": 2940,
+   "shingles": 2268,
+   "tables": 2,
+   "shingle_hash": "2d262bb8c6ee7886",
+   "table_hash": "be2c556a38b54a95"
+  },
+  {
+   "path": "pdfs/www.hhs.gov/sites/default/files/oash-alcohol-cancer-risk.pdf",
+   "pages": 22,
+   "words": 7397,
+   "shingles": 6810,
+   "tables": 0,
+   "shingle_hash": "e52ddab9ff1e3d0f",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.hhs.gov/sites/default/files/ocr/privacy/hipaa/understanding/consumers/sharing-family-friends.pdf",
+   "pages": 2,
+   "words": 537,
+   "shingles": 507,
+   "tables": 0,
+   "shingle_hash": "814ad3e9811a70b7",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.hhs.gov/sites/default/files/sg-youth-mental-health-social-media-advisory.pdf",
+   "pages": 25,
+   "words": 11105,
+   "shingles": 10176,
+   "tables": 0,
+   "shingle_hash": "9066c8b616655e6e",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.hhs.gov/sites/default/files/surgeon-general-social-connection-advisory.pdf",
+   "pages": 82,
+   "words": 32841,
+   "shingles": 29628,
+   "tables": 0,
+   "shingle_hash": "28ce04ce8d83065a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.hhs.texas.gov/sites/default/files/documents/starplus-contract-operational-06012024.pdf",
+   "pages": 376,
+   "words": 142286,
+   "shingles": 124291,
+   "tables": 24,
+   "shingle_hash": "f8907d4f17c7f017",
+   "table_hash": "c979b82f82d11b8c"
+  },
+  {
+   "path": "pdfs/www.in.gov/dA/b6c9507135/BAC-AgendaMay2026-4c5cf9947f.pdf",
+   "pages": 2,
+   "words": 191,
+   "shingles": 182,
+   "tables": 0,
+   "shingle_hash": "b69f935413b0b239",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.in.gov/dA/d77c6e23b0/BAC-AgendaJAN.26-4c5cf9947f.pdf",
+   "pages": 2,
+   "words": 230,
+   "shingles": 224,
+   "tables": 0,
+   "shingle_hash": "9a72a5f5d1ed62c2",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.in.gov/dA/ff8a9af678/BAC-AgendaApril2026-4c5cf9947f.pdf",
+   "pages": 1,
+   "words": 210,
+   "shingles": 206,
+   "tables": 0,
+   "shingle_hash": "c22e6f05d84ce573",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.irs.gov/pub/irs-drop/n-12-09.pdf",
+   "pages": 23,
+   "words": 11013,
+   "shingles": 8513,
+   "tables": 1,
+   "shingle_hash": "3def6750e2c38fbd",
+   "table_hash": "f886b18e58d8ade6"
+  },
+  {
+   "path": "pdfs/www.irs.gov/pub/irs-drop/rp-22-24.pdf",
+   "pages": 2,
+   "words": 400,
+   "shingles": 358,
+   "tables": 0,
+   "shingle_hash": "b64d62916b67663d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.mayoclinicproceedings.org/pb-assets/Health%20Advance/journals/jmcp/JMCP4097_proof.pdf",
+   "pages": 13,
+   "words": 8513,
+   "shingles": 7923,
+   "tables": 2,
+   "shingle_hash": "8cfc0c75b848af35",
+   "table_hash": "ea7dc150bb4a81cb"
+  },
+  {
+   "path": "pdfs/www.neebc.org/assets/pdfs/Blogs/HPHC%20Perspectives%202026.pdf",
+   "pages": 4,
+   "words": 1266,
+   "shingles": 1251,
+   "tables": 0,
+   "shingle_hash": "a7f4d79414f8b0ed",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.nidcr.nih.gov/sites/default/files/2019-09/flossing-info-for-caregivers_1.pdf",
+   "pages": 4,
+   "words": 674,
+   "shingles": 659,
+   "tables": 0,
+   "shingle_hash": "23366ebfb769815c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.optum.com/content/dam/optum4/resources/pdf/ORX_HD_InfoGraphic_FINAL.pdf",
+   "pages": 1,
+   "words": 588,
+   "shingles": 584,
+   "tables": 0,
+   "shingle_hash": "1c28f0b39f240c13",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.optum.com/content/dam/optum4/resources/sell-sheet/cgp-sell-sheet.pdf",
+   "pages": 2,
+   "words": 953,
+   "shingles": 947,
+   "tables": 0,
+   "shingle_hash": "e37e42dd7de154fc",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.ruralhealth.us/nationalruralhealth/media/documents/advocacy/nrha-policy-brief-workforce-retention-factors-final-3-7-25.pdf",
+   "pages": 8,
+   "words": 5112,
+   "shingles": 4687,
+   "tables": 0,
+   "shingle_hash": "decd8e9f20da4653",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.ssa.gov/pubs/EN-05-10508.pdf",
+   "pages": 20,
+   "words": 3464,
+   "shingles": 3246,
+   "tables": 0,
+   "shingle_hash": "ad36789369a45809",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.thoracic.org/patients/patient-resources/resources/dental-health.pdf",
+   "pages": 2,
+   "words": 1542,
+   "shingles": 1531,
+   "tables": 0,
+   "shingle_hash": "4d8168b90f6651bd",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/IFP-Guaranty-Notice-MD.pdf",
+   "pages": 2,
+   "words": 526,
+   "shingles": 500,
+   "tables": 0,
+   "shingle_hash": "7349903fe6fc458c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/M925719-IFP22-Member-QRG-Opioid-Management-Education.pdf",
+   "pages": 2,
+   "words": 764,
+   "shingles": 755,
+   "tables": 0,
+   "shingle_hash": "b8984e2200f2fc15",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhceservices.com/content/dam/bne-portal/eep/UHC%20$54%20Virtual%20Visits.pdf",
+   "pages": 1,
+   "words": 495,
+   "shingles": 484,
+   "tables": 0,
+   "shingle_hash": "d9a56491c1d1a40c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhceservices.com/content/dam/bne-portal/eep/UHC%20Optum%20Rx.pdf",
+   "pages": 2,
+   "words": 589,
+   "shingles": 578,
+   "tables": 0,
+   "shingle_hash": "be6f5a811461e35a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhceservices.com/content/dam/bne-portal/eep/UHC%20Pre-Effective%20Member%20Checklist.pdf",
+   "pages": 1,
+   "words": 581,
+   "shingles": 568,
+   "tables": 0,
+   "shingle_hash": "732d68f99b833ee1",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhceservices.com/content/dam/bne-portal/eep/UHC%20UnitedHealth%20Premium%20Program.pdf",
+   "pages": 2,
+   "words": 529,
+   "shingles": 521,
+   "tables": 0,
+   "shingle_hash": "8b2da21c1fe19504",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhceservices.com/content/dam/bne-portal/eep/UHC%20Welcome%20-%20without%20Rx%20(ASO).pdf",
+   "pages": 10,
+   "words": 3114,
+   "shingles": 2984,
+   "tables": 1,
+   "shingle_hash": "1c6a1192826e67da",
+   "table_hash": "d31c97a388a11cff"
+  },
+  {
+   "path": "pdfs/www.uhceservices.com/content/dam/bne-portal/eep/UHC%20Welcome%20-%20without%20Rx%20(Fully%20Insured).pdf",
+   "pages": 10,
+   "words": 3114,
+   "shingles": 2984,
+   "tables": 1,
+   "shingle_hash": "1c6a1192826e67da",
+   "table_hash": "d31c97a388a11cff"
+  },
+  {
+   "path": "pdfs/www.uhcprovider.com/content/dam/provider/docs/public/prior-auth/exchanges/IEX-Pharmacy-Prior-Auth-Exceptions.pdf",
+   "pages": 2,
+   "words": 737,
+   "shingles": 713,
+   "tables": 0,
+   "shingle_hash": "8b99c3b5a1642444",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.unitedhealthgroup.com/content/dam/UHG/PDF/investors/2024/UNH-Q2-2024-Release.pdf",
+   "pages": 17,
+   "words": 4960,
+   "shingles": 4574,
+   "tables": 0,
+   "shingle_hash": "060efe41dc8884d7",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.unitedhealthgroup.com/content/dam/UHG/PDF/investors/2024/ic24/Investor-Conference-2024-Book.pdf",
+   "pages": 27,
+   "words": 8213,
+   "shingles": 8120,
+   "tables": 0,
+   "shingle_hash": "7ff5e56f76c9606c",
+   "table_hash": null
+  }
+ ]
+}

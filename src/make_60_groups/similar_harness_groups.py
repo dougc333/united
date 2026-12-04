@@ -38,7 +38,7 @@ def fingerprint(ranked: list[tuple]) -> str:
 
 
 def main() -> None:
-    records = json.loads(rep.FEATS.read_text())
+    records = rep.load_features()
     ranked, tail = assign(records)
     print(f"{len(records)} PDFs scanned -> {len(ranked)} groups (>=5 PDFs) covering "
           f"{sum(len(v) for _, v in ranked)} PDFs; long tail {len(tail)}\n")

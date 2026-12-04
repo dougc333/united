@@ -1,0 +1,443 @@
+{
+ "pdfs": 45,
+ "errors": 0,
+ "duplicate_groups": 1,
+ "duplicates_removable": 1,
+ "by_signal": {
+  "tables": 1,
+  "shingles": 1
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-PRIME-RAE-CHP-Quality-Improvement-Report.pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-PRIME-RAE-CHP-Quality-Improvement-Report.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO/CO-RAE-Annual-Quality-Report.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/bhw.hrsa.gov/sites/default/files/bureau-health-workforce/data-research/Behavioral-Health-Workforce-Brief-2025.pdf",
+   "pages": 21,
+   "words": 9188,
+   "shingles": 8185,
+   "tables": 9,
+   "shingle_hash": "9004e94d4532e2ee",
+   "table_hash": "8e5b4186e90e9795"
+  },
+  {
+   "path": "pdfs/icer.org/wp-content/uploads/2025/10/ICER_2025_Launch-Price-and-Access-Final-Report_For-Publication.pdf",
+   "pages": 118,
+   "words": 36761,
+   "shingles": 31865,
+   "tables": 65,
+   "shingle_hash": "49b51cddfc993b09",
+   "table_hash": "5b72fd1c04e4d6e7"
+  },
+  {
+   "path": "pdfs/iwpr.org/wp-content/uploads/2022/03/The-Pandemic-Effect_Survey-Brief_FINAL.pdf",
+   "pages": 9,
+   "words": 3449,
+   "shingles": 2911,
+   "tables": 3,
+   "shingle_hash": "df37c533cd8da18b",
+   "table_hash": "f09ccb61d26ef5ed"
+  },
+  {
+   "path": "pdfs/reports.weforum.org/docs/WEF_Blueprint_to_Close_the_Women%E2%80%99s_Health_Gap_2025.pdf",
+   "pages": 62,
+   "words": 31667,
+   "shingles": 28070,
+   "tables": 9,
+   "shingle_hash": "7afc458aab269a4f",
+   "table_hash": "14ebf37eecabcb4f"
+  },
+  {
+   "path": "pdfs/www.hhs.gov/sites/default/files/hhs-consolidation-health-care-markets-rfi-response-report.pdf",
+   "pages": 37,
+   "words": 15510,
+   "shingles": 14308,
+   "tables": 0,
+   "shingle_hash": "8ab667c93624aa19",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.optum.com/content/dam/optum3/optum/en/resources/white-papers/wf2290424-ohb-nurseline-wp.pdf",
+   "pages": 3,
+   "words": 1388,
+   "shingles": 1353,
+   "tables": 1,
+   "shingle_hash": "e7d7447e68840d3d",
+   "table_hash": "1b4b8b621aa3a158"
+  },
+  {
+   "path": "pdfs/www.themanufacturinginstitute.org/wp-content/uploads/2023/08/MI-FORVIS-Report_Final.pdf",
+   "pages": 36,
+   "words": 12851,
+   "shingles": 11628,
+   "tables": 0,
+   "shingle_hash": "21587d68724f0eac",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.transamericainstitute.org/docs/research/workforce/retirement-in-the-usa-workforce-outlook-survey-report-2025.pdf",
+   "pages": 98,
+   "words": 23373,
+   "shingles": 16281,
+   "tables": 32,
+   "shingle_hash": "da4cbcae23e103b9",
+   "table_hash": "e28ca08954f0e6e4"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-CHP-Network-Report-Q1-Y22-23.pdf",
+   "pages": 21,
+   "words": 6334,
+   "shingles": 4667,
+   "tables": 26,
+   "shingle_hash": "968411ad59fe56d3",
+   "table_hash": "ceabe0c2c8a7315a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-PRIME-RAE-CHP-Quality-Improvement-Report.pdf",
+   "pages": 22,
+   "words": 8063,
+   "shingles": 7246,
+   "tables": 3,
+   "shingle_hash": "646f3827e27a80fa",
+   "table_hash": "b0c7ad2cb4636720"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO/CO-RAE-Annual-Quality-Report.pdf",
+   "pages": 22,
+   "words": 8063,
+   "shingles": 7246,
+   "tables": 3,
+   "shingle_hash": "646f3827e27a80fa",
+   "table_hash": "b0c7ad2cb4636720"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/FL-Private-Duty-Nursing-Services-Time-Reporting.pdf",
+   "pages": 1,
+   "words": 160,
+   "shingles": 152,
+   "tables": 0,
+   "shingle_hash": "52327d09e8dd9f3e",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/real-appeal-employer-case-study-slide.pdf",
+   "pages": 1,
+   "words": 142,
+   "shingles": 138,
+   "tables": 0,
+   "shingle_hash": "9737dd5709202e28",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/trimester-member-experience-behavioral-white-paper.pdf",
+   "pages": 7,
+   "words": 2356,
+   "shingles": 2294,
+   "tables": 3,
+   "shingle_hash": "94590975d9027720",
+   "table_hash": "0095f4c79de3f0d9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/UHC-College-Student-and-Graduate-BH-Report.pdf",
+   "pages": 24,
+   "words": 2081,
+   "shingles": 1892,
+   "tables": 24,
+   "shingle_hash": "871f7dfaca86d43e",
+   "table_hash": "e69344894c324e43"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/UHC-Young-Adult-and-College-Student-BH-Report.pdf",
+   "pages": 24,
+   "words": 2076,
+   "shingles": 1885,
+   "tables": 24,
+   "shingle_hash": "a30004fcf9150032",
+   "table_hash": "8352d6d0ea561727"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/costmgmt-white-paper.pdf",
+   "pages": 6,
+   "words": 2651,
+   "shingles": 2569,
+   "tables": 0,
+   "shingle_hash": "ef1c09938d291a42",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/data-capture-and-analysis-lay-the-foundation-for-innovation.pdf",
+   "pages": 4,
+   "words": 1323,
+   "shingles": 1311,
+   "tables": 0,
+   "shingle_hash": "02c7702731a89a6a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/digital-experience-article.pdf",
+   "pages": 4,
+   "words": 2126,
+   "shingles": 2037,
+   "tables": 0,
+   "shingle_hash": "1d4ffe68c2994e9b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/innovation-care-delivery-article.pdf",
+   "pages": 3,
+   "words": 1302,
+   "shingles": 1229,
+   "tables": 0,
+   "shingle_hash": "be96b671053ac38a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/innovation-strategic-collaboration-article.pdf",
+   "pages": 4,
+   "words": 1563,
+   "shingles": 1553,
+   "tables": 0,
+   "shingle_hash": "d842ae3355f05291",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/member-exp-next-level-care-journeys-article.pdf",
+   "pages": 5,
+   "words": 2525,
+   "shingles": 2471,
+   "tables": 0,
+   "shingle_hash": "1731b2e453ef1677",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/member-exp-womens-health-article.pdf",
+   "pages": 6,
+   "words": 2884,
+   "shingles": 2820,
+   "tables": 0,
+   "shingle_hash": "1ec015dbf0e9a8b1",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/member-experience-provider-role-article.pdf",
+   "pages": 4,
+   "words": 1743,
+   "shingles": 1730,
+   "tables": 0,
+   "shingle_hash": "8c027db659750ce2",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/power-of-choice-article.pdf",
+   "pages": 4,
+   "words": 1589,
+   "shingles": 1538,
+   "tables": 1,
+   "shingle_hash": "8c402d00f157165f",
+   "table_hash": "6ad9e128937b79d3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/thought-leadership-cost-management-glp1-article.pdf",
+   "pages": 3,
+   "words": 1586,
+   "shingles": 1567,
+   "tables": 0,
+   "shingle_hash": "c67c94e2763060e0",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/thought-leadership-member-experience-aging-workforces-article.pdf",
+   "pages": 5,
+   "words": 2328,
+   "shingles": 2229,
+   "tables": 0,
+   "shingle_hash": "9055a4ad34d777ea",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/thought-leadership-member-experience-health-family-centric-cenefits-article-lr.pdf",
+   "pages": 6,
+   "words": 3325,
+   "shingles": 3111,
+   "tables": 0,
+   "shingle_hash": "92cd9d794a7b87d6",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/thought-leadership-member-experience-white-paper_lr.pdf",
+   "pages": 7,
+   "words": 3349,
+   "shingles": 3204,
+   "tables": 0,
+   "shingle_hash": "5db7b9a40a9a5ffe",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-costmgmt-pharmacy-costs-article-lr.pdf",
+   "pages": 4,
+   "words": 1686,
+   "shingles": 1660,
+   "tables": 1,
+   "shingle_hash": "7dc5cce1c9ff28dc",
+   "table_hash": "60ff30d64cfbd2b3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-costmgmt-spousal-cost-impact-article-lr.pdf",
+   "pages": 4,
+   "words": 1138,
+   "shingles": 1131,
+   "tables": 0,
+   "shingle_hash": "380d87a23b6ebb22",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-member-exp-driving-wellness-article-lr.pdf",
+   "pages": 4,
+   "words": 2267,
+   "shingles": 2185,
+   "tables": 0,
+   "shingle_hash": "927164ee3818f6cb",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-wholeperson-behavhlth-networks-article-lr.pdf",
+   "pages": 3,
+   "words": 1628,
+   "shingles": 1592,
+   "tables": 1,
+   "shingle_hash": "b3feefcd14cf144d",
+   "table_hash": "093c5ee4ea52de44"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-wholeperson-wellness-article.pdf",
+   "pages": 5,
+   "words": 3033,
+   "shingles": 2903,
+   "tables": 1,
+   "shingle_hash": "3f2558642ec8205d",
+   "table_hash": "cf667a1f82e17170"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tr3-innovation-in-health-care-white-paper.pdf",
+   "pages": 6,
+   "words": 2094,
+   "shingles": 2032,
+   "tables": 0,
+   "shingle_hash": "3c5e8e73307c067d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tri-member-experience-price-transparency-article.pdf",
+   "pages": 4,
+   "words": 2253,
+   "shingles": 2158,
+   "tables": 0,
+   "shingle_hash": "965c0471159302fe",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/trimester-Innovation-health-plan-designs-article.pdf",
+   "pages": 5,
+   "words": 2031,
+   "shingles": 1998,
+   "tables": 1,
+   "shingle_hash": "add9a0f115a40634",
+   "table_hash": "0a2f78ba1317191b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/trimester-cost-mgnt-empowering-health-care-decisions-article.pdf",
+   "pages": 4,
+   "words": 1824,
+   "shingles": 1780,
+   "tables": 0,
+   "shingle_hash": "867c72f7e9928f49",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/trusted-experiences-article.pdf",
+   "pages": 4,
+   "words": 2072,
+   "shingles": 1979,
+   "tables": 0,
+   "shingle_hash": "34b1b6bf86ec7046",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/whole-person-health-rx-integration-article.pdf",
+   "pages": 4,
+   "words": 1336,
+   "shingles": 1297,
+   "tables": 0,
+   "shingle_hash": "e60bd24c76a3e415",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/whole-person-health-specialty-integration-article.pdf",
+   "pages": 4,
+   "words": 1743,
+   "shingles": 1676,
+   "tables": 0,
+   "shingle_hash": "a7ea761ef25ae8d3",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/whole-person-white-paper.pdf",
+   "pages": 10,
+   "words": 4511,
+   "shingles": 4354,
+   "tables": 0,
+   "shingle_hash": "fd06ccacd4eae350",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/foundation/blog/newsroom/UHC%20Surest%20Impact%20Study%20Infographic.pdf",
+   "pages": 1,
+   "words": 740,
+   "shingles": 702,
+   "tables": 0,
+   "shingle_hash": "56f779b21a684183",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.unitedhealthgroup.com/content/dam/UHG/PDF/investors/2025/UNH-Reports-Q1-2025-Results-Revises-Full-Year-Guidance.pdf",
+   "pages": 14,
+   "words": 3322,
+   "shingles": 3135,
+   "tables": 0,
+   "shingle_hash": "2093963994cf7fa7",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.unitedhealthgroup.com/content/dam/UHG/PDF/research/Special-Health-Care-Needs-Improves-Experiences-While-Lowering-Costs.pdf",
+   "pages": 4,
+   "words": 1706,
+   "shingles": 1490,
+   "tables": 0,
+   "shingle_hash": "122a9c475489e1b3",
+   "table_hash": null
+  }
+ ]
+}

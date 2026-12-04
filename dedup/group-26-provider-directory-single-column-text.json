@@ -1,0 +1,305 @@
+{
+ "pdfs": 23,
+ "errors": 0,
+ "duplicate_groups": 4,
+ "duplicates_removable": 4,
+ "by_signal": {
+  "tables": 4,
+  "shingles": 0
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/KS-Southern-Service-Area-Provider-Directory.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/KS-Southern-Service-Area-Provider-Directory.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/KS-Statewide-Provider-Directory.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-Directory-Central.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-Directory-Central.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-Directory-North.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/CO-CHP-Provider-Directory-EN.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/CO-CHP-Provider-Directory-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/CO-PRIME-Provider-Directory-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MS-CAN-Provider-Directory-North-EN.pdf",
+   "signals": [
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MS-CAN-Provider-Directory-North-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MS-CHIP-Provider-Directory-North-EN.pdf",
+     "signals": [
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/FL_LTC_Online_Directory_Crosswalk.pdf",
+   "pages": 2,
+   "words": 377,
+   "shingles": 194,
+   "tables": 0,
+   "shingle_hash": "1de6567e857fef1f",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/KS-Southern-Service-Area-Provider-Directory.pdf",
+   "pages": 1884,
+   "words": 1261171,
+   "shingles": 255042,
+   "tables": 12,
+   "shingle_hash": "b5d337b442b070c4",
+   "table_hash": "e3256f57602f3480"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/KS-Statewide-Provider-Directory.pdf",
+   "pages": 6264,
+   "words": 4165839,
+   "shingles": 692649,
+   "tables": 12,
+   "shingle_hash": "b70d6d14db37ba5b",
+   "table_hash": "e3256f57602f3480"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/WI_SW_Provider_Directory.pdf",
+   "pages": 456,
+   "words": 256039,
+   "shingles": 90922,
+   "tables": 10,
+   "shingle_hash": "1cc8679e333f9ce1",
+   "table_hash": "ee150db27b56d74d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-Directory-Central.pdf",
+   "pages": 436,
+   "words": 182111,
+   "shingles": 65570,
+   "tables": 9,
+   "shingle_hash": "75a70caa94c62a69",
+   "table_hash": "1062bde74911463e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-Directory-North.pdf",
+   "pages": 716,
+   "words": 304533,
+   "shingles": 97621,
+   "tables": 9,
+   "shingle_hash": "136030507aa0a679",
+   "table_hash": "1062bde74911463e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/CO-CHP-Provider-Directory-EN.pdf",
+   "pages": 1988,
+   "words": 839083,
+   "shingles": 188732,
+   "tables": 7,
+   "shingle_hash": "6e2c6785171d8b38",
+   "table_hash": "0ccfef80510994e5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/CO-PRIME-Provider-Directory-EN.pdf",
+   "pages": 1232,
+   "words": 505085,
+   "shingles": 120907,
+   "tables": 7,
+   "shingle_hash": "abf67b8782f86ebf",
+   "table_hash": "0ccfef80510994e5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/CO-RAE-Provider-Directory-EN.pdf",
+   "pages": 3044,
+   "words": 1394681,
+   "shingles": 315239,
+   "tables": 0,
+   "shingle_hash": "3f8c84d8f041c4c2",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MS-CAN-Provider-Directory-North-EN.pdf",
+   "pages": 896,
+   "words": 499914,
+   "shingles": 144488,
+   "tables": 12,
+   "shingle_hash": "62e4deb0caa325bb",
+   "table_hash": "beab0d193418cff7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MS-CHIP-Provider-Directory-North-EN.pdf",
+   "pages": 988,
+   "words": 558702,
+   "shingles": 162496,
+   "tables": 12,
+   "shingle_hash": "6d1ed62b08afa929",
+   "table_hash": "beab0d193418cff7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NJ-DIR-Provider-listing.pdf",
+   "pages": 2,
+   "words": 159,
+   "shingles": 153,
+   "tables": 0,
+   "shingle_hash": "826a52bd3c3e288a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NJ-Urgent-Care-Clinics-EN.pdf",
+   "pages": 26,
+   "words": 3212,
+   "shingles": 2567,
+   "tables": 1,
+   "shingle_hash": "c920ea5022261191",
+   "table_hash": "8b34036542000b24"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NM-Provider-Directory-SW.pdf",
+   "pages": 632,
+   "words": 324693,
+   "shingles": 100213,
+   "tables": 12,
+   "shingle_hash": "16619589c2171cc6",
+   "table_hash": "49a60ab583b3457e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-EP-Provider-Directory-Richmond.pdf",
+   "pages": 320,
+   "words": 134278,
+   "shingles": 50383,
+   "tables": 13,
+   "shingle_hash": "24dea8eef788d36e",
+   "table_hash": "9be18afefb766be9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Medicaid-Provider-Directory-Upstate-East.pdf",
+   "pages": 2072,
+   "words": 930712,
+   "shingles": 258710,
+   "tables": 11,
+   "shingle_hash": "615d4435e99cdf90",
+   "table_hash": "937dac1766170235"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Wellness4Me-Provider-Directory-Bronx.pdf",
+   "pages": 1996,
+   "words": 844030,
+   "shingles": 190780,
+   "tables": 13,
+   "shingle_hash": "fc6e2b82430c5521",
+   "table_hash": "74a910fea67ff033"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Wellness4Me-Provider-Directory-Upstate-East.pdf",
+   "pages": 1788,
+   "words": 765068,
+   "shingles": 234479,
+   "tables": 15,
+   "shingle_hash": "c0c2a39335788d16",
+   "table_hash": "517f77dc5ef577b6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NY-Wellness4Me-Provider-Directory-Upstate-West.pdf",
+   "pages": 2864,
+   "words": 1246205,
+   "shingles": 317165,
+   "tables": 14,
+   "shingle_hash": "b4bc2abdf3fc4860",
+   "table_hash": "7ee6cdbf28d4eb05"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-CHIP-Provider-Directory-Beaumont.pdf",
+   "pages": 308,
+   "words": 110751,
+   "shingles": 43729,
+   "tables": 0,
+   "shingle_hash": "0755f8afe5dae1c9",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-CHIP-Provider-Directory-Corpus-Christi.pdf",
+   "pages": 356,
+   "words": 133236,
+   "shingles": 45799,
+   "tables": 0,
+   "shingle_hash": "e2cfa80d00445c2d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TX-CHIP-Provider-Directory-Houston.pdf",
+   "pages": 4972,
+   "words": 1921317,
+   "shingles": 465572,
+   "tables": 0,
+   "shingle_hash": "92247b78a11987e2",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf",
+   "pages": 2100,
+   "words": 931108,
+   "shingles": 302167,
+   "tables": 17,
+   "shingle_hash": "df7d2e8a428414df",
+   "table_hash": "865e49b0e702ec57"
+  }
+ ]
+}

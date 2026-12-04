@@ -1,0 +1,76 @@
+{
+ "pdfs": 7,
+ "errors": 0,
+ "duplicate_groups": 0,
+ "duplicates_removable": 0,
+ "by_signal": {
+  "tables": 0,
+  "shingles": 0
+ },
+ "groups": [],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-CHP-Annual-Notice-EN.pdf",
+   "pages": 11,
+   "words": 4976,
+   "shingles": 4693,
+   "tables": 6,
+   "shingle_hash": "327ffc0fa77c66f7",
+   "table_hash": "534b11396f66dd21"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-CHP-Annual-Notice-ES.pdf",
+   "pages": 12,
+   "words": 6363,
+   "shingles": 5768,
+   "tables": 7,
+   "shingle_hash": "6a9dc9ed221c1420",
+   "table_hash": "d5aca57c1188f6b8"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-NHP-Annual-Notice-ES.pdf",
+   "pages": 9,
+   "words": 4903,
+   "shingles": 4492,
+   "tables": 4,
+   "shingle_hash": "9148d692305605c5",
+   "table_hash": "892c198311713c2c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-PRIME-Annual-Notice-EN.pdf",
+   "pages": 12,
+   "words": 5230,
+   "shingles": 4941,
+   "tables": 7,
+   "shingle_hash": "3253d6278ff3278e",
+   "table_hash": "42dd5b4c67a11d63"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-RAE-Annual-Notice-ES.pdf",
+   "pages": 12,
+   "words": 6535,
+   "shingles": 5951,
+   "tables": 7,
+   "shingle_hash": "1e254676f25770ed",
+   "table_hash": "d27229442ba0f48d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MS-Severe-Weather-Notice.pdf",
+   "pages": 3,
+   "words": 1220,
+   "shingles": 1195,
+   "tables": 3,
+   "shingle_hash": "3da5a43d75f19ac8",
+   "table_hash": "c01c3c54f93d5f04"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/NY-Medicare-SCN-Addendum-EN.pdf",
+   "pages": 2,
+   "words": 518,
+   "shingles": 513,
+   "tables": 1,
+   "shingle_hash": "05daef77b0b678ab",
+   "table_hash": "787a3c8620f946f7"
+  }
+ ]
+}

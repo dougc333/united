@@ -1,0 +1,500 @@
+{
+ "pdfs": 46,
+ "errors": 0,
+ "duplicate_groups": 3,
+ "duplicates_removable": 3,
+ "by_signal": {
+  "tables": 3,
+  "shingles": 3
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/healthactioncouncil.org/media/1hcai1ig/2024_white_paper.pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/healthactioncouncil.org/media/1hcai1ig/2024_white_paper.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/EI242957100_HAC_White-Paper_lr.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/airline-analysis.pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/airline-analysis.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/airline-snapshot.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/health-care-analysis.pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/health-care-analysis.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/health-care-snapshot.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/familyequality.org/wp-content/uploads/2019/02/LGBTQ-Family-Building-Study_Jan2019-1.pdf",
+   "pages": 8,
+   "words": 2763,
+   "shingles": 2543,
+   "tables": 3,
+   "shingle_hash": "01b26e9595ebdca0",
+   "table_hash": "07e99cbf42083c0b"
+  },
+  {
+   "path": "pdfs/healthactioncouncil.org/media/1hcai1ig/2024_white_paper.pdf",
+   "pages": 8,
+   "words": 2872,
+   "shingles": 2851,
+   "tables": 15,
+   "shingle_hash": "3a7925b9205840e0",
+   "table_hash": "72359aeec36e476c"
+  },
+  {
+   "path": "pdfs/media.milliman.com/v1/media/edge/images/millimaninc5660-milliman6442-prod27d5-0001/media/Milliman/PDFs/2026-Articles/2-19-26_Multiemployer-Statistics-2025-Report.pdf",
+   "pages": 7,
+   "words": 3084,
+   "shingles": 2850,
+   "tables": 9,
+   "shingle_hash": "c3f6a47a709baeac",
+   "table_hash": "81d7bd327bd8e006"
+  },
+  {
+   "path": "pdfs/nkfm.org/wp-content/uploads/2025/12/My-Kidney-Action-Plan.pdf",
+   "pages": 2,
+   "words": 456,
+   "shingles": 452,
+   "tables": 1,
+   "shingle_hash": "8d6d2282a705251c",
+   "table_hash": "0ca69c6612c01ade"
+  },
+  {
+   "path": "pdfs/regtap.cms.gov/uploads/library/RxDC-Section-204-Reporting-Instructions-06-30-2022.pdf",
+   "pages": 59,
+   "words": 21561,
+   "shingles": 15926,
+   "tables": 63,
+   "shingle_hash": "2679483cf5e176df",
+   "table_hash": "e1278836c440b2d1"
+  },
+  {
+   "path": "pdfs/static1.squarespace.com/static/60065b8fc8cd610112ab89a7/t/63dfc34f156b45423beb87b7/1675608912170/PatientRightsAdvocate.org+Feb+2023+Price+Transparency+Compliance+Report.pdf",
+   "pages": 91,
+   "words": 86067,
+   "shingles": 28180,
+   "tables": 84,
+   "shingle_hash": "2ed3d0e75b686536",
+   "table_hash": "9732138d19cf4bc0"
+  },
+  {
+   "path": "pdfs/static1.squarespace.com/static/62043c6fe162bf3ffdc5f475/t/643d54e2b57d942b2d6678c0/1681741026795/2023+Sioux+Falls+PIT+Report.pdf",
+   "pages": 3,
+   "words": 412,
+   "shingles": 399,
+   "tables": 9,
+   "shingle_hash": "8cb8e7bef0bf3e6a",
+   "table_hash": "aaea05476ed1040b"
+  },
+  {
+   "path": "pdfs/www.alkermes.com/getmedia/1ecd5909-c321-47d2-ad6a-a2294d50376e/Harris-BD1-Survey_Patient-Infographic_FINAL.pdf",
+   "pages": 1,
+   "words": 470,
+   "shingles": 458,
+   "tables": 1,
+   "shingle_hash": "dd14763df39baf12",
+   "table_hash": "8604ed2718c185a2"
+  },
+  {
+   "path": "pdfs/www.apa.org/news/press/releases/stress/2014/stress-report.pdf",
+   "pages": 23,
+   "words": 10907,
+   "shingles": 8973,
+   "tables": 30,
+   "shingle_hash": "4ff4c019e8e2bb33",
+   "table_hash": "b2d12b6e2263c4be"
+  },
+  {
+   "path": "pdfs/www.cms.gov/files/document/lower-out-pocket-drug-costs-2024-and-2025-article.pdf",
+   "pages": 4,
+   "words": 1310,
+   "shingles": 1129,
+   "tables": 10,
+   "shingle_hash": "454c4814aeae1127",
+   "table_hash": "8c2ca2bbc9ed9a9a"
+  },
+  {
+   "path": "pdfs/www.federalreserve.gov/creditreports/pdf/credit_reports_scores_2.pdf",
+   "pages": 4,
+   "words": 2533,
+   "shingles": 2378,
+   "tables": 2,
+   "shingle_hash": "41c5664c9e5e64cc",
+   "table_hash": "9e63fba63e091036"
+  },
+  {
+   "path": "pdfs/www.gu.org/app/uploads/2023/11/GU_2023-Grandfamilies-Report_Infographic-Bifold-Final.pdf",
+   "pages": 4,
+   "words": 1322,
+   "shingles": 1194,
+   "tables": 3,
+   "shingle_hash": "3219618cf8e92c09",
+   "table_hash": "b34cfe0243c767bb"
+  },
+  {
+   "path": "pdfs/www.jchs.harvard.edu/sites/default/files/reports/files/Harvard_JCHS_Housing_Americas_Older_Adults_2019.pdf",
+   "pages": 12,
+   "words": 7304,
+   "shingles": 6937,
+   "tables": 2,
+   "shingle_hash": "d94c1bf8e1fc7927",
+   "table_hash": "8180e84f94a0f565"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Child-Well-Visit-Article-Checklist.pdf",
+   "pages": 1,
+   "words": 459,
+   "shingles": 446,
+   "tables": 0,
+   "shingle_hash": "f18e21e28aa49967",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/UHC-White-Paper-Student-Behavioral-Health-Report-May-2024.pdf",
+   "pages": 30,
+   "words": 2402,
+   "shingles": 2206,
+   "tables": 34,
+   "shingle_hash": "2168d2d7931f346e",
+   "table_hash": "597d8feb9135925b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/EI242957100_HAC_White-Paper_lr.pdf",
+   "pages": 8,
+   "words": 2872,
+   "shingles": 2851,
+   "tables": 15,
+   "shingle_hash": "3a7925b9205840e0",
+   "table_hash": "72359aeec36e476c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/airline-analysis.pdf",
+   "pages": 2,
+   "words": 966,
+   "shingles": 910,
+   "tables": 1,
+   "shingle_hash": "73ca06336661643d",
+   "table_hash": "8ee70112ba4aa9f3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/airline-snapshot.pdf",
+   "pages": 2,
+   "words": 966,
+   "shingles": 910,
+   "tables": 1,
+   "shingle_hash": "73ca06336661643d",
+   "table_hash": "8ee70112ba4aa9f3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/broker-employer-consumer-value-placemat.pdf",
+   "pages": 2,
+   "words": 2420,
+   "shingles": 2168,
+   "tables": 0,
+   "shingle_hash": "cf9c121e8b7f8065",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/consulting-analysis.pdf",
+   "pages": 2,
+   "words": 1240,
+   "shingles": 1214,
+   "tables": 1,
+   "shingle_hash": "3c1a61b8e3ba9a7a",
+   "table_hash": "8c8cb83102d85a60"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/cost-management-network-design-article.pdf",
+   "pages": 4,
+   "words": 1362,
+   "shingles": 1343,
+   "tables": 2,
+   "shingle_hash": "ce67ec9c0e1c4222",
+   "table_hash": "97240609ad08b602"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/ei232408100-trimester-member-experience-price-transparency-placemat-lr.pdf",
+   "pages": 2,
+   "words": 1392,
+   "shingles": 1333,
+   "tables": 1,
+   "shingle_hash": "c72a2ac9fc0a731b",
+   "table_hash": "86e551dc15cd3a22"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/financial-support-placemat.pdf",
+   "pages": 2,
+   "words": 835,
+   "shingles": 798,
+   "tables": 1,
+   "shingle_hash": "1f444a8ba3347156",
+   "table_hash": "010c835d1d090a81"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/health-care-analysis.pdf",
+   "pages": 2,
+   "words": 1114,
+   "shingles": 1079,
+   "tables": 1,
+   "shingle_hash": "fa8b6933895b3cac",
+   "table_hash": "4c7a409fc2b296d3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/health-care-snapshot.pdf",
+   "pages": 2,
+   "words": 1114,
+   "shingles": 1079,
+   "tables": 1,
+   "shingle_hash": "fa8b6933895b3cac",
+   "table_hash": "4c7a409fc2b296d3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/multigenerational-workforces-placemat.pdf",
+   "pages": 2,
+   "words": 1139,
+   "shingles": 1131,
+   "tables": 2,
+   "shingle_hash": "62d89388ee702619",
+   "table_hash": "b6d9653ea0188e4d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/pharma-analysis.pdf",
+   "pages": 2,
+   "words": 1172,
+   "shingles": 1138,
+   "tables": 1,
+   "shingle_hash": "2baf7329433d9d61",
+   "table_hash": "dd9344714b04bbab"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/retail-analysis.pdf",
+   "pages": 2,
+   "words": 1267,
+   "shingles": 1207,
+   "tables": 1,
+   "shingle_hash": "805729632c36bbb8",
+   "table_hash": "f714944a3e528765"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/surest-results-placemat-2024.pdf",
+   "pages": 1,
+   "words": 567,
+   "shingles": 539,
+   "tables": 1,
+   "shingle_hash": "da6555b29b054fef",
+   "table_hash": "62768de045232f2c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/thought-leadership-member-experience-evolution-placemat.pdf",
+   "pages": 2,
+   "words": 1395,
+   "shingles": 1332,
+   "tables": 1,
+   "shingle_hash": "3bbc6880aaa1535b",
+   "table_hash": "ed446b6d429e7506"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/thought-leadership-member-experience-placemat.pdf",
+   "pages": 2,
+   "words": 1538,
+   "shingles": 1466,
+   "tables": 2,
+   "shingle_hash": "d8f2caf3d6cb7733",
+   "table_hash": "1cac9e409d81e999"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-costmgmt-cost-variance-aso-placemat.pdf",
+   "pages": 2,
+   "words": 918,
+   "shingles": 911,
+   "tables": 0,
+   "shingle_hash": "ce8cbab18952400b",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-costmgmt-cost-variance-fi-placemat.pdf",
+   "pages": 2,
+   "words": 1016,
+   "shingles": 1009,
+   "tables": 0,
+   "shingle_hash": "27a061818e36b93d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-costmgmt-placemat-lr.pdf",
+   "pages": 2,
+   "words": 912,
+   "shingles": 892,
+   "tables": 1,
+   "shingle_hash": "25e740b05abcc89d",
+   "table_hash": "c7ab6545840dddb7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-costmgmt-site-of-care-placemat.pdf",
+   "pages": 2,
+   "words": 882,
+   "shingles": 865,
+   "tables": 1,
+   "shingle_hash": "2dbd1b396f9b246b",
+   "table_hash": "af282f499701d924"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-trustedadv-enterprise-enabled-caps-placemat-17x11.pdf",
+   "pages": 2,
+   "words": 705,
+   "shingles": 677,
+   "tables": 2,
+   "shingle_hash": "c7c8c445567b9cef",
+   "table_hash": "1f6884467b328cb0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/transportation-analysis.pdf",
+   "pages": 2,
+   "words": 1229,
+   "shingles": 1222,
+   "tables": 1,
+   "shingle_hash": "250c7edfa99e7c6b",
+   "table_hash": "8b1856a46f765e81"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tri3-enterprise-enabled-caps-infographic.pdf",
+   "pages": 1,
+   "words": 110,
+   "shingles": 106,
+   "tables": 1,
+   "shingle_hash": "7fe16374fb5c5423",
+   "table_hash": "f6c41d3990b0e40d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/uhc-medical-and-specialty-cross-sell-emails.pdf",
+   "pages": 12,
+   "words": 4304,
+   "shingles": 1264,
+   "tables": 24,
+   "shingle_hash": "a6eb371bb6c656b8",
+   "table_hash": "00f2ccc70575be93"
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/uhcmedsupstats/2023MedigapReports/WB27906ST.pdf",
+   "pages": 4,
+   "words": 764,
+   "shingles": 714,
+   "tables": 2,
+   "shingle_hash": "bee5bc3ba0eb45aa",
+   "table_hash": "983022ee07ddd21b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/uhcmedsupstats/2024MedigapReports/WB28055ST.pdf",
+   "pages": 4,
+   "words": 784,
+   "shingles": 734,
+   "tables": 2,
+   "shingle_hash": "79039b6057f66111",
+   "table_hash": "3a07fda6c0252939"
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/uhcmedsupstats/2025MedigapReport/WB28139ST.pdf",
+   "pages": 60,
+   "words": 11740,
+   "shingles": 8828,
+   "tables": 112,
+   "shingle_hash": "681f988212f34ff5",
+   "table_hash": "51040957d3211510"
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/uhcmedsupstats/2026MedigapReports/WB28341ST.pdf",
+   "pages": 60,
+   "words": 12377,
+   "shingles": 9104,
+   "tables": 112,
+   "shingle_hash": "b18abfaf69fd6176",
+   "table_hash": "e86fbea02772476a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/uhcmedsupstats/customer-satisfaction-survey/WB27541ST_2021_Gongos_Survey.pdf",
+   "pages": 10,
+   "words": 1903,
+   "shingles": 1614,
+   "tables": 33,
+   "shingle_hash": "bad60f7eadb66f2a",
+   "table_hash": "5a1d45f16bf627da"
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/uhcmedsupstats/customer-satisfaction-survey/WB27910ST_2023_Human8_Survey.pdf",
+   "pages": 5,
+   "words": 846,
+   "shingles": 734,
+   "tables": 22,
+   "shingle_hash": "81d728a72ca6d489",
+   "table_hash": "6e79b74faa2752ea"
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/uhcmedsupstats/customer-satisfaction-survey/WB28137ST_2025_Human8_Survey.pdf",
+   "pages": 9,
+   "words": 1220,
+   "shingles": 1029,
+   "tables": 39,
+   "shingle_hash": "30e2940209e25bc7",
+   "table_hash": "f2dc44a07d127f95"
+  }
+ ]
+}

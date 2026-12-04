@@ -1,0 +1,175 @@
+{
+ "pdfs": 18,
+ "errors": 0,
+ "duplicate_groups": 0,
+ "duplicates_removable": 0,
+ "by_signal": {
+  "tables": 0,
+  "shingles": 0
+ },
+ "groups": [],
+ "records": [
+  {
+   "path": "pdfs/acewebcontent.azureedge.net/August2018/ACE_PickleballStudy.pdf",
+   "pages": 4,
+   "words": 1830,
+   "shingles": 1777,
+   "tables": 3,
+   "shingle_hash": "f957881cea58352b",
+   "table_hash": "2c890cd5e035ed39"
+  },
+  {
+   "path": "pdfs/healthactioncouncil.org/media/vjrdbigx/2026-hac-white-paper.pdf",
+   "pages": 13,
+   "words": 4538,
+   "shingles": 4449,
+   "tables": 14,
+   "shingle_hash": "2e67dd3cfd068adc",
+   "table_hash": "4ef57899fee11333"
+  },
+  {
+   "path": "pdfs/nkfm.org/wp-content/uploads/2024/08/Chronic-Kidney-Disease-Fact-Sheet-NKFM-August-2024.pdf",
+   "pages": 1,
+   "words": 277,
+   "shingles": 270,
+   "tables": 0,
+   "shingle_hash": "b35a06f06bfa2441",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.aarp.org/content/dam/aarp/ppi/2020/05/full-report-caregiving-in-the-united-states.doi.10.26419-2Fppi.00103.001.pdf",
+   "pages": 107,
+   "words": 40034,
+   "shingles": 32217,
+   "tables": 64,
+   "shingle_hash": "41a47913abaa9b49",
+   "table_hash": "8f0ebf1e114b6273"
+  },
+  {
+   "path": "pdfs/www.agingresearch.org/wp-content/uploads/2018/03/Our-Best-Shot_Wellness-Wisdom.pdf",
+   "pages": 4,
+   "words": 1202,
+   "shingles": 1156,
+   "tables": 1,
+   "shingle_hash": "af2d549bd0e44af7",
+   "table_hash": "6afce877145d9ed1"
+  },
+  {
+   "path": "pdfs/www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2025/2025-cancer-facts-and-figures-acs.pdf",
+   "pages": 48,
+   "words": 31186,
+   "shingles": 29563,
+   "tables": 5,
+   "shingle_hash": "3e348041b663ac80",
+   "table_hash": "4d9e74383e21983b"
+  },
+  {
+   "path": "pdfs/www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/cancer-prevention-and-early-detection-facts-and-figures/2025-cped-files/cped-cff-2025-2026.pdf",
+   "pages": 72,
+   "words": 46096,
+   "shingles": 40425,
+   "tables": 13,
+   "shingle_hash": "a6d75c93a303a47f",
+   "table_hash": "9f91ad5dd9a2723e"
+  },
+  {
+   "path": "pdfs/www.jchs.harvard.edu/sites/default/files/reports/files/Harvard_JCHS_State_Nations_Housing_2022.pdf",
+   "pages": 48,
+   "words": 23315,
+   "shingles": 20991,
+   "tables": 1,
+   "shingle_hash": "1de54010b142b3b0",
+   "table_hash": "631a871df8f1a882"
+  },
+  {
+   "path": "pdfs/www.mckinsey.de/~/media/mckinsey/locations/europe%20and%20middle%20east/deutschland/news/presse/2025/2025-06-05%20wellness%20report/the-2-trillion-dollar-global-wellness-market-gets-a-millennial-and-gen-z-glow-up_final.pdf",
+   "pages": 13,
+   "words": 5265,
+   "shingles": 5057,
+   "tables": 3,
+   "shingle_hash": "6f9ea7e5dfe4a6b0",
+   "table_hash": "c7d7d08ec7bb90eb"
+  },
+  {
+   "path": "pdfs/www.mercer.com/assets/global/en/shared-assets/global/attachments/pdf-2023-health-on-demand-report.pdf",
+   "pages": 93,
+   "words": 20049,
+   "shingles": 17689,
+   "tables": 4,
+   "shingle_hash": "e69e12f3606f07cd",
+   "table_hash": "ba818d37f5eb0577"
+  },
+  {
+   "path": "pdfs/www.thenationalcouncil.org/wp-content/uploads/2025/02/2022-Access-To-Care-Report.pdf",
+   "pages": 38,
+   "words": 5257,
+   "shingles": 3241,
+   "tables": 6,
+   "shingle_hash": "aed48955db71f5b6",
+   "table_hash": "d394d06346e2fb8c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/2026-health-trends-report.pdf",
+   "pages": 27,
+   "words": 4454,
+   "shingles": 4304,
+   "tables": 5,
+   "shingle_hash": "aa925134e7d4cb7f",
+   "table_hash": "c14504925b27f82f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/follow-hc-dollars-infographic.pdf",
+   "pages": 4,
+   "words": 646,
+   "shingles": 632,
+   "tables": 2,
+   "shingle_hash": "a76c2fd041f7577a",
+   "table_hash": "0c11a626ace0d8e1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/health-trends-report-placemat.pdf",
+   "pages": 2,
+   "words": 532,
+   "shingles": 526,
+   "tables": 0,
+   "shingle_hash": "39abeae1f9302978",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/whole-person-health-placemat.pdf",
+   "pages": 2,
+   "words": 1709,
+   "shingles": 1669,
+   "tables": 0,
+   "shingle_hash": "d2efe8655262ccf8",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/foundation/blog/newsroom/UHC%20Consumer%20Sentiment%20Survey%202024%20Infographic.pdf",
+   "pages": 1,
+   "words": 434,
+   "shingles": 421,
+   "tables": 0,
+   "shingle_hash": "d8082e534076bba8",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/foundation/blog/newsroom/UHC-2023-Consumer-Sentiment-Survey-Infographic.pdf",
+   "pages": 1,
+   "words": 502,
+   "shingles": 475,
+   "tables": 0,
+   "shingle_hash": "e617b4b4f09102f8",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.unitedhealthgroup.com/content/dam/sustainability-report/2024/pdf/2024-sustainability-report.pdf",
+   "pages": 87,
+   "words": 27461,
+   "shingles": 24896,
+   "tables": 5,
+   "shingle_hash": "c0e6071a87e62a89",
+   "table_hash": "2105195589c24c60"
+  }
+ ]
+}

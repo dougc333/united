@@ -1,0 +1,67 @@
+{
+ "pdfs": 6,
+ "errors": 0,
+ "duplicate_groups": 0,
+ "duplicates_removable": 0,
+ "by_signal": {
+  "tables": 0,
+  "shingles": 0
+ },
+ "groups": [],
+ "records": [
+  {
+   "path": "pdfs/www.ama-assn.org/sites/ama-assn.org/files/corp/media-browser/public/public-health/caregiver-burnout-guide.pdf",
+   "pages": 3,
+   "words": 1509,
+   "shingles": 1498,
+   "tables": 0,
+   "shingle_hash": "ebec833997348b32",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.optum.com/content/dam/o4-dam/resources/pdfs/guides/iesnp-care-advantage-guide.pdf",
+   "pages": 12,
+   "words": 1415,
+   "shingles": 1351,
+   "tables": 3,
+   "shingle_hash": "e49998532951ca68",
+   "table_hash": "558c1c1fe852d804"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/OH-OHRise-QuickReferenceGuide-EN.pdf",
+   "pages": 16,
+   "words": 4325,
+   "shingles": 3930,
+   "tables": 3,
+   "shingle_hash": "f2c3211f75478bb2",
+   "table_hash": "10605e428f47dd9e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Back-for-Health.pdf",
+   "pages": 2,
+   "words": 745,
+   "shingles": 712,
+   "tables": 0,
+   "shingle_hash": "49f52196a1c2258d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Healthier-eating-on-the-go.pdf",
+   "pages": 2,
+   "words": 574,
+   "shingles": 551,
+   "tables": 0,
+   "shingle_hash": "794121da51c66dd9",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Healthy-Pregnancy-SP.pdf",
+   "pages": 2,
+   "words": 1244,
+   "shingles": 1146,
+   "tables": 0,
+   "shingle_hash": "648a37cfe9851308",
+   "table_hash": null
+  }
+ ]
+}

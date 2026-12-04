@@ -1,5 +1,20 @@
 # Temporal for all categories + dashboard
 
+2 queues
+
+united-tables
+/Users/dc/united/temporal/table_activities.py
+/Users/dc/united/temporal/table_worker.py
+/Users/dc/united/temporal/activities.py
+
+united-scan, 
+/Users/dc/united/temporal/scan_workflow.py
+/Users/dc/united/temporal/scan_worker.py
+/Users/dc/united/temporal/scan_activities.py
+
+
+
+
 Uses the shared dev server (127.0.0.1:7243, UI 8243) started from `geha/temporal_crawler`. Use that project's venv:
 `PY=/Users/dc/geha/temporal_crawler/src/.venv/bin/python` (temporalio, pymupdf, fastapi).
 
@@ -21,3 +36,25 @@ fill the agent's context. It needs the dev server (started from `/Users/dc/geha/
 ```bash
 claude mcp add united-batch --scope project -- /Users/dc/geha/temporal_crawler/src/.venv/bin/python /Users/dc/united/temporal/mcp_server.py
 ```
+
+## Feature scan (PDF fingerprints for the groups)
+
+`temporal/scan_workflow.py` runs `src/make_60_groups/similar_harness_scan.py` as a workflow on its own task queue `united-scan`
+(worker: `bin/py temporal/scan_worker.py`, separate from the table worker). The PDFs are split into chunks of at most 40 PDFs / 80 MB
+(biggest first), 8 chunks run at a time, results go to `scan-chunks/<all|sample>/` (not committed), PDFs that time out are rescanned
+with a 20x timeout, and the merge writes `similar_harness_features.json` (temp file + rename). A killed worker is noticed after the
+5-minute heartbeat timeout and its chunks run again; finished chunks are never rescanned unless `force`.
+
+MCP tools (temporal/mcp_server.py): `start_scan(all_pages, limit, force, overwrite, out)`, `check_scan`, `pause_scan`, `resume_scan`.
+`all_pages=False` is the 3-page sample (about a minute), `True` every page (about 40 minutes).
+
+## Duplicate detection (same tables / same shingle hash inside each group)
+
+`temporal/dedup_workflow.py` runs `src/dedup/dedup_pdfs.py` on its own task queue `united-dedup` (worker: `bin/py temporal/dedup_worker.py`).
+Per PDF it hashes every table (PyMuPDF `find_tables`, pages with 8+ drawings) and the set of 5-word shingles of the text. PDFs of a group
+that share a table hash or a shingle hash are duplicates; the connected groups, the signals that matched, and every PDF's fingerprint are
+written to `dedup/<group-folder>.json`. Chunk results go to `dedup/chunks/` (not committed) so a crashed run resumes.
+Exact matches only; a changed word breaks the shingle hash, and tables match only when a PDF's whole set of tables is identical.
+
+MCP tools: `start_dedup(groups, limit, force, across_groups, out)`, `check_dedup`, `pause_dedup`, `resume_dedup`.
+Standalone: `bin/py src/dedup/dedup_pdfs.py --groups 21,30`.

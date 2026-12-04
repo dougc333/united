@@ -1,0 +1,338 @@
+{
+ "pdfs": 31,
+ "errors": 0,
+ "duplicate_groups": 2,
+ "duplicates_removable": 2,
+ "by_signal": {
+  "tables": 1,
+  "shingles": 2
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Children-ES-bf469f55a7.pdf",
+   "signals": [
+    "shingles"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Children-ES-bf469f55a7.pdf",
+     "signals": [
+      "shingles"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Children-ES.pdf",
+     "signals": [
+      "shingles"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-50100100-EPO-ZD-25-SILVER-NS-INN-DEP-25-Calendar-Year-2025.pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-50100100-EPO-ZD-25-SILVER-NS-INN-DEP-25-Calendar-Year-2025.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-50100100-EPO-ZD-25-SILVER-NS-INN-DEP-25-Policy-Year-2025.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/images/grandparents-day/Grandparents-DrHEH-ActivityBook-ES.pdf",
+   "pages": 12,
+   "words": 481,
+   "shingles": 463,
+   "tables": 0,
+   "shingle_hash": "40b3dfbf0fcb1753",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/images/grandparents-day/Grandparents-DrHEH-ActivityBook.pdf",
+   "pages": 12,
+   "words": 425,
+   "shingles": 412,
+   "tables": 0,
+   "shingle_hash": "b50504640d0af01e",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/MS-Beneficiary-Workshop-Schedule-2024.pdf",
+   "pages": 1,
+   "words": 205,
+   "shingles": 201,
+   "tables": 0,
+   "shingle_hash": "3d37264eb12823f5",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Children-ES-bf469f55a7.pdf",
+   "pages": 16,
+   "words": 1286,
+   "shingles": 1223,
+   "tables": 0,
+   "shingle_hash": "5270e5f438a0ca35",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Children-ES.pdf",
+   "pages": 16,
+   "words": 1286,
+   "shingles": 1223,
+   "tables": 0,
+   "shingle_hash": "5270e5f438a0ca35",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/LA-Behavioral-Health-Resources.pdf",
+   "pages": 1,
+   "words": 196,
+   "shingles": 192,
+   "tables": 0,
+   "shingle_hash": "e9eb05823b9535ac",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/TX-StarKids-VAS-EN-bf469f55a7.pdf",
+   "pages": 7,
+   "words": 1464,
+   "shingles": 1211,
+   "tables": 0,
+   "shingle_hash": "b2e0799d4aaa196f",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/ei/microsites-content/healthactioncouncil/pdfs/UHC_HAC_WP-Millennials.pdf",
+   "pages": 8,
+   "words": 3294,
+   "shingles": 3262,
+   "tables": 6,
+   "shingle_hash": "a8b025e1780f5be8",
+   "table_hash": "f4b76c43d519bd90"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/Digital_Experience-employer-sellsheet.pdf",
+   "pages": 2,
+   "words": 363,
+   "shingles": 358,
+   "tables": 0,
+   "shingle_hash": "0dfb4f5b7fd375b2",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/behavioral-health-solutions-employer-sell-sheet.pdf",
+   "pages": 2,
+   "words": 470,
+   "shingles": 449,
+   "tables": 0,
+   "shingle_hash": "00a16050da63d575",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/figo-pet-insurance-overview.pdf",
+   "pages": 2,
+   "words": 572,
+   "shingles": 568,
+   "tables": 0,
+   "shingle_hash": "9e96a1b24908cd53",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/quit-for-life-employer-sell-sheet.pdf",
+   "pages": 2,
+   "words": 852,
+   "shingles": 806,
+   "tables": 0,
+   "shingle_hash": "f4b3aacf76cd9822",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/real-appeal-employer-sell-sheet.pdf",
+   "pages": 2,
+   "words": 560,
+   "shingles": 555,
+   "tables": 0,
+   "shingle_hash": "c659631286d3efa1",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/PDF/UHC-Store_LSA_Employer_Sell_Sheet.pdf",
+   "pages": 2,
+   "words": 568,
+   "shingles": 552,
+   "tables": 0,
+   "shingle_hash": "f4b48253cabd92b9",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/CRC-Virtual-Visits-Plans-w-0cost-Overview-Spanish.pdf",
+   "pages": 1,
+   "words": 481,
+   "shingles": 470,
+   "tables": 0,
+   "shingle_hash": "9684ca8a6bad78e8",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/CRC-Virtual-Visits-Plans-w-50cost-Overview-Spanish.pdf",
+   "pages": 1,
+   "words": 483,
+   "shingles": 472,
+   "tables": 0,
+   "shingle_hash": "ae202d08a1c92018",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/OHC-Why_HDHP_Optum_UHC.pdf",
+   "pages": 2,
+   "words": 1010,
+   "shingles": 1005,
+   "tables": 0,
+   "shingle_hash": "a15cda0c8e268b6f",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/SMMC_Region_map.pdf",
+   "pages": 1,
+   "words": 178,
+   "shingles": 174,
+   "tables": 0,
+   "shingle_hash": "a423a4a256a9bc1a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-GT-4075650050-EPO-HSA-25-BRONZE-NS-INN-DEP-25-Policy-Year-2025.pdf",
+   "pages": 9,
+   "words": 2616,
+   "shingles": 2357,
+   "tables": 8,
+   "shingle_hash": "d05cdf626886dd07",
+   "table_hash": "9d9fe871e11946b6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-GT-7250100-EPO-HSA-25-BRONZE-NS-INN-DEP-25-Calendar-Year-2025.pdf",
+   "pages": 9,
+   "words": 2585,
+   "shingles": 2306,
+   "tables": 8,
+   "shingle_hash": "ebd551c1e2155629",
+   "table_hash": "aa61cf99a0c97fd4"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-GT-7250100-EPO-HSA-25-BRONZE-NS-INN-DEP-25-Policy-Year-2025.pdf",
+   "pages": 9,
+   "words": 2585,
+   "shingles": 2306,
+   "tables": 8,
+   "shingle_hash": "df136a616823d81d",
+   "table_hash": "6280f81849622050"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-2540125080-EPO-ME-25-GOLD-NS-INN-DEP-25-Calendar-Year-2025.pdf",
+   "pages": 9,
+   "words": 2701,
+   "shingles": 2398,
+   "tables": 8,
+   "shingle_hash": "09847b50631656bf",
+   "table_hash": "4b0274e9f6602c1e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-2540125080-EPO-ME-25-GOLD-NS-INN-DEP-25-Policy-Year-2025.pdf",
+   "pages": 9,
+   "words": 2701,
+   "shingles": 2398,
+   "tables": 8,
+   "shingle_hash": "a1a5c89c997a7440",
+   "table_hash": "e5de04880e7ce466"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-3080375060-EPO-ME-25-SILVER-NS-INN-DEP-25-Calendar-Year-2025.pdf",
+   "pages": 9,
+   "words": 2685,
+   "shingles": 2387,
+   "tables": 8,
+   "shingle_hash": "c8290161f9215593",
+   "table_hash": "a313266c343c22dd"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-3080375060-EPO-ME-25-SILVER-NS-INN-DEP-25-Policy-Year-2025.pdf",
+   "pages": 9,
+   "words": 2685,
+   "shingles": 2387,
+   "tables": 8,
+   "shingle_hash": "1b13251334bd84d1",
+   "table_hash": "bb5a024103d88e6b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-50100100-EPO-ZD-25-SILVER-NS-INN-DEP-25-Calendar-Year-2025.pdf",
+   "pages": 10,
+   "words": 2730,
+   "shingles": 2313,
+   "tables": 9,
+   "shingle_hash": "7bb8bb954284343d",
+   "table_hash": "daf75da13eb77906"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-50100100-EPO-ZD-25-SILVER-NS-INN-DEP-25-Policy-Year-2025.pdf",
+   "pages": 10,
+   "words": 2730,
+   "shingles": 2313,
+   "tables": 9,
+   "shingle_hash": "7bb8bb954284343d",
+   "table_hash": "daf75da13eb77906"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/foundation/blog/pdf/UHC-PDF-heart-health.pdf",
+   "pages": 6,
+   "words": 1412,
+   "shingles": 1408,
+   "tables": 0,
+   "shingle_hash": "438c3e639fe4ff82",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/foundation/blog/pdf/UHC-PDF-managing-conditions.pdf",
+   "pages": 5,
+   "words": 1274,
+   "shingles": 1259,
+   "tables": 0,
+   "shingle_hash": "b08d19af6db263c5",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/foundation/blog/pdf/UHC-PDF-mental-health.pdf",
+   "pages": 6,
+   "words": 1622,
+   "shingles": 1615,
+   "tables": 1,
+   "shingle_hash": "f0241a8795ba00bd",
+   "table_hash": "2334904d59ae88b6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/foundation/blog/pdf/UHC-PDF-strong-for-life.pdf",
+   "pages": 4,
+   "words": 1139,
+   "shingles": 1117,
+   "tables": 0,
+   "shingle_hash": "959dd74b7e29cff6",
+   "table_hash": null
+  }
+ ]
+}

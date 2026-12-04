@@ -1,0 +1,139 @@
+{
+ "pdfs": 14,
+ "errors": 0,
+ "duplicate_groups": 0,
+ "duplicates_removable": 0,
+ "by_signal": {
+  "tables": 0,
+  "shingles": 0
+ },
+ "groups": [],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/IN-Prebirth-Selection-EN.pdf",
+   "pages": 1,
+   "words": 141,
+   "shingles": 135,
+   "tables": 0,
+   "shingle_hash": "676b274e12f29491",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/NE-heritage-health-power-of-attorney.pdf",
+   "pages": 3,
+   "words": 521,
+   "shingles": 424,
+   "tables": 0,
+   "shingle_hash": "12a30d4eec9d0eee",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/Health-Equity-eBook.pdf",
+   "pages": 15,
+   "words": 2593,
+   "shingles": 2319,
+   "tables": 3,
+   "shingle_hash": "e66eda19d0b13294",
+   "table_hash": "4ebb20aa17be0aa6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Migraine-Diary-Tracker.pdf",
+   "pages": 1,
+   "words": 111,
+   "shingles": 107,
+   "tables": 1,
+   "shingle_hash": "ca0140a69e115d97",
+   "table_hash": "d3d1e9eab3637ae6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/IndividualAndFamilies/PDF/Advance_Care_Planning_Worksheet.pdf",
+   "pages": 2,
+   "words": 368,
+   "shingles": 359,
+   "tables": 0,
+   "shingle_hash": "c073c6fb01d8d442",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/IndividualAndFamilies/PDF/Caregiver_Organizer.pdf",
+   "pages": 20,
+   "words": 1411,
+   "shingles": 951,
+   "tables": 1,
+   "shingle_hash": "97997f7f93a4534a",
+   "table_hash": "941ad8b8a241d1f7"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/IndividualAndFamilies/PDF/PDF-UA_Medication-List_a11y.pdf",
+   "pages": 2,
+   "words": 180,
+   "shingles": 175,
+   "tables": 2,
+   "shingle_hash": "785270e7f314f8bd",
+   "table_hash": "49b6db49357708b6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/IndividualAndFamilies/PDF/PDF-UA_PCP-Medical-Appointment-Checklist_a11y.pdf",
+   "pages": 2,
+   "words": 685,
+   "shingles": 664,
+   "tables": 2,
+   "shingle_hash": "b463ad340182d1cc",
+   "table_hash": "94f9438a6298f006"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicaid-2025.pdf",
+   "pages": 9,
+   "words": 5449,
+   "shingles": 3397,
+   "tables": 8,
+   "shingle_hash": "a3da9d8651537212",
+   "table_hash": "e9708ba4ffd6b7d1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/foundation/blog/pdf/SPRJ76977-MMC-AEPChecklist.pdf",
+   "pages": 2,
+   "words": 476,
+   "shingles": 456,
+   "tables": 0,
+   "shingle_hash": "538cc939cb9b7012",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/MRD/documents/medicare-education/en/medicare-while-working.pdf",
+   "pages": 2,
+   "words": 567,
+   "shingles": 561,
+   "tables": 0,
+   "shingle_hash": "7cc1a10f891f3dd4",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/MRD/documents/medicare-education/en/plan-finder.pdf",
+   "pages": 2,
+   "words": 303,
+   "shingles": 291,
+   "tables": 0,
+   "shingle_hash": "692f65dd0881a6f3",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/MRD/documents/medicare-education/en/review-your-plan.pdf",
+   "pages": 1,
+   "words": 371,
+   "shingles": 366,
+   "tables": 0,
+   "shingle_hash": "c95dbe98296cba51",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/shared/documents/Auth_to_Share_Personal_Info.pdf",
+   "pages": 3,
+   "words": 895,
+   "shingles": 851,
+   "tables": 1,
+   "shingle_hash": "d539bf2c73d03462",
+   "table_hash": "d4fc73e8e04013e2"
+  }
+ ]
+}

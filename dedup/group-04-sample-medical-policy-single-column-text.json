@@ -1,0 +1,436 @@
+{
+ "pdfs": 47,
+ "errors": 0,
+ "duplicate_groups": 0,
+ "duplicates_removable": 0,
+ "by_signal": {
+  "tables": 0,
+  "shingles": 0
+ },
+ "groups": [],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-AL-IEX-2026.pdf",
+   "pages": 129,
+   "words": 55879,
+   "shingles": 44278,
+   "tables": 36,
+   "shingle_hash": "b244486dbfd516c2",
+   "table_hash": "abfb5faf8c9cd316"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-AZ-IEX-2026.pdf",
+   "pages": 148,
+   "words": 61161,
+   "shingles": 47469,
+   "tables": 38,
+   "shingle_hash": "a7bbeac5f96e01cf",
+   "table_hash": "91b247f53956cb0f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-CO-IEX-2026.pdf",
+   "pages": 142,
+   "words": 65012,
+   "shingles": 50983,
+   "tables": 38,
+   "shingle_hash": "1cb9b409096be175",
+   "table_hash": "28c763f31ef439fe"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-FL-IEX-2026.pdf",
+   "pages": 144,
+   "words": 57571,
+   "shingles": 45086,
+   "tables": 39,
+   "shingle_hash": "4bd5a4e104cc9740",
+   "table_hash": "3a50ac154c52fcc2"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-GA-IEX-2026.pdf",
+   "pages": 136,
+   "words": 58276,
+   "shingles": 45752,
+   "tables": 38,
+   "shingle_hash": "106877ca76013000",
+   "table_hash": "a3a2503eaf31b09a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-IA-IEX-2026.pdf",
+   "pages": 136,
+   "words": 57467,
+   "shingles": 45558,
+   "tables": 35,
+   "shingle_hash": "dfbbb62b555ae369",
+   "table_hash": "779d136523622f65"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-IL-IEX-2026.pdf",
+   "pages": 161,
+   "words": 70959,
+   "shingles": 54187,
+   "tables": 39,
+   "shingle_hash": "f3d2f44a241190d5",
+   "table_hash": "7f55d0992a0197ba"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-IN-IEX-2026.pdf",
+   "pages": 138,
+   "words": 59132,
+   "shingles": 46722,
+   "tables": 37,
+   "shingle_hash": "4c1e70496509eab5",
+   "table_hash": "dd6b566e1eb49514"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-KS-IEX-2026.pdf",
+   "pages": 130,
+   "words": 55528,
+   "shingles": 43739,
+   "tables": 35,
+   "shingle_hash": "f025bd192ab1fc6a",
+   "table_hash": "427c703441c94565"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-LA-IEX-2026.pdf",
+   "pages": 149,
+   "words": 64881,
+   "shingles": 51567,
+   "tables": 38,
+   "shingle_hash": "d239b4f845a66420",
+   "table_hash": "093be93ab43b8929"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-MA-IEX-2025.pdf",
+   "pages": 181,
+   "words": 71782,
+   "shingles": 55085,
+   "tables": 56,
+   "shingle_hash": "4b73c2680a28a564",
+   "table_hash": "23de983abd183bb0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-MA-IEX-2026.pdf",
+   "pages": 176,
+   "words": 73115,
+   "shingles": 57009,
+   "tables": 49,
+   "shingle_hash": "a864c332b7426661",
+   "table_hash": "6b8f13deb7ab0a55"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-MD-IEX-2026.pdf",
+   "pages": 159,
+   "words": 73193,
+   "shingles": 56488,
+   "tables": 42,
+   "shingle_hash": "fc557dec814f30ec",
+   "table_hash": "1b8238e8057654f3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-MI-IEX-2026.pdf",
+   "pages": 138,
+   "words": 56913,
+   "shingles": 44916,
+   "tables": 38,
+   "shingle_hash": "25bf85f249a5b135",
+   "table_hash": "6468557c57dd1f48"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-MO-IEX-2026.pdf",
+   "pages": 136,
+   "words": 55862,
+   "shingles": 44184,
+   "tables": 38,
+   "shingle_hash": "afcd3c40c6b1b04b",
+   "table_hash": "a28296437d3a9edc"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-MS-IEX-2026.pdf",
+   "pages": 136,
+   "words": 55583,
+   "shingles": 43807,
+   "tables": 36,
+   "shingle_hash": "58095d0194c60fc8",
+   "table_hash": "0118c57c844b95d6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-NC-IEX-2026.pdf",
+   "pages": 138,
+   "words": 60114,
+   "shingles": 47031,
+   "tables": 38,
+   "shingle_hash": "12ff4187e5cfeed7",
+   "table_hash": "a01c1177d64ccb07"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-NE-IEX-2026.pdf",
+   "pages": 139,
+   "words": 59940,
+   "shingles": 46873,
+   "tables": 38,
+   "shingle_hash": "08689de57f9e58a5",
+   "table_hash": "0581b2a9e2c2b649"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-NJ-IEX-2026.pdf",
+   "pages": 85,
+   "words": 43072,
+   "shingles": 37797,
+   "tables": 6,
+   "shingle_hash": "cd6f21a54b2d0d5e",
+   "table_hash": "88feadc454cd4a3f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-NM-IEX-2026.pdf",
+   "pages": 157,
+   "words": 73956,
+   "shingles": 62579,
+   "tables": 11,
+   "shingle_hash": "801741958f55d402",
+   "table_hash": "6d5f0d214ff60f33"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-NY-IEX-2025.pdf",
+   "pages": 147,
+   "words": 50485,
+   "shingles": 39784,
+   "tables": 25,
+   "shingle_hash": "c300bf0e81ba0065",
+   "table_hash": "1e3e29c227302849"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-NY-IEX-2026.pdf",
+   "pages": 140,
+   "words": 52646,
+   "shingles": 41137,
+   "tables": 28,
+   "shingle_hash": "b4505806150d28f5",
+   "table_hash": "1692cd8b63eb92a5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-OH-IEX-2026.pdf",
+   "pages": 141,
+   "words": 59845,
+   "shingles": 47378,
+   "tables": 38,
+   "shingle_hash": "9fa3cc6939268991",
+   "table_hash": "9e02d76c60cd0d0a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-OK-IEX-2026.pdf",
+   "pages": 145,
+   "words": 62420,
+   "shingles": 47480,
+   "tables": 36,
+   "shingle_hash": "fc3bb5d7f1a2e6ac",
+   "table_hash": "eb8754bfca72ea82"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-SC-IEX-2026.pdf",
+   "pages": 150,
+   "words": 60454,
+   "shingles": 46548,
+   "tables": 42,
+   "shingle_hash": "3d9fb4a15ec6a1a7",
+   "table_hash": "eba9c52b0d1ced47"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-TN-IEX-2026.pdf",
+   "pages": 132,
+   "words": 54427,
+   "shingles": 42773,
+   "tables": 36,
+   "shingle_hash": "fb4626c0095fb105",
+   "table_hash": "58d1acd83173cda5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-TX_CONSUMER_CHOICE-IEX-2026.pdf",
+   "pages": 165,
+   "words": 71117,
+   "shingles": 55802,
+   "tables": 49,
+   "shingle_hash": "26bea65ac7de7929",
+   "table_hash": "cb52ddfd8c013df6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-TX_SANITAS-IEX-2026.pdf",
+   "pages": 160,
+   "words": 70582,
+   "shingles": 54781,
+   "tables": 36,
+   "shingle_hash": "d0fd977d8f8088ec",
+   "table_hash": "705e54f35c5d8125"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-TX_STATE_MANDATED-IEX-2026.pdf",
+   "pages": 161,
+   "words": 71030,
+   "shingles": 55241,
+   "tables": 38,
+   "shingle_hash": "765de467a7406871",
+   "table_hash": "32207f67177a5da1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-VA-IEX-2026.pdf",
+   "pages": 146,
+   "words": 65387,
+   "shingles": 51707,
+   "tables": 40,
+   "shingle_hash": "8af9e4523cdf4467",
+   "table_hash": "401e4a922b32b255"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-WA-IEX-2026.pdf",
+   "pages": 121,
+   "words": 57182,
+   "shingles": 45525,
+   "tables": 23,
+   "shingle_hash": "1904b8539bd3f3ef",
+   "table_hash": "d80b6162bde5661a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-WI-IEX-2026.pdf",
+   "pages": 135,
+   "words": 57216,
+   "shingles": 45330,
+   "tables": 35,
+   "shingle_hash": "419cb90974185d5b",
+   "table_hash": "cb365d0dc35c1b01"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-WY-IEX-2026.pdf",
+   "pages": 136,
+   "words": 58384,
+   "shingles": 46406,
+   "tables": 35,
+   "shingle_hash": "2f4e8ea2a5a0a204",
+   "table_hash": "0b81f857711f031a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/sample-medical-policy/Sample-Medical-Policy-MA-SHOP-Choice-EPO-2025.pdf",
+   "pages": 181,
+   "words": 71837,
+   "shingles": 55398,
+   "tables": 45,
+   "shingle_hash": "14d6c0abce514b29",
+   "table_hash": "596275d230a37ee6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/sample-medical-policy/Sample-Medical-Policy-MA-SHOP-Choice-EPO-2026.pdf",
+   "pages": 193,
+   "words": 77441,
+   "shingles": 59531,
+   "tables": 48,
+   "shingle_hash": "f0ef3d731ddf8bae",
+   "table_hash": "cf3cc6ad2e7193cf"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/sample-medical-policy/Sample-Medical-Policy-MA-SHOP-Navigate-EPO-2025.pdf",
+   "pages": 184,
+   "words": 73135,
+   "shingles": 55867,
+   "tables": 47,
+   "shingle_hash": "2a038b4c46df0602",
+   "table_hash": "919c895cffb7d98d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/sample-medical-policy/Sample-Medical-Policy-MA-SHOP-Navigate-EPO-2026.pdf",
+   "pages": 197,
+   "words": 78979,
+   "shingles": 60021,
+   "tables": 51,
+   "shingle_hash": "4330a5709fd2a7ff",
+   "table_hash": "7fac6ef4e0787be9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/sample-medical-policy/Sample-Medical-Policy-MD-MAMSI-Choice-2025.pdf",
+   "pages": 84,
+   "words": 45329,
+   "shingles": 37558,
+   "tables": 0,
+   "shingle_hash": "cc6ab4b50801cb5a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/sample-medical-policy/Sample-Medical-Policy-MD-MAMSI-Choice-2026.pdf",
+   "pages": 174,
+   "words": 74499,
+   "shingles": 55568,
+   "tables": 45,
+   "shingle_hash": "07336894e45a0ae6",
+   "table_hash": "994e6fb4b8e7c303"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/sample-medical-policy/Sample-Medical-Policy-MD-MAMSI-Choice-Plus-2025.pdf",
+   "pages": 85,
+   "words": 45776,
+   "shingles": 37891,
+   "tables": 0,
+   "shingle_hash": "38dbd9d4ecf8ff4a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/sample-medical-policy/Sample-Medical-Policy-MD-MAMSI-Choice-Plus-2026.pdf",
+   "pages": 169,
+   "words": 71313,
+   "shingles": 46502,
+   "tables": 55,
+   "shingle_hash": "8cfceeda92268a6a",
+   "table_hash": "3ce05ea20f9940b4"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/sample-medical-policy/Sample-Medical-Policy-MD-OCI-OCI-HMO-2025.pdf",
+   "pages": 85,
+   "words": 45465,
+   "shingles": 37876,
+   "tables": 0,
+   "shingle_hash": "e536cbb725f41f0a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/sample-medical-policy/Sample-Medical-Policy-MD-OCI-OCI-HMO-2026.pdf",
+   "pages": 129,
+   "words": 60414,
+   "shingles": 46664,
+   "tables": 21,
+   "shingle_hash": "1a43104e2b68ba2e",
+   "table_hash": "d6f8fa81bab88b37"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/sample-medical-policy/Sample-Medical-Policy-MD-UHCIC-Choice-Plus-2025.pdf",
+   "pages": 86,
+   "words": 46066,
+   "shingles": 38211,
+   "tables": 0,
+   "shingle_hash": "cb8537e72a4b88f7",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/sample-medical-policy/Sample-Medical-Policy-MD-UHCIC-Choice-Plus-2026.pdf",
+   "pages": 150,
+   "words": 67971,
+   "shingles": 48535,
+   "tables": 42,
+   "shingle_hash": "5a309853ead2523a",
+   "table_hash": "5debb1416a33277f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/sample-medical-policy/Sample-Medical-Policy-MD-UHCMA-Core-Essential-2025.pdf",
+   "pages": 93,
+   "words": 44744,
+   "shingles": 37095,
+   "tables": 0,
+   "shingle_hash": "b1ca818990719463",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/sample-medical-policy/Sample-Medical-Policy-MD-UHCMA-Core-Essential-2026.pdf",
+   "pages": 175,
+   "words": 72238,
+   "shingles": 55246,
+   "tables": 49,
+   "shingle_hash": "26fe9b40b4f660a7",
+   "table_hash": "3b2b6adc72817966"
+  }
+ ]
+}

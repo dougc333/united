@@ -1,0 +1,458 @@
+{
+ "pdfs": 44,
+ "errors": 0,
+ "duplicate_groups": 2,
+ "duplicates_removable": 2,
+ "by_signal": {
+  "tables": 2,
+  "shingles": 2
+ },
+ "groups": [
+  {
+   "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/TN-Get-Internet-Flyer-EN-bf469f55a7.pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/TN-Get-Internet-Flyer-EN-bf469f55a7.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/TN-Get-Internet-Flyer-EN.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/dental_product_portfolio_overview_brochure.pdf",
+   "signals": [
+    "shingles",
+    "tables"
+   ],
+   "size": 2,
+   "members": [
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/dental_product_portfolio_overview_brochure.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    },
+    {
+     "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/PDF/dental_product_portfolio_overview_brochure.pdf",
+     "signals": [
+      "shingles",
+      "tables"
+     ]
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/IN-Pathways-Help-Reduce-Falls-at-Home-Flyer-EN.pdf",
+   "pages": 1,
+   "words": 215,
+   "shingles": 211,
+   "tables": 0,
+   "shingle_hash": "3566cfd1f000dad4",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-Flyer-Annual-Care-Checklist-Male-EN.pdf",
+   "pages": 3,
+   "words": 606,
+   "shingles": 602,
+   "tables": 2,
+   "shingle_hash": "0bd6b72ee17f9a21",
+   "table_hash": "0fd2fad3dc1a9ae4"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/TN-Get-Internet-Flyer-EN-bf469f55a7.pdf",
+   "pages": 4,
+   "words": 1235,
+   "shingles": 1084,
+   "tables": 6,
+   "shingle_hash": "4fc2d4da385fa5f8",
+   "table_hash": "5df0d76e18811ff9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/TN-Get-Internet-Flyer-EN.pdf",
+   "pages": 4,
+   "words": 1235,
+   "shingles": 1084,
+   "tables": 6,
+   "shingle_hash": "4fc2d4da385fa5f8",
+   "table_hash": "5df0d76e18811ff9"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/Employee-Navigator-flier.pdf",
+   "pages": 1,
+   "words": 216,
+   "shingles": 211,
+   "tables": 0,
+   "shingle_hash": "5747d9d126ab5ce8",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/dental_product_portfolio_overview_brochure.pdf",
+   "pages": 8,
+   "words": 1959,
+   "shingles": 1858,
+   "tables": 1,
+   "shingle_hash": "a6a631ba692b71ce",
+   "table_hash": "ab89adcb18f6b706"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/disability-refresh-national-account-expansion-brochure.pdf",
+   "pages": 4,
+   "words": 984,
+   "shingles": 961,
+   "tables": 1,
+   "shingle_hash": "50e31003ad4b5128",
+   "table_hash": "a1ca2be6f6bd1f12"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/pharmacy-and-medical-integration-brochure-na-ka-aso.pdf",
+   "pages": 5,
+   "words": 1177,
+   "shingles": 1133,
+   "tables": 0,
+   "shingle_hash": "7f73d875895925c2",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/uhc-accident-protection-employer-brochure.pdf",
+   "pages": 4,
+   "words": 1540,
+   "shingles": 1488,
+   "tables": 4,
+   "shingle_hash": "2c756604ce9761c1",
+   "table_hash": "04880a97c7d358bf"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/uhc-critical-illness-protection-employer-brochure.pdf",
+   "pages": 4,
+   "words": 1264,
+   "shingles": 1222,
+   "tables": 0,
+   "shingle_hash": "3df25ff92e9d0ee7",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/uhc-hospital-indemnity-protection-employer-brochure.pdf",
+   "pages": 4,
+   "words": 1089,
+   "shingles": 1051,
+   "tables": 1,
+   "shingle_hash": "2245917c6ba40901",
+   "table_hash": "a33091e420559954"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/vision-broker-quick-reference-brochure.pdf",
+   "pages": 4,
+   "words": 1076,
+   "shingles": 1061,
+   "tables": 1,
+   "shingle_hash": "89a8c064712164b7",
+   "table_hash": "417d2541b7d9455e"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/PDF/dental_product_portfolio_overview_brochure.pdf",
+   "pages": 8,
+   "words": 1959,
+   "shingles": 1858,
+   "tables": 1,
+   "shingle_hash": "a6a631ba692b71ce",
+   "table_hash": "ab89adcb18f6b706"
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/FSA_Overview_Flier.pdf",
+   "pages": 2,
+   "words": 668,
+   "shingles": 655,
+   "tables": 0,
+   "shingle_hash": "4abcef5f828336d0",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/HRA_Qualified_Expense_List_Flier.pdf",
+   "pages": 2,
+   "words": 537,
+   "shingles": 532,
+   "tables": 0,
+   "shingle_hash": "189ee532a8c09445",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/HSA-Eligible-Expense-Flier-2020.pdf",
+   "pages": 2,
+   "words": 604,
+   "shingles": 597,
+   "tables": 0,
+   "shingle_hash": "b4cf9fa4cc6aee70",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/HYHSA_One_Pager_UHC.pdf",
+   "pages": 2,
+   "words": 606,
+   "shingles": 576,
+   "tables": 0,
+   "shingle_hash": "1536c7e27d0ec72e",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/New_Member_Welcome_Brochure.pdf",
+   "pages": 4,
+   "words": 1417,
+   "shingles": 1396,
+   "tables": 0,
+   "shingle_hash": "a5fecfd248e179b5",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/PDF-UA_EI20269126-OXF_HSA-Eligible-Expense_Flier_hr_a11y.pdf",
+   "pages": 2,
+   "words": 657,
+   "shingles": 647,
+   "tables": 0,
+   "shingle_hash": "1915e5fde507983a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Premium%20Designation_Program_Brochure_MT1128612.1.pdf",
+   "pages": 2,
+   "words": 668,
+   "shingles": 657,
+   "tables": 0,
+   "shingle_hash": "8022a8e5647df1c0",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Wellness-Program-Communications-Tips_Flier.pdf",
+   "pages": 1,
+   "words": 217,
+   "shingles": 212,
+   "tables": 0,
+   "shingle_hash": "ece620ca803a00e9",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/fsa-eligible-expense-flier.pdf",
+   "pages": 2,
+   "words": 514,
+   "shingles": 510,
+   "tables": 0,
+   "shingle_hash": "4cb65b5e8a6b7127",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Eating-Mediterranean-Health-Tip-Flier-English.pdf",
+   "pages": 1,
+   "words": 446,
+   "shingles": 438,
+   "tables": 0,
+   "shingle_hash": "bc0b434005370892",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Eating-Mediterranean-Health-Tip-Flier-Spanish.pdf",
+   "pages": 1,
+   "words": 524,
+   "shingles": 519,
+   "tables": 0,
+   "shingle_hash": "43b10bf962dbce08",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Eating-with-Diabetes-Health-Tip-Flier-SP.pdf",
+   "pages": 2,
+   "words": 564,
+   "shingles": 525,
+   "tables": 0,
+   "shingle_hash": "15e290830eabf46c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Eating-with-Diabetes-Health-Tip-Flier.pdf",
+   "pages": 2,
+   "words": 424,
+   "shingles": 397,
+   "tables": 0,
+   "shingle_hash": "f2173992ba83ae70",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Flyer-Mens-Health-M57233-V.pdf",
+   "pages": 2,
+   "words": 920,
+   "shingles": 893,
+   "tables": 0,
+   "shingle_hash": "74b7bfb7c19f2ac0",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Flyer-Mens-Health-Spanish.pdf",
+   "pages": 2,
+   "words": 885,
+   "shingles": 782,
+   "tables": 0,
+   "shingle_hash": "007e34033e522f0a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/M57233-Alcohol-use-and-misuse-health-tip-flier.pdf",
+   "pages": 2,
+   "words": 819,
+   "shingles": 716,
+   "tables": 0,
+   "shingle_hash": "59f27cac8477afd2",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/M57233-Breathing-for-better-health-health-tip-flier.pdf",
+   "pages": 2,
+   "words": 437,
+   "shingles": 409,
+   "tables": 0,
+   "shingle_hash": "5a9212d2a582274a",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/M57233-Screen-time-and-brain-health-health-tip-flier.pdf",
+   "pages": 2,
+   "words": 632,
+   "shingles": 574,
+   "tables": 0,
+   "shingle_hash": "21d9109e593ef2bd",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Mindful-Eating-health-tipflier-En.pdf",
+   "pages": 1,
+   "words": 436,
+   "shingles": 431,
+   "tables": 0,
+   "shingle_hash": "d5cf3428dbfda2ae",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/2025-CO-Gender-affirming-Therapy-Flyer.pdf",
+   "pages": 4,
+   "words": 613,
+   "shingles": 520,
+   "tables": 0,
+   "shingle_hash": "85b594df15c30a29",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/2026-CO-Gender-affirming-Therapy-Flyer.pdf",
+   "pages": 4,
+   "words": 592,
+   "shingles": 499,
+   "tables": 0,
+   "shingle_hash": "e5660d59e2f09476",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/Copay-Card-Solutions-Accumulator-Benefit-Flyer.pdf",
+   "pages": 1,
+   "words": 336,
+   "shingles": 311,
+   "tables": 0,
+   "shingle_hash": "10d4e8c96cd8d43e",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/chronic-condition-obesity-flier.pdf",
+   "pages": 2,
+   "words": 919,
+   "shingles": 907,
+   "tables": 0,
+   "shingle_hash": "f6f59f5f0d95b651",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/service-updates-detailed-ca-flier.pdf",
+   "pages": 2,
+   "words": 1161,
+   "shingles": 1157,
+   "tables": 0,
+   "shingle_hash": "fc28ddefc1983c3f",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/service-updates-uhc-fully-insured-customers-members-2-pg-flier.pdf",
+   "pages": 2,
+   "words": 908,
+   "shingles": 902,
+   "tables": 0,
+   "shingle_hash": "54fe95d9afbce07c",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-trustedadv-industry-snapshot-industrial-manufacturing-flier.pdf",
+   "pages": 2,
+   "words": 1185,
+   "shingles": 1180,
+   "tables": 0,
+   "shingle_hash": "045693f782a03cd9",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-wholeperson-chronic-condition-behavioral-health-flier.pdf",
+   "pages": 2,
+   "words": 958,
+   "shingles": 918,
+   "tables": 0,
+   "shingle_hash": "5ccfeb264cfbf20f",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-wholeperson-chronic-condition-cancer-flier.pdf",
+   "pages": 2,
+   "words": 1034,
+   "shingles": 1003,
+   "tables": 0,
+   "shingle_hash": "2814cffdcf98bdc3",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-wholeperson-chronic-condition-cardiovascular-disease-flier-lr.pdf",
+   "pages": 2,
+   "words": 955,
+   "shingles": 926,
+   "tables": 0,
+   "shingle_hash": "3e9f2ee47e19ffc6",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-wholeperson-chronic-condition-diabetes-flier-lr.pdf",
+   "pages": 2,
+   "words": 952,
+   "shingles": 942,
+   "tables": 0,
+   "shingle_hash": "509b27648da45993",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-wholeperson-chronic-condition-msk-flier-lr.pdf",
+   "pages": 2,
+   "words": 935,
+   "shingles": 928,
+   "tables": 0,
+   "shingle_hash": "f6692ddc7a3b6449",
+   "table_hash": null
+  }
+ ]
+}

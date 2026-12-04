@@ -1,0 +1,436 @@
+{
+ "pdfs": 47,
+ "errors": 0,
+ "duplicate_groups": 0,
+ "duplicates_removable": 0,
+ "by_signal": {
+  "tables": 0,
+  "shingles": 0
+ },
+ "groups": [],
+ "records": [
+  {
+   "path": "pdfs/www.healthfirstcolorado.com/wp-content/uploads/2020/05/Health-First-Colorado-Member-Handbook-Spanish.pdf",
+   "pages": 48,
+   "words": 11349,
+   "shingles": 9694,
+   "tables": 6,
+   "shingle_hash": "f502906d356c821b",
+   "table_hash": "e77eacfdb98ef8ae"
+  },
+  {
+   "path": "pdfs/www.healthfirstcolorado.com/wp-content/uploads/2020/05/Health-First-Colorado-Member-Handbook.pdf",
+   "pages": 48,
+   "words": 9390,
+   "shingles": 8313,
+   "tables": 6,
+   "shingle_hash": "d66367b13f6dde8c",
+   "table_hash": "8d34ff68cf9f1600"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/KS_LTC_Supplement.pdf",
+   "pages": 23,
+   "words": 4534,
+   "shingles": 4137,
+   "tables": 12,
+   "shingle_hash": "e8b62d9d5cf89d36",
+   "table_hash": "84bc164974714cb8"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/MO-Getting-Started-Guide-EN.pdf",
+   "pages": 10,
+   "words": 2095,
+   "shingles": 1924,
+   "tables": 1,
+   "shingle_hash": "98e8db91757b7804",
+   "table_hash": "634af847e5cd2fa3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/MS-CAN-Member-Handbook.pdf",
+   "pages": 88,
+   "words": 20071,
+   "shingles": 16634,
+   "tables": 18,
+   "shingle_hash": "78c5fb070045fabb",
+   "table_hash": "a603d5f0e3b22e80"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/NM-Medicaid-TurquoiseCare-Handbook-EN.pdf",
+   "pages": 148,
+   "words": 33986,
+   "shingles": 28936,
+   "tables": 64,
+   "shingle_hash": "f9a372fe7397f424",
+   "table_hash": "e115cf814f1fd7d6"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/TX-CHIP-Handbook-EN.pdf",
+   "pages": 96,
+   "words": 26005,
+   "shingles": 20664,
+   "tables": 16,
+   "shingle_hash": "5065056c011c5032",
+   "table_hash": "48a7401db15e1eb5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/KS_LTC_Supplement-ES.pdf",
+   "pages": 27,
+   "words": 6145,
+   "shingles": 5435,
+   "tables": 15,
+   "shingle_hash": "d63a821c52014170",
+   "table_hash": "20a3002b9567b621"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/MO-Getting-Started-Guide-ES.pdf",
+   "pages": 12,
+   "words": 2694,
+   "shingles": 2400,
+   "tables": 1,
+   "shingle_hash": "8d653b73efbbde12",
+   "table_hash": "fa69910c9fa3c0c5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/MS-CAN-Member-Handbook-ES.pdf",
+   "pages": 92,
+   "words": 25479,
+   "shingles": 19886,
+   "tables": 20,
+   "shingle_hash": "cf5c93618d6a917c",
+   "table_hash": "d0fd25c0f876a818"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/NM-Medicaid-TurquoiseCare-Handbook-ES.pdf",
+   "pages": 152,
+   "words": 44442,
+   "shingles": 35373,
+   "tables": 58,
+   "shingle_hash": "20550ef41145dd70",
+   "table_hash": "240bbbeb3fc5ff46"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/other/IN-Medicaid-Handbook-BUR.pdf",
+   "pages": 128,
+   "words": 4480,
+   "shingles": 3346,
+   "tables": 17,
+   "shingle_hash": "1b417ba753237d07",
+   "table_hash": "138612802b9ceaf0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/other/WA-BHSO-Handbook-UKR.pdf",
+   "pages": 68,
+   "words": 3841,
+   "shingles": 3010,
+   "tables": 8,
+   "shingle_hash": "7541169612476b44",
+   "table_hash": "1d7a1c05847f867d"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/MI-Getting-Started-Guide.pdf",
+   "pages": 12,
+   "words": 3100,
+   "shingles": 2949,
+   "tables": 3,
+   "shingle_hash": "0422c660fcaf6726",
+   "table_hash": "da4a7990842c6908"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NE-Getting-Started-Guide-EN.pdf",
+   "pages": 12,
+   "words": 2370,
+   "shingles": 2238,
+   "tables": 4,
+   "shingle_hash": "0644b00f49348de9",
+   "table_hash": "44eed17f0f39b31c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NE-Getting-Started-Guide-ES.pdf",
+   "pages": 12,
+   "words": 2914,
+   "shingles": 2673,
+   "tables": 2,
+   "shingle_hash": "b46b31900374d8d1",
+   "table_hash": "9b9400c81c3421db"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-EP1-Getting-Started-EN.pdf",
+   "pages": 9,
+   "words": 1550,
+   "shingles": 1411,
+   "tables": 3,
+   "shingle_hash": "7853b7c926c7d282",
+   "table_hash": "7058041a5fef1f13"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-EP1-Getting-Started-NA-AK.pdf",
+   "pages": 9,
+   "words": 1564,
+   "shingles": 1405,
+   "tables": 3,
+   "shingle_hash": "9cb0b7a45d8a5fe6",
+   "table_hash": "71abc0ee9305b36a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-EP2-Getting-Started-EN.pdf",
+   "pages": 9,
+   "words": 1571,
+   "shingles": 1435,
+   "tables": 3,
+   "shingle_hash": "bd41011ae828fc0d",
+   "table_hash": "77c5a2ea65e9c78b"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-EP2-Getting-Started-NA-AK.pdf",
+   "pages": 9,
+   "words": 1589,
+   "shingles": 1430,
+   "tables": 3,
+   "shingle_hash": "80a559abc0dcf05d",
+   "table_hash": "63994692508e1a42"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-EP3-Getting-Started-EN.pdf",
+   "pages": 9,
+   "words": 1557,
+   "shingles": 1426,
+   "tables": 3,
+   "shingle_hash": "6e3137186768be59",
+   "table_hash": "722b284eea479b6f"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-EP4-Getting-Started-EN.pdf",
+   "pages": 9,
+   "words": 1530,
+   "shingles": 1392,
+   "tables": 3,
+   "shingle_hash": "d81ed0e49a37594d",
+   "table_hash": "3e469183ae552ee0"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-Medicaid-Getting-Started-EN.pdf",
+   "pages": 9,
+   "words": 1762,
+   "shingles": 1595,
+   "tables": 2,
+   "shingle_hash": "6e13d583e0af9213",
+   "table_hash": "1f67f861d9a9100a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-Wellness4Me-Getting-Started-EN.pdf",
+   "pages": 9,
+   "words": 1877,
+   "shingles": 1700,
+   "tables": 2,
+   "shingle_hash": "e2454f6f33a1936f",
+   "table_hash": "984def7f65b5863a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-AHE-Getting-Started-Guide-EN.pdf",
+   "pages": 20,
+   "words": 4189,
+   "shingles": 3858,
+   "tables": 3,
+   "shingle_hash": "c9c86e923434ca87",
+   "table_hash": "f31b0dc2c5617e8a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-AHE-Getting-Started-Guide-ES.pdf",
+   "pages": 20,
+   "words": 5208,
+   "shingles": 4653,
+   "tables": 2,
+   "shingle_hash": "6dc6d921ddd223de",
+   "table_hash": "9ce60b596aa65012"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-BHSO-Getting-Started-Guide-CHI.pdf",
+   "pages": 16,
+   "words": 1457,
+   "shingles": 1322,
+   "tables": 1,
+   "shingle_hash": "f2cab2db6a9ac10d",
+   "table_hash": "0326375d11655acb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-BHSO-Getting-Started-Guide-EN.pdf",
+   "pages": 16,
+   "words": 4024,
+   "shingles": 3776,
+   "tables": 2,
+   "shingle_hash": "cfa703cb94e2437a",
+   "table_hash": "041c396574557406"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-BHSO-Getting-Started-Guide-ES.pdf",
+   "pages": 16,
+   "words": 4972,
+   "shingles": 4531,
+   "tables": 2,
+   "shingle_hash": "85827468578501e5",
+   "table_hash": "910e35a61b80c4a5"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-BHSO-Getting-Started-Guide-KO.pdf",
+   "pages": 16,
+   "words": 1503,
+   "shingles": 1366,
+   "tables": 2,
+   "shingle_hash": "570bda70feb1b771",
+   "table_hash": "4606b7afb9123643"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-BHSO-Getting-Started-Guide-RU.pdf",
+   "pages": 16,
+   "words": 1480,
+   "shingles": 1334,
+   "tables": 2,
+   "shingle_hash": "67f39b3128cadcd3",
+   "table_hash": "e32d8a9226e5f6cf"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-BHSO-Getting-Started-Guide-UKR.pdf",
+   "pages": 16,
+   "words": 1473,
+   "shingles": 1335,
+   "tables": 2,
+   "shingle_hash": "e1e07f5a64d3fc4d",
+   "table_hash": "431c33ca431fda59"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-BHSO-Getting-Started-Guide-VT.pdf",
+   "pages": 16,
+   "words": 8500,
+   "shingles": 6418,
+   "tables": 2,
+   "shingle_hash": "be5a1591068d2793",
+   "table_hash": "7ad795051fdff6f1"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-IMC-Getting-Started-Guide-CHI.pdf",
+   "pages": 20,
+   "words": 1633,
+   "shingles": 1460,
+   "tables": 2,
+   "shingle_hash": "b5a3ed92f762e0a3",
+   "table_hash": "80db9d1d90b13520"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-IMC-Getting-Started-Guide-EN.pdf",
+   "pages": 20,
+   "words": 4577,
+   "shingles": 4228,
+   "tables": 4,
+   "shingle_hash": "c28d73cd8e12b37e",
+   "table_hash": "d5e7662842cd91c3"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-IMC-Getting-Started-Guide-ES.pdf",
+   "pages": 20,
+   "words": 5774,
+   "shingles": 5201,
+   "tables": 3,
+   "shingle_hash": "324d2ddd2ce991c5",
+   "table_hash": "18bad57f2d6b790a"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-IMC-Getting-Started-Guide-KO.pdf",
+   "pages": 20,
+   "words": 1672,
+   "shingles": 1506,
+   "tables": 3,
+   "shingle_hash": "1e198f8b3f44a4c2",
+   "table_hash": "36beac8e3ff8d750"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-IMC-Getting-Started-Guide-RU.pdf",
+   "pages": 20,
+   "words": 1674,
+   "shingles": 1499,
+   "tables": 3,
+   "shingle_hash": "2d97921e4491c098",
+   "table_hash": "57249c7c035bf2cb"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-IMC-Getting-Started-Guide-UKR.pdf",
+   "pages": 20,
+   "words": 1662,
+   "shingles": 1494,
+   "tables": 3,
+   "shingle_hash": "5cfdbfc868924b8a",
+   "table_hash": "8fb02c2411b9f896"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-IMC-Getting-Started-Guide-VT.pdf",
+   "pages": 20,
+   "words": 9701,
+   "shingles": 7350,
+   "tables": 3,
+   "shingle_hash": "87b17c58b911b5aa",
+   "table_hash": "2d2971aeb2296ab8"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/IN-Medicaid-Getting-Started-EN.pdf",
+   "pages": 8,
+   "words": 1732,
+   "shingles": 1657,
+   "tables": 3,
+   "shingle_hash": "ba9c8c89caac3536",
+   "table_hash": "175b8e86ba0d8c2c"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/IN-Medicaid-Getting-Started-ES.pdf",
+   "pages": 8,
+   "words": 2102,
+   "shingles": 1963,
+   "tables": 3,
+   "shingle_hash": "f09f85b32a9e4ad4",
+   "table_hash": "cc318200cabc3743"
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/IN-Pathways-Getting-Started-BUR.pdf",
+   "pages": 15,
+   "words": 293,
+   "shingles": 246,
+   "tables": 0,
+   "shingle_hash": "c60f566715b3ee44",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/IN-Pathways-Getting-Started-EN.pdf",
+   "pages": 12,
+   "words": 2418,
+   "shingles": 2334,
+   "tables": 0,
+   "shingle_hash": "e60675b4b8e8a1a5",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/IN-Pathways-Getting-Started-ES.pdf",
+   "pages": 12,
+   "words": 2983,
+   "shingles": 2803,
+   "tables": 0,
+   "shingle_hash": "8588368ba2bc253d",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/How_to_Use_HSA_UHC_07142026-HSA-handbook.pdf",
+   "pages": 16,
+   "words": 5011,
+   "shingles": 4909,
+   "tables": 0,
+   "shingle_hash": "05bb72c3d64cdee2",
+   "table_hash": null
+  },
+  {
+   "path": "pdfs/www.uhc.com/medicare/content/dam/MRD/documents/medicare-education/en/getting-started.pdf",
+   "pages": 32,
+   "words": 6044,
+   "shingles": 5715,
+   "tables": 3,
+   "shingle_hash": "54c30ceb16eeebcb",
+   "table_hash": "ee053d4f23b76466"
+  }
+ ]
+}

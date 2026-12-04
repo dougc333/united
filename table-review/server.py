@@ -48,7 +48,7 @@ def layout_info(source: str) -> dict | None:
         _LAY["by_path"] = {r["path"]: r for r in json.loads(LAYOUTS.read_text())}
         _LAY["mtime"] = LAYOUTS.stat().st_mtime
     r = _LAY["by_path"].get(source)
-    return {"layout": r["layout"], "two_col_pages": r["two_col_pages"], "sampled": r["sampled_pages"]} if r else None
+    return {"layout": r["layout"], "two_col_pages": r["two_col_pages"], "pages": r["pages"], "scan": r.get("scan", "sampled")} if r else None
 
 
 def key(group: str, pdf: str, page: int) -> str:
