@@ -1,0 +1,20 @@
+{
+ "document_id": "Health-Tip-Womens-Health",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Womens-Health.pdf",
+ "updated_at": "2026-12-02T02:30:41+00:00",
+ "source_sha256": "8e4b2e4e82e49bcd1578f089936ee02b461f803d6b06ead9c18234836613375f",
+ "harness_sha256": "5b8544f8a2249f9d4e5cae2b3467e9b3c5306fdc74edffefbd543d8a65d5bc06",
+ "spec_sha256": "b4f65651e4e746c4ef304090fd45860d33144b5ed9dbc5e8f19f3c13c3d1ea9d",
+ "pages": {
+  "1": {
+   "hash": "b0e29e7de278f155",
+   "approved_at": "2026-12-02T02:30:39.550Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "a67953df0949108a",
+   "approved_at": "2026-12-02T02:30:39.550Z",
+   "reviewer": null
+  }
+ }
+}

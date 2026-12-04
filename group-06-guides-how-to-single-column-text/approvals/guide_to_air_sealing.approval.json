@@ -1,0 +1,20 @@
+{
+ "document_id": "guide_to_air_sealing",
+ "source": "pdfs/www.energy.gov/sites/prod/files/guide_to_air_sealing.pdf",
+ "updated_at": "2026-12-02T02:30:39+00:00",
+ "source_sha256": "96c7d22490dfccbb20468eef300d00b7cdb19c3ef9128af8bc4c5706af2ffa26",
+ "harness_sha256": "5b8544f8a2249f9d4e5cae2b3467e9b3c5306fdc74edffefbd543d8a65d5bc06",
+ "spec_sha256": "ee6d6c4255c9351caaea2360beca5cb4b854ad971ca033494ff711877ced28cf",
+ "pages": {
+  "1": {
+   "hash": "45a3b10817164521",
+   "approved_at": "2026-12-02T02:30:39.549Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "4a6789f49ccbaa9d",
+   "approved_at": "2026-12-02T02:30:39.549Z",
+   "reviewer": null
+  }
+ }
+}

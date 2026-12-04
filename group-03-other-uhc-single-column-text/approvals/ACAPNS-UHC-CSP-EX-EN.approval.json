@@ -1,0 +1,25 @@
+{
+ "document_id": "ACAPNS-UHC-CSP-EX-EN",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/npp/ACAPNS-UHC-CSP-EX-EN.pdf",
+ "updated_at": "2026-12-02T01:51:34+00:00",
+ "source_sha256": "def7946fadbb64595e65178c9744b38d313c291a09ae9f7eba27ddf95c08afbf",
+ "harness_sha256": "08ae0ee1f52b0f3d60ab10f50943983cde4f5eb5237c16d02d862b046f4f7f97",
+ "spec_sha256": "1d1bd624019fb4737eb6a856c83ecf1894fb06aee573eb5b604864b6e9b0939d",
+ "pages": {
+  "1": {
+   "hash": "2ac5aa3d587502f4",
+   "approved_at": "2026-12-02T01:51:30.926Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "4b67ee9f19e7f7a7",
+   "approved_at": "2026-12-02T01:51:30.926Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "6764c681b26ce608",
+   "approved_at": "2026-12-02T01:51:30.926Z",
+   "reviewer": null
+  }
+ }
+}

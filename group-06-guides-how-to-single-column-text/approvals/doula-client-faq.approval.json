@@ -1,0 +1,20 @@
+{
+ "document_id": "doula-client-faq",
+ "source": "pdfs/www.hca.wa.gov/assets/free-or-low-cost/doula-client-faq.pdf",
+ "updated_at": "2026-12-02T02:30:39+00:00",
+ "source_sha256": "d02b3606415b462cb56b0a9fdfebe3f8121f96aff914644b69d56e4d608f0374",
+ "harness_sha256": "5b8544f8a2249f9d4e5cae2b3467e9b3c5306fdc74edffefbd543d8a65d5bc06",
+ "spec_sha256": "6f09bc0eca8e5cbed40c735cfab66d26fc26242b97bfbcf8e4fa10ec42dcbb04",
+ "pages": {
+  "1": {
+   "hash": "78e0e76036afbe40",
+   "approved_at": "2026-12-02T02:30:39.549Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "26559318c749dc60",
+   "approved_at": "2026-12-02T02:30:39.549Z",
+   "reviewer": null
+  }
+ }
+}

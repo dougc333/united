@@ -1,0 +1,35 @@
+{
+ "document_id": "NPP-UHC-CS-Medical-EN",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/npp/NPP-UHC-CS-Medical-EN.pdf",
+ "updated_at": "2026-12-02T01:51:34+00:00",
+ "source_sha256": "5a5d5689e644cad3870d567e113ebde676a844ecef8c29ee6952cc6a7e208049",
+ "harness_sha256": "08ae0ee1f52b0f3d60ab10f50943983cde4f5eb5237c16d02d862b046f4f7f97",
+ "spec_sha256": "2f8fdb82e283e3251bb2030b0de6c93d489249257f7648c0244417af96163efa",
+ "pages": {
+  "1": {
+   "hash": "b15f2e747795d068",
+   "approved_at": "2026-12-02T01:51:30.926Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "dbc9573775056641",
+   "approved_at": "2026-12-02T01:51:30.926Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "6acc9bef71f41c36",
+   "approved_at": "2026-12-02T01:51:30.926Z",
+   "reviewer": null
+  },
+  "4": {
+   "hash": "e3fdf42d179afb14",
+   "approved_at": "2026-12-02T01:51:30.926Z",
+   "reviewer": null
+  },
+  "5": {
+   "hash": "fabc600f1ec5af51",
+   "approved_at": "2026-12-02T01:51:30.926Z",
+   "reviewer": null
+  }
+ }
+}

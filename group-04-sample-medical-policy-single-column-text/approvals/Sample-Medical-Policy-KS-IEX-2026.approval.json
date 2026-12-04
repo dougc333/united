@@ -1,0 +1,660 @@
+{
+ "document_id": "Sample-Medical-Policy-KS-IEX-2026",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-KS-IEX-2026.pdf",
+ "updated_at": "2026-12-02T02:28:38+00:00",
+ "source_sha256": "7eb955d458b61b205f368c4939b31ee34b40050a28f0dfb503cdec336c95146c",
+ "harness_sha256": "59e085883b03704d1f3ca6e68183c13d784b177fecf66f15069b1dca71560c17",
+ "spec_sha256": "5400dfe24a202e3e479118f2b53a713d1b2cb96a11e386c42ee78534d42cdeb7",
+ "pages": {
+  "1": {
+   "hash": "16e38ab004696f53",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "274529701887d816",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "4afd1c3660eb9db7",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "4": {
+   "hash": "3013ea9a6bd52421",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "5": {
+   "hash": "4495818db194e5da",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "6": {
+   "hash": "3f1579f0d57cec1a",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "7": {
+   "hash": "6612aba87b953f5f",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "8": {
+   "hash": "ad9881f37a75e819",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "9": {
+   "hash": "b797e472af9c5ffb",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "10": {
+   "hash": "b5e99a453f796d14",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "11": {
+   "hash": "9082c4c149784722",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "12": {
+   "hash": "5778c06b3c6b96e5",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "13": {
+   "hash": "074f88191f69a3b4",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "14": {
+   "hash": "c8b99101ab60cafa",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "15": {
+   "hash": "4563623de10b1d04",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "16": {
+   "hash": "46eca097213c64de",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "17": {
+   "hash": "983568bb15c3f3f7",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "18": {
+   "hash": "6ae4146648e57f6a",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "19": {
+   "hash": "2646cf42f9952af4",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "20": {
+   "hash": "f270f06b05200dd9",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "21": {
+   "hash": "434916d4b5a32ee4",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "22": {
+   "hash": "3ccfd609db6efc88",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "23": {
+   "hash": "823910af327f51f0",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "24": {
+   "hash": "e3170b88814c67c8",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "25": {
+   "hash": "bbf961b18efc51b8",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "26": {
+   "hash": "69e1ebc834e6f803",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "27": {
+   "hash": "8f8deaaca67d4ba5",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "28": {
+   "hash": "3b5ab46568966343",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "29": {
+   "hash": "893420ecaecb05ca",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "30": {
+   "hash": "78a8f8d995239424",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "31": {
+   "hash": "eb34b86a4ff9a4d8",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "32": {
+   "hash": "fbf18066779bad92",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "33": {
+   "hash": "d28cc4de071e5304",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "34": {
+   "hash": "fdb6bbf9bc7533e2",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "35": {
+   "hash": "cfc1ab00643518b7",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "36": {
+   "hash": "10203814a2901e4b",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "37": {
+   "hash": "38ef514daacdff73",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "38": {
+   "hash": "b717a95a406ccb3f",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "39": {
+   "hash": "65b4cfa9454ca062",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "40": {
+   "hash": "4812699ce408ebcf",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "41": {
+   "hash": "1847745601b14618",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "42": {
+   "hash": "1f7c52a5ea5790ad",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "43": {
+   "hash": "06c6a1a5f3f83537",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "44": {
+   "hash": "da947117495ddb92",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "45": {
+   "hash": "6ffa88bc8719e34c",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "46": {
+   "hash": "6e3eb5690db4fbd0",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "47": {
+   "hash": "8c437e290debc629",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "48": {
+   "hash": "1817ebd368e98d63",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "49": {
+   "hash": "508ad4910469971f",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "50": {
+   "hash": "122aaeb90b918024",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "51": {
+   "hash": "12a0edc1efbf12e0",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "52": {
+   "hash": "ea82fac44cb7c410",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "53": {
+   "hash": "89dc090f45153c0f",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "54": {
+   "hash": "082f0075d0c35ab6",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "55": {
+   "hash": "3b832e6c20e5a293",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "56": {
+   "hash": "7d72e003309c94c1",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "57": {
+   "hash": "2aff1376dcbb9dc3",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "58": {
+   "hash": "91ded6ac7bc62984",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "59": {
+   "hash": "5105a9bbc7ded142",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "60": {
+   "hash": "5753eb565d64b305",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "61": {
+   "hash": "2d93e15b18edb726",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "62": {
+   "hash": "fd8d0652be5b869f",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "63": {
+   "hash": "f1aa79b5f7413d6d",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "64": {
+   "hash": "e73ae350d42315b0",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "65": {
+   "hash": "37fdff4a4d8a13ca",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "66": {
+   "hash": "c114bc0c19288d75",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "67": {
+   "hash": "6cb9f60b28a4b2ff",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "68": {
+   "hash": "aa2864a893bd5739",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "69": {
+   "hash": "37e82521f1610126",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "70": {
+   "hash": "e9f31826c73f3e00",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "71": {
+   "hash": "df4a2950051fb2f9",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "72": {
+   "hash": "9094ba05ed302601",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "73": {
+   "hash": "d9a22eab3d54332d",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "74": {
+   "hash": "452dff64b42ef9f3",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "75": {
+   "hash": "5060f9e6f683a944",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "76": {
+   "hash": "a7244ec69816d7c6",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "77": {
+   "hash": "bc71123ab8efcf35",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "78": {
+   "hash": "b3c6ce0ec319f2bd",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "79": {
+   "hash": "3e74204d7a1acfd5",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "80": {
+   "hash": "86a8bc985acc712f",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "81": {
+   "hash": "bd23cee035c77d56",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "82": {
+   "hash": "6863adb2644a8bb4",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "83": {
+   "hash": "c53886eb5d499d00",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "84": {
+   "hash": "22e1438f2d220037",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "85": {
+   "hash": "4bd0228b7e8764e8",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "86": {
+   "hash": "8cbc25472575cecb",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "87": {
+   "hash": "cb90f2ddcf0691e5",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "88": {
+   "hash": "999766bb69ba59bc",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "89": {
+   "hash": "cac0b55457c8a6de",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "90": {
+   "hash": "3b56719c1797e929",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "91": {
+   "hash": "c27b31c530026f40",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "92": {
+   "hash": "90ae6a516a9c312e",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "93": {
+   "hash": "9842035b0ad17a35",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "94": {
+   "hash": "b276b39ea9000064",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "95": {
+   "hash": "ebc81e89efc24ff0",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "96": {
+   "hash": "da14d47a353bd24c",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "97": {
+   "hash": "03db2f0371e60e00",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "98": {
+   "hash": "30063de3cc1897ce",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "99": {
+   "hash": "c65868c15b008e5d",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "100": {
+   "hash": "babf9f5c77a2a539",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "101": {
+   "hash": "63e1ade70cafee52",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "102": {
+   "hash": "3a0134a6e4b8f7f8",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "103": {
+   "hash": "a132f1177a263d96",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "104": {
+   "hash": "c44c456eac37e0c6",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "105": {
+   "hash": "16042bac045c698a",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "106": {
+   "hash": "cc37aaa44afbb8b2",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "107": {
+   "hash": "94ce6c501ccada57",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "108": {
+   "hash": "eff2106207d505ab",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "109": {
+   "hash": "0cdaea5abd7c6256",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "110": {
+   "hash": "285b5f83f5cd37a9",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "111": {
+   "hash": "872877cba8d2ad5d",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "112": {
+   "hash": "9d818b45d5dc0fad",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "113": {
+   "hash": "09428df9f917207e",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "114": {
+   "hash": "2fc019484d8e4c50",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "115": {
+   "hash": "9c05e29748dbc35f",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "116": {
+   "hash": "c4b8ded5abbedb14",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "117": {
+   "hash": "9a4b7ac0ab90440f",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "118": {
+   "hash": "f8a0e1ced9bf6f82",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "119": {
+   "hash": "5bc845ee96404f49",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "120": {
+   "hash": "535b4665f68f8a58",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "121": {
+   "hash": "6115cdac3633b726",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "122": {
+   "hash": "686b74988a8647dd",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "123": {
+   "hash": "2ad8526e2f10d76a",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "124": {
+   "hash": "79b6a5ace8ff011e",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "125": {
+   "hash": "20a0ac25ab20bf7d",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "126": {
+   "hash": "99e4bcfc743af519",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "127": {
+   "hash": "6e721150606e1fd0",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "128": {
+   "hash": "de23b85d45d01592",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "129": {
+   "hash": "399cdc07f24e31b4",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  },
+  "130": {
+   "hash": "1dff407de75e6ef9",
+   "approved_at": "2026-12-02T02:28:35.081Z",
+   "reviewer": null
+  }
+ }
+}

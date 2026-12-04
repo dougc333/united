@@ -4,6 +4,14 @@ const get = (u) => fetch(u).then(r => r.ok ? r.json() : Promise.reject(r))
 const post = (u, body) => fetch(u, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)}).then(r => r.json())
 const api = (g, s = '') => `/api/review/${encodeURIComponent(g)}${s}`
 
+async function downloadJson(url, filename) {
+  const r = await fetch(url)
+  if (!r.ok) throw new Error((await r.json()).detail || `Export failed (${r.status})`)
+  const href = URL.createObjectURL(new Blob([JSON.stringify(await r.json(), null, 2)], {type: 'application/json'}))
+  Object.assign(document.createElement('a'), {href, download: filename}).click()
+  setTimeout(() => URL.revokeObjectURL(href), 0)
+}
+
 const FLAG_TYPES = ['Missing text', 'Extra text', 'Wrong order', 'Wrong heading or list', 'Wrong formatting', 'Link or image', 'Table or columns', 'Other']
 const rid = () => 'f' + Math.random().toString(36).slice(2, 12)
 
@@ -14,10 +22,35 @@ export default function Review() {
   const [filter, setFilter] = useState({q: '', status: 'all', harness: 'all'})
   const [doc, setDoc] = useState(null)       // selected document id
   const [reviewer, setReviewer] = useState(localStorage.getItem('rv-reviewer') || '')
+  const [mode, setMode] = useState('single')
+  const [revision, setRevision] = useState(0)
+  const importRef = useRef(null)
   useEffect(() => { get('/api/categories').then(c => { setCats(c); if (!group && c[0]) setGroup(c[0].id) }) }, [])
   const loadDocs = useCallback(() => group && get(api(group, '/docs')).then(setDocs).catch(() => setDocs([])), [group])
   useEffect(() => { localStorage.setItem('rv-group', group); setDoc(null); loadDocs() }, [group])
   useEffect(() => localStorage.setItem('rv-reviewer', reviewer), [reviewer])
+
+  const refreshAll = useCallback(() => { setRevision(r => r + 1); return loadDocs() }, [loadDocs])
+  const approveGroup = async (approve) => {
+    if (!confirm(`${approve ? 'Approve' : 'Unapprove'} every approvable page in this group?`)) return
+    await post(api(group, '/approve'), {approve, reviewer})
+    await refreshAll()
+  }
+  const importApprovals = async (event) => {
+    const file = event.target.files && event.target.files[0]
+    event.target.value = ''
+    if (!file) return
+    try {
+      const payload = JSON.parse(await file.text())
+      if (!Array.isArray(payload.approvals)) throw new Error('The file has no approvals array.')
+      if (!confirm(`Import ${payload.approvals.length} approval records into this group?`)) return
+      const result = await post(api(group, '/approvals/import'), payload)
+      await refreshAll()
+      alert(`Imported approvals for ${result.documents_imported} document(s).`)
+    } catch (error) {
+      alert(`Approval import failed: ${error.message}`)
+    }
+  }
 
   const shown = docs.filter(d => (filter.status === 'all' || d.status === filter.status) &&
     (filter.harness === 'all' || d.harness === filter.harness) && d.id.toLowerCase().includes(filter.q.toLowerCase()))
@@ -35,13 +68,43 @@ export default function Review() {
           {['all', 'pass', 'fail'].map(s => <option key={s}>{s}</option>)}</select>
       </div>
       <input placeholder="reviewer (optional)" value={reviewer} onChange={e => setReviewer(e.target.value)} />
-      <div className="list">{shown.map(d => <div key={d.id} className={'item' + (d.id === doc ? ' sel' : '')} onClick={() => setDoc(d.id)}>
+      <div className="legacy-tools">
+        <div className="row"><button onClick={() => approveGroup(true)}>Approve group</button><button onClick={() => approveGroup(false)}>Unapprove group</button></div>
+        <div className="row"><button onClick={() => downloadJson(api(group, '/approvals/export'), `${group}-approvals.json`).catch(e => alert(e.message))}>Export approvals</button>
+          <button onClick={() => importRef.current.click()}>Import approvals</button></div>
+        <button onClick={() => downloadJson(api(group, '/flags/export'), `${group}-flags.json`).catch(e => alert(e.message))}>Export flags</button>
+        <input ref={importRef} type="file" accept="application/json" hidden onChange={importApprovals} />
+      </div>
+      <div className="row viewmode"><button className={mode === 'single' ? 'on' : ''} onClick={() => setMode('single')}>Single document</button>
+        <button className={mode === 'expanded' ? 'on' : ''} onClick={() => setMode('expanded')}>Expandable all</button></div>
+      <div className="list">{shown.map(d => <div key={d.id} className={'item' + (d.id === doc && mode === 'single' ? ' sel' : '')} onClick={() => { setDoc(d.id); setMode('single') }}>
         <span className={'dot ' + d.harness} title={`harness ${d.harness}`} />
         <span className="name">{d.id}</span>
         <span className="cnt">{d.open_flags > 0 && <b className="warn">⚑{d.open_flags} </b>}{d.approved}/{d.approvable}{d.stale > 0 && <b className="warn"> stale {d.stale}</b>}</span></div>)}</div>
     </aside>
-    <main>{doc ? <DocView key={group + doc} group={group} id={doc} reviewer={reviewer} onChange={loadDocs} />
-      : <p className="dim">Pick a document. Left: the PDF page; right: the extracted HTML. Approvals are saved per document in <code>approvals/</code> and only count while the page's HTML is unchanged.</p>}</main>
+    <main>{mode === 'expanded'
+      ? <ExpandedReview key={group} group={group} docs={shown} reviewer={reviewer} revision={revision} onChange={loadDocs} />
+      : doc ? <DocView key={group + doc + revision} group={group} id={doc} reviewer={reviewer} onChange={loadDocs} />
+        : <p className="dim">Pick a document. Left: the PDF page; right: the extracted HTML. Approvals are saved per document in <code>approvals/</code> and only count while the page's HTML is unchanged.</p>}</main>
+  </div>
+}
+
+function ExpandedReview({group, docs, reviewer, revision, onChange}) {
+  const [open, setOpen] = useState(new Set())
+  const toggle = (id) => setOpen(current => {
+    const next = new Set(current)
+    next.has(id) ? next.delete(id) : next.add(id)
+    return next
+  })
+  return <div className="expanded-review">
+    <div className="bar2 sticky-tools"><b>{docs.length} matching documents</b><span className="push" />
+      <button onClick={() => setOpen(new Set(docs.map(d => d.id)))}>Expand all</button>
+      <button onClick={() => setOpen(new Set())}>Collapse all</button></div>
+    {docs.map(d => <section className="expanded-doc" key={d.id}>
+      <button className="expanded-head" onClick={() => toggle(d.id)}><span>{open.has(d.id) ? '▼' : '▶'} {d.id}</span>
+        <span>{d.open_flags > 0 && `⚑${d.open_flags} · `}{d.approved}/{d.approvable} approved · harness {d.harness}</span></button>
+      {open.has(d.id) && <DocView key={group + d.id + revision} group={group} id={d.id} reviewer={reviewer} onChange={onChange} hotkeys={false} />}
+    </section>)}
   </div>
 }
 
@@ -121,7 +184,7 @@ function Zoom({z, setZ, fit}) {
     <button onClick={() => setZ(fit)} title="fit to width">fit</button></span>
 }
 
-function DocView({group, id, reviewer, onChange}) {
+function DocView({group, id, reviewer, onChange, hotkeys = true}) {
   const [d, setD] = useState(null)
   const [page, setPage] = useState(1)
   const [flags, setFlags] = useState([])
@@ -138,6 +201,7 @@ function DocView({group, id, reviewer, onChange}) {
   useEffect(() => { setDiag(null); setIfr(null); if (d) get(api(group, `/docs/${encodeURIComponent(id)}/pages/${page}/diagnose`)).then(setDiag).catch(() => setDiag({available: false})) }, [page, d && d.id])
   const act = (pages, approve) => post(api(group, `/docs/${encodeURIComponent(id)}/approve`), {pages, approve, reviewer}).then(() => { load(); onChange() })
   useEffect(() => {
+    if (!hotkeys) return undefined
     const k = e => { if (['INPUT', 'SELECT', 'TEXTAREA'].includes(e.target.tagName)) return
       if (e.key === 'ArrowRight' || e.key === 'j') setPage(p => Math.min(p + 1, d ? d.pages.length : p))
       if (e.key === 'ArrowLeft' || e.key === 'k') setPage(p => Math.max(p - 1, 1))
@@ -149,7 +213,7 @@ function DocView({group, id, reviewer, onChange}) {
     const doc = frame.current && frame.current.contentDocument; if (!doc) return
     doc.body.style.margin = '0'
     if (!doc.getElementById('herr-css')) { const st = doc.createElement('style'); st.id = 'herr-css'
-      st.textContent = 'mark.herr{color:inherit;border-radius:2px}mark.herr.extra{background:#ffd7b5;outline:1px solid #d9730d}mark.herr.moved{background:#e9d8fd;outline:1px solid #8250df}'; doc.head.appendChild(st) }
+      st.textContent = 'mark.herr{color:inherit;border-radius:2px;background:rgba(207,34,46,.15);outline:2px solid #cf222e}mark.herr.moved{outline-style:dashed}'; doc.head.appendChild(st) }
     const size = () => setIfr({h: Math.max(doc.documentElement.scrollHeight, 200)})
     size(); if (window.ResizeObserver) new ResizeObserver(size).observe(doc.body)
   }
@@ -211,7 +275,7 @@ function DocView({group, id, reviewer, onChange}) {
         <button className={pg.approved ? 'on' : ''} onClick={() => act([page], !pg.approved)}>{pg.approved ? 'Unapprove (a)' : 'Approve (a)'}</button></>}
     </div>
     {bad && <div className="errbar"><b>Harness: this page did not pass.</b> {pg.errors.map((e, i) => <span key={i} className="mono"> {e.replace(/^p\d+: /, '')};</span>)}
-      {diag && diag.available && diag.missing.length > 0 && <span> Missing from HTML: <span className="mono">{diag.missing.slice(0, 25).join(' ')}{diag.missing.length > 25 ? ' …' : ''}</span> (orange boxes on the PDF).</span>}
+      {diag && diag.available && diag.missing.length > 0 && <span> Missing from HTML: <span className="mono">{diag.missing.slice(0, 25).join(' ')}{diag.missing.length > 25 ? ' …' : ''}</span> (red boxes on the PDF).</span>}
       {diag && diag.available && diag.html_marks.length > 0 && <span> Highlighted in the HTML: <mark className="herr extra">extra</mark> not in the PDF, <mark className="herr moved">moved</mark> out of order.</span>}</div>}
     {here.length > 0 && <div className="flags">{here.map((f, i) => <div key={f.id} className={'flagrow' + (f.id === sel ? ' sel' : '')} onClick={() => setSel(f.id)}>
       <b>⚑{i + 1}</b><span className="pill">{f.side === 'html' ? 'HTML' : 'PDF'}</span>
@@ -225,7 +289,7 @@ function DocView({group, id, reviewer, onChange}) {
           {d.flags_supported && <button className={draw === 'pdf' ? 'on' : ''} onClick={() => setDraw(draw === 'pdf' ? null : 'pdf')} title="Drag a box on the PDF page where something is wrong">{draw === 'pdf' ? 'Drag on the PDF…' : 'Box'}</button>}</div>
         <div className="imgscroll"><div className={'imgwrap' + (draw === 'pdf' ? ' drawing' : '')} style={{width: zl * 100 + '%'}} onMouseDown={down('pdf')} onMouseMove={move('pdf')} onMouseUp={up('pdf')} onMouseLeave={up('pdf')}>
           <img key={'i' + page} draggable={false} src={api(group, `/docs/${encodeURIComponent(id)}/pages/${page}/image`)} alt={`page ${page}`} />
-          {showErr && diag && diag.available && diag.pdf_marks.map((m, i) => <div key={'m' + i} className="fbox miss" title={`missing from HTML: ${m.text}`}
+          {showErr && diag && diag.available && diag.pdf_marks.map((m, i) => <div key={'m' + i} className={'fbox miss ' + (m.kind || 'missing')} title={`${m.kind === 'moved' ? 'out of order' : 'missing from HTML'}: ${m.text}`}
             style={{left: 100 * m.bbox[0] / pg.pw + '%', top: 100 * m.bbox[1] / pg.ph + '%', width: 100 * (m.bbox[2] - m.bbox[0]) / pg.pw + '%', height: 100 * (m.bbox[3] - m.bbox[1]) / pg.ph + '%'}} />)}
           {here.filter(f => f.side !== 'html').map(f => <div key={f.id} className={'fbox' + (f.resolved ? ' res' : '') + (f.id === sel ? ' sel' : '')} style={pbox(f)} onMouseDown={e => { e.stopPropagation(); setSel(f.id) }} />)}
           {drag && drag.side === 'pdf' && <div className="fbox sel" style={dragStyle} />}

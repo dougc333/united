@@ -1,0 +1,40 @@
+{
+ "document_id": "Disenrollment_Form_MA",
+ "source": "pdfs/www.uhc.com/medicare/content/dam/shared/documents/Disenrollment_Form_MA.pdf",
+ "updated_at": "2026-12-02T02:25:28+00:00",
+ "source_sha256": "8dde46ce3a1ccf6f2a073dae3758da5b098dda073842ec33d298720d1f0be816",
+ "harness_sha256": "7b381d2796e44f816fac22fa88edd0f037f81f0f38daefc47b7d2f9d1ba3b6a0",
+ "spec_sha256": "b712a4f09ccee7c59511669690148e27ab2fe8459aae71252b9fda9373a24097",
+ "pages": {
+  "1": {
+   "hash": "ae49aa17d0b96c39",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "38eefc31ce93ea77",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "34a4b08dc5364916",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  },
+  "4": {
+   "hash": "d3bbb55e0b78a87d",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  },
+  "5": {
+   "hash": "8cba6c8fd75071ee",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  },
+  "6": {
+   "hash": "227f6b6578820e2e",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  }
+ }
+}

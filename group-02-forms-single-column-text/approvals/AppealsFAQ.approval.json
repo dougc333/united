@@ -1,0 +1,25 @@
+{
+ "document_id": "AppealsFAQ",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthReform/PDF/Provisions/AppealsFAQ.pdf",
+ "updated_at": "2026-12-02T02:25:24+00:00",
+ "source_sha256": "f7bb855e35300e8372c3bb6878061e78dae21df654f858f820980be51d75bc93",
+ "harness_sha256": "7b381d2796e44f816fac22fa88edd0f037f81f0f38daefc47b7d2f9d1ba3b6a0",
+ "spec_sha256": "71c9b46f08778f135eac0a73ae76ec895dce21dae9c10c9cbf4576f5eef57923",
+ "pages": {
+  "1": {
+   "hash": "761764224759440f",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "268f0cd39ec37bc4",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "da45e89cca3cfbaf",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  }
+ }
+}

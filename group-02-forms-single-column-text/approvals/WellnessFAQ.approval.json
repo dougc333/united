@@ -1,0 +1,30 @@
+{
+ "document_id": "WellnessFAQ",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthReform/PDF/Provisions/WellnessFAQ.pdf",
+ "updated_at": "2026-12-02T02:25:25+00:00",
+ "source_sha256": "cddb9ec5c096f22dd2bb02d91f85a97b442ce892decd9612026636fc08866adc",
+ "harness_sha256": "7b381d2796e44f816fac22fa88edd0f037f81f0f38daefc47b7d2f9d1ba3b6a0",
+ "spec_sha256": "a5943de450e4703028aa663ce15833a43766660c5fd9e3ef4984d94fbd7fd526",
+ "pages": {
+  "1": {
+   "hash": "b98284eb9e50c3b9",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "0ea714c2fd40cc7d",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "08d0cf9e8e982f0f",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  },
+  "4": {
+   "hash": "5a7c630b74efc508",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  }
+ }
+}

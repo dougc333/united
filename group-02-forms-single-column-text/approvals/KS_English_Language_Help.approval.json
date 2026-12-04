@@ -1,0 +1,20 @@
+{
+ "document_id": "KS_English_Language_Help",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/KS_English_Language_Help.pdf",
+ "updated_at": "2026-12-02T02:25:13+00:00",
+ "source_sha256": "f0fb94fec125b75db8bb454ba1b9d057cc8fbea88968e76067de066beb451d77",
+ "harness_sha256": "7b381d2796e44f816fac22fa88edd0f037f81f0f38daefc47b7d2f9d1ba3b6a0",
+ "spec_sha256": "e83bd6d88d1b6dc972090c9de352556077de188d704d9a4280fa27d04c3fbbdb",
+ "pages": {
+  "1": {
+   "hash": "f9319a7aeed8e790",
+   "approved_at": "2026-12-02T02:25:07.118Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "4da132ee716a059e",
+   "approved_at": "2026-12-02T02:25:07.118Z",
+   "reviewer": null
+  }
+ }
+}

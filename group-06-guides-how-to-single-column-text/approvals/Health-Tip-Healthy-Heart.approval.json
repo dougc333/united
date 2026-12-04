@@ -1,0 +1,20 @@
+{
+ "document_id": "Health-Tip-Healthy-Heart",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Healthy-Heart.pdf",
+ "updated_at": "2026-12-02T02:30:40+00:00",
+ "source_sha256": "7cb088ff7987718c3c2863ee52eebc0134bcad0108a68502fe807d3f3a6c6ae4",
+ "harness_sha256": "5b8544f8a2249f9d4e5cae2b3467e9b3c5306fdc74edffefbd543d8a65d5bc06",
+ "spec_sha256": "f7e7cf80d5b033262baceb8fd1996f9357f1be8c4d07f6921eeeeb1f42117c1e",
+ "pages": {
+  "1": {
+   "hash": "10dc71de7ebf81ad",
+   "approved_at": "2026-12-02T02:30:39.550Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "0439771c2a544772",
+   "approved_at": "2026-12-02T02:30:39.550Z",
+   "reviewer": null
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "document_id": "oregon-broker-employer-fact-sheet",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/oregon-broker-employer-fact-sheet.pdf",
+ "updated_at": "2026-12-02T01:51:32+00:00",
+ "source_sha256": "eb5f472e0378c0001a9fbeefa4bf4d37ad9b24063d0eb3134c5eb8fd9983d19e",
+ "harness_sha256": "08ae0ee1f52b0f3d60ab10f50943983cde4f5eb5237c16d02d862b046f4f7f97",
+ "spec_sha256": "2442b45f44f9c31575008931a2e7fd514000282ec79d72732b6526fce7a183b9",
+ "pages": {
+  "1": {
+   "hash": "fe23a3ce1451ee36",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "d918e9a3d541325a",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "45a966da9045fcaa",
+   "approved_at": "2026-12-02T01:51:30.925Z",
+   "reviewer": null
+  }
+ }
+}

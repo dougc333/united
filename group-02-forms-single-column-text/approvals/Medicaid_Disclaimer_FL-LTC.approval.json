@@ -1,0 +1,25 @@
+{
+ "document_id": "Medicaid_Disclaimer_FL-LTC",
+ "source": "pdfs/www.uhc.com/communityplan/assets/campaigns/sect1557/Medicaid_Disclaimer_FL-LTC.pdf",
+ "updated_at": "2026-12-02T02:25:07+00:00",
+ "source_sha256": "7a1e5b15fd228133b76858466b88f824e0a2b006591c3d79dc1dcada72e537dc",
+ "harness_sha256": "7b381d2796e44f816fac22fa88edd0f037f81f0f38daefc47b7d2f9d1ba3b6a0",
+ "spec_sha256": "455494b313075299c6aeb8683e5632fc6c76bc6932294874aa94fd02a8f69ab9",
+ "pages": {
+  "1": {
+   "hash": "b65bc210780f4a10",
+   "approved_at": "2026-12-02T02:25:07.116Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "58ef0b97a96d8714",
+   "approved_at": "2026-12-02T02:25:07.116Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "38a0f759d7f122b7",
+   "approved_at": "2026-12-02T02:25:07.116Z",
+   "reviewer": null
+  }
+ }
+}

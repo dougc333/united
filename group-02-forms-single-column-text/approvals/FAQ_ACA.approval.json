@@ -1,0 +1,30 @@
+{
+ "document_id": "FAQ_ACA",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthReform/PDF/Provisions/FAQ_ACA.pdf",
+ "updated_at": "2026-12-02T02:25:24+00:00",
+ "source_sha256": "e0643ee73427a46fbf3f56d48ebb1fac1f9a1b8db046b6a2c2d3f57fd265f69f",
+ "harness_sha256": "7b381d2796e44f816fac22fa88edd0f037f81f0f38daefc47b7d2f9d1ba3b6a0",
+ "spec_sha256": "d8493ed4dc6dee36644a8330004f10f2b42a028c02c4a9d09016a6628cb00c74",
+ "pages": {
+  "1": {
+   "hash": "bb16ae232886f75b",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "574f853bfbfe13fd",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "d84e1cf118904b61",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  },
+  "4": {
+   "hash": "706822d26ca0b8bb",
+   "approved_at": "2026-12-02T02:25:07.121Z",
+   "reviewer": null
+  }
+ }
+}
