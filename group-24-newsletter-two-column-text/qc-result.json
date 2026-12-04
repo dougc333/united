@@ -1,26 +1,28 @@
 {
  "schema": "qc-result/1",
  "group": "group-24-newsletter-two-column-text",
- "generated_at": "2026-12-01T14:53:42+00:00",
- "base_built_at": "2026-12-01T14:53:42+00:00",
+ "generated_at": "2026-12-01T16:53:17+00:00",
+ "base_built_at": "2026-12-01T16:53:17+00:00",
  "harness": {
   "file": "src/harness_text.py",
-  "sha256": "1e6b52f117698f6b9ced758434015c0483b01c9c60cd2f093049e7585d8856df",
+  "sha256": "d95886b9bedd172ce5bcc0becc7592e2e0a54b973e1018924cf262e40f0df443",
   "pymupdf": "1.28.2",
   "python": "3.12.13"
  },
  "summary": {
   "documents": 728,
-  "pages": 6138,
-  "approvable_pages": 6138,
+  "pages": 6140,
+  "approvable_pages": 6140,
   "approved_pages": 0,
   "documents_approved": 0,
   "documents_partially_approved": 0,
   "documents_pending": 728,
-  "harness_pass": 628,
+  "harness_pass": 630,
   "flags_total": 0,
   "flags_open": 0,
-  "documents_with_open_flags": 0
+  "documents_with_open_flags": 0,
+  "page_continuation_boundaries": 3,
+  "documents_with_page_continuations": 2
  },
  "documents": [
   {
@@ -28311,93 +28313,73 @@
    }
   },
   {
-   "document_id": "TN-Chip-Newsletter-Fall-2024-EN",
-   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/winter/TN-Chip-Newsletter-Fall-2024-EN.pdf",
+   "document_id": "TN-CHIP-Newsletter-Fall-2024-EN__3ec90f",
+   "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/fall/TN-CHIP-Newsletter-Fall-2024-EN.pdf",
    "provenance": {
-    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/winter/TN-Chip-Newsletter-Fall-2024-EN.pdf",
+    "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/fall/TN-CHIP-Newsletter-Fall-2024-EN.pdf",
     "source_download_status": "downloaded",
-    "source_sha256": "b9be5dbf52a1d3ed847a735bc973142ac9da79397807942b0dd1fa370da1102d",
-    "source_bytes": 2328686,
-    "source_modified": "2026-09-20T22:37:42+00:00",
+    "source_sha256": "80c67fd0a97c36028adf19649323353e8244ed628bb43d0ea9b7f6dc7b502081",
+    "source_bytes": 1922471,
+    "source_modified": "2026-09-20T22:37:28+00:00",
     "pdf_metadata": {
      "producer": "Adobe PDF Library 17.0",
-     "creator": "Adobe InDesign 18.5 (Macintosh)",
-     "creationDate": "D:20240110145951-06'00'",
-     "modDate": "D:20240110152345-06'00'",
+     "creator": "Adobe InDesign 19.4 (Macintosh)",
+     "creationDate": "D:20240828101527-05'00'",
+     "modDate": "D:20240828101529-05'00'",
      "title": ""
     },
-    "pages": 9,
-    "harness_sha256": "1e6b52f117698f6b9ced758434015c0483b01c9c60cd2f093049e7585d8856df",
+    "pages": 11,
+    "harness_sha256": "d95886b9bedd172ce5bcc0becc7592e2e0a54b973e1018924cf262e40f0df443",
     "spec": {
-     "file": "specs/TN-Chip-Newsletter-Fall-2024-EN.json",
-     "sha256": "28bc4b4c2193ff48b49c6e910f26cc7d24ae8547c4d2973139e092db993a27e9",
+     "file": "specs/TN-CHIP-Newsletter-Fall-2024-EN__3ec90f.json",
+     "sha256": "fa2f2b82d8f8f8d02a252100f3e60a085af0a709970eb1174f9ccf47b0d6c299",
      "status": "draft-unreviewed"
     },
     "html": {
-     "file": "out/html/TN-Chip-Newsletter-Fall-2024-EN.html",
-     "sha256": "1fb27268232055e6c260805b2441f40e33c5e4fa226b2536a767319b4eacfa5c"
+     "file": "out/html/TN-CHIP-Newsletter-Fall-2024-EN__3ec90f.html",
+     "sha256": "e1e34185a68f02842ffd06097115aab1c906d5599b380560b27581436300334e"
     },
-    "processed_at": "2026-12-01T14:51:37+00:00",
+    "processed_at": "2026-12-01T16:53:09+00:00",
     "processing_time": {
-     "wall_s": 1.446,
-     "cpu_s": 1.325,
-     "parse_s": 0.669,
-     "render_s": 0.528,
-     "check_s": 0.248,
-     "pages": 9,
-     "s_per_page": 0.1606,
-     "recorded_at": "2026-12-01T14:46:56+00:00"
+     "wall_s": 0.826,
+     "cpu_s": 0.826,
+     "parse_s": 0.399,
+     "render_s": 0.26,
+     "check_s": 0.166,
+     "pages": 11,
+     "s_per_page": 0.0751,
+     "recorded_at": "2026-12-01T16:53:09+00:00"
     }
    },
    "harness_result": {
-    "status": "fail",
-    "errors": [
-     "page count 9 != spec 11",
-     "p1: furniture ['Brentwood, TN 37027', 'UNHC-112-TN-CHIP', '10 Cadillac Drive, Suite 200', 'CSTN24MD0167495_000', 'UnitedHealthcare Community Plan'] != spec ['Brentwood, TN 37027', '10 Cadillac Drive, Suite 200', 'CSTN24MD0167495_003', 'UnitedHealthcare Community Plan']",
-     "p1: watermark ['iStock.com/LightFieldStudios'] != spec []",
-     "p1: links [] != spec ['http://UHCDoctorChat.com']",
-     "p1: block count 11 != spec 12",
-     "p1: block 1 ['heading', 1, 'Health'] != spec ['heading', 4, 'UnitedHealthcare® Community Plan']",
-     "p2: furniture ['they can get coverage.', 'Continued on next page', '2 Health Talk'] != spec ['2']",
-     "p2: links ['http://tenncareconnect.tn.gov'] != spec ['http://myuhc.com/findflushot', 'http://uhc.com/staycovered']",
-     "p2: block count 15 != spec 20",
-     "p2: block 1 ['heading', 4, 'Your information'] != spec ['heading', 4, 'Health + wellness']",
-     "p3: furniture ['request. Please call Member Services toll-free at the phone number on Page 6 for a copy.', 'Winter 2024 3'] != spec ['3']",
-     "p3: links ['http://uhccommunityplan.com'] != spec []",
-     "p3: block count 17 != spec 9",
-     "p3: block 1 ['paragraph', 0, 'UnitedHealthcare UnitedHealthcare UnitedHealthcare HEDIS® 20'] != spec ['paragraph', 0, 'HealthTalk | Q4, 2024']",
-     "p4: furniture ['4 Health Talk'] != spec ['4']",
-     "p4: watermark ['iStock.com/monkeybusinessimages'] != spec []",
-     "p4: links ['http://sos.tn.gov/safeathome/guides/safe-at-home-useful-links-and-information'] != spec []",
-     "p4: column_regions 1 != spec 0",
-     "p4: block count 13 != spec 15",
-     "p4: block 1 ['heading', 4, 'Everyday life'] != spec ['heading', 4, 'Disease Management']"
-    ],
+    "status": "pass",
+    "errors": [],
     "min_word_recall": 0.9948,
     "min_word_precision": 0.9896,
     "min_word_order": 1.0,
-    "blocks": 155,
-    "images": 4,
+    "blocks": 169,
+    "images": 2,
     "ocr_pages": [],
     "blank_pages": [],
     "rtl_pages": [
-     7,
-     8
+     9,
+     10
     ],
     "two_column_pages": [
      1,
      2,
-     4,
      5,
-     6
+     6,
+     7,
+     8
     ],
     "character_metric_pages": [
-     7
+     9
     ]
    },
    "approval": {
     "status": "pending",
-    "approvable_pages": 9,
+    "approvable_pages": 11,
     "approved_pages": 0,
     "stale_pages": [],
     "unapproved_pages": [
@@ -28409,7 +28391,9 @@
      6,
      7,
      8,
-     9
+     9,
+     10,
+     11
     ],
     "pages_without_html_needing_ocr": [],
     "approval_file": null,
@@ -35673,7 +35657,7 @@
    }
   },
   {
-   "document_id": "TN-Chip-Newsletter-Fall-2024-EN",
+   "document_id": "TN-Chip-Newsletter-Fall-2024-EN__40b6ee",
    "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/winter/TN-Chip-Newsletter-Fall-2024-EN.pdf",
    "provenance": {
     "source_url": "https://www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/winter/TN-Chip-Newsletter-Fall-2024-EN.pdf",
@@ -35689,52 +35673,31 @@
      "title": ""
     },
     "pages": 9,
-    "harness_sha256": "1e6b52f117698f6b9ced758434015c0483b01c9c60cd2f093049e7585d8856df",
+    "harness_sha256": "d95886b9bedd172ce5bcc0becc7592e2e0a54b973e1018924cf262e40f0df443",
     "spec": {
-     "file": "specs/TN-Chip-Newsletter-Fall-2024-EN.json",
-     "sha256": "28bc4b4c2193ff48b49c6e910f26cc7d24ae8547c4d2973139e092db993a27e9",
+     "file": "specs/TN-Chip-Newsletter-Fall-2024-EN__40b6ee.json",
+     "sha256": "aa423c970bc8b7d8f98aa911c3d5b539348855132f188596203822a79dbdd7f0",
      "status": "draft-unreviewed"
     },
     "html": {
-     "file": "out/html/TN-Chip-Newsletter-Fall-2024-EN.html",
-     "sha256": "1fb27268232055e6c260805b2441f40e33c5e4fa226b2536a767319b4eacfa5c"
+     "file": "out/html/TN-Chip-Newsletter-Fall-2024-EN__40b6ee.html",
+     "sha256": "8f2a37d1a356dec47b8e45cc21a3f547594b79a56144a36eaca94c01a69aa615"
     },
-    "processed_at": "2026-12-01T14:51:37+00:00",
+    "processed_at": "2026-12-01T16:53:13+00:00",
     "processing_time": {
-     "wall_s": 1.446,
-     "cpu_s": 1.325,
-     "parse_s": 0.669,
-     "render_s": 0.528,
-     "check_s": 0.248,
+     "wall_s": 1.063,
+     "cpu_s": 1.061,
+     "parse_s": 0.48,
+     "render_s": 0.394,
+     "check_s": 0.188,
      "pages": 9,
-     "s_per_page": 0.1606,
-     "recorded_at": "2026-12-01T14:46:56+00:00"
+     "s_per_page": 0.1181,
+     "recorded_at": "2026-12-01T16:53:13+00:00"
     }
    },
    "harness_result": {
-    "status": "fail",
-    "errors": [
-     "page count 9 != spec 11",
-     "p1: furniture ['Brentwood, TN 37027', 'UNHC-112-TN-CHIP', '10 Cadillac Drive, Suite 200', 'CSTN24MD0167495_000', 'UnitedHealthcare Community Plan'] != spec ['Brentwood, TN 37027', '10 Cadillac Drive, Suite 200', 'CSTN24MD0167495_003', 'UnitedHealthcare Community Plan']",
-     "p1: watermark ['iStock.com/LightFieldStudios'] != spec []",
-     "p1: links [] != spec ['http://UHCDoctorChat.com']",
-     "p1: block count 11 != spec 12",
-     "p1: block 1 ['heading', 1, 'Health'] != spec ['heading', 4, 'UnitedHealthcare® Community Plan']",
-     "p2: furniture ['they can get coverage.', 'Continued on next page', '2 Health Talk'] != spec ['2']",
-     "p2: links ['http://tenncareconnect.tn.gov'] != spec ['http://myuhc.com/findflushot', 'http://uhc.com/staycovered']",
-     "p2: block count 15 != spec 20",
-     "p2: block 1 ['heading', 4, 'Your information'] != spec ['heading', 4, 'Health + wellness']",
-     "p3: furniture ['request. Please call Member Services toll-free at the phone number on Page 6 for a copy.', 'Winter 2024 3'] != spec ['3']",
-     "p3: links ['http://uhccommunityplan.com'] != spec []",
-     "p3: block count 17 != spec 9",
-     "p3: block 1 ['paragraph', 0, 'UnitedHealthcare UnitedHealthcare UnitedHealthcare HEDIS® 20'] != spec ['paragraph', 0, 'HealthTalk | Q4, 2024']",
-     "p4: furniture ['4 Health Talk'] != spec ['4']",
-     "p4: watermark ['iStock.com/monkeybusinessimages'] != spec []",
-     "p4: links ['http://sos.tn.gov/safeathome/guides/safe-at-home-useful-links-and-information'] != spec []",
-     "p4: column_regions 1 != spec 0",
-     "p4: block count 13 != spec 15",
-     "p4: block 1 ['heading', 4, 'Everyday life'] != spec ['heading', 4, 'Disease Management']"
-    ],
+    "status": "pass",
+    "errors": [],
     "min_word_recall": 0.9948,
     "min_word_precision": 0.9896,
     "min_word_order": 1.0,
@@ -68721,5 +68684,53 @@
     "pages_with_open_flags": []
    }
   }
- ]
+ ],
+ "page_continuations": {
+  "schema": "page-continuations/2",
+  "generated_at": "2026-12-01T17:28:54+00:00",
+  "detector": "src/detect_page_continuations.py",
+  "report": "../page-continuation.md",
+  "table_boundary_report": "../table-page-continuations.md",
+  "status": "deterministic-candidates-unreviewed",
+  "created_by": "ChatGPT",
+  "boundary_semantics": "N means page N may continue onto page N+1; ranges are inclusive boundary-page ranges",
+  "limitations": "Table blocks are not explicit in the current specs; table results require dense row structure plus integer evidence in a new-page heading and still require visual confirmation.",
+  "documents": [
+   {
+    "document_id": "IN-ABD-Newsletter-Spring-2025-BUR",
+    "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/IN-ABD-Newsletter-Spring-2025-BUR.pdf",
+    "source_file_url": "../pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/IN-ABD-Newsletter-Spring-2025-BUR.pdf",
+    "bullet_item_after_page_ranges": [
+     [
+      3,
+      3
+     ],
+     [
+      7,
+      7
+     ]
+    ],
+    "bullet_wrapped_indented_after_page_ranges": [],
+    "table_candidate_after_page_ranges": []
+   },
+   {
+    "document_id": "TN-CHIP-Newsletter-Winter-2026-EN",
+    "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/winter/TN-CHIP-Newsletter-Winter-2026-EN.pdf",
+    "source_file_url": "../pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/winter/TN-CHIP-Newsletter-Winter-2026-EN.pdf",
+    "bullet_item_after_page_ranges": [],
+    "bullet_wrapped_indented_after_page_ranges": [],
+    "table_candidate_after_page_ranges": [
+     [
+      7,
+      7
+     ]
+    ]
+   }
+  ],
+  "documents_with_candidates": 2,
+  "bullet_item_boundaries": 2,
+  "bullet_wrapped_boundaries": 0,
+  "table_boundaries": 1,
+  "unique_boundaries": 3
+ }
 }

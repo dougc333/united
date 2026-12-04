@@ -1,5 +1,7 @@
 # Group 26: provider directory: single-column text
 
+> **Generation notice:** ChatGPT restored/generated this bootstrap harness, document manifest, and draft page specifications on 2026-12-01. The specifications are `draft-unreviewed` artifacts derived from the harness output and require independent human approval; they are not ground truth.
+
 23 PDFs listed in `files.txt` (`files.csv` adds pages, size and complexity score), 35342 pages, group 26 of the ranked groups in
 `../similar_harness_spec.md` (single-column text). The harness is the group 6 single-column text reader; for multi-column or table-heavy layouts expect order or precision failures that need layout logic. No LLM is used.
 
