@@ -1,0 +1,85 @@
+"""Temporal workflow for table extraction (src/table), one run per set of groups.
+
+TableExtractionWorkflow(TableParams)
+  1. activity table_tasks   -> the PDFs with tables in the groups
+  2. per engine (pymupdf, then docling when engine == "both"): one extract_pdf activity per PDF, run in parallel
+     (PARALLEL[engine] at a time), 2 attempts each; a PDF that fails twice is counted and the run goes on
+  3. activity join_tables   -> join tables across page breaks, write table-extraction/index.csv (skipped if join=False or layout_only)
+  query  state   -> {phase, engine, total, done, tables, errors, skipped, failed, failures[<=20], started_at}
+  signal pause / resume (pauses between PDFs; running ones finish)
+Workflow id: united-tables-<engine>-<groups>.  Task queue: united-tables (temporal/table_worker.py).
+"""
+import asyncio
+from dataclasses import dataclass, field
+from datetime import timedelta
+
+from temporalio import workflow
+from temporalio.common import RetryPolicy
+
+with workflow.unsafe.imports_passed_through():
+    from table_activities import extract_pdf, join_tables, table_tasks
+
+QUEUE = "united-tables"
+PARALLEL = {"pymupdf": 6, "docling": 3, "mineru": 1}      # Docling loads models per process: keep it small
+TIMEOUT = {"pymupdf": timedelta(minutes=10), "docling": timedelta(minutes=90), "mineru": timedelta(hours=3)}
+
+
+@dataclass
+class TableParams:
+    groups: list[str] = field(default_factory=lambda: ["01", "02", "03", "04", "05"])   # group numbers
+    engine: str = "both"            # pymupdf | docling | mineru | both (= pymupdf then docling)
+    limit: int = 0                  # 0 = every PDF
+    force: bool = False             # redo PDFs that already have results
+    layout_only: bool = False       # Docling layout pass only
+    join: bool = True               # join tables across pages at the end
+
+
+@workflow.defn
+class TableExtractionWorkflow:
+    def __init__(self) -> None:
+        self.s = {"phase": "starting", "engine": "", "total": 0, "done": 0, "tables": 0, "errors": 0, "skipped": 0,
+                  "failed": 0, "failures": [], "started_at": None}
+        self.paused = False
+
+    @workflow.query
+    def state(self) -> dict:
+        return self.s
+
+    @workflow.signal
+    def pause(self) -> None:
+        self.paused = True
+
+    @workflow.signal
+    def resume(self) -> None:
+        self.paused = False
+
+    @workflow.run
+    async def run(self, p: TableParams) -> dict:
+        s = self.s
+        s["started_at"] = workflow.now().isoformat()
+        tasks = await workflow.execute_activity(table_tasks, args=[p.groups, p.limit], start_to_close_timeout=timedelta(minutes=2))
+        engines = ["pymupdf", "docling"] if p.engine == "both" else [p.engine]
+        for eng in engines:
+            s.update(phase=f"extracting ({eng})", engine=eng, total=len(tasks), done=0)
+            sem = asyncio.Semaphore(PARALLEL[eng])
+
+            async def one(t: dict) -> None:
+                async with sem:
+                    await workflow.wait_condition(lambda: not self.paused)
+                    try:
+                        r = await workflow.execute_activity(extract_pdf, args=[eng, t, p.force, p.layout_only],
+                                                            start_to_close_timeout=TIMEOUT[eng], retry_policy=RetryPolicy(maximum_attempts=2))
+                        s["tables"] += r["tables"]
+                        s["errors"] += r["errors"]
+                        s["skipped"] += r["skipped"]
+                    except Exception as e:  # noqa: BLE001 - failed twice: count it, keep going
+                        s["failed"] += 1
+                        if len(s["failures"]) < 20:
+                            s["failures"].append({"pdf": f"{t['group']}/{t['document_id']}", "engine": eng, "error": str(e)[:200]})
+                    s["done"] += 1
+            await asyncio.gather(*(one(t) for t in tasks))
+        if p.join and not p.layout_only:
+            s["phase"] = "joining pages"
+            await workflow.execute_activity(join_tables, args=[p.engine, p.limit], start_to_close_timeout=timedelta(minutes=30))
+        s["phase"] = "done"
+        return s

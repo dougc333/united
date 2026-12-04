@@ -1,0 +1,25 @@
+{
+ "document_id": "WPP-UHC-CSP-EX-EN",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/npp/WPP-UHC-CSP-EX-EN.pdf",
+ "updated_at": "2026-12-02T01:51:34+00:00",
+ "source_sha256": "af22bd8fdb3a2c42258777de729c2d817261d4f0565cc4e7edc57ff83f449a4a",
+ "harness_sha256": "08ae0ee1f52b0f3d60ab10f50943983cde4f5eb5237c16d02d862b046f4f7f97",
+ "spec_sha256": "838c84c51b7d4eb83c2d1b2a19020defbc36315b8a17ee101990ffa22d97cb3c",
+ "pages": {
+  "1": {
+   "hash": "9c35827b5d7e8822",
+   "approved_at": "2026-12-02T01:51:30.926Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "01d9a2dc0a971e27",
+   "approved_at": "2026-12-02T01:51:30.926Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "f7628bff193e95f4",
+   "approved_at": "2026-12-02T01:51:30.926Z",
+   "reviewer": null
+  }
+ }
+}

@@ -1,5 +1,6 @@
 """API + static server for the workflow dashboard: uvicorn api:app --app-dir temporal --port 8780
 (serves ui/dist when built). Reads workflow status from the shared Temporal server; start/pause/resume go through it too."""
+import asyncio
 import json
 import re
 import socket
@@ -9,6 +10,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from fastapi import Body, FastAPI, HTTPException
 from fastapi.responses import FileResponse, HTMLResponse
 from fastapi.staticfiles import StaticFiles
@@ -20,6 +22,7 @@ from temporalio.service import RPCError
 
 import categories as C
 from workflows import AllCategoriesWorkflow, CategoryWorkflow, QCWorkflow
+from review_diagnostics import diagnose as diagnose_review_page
 
 app = FastAPI()
 _client: Client | None = None
@@ -82,8 +85,11 @@ async def workflows(limit: int = 50):
     return out
 
 
-async def live_state(wid: str):
-    c = await client()
+async def live_state(wid: str, temporal_client: Client | None = None):
+    try:
+        c = temporal_client or await client()
+    except Exception:  # noqa: BLE001 - dashboard remains usable while Temporal is offline
+        return None, None
     h = c.get_workflow_handle(wid)
     try:
         d = await h.describe()
@@ -116,15 +122,29 @@ async def start_review(group: str):
     if not listening(cat["review_port"]):
         subprocess.Popen([sys.executable, "src/serve_review.py"], cwd=C.ROOT / group, start_new_session=True,
                          stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        for _ in range(50):
+            if listening(cat["review_port"]):
+                break
+            await asyncio.sleep(0.1)
+        else:
+            raise HTTPException(503, "review server failed to start")
     return {"url": f"http://127.0.0.1:{cat['review_port']}/src/review.html"}
 
 
 @app.get("/api/categories")
 async def categories():
+    try:
+        temporal_client = await client()
+    except Exception:  # noqa: BLE001 - saved QC/review state does not require Temporal
+        temporal_client = None
     out = []
     for cat in C.categories():
-        status, state = await live_state(f"united-{cat['id']}")
-        qc_status, qc_state = await live_state(f"united-qc-{cat['id']}")
+        if temporal_client is None:
+            status, state = None, None
+            qc_status, qc_state = None, None
+        else:
+            status, state = await live_state(f"united-{cat['id']}", temporal_client)
+            qc_status, qc_state = await live_state(f"united-qc-{cat['id']}", temporal_client)
         out.append({**cat, "workflow_status": status, "state": state, "qc": C.read_qc(cat["id"]), "qc_workflow": {"status": qc_status, "state": qc_state if isinstance(qc_state, dict) and "phase" in qc_state else None},
                     "review_url": f"http://127.0.0.1:{cat['review_port']}/src/review.html" if listening(cat["review_port"]) else None})
     return out
@@ -237,6 +257,88 @@ async def review_docs(group: str):
     return out
 
 
+def _review_documents(qc) -> tuple[list[dict], dict]:
+    """Return the cached document records and harness provenance for bulk review operations."""
+    base = json.loads(qc.BASE_CACHE.read_text())
+    return base["documents"], base["harness"]
+
+
+@app.post("/api/review/{group}/approve")
+async def review_approve_group(group: str, body: dict = Body(...)):
+    """Approve or unapprove every approvable page in a group."""
+    qc, _, _ = _grp(group)
+    documents, harness = _review_documents(qc)
+    approve = bool(body.get("approve"))
+    reviewer = body.get("reviewer") or None
+    approved_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    for document in documents:
+        if approve:
+            pages = {
+                str(page): {"hash": page_hash, "approved_at": approved_at, "reviewer": reviewer}
+                for page, page_hash in document["page_hashes"].items()
+                if page_hash
+            }
+        else:
+            pages = {}
+        qc.save_approval(document["document_id"], pages, document, harness)
+    return {"summary": qc.refresh()["summary"]}
+
+
+@app.get("/api/review/{group}/approvals/export")
+async def review_export_approvals(group: str):
+    """Export the legacy flat approval format, including stale approval hashes."""
+    qc, _, _ = _grp(group)
+    documents, _ = _review_documents(qc)
+    approvals = []
+    for document in documents:
+        stem = document["document_id"]
+        for page, approval in qc.load_approval(stem)["pages"].items():
+            approvals.append({"pdf": stem, "page": int(page), **approval})
+    return {
+        "exported_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "group": group,
+        "approvals": approvals,
+    }
+
+
+@app.post("/api/review/{group}/approvals/import")
+async def review_import_approvals(group: str, body: dict = Body(...)):
+    """Import the legacy flat approval format without changing hashes, dates, or reviewers."""
+    qc, _, _ = _grp(group)
+    documents, harness = _review_documents(qc)
+    by_id = {document["document_id"]: document for document in documents}
+    imported: dict[str, dict] = {}
+    for approval in body.get("approvals", []):
+        stem = approval.get("pdf")
+        page = approval.get("page")
+        if stem not in by_id or not str(page).isdigit() or not isinstance(approval.get("hash"), str):
+            continue
+        imported.setdefault(stem, {})[str(int(page))] = {
+            "hash": approval["hash"],
+            "approved_at": approval.get("approved_at"),
+            "reviewer": approval.get("reviewer"),
+        }
+    for stem, pages in imported.items():
+        qc.save_approval(stem, pages, by_id[stem], harness)
+    return {"documents_imported": len(imported), "summary": qc.refresh()["summary"]}
+
+
+@app.get("/api/review/{group}/flags/export")
+async def review_export_flags(group: str):
+    """Export all group flags in the legacy flat format."""
+    qc, _, _ = _grp(group)
+    documents, _ = _review_documents(qc)
+    flags = []
+    for document in documents:
+        stem = document["document_id"]
+        flags.extend({"pdf": stem, **flag} for flag in _flags(qc, stem))
+    return {
+        "exported_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "group": group,
+        "flags": flags,
+    }
+
+
 @app.get("/api/review/{group}/docs/{stem}")
 async def review_doc(group: str, stem: str):
     qc, br, ht = _grp(group)
@@ -264,49 +366,18 @@ async def review_doc(group: str, stem: str):
 
 @app.get("/api/review/{group}/docs/{stem}/pages/{pno}/diagnose")
 async def review_diagnose(group: str, stem: str, pno: int):
-    """Where a page differs from the PDF text layer. `html_marks` index into `html_words` (tokens of the extracted HTML):
-    kind "extra" = word not in the PDF, "moved" = word in a different place (only when the order check fails).
-    `pdf_marks` are boxes (PDF points, top-left origin) of PDF words that never reached the HTML."""
-    import difflib
-    from collections import Counter
-    import pymupdf
+    """Return exact red-box targets for deterministic PDF/HTML fidelity errors."""
     qc, br, ht = _grp(group)
     d, _ = _doc(qc, stem)
-    row = _rows(ht, group, stem).get(pno)
-    if not row or d["page_hashes"].get(str(pno)) is None:
+    if d["page_hashes"].get(str(pno)) is None:
         return {"available": False}
-    body = row[1]
-    with pymupdf.open(ht.ROOT / d["source"]) as doc:
-        page = doc[pno - 1]
-        data = ht.build_page(page)
-        src, got = ht.page_words(page, data), ht.html_words(body)
-        fid = ht.fidelity(page, data, body)
-        stream = page.get_text("words")
-    lo = {"recall": ht.MIN_RECALL, "precision": ht.MIN_PRECISION, "order": ht.MIN_ORDER}
-    failing = [k for k, v in lo.items() if fid[k] < v]
-    left = Counter(src)
-    in_src = []
-    for t in got:
-        in_src.append(left[t] > 0)
-        if left[t] > 0:
-            left[t] -= 1
-    marks = {i: "extra" for i, ok in enumerate(in_src) if not ok}
-    if "order" in failing:
-        for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, src, got, autojunk=False).get_opcodes():
-            if tag != "equal":
-                for j in range(j1, j2):
-                    marks.setdefault(j, "moved")
-    missing = Counter(src) - Counter(got)
-    pdf_marks, need = [], dict(missing)
-    for w in stream:
-        for t in (x.lower() for x in ht.clean(w[4]).split()):
-            if need.get(t, 0) > 0:
-                need[t] -= 1
-                pdf_marks.append({"bbox": [round(v, 1) for v in w[:4]], "text": t})
-                break
-    return {"available": True, "fidelity": {k: round(fid[k], 4) if isinstance(fid[k], float) else fid[k] for k in fid},
-            "thresholds": lo, "failing": failing, "html_words": got[:6000], "html_marks": [{"i": i, "kind": k} for i, k in sorted(marks.items())][:3000],
-            "missing": sorted(missing.elements())[:300], "pdf_marks": pdf_marks[:300]}
+    result = diagnose_review_page(ht, qc, stem, pno)
+    # React's error painter consumes token indexes; retain a compact word list
+    # so the existing viewer does not need category-specific knowledge.
+    row = _rows(ht, group, stem).get(pno)
+    result["html_words"] = ht.html_words(row[1])[:6000] if row else []
+    result["missing"] = [m["text"] for m in result["pdf_marks"] if m["kind"] == "missing"]
+    return result
 
 
 @app.get("/api/review/{group}/docs/{stem}/pages/{pno}/image")

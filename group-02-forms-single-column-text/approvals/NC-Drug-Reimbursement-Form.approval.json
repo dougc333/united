@@ -1,0 +1,20 @@
+{
+ "document_id": "NC-Drug-Reimbursement-Form",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/dmr/NC-Drug-Reimbursement-Form.pdf",
+ "updated_at": "2026-12-02T02:25:08+00:00",
+ "source_sha256": "3c518eb2573f575fd0593de098e647e129e11ed03e613482f942be1633dd3a74",
+ "harness_sha256": "7b381d2796e44f816fac22fa88edd0f037f81f0f38daefc47b7d2f9d1ba3b6a0",
+ "spec_sha256": "81ab4adddfa07fd708809b3b11e3a6347bdd24fb6e1d8dbf794ca6601aef81ad",
+ "pages": {
+  "1": {
+   "hash": "2136cca4ae59913b",
+   "approved_at": "2026-12-02T02:25:07.117Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "e87ca051c0214052",
+   "approved_at": "2026-12-02T02:25:07.117Z",
+   "reviewer": null
+  }
+ }
+}

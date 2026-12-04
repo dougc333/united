@@ -1,0 +1,20 @@
+{
+ "document_id": "Health-Tip-Self-Care",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Self-Care.pdf",
+ "updated_at": "2026-12-02T02:30:40+00:00",
+ "source_sha256": "25c15c709b3311a566d6d2da886f09756d29806911e86a7716b9b3cebe3c84bb",
+ "harness_sha256": "5b8544f8a2249f9d4e5cae2b3467e9b3c5306fdc74edffefbd543d8a65d5bc06",
+ "spec_sha256": "e0557e35dda53666c12b7fcd8837ace0cf858f26b7d52799b12676741d1f2fca",
+ "pages": {
+  "1": {
+   "hash": "dd84b1d44f021a4d",
+   "approved_at": "2026-12-02T02:30:39.550Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "f2ec6127e0f41d8a",
+   "approved_at": "2026-12-02T02:30:39.550Z",
+   "reviewer": null
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "document_id": "uhc-member-id-card-with-image-flier",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/uhc-member-id-card-with-image-flier.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Administrative services provided by United HealthCare Services, Inc. or their affiliates, and UnitedHealthcare Service LLC in NY. Stop-loss insurance is underwritten by All Savers Insurance Company (except CA,",
+    "MA, MN, NJ and NY), UnitedHealthcare Insurance Company in MA and MN, UnitedHealthcare Life Insurance Company in NJ, UnitedHealthcare Insurance Company of New York in NY, and All Savers Life Insurance",
+    "Company of California in CA.",
+    "B2C EI221667403 7/22 © 2022 United HealthCare Services, Inc. All Rights Reserved. 22-1667450"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "You are getting",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "a new health plan",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "ID card",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Thank you for making UnitedHealthcare your choice for covera",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "When your new plan year begins, you and your covered depende",
+     33
+    ],
+    [
+     "heading",
+     2,
+     "What this means for you:",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• When you receive your new ID card(s) in the mail, destroy ",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• In the past, you received 1 ID card for your entire family",
+     25
+    ],
+    [
+     "item",
+     1,
+     "• Present your new ID card(s) at your next doctor and pharma",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• You may also access your new ID cards through myuhc.com® a",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "If you are a current myuhc.com user, you will continue to us",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "You can also call the toll-free phone number on your new hea",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "The UnitedHealthcare® app is available for download for iPho",
+     39
+    ]
+   ]
+  }
+ ]
+}

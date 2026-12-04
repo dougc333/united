@@ -1,0 +1,25 @@
+{
+ "document_id": "CO-Drug-Reimbursement-Form",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-Drug-Reimbursement-Form.pdf",
+ "updated_at": "2026-12-02T02:25:23+00:00",
+ "source_sha256": "59410bf29d514bcef784a3f29d52292857c245d064d555cfecdd328c67b6b7e0",
+ "harness_sha256": "7b381d2796e44f816fac22fa88edd0f037f81f0f38daefc47b7d2f9d1ba3b6a0",
+ "spec_sha256": "0562e7797c9d9eeb498202070ac55c4ef38144bf48589ace87a438c11f31c631",
+ "pages": {
+  "1": {
+   "hash": "66bee348e09e4fa7",
+   "approved_at": "2026-12-02T02:25:07.120Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "af86c1d38452db63",
+   "approved_at": "2026-12-02T02:25:07.120Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "455315e01364e3aa",
+   "approved_at": "2026-12-02T02:25:07.120Z",
+   "reviewer": null
+  }
+ }
+}

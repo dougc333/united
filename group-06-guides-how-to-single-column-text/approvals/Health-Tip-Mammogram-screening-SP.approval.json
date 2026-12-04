@@ -1,0 +1,20 @@
+{
+ "document_id": "Health-Tip-Mammogram-screening-SP",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Mammogram-screening-SP.pdf",
+ "updated_at": "2026-12-02T02:30:40+00:00",
+ "source_sha256": "854ba00c6b2153c3bb8f47a53015c9707f8d85536917c9243c8c873fd945edf8",
+ "harness_sha256": "5b8544f8a2249f9d4e5cae2b3467e9b3c5306fdc74edffefbd543d8a65d5bc06",
+ "spec_sha256": "28e32e19e4ad936c06fd472b9a22c1dfc4a0a24cc8539e3e3e8bf3ebb0eaa02e",
+ "pages": {
+  "1": {
+   "hash": "e95fd9a6b96bd525",
+   "approved_at": "2026-12-02T02:30:39.550Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "b29400f2459facad",
+   "approved_at": "2026-12-02T02:30:39.550Z",
+   "reviewer": null
+  }
+ }
+}

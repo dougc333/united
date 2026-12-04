@@ -1,0 +1,11508 @@
+{
+ "document_id": "MD-Provider-Satisfaction-Report",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/MD-Provider-Satisfaction-Report.pdf",
+ "status": "draft-unreviewed",
+ "pages": 74,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Phone: 410.721.0500 Fax: 410.721.7571",
+    "www.WBA research.com"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "STATE OF MARYLAND",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "PROVIDER POPULATION",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "UnitedHealthcare",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 Provider Satisfaction Survey Final Report",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Date: October 2017",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Job Number: 17-202",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2191 Defense Highway, Suite 401 Crofton, MD 21114",
+     8
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Table of Contents",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Page Number",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Executive Summary ..........................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Background, Purpose and Research Approach ..................",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Profile of PCPs Surveyed ...................................",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Survey Results",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Composite Measures .........................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Question Summaries .........................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Segmentation Analysis ......................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Loyalty Analysis ...........................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Key Driver/Correlation Analysis ............................",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Respondents’ Comments ......................................",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Glossary of Terms ..........................................",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Survey Tool ................................................",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Executive Summary",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "4"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Executive Summary",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Starting in 2008, the State of Maryland Department of Health",
+     19
+    ],
+    [
+     "heading",
+     2,
+     "National Committee for Quality Assurance (NCQA) certified ve",
+     16
+    ],
+    [
+     "heading",
+     2,
+     "this survey to Primary Care Providers (PCPs) participating i",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "mixed methodology survey (mail with telephone follow-up and ",
+     12
+    ],
+    [
+     "heading",
+     2,
+     "WBA mailed a total of 1,274 surveys among UnitedHealthcare P",
+     19
+    ],
+    [
+     "heading",
+     2,
+     "and June 2017. Specifically, 118 were returned by mail, 76 w",
+     20
+    ],
+    [
+     "heading",
+     2,
+     "The overall response rate for 2017 was 17%, compared to 21% ",
+     13
+    ],
+    [
+     "heading",
+     2,
+     "KEY FINDINGS FROM THE 2017 PROVIDER SATISFACTION SURVEY",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "Overall Satisfaction",
+     2
+    ],
+    [
+     "heading",
+     2,
+     " In 2017, about six in ten of the PCPs surveyed are satisfi",
+     21
+    ],
+    [
+     "heading",
+     2,
+     "proportion satisfied with All Other HealthChoice MCOs (72.3%",
+     16
+    ],
+    [
+     "heading",
+     2,
+     "research also shows that at least two-thirds of the PCPs wou",
+     18
+    ],
+    [
+     "heading",
+     2,
+     "than the HealthChoice Aggregate of 84.9%) and/or to other ph",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "84.6%).",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Summary Rate – Very or Summary Rate – Definitely Somewhat Sa",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Would Recommend to Overall Satisfaction Patients",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "2017 HealthChoice Aggregate 75.7% 84.9%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "All Other HealthChoice MCOs 72.3% N/A",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare 59.5% (▼) 69.7% ()",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "N/A=These questions were not asked with regards to All Other",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Summary Rate – Definitely or Probably Yes",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Would Recommend to Other Physicians",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "84.6%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "N/A",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "66.5% ()",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Arrows (/) indicate that the particular measure is perform",
+     36
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "5"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Executive Summary (continued)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Loyalty Analysis",
+     2
+    ],
+    [
+     "item",
+     1,
+     " A loyal Primary Care Provider can be defined as someone wh",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "recommend that MCO to patients and other physicians.",
+     8
+    ],
+    [
+     "item",
+     1,
+     " It is important for UnitedHealthcare to understand the loy",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "was conducted by combining the responses to overall satisfac",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare to patients (Q27) and likelihood of recomme",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "analysis produced three categories which are used to describ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "more detailed explanation of this analysis, please see the s",
+     13
+    ],
+    [
+     "item",
+     1,
+     " Less than two in ten of the PCPs surveyed (13.8%, lower th",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "PCPs”. This leaves about three-fourths (78.7%) of the PCPs a",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "63.5%) and 7.4% of PCPs as “not loyal” (higher than the Heal",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "Primary Care Provider Loyalty",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Loyal Indifferent Not Loyal",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "2017 HealthChoice Aggregate 33.7% 63.5% 2.9%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare 13.8% () 78.7% () 7.4% ()",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Arrows (/) indicate that the particular measure is perform",
+     18
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Utilization Management",
+    "33.5%",
+    "17.5% ()",
+    "17.2% (↓)",
+    "26.4%",
+    "Arrows (h,i) indicate that particular measure is performing statistically better or worse than it did in the previous year.",
+    "Arrows (/) indicate that the particular measure is performing statistically better or worse than the 2017 HealthChoice Aggregate.",
+    "6"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Executive Summary (continued)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Composite Measures",
+     2
+    ],
+    [
+     "heading",
+     2,
+     " Composite measures assess results for main issues/areas of",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "survey results of similar questions.",
+     5
+    ],
+    [
+     "heading",
+     2,
+     " UnitedHealthcare received low ratings in 2017 among PCPs o",
+     18
+    ],
+    [
+     "heading",
+     2,
+     "that received the lowest ratings in 2017 were:",
+     8
+    ],
+    [
+     "item",
+     1,
+     " Utilization Management (17.5% Summary Rate – Excellent/Ver",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "33.5%);",
+     1
+    ],
+    [
+     "item",
+     1,
+     " Coordination of Care/Case Management (22.8% Summary Rate –",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "Aggregate of 40.6%);",
+     3
+    ],
+    [
+     "item",
+     1,
+     " Customer Service/Provider Relations (27.3% Summary Rate – ",
+     14
+    ],
+    [
+     "heading",
+     2,
+     "Aggregate of 44.3%); and",
+     4
+    ],
+    [
+     "item",
+     1,
+     " Finance Issues (28.5% Summary Rate – Excellent/Very Good, ",
+     16
+    ],
+    [
+     "heading",
+     2,
+     " On the other hand, UnitedHealthcare received more positive",
+     15
+    ],
+    [
+     "heading",
+     2,
+     "Summary Rate – 0%-25%) and somewhat moderate ratings for “Ov",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "Somewhat Satisfied/Definitely or Probably Yes, lower than th",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "2017 HealthChoice Aggregate 2017 2016",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "(Summary Rate – 0%-25%/Very or (Summary Rate – 0%-25%/Very (",
+     34
+    ],
+    [
+     "heading",
+     4,
+     "Composite Measure Good) Very Good) Very Good)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "No-Show HealthChoice Appointments 80.0% 85.3% 87.0%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall Satisfaction 81.7% 65.2% () 62.7% (↓)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Finance Issues 46.3% 28.5% () 29.8%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Customer Service/Provider Relations 44.3% 27.3% () 30.5%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Coordination of Care/Case Management 40.6% 22.8% () 21.8%",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "2015",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "(Summary Rate – 0%-25%/Very or Somewhat Satisfied/Definitely",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "85.0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "72.1%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "33.5%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "36.2%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "30.3%",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Arrows (h,i) indicate that particular measure is performing statistically better or worse than it did in the previous year.",
+    "7"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Executive Summary (continued)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Composite Measures (continued)",
+     3
+    ],
+    [
+     "heading",
+     2,
+     " The individual questions (attributes) that comprise the co",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "are illustrated in the table below.",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Attribute`s",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Finance Issues:",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Accuracy of claims processing",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of initial claims processing",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of adjustment/appeal claims processing",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "Customer Service/Provider Relations:",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Process for obtaining member eligibility information",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Responsiveness and courtesy of the health plan’s Provider Re",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Customer Service/Provider Relations overall",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness to answer questions and/or resolve problems",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Quality of written communications, policy bulletins and manu",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Telephone system overall",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Accuracy and accessibility of drug formulary and formulary u",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Specialist network has an adequate number of specialists to ",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "Utilization Management:",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of obtaining authorization for inpatient services",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of obtaining authorization for outpatient service",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of obtaining authorization for medication",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall experience in obtaining prior authorization for medi",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 2016 (Summary Rate – (Summary Rate – Excellent or Very ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "33.2% 33.0%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "31.7% 34.2%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "20.7% 22.1%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "43.9% 49.2%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "39.3% 36.5%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "30.8% 31.8%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "26.9% 27.7%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "24.5% (↓) 33.5%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "19.0% 22.7%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "18.5% 24.2%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "15.5% 18.4%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "21.9% 16.4%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "20.1% 18.6%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "14.1% 16.9%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "14.0% 16.9%",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "8"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Executive Summary (continued)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Noteworthy Findings and Conclusions/Recommendations",
+     4
+    ],
+    [
+     "item",
+     1,
+     " The findings obtained from the Provider Satisfaction Surve",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "meeting its PCPs’ expectations and health care needs. Furthe",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "of opportunity for improvement.",
+     4
+    ],
+    [
+     "item",
+     1,
+     " How PCPs rate their overall satisfaction is an important i",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "PCPs’ overall satisfaction ratings.",
+     4
+    ],
+    [
+     "item",
+     1,
+     " Correlation analyses were conducted between each survey qu",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "and overall rating of satisfaction (Q25). As a result, Unite",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "impact on PCPs’ overall satisfaction ratings and ultimately ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Relationship with Overall Satisfaction",
+     4
+    ],
+    [
+     "item",
+     1,
+     " Overall, the 2017 findings show that several attributes ar",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "where they perceive UnitedHealthcare to be performing at a l",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Care/Case Management”, “Customer Service/Provider Relations ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "answer questions and/or resolve problems” and “Timeliness of",
+     13
+    ],
+    [
+     "item",
+     2,
+     " These attributes are referred to as unmet needs and should",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "performance on these attributes is improved, it could have a",
+     16
+    ],
+    [
+     "item",
+     1,
+     " The following attributes are identified as moderate driver",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "level (Summary Rate is less than 50%): “Responsiveness and c",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Service representative”, “Timeliness of obtaining authorizat",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "policy bulletins and manuals”, “Timeliness of obtaining auth",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "formulary and formulary updates”. These should be considered",
+     12
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Background, Purpose and",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Research Approach",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "10"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Background, Purpose and Research Approach",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Background and Purpose",
+     3
+    ],
+    [
+     "item",
+     1,
+     " Beginning in 2008, the State of Maryland Department of Hea",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "conduct its Provider Satisfaction Survey. WBA administered t",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "managed care program, HealthChoice.",
+     4
+    ],
+    [
+     "item",
+     1,
+     " The provider survey measures how well Managed Care Organiz",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "health care needs. From this survey, we can determine PCPs’ ",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "participate. Then, based on PCPs’ experiences, potential opp",
+     13
+    ],
+    [
+     "item",
+     1,
+     " Specifically, the results obtained from this provider surv",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "taking appropriate and timely actions in processing claims, ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "representatives, maintaining an adequate network of speciali",
+     11
+    ],
+    [
+     "item",
+     1,
+     " Results from the provider survey summarize satisfaction th",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Rates.",
+     1
+    ],
+    [
+     "item",
+     2,
+     " In general, Summary Rates represent the percentage of resp",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "categories.",
+     1
+    ],
+    [
+     "item",
+     1,
+     " Ratings and composite measures in the provider survey incl",
+     10
+    ],
+    [
+     "item",
+     2,
+     " Finance Issues",
+     3
+    ],
+    [
+     "item",
+     2,
+     " Customer Service/Provider Relations",
+     4
+    ],
+    [
+     "item",
+     2,
+     " Coordination of Care/Case Management",
+     5
+    ],
+    [
+     "item",
+     2,
+     " No-Show HealthChoice Appointments",
+     4
+    ],
+    [
+     "item",
+     2,
+     " Utilization Management",
+     3
+    ],
+    [
+     "item",
+     2,
+     " Overall Satisfaction",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "11"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Background, Purpose and Research Approach (continued) 2017 S",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "UnitedHealthcare Provider",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Research Approach",
+     2
+    ],
+    [
+     "item",
+     1,
+     " PCPs from UnitedHealthcare who provide Medicaid services i",
+     16
+    ],
+    [
+     "item",
+     1,
+     " WBA administered a mixed-methodology survey which involved",
+     17
+    ],
+    [
+     "item",
+     2,
+     " Specifically, two survey questionnaire packages and follow",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "eligible PCPs from UnitedHealthcare with “Return Service Req",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "The mail materials also included a toll-free telephone numbe",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "telephone. Additionally, the materials included a web addres",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "desired. Those who did not respond by mail were contacted by",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "follow-up, PCPs had the option to complete the survey in eit",
+     14
+    ],
+    [
+     "item",
+     1,
+     " WBA received an electronic sample file of participating PC",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "files, sorted the list by the PCP’s license number and de-du",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "MCO regardless of the number of MCOs with which they partici",
+     11
+    ],
+    [
+     "item",
+     1,
+     " In total, WBA mailed surveys to 1,274 UnitedHealthcare PCP",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "Survey and Reporting Changes in 2017",
+     6
+    ],
+    [
+     "item",
+     1,
+     " The Maryland Department of Health and Mental Hygiene (DHMH",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "reporting in 2017.",
+     3
+    ],
+    [
+     "item",
+     2,
+     " Disposition codes were changed from the alphanumeric syste",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Provider record (e.g., M21=Mail, Ineligible; T10=Phone, Comp",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "status of the record (0=Complete, 1=Does Not Meet Eligible P",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Barrier, 4=Physically or Mentally Incapacitated, 5=Deceased,",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "8=Added to Do Not Call List).",
+     6
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "= 17%",
+    "= Response Rate",
+    "1,274 – 75",
+    "Sample size – Ineligible surveys",
+    "12"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Background, Purpose and Research Approach (continued) 2017 S",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "UnitedHealthcare Provider",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Response Rates",
+     2
+    ],
+    [
+     "item",
+     1,
+     " WBA collected 205 valid surveys between March and June 201",
+     46
+    ],
+    [
+     "item",
+     1,
+     " Ineligible PCPs included those who are deceased, did not m",
+     71
+    ],
+    [
+     "item",
+     1,
+     " The table below shows the total number of PCPs in the samp",
+     19
+    ],
+    [
+     "heading",
+     4,
+     "Disposition Group Disposition Code Number",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Deceased (5) 3",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Does not meet eligibility criteria (1) 72",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Ineligible Language barrier (3) 0",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Mentally/Physically incapacitated (4) 0",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Total Ineligible 75",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Incomplete but eligible (2) 1",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Refusal (6) 72",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Non-Response Maximum attempts made* (7) 921",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Added to Do Not Call List (8) 0",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Total Non-Response 994",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "*Maximum attempts made include two survey mailings and an av",
+     19
+    ],
+    [
+     "item",
+     1,
+     " Ineligible surveys are subtracted from the sample size whe",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Completed surveys (mail + phone + online) 205",
+     8
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "13"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Background, Purpose and Research Approach (continued) 2017 S",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "UnitedHealthcare Provider",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "How to Read and Interpret the Results",
+     7
+    ],
+    [
+     "item",
+     1,
+     " This report includes the results of the provider survey qu",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "participate.",
+     1
+    ],
+    [
+     "item",
+     1,
+     " Throughout this report, results are shown as “Summary Rate",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "that question.",
+     2
+    ],
+    [
+     "item",
+     1,
+     " Within the report, comparisons to the previous waves of re",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "confidence level) are present. Arrows (h,i) indicate that th",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "did in the previous year. Therefore, if no comparison was ma",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "consistent with what was seen in the previous year. Comparis",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "when significant differences (at the 95% confidence level) a",
+     10
+    ],
+    [
+     "item",
+     1,
+     " For various questions, the survey instrument asked respond",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "MCOs in which they participate. Comparisons have been made w",
+     14
+    ],
+    [
+     "item",
+     1,
+     " Caution should be taken when comparing results to All Othe",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "sample size or base (n<35) due to the high level of sampling",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "accurately represent the MCO population as a whole.",
+     8
+    ],
+    [
+     "item",
+     1,
+     " Percentages do not always add up to 100% due to rounding.",
+     12
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Profile of PCPs Surveyed",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Always on call",
+    "Forward calls to",
+    "Arrange for",
+    "Send to",
+    "Do not provide",
+    "answering",
+    "covering",
+    "emergency room",
+    "24-hour",
+    "Office Manager",
+    "Physician",
+    "Nurse",
+    "Other Staff",
+    "service",
+    "physician",
+    "availability",
+    "2017",
+    "2016",
+    "2015",
+    "2017",
+    "2016",
+    "2015",
+    "15",
+    "Base=Those answering",
+    "*Multiple Responses Accepted"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Profile of PCPs Surveyed",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Physician in Practice (Q1)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "53.5% 56.2% 51.5%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "33.7% 32.6% 34.4%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "12.9% 11.2% 14.1%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Solo 2-5 physicians More than 5 physicians",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 2016 2015",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "HealthChoice Patient Volume (Q3)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "32.6% 28.7% (↓) 37.1% 31.4%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "27.2% 21.4% 27.5% 19.7%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "19.3% 16.9% 19.3% 18.8%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "0%-10% 11%-20% 21%-50% 51% or more",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 2016 2015",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "How 24-Hour Availability Provided (Q5)*",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "58.2% 52.7% 50.8% 49.6% 49.1% 40.8% 31.1% 26.0% 15.8% 20.4% ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "2.1%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     " significant increase from previous year  significant decr",
+     12
+    ],
+    [
+     "heading",
+     2,
+     "Mid-Level Practitioners in Practice (Q2)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "55.7% 59.1% 55.3% 41.4% 37.6% 39.8%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "3.0% 3.3% 4.9%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "None 1-5 practitioners More than 5 practitioners",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 2016 2015",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "UnitedHealthcare Patient Volume (Q4)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "35.6% 32.8% 33.8% 28.5% 25.8% 30.1% 31.8% 30.5% 23.6% 8.6% 9",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "0%-10% 11%-20% 21%-50% 51% or more",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 2016 2015",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Respondent Role (Q32)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "49.5% (↓) 57.7% 46.8%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "26.0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "24.7% 24.2% 24.2% 21.2%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "18.0% 1.5%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "3.0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "3.2%",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Survey Results",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "17"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Composite Measures",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "2017 State of Maryland",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Composite Measures",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "UnitedHealthcare Provider",
+     2
+    ],
+    [
+     "heading",
+     2,
+     " Composite measures are derived by combining survey results",
+     19
+    ],
+    [
+     "heading",
+     2,
+     "comprised of only one question). The table below shows how e",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Composite Measure/Rating Item Survey Question Number",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Finance Issues 6 – 8",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Customer Service/ 9 – 16 Provider Relations",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Coordination of Care/ 19 Case Management",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "No-Show HealthChoice 20 Appointments",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Utilization Management 21 – 24",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall Satisfaction 25, 27 and 28",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "1Summary Rates most often represent the most favorable respo",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "What is Measured Summary Rate1",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Measures PCPs’ experiences with the accuracy of",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "claims processing, the timeliness of initial claims % of PCP",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "processing and the timeliness of adjustment/appeal “Excellen",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "claims processing",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Measures PCPs’ experiences with the process of",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "obtaining member eligibility information, the PCPs’ % of PCP",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "well as the adequacy of the specialist network",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Measures PCPs’ experiences with coordination of % of PCPs wh",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "care and case management “Excellent or Very Good”",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Asks PCPs to give the percentage of no-show % of PCPs who re",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "appointments each week “None or 1%-25%”",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Measures PCPs’ experiences with the timeliness of % of PCPs ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "the authorization process “Excellent or Very Good”",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Measures PCPs’ overall satisfaction with plan, % of PCPs who",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "likelihood of recommending plan to patients as well “Very Sa",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "as to physicians or “Definitely Yes or Probably Yes”",
+     9
+    ],
+    [
+     "heading",
+     2,
+     " Within this section, Summary Rates for UnitedHealthcare ha",
+     17
+    ],
+    [
+     "heading",
+     2,
+     "applicable.",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Base=Those able to rate",
+    "18"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Composite Measures (continued)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "▲ significantly higher than All Other HealthChoice MCOs Fina",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "▼ significantly lower than All Other HealthChoice MCOs",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "All Other HealthChoice MCOs 17.0% 57.0% 26.0%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 28.4% (▲) 43.1% (▼) 28.5%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "2016 30.2% 40.1% 29.8%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "2015 29.3% 37.2% 33.5%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Fair/Poor Good Excellent/Very Good",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of initial claims Accuracy of claims processing (",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "All Other HealthChoice MCOs 14.4% 56.2% 29.4% 11.6% 61.9% 26",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 25.5% (▲) 41.3% (▼) 33.2% 22.4% (▲) 45.9% (▼) 31.7%",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "2016 25.8% 41.2% 33.0% 25.2% 40.5% 34.2%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "2015 27.2% 34.7% 38.1% 21.1% 40.7% 38.2%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     " significant increase from previous year  significant decr",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of adjustment/appeal claims processing (Q8)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "25.0% 52.8% 22.2%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "37.4% (▲) 42.0% 20.7%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "39.4% 38.5% 22.1%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "39.5% 36.3% 24.2%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Fair/Poor Good Excellent/Very Good",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "19"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Composite Measures (continued)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "▲ significantly higher than All Other HealthChoice MCOs ▼ si",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     " significant increase from previous year  significant decr",
+     12
+    ],
+    [
+     "heading",
+     2,
+     "Customer Service/Provider Relations",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "All Other HealthChoice MCOs 22.4% 50.4% 27.2%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 33.2% (▲) 39.5% (▼) 27.3%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "2016 31.6% 37.9% 30.5%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "2015 26.7% 37.2% 36.2%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Fair/Poor Good Excellent/Very Good",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Base=Those able to rate",
+    "20"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Composite Measures (continued)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "▲ significantly higher than All Other HealthChoice MCOs ▼ si",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "courtesy of the health Process for obtaining plan’s Provider",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "All Other HealthChoice MCOs 11.2% 47.8% 41.0% 17.0% 46.5% 36",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "(▲) (▲) 2017 19.4% 36.7% (▼) 43.9% 27.7% 33.0% (▼) 39.3% 33.",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "2016 18.6% 32.2% 49.2% 26.2% 37.3% 36.5% (↓) 34.6% 37.7% 27.",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "2015 18.6% 29.9% 51.6% 20.8% 32.4% 46.8% 28.2% 37.3% 34.5%",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Fair/Poor Good Excellent/Very Good",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Accuracy and accessibility of drug Customer Service/ formula",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "All Other HealthChoice MCOs 29.6% 50.0% 20.4% 18.9% 49.4% 31",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 34.8% 46.7% 18.5% 31.8% (▲) 37.4% (▼) 30.8% 40.0% (▲) 4",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "2016 33.3% 42.5% 24.2% 28.3% 39.9% 31.8% (↓) 36.2% 41.0% 22.",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "2015 27.5% 46.6% 26.0% 25.3% 32.9% 41.8% 30.7% 40.6% 28.8%",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     " significant increase from previous year  significant decr",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Quality of written communications, policy bulletins and manu",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "24.4% 50.0% 25.6%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "(↓)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "30.7% 44.8% 24.5%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "26.5% 40.0% 33.5%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "21.7% 42.0% 36.3%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Specialist network has an adequate number of specialists to ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "27.8% 57.6% 14.6%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "48.5% (▲) 36.1% (▼) 15.5%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "49.1% 32.5% 18.4%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "40.6% 35.7% 23.7%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Fair/Poor Good Excellent/Very Good",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Base=Those answering",
+    "21"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Composite Measures (continued)",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Coordination of Care/Case Management (Q19)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     " significant increase from previous year  significant decr",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 31.7% 45.5% 22.8%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "2016 30.6% 47.7% 21.8%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "2015 25.0% 44.7% 30.3%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Fair/Poor Good Excellent/Very Good",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "No-Show HealthChoice Appointments (Q20)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "74.3% 75.7% 75.4%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "10.9%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "9.7% 9.6%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "13.0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "12.6%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "9.6%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "5.1% 2.2% 1.9%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "None 1%-25% 26%-50% 51% or more",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 2016 2015",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Base=Those able to rate",
+    "22"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Composite Measures (continued)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "▲ significantly higher than All Other HealthChoice MCOs Util",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "▼ significantly lower than All Other HealthChoice MCOs",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "All Other HealthChoice MCOs 27.9% 52.2% 20.0%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 39.2% (▲) 43.3% 17.5%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "2016 41.3% 41.5% 17.2% (↓)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "2015 37.4% 36.2% 26.4%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Fair/Poor Good Excellent/Very Good",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of obtaining authorization for Timeliness of obta",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "All Other HealthChoice MCOs 23.6% 53.4% 23.0% 21.0% 54.6% 24",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 36.9% (▲) 43.0% 20.1% 32.8% (▲) 45.3% 21.9% 43.5% 42.4%",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "(↓) (↓) (↓)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2016 38.2% 43.2% 18.6% 32.9% 50.7% 16.4% 44.9% 38.2% 16.9%",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "2015 34.2% 37.3% 28.5% 29.6% 43.7% 26.8% 44.2% 30.2% 25.6%",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     " significant increase from previous year  significant decr",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall experience in obtaining prior authorization for medi",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "33.5% 50.3% 16.2%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "43.5% 42.5% 14.0%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "(↓)",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "49.3% 33.8% 16.9%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "41.7% 33.7% 24.6%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Fair/Poor Good Excellent/Very Good",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "UnitedHealthcare (Q25)",
+    "59.5% (▼)",
+    "Base=Those able to rate",
+    "23"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Composite Measures (continued)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "▲ significantly higher than All Other HealthChoice MCOs Over",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "▼ significantly lower than All Other HealthChoice MCOs",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 65.2%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2016 62.7% (↓)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2015 72.1%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Very or Somewhat Satisfied/Definitely or Probably Yes",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall satisfaction with UnitedHealthcare (Q25) Would recom",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 19.0% (↓) 21.5% (↑) 59.5% 30.3% 69.7%",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "2016 29.5% (↑) 10.4% 60.2% 34.2% 65.8%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "2015 16.1% 16.1% 67.9% 25.9% 74.1%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Dissatisfied Neither Satisfied nor Dissatisfied Satisfied De",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     " significant increase from previous year  significant decr",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Would recommend to other physicians (Q28)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "33.5% 66.5%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "37.9% (↑) 62.1% (↓)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "25.6% 74.4%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Definitely/Probably Yes",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Summary Rate (Satisfied)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "All Other HealthChoice MCOs (Q26) 72.3%",
+     6
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "24"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Question Summaries",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "item",
+     1,
+     " The tables on the following pages illustrate the proportio",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "questions.",
+     1
+    ],
+    [
+     "item",
+     2,
+     " Question Summary topics include:",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "– Finance Issues",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "– Customer Service/Provider Relations",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "– Coordination of Care/Case Management",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "– No-Show HealthChoice Appointments",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "– Utilization Management",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "– Overall Satisfaction",
+     3
+    ],
+    [
+     "item",
+     1,
+     " Summary Rates have been calculated and are used to track t",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "to make comparisons to the 2017 HealthChoice Aggregate. The ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "respondents who answered in the most positive way. Please ke",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "questions are designed for Summary Rates (e.g., questions th",
+     17
+    ],
+    [
+     "item",
+     1,
+     " For most of the questions, the 2017 Summary Rate for Unite",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Rate for All Other HealthChoice MCOs.",
+     6
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "25"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "2017 State of Maryland",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Question Summaries (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "UnitedHealthcare Provider",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Finance Issues",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "All Other",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Summary Rate2 HC MCOs",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "n Response Categories",
+     3
+    ],
+    [
+     "heading",
+     3,
+     "2017 HC",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "# Question size1 (Blue indicates inclusion in Summary Rate r",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "41.3%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "33.2%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Accuracy of claims 25.5%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "6 processing 184",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "33.2% () 33.0% 51.6% 29.4%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate Fair/Poor Good Excellent/Very Good",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "45.9% 31.7%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of initial claims 22.4%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "7 processing 183",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "31.7% () 34.2% 50.7% 26.5%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate Fair/Poor Good Excellent/Very Good",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of 37.4% 42.0%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "20.7%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "adjustment/appeal claims 8 174",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "20.7% () 22.1% 36.7% 22.2% processing",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate Fair/Poor Good Excellent/Very Good",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "A /by the 2017 Summary Rate percentage indicates that the ",
+     53
+    ],
+    [
+     "paragraph",
+     0,
+     "2Summary Rates most often represent the most favorable respo",
+     12
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2Summary Rates most often represent the most favorable responses for that question.",
+    "26"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "2017 State of Maryland",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Question Summaries (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "UnitedHealthcare Provider",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Customer Service/Provider Relations",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "All Other",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Summary Rate2 HC MCOs",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "n Response Categories",
+     3
+    ],
+    [
+     "heading",
+     3,
+     "2017 HC",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "# Question size1 (Blue indicates inclusion in Summary Rate r",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "43.9%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Process for obtaining 36.7% member eligibility 19.4% 9 196",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "43.9% () 49.2% 56.9% 41.0% information",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate Fair/Poor Good Excellent/Very Good",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Responsiveness and",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "39.3%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "27.7% 33.0%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "courtesy of the health plan’s",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "10 Provider Relations/Customer 191",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "39.3% () 36.5% 52.8% 36.5%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Service representative",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Fair/Poor Good Excellent/Very Good",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "40.1% 33.0%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness to answer",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "26.9%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "questions and/or resolve 11 197",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "26.9% () 27.7% 45.1% 27.3% problems",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Fair/Poor Good Excellent/Very Good",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "44.8%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Quality of written",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "30.7% 24.5%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "communications, policy 12 192",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "24.5% (↓) 33.5% 44.3% 25.6% bulletins and manuals",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Fair/Poor Good Excellent/Very Good",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     57
+    ],
+    [
+     "paragraph",
+     0,
+     "A ▲/▼by the 2017 Summary Rate percentage indicates that the ",
+     31
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "1n size=The number of respondents answering a particular question.",
+    "2Summary Rates most often represent the most favorable responses for that question.",
+    "27"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "2017 State of Maryland",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Question Summaries (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "UnitedHealthcare Provider",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Customer Service/Provider Relations (continued)",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "All Other",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Summary Rate2 HC MCOs",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "n Response Categories",
+     3
+    ],
+    [
+     "heading",
+     3,
+     "2017 HC",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "# Question size1 (Blue indicates inclusion in Summary Rate r",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "46.7%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Accuracy and accessibility of 34.8%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "18.5%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "drug formulary and formulary",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "13 184",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "18.5% () 24.2% 36.8% 20.4% updates",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate Fair/Poor Good Excellent/Very Good",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "37.4%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "31.8% 30.8%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Customer Service/",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "14 Provider Relations overall 195",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "30.8% () 31.8% 48.7% 31.7%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Fair/Poor Good Excellent/Very Good",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "40.0% 41.0%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Telephone system overall",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "19.0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "15 195",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "19.0% () 22.7% 38.6% 20.2%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Fair/Poor Good Excellent/Very Good",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Specialist network has an",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "48.5%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "adequate number of 36.1%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "15.5% 15.5% () 18.4% 31.4% 14.6%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "16 specialists to whom I can 194",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "refer patients",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate Fair/Poor Good Excellent/Very Good",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     57
+    ],
+    [
+     "paragraph",
+     0,
+     "A ▲/▼by the 2017 Summary Rate percentage indicates that the ",
+     22
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "28"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "2017 State of Maryland",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Question Summaries (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "UnitedHealthcare Provider",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Coordination of Care/Case Management and No-Show HealthChoic",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "All Other",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Summary Rate2 HC MCOs",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "n Response Categories",
+     3
+    ],
+    [
+     "heading",
+     3,
+     "2017 HC",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "# Question size1 (Blue indicates inclusion in Summary Rate r",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "45.5%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Coordination of Care/ 31.7%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "22.8%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "19 Case Management 167",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "22.8% () 21.8% 40.6% N/A",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Fair/Poor Good Excellent/Very Good",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Percentage of scheduled",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "75.7%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "HealthChoice appointments",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "20 that are “no-show” 177 5.1% 9.6% 9.6% 85.3% 87.0% 80.0% N",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "appointments each week",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "51% or more 26%-50% 1%-25% None",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those answering",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "A significant increase/decrease from the 2016 Summary Rate t",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "1n size=The number of respondents answering a particular que",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "2Summary Rates most often represent the most favorable respo",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "N/A=This question was not asked of All Other HC (HealthChoic",
+     11
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2Summary Rates most often represent the most favorable responses for that question.",
+    "29"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "2017 State of Maryland",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Question Summaries (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "UnitedHealthcare Provider",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Utilization Management",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "All Other",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Summary Rate2 HC MCOs",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "n Response Categories",
+     3
+    ],
+    [
+     "heading",
+     3,
+     "2017 HC",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "# Question size1 (Blue indicates inclusion in Summary Rate r",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of obtaining",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "36.9% 43.0%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "authorization for outpatient",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "20.1%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "21 179",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "20.1% () 18.6% 37.1% 23.0% services",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Fair/Poor Good Excellent/Very Good",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "45.3%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of obtaining 32.8%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "21.9%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "authorization for inpatient 22 128",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "21.9% () 16.4% 37.0% 24.4% services",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Fair/Poor Good Excellent/Very Good",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "43.5% 42.4%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of obtaining",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "14.1% 14.1% () 16.9% 30.4% 16.4%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "23 authorization for medication 184",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Fair/Poor Good Excellent/Very Good",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall experience in 43.5% 42.5%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "obtaining prior authorization",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "14.0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "24 186",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "14.0% () 16.9% 29.6% 16.2% for medications",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate Fair/Poor Good Excellent/Very Good",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     57
+    ],
+    [
+     "paragraph",
+     0,
+     "A ▲/▼by the 2017 Summary Rate percentage indicates that the ",
+     31
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "30"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "2017 State of Maryland",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Question Summaries (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "UnitedHealthcare Provider",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Overall Satisfaction",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "All Other",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Summary Rate2 HC MCOs",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "n Response Categories",
+     3
+    ],
+    [
+     "heading",
+     3,
+     "2017 HC",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "# Question size1 (Blue indicates inclusion in Summary Rate r",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "59.5%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall satisfaction with",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "19.0% 21.5%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "25 UnitedHealthcare3 200",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "59.5% () 60.2% 75.7% 72.3%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Dissatisfied Neither Satisfied nor Satisfied Dissatisfied",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "69.7%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Would recommend to",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "30.3%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "27 patients 195",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "69.7% () 65.8% 84.9% N/A",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "No Yes",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "66.5%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Would recommend to other 33.5% 28 physicians 194",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "66.5% () 62.1% 84.6% N/A",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "No Yes",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     57
+    ],
+    [
+     "paragraph",
+     0,
+     "A ▲/▼by the 2017 Summary Rate percentage indicates that the ",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "1n size=The number of respondents answering a particular que",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "2Summary Rates most often represent the most favorable respo",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "3Overall satisfaction with the specified MCO is compared to ",
+     30
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Segmentation Analysis",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Base=Those answering",
+    "(B) (n=97)",
+    "(C) (n=56)",
+    "(D) (n=20) *",
+    "Significant differences at the 95% confidence level are shown through the use of letters. Therefore, if there is a significant difference between two segments’ percentages, there",
+    "would be a letter with the significantly higher segment’s percentage.",
+    "*Caution: Small Base",
+    "32"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Segmentation Analysis",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "item",
+     1,
+     " The provider survey asks various demographic questions abo",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "questions have been cross-tabulated with the composite measu",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "determined whether UnitedHealthcare is meeting the needs of ",
+     11
+    ],
+    [
+     "item",
+     1,
+     " On the following pages, Summary Rates for overall ratings,",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "following demographics:",
+     2
+    ],
+    [
+     "item",
+     2,
+     " Number of Physicians in Practice (Q1)",
+     7
+    ],
+    [
+     "item",
+     2,
+     " Number of Mid-level Practitioners in Practice (Q2)",
+     8
+    ],
+    [
+     "item",
+     2,
+     " Percent of Total Volume Represented by HealthChoice (Q3)",
+     9
+    ],
+    [
+     "item",
+     2,
+     " Percent of Total Volume Represented by UnitedHealthcare (Q",
+     9
+    ],
+    [
+     "item",
+     2,
+     " Who Completed the Survey (Q32)",
+     6
+    ],
+    [
+     "item",
+     2,
+     " Method of Completing Survey (Mail, Telephone or Online)",
+     9
+    ],
+    [
+     "item",
+     1,
+     " The percentages shown represent the Summary Rate for each ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "below, the Summary Rate is the percentage of respondents who",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "interpretation would be that 26.8% of respondents in practic",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "adjustment/appeals claims processing” as excellent or very g",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "respondents with 2-5 physicians in their practice (10.7%).",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Physician Segments",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "2-5 More than 5",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Attribute Ratings",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Physicians Physicians",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "# (Summary Rate – Excellent & Very Good) Solo (B) (C) (D)",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of adjustment/appeal claims 8 processing 26.8% (C",
+     10
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "1Summary Rates most often represent the most favorable responses for that question.",
+    "*Caution: Small Base",
+    "33"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Physician and MLP Segments Composite Ratings",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 – 2-5 Physicians More than 5",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "# Excellent & Very Good) Solo (B) (C) Physicians (D) No MLPs",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "32.5% 29.2% 31.4%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "20.2%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Finance Issues",
+     2
+    ],
+    [
+     "item",
+     4,
+     "(B) (n=99) (C) (n=59) (D) (n=21) * (E) (n=104)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Accuracy of claims processing 36.6% 26.7% 31.8% 34.6% 6",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(B) (n=101) (C) (n=60) (D) (n=22) * (E) (n=107)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of initial claims processing 34.0% 40.9% 34.3% 7",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "23.3%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     2,
+     "(B) (n=100) (C) (n=60) (D) (n=22) * (E) (n=105)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of adjustment/appeal claims",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "26.8% (C)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "25.3% (G)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "10.7% 15.0%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "8 processing",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     3,
+     "(B) (n=97) (C) (n=56) (D) (n=20) * (E) (n=99)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "1-5 More than 5",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "MLPs (F) MLPs (G)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "24.7% 27.8%",
+     2
+    ],
+    [
+     "item",
+     6,
+     "(F) (n=69) (G) (n=6) *",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "30.4% 33.3%",
+     2
+    ],
+    [
+     "item",
+     5,
+     "(F) (n=69) (G) (n=6) *",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "50.0% 27.1%",
+     2
+    ],
+    [
+     "item",
+     6,
+     "(F) (n=70) (G) (n=6) *",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "16.4% (G) 0.0%",
+     3
+    ],
+    [
+     "item",
+     6,
+     "(F) (n=67) (G) (n=6) *",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "MLP=Mid-Level Practitioner",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     36
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "MLP=Mid-Level Practitioner",
+    "Significant differences at the 95% confidence level are shown through the use of letters. Therefore, if there is a significant difference between two segments’ percentages, there would be a letter with the significantly higher segment’s",
+    "percentage.",
+    "1Summary Rates most often represent the most favorable responses for that question.",
+    "34",
+    "*Caution: Small Base"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Physician and MLP Segments",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Composite Ratings",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 – 2-5 Physicians More than 5",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "# Excellent & Very Good) Solo (B) (C) Physicians (D) No MLPs",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Customer Service/ 31.2% 22.5% 26.0% 29.1% Provider Relations",
+     8
+    ],
+    [
+     "item",
+     1,
+     "(B) (n=105) (C) (n=62) (D) (n=24) * (E) (n=110)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Process for obtaining member eligibility 44.9% 44.4% 43.5% 4",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     3,
+     "(B) (n=107) (C) (n=63) (D) (n=23) * (E) (n=112)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Responsiveness and courtesy of the health plan’s Provider 43",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "representative",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate (B) (n=102) (C) (n=62) (D) (n=24) * ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness to answer questions and/or",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "29.9% 25.4% 20.8% 26.8%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "11 resolve problems",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     2,
+     "(B) (n=107) (C) (n=63) (D) (n=24) * (E) (n=112)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Quality of written communications,",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "31.4% (C)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "26.9%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "12 policy bulletins and manuals 15.6% 20.8%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(B) (n=102) (C) (n=64) (D) (n=24) * (E) (n=108)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "1-5 More than 5",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "MLPs (F) MLPs (G)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "24.9% 18.8%",
+     2
+    ],
+    [
+     "item",
+     4,
+     "(F) (n=76) (G) (n=6) *",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "47.4% 33.3%",
+     2
+    ],
+    [
+     "item",
+     5,
+     "(F) (n=76) (G) (n=6) *",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "40.0% 16.7%",
+     2
+    ],
+    [
+     "item",
+     5,
+     "(F) (n=75) (G) (n=6) *",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "27.3% 16.7%",
+     2
+    ],
+    [
+     "item",
+     4,
+     "(F) (n=77) (G) (n=6) *",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "22.4% 16.7%",
+     2
+    ],
+    [
+     "item",
+     4,
+     "(F) (n=76) (G) (n=6) *",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "35"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Physician and MLP Segments",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Composite Ratings",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 – 2-5 Physicians More than 5",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "# Excellent & Very Good) Solo (B) (C) Physicians (D) No MLPs",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Accuracy and accessibility of drug",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "21.8% 22.7% 22.6% (F)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "13 formulary and formulary updates 12.1%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(B) (n=101) (C) (n=58) (D) (n=22) * (E) (n=106)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Customer Service/ 36.4%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "35.7% 24.6% 25.0%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "14 Provider Relations overall",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     2,
+     "(B) (n=107) (C) (n=61) (D) (n=24) * (E) (n=112)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Telephone system overall 23.4% 13.3% 16.0% 23.6%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "15",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     3,
+     "(B) (n=107) (C) (n=60) (D) (n=25) * (E) (n=110)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Specialist network has an adequate number of specialists to ",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "9.2%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "refer patients",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate (B) (n=103) (C) (n=65) (D) (n=23) * ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "1-5 More than 5",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "MLPs (F) MLPs (G)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "33.3% 10.0%",
+     2
+    ],
+    [
+     "item",
+     4,
+     "(F) (n=70) (G) (n=6) *",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "24.0% 16.7%",
+     2
+    ],
+    [
+     "item",
+     5,
+     "(F) (n=75) (G) (n=6) *",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "13.0% 16.7%",
+     2
+    ],
+    [
+     "item",
+     7,
+     "(F) (n=77) (G) (n=6) *",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "15.4% (G) 0.0%",
+     3
+    ],
+    [
+     "item",
+     6,
+     "(F) (n=78) (G) (n=6) *",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "MLP=Mid-Level Practitioner",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "1Summary Rates most often represent the most favorable respo",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "*Caution: Small Base",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "36"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Physician and MLP Segments",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Composite Ratings",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 –",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Excellent & Very Good 2-5 Physicians More than 5",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "# or 0%-25%) Solo (B) (C) Physicians (D) No MLPs (E)",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Coordination of Care/ 24.7% 26.1% 27.5%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "18.5%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "19 Case Management",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(B) (n=89) (C) (n=54) (D) (n=23) * (E) (n=91)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "85.4% 87.7% 81.0% 86.9%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "No-Show HealthChoice Appointments 20",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those answering",
+     2
+    ],
+    [
+     "item",
+     1,
+     "(B) (n=96) (C) (n=57) (D) (n=21) * (E) (n=99)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "1-5 More than 5",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "MLPs (F) MLPs (G)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "33.3% 15.9%",
+     2
+    ],
+    [
+     "item",
+     3,
+     "(F) (n=69) (G) (n=6) *",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "84.5% 66.7%",
+     2
+    ],
+    [
+     "item",
+     2,
+     "(F) (n=71) (G) (n=6) *",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "MLP=Mid-Level Practitioner",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "1Summary Rates most often represent the most favorable respo",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "*Caution: Small Base",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "MLP=Mid-Level Practitioner",
+    "Significant differences at the 95% confidence level are shown through the use of letters. Therefore, if there is a significant difference between two segments’ percentages, there would be a letter with the significantly higher segment’s",
+    "percentage.",
+    "1Summary Rates most often represent the most favorable responses for that question.",
+    "*Caution: Small Base",
+    "37"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Physician and MLP Segments Composite Ratings",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 – 2-5 Physicians More than 5",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "# Excellent & Very Good) Solo (B) (C) Physicians (D) No MLPs",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "20.4% 12.4% 19.8% 19.0%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Utilization Management",
+     2
+    ],
+    [
+     "item",
+     2,
+     "(B) (n=94) (C) (n=54) (D) (n=20) * (E) (n=98)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of obtaining authorization for",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "24.5% (C) 23.8% 21.6%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "21 outpatient services",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "12.3%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     3,
+     "(B) (n=98) (C) (n=57) (D) (n=21) * (E) (n=102)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of obtaining authorization for 28.6%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "24.7%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "22.4%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "15.0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "22 inpatient services",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     3,
+     "(B) (n=73) (C) (n=40) (D) (n=14) * (E) (n=76)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of obtaining authorization for",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "16.8% 10.3% 13.6% 16.2%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "23 medication",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     2,
+     "(B) (n=101) (C) (n=58) (D) (n=22) * (E) (n=105)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall experience in obtaining prior 24 authorization for m",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(B) (n=102) (C) (n=59) (D) (n=23) * (E) (n=108)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "1-5 More than 5",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "MLPs (F) MLPs (G)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "22.9%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "15.0%",
+     1
+    ],
+    [
+     "item",
+     4,
+     "(F) (n=66) (G) (n=6) *",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "33.3% 16.9%",
+     2
+    ],
+    [
+     "item",
+     5,
+     "(F) (n=71) (G) (n=6) *",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "20.8% 25.0%",
+     2
+    ],
+    [
+     "item",
+     5,
+     "(F) (n=48) (G) (n=4) *",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "11.0% 16.7%",
+     2
+    ],
+    [
+     "item",
+     6,
+     "(F) (n=73) (G) (n=6) *",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "11.1% 16.7%",
+     2
+    ],
+    [
+     "item",
+     5,
+     "(F) (n=72) (G) (n=6) *",
+     5
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "38"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Physician and MLP Segments",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Composite Ratings",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 –",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Very & Somewhat Satisfied or 2-5 Physicians More than 5",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "# Definitely & Probably Yes) Solo (B) (C) Physicians (D) No ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "67.2% 62.3% 71.0% 69.2%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall Satisfaction",
+     2
+    ],
+    [
+     "item",
+     1,
+     "(B) (n=106) (C) (n=64) (D) (n=24) * (E) (n=110)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "62.0% 57.8% 60.0% 63.4%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall satisfaction with",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "25 UnitedHealthcare",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     2,
+     "(B) (n=108) (C) (n=64) (D) (n=25) * (E) (n=112)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "71.4% 66.7% 79.2% 74.5% (F)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Would recommend to patients 27",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(B) (n=105) (C) (n=63) (D) (n=24) * (E) (n=110)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "68.3% 73.9% 69.7%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "62.5%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Would recommend to other physicians 28",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     2,
+     "(B) (n=104) (C) (n=64) (D) (n=23) * (E) (n=109)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "1-5 More than 5",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "MLPs (F) MLPs (G)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "82.2% 58.1%",
+     2
+    ],
+    [
+     "item",
+     3,
+     "(F) (n=79) (G) (n=5) *",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "66.7% 53.8%",
+     2
+    ],
+    [
+     "item",
+     4,
+     "(F) (n=80) (G) (n=6) *",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "100.0% (E,F)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "60.3%",
+     1
+    ],
+    [
+     "item",
+     3,
+     "(F) (n=78) (G) (n=5) *",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "80.0% 60.3%",
+     2
+    ],
+    [
+     "item",
+     4,
+     "(F) (n=78) (G) (n=5) *",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "MLP=Mid-Level Practitioner",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "1Summary Rates most often represent the most favorable respo",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "*Caution: Small Base",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "1Summary Rates most often represent the most favorable responses for that question.",
+    "*Caution: Small Base",
+    "39"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Composite Ratings HealthChoice",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 – Volume",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "# Excellent & Very Good) 0%-10% (H)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "26.9%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Finance Issues",
+     2
+    ],
+    [
+     "item",
+     1,
+     "(H) (n=53)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "31.5%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Accuracy of claims processing 6",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(H) (n=54)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of initial claims processing 27.8% 7",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     2,
+     "(H) (n=54)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of adjustment/appeal claims",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "21.6%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "8 processing",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(H) (n=51)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "HealthChoice Volume Segments",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "HealthChoice HealthChoice HealthChoice",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Volume Volume Volume",
+     3
+    ],
+    [
+     "heading",
+     3,
+     "11%-20% (I) 21%-50% (J) 51%-100% (K)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "34.2% 33.3% 20.5%",
+     3
+    ],
+    [
+     "item",
+     4,
+     "(I) (n=32) * (J) (n=48) (K) (n=32) *",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "37.5% 37.5% 27.3%",
+     3
+    ],
+    [
+     "item",
+     4,
+     "(I) (n=33) * (J) (n=48) (K) (n=32) *",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "43.8% (I) 37.5% 18.2%",
+     4
+    ],
+    [
+     "item",
+     5,
+     "(I) (n=33) * (J) (n=48) (K) (n=32) *",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "16.1% 21.3% 25.0%",
+     3
+    ],
+    [
+     "item",
+     3,
+     "(I) (n=31) * (J) (n=47) (K) (n=32) *",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     36
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Significant differences at the 95% confidence level are shown through the use of letters. Therefore, if there is a significant difference between two segments’ percentages, there would be a letter with the",
+    "significantly higher segment’s percentage.",
+    "1Summary Rates most often represent the most favorable responses for that question.",
+    "*Caution: Small Base",
+    "40"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Composite Ratings HealthChoice",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 – Volume",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "# Excellent & Very Good) 0%-10% (H)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Customer Service/ 27.3%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Provider Relations",
+     2
+    ],
+    [
+     "item",
+     2,
+     "(H) (n=56)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Process for obtaining member eligibility 43.9%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "9 information",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     2,
+     "(H) (n=57)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Responsiveness and courtesy of the health",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "40.0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "plan’s Provider Relations/Customer Service 10 representative",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate (H) (n=55)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness to answer questions and/or",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "25.9%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "11 resolve problems",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(H) (n=58)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Quality of written communications, policy",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "23.6%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "12 bulletins and manuals",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(H) (n=55)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "HealthChoice Volume Segments",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "HealthChoice HealthChoice HealthChoice",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Volume Volume Volume",
+     3
+    ],
+    [
+     "heading",
+     3,
+     "11%-20% (I) 21%-50% (J) 51%-100% (K)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "23.6% 29.7% 30.0%",
+     3
+    ],
+    [
+     "item",
+     5,
+     "(I) (n=33) * (J) (n=50) (K) (n=34) *",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "43.8% 48.1% 42.9%",
+     3
+    ],
+    [
+     "item",
+     5,
+     "(I) (n=32) * (J) (n=52) (K) (n=35)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "40.0% 47.1%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "33.3%",
+     1
+    ],
+    [
+     "item",
+     4,
+     "(I) (n=33) * (J) (n=50) (K) (n=34) *",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "33.3% 24.2% 22.9%",
+     3
+    ],
+    [
+     "item",
+     3,
+     "(I) (n=33) * (J) (n=51) (K) (n=35)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "27.5% 32.4% 14.7%",
+     3
+    ],
+    [
+     "item",
+     4,
+     "(I) (n=34) * (J) (n=51) (K) (n=34) *",
+     8
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "1Summary Rates most often represent the most favorable responses for that question.",
+    "*Caution: Small Base",
+    "41"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Composite Ratings",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 –",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "# Excellent & Very Good)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Accuracy and accessibility of drug",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "13 formulary and formulary updates",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Customer Service/",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "14 Provider Relations overall",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Telephone system overall 15",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Specialist network has an adequate",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "number of specialists to whom I can refer 16 patients",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "HealthChoice Volume Segments",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "HealthChoice HealthChoice HealthChoice HealthChoice",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Volume Volume Volume Volume",
+     4
+    ],
+    [
+     "heading",
+     3,
+     "0%-10% (H) 11%-20% (I) 21%-50% (J) 51%-100% (K)",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "22.2% 18.8% 24.2%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "13.3%",
+     1
+    ],
+    [
+     "item",
+     1,
+     "(H) (n=54) (I) (n=32) * (J) (n=45) (K) (n=33) *",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "29.3% 32.7% 34.3%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "21.2%",
+     1
+    ],
+    [
+     "item",
+     1,
+     "(H) (n=58) (I) (n=33) * (J) (n=49) (K) (n=35)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "19.0% 17.6% 21.6% 21.9%",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(H) (n=58) (I) (n=34) * (J) (n=51) (K) (n=32) *",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "14.5% 15.2% 21.2% 14.3%",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(H) (n=55) (I) (n=33) * (J) (n=52) (K) (n=35)",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     36
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "42"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Composite Ratings",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 –",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Excellent & Very Good",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "# or 0%-25%)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Coordination of Care/",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "19 Case Management",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "No-Show HealthChoice Appointments 20",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those answering",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "HealthChoice Volume Segments",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "HealthChoice HealthChoice HealthChoice HealthChoice",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Volume Volume Volume Volume",
+     4
+    ],
+    [
+     "heading",
+     3,
+     "0%-10% (H) 11%-20% (I) 21%-50% (J) 51%-100% (K)",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "25.0% 21.4% 28.6%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "12.9%",
+     1
+    ],
+    [
+     "item",
+     1,
+     "(H) (n=48) (I) (n=31) * (J) (n=42) (K) (n=28) *",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "92.6% (I) 83.0% 81.8%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "74.2%",
+     1
+    ],
+    [
+     "item",
+     1,
+     "(H) (n=54) (I) (n=31) * (J) (n=47) (K) (n=33) *",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "1Summary Rates most often represent the most favorable respo",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "*Caution: Small Base",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Significant differences at the 95% confidence level are shown through the use of letters. Therefore, if there is a significant difference between two segments’ percentages, there would be a letter with the",
+    "significantly higher segment’s percentage.",
+    "1Summary Rates most often represent the most favorable responses for that question.",
+    "*Caution: Small Base",
+    "43"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Composite Ratings",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 –",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "# Excellent & Very Good)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Utilization Management",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of obtaining authorization for",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "21 outpatient services",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of obtaining authorization for",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "22 inpatient services",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of obtaining authorization for",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "23 medication",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall experience in obtaining prior",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "24 authorization for medications",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "HealthChoice Volume Segments",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "HealthChoice HealthChoice HealthChoice HealthChoice",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Volume Volume Volume Volume",
+     4
+    ],
+    [
+     "heading",
+     3,
+     "0%-10% (H) 11%-20% (I) 21%-50% (J) 51%-100% (K)",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "18.9% 20.8% 24.9%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "12.6%",
+     1
+    ],
+    [
+     "item",
+     3,
+     "(H) (n=49) (I) (n=31) * (J) (n=44) (K) (n=31) *",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "21.2% 28.3% 28.1%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "13.5%",
+     1
+    ],
+    [
+     "item",
+     2,
+     "(H) (n=52) (I) (n=33) * (J) (n=46) (K) (n=32) *",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "25.0% 25.7% 30.8% 10.5%",
+     4
+    ],
+    [
+     "item",
+     4,
+     "(H) (n=38) (I) (n=24) * (J) (n=35) (K) (n=26) *",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "13.2% 14.7% 14.9% 21.2%",
+     4
+    ],
+    [
+     "item",
+     3,
+     "(H) (n=53) (I) (n=34) * (J) (n=47) (K) (n=33) *",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "13.2% 14.7% 14.3% 19.4%",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(H) (n=53) (I) (n=34) * (J) (n=49) (K) (n=31) *",
+     10
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "significantly higher segment’s percentage.",
+    "1Summary Rates most often represent the most favorable responses for that question.",
+    "*Caution: Small Base",
+    "44"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Composite Ratings",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 – HealthChoice",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Very & Somewhat Satisfied or Definitely Volume",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "# & Probably Yes) 0%-10% (H)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "59.2%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall Satisfaction",
+     2
+    ],
+    [
+     "item",
+     1,
+     "(H) (n=56)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "50.9%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall satisfaction with UnitedHealthcare 25",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(H) (n=57)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "67.9%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Would recommend to patients 27",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(H) (n=56)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "58.9%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Would recommend to other physicians 28",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(H) (n=56)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "HealthChoice Volume Segments",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "HealthChoice HealthChoice HealthChoice",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Volume Volume Volume",
+     3
+    ],
+    [
+     "heading",
+     3,
+     "11%-20% (I) 21%-50% (J) 51%-100% (K)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "71.1% 72.2%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "62.4%",
+     1
+    ],
+    [
+     "item",
+     3,
+     "(I) (n=35) (J) (n=50) (K) (n=34) *",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "64.7% 68.6% 60.0%",
+     3
+    ],
+    [
+     "item",
+     2,
+     "(I) (n=34) * (J) (n=51) (K) (n=35)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "71.4% 76.5% 60.6%",
+     3
+    ],
+    [
+     "item",
+     3,
+     "(I) (n=35) (J) (n=51) (K) (n=33) *",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "77.1% 71.4% 66.7%",
+     3
+    ],
+    [
+     "item",
+     3,
+     "(I) (n=35) (J) (n=49) (K) (n=33) *",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     32
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "1Summary Rates most often represent the most favorable responses for that question.",
+    "*Caution: Small Base",
+    "45"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "United-",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Composite Ratings Healthcare",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 – Volume",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "# Excellent & Very Good) 0%-10% (L)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "25.9%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Finance Issues",
+     2
+    ],
+    [
+     "item",
+     2,
+     "(L) (n=56)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Accuracy of claims processing 28.1% 6",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     3,
+     "(L) (n=57)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of initial claims processing 31.6% 7",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     2,
+     "(L) (n=57)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of adjustment/appeal claims",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "8 processing 18.2%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(L) (n=55)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Health Plan Volume Segments",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "United- United- United-",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Healthcare Healthcare Healthcare",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Volume Volume Volume",
+     3
+    ],
+    [
+     "heading",
+     3,
+     "11%-20% (M) 21%-50% (N) 51%-100% (O)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "34.4% 42.5%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "25.5%",
+     1
+    ],
+    [
+     "item",
+     5,
+     "(M) (n=48) (N) (n=48) (O) (n=16) *",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "42.9% 43.8% 32.7%",
+     3
+    ],
+    [
+     "item",
+     6,
+     "(M) (n=49) (N) (n=49) (O) (n=16) *",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "39.6% 43.8% 26.5%",
+     3
+    ],
+    [
+     "item",
+     5,
+     "(M) (n=49) (N) (n=48) (O) (n=16) *",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "40.0% 17.4% 20.8%",
+     3
+    ],
+    [
+     "item",
+     4,
+     "(M) (n=46) (N) (n=48) (O) (n=15) *",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     36
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Significant differences at the 95% confidence level are shown through the use of letters. Therefore, if there is a significant difference between two segments’ percentages, there would be a letter with the",
+    "significantly higher segment’s percentage.",
+    "1Summary Rates most often represent the most favorable responses for that question.",
+    "*Caution: Small Base",
+    "46"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "United-",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Composite Ratings Healthcare",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 – Volume",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "# Excellent & Very Good) 0%-10% (L)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "26.0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Customer Service/",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Provider Relations",
+     2
+    ],
+    [
+     "item",
+     2,
+     "(L) (n=58)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Process for obtaining member eligibility 44.1% 9 information",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     2,
+     "(L) (n=59)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Responsiveness and courtesy of the health plan’s Provider Re",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(L) (n=57)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness to answer questions and/or",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "28.3%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "11 resolve problems",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     2,
+     "(L) (n=60)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Quality of written communications, policy 12 bulletins and m",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(L) (n=59)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Health Plan Volume Segments",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "United- United- United-",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Healthcare Healthcare Healthcare",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Volume Volume Volume",
+     3
+    ],
+    [
+     "heading",
+     3,
+     "11%-20% (M) 21%-50% (N) 51%-100% (O)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "31.9% 35.0% 23.0%",
+     3
+    ],
+    [
+     "item",
+     4,
+     "(M) (n=52) (N) (n=53) (O) (n=15) *",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "43.1% 47.3% 46.7%",
+     3
+    ],
+    [
+     "item",
+     4,
+     "(M) (n=51) (N) (n=55) (O) (n=15) *",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "48.1% (M) 53.3% 26.9%",
+     4
+    ],
+    [
+     "item",
+     3,
+     "(M) (n=52) (N) (n=52) (O) (n=15) *",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "30.9% 33.3% 21.2%",
+     3
+    ],
+    [
+     "item",
+     4,
+     "(M) (n=52) (N) (n=55) (O) (n=15) *",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "40.0% 23.1% 27.5%",
+     3
+    ],
+    [
+     "item",
+     3,
+     "(M) (n=52) (N) (n=51) (O) (n=15) *",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "1Summary Rates most often represent the most favorable responses for that question.",
+    "*Caution: Small Base",
+    "47"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "United-",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Composite Ratings Healthcare",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 – Volume",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "# Excellent & Very Good) 0%-10% (L)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Accuracy and accessibility of drug 13 formulary and formular",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(L) (n=54)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Customer Service/",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "26.3%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "14 Provider Relations overall",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(L) (n=57)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Telephone system overall 15",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "18.6%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(L) (n=59)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Specialist network has an adequate",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "number of specialists to whom I can refer 16",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "16.9%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "patients",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(L) (n=59)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Health Plan Volume Segments",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "United- United- United-",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Healthcare Healthcare Healthcare",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Volume Volume Volume",
+     3
+    ],
+    [
+     "heading",
+     3,
+     "11%-20% (M) 21%-50% (N) 51%-100% (O)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "33.3% 16.0% 21.6%",
+     3
+    ],
+    [
+     "item",
+     2,
+     "(M) (n=50) (N) (n=51) (O) (n=15) *",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "34.5% 40.0%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "26.9%",
+     1
+    ],
+    [
+     "item",
+     2,
+     "(M) (n=52) (N) (n=55) (O) (n=15) *",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "26.4% 20.0%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "13.2%",
+     1
+    ],
+    [
+     "item",
+     2,
+     "(M) (n=53) (N) (n=53) (O) (n=15) *",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "13.2% 18.9% 13.3%",
+     3
+    ],
+    [
+     "item",
+     2,
+     "(M) (n=53) (N) (n=53) (O) (n=15) *",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     36
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "48"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Composite Ratings",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 –",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Excellent & Very Good",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "# or 0%-25%)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Coordination of Care/",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "19 Case Management",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "No-Show HealthChoice Appointments 20",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those answering",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Health Plan Volume Segments",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "United- United- United- United-",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Healthcare Healthcare Healthcare Healthcare",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Volume Volume Volume Volume",
+     4
+    ],
+    [
+     "heading",
+     3,
+     "0%-10% (L) 11%-20% (M) 21%-50% (N) 51%-100% (O)",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "41.7% 18.4% 20.5% 26.0%",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(L) (n=49) (M) (n=44) (N) (n=50) (O) (n=12) *",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "91.8% 82.0% 78.8% 93.8%",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(L) (n=49) (M) (n=50) (N) (n=52) (O) (n=16) *",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "1Summary Rates most often represent the most favorable respo",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "*Caution: Small Base",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Significant differences at the 95% confidence level are shown through the use of letters. Therefore, if there is a significant difference between two segments’ percentages, there would be a letter with the",
+    "significantly higher segment’s percentage.",
+    "1Summary Rates most often represent the most favorable responses for that question.",
+    "*Caution: Small Base",
+    "49"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Composite Ratings",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 –",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "# Excellent & Very Good)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Utilization Management",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of obtaining authorization for",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "21 outpatient services",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of obtaining authorization for",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "22 inpatient services",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of obtaining authorization for",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "23 medication",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall experience in obtaining prior",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "24 authorization for medications",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Health Plan Volume Segments",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "United- United- United- United-",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Healthcare Healthcare Healthcare Healthcare",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Volume Volume Volume Volume",
+     4
+    ],
+    [
+     "heading",
+     3,
+     "0%-10% (L) 11%-20% (M) 21%-50% (N) 51%-100% (O)",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "19.0% 15.9% 21.5% 12.3%",
+     4
+    ],
+    [
+     "item",
+     3,
+     "(L) (n=50) (M) (n=47) (N) (n=47) (O) (n=14) *",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "26.0% 26.7%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "18.9% 16.7%",
+     2
+    ],
+    [
+     "item",
+     2,
+     "(L) (n=53) (M) (n=48) (N) (n=50) (O) (n=15) *",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "25.6% 19.4% 24.3% 9.1%",
+     4
+    ],
+    [
+     "item",
+     2,
+     "(L) (n=39) (M) (n=36) (N) (n=37) (O) (n=11) *",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "14.8% 15.7% 18.0%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "6.7%",
+     1
+    ],
+    [
+     "item",
+     2,
+     "(L) (n=54) (M) (n=51) (N) (n=50) (O) (n=15) *",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "16.7% 11.8% 17.6%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "6.7%",
+     1
+    ],
+    [
+     "item",
+     1,
+     "(L) (n=54) (M) (n=51) (N) (n=51) (O) (n=15) *",
+     9
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "significantly higher segment’s percentage.",
+    "1Summary Rates most often represent the most favorable responses for that question.",
+    "*Caution: Small Base",
+    "50"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Composite Ratings United-",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 – Healthcare",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Very & Somewhat Satisfied or Definitely Volume",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "# & Probably Yes) 0%-10% (L)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "58.1%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall Satisfaction",
+     2
+    ],
+    [
+     "item",
+     1,
+     "(L) (n=58)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "55.0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall satisfaction with UnitedHealthcare 25",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(L) (n=60)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "61.4%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Would recommend to patients 27",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     2,
+     "(L) (n=57)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "57.9%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Would recommend to other physicians 28",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     2,
+     "(L) (n=57)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Health Plan Volume Segments",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "United- United- United-",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Healthcare Healthcare Healthcare",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Volume Volume Volume",
+     3
+    ],
+    [
+     "heading",
+     3,
+     "11%-20% (M) 21%-50% (N) 51%-100% (O)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "71.8% 79.2%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "64.5%",
+     1
+    ],
+    [
+     "item",
+     3,
+     "(M) (n=52) (N) (n=53) (O) (n=16) *",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "59.6% 63.0% 68.8%",
+     3
+    ],
+    [
+     "item",
+     3,
+     "(M) (n=52) (N) (n=54) (O) (n=16) *",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "93.8% (L,M,N)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "75.5%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "66.7%",
+     1
+    ],
+    [
+     "item",
+     4,
+     "(M) (n=51) (N) (n=53) (O) (n=16) *",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "76.9% (L) 75.0%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "67.3%",
+     1
+    ],
+    [
+     "item",
+     4,
+     "(M) (n=52) (N) (n=52) (O) (n=16) *",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     32
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "1Summary Rates most often represent the most favorable responses for that question.",
+    "*Caution: Small Base",
+    "51"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Composite Ratings",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 –",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "# Excellent & Very Good) Physician (P)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Finance Issues 25.3%",
+     3
+    ],
+    [
+     "item",
+     2,
+     "(P) (n=45)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Accuracy of claims processing 6",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "28.9%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     2,
+     "(P) (n=45)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of initial claims processing 28.9% 7",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     2,
+     "(P) (n=45)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of adjustment/appeal claims",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "18.2%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "8 processing",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(P) (n=44)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Job Title and Survey Mode Segments",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Completed Completed Completed",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Office Manager Survey by Survey by Survey Online",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "(Q) Nurse/Other (R) Mail (S) Phone (T) (U)",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "28.9% 29.3% 28.7% 28.6% 27.3%",
+     5
+    ],
+    [
+     "item",
+     4,
+     "(Q) (n=85) (R) (n=41) (S) (n=113) (T) (n=57) (U) (n=11) *",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "31.0% 38.1% 32.7% 33.3% 36.4%",
+     5
+    ],
+    [
+     "item",
+     5,
+     "(Q) (n=87) (R) (n=42) (S) (n=113) (T) (n=60) (U) (n=11) *",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "32.2% 29.3% 33.6% 28.8% 27.3%",
+     5
+    ],
+    [
+     "item",
+     4,
+     "(Q) (n=87) (R) (n=41) (S) (n=113) (T) (n=59) (U) (n=11) *",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "23.5% 20.5% 19.6% 23.5% 18.2%",
+     5
+    ],
+    [
+     "item",
+     3,
+     "(Q) (n=81) (R) (n=39) (S) (n=112) (T) (n=51) (U) (n=11) *",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     36
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Significant differences at the 95% confidence level are shown through the use of letters. Therefore, if there is a significant difference between two segments’ percentages, there would be a letter with the significantly higher segment’s",
+    "percentage.",
+    "1Summary Rates most often represent the most favorable responses for that question.",
+    "*Caution: Small Base",
+    "52"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Composite Ratings",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 –",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "# Excellent & Very Good) Physician (P)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Customer Service/ 21.3% Provider Relations",
+     5
+    ],
+    [
+     "item",
+     1,
+     "(P) (n=46)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Process for obtaining member eligibility",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "31.1%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "9 information",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(P) (n=45)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Responsiveness and courtesy of the",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "health plan’s Provider 31.1% 10 Relations/Customer Service",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "representative",
+     1
+    ],
+    [
+     "item",
+     2,
+     "(P) (n=45)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness to answer questions and/or",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "21.7%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "11 resolve problems",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     2,
+     "(P) (n=46)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Quality of written communications,",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "22.2%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "12 policy bulletins and manuals",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     2,
+     "(P) (n=45)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Job Title and Survey Mode Segments",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Completed Completed Completed",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Office Manager Survey by Survey by Survey Online",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "(Q) Nurse/Other (R) Mail (S) Phone (T) (U)",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "27.9% 33.8% 24.4% 32.2% 25.0%",
+     5
+    ],
+    [
+     "item",
+     3,
+     "(Q) (n=92) (R) (n=46) (S) (n=112) (T) (n=70) (U) (n=11) *",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "60.4% (P,Q) 41.9% 41.1% 47.9% 45.5%",
+     6
+    ],
+    [
+     "item",
+     3,
+     "(Q) (n=93) (R) (n=48) (S) (n=112) (T) (n=73) (U) (n=11) *",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "52.3% (P) 48.5% (S) 45.5%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "38.0% 33.0%",
+     2
+    ],
+    [
+     "item",
+     4,
+     "(Q) (n=92) (R) (n=44) (S) (n=112) (T) (n=68) (U) (n=11) *",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "26.6% 31.9% 25.7% 28.8% 27.3%",
+     5
+    ],
+    [
+     "item",
+     4,
+     "(Q) (n=94) (R) (n=47) (S) (n=113) (T) (n=73) (U) (n=11) *",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "26.7% 25.0% 23.2% 26.1% 27.3%",
+     5
+    ],
+    [
+     "item",
+     4,
+     "(Q) (n=90) (R) (n=48) (S) (n=112) (T) (n=69) (U) (n=11) *",
+     11
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "53"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Composite Ratings",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 –",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "# Excellent & Very Good) Physician (P)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Accuracy and accessibility of drug",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "14.9%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "13 formulary and formulary updates",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(P) (n=47)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Customer Service/",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "19.6%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "14 Provider Relations overall",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(P) (n=46)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Telephone system overall 17.0%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "15",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     2,
+     "(P) (n=47)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Specialist network has an adequate",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "number of specialists to whom I can 12.8%",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "16 refer patients",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate (P) (n=47)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Job Title and Survey Mode Segments",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Completed Completed Completed",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Office Manager Survey by Survey by Phone Survey Online",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "(Q) Nurse/Other (R) Mail (S) (T) (U)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "21.6% 19.0% 16.2% 24.2%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "9.1%",
+     1
+    ],
+    [
+     "item",
+     3,
+     "(Q) (n=88) (R) (n=42) (S) (n=111) (T) (n=62) (U) (n=11) *",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "39.6% (P) 43.2% (S)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "34.0% 23.6% 18.2%",
+     3
+    ],
+    [
+     "item",
+     3,
+     "(Q) (n=94) (R) (n=48) (S) (n=110) (T) (n=74) (U) (n=11) *",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "20.4% 22.2% 16.8% 22.5% 18.2%",
+     5
+    ],
+    [
+     "item",
+     5,
+     "(Q) (n=93) (R) (n=45) (S) (n=113) (T) (n=71) (U) (n=11) *",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "14.3% 19.6% 15.7% 16.2% 9.1%",
+     5
+    ],
+    [
+     "item",
+     4,
+     "(Q) (n=91) (R) (n=46) (S) (n=115) (T) (n=68) (U) (n=11) *",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "1Summary Rates most often represent the most favorable respo",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "*Caution: Small Base",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "54"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Composite Ratings",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 –",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Excellent & Very Good",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "# or 0%-25%) Physician (P)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Coordination of Care/ 19 Case Management 10.0%",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(P) (n=40)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "83.7%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "No-Show HealthChoice Appointments 20",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those answering",
+     2
+    ],
+    [
+     "item",
+     1,
+     "(P) (n=43)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Job Title and Survey Mode Segments",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Completed Completed Completed",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Office Manager Survey by Survey by Phone Survey Online",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "(Q) Nurse/Other (R) Mail (S) (T) (U)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "32.1% (P)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "28.1%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "20.5% 19.6% 18.2%",
+     3
+    ],
+    [
+     "item",
+     2,
+     "(Q) (n=78) (R) (n=44) (S) (n=92) (T) (n=64) (U) (n=11) *",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "91.9% 78.6% 80.8% 92.5% (S) 81.8%",
+     6
+    ],
+    [
+     "item",
+     2,
+     "(Q) (n=86) (R) (n=42) (S) (n=99) (T) (n=67) (U) (n=11) *",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "1Summary Rates most often represent the most favorable respo",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "*Caution: Small Base",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Significant differences at the 95% confidence level are shown through the use of letters. Therefore, if there is a significant difference between two segments’ percentages, there would be a letter with the significantly higher segment’s",
+    "percentage.",
+    "1Summary Rates most often represent the most favorable responses for that question.",
+    "*Caution: Small Base",
+    "55"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Composite Ratings",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 –",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "# Excellent & Very Good) Physician (P)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "13.3%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Utilization Management",
+     2
+    ],
+    [
+     "item",
+     1,
+     "(P) (n=44)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of obtaining authorization for",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "20.0%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "21 outpatient services",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(P) (n=45)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of obtaining authorization for",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "22 inpatient services 13.9%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(P) (n=36)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of obtaining authorization for",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "23 medication 10.6%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(P) (n=47)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall experience in obtaining prior",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "24 authorization for medications 8.5%",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     1,
+     "(P) (n=47)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Job Title and Survey Mode Segments",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Completed Completed Completed",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Office Manager Survey by Survey by Survey Online",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "(Q) Nurse/Other (R) Mail (S) Phone (T) (U)",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "17.9% 24.0% 15.7% 21.0% 18.2%",
+     5
+    ],
+    [
+     "item",
+     2,
+     "(Q) (n=82) (R) (n=37) (S) (n=100) (T) (n=58) (U) (n=11) *",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "20.2% 23.7% 19.0% 22.2% 18.2%",
+     5
+    ],
+    [
+     "item",
+     2,
+     "(Q) (n=89) (R) (n=38) (S) (n=105) (T) (n=63) (U) (n=11) *",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "23.7% 28.6% 30.6%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "18.5% 18.2%",
+     2
+    ],
+    [
+     "item",
+     2,
+     "(Q) (n=59) (R) (n=28) * (S) (n=81) (T) (n=36) (U) (n=11) *",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "13.3% 22.5% 13.1% 15.2% 18.2%",
+     5
+    ],
+    [
+     "item",
+     2,
+     "(Q) (n=90) (R) (n=40) (S) (n=107) (T) (n=66) (U) (n=11) *",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "14.3% 21.4% 12.1% 16.2% 18.2%",
+     5
+    ],
+    [
+     "item",
+     2,
+     "(Q) (n=91) (R) (n=42) (S) (n=107) (T) (n=68) (U) (n=11) *",
+     11
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "56"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Segmentation Analysis (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Composite Ratings",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "(Summary Rate1 –",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Very & Somewhat Satisfied or",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "# Definitely & Probably Yes) Physician (P)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "48.6%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall Satisfaction",
+     2
+    ],
+    [
+     "item",
+     1,
+     "(P) (n=48)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall satisfaction with 39.6% 25 UnitedHealthcare",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     2,
+     "(P) (n=48)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "54.2%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Would recommend to patients 27",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     2,
+     "(P) (n=48)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "52.1%",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Would recommend to other physicians 28",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ],
+    [
+     "item",
+     2,
+     "(P) (n=48)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Job Title and Survey Mode Segments",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Completed Completed Completed Office Manager Survey by Surve",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "(Q) Nurse/Other (R) Mail (S) Phone (T) (U)",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "74.0% (P) 73.2% (P) 77.4% (S) 58.2% 57.6%",
+     8
+    ],
+    [
+     "item",
+     3,
+     "(Q) (n=94) (R) (n=45) (S) (n=113) (T) (n=72) (U) (n=11) *",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "74.0% (S) 62.5% (P) 51.7% 45.5%",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "69.1% (P)",
+     2
+    ],
+    [
+     "item",
+     5,
+     "(Q) (n=94) (R) (n=48) (S) (n=116) (T) (n=73) (U) (n=11) *",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "80.6% (P) 75.6% (P) 80.6% (S) 63.4% 63.6%",
+     8
+    ],
+    [
+     "item",
+     4,
+     "(Q) (n=93) (R) (n=45) (S) (n=112) (T) (n=72) (U) (n=11) *",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "72.3% (P) 81.4% (P) 77.8% (S)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "59.5% 63.6%",
+     2
+    ],
+    [
+     "item",
+     4,
+     "(Q) (n=94) (R) (n=43) (S) (n=111) (T) (n=72) (U) (n=11) *",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "1Summary Rates most often represent the most favorable respo",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "*Caution: Small Base",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Loyalty Analysis",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "AND",
+    "Probably Not",
+    "AND",
+    "Definitely Not",
+    "58"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Loyalty Analysis",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Loyalty Analysis",
+     2
+    ],
+    [
+     "heading",
+     2,
+     " A loyal Primary Care Provider can be defined as someone wh",
+     22
+    ],
+    [
+     "heading",
+     2,
+     "MCO to patients and other physicians.",
+     6
+    ],
+    [
+     "heading",
+     2,
+     " From this survey, we can determine PCP loyalty by examinin",
+     16
+    ],
+    [
+     "item",
+     1,
+     " Overall satisfaction with UnitedHealthcare (Q25);",
+     6
+    ],
+    [
+     "item",
+     1,
+     " Likelihood of recommending UnitedHealthcare to patients (Q",
+     9
+    ],
+    [
+     "item",
+     1,
+     " Likelihood of recommending UnitedHealthcare to other physi",
+     9
+    ],
+    [
+     "heading",
+     2,
+     " These three questions are combined to develop a “loyalty” ",
+     19
+    ],
+    [
+     "heading",
+     2,
+     "follows:",
+     1
+    ],
+    [
+     "item",
+     1,
+     " Loyal – PCPs who are very satisfied with and would recomme",
+     18
+    ],
+    [
+     "item",
+     1,
+     " Not Loyal – PCPs who are very dissatisfied with and would ",
+     19
+    ],
+    [
+     "heading",
+     2,
+     "physicians.",
+     1
+    ],
+    [
+     "item",
+     1,
+     " Indifferent – PCPs who are mixed as to whether they are sa",
+     19
+    ],
+    [
+     "heading",
+     2,
+     "UnitedHealthcare to patients and other physicians.",
+     6
+    ],
+    [
+     "heading",
+     2,
+     " The table below illustrates the category definitions.",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Would Recommend Would Recommend Overall Satisfaction with Un",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "AND Definitely Yes AND Definitely Yes",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "LOYAL Very Satisfied AND Definitely Yes AND Probably Yes",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "AND Probably Yes AND Definitely Yes",
+     6
+    ],
+    [
+     "heading",
+     3,
+     "INDIFFERENT",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "All other responses",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "AND Definitely Not AND Definitely Not",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "NOT LOYAL Very Dissatisfied AND Definitely Not AND Probably ",
+     10
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "59"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Loyalty Analysis (continued)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     2,
+     " Among the PCPs surveyed, less than two in ten PCPs overall",
+     20
+    ],
+    [
+     "heading",
+     2,
+     "can be classified as either “indifferent” (78.7%) or “not lo",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     " significant increase from previous year  significant decr",
+     12
+    ],
+    [
+     "heading",
+     2,
+     "Primary Care Provider Loyalty",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 13.8% 78.7% 7.4%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "2016 14.3% 75.7% 10.0%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "2015 21.4% 72.1% 6.5%",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Loyal Indifferent Not Loyal",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Base=Those able to rate",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Key Driver/Correlation Analysis",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "61"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Key Driver/Correlation Analysis",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Key Driver Analysis",
+     3
+    ],
+    [
+     "item",
+     1,
+     " In an effort to identify the underlying components of PCPs",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "statistical techniques were employed. Correlation analyses w",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "overall satisfaction with UnitedHealthcare (Q25) in order to",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "overall satisfaction.",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Prioritizing Actions",
+     2
+    ],
+    [
+     "item",
+     1,
+     " A key objective of any provider satisfaction research is t",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "allow UnitedHealthcare to focus resources on areas that are ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "needed. These areas are referred to as unmet needs. In addit",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare performs relatively well are driving streng",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "their impact on PCPs’ overall satisfaction, as shown on the ",
+     12
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "62"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Key Driver/Correlation Analysis (continued)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Attribute Relationship with Overall Satisfaction",
+     5
+    ],
+    [
+     "item",
+     1,
+     " Overall, the 2017 findings show that several attributes ar",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "they perceive UnitedHealthcare to be performing at a lower l",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Care/Case Management”, “Customer Service/Provider Relations ",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "questions and/or resolve problems” and “Timeliness of obtain",
+     12
+    ],
+    [
+     "item",
+     2,
+     " These attributes are referred to as unmet needs and should",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "performance on these attributes is improved, it could have a",
+     16
+    ],
+    [
+     "item",
+     1,
+     " The following attributes are identified as moderate driver",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "(Summary Rate is less than 50%): “Responsiveness and courtes",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "representative”, “Timeliness of obtaining authorization for ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "bulletins and manuals”, “Timeliness of obtaining authorizati",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "formulary and formulary updates”. These should be considered",
+     12
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Lower Ratings",
+    "Moderate Ratings",
+    "Higher Ratings",
+    "Performance",
+    "63"
+   ],
+   "watermark": [
+    "Impact on Overall Satisfaction"
+   ],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Key Driver/Correlation Analysis (continued)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Finance Issues",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Customer Service/Provider Relations",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Coordination of Care/Case Management",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Utilization Management",
+     2
+    ],
+    [
+     "heading",
+     3,
+     "ATTRIBUTE RELATIONSHIP WITH OVERALL SATISFACTION",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Coordination of Care/Case Management",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Customer Service/Provider Relations overall",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "High Telephone system overall",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness to answer questions and/or resolve problems",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of obtaining authorization for outpatient servic",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Responsiveness and courtesy of the health plan’s Provider R",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of obtaining authorization for inpatient service",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Quality of written communications, policy bulletins and",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Moderate",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "manuals",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of obtaining authorization for medication",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Accuracy and accessibility of drug formulary and formulary ",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall experience in obtaining prior authorization for med",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Specialist network has an adequate number of specialists to",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Low Timeliness of adjustment/appeal claims processing",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Accuracy of claims processing",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Timeliness of initial claims processing",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Process for obtaining member eligibility information",
+     6
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Respondents’ Comments",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "65"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "2017 State of Maryland",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Respondents’ Comments",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "UnitedHealthcare Provider",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Are there any specialties that you find problematic when it ",
+     18
+    ],
+    [
+     "heading",
+     4,
+     "2017 2016",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Responses",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "(n=89) (n=103)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Psychiatry/Mental Health",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "33.7% 28.2%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Dermatology",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "16.9% 27.2%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Orthopedics/Orthopedic Surgery",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "16.9% 24.3%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "ENT/Otolaryngology",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "12.4% 8.7%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Rheumatology",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "9.0% 9.7%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "OB/GYN",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "9.0% 6.8%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Neurology",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "7.9% 9.7%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Endocrinology",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "7.9% 6.8%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Cardiology",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "5.6% 7.8%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Pain Management",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "5.6% 1.9%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Most/All specialties",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "5.6% 3.9%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     43
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "66"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "2017 State of Maryland",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Respondents’ Comments (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "UnitedHealthcare Provider",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Please list any other comments or suggestions you have regar",
+     22
+    ],
+    [
+     "heading",
+     4,
+     "2017 2016",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Responses",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "(n=62) (n=76)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "There is limited availability of specialists/Need more local",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Get rid of/Simplify referrals/Have difficulty with referrals",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Send us an updated Provider Manual/Update the computer datab",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Too many claims are rejected/Offer more information when cla",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Satisfied with specialty services/Thank you/It’s improved 4.",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     43
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "67"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "2017 State of Maryland",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Respondents’ Comments (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "UnitedHealthcare Provider",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "What do you like best about UnitedHealthcare? (Q29)",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "2017 2016",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Responses",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "(n=121) (n=155)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Good web site/online services/User friendly/Online portal 9.",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Helpful Customer Service/Can resolve problems/Give answers o",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Timely payments of claims",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "7.4% 10.3%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Ease of verifying eligibility/Health Link",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "7.4% 9.7%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Easy/Timely/Electronic authorization system/No need for auth",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "No need for referrals/No need for written referrals/Easy ref",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Overall ease to work with/Efficient management/No problems 5",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Nothing/Nothing in particular/NA",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "30.6% 25.8%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     43
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "68"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "2017 State of Maryland",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Respondents’ Comments (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "UnitedHealthcare Provider",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "What do you like least about UnitedHealthcare? (Q30)",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "2017 2016",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Responses",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "(n=146) (n=187)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Limited participating specialists/Not enough specialties cov",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Unnecessary authorizations/Prescription authorizations/Pre-c",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "The referral process/Require too many referrals/takes too lo",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Drug formulary/Restrictive drug formulary",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "7.5% 5.3%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Online referral system does not work/is confusing/Doctors do",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Low reimbursements/Fee schedule",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "6.8% 5.3%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Slow claims processing, reimbursements/Too many denied claim",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Don’t like the automated phone system/Menus not clear/Inform",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Nothing/Nothing in particular/NA",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "21.2% (↑) 11.8%",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     43
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "69"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "2017 State of Maryland",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "Respondents’ Comments (continued)",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "UnitedHealthcare Provider",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "What recommendations for improvements do you have for United",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "2017 2016",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "Responses",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "(n=130) (n=171)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Offer more participating specialists/Local specialists/More ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Improve provider relations/Respond faster to providers/Retur",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Offer a better formulary plan/Drug formulary is too restrict",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Increase reimbursements/Fee schedule",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "5.4% 4.1%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Streamline phone system/service/Make it easier to get throug",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Update and distribute a directory for specialists/providers/",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Improve referrals process/Get rid of paper referrals/Extend ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Nothing/NA",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "28.5% 24.6%",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Significant differences at the 95% confidence level are show",
+     43
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Glossary of Terms",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "71"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Glossary of Terms",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ],
+    [
+     "item",
+     1,
+     " Attributes are the questions that relate to a specific ser",
+     14
+    ],
+    [
+     "item",
+     1,
+     " Complete and Valid Survey is determined by indication that",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "in the specific MCO) and completion of the survey.",
+     9
+    ],
+    [
+     "item",
+     1,
+     " Composite Measures are derived by combining the survey res",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "quality. Specifically, it’s the average of each response cat",
+     20
+    ],
+    [
+     "item",
+     1,
+     " Confidence Level is the degree of confidence, expressed as",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "upper specified range.",
+     3
+    ],
+    [
+     "item",
+     1,
+     " Correlation Coefficient is a statistical measure of how cl",
+     19
+    ],
+    [
+     "item",
+     1,
+     " Disposition Code is the final status given to a Provider r",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Population Criteria, 2=Incomplete (but Eligible), 3=Language",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "7=Non-Response After Maximum Attempts, 8=Added to Do Not Cal",
+     10
+    ],
+    [
+     "item",
+     1,
+     " Driving strengths are areas that, based on correlation ana",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "well.",
+     1
+    ],
+    [
+     "item",
+     1,
+     " Key Drivers are composite measures that have been found to",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "PCPs.",
+     1
+    ],
+    [
+     "item",
+     1,
+     " Question Summaries show the proportion of adult members th",
+     19
+    ],
+    [
+     "item",
+     1,
+     " Segmentation Analysis show results for overall ratings, co",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "demographic questions.",
+     2
+    ],
+    [
+     "item",
+     1,
+     " Significance Test is a test used to determine the probabil",
+     21
+    ],
+    [
+     "item",
+     1,
+     " Summary Rates generally represent the most favorable respo",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Yes and Probably Yes; Very Satisfied and Somewhat Satisfied)",
+     22
+    ],
+    [
+     "item",
+     1,
+     " Trending is the practice of examining several years of dat",
+     19
+    ],
+    [
+     "item",
+     1,
+     " Unmet needs are areas that, based on correlation analysis,",
+     20
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Survey Tool",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "73"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Survey Tool",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "74"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 3,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Survey Tool (continued)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "2017 State of Maryland UnitedHealthcare Provider",
+     6
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "document_id": "CoverageRedeterminationForm",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/CoverageRedeterminationForm.pdf",
+ "updated_at": "2026-12-02T02:25:07+00:00",
+ "source_sha256": "d9781f900b57d04cbd1c0f16867352bff60ebb696ac55d07e16d2d0517a72f11",
+ "harness_sha256": "7b381d2796e44f816fac22fa88edd0f037f81f0f38daefc47b7d2f9d1ba3b6a0",
+ "spec_sha256": "715c579e12305aab1016d7d0655f3e44d46f7adf7f8bf0d9b14071f06b3edd7c",
+ "pages": {
+  "1": {
+   "hash": "87c3d2152370666d",
+   "approved_at": "2026-12-02T02:25:07.117Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "bfa2b9b38394bead",
+   "approved_at": "2026-12-02T02:25:07.117Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "4e41d1ca5d4b4650",
+   "approved_at": "2026-12-02T02:25:07.117Z",
+   "reviewer": null
+  }
+ }
+}

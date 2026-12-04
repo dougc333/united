@@ -1,0 +1,25 @@
+{
+ "document_id": "PA-Drug-Reimbursement-Form",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/dmr/PA-Drug-Reimbursement-Form.pdf",
+ "updated_at": "2026-12-02T02:25:08+00:00",
+ "source_sha256": "e5ba68a171f69d7e2cf8dbb09a26fe06468c3a40aaede4149e88cc10b48aef1d",
+ "harness_sha256": "7b381d2796e44f816fac22fa88edd0f037f81f0f38daefc47b7d2f9d1ba3b6a0",
+ "spec_sha256": "c4a4ba8cb21f655427609248af11d4132603156876578e78f6bd44b7ea437172",
+ "pages": {
+  "1": {
+   "hash": "c624750b6d9f9a11",
+   "approved_at": "2026-12-02T02:25:07.117Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "16c0046a8c0a0c7b",
+   "approved_at": "2026-12-02T02:25:07.117Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "affa86d2dbf8ede5",
+   "approved_at": "2026-12-02T02:25:07.117Z",
+   "reviewer": null
+  }
+ }
+}

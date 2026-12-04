@@ -1,0 +1,20 @@
+{
+ "document_id": "TN-NurseLine",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TN-NurseLine.pdf",
+ "updated_at": "2026-12-02T02:25:19+00:00",
+ "source_sha256": "b0e93dd75725d9f69292ea2b5055408759073e666e4743f9d984a0ed83c8eb60",
+ "harness_sha256": "7b381d2796e44f816fac22fa88edd0f037f81f0f38daefc47b7d2f9d1ba3b6a0",
+ "spec_sha256": "bbbf1ed25b1c620cecc9eafd8e615164828e10b14a2539f7b2dcb1a7d87d855f",
+ "pages": {
+  "1": {
+   "hash": "19f0eadaa3f6514b",
+   "approved_at": "2026-12-02T02:25:07.119Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "3f0d8b7dd6ab724c",
+   "approved_at": "2026-12-02T02:25:07.119Z",
+   "reviewer": null
+  }
+ }
+}

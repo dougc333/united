@@ -1,0 +1,40 @@
+{
+ "document_id": "NE-Quality-Report-ES",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NE-Quality-Report-ES.pdf",
+ "updated_at": "2026-12-02T02:25:16+00:00",
+ "source_sha256": "8713714d743003992b51e36af76e5062722eb8df7627e2f2f9f9183ffec14342",
+ "harness_sha256": "7b381d2796e44f816fac22fa88edd0f037f81f0f38daefc47b7d2f9d1ba3b6a0",
+ "spec_sha256": "70ba552bd3334bbe224b24c48abb54321da44e0b39c5a439b2efe9cf8becc6ff",
+ "pages": {
+  "1": {
+   "hash": "cdbde4c91d4215c7",
+   "approved_at": "2026-12-02T02:25:07.119Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "08233db6000543b4",
+   "approved_at": "2026-12-02T02:25:07.119Z",
+   "reviewer": null
+  },
+  "3": {
+   "hash": "ee43192fd07b8b32",
+   "approved_at": "2026-12-02T02:25:07.119Z",
+   "reviewer": null
+  },
+  "4": {
+   "hash": "5345b4a53718ab6b",
+   "approved_at": "2026-12-02T02:25:07.119Z",
+   "reviewer": null
+  },
+  "5": {
+   "hash": "87b8f920fe472b99",
+   "approved_at": "2026-12-02T02:25:07.119Z",
+   "reviewer": null
+  },
+  "6": {
+   "hash": "ffb4f848ea03f8e2",
+   "approved_at": "2026-12-02T02:25:07.119Z",
+   "reviewer": null
+  }
+ }
+}

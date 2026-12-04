@@ -1,0 +1,20 @@
+{
+ "document_id": "TX-Star-MAC-flyer",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TX-Star-MAC-flyer.pdf",
+ "updated_at": "2026-12-02T02:25:21+00:00",
+ "source_sha256": "ff606fa1c286b777d9cdeb84c561b9cf84d0e38abf266bb8c60978568136a3eb",
+ "harness_sha256": "7b381d2796e44f816fac22fa88edd0f037f81f0f38daefc47b7d2f9d1ba3b6a0",
+ "spec_sha256": "65a745d6f93a01783dc8c8af70941eeea09ad510f42c1a153e12ebb2249cd98c",
+ "pages": {
+  "1": {
+   "hash": "3cc0aef40a93bd1a",
+   "approved_at": "2026-12-02T02:25:07.120Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "ea7e829bb33a1fb5",
+   "approved_at": "2026-12-02T02:25:07.120Z",
+   "reviewer": null
+  }
+ }
+}

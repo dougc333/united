@@ -1,0 +1,20 @@
+{
+ "document_id": "TX-External-Medical-Review-Info",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TX-External-Medical-Review-Info.pdf",
+ "updated_at": "2026-12-02T02:25:21+00:00",
+ "source_sha256": "a324a561ffee193f01b172f88b03c17c7916d21836cfde054608240717088e1e",
+ "harness_sha256": "7b381d2796e44f816fac22fa88edd0f037f81f0f38daefc47b7d2f9d1ba3b6a0",
+ "spec_sha256": "000cdff460a6267037fe355bc5ef36751f8850daa2258c9f6387fb9ca1d13b61",
+ "pages": {
+  "1": {
+   "hash": "7233047d73882ac7",
+   "approved_at": "2026-12-02T02:25:07.120Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "8de1c7b41eb84bd6",
+   "approved_at": "2026-12-02T02:25:07.120Z",
+   "reviewer": null
+  }
+ }
+}

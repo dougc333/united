@@ -1,0 +1,522 @@
+{
+ "document_id": "TX-Drug-Reimbursement-Form-ES",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/dmr/TX-Drug-Reimbursement-Form-ES.pdf",
+ "status": "draft-unreviewed",
+ "pages": 4,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "WF13036795_022224"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 3,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Formulario de solicitud de reembolso de medicamentos recetad",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Utilice este formulario para solicitar el reembolso de los m",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "que se indican al dorso.",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "1. Información del miembro",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "RxGroup (consulte la tarjeta de identificación)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Apellido",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Dirección de correo postal",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Ciudad",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Identificación de miembro (consulte la tarjeta de identifica",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Nombre Inicial del segundo nombre",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "N.º de apto.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Estado Código postal",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "La receta es para □ usted mismo □ cónyuge □ dependiente Fech",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "2. Información del padre/madre con custodia",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Para solicitudes de reembolso de padre/madre para un hijo (m",
+     23
+    ],
+    [
+     "item",
+     1,
+     "1. La madre/el padre no está inscrito en el mismo plan de sa",
+     17
+    ],
+    [
+     "item",
+     1,
+     "2. La madre/el padre no reside en el mismo hogar que el susc",
+     44
+    ],
+    [
+     "paragraph",
+     0,
+     "reclamaciones. Nombre del tutor legal",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Nombre del tutor que solicita el reembolso",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Enviar el pago por correo postal a",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "3. Información sobre el médico y la farmacia",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Nombre del médico que emite la receta",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Número de teléfono del médico que emite la receta con código",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Teléfono de contacto del tutor legal",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Teléfono de contacto del tutor que solicita el reembolso",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Nombre de la farmacia que entrega el medicamento",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Número de teléfono de la farmacia que entrega el medicamento",
+     14
+    ],
+    [
+     "item",
+     1,
+     "4. Motivo de la solicitud Seleccione las opciones adecuadas ",
+     12
+    ],
+    [
+     "item",
+     1,
+     "□ No utilicé mi tarjeta de identificación para medicamentos ",
+     16
+    ],
+    [
+     "item",
+     1,
+     "□ Mi cobertura primaria es con otra compañía de seguros (coo",
+     24
+    ],
+    [
+     "item",
+     2,
+     "□ Envío una Explicación de Beneficios (Explanation of Benefi",
+     17
+    ],
+    [
+     "item",
+     2,
+     "□ Envío un recibo de copago.",
+     6
+    ],
+    [
+     "item",
+     1,
+     "□ Utilicé una farmacia no participante (explique).",
+     7
+    ],
+    [
+     "item",
+     1,
+     "□ Mi farmacia facturó al plan equivocado.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "□ Compré un anticonceptivo de venta libre (Over-the-Counter,",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "5. Acuse de recibo",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "(su farmacéutico debe completar la sección C al dorso de est",
+     12
+    ],
+    [
+     "item",
+     3,
+     "□ Estaba esperando la aprobación de un medicamento.",
+     8
+    ],
+    [
+     "item",
+     3,
+     "□ Compré medicamentos fuera de los Estados Unidos. País_ ___",
+     12
+    ],
+    [
+     "item",
+     3,
+     "□ Otro (explique)",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Certifico que el (los) medicamento(s) por el (los) que se so",
+     89
+    ],
+    [
+     "paragraph",
+     0,
+     "Firma: _____________________________________________________",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "pagó en la farmacia. Estos recibos servirán como EOB.",
+    "Página 2 de 2"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Instrucciones para enviar el formulario",
+     5
+    ],
+    [
+     "item",
+     1,
+     "1. Incluya el recibo original de la farmacia para cada medic",
+     48
+    ],
+    [
+     "item",
+     1,
+     "2. Los recibos de anticonceptivos de venta libre deben conte",
+     17
+    ],
+    [
+     "item",
+     1,
+     "3. Lea detenidamente el Acuse de recibo (sección 5) en la po",
+     34
+    ],
+    [
+     "item",
+     1,
+     "4. Envíe el formulario completo con los recibos de la farmac",
+     69
+    ],
+    [
+     "heading",
+     4,
+     "Sección A: Recibos de la farmacia para el reembolso",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Utilice la siguiente lista de verificación para asegurarse d",
+     22
+    ],
+    [
+     "item",
+     1,
+     "□ Fecha en que se surtió la receta □ Número del Código Nacio",
+     26
+    ],
+    [
+     "item",
+     1,
+     "□ Nombre y dirección de la farmacia □ Nombre del fármaco y c",
+     15
+    ],
+    [
+     "item",
+     1,
+     "□ Nombre o número de identificación del médico que receta",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "Sección B: Recibos de anticonceptivos de venta libre",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Utilice la siguiente lista de verificación para asegurarse d",
+     42
+    ],
+    [
+     "item",
+     1,
+     "□ Fecha de compra __________________________________________",
+     5
+    ],
+    [
+     "item",
+     1,
+     "□ Nombre del anticonceptivo comprado _ _____________________",
+     7
+    ],
+    [
+     "item",
+     1,
+     "□ Cantidad (p. ej., una caja, 28 comprimidos, etc.) _ ______",
+     11
+    ],
+    [
+     "item",
+     1,
+     "□ Lugar donde se compró el artículo _ ______________________",
+     9
+    ],
+    [
+     "item",
+     1,
+     "□ Confirmación del precio pagado _ _________________________",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Sección C: Información de la farmacia (SOLO para medicamento",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "(Debe completarlo y firmarlo el farmacéutico)",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Escriba el número de NDC de 11 dígitos VÁLIDO N.° de Fecha",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "Cantidad*",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "11 dígitos VÁLIDO ingrediente†",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Para cada número de NDC, indique la cantidad métrica expre",
+     22
+    ],
+    [
+     "item",
+     1,
+     "• Indique el monto TOTAL pagado por el paciente.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Se deben proporcionar los recibos junto con este formulari",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "cargos por composición deben ser iguales a los costos totale",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Total",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "X _ _______________________________________________ Firma de",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Sección D: Coordinación de beneficios",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Debe presentar las reclamaciones dentro del plazo de un año ",
+     131
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Todas las marcas comerciales de Optum® son propiedad de Optum, Inc. en los EE. UU. y otras jurisdicciones.",
+    "Todos los demás nombres de productos o marcas son marcas comerciales o registradas de sus respectivos propietarios.",
+    "© 2024 Optum, Inc. Todos los derechos reservados. WF13036795_022224"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Cualquier persona que, a sabiendas y con el objetivo de defr",
+     165
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "The company does not discriminate on the basis of race, colo",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Free services are provided to help you communicate with us, ",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "ATENCIÓN: Si habla español (Spanish), La compañía no discrim",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Se brindan servicios gratuitos para ayudarle a comunicarse c",
+     42
+    ]
+   ]
+  }
+ ]
+}

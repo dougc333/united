@@ -1,0 +1,20 @@
+{
+ "document_id": "Flu-FAQs-EN",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/Flu-FAQs-EN.pdf",
+ "updated_at": "2026-12-02T02:25:11+00:00",
+ "source_sha256": "a9f507aad273d697eb491bee65930e140cd11aa1ab866dec149c1be9908e43df",
+ "harness_sha256": "7b381d2796e44f816fac22fa88edd0f037f81f0f38daefc47b7d2f9d1ba3b6a0",
+ "spec_sha256": "0933cd6f89a59ee630ba81b311fc9f455e7ffb528249bf41fcd13670f64212d7",
+ "pages": {
+  "1": {
+   "hash": "4a82d50fb20e9ce0",
+   "approved_at": "2026-12-02T02:25:07.117Z",
+   "reviewer": null
+  },
+  "2": {
+   "hash": "bec8d28288934e0f",
+   "approved_at": "2026-12-02T02:25:07.117Z",
+   "reviewer": null
+  }
+ }
+}

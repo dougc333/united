@@ -1,0 +1,372 @@
+{
+ "document_id": "Health-Tip-Flyer-Mens-Health-Spanish",
+ "source": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Flyer-Mens-Health-Spanish.pdf",
+ "status": "draft-unreviewed",
+ "pages": 2,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "continúa"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare | Consejo de Salud",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "Consejo de salud:",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "Salud masculina",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Es importante que los hombres hagan ejercicio, coman sano y ",
+     16
+    ],
+    [
+     "heading",
+     2,
+     "cinco por ciento de los hombres mayores de veinte años se cl",
+     16
+    ],
+    [
+     "heading",
+     2,
+     "mayor porcentaje de los hombres (50%) tiene la presión arter",
+     16
+    ],
+    [
+     "heading",
+     2,
+     "Principales causas de muerte en",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "los hombres",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "La principal causa de muerte de los hombres es la enfermedad",
+     45
+    ],
+    [
+     "item",
+     1,
+     "• Cáncer",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Lesiones involuntarias o accidentes2,",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "Existen muchos factores de riesgo que",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "afectan la salud masculina",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Algunos de estos incluyen:",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Obesidad",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "•",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• La falta de ejercicio",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Tabaquismo",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Beber alcohol",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Dormir mal",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "•",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Los hombres y el aislamiento social",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Las investigaciones han demostrado que los hombres tienden a",
+     52
+    ],
+    [
+     "paragraph",
+     0,
+     "•",
+     1
+    ],
+    [
+     "item",
+     2,
+     "• Tomar una clase o aprender una nueva habilidad",
+     9
+    ],
+    [
+     "item",
+     2,
+     "• Inscribirse en una noche de juegos",
+     7
+    ],
+    [
+     "item",
+     2,
+     "• 5,",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "Los hombres y el estrés",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Los hombres a menudo sufren mucho estrés, pero son más prope",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "•",
+     1
+    ],
+    [
+     "item",
+     2,
+     "• Hacer ejercicio",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Meditar",
+     2
+    ],
+    [
+     "item",
+     2,
+     "• Dormir mucho",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Conectarse con su comunidad u organizaciones religiosas3,",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "4,",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Esta información solo tiene fines informativos generales y no tiene como objetivo ni debe ser considerada como consejo médico. Las personas deben consultar a un profesional médico apropiado para determinar qué",
+    "puede ser indicado para ellas.",
+    "11/23 © 2023 United HealthCare Services, Inc. Todos los derechos reservados. M57233-V"
+   ],
+   "watermark": [],
+   "links": [
+    "https://www.cdc.gov/bloodpressure/facts.htm#:~:text=Uncontrolled%20high%20blood%20pressure%20is",
+    "https://www.cdc.gov/nchs/fastats/mens-health.htm",
+    "https://www.cdc.gov/violenceprevention/about/copingwith-stresstips.html",
+    "https://www.uhc.com/health-and-wellness/health-topics/mens-health/preventive-care"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Pruebas de detección sugeridas y Pequeños cambios pueden red",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "exámenes médicos para hombres4, su riesgo",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Someterse a exámenes de salud en el momento adecuado es Para",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "puede hacer por su salud. Los exámenes de detección pueden d",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "Es importante que los hombres se hagan exámenes médicos regu",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "•",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "•",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "•",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "•",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "comportamiento para ayudar a controlar los riesgos o mantene",
+     19
+    ],
+    [
+     "item",
+     2,
+     "• Alcanzar y mantener un peso saludable. Alcanzar un peso sa",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "•",
+     1
+    ],
+    [
+     "item",
+     2,
+     "• Hacer ejercicio de manera regular. Ser físicamente activo ",
+     46
+    ],
+    [
+     "item",
+     2,
+     "• No usar productos con tabaco",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "•",
+     1
+    ],
+    [
+     "item",
+     2,
+     "• Dormir de 7 a 9 horas por noche",
+     9
+    ],
+    [
+     "item",
+     2,
+     "• Consulte a su médico para recibir atención de rutina4,",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Enfermedades de Transmisión Sexual",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "•",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "1 Centros para el Control y la Prevención de Enfermedades, S",
+     102
+    ]
+   ]
+  }
+ ]
+}

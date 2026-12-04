@@ -1,0 +1,2424 @@
+{
+ "document_id": "HI-Medicaid-Newsletter-Spring-2026-KO",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/spring/HI-Medicaid-Newsletter-Spring-2026-KO.pdf",
+ "status": "draft-unreviewed",
+ "pages": 13,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Honolulu, HI 96813",
+    "1132 Bishop Street, Suite 400",
+    "UnitedHealthcare Community Plan",
+    "CSHI26MD0369787_001"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com"
+   ],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "2026년 2분기",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "UnitedHealthcare® Community Plan",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "HealthTalk",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "더 나은 건강을 위한 여정",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "귀하의 건강 플랜에서 어떤 약품이",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "보장되는지 알고 계십니까?",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "처방약 혜택에 대한 자세한 내용은 2",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "페이지를 참조하십시오.",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "플랜 혜택",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "귀하를 위한 치료",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "저희는 필요한 치료를 필요한 시기에 받으실",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "수 있도록 해 드리고자 합니다.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "의료 서비스 제공자의 진료실에 가는 데 도움이",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "필요한 경우, 저희 플랜은 진료 예약에 필요한 교통편",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "혜택을 제공합니다.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "즉시 의료 서비스 제공자를 방문해야 하는 경우, 긴급",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "치료 센터에서 근무 시간 후 진료를 제공합니다. 또한",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "많은 의료 서비스 제공자들이 Nurse Line을",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "제공하고 있으며 연중무휴 언제든지 전화하실 수",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "있습니다. 대부분의 주에서 가상 방문이 제공됩니다.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "플랜 가입자는 이러한 서비스를 이용하실 수 있음을",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "알려드립니다.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "의료 서비스 제공자 찾기, 교통편 혜택 안내, 긴급 치료",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "센터 위치 확인은 myuhc.com을 방문하거나",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare 앱을 이용하십시오.",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2 HealthTalk | 2026년 2분기"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/communityplan",
+    "https://uhcprovider.com/cpg"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "치료 지침",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "최고의 치료",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "저희는 의료 서비스 제공자가",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "가입자를 가장 잘 돌볼 수",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "있도록 도구를 제공합니다.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "이러한 도구를 임상 진료",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "지침이라고 합니다. 이러한",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "도구는 의료 서비스 제공자에게",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "질병을 관리하고 건강을",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "증진하는 방법에 대한 정보를",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "제공합니다. 이 지침은 당뇨병,",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "고혈압, 우울증과 같은 다양한",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "질병과 상태에 대한 치료를",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "다룹니다. 또한 적절한",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "식이요법, 운동, 권장 백신을 잘",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "유지하는 방법에 관한 정보를",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "제공합니다.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "자세히 알아보기. 자세한 내용은",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "uhcprovider.com/cpg를",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "참조하십시오.",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "플랜 혜택",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "약품 혜택 알기",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "저희 웹사이트를 방문하여 처방약 혜택에 대해 알아보십시오.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "여기에는 다음에 대한 정보가 포함됩니다.",
+     5
+    ],
+    [
+     "item",
+     1,
+     "1. 어떤 약품이 보장되는지? 거기에는 보장되는 약품 목록이",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "있습니다. 브랜드 약품 대신 제네릭 약품을 사용해야 할",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "수도 있습니다.",
+     2
+    ],
+    [
+     "item",
+     1,
+     "2. 처방약을 조제받을 수 있는 곳. 귀하의 플랜을 수락하는",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "가까운 약국을 찾을 수 있습니다. 또한 우편으로 특정",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "약품을 받을 수도 있습니다.",
+     4
+    ],
+    [
+     "item",
+     1,
+     "3. 적용될 수 있는 규칙. 일부 약품은 특정 경우에만 보장될 수",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "있습니다. 예를 들어, 우선 다른 약품을 시도해야 할 수",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "있습니다. (이를 단계 요법이라고 합니다.) 또는 약품을",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "사용하려면 UnitedHealthcare의 승인이 필요할 수",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "있습니다. (이를 사전 승인이라고 부릅니다.) 또한 특정",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "약품을 받을 수 있는 금액에 제한이 있을 수 있습니다.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "4. 귀하가 부담해야 할 비용. 처방약에 대한 코페이먼트가",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "없습니다.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "찾아보기. 약품 혜택은",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "myuhc.com/CommunityPlan에서",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "확인하십시오. 또는, 가입자 서비스에 무료 전화번호",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "1-888-980-8728(TTY 711)번으로 연락하십시오.",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "3 HealthTalk | 2026년 2분기"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "플랜 혜택",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "치료 내용",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan은 귀하의 건강을 유지하는",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "데 도움이 되는 프로그램과 서비스를 제공합니다. 또한 질병 및 기타",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "치료 요구를 더 잘 관리하는 데 도움이 되는 서비스도 제공합니다.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "이는 인구 건강 프로그램의 일부입니다. 여기에는 다음이 포함될 수",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "있습니다.",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• 건강 교육 및 알림",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• 출산 지원 및 교육",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• 약물 사용 장애에 대한 지원",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• 복잡한 건강상의 필요에 도움이 되는 프로그램(케어 매니저가",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "담당 의사 및 기타 외부 기관과 협력)",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "이러한 프로그램은 자발적입니다. 이는 무료로 제공됩니다. 언제든지",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "프로그램을 중단할 수 있습니다.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "자세한 정보는 myuhc.com에서 확인하실 수 있습니다. 귀하에게",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "제공되는 혜택, 프로그램 및 서비스에 대해 자세히 알아볼 수",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "있습니다. 케이스 관리 프로그램에 대한 의뢰를 원하시면, 무료 전화",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "1-888-980-8728(TTY 711)번으로 가입자 서비스에 전화하십시오.",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "진료 받기",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "주도권을 갖기",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "의료 서비스 제공자의 진료를 준비하십시오.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "의료 서비스 제공자의 진료를 미리 준비하면 진료를 최대한 활용하는 데 도움이 될 수 있습니다. 또한 의료",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "서비스 제공자에게 귀하가 받은 모든 치료 내용을 알리는 것도 도움이 됩니다. 다음은 귀하가 건강 관리의",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "주도권을 갖는 방법입니다.",
+     3
+    ],
+    [
+     "item",
+     1,
+     "1. 방문하기 전에 이번 진료에서 무엇을 얻고자 하는지 생각해 보십시오. 도움이 필요한 세 가지 주요",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "사항에 집중하십시오.",
+     2
+    ],
+    [
+     "item",
+     1,
+     "2. 정기적으로 복용 중인 약물이나 비타민이 있다면 의료 서비스 제공자에게 알려주십시오. 목록을",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "작성하여 지참하십시오. 또는 약 자체를 지참하십시오.",
+     6
+    ],
+    [
+     "item",
+     1,
+     "3. 현재 진료를 받고 있는 다른 서비스 제공자가 있다면 의료 서비스 제공자에게 알려주십시오. 행동 건강",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "서비스 제공자를 포함시키십시오. 그들이 처방한 약물이나 치료법도 이야기하십시오. 또한 귀하가",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "받은 모든 검사 결과지 사본도 지참하십시오.",
+     6
+    ],
+    [
+     "item",
+     1,
+     "4. 병원이나 응급실에 다녀오셨다면, 퇴원 후 가능한 한 빨리 의료 서비스 제공자를 찾아가십시오. 퇴원",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "지시사항을 의료 서비스 제공자와 공유하십시오. 적절한 사후 관리를 통해 재입원이나 응급실",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "재방문을 예방할 수 있습니다.",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "4 HealthTalk | 2026년 2분기"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "활용 관리",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "올바른 치료",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan은 활용 관리(utilization managemen",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "모든 매니지드 케어 건강 플랜은 그렇게 합니다. 가입자들이 적시에 적절한 장소에서 적절한 치료를 받을",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "수 있도록 하는 방법입니다.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "진료가 지침을 충족하지 못할 경우 의사가 요청을 검토합니다. 이들은 치료와 서비스가 올바른지",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "결정합니다. 서비스는 귀하의 혜택에 따라 보장되어야 합니다. 저희는 서비스 거부에 대해 의사 또는",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "직원에게 보상하지 않습니다. 미비한 치료 제공에 대해 누구에게도 보상하지 않습니다.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "가입자 및 의사는 거부에 대해 이의를 제기할 권리가 있습니다. 거부 고지에 이의 제기 방법이 나와",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "있습니다.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "질문이 있으십니까? 저희 직원과 상담하실 수 있습니다. 운영 시간은 오전 7:45~오후 4:30",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "입니다. (하와이 표준시 기준). 메시지를 남겨 주시면 전화로 연락을 드리겠습니다. 필요한 경우",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "TDD/TTY 서비스 및 언어 지원을 이용하실 수 있습니다. 무료 전화번호 1-888-980-8728",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "(TTY 711)번으로 전화 주십시오.",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "5 HealthTalk | 2026년 2분기"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "가입자 핸드북",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "책 내용",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "가입자 핸드북을 읽어 보셨습니까? 아주 유용한 정보를 얻을 수 있습니다. 플랜 이용 방법에 대해",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "설명합니다. 이는 다음을 설명합니다.",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• 가입자 권리 및 책임",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• 귀하에 해당하는 혜택 및 서비스",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• 귀하에 해당되지 않는 혜택 및 서비스(제외)",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• 치료에 대해 귀하가 부담할 수 있는 비용",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• 네트워크 의료 서비스 제공자에 대해 알아보는",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "방법",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• 처방약 혜택이 운영되는 방법",
+     5
+    ],
+    [
+     "item",
+     2,
+     "• 일차, 근무 시간 외, 행동 건강, 전문 분야, 병원 및",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "응급 치료를 받는 장소, 시기 및 방법",
+     7
+    ],
+    [
+     "item",
+     2,
+     "• 당사의 개인정보 보호정책",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• 청구서를 받는 경우 해야 할 일",
+     7
+    ],
+    [
+     "item",
+     2,
+     "• 불만을 제기하거나 보장 결정에 이의를 제기하는",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "방법",
+     1
+    ],
+    [
+     "item",
+     2,
+     "• 통역사를 요청하거나 언어 또는 번역에 대한",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "다른 도움을 받는 방법",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• 거주 지역 이외의 장소에 있을 때 치료가 필요한",
+     9
+    ],
+    [
+     "item",
+     2,
+     "• 플랜이 새로운 치료 또는 기술이 보장되는지",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "경우 해야 할 일",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "결정하는 방법",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• 네트워크 외 의료 서비스 제공자로부터 진료를",
+     7
+    ],
+    [
+     "item",
+     2,
+     "• 사기 및 남용을 보고하는 방법",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "받을 수 있는 시기와 방법 모든 것을 누리세요. 가입자 핸드북은 myuhc.com에서 온라인으로 확인하실 수",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "또는 가입자 서비스에 무료 전화번호 1-888-980-8728(TTY 711)번으로 전화하여 핸드북",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "사본을 요청하십시오.",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "6 HealthTalk | 2026년 2분기"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Language help",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Communication needs",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "We provide free services to help you communicate with us. We",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "9 Member Services at the phone number on page 9.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "9",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "9.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "9.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "9.",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "7 HealthTalk | 2026년 2분기"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "정신 건강",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Calm Health",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Calm Health 앱으로 정신 건강을 관리하십시오.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "이 무료 앱은 귀하의 웰빙 관리를 도울 수 있도록",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "설계된 디지털 프로그램을 제공합니다.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare® 앱을 다운로드한 후",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Coverage & Benefits(보장 및 혜택) 페이지에서",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Calm Health를 찾아 시작하십시오.",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "플랜 혜택",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "최고 품질",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "에는 품질 향상 프로그램이 있습니다.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "당사의 품질 향상 프로그램은 가입자들에게",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "보다 나은 의료 및 서비스를 제공하기 위해",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "운영됩니다. 매년 저희는 목표를 설정하고",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "진행 상황을 측정합니다.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "저희 목표 중 일부는 임산부와 아동이 받는",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "서비스의 수를 개선하는 데 중점을 둡니다.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "여기에는 산후 방문, 건강검진 및",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "예방접종이 포함됩니다. 다른 목표는",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "당뇨병과 같은 특정 질환을 가진 사람들이",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "필요한 검사를 받도록 하는 데 중점을",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "둡니다. 가입자가 정신 건강 문제로",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "병원이나 응급실에 가야 하는 경우도",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "있습니다. 이런 일이 발생하면, 저희의",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "목표는 가입자가 귀가한 후 정신 건강",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "전문가의 진료를 받도록 하는 것입니다.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "또한 매년 가입자를 대상으로 설문조사를",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "실시합니다. 저희는 저희 건강 플랜이",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "어떻게 운영되고 있다고 생각하는지",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "확인하고자 합니다. 저희는 의료 서비스",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "제공자 네트워크 및 고객 서비스를 포함하여",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "저희가 제공하는 서비스를 개선하기 위해 이",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "피드백을 사용합니다. 올해 저희는 가입자의",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "디지털 경험을 개선하기 위해 노력하고",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "있습니다.",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "품질 개선 프로그램 및 결과에 대한",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "자세한 정보를 원하십니까? 가입자",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "서비스에 무료 전화번호",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "1-888-980-8728(TTY 711)",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "번으로 연락하십시오.",
+     2
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "8 HealthTalk | 2026년 2분기"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan",
+    "https://www.uhc.com/content/dam/uhcdotcom/en/npp/NPP-UHC-CS-Medical-EN.pdf",
+    "https://www.uhc.com/privacy"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "건강 형평성",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "당사의 개인 언어 및 문화 데이터 사용 및 보호",
+     9
+    ],
+    [
+     "heading",
+     1,
+     "방법",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "당사는 귀하에 대한 정보를 받습니다. 여기에는 귀하의 인종, 민족, 사용 언어, 성적 지향, 사회적 요구, ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "등이 포함될 수 있습니다. 귀하에 대한 이 데이터 및 기타 개인 정보는 보호 대상 건강 정보(Protecte",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Health Information, PHI)입니다. 당사는 귀하의 의료 서비스 필요를 충족시키기 위한 치료,",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "운영의 일환으로 이 정보를 귀하의 의료 서비스 제공자와 공유할 수 있습니다. 당사가 제공하는 서비스를",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "개선하기 위해 이를 사용하는 방법의 예는 다음과 같습니다.",
+     8
+    ],
+    [
+     "item",
+     2,
+     "• 치료 격차 발견",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• 다른 언어로 지원",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• 귀하의 필요에 맞는 프로그램 만들기",
+     6
+    ],
+    [
+     "item",
+     2,
+     "• 담당 치료 제공자에게 귀하가 사용하는 언어에 대해 알리기",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "당사는 보장을 거부하거나 혜택을 제한하기 위해 이 데이터를 사용하지 않습니다. 당사는 다른 모든 PHI",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "를 보호하는 것과 동일한 방식으로 이 정보를 보호합니다. 접근 권한은 이를 사용해야 할 필요가 있는",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "직원으로 제한됩니다. 당사의 건물과 컴퓨터는 보안이 철저합니다. 컴퓨터 암호 및 기타 시스템 보호를",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "통해 데이터는 안전하게 보호됩니다.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "귀하의 정보 보호 방법에 관한 자세한 내용은 uhc.com/privacy 및",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "uhc.com/content/dam/uhcdotcom/en/npp/NPP-UHC-CS-Medical-EN.p",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "있습니다.",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "개인정보보호",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "당사는 귀하의 개인정보보호를 매우 중요하게 생각합니다. 당사는 귀하의 가족의 보호대상 건강정보",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "(PHI)에 매우 주의를 기울이고 있습니다. 또한 당사는 귀하의 금융 정보(financial informat",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "보호합니다. 당사는 PHI와 FI를 사용하여 사업을 운영합니다. 이는 당사가 귀하에게 제품, 서비스 및",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "정보를 제공하는 데 도움이 됩니다.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "당사는 모든 사업 분야에서 구두, 서면 및 전자 방식의 PHI 및 FI를 보호합니다. 당사는 PHI와 FI를",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "안전하게 지키는 규칙과 기술을 가지고 있습니다. 당사는 귀하의 PHI 또는 FI의 분실 또는 파기를 원하지",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "않습니다. 그 누구도 이를 오용하지 않도록 하고자 합니다. 당사는 PHI 및 FI를 신중하게 사용하는지",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "확인합니다.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "당사에는 다음을 설명하는 정책이 있습니다.",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• PHI 및 FI 사용 방법",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• PHI 및 FI를 다른 사람과 공유할 수 있는 경우",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• 귀하 가족의 PHI 및 FI에 대한 귀하의 권리",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "가입자 핸드북에서 당사 개인정보보호 정책을 확인하실 수 있습니다. myuhc.com/CommunityPlan",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "에서 온라인으로 볼 수 있습니다. 가입자 서비스에 무료 전화번호 1-888-980-8728(TTY 711)번",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "전화하여 사본을 우편으로 보내달라고 요청할 수도 있습니다. 당사가 정책을 변경하는 경우, 귀하에게",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "고지서를 우편으로 발송할 것입니다.",
+     4
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "9 HealthTalk | 2026년 2분기"
+   ],
+   "watermark": [],
+   "links": [
+    "http://UHCDoctorChat.com",
+    "http://myuhc.com/communityplan",
+    "http://uhc.com/legal",
+    "http://uhc.com/privacy"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "가입자 핸드북",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "회원자격, 혜택 및 플랜 상세 정보",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "가입자 핸드북은 매년 업데이트됩니다. myuhc.com/communityplan에서 볼 수 있습니다.",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "여기에는 개인정보 보호 관행 고지 및 차별 금지 고지가 포함됩니다. 또한 uhc.com/privacy 및",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "uhc.com/legal에서 온라인으로도 확인할 수 있습니다.",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "인쇄본을 원하십니까?",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "가입자 서비스부에 무료 전화 1-888-980-8728(TTY 711)번으로 전화하여 가입자",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "핸드북을 우편으로 보내 달라고 요청하십시오.",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "가입자 리소스",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "저희가 도와드리겠습니다",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "연중 무휴로 플랜에 접속",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "언제 어디서나 필요한 정보와 지원을 찾아보십시오.",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "UnitedHealthcare 앱:",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "App Store® 또는 Google Play™에서",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "다운로드하십시오.",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "가입자 웹사이트:",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "myuhc.com/communityplan 가입자 서비스부:",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "무료 전화 1-888-980-8728, TTY 711, 오전",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "7:45~오후 4:30 하와이 표준시, 월요일~",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "금요일입니다. 질문과 우려사항에 대한 도움을",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "받으십시오. 어떤 언어로든 의료 서비스 제공자를",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "찾거나, 혜택 관련 질문을 하거나, 진료 예약에",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "도움을 받으십시오. UHC Doctor Chat:",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "UHC Doctor Chat 앱을 다운로드하거나",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "UHCDoctorChat.com에서 자세한 내용을",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "확인하십시오.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "UHC Doctor Chat 앱을 사용하여 불과 몇 초 만에",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "주치의(primary care provider, PCP)와 연락할",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "NurseLine:",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "무료 전화 1-888-980-8728, TTY 711",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "연중무휴 24시간 무료로 간호사로부터 건강 상담을",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "받으십시오.",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "하와이 금연 전화 상담:",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "무료 전화 1-800-784-8669",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "무료로 금연에 대해 도움을 받으십시오.",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "교통편:",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "무료 전화 1-888-777-3844,",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "TTY 1-888-777-3844",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "의료 방문에 대해 왕복 교통편을 제공받을 수",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "있습니다. 교통편을 예약하려면, 예약일로부터",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "영업일 기준 최소 2일 전에 MTM Health에",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "전화하거나 MTM Health 앱을 다운로드하십시오.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "수 있습니다. 주치의(PCP)는 연중무휴 24시간 연락",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "가능하며, 중요하든 사소하든 모든 질문에 답변해",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "드릴 수 있습니다.",
+     3
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "10 HealthTalk | 2026년 2분기",
+    "© 2026 United HealthCare Services, Inc. 모든 권리 보유."
+   ],
+   "watermark": [],
+   "links": [
+    "http://liveandworkwell.com",
+    "https://member.uhc.com/login?redirect=https%3A%2F%2Fmember.uhc.com%2Fuhc%2Fcommunityresources%3Flocale%3Den-US%26lob%3Deni%26locale%3Den-US",
+    "https://myuhc.com/communityplan/preference",
+    "mailto:malukou%40uhc.com?subject="
+   ],
+   "column_regions": 2,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "가입자 리소스",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "케어 관리:",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "무료 전화 1-888-980-8728, TTY 711",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "만성 질환과 복합적 요구가 있는 가입자는 전화",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "통화, 가정 방문, 건강 교육, 지역사회 자원 소개,",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "예약 알림, 교통편 지원 등을 받을 수 있습니다. Live and Work Well: liveandworkw",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "기사, 자가간호 도구, 간호 제공자, 정신건강 및 약물",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "사용 리소스를 찾아보십시오. Hāpai Malama:",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "무료 전화 1-888-980-8728",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "월요일~금요일, 오전 7:45~오후 4:30",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "임산부의 경우, 귀하와 아기에게 보상과 지원을",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "제공하는 당사 프로그램을 이용할 수 있습니다. Mirza:",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "자녀가 좋은 출발을 할 수 있도록 도와주세요.",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "자녀가 잘될 수 있도록 도움을 주는 조기 학습",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "프로그램을 찾아보세요. 여러분의 ‘오하나(가족)’를",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "돕는 무료 프로그램과 연결해 드려요. 무료로",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "1-866-238-2068에 “8010”을 문자로 보내세요.",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "완화 치료:",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "무료 전화 1-888-980-8728, TTY 711",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare에는 이제 지역사회 기반 완화",
+     5
+    ],
+    [
+     "heading",
+     4,
+     "디지털로 전환:",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "myuhc.com/communityplan/preference",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "등록하여 이메일, 문자 메시지 및 디지털 파일을",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "받고 건강 정보를 보다 신속하게 받아보십시오. Malu Kou Community Connection Cent",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "무료 전화 1-808-766-9920",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "이메일: malukou@uhc.com",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "오전 7:45~오후 4:30 하와이 표준시, 월요일~",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "금요일입니다.",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "51 N. Hotel St., Suite A Honolulu, HI 96817에",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "위치한 Malu Kou Community Connection",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Center는 지원, 자원 및 연결을 통해 지역 사회를",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "발전시키기 위해 최선을 다하는 환영의 공간입니다.",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Malu Kou는 건강 및 웰니스 워크숍부터 주택 추천,",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "위생 용품, Medicaid 및 SNAP 애플리케이션",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "지원에 이르기까지 다양한 서비스를 제공합니다.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "또한 센터는 개인이 UnitedHealthcare",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Community Plan 혜택을 이해하고 이용할 수",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "있도록 도와드립니다.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "혜택에 관한 질문이 있는 경우, UnitedHealthcare",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "사무소에 직접 방문해 주시기 바랍니다. 월요일~",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "금요일, 오전 7:45~오후 4:30",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "치료가 포함됩니다. 이 서비스는 편안함과 삶의 질에 오아후: Malu Kou, 51 N. Hotel St.,",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "중점을 두고, 병원 외부에서 중증 질환을 앓고 있는",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "환자들을 지원합니다. 의사, 간호사, 사회복지사 및",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "기타 전문가로 구성된 전담팀이 신체적, 정서적,",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "영적 요구를 살피면서 증상 및 스트레스 관리를",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "도와드립니다. 완화 치료는 모든 연령과 모든 질병",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "단계에서 이용하실 수 있으며, 현재 진행 중인",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "치료와 함께 받으실 수도 있습니다.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Honolulu, HI 96817 마우이: 340 Hana Hwy, Ste B, Kahului HI,",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "96732 힐로: 45 Mohouli St, Ste 204, Hilo, HI 96720",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "커뮤니티 리소스:",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "uhc.care/HTCommResources UnitedHealthcare Community Resource",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "에는 식품, 주택, 공과금 납부 등에 대한 지원을",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "저렴한 비용이나 무료로 제공할 수 있는 프로그램이",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "있습니다. 검색하여 귀하 지역에서 도움을",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "찾으십시오.",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "CSHI25MD0279336_001"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Notice of nondiscrimination",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Our Companies comply with applicable civil rights laws and d",
+     44
+    ],
+    [
+     "heading",
+     2,
+     "We provide free aids and services to help you",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "communicate with us. You can ask for interpreters and/or",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "for communications in other languages or formats such as",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "large print. We also provide reasonable modifications such",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "as audio and braille for persons with disabilities.",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "If you need these services, call the toll-free number",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "1-888-980-8728, TTY 711.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "If you believe that we failed to provide these services or d",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "to the Civil Rights Coordinator:",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Civil Rights Coordinator UnitedHealthcare Civil Rights Griev",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Optum Civil Rights Coordinator 1 Optum Circle Eden Prairie, ",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "Optum_Civil_Rights@Optum.com",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "UHC_Civil_Rights@uhc.com",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "If you need help filing a complaint, call the toll-free numb",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "You can also file a civil rights complaint with the U.S. Dep",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Online: https://ocrportal.hhs.gov/ocr/portal/lobby.jsf",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Phone: 1-800-368-1019, 800-537-7697 (TDD)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Mail: U.S. Department of Health and Human Services 200 Indep",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Complaint forms are available at: http://www.hhs.gov/ocr/off",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "This notice is available at: https://www.uhc.com/nondiscrimi",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "8728, TTY 711."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Notice of availability of language assistance services and a",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "ATTENTION: Free language assistance services and free commun",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "注意：如果您說中文 (Traditional Chinese)，免費語言協助服務和其他格式（例如大字版、輔 助工具）的免",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "请注意：如果您说中文(Simplified Chinese)，我们将为您提供免费的语言协助服务，以及免费 的其他格式（如",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "KŌJELLA: Ñe kwōj kenono Kajin Majol (Marshallese), ewōr jiba",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "ESINESIN: Ika pwun en mei fosun Chuuk (Chuukese), mei wor an",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "MO LE SILAFIA: Afai e te tautala i le gagana Samoa (Samoan),",
+     56
+    ],
+    [
+     "paragraph",
+     0,
+     "HOʻOLOHE: Inā ʻōlelo Hawaiʻi ʻoe (Hawaiian), loaʻa iā ʻoe nā",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "ATENCIÓN: Si habla español (Spanish), tiene acceso a servici",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "PAKAAMMO: No agsasaoka iti Ilocano, sidadaan a magun-odmo da",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "ATENSYON: Kung nagsasalita ka ng Tagalog, may makukuha kang ",
+     40
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "注意：日本語 (Japanese)を話される場合は、無料の言語支援サービスや、大きな活字などの 他の形式での無料コミュニ",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "FAKATOKANGA’I ANGE: ‘Okapau ‘oku ke lea Faka-Tonga (Tongan),",
+     82
+    ],
+    [
+     "paragraph",
+     0,
+     "참고: 귀하가 한국어(Korean)를 구사하시는 경우 무료 언어 지원 서비스와 다른 형식(예: 큰",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "활자체 및 보조 기구)의 무료 커뮤니케이션을 이용하실 수 있습니다. 가입자 서비스에 1-888-",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "980-8728, TTY 711번으로 전화하십시오.",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "CHÚ Ý: Nếu quý vị nói tiếng Việt (Vietnamese), quý vị sẽ đượ",
+     58
+    ],
+    [
+     "paragraph",
+     0,
+     "ເຊີີນຊາບ: ຖ້າທ່ານເວົ້າ ພາສາລາວ (Lao) ພວກເຮົາມີບໍລິການຊ່ວຍເຫຼ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "PANAWAGAN: Kung mosulti ka og Bisaya (Visayan), libre nga se",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "โปรดnราบ: หากคุณพูดภาษาไทย (Thai) คุณมีสิทธิได้รับความช่วยเห",
+     12
+    ]
+   ]
+  }
+ ]
+}

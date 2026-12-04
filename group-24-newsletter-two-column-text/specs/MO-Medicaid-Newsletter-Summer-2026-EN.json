@@ -1,0 +1,885 @@
+{
+ "document_id": "MO-Medicaid-Newsletter-Summer-2026-EN",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/summer/MO-Medicaid-Newsletter-Summer-2026-EN.pdf",
+ "status": "draft-unreviewed",
+ "pages": 9,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Maryland Heights, MO 63043",
+    "13655 Riverport Drive",
+    "UHC26271-05/26/2026",
+    "UnitedHealthcare Community Plan",
+    "CSMO26MD0369798_003"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 2,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "UnitedHealthcare® Community Plan",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Q3, 2026",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "HealthTalk",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "Your journey to better health",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Health plan support in the palm of your hands",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Download the UnitedHealthcare app for access to your plan be",
+     20
+    ],
+    [
+     "heading",
+     4,
+     "Plan benefits",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Community",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "Resources",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Where to turn for help.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Resources connects you to program",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Find help in your area, including:",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Back-to-school clothes and supplies",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Transportation assistance for school",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "or work",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Food pantries and community gardens",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "To get started: Open the UHC mobile app and tap the Communit",
+     17
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "2 HealthTalk | Q3, 2026"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Heart health",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Medications,",
+     1
+    ],
+    [
+     "heading",
+     1,
+     "blood pressure",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "and heat",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Hot weather can be harder on people with high blood pressure",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "Other medicines can make it harder for your body to cool dow",
+     39
+    ],
+    [
+     "heading",
+     4,
+     "Preventive care",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Keep your skin safe",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "from the sun",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Spending time outside is fun and good for your health. It he",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "Most skin cancers are caused by too much sunlight. The sun g",
+     43
+    ],
+    [
+     "heading",
+     4,
+     "How to protect your skin",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "The easiest way to protect your skin is by using sunscreen. ",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "Check your skin once a month. Look for changes in the size, ",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "or weak.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Drinking water, staying cool and paying attention to how you",
+     19
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "3 HealthTalk | Q3, 2026"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/communityplan/healthwellness"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Getting care",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Support for",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "managing long-term",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "health problems",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Learn about your condition and get support to feel your best",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Living with a long-term health problem can feel hard. You ma",
+     34
+    ],
+    [
+     "heading",
+     4,
+     "You may have questions like:",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• What is my health condition?",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• How does it affect my body?",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• What treatments can help me?",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• What could happen if I don’t make healthy changes?",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Our Disease Management program is here to help. It gives you",
+     23
+    ],
+    [
+     "heading",
+     4,
+     "We offer help with many health conditions, including:",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Asthma • Depression",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Attention deficit • Diabetes hyperactivity disorder",
+     7
+    ],
+    [
+     "item",
+     2,
+     "• Heart failure (ADHD)",
+     4
+    ],
+    [
+     "item",
+     2,
+     "• Hepatitis C",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Heart disease",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• High blood pressure",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Cancer",
+     2
+    ],
+    [
+     "item",
+     2,
+     "• HIV/AIDS",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Chronic lung",
+     3
+    ],
+    [
+     "item",
+     2,
+     "• Hypertension",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "disease (COPD)",
+     2
+    ],
+    [
+     "item",
+     2,
+     "• Obesity",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Chronic pain with opioid dependence • Sickle cell disease",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "You can visit myuhc.com/communityplan/ healthwellness to fin",
+     25
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "4 HealthTalk | Q3, 2026"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Mental health",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Calm Health",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Mind. Body. You.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Introducing Calm Health, a no-cost app that can help UnitedH",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "The Calm Health app allows users to tap into a library of su",
+     52
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "5 HealthTalk | Q3, 2026"
+   ],
+   "watermark": [],
+   "links": [
+    "http://UHCDoctorChat.com",
+    "http://myuhc.com/communityplan",
+    "http://quitnow.net",
+    "https://myuhc.com/communityplan/preference"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Member resources",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "We’re here to help",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Access your plan 24/7 Find the information and support you n",
+     27
+    ],
+    [
+     "heading",
+     4,
+     "Our member website:",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "myuhc.com/communityplan Member Services: Toll-free 1-866-292",
+     59
+    ],
+    [
+     "paragraph",
+     0,
+     "UHC Doctor Chat: Connect to Primary Care Providers (PCPs) in",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "Transportation: 1-844-529-1801, TTY 711 Benefits at no cost ",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Care Management: Toll-free 1-866-292-0359, TTY 711 Members w",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "Quit For Life: 1-866-784-8454, TTY 711 | quitnow.net Get hel",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Diabetes-tailored meals: Members enrolled in diabetes diseas",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "Healthy First Steps®: 1-800-599-5985, TTY 711 Access educati",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "GEDWorks: Members 18 years and older who want to earn their ",
+     30
+    ],
+    [
+     "heading",
+     4,
+     "Go Digital:",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "myuhc.com/communityplan/preference Sign up for email, text m",
+     17
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "958-CSG20990769_MO 8/26",
+    "6 HealthTalk | Q3, 2026",
+    "© 2026 United HealthCare Services, Inc. All Rights Reserved."
+   ],
+   "watermark": [],
+   "links": [
+    "http://rallyhealth.com/onepass-uhcmo",
+    "http://uhccommunityplan.com/mo/medicaid/mo-health-net",
+    "http://ymca.net/find-your-y"
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Member resources",
+     2
+    ],
+    [
+     "heading",
+     4,
+     "One Pass:",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "rallyhealth.com/onepass-uhcmo Members 18+ can access more th",
+     23
+    ],
+    [
+     "heading",
+     4,
+     "YMCA Membership:",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "ymca.net/find-your-y Members up to 17 years old can join the",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Member Rights and Responsibilities: To see member rights and",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Walmart+ membership Adults ages 18 years and older who are e",
+     37
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "CSMO25MD0272757_001",
+    "UHC-26003 - 07/14/2025"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Notice of nondiscrimination",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Our Companies comply with applicable civil rights laws and d",
+     51
+    ],
+    [
+     "heading",
+     2,
+     "We provide free aids and services to help you",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "communicate with us. You can ask for interpreters and/or",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "for communications in other languages or formats such",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "as large print. We also provide reasonable modifications",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "for persons with disabilities.",
+     4
+    ],
+    [
+     "heading",
+     2,
+     "If you need these services, call the toll free number on you",
+     12
+    ],
+    [
+     "heading",
+     2,
+     "member identification card (TTY 711).",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "If you believe that we failed to provide these services or d",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "to the Civil Rights Coordinator:",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Civil Rights Coordinator UnitedHealthcare Civil Rights Griev",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Optum Civil Rights Coordinator 1 Optum Circle Eden Prairie, ",
+     11
+    ],
+    [
+     "heading",
+     4,
+     "Optum_Civil_Rights@Optum.com",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "UHC_Civil_Rights@uhc.com",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "If you need help filing a complaint, call Member Services at",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "You can also file a civil rights complaint with the U.S. Dep",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "Online: https://ocrportal.hhs.gov/ocr/portal/lobby.jsf",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Phone: 1-800-368-1019, 800-537-7697 (TDD)",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Mail: U.S. Department of Health and Human Services 200 Indep",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Complaint forms are available at: http://www.hhs.gov/ocr/off",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "This notice is available at: https://www.uhc.com/nondiscrimi",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "UHC-26004 - 07/14/2025"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Notice of availability of language assistance services and a",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "ATTENTION: Free language assistance services and free commun",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "ATENCIÓN: Si habla español (Spanish), tiene acceso a servici",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "인쇄와 같은 다른 형식의 무료 커뮤니케이션을 이용하실 수 있습니다. 가입자 서비스에",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "1-866-292-0359, TTY 711번으로 전화하십시오. CHÚ Ý: Nếu quý vị nói tiế",
+     57
+    ],
+    [
+     "paragraph",
+     0,
+     "ATTENTION : Si vous parlez français (French), des services d",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "(، فتتوافر لك خدمات مساعدة لغوية مجانًا ورسائل مجانية بتنسيق",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "PAŽNJA: Ako govorite srpski (Serbian), dostupne su vam bespl",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "如大字版）的免費通訊。請致電 1-866-292-0359、聽障專線 (TTY) 711 與會員",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "服務部聯絡。 HINWEIS: Wenn Sie Deutsch (German) sprechen, stehen I",
+     31
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "،( صحبت نمی کنيد، خدمات کمکی زبان رايگان و مطالب رايگان در ق",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "ATENSYON: Kung nagsasalita ka ng Tagalog, (Tagalog), may mak",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "WICHDICH: Wann du Deitsch (Pennsylvania Dutch) schwetzscht, ",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "ATENÇÃO: caso fale português do Brasil (Brazilian Portuguese",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "FIIRO GAAR AH: Haddii aad ku hadasho Somaali (Somali), adeeg",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "ማሳሰቢያ፦ አማርኛ (Amharic) የሚናገሩ ከሆነ ነፃ የቋንቋ እርዳታ አገልግሎቶች እና በሌሎች",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "ВНИМАНИЕ! Если Вы говорите по-русски (Russian), Вы можете бе",
+     33
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "document_id": "OH-OHRise-Flyer",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/OH-OHRise-Flyer.pdf",
+ "status": "draft-unreviewed",
+ "pages": 1,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "86.13.302.1-OHR (rev 05/22)"
+   ],
+   "watermark": [],
+   "links": [
+    "http://AetnaBetterHealth.com/OhioRISE",
+    "https://AetnaBetterHealth.com/OhioRISE",
+    "https://www.aetnabetterhealth.com/Virginia"
+   ],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "OhioRISE, specialized behavioral health care from",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "Aetna Better Health® of Ohio",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "How to request a member handbook, provider directory, waiver",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "It’s easy to request important information. Just complete th",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "You can also find important information on our website. Just",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "You can search for a provider on our online provider directo",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "To help you understand this notice, language assistance, int",
+     70
+    ],
+    [
+     "paragraph",
+     0,
+     "Complete below, fold and return to us in the enclosed postag",
+     13
+    ],
+    [
+     "heading",
+     4,
+     "Name:",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Address:",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "City: State: ZIP:",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Phone number (optional):",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     " Member handbook  Provider directory  Waiver handbook  A",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "AetnaBetterHealth.com/OhioRISE",
+     1
+    ]
+   ]
+  }
+ ]
+}

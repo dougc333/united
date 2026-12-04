@@ -1,0 +1,6085 @@
+{
+ "document_id": "NY-Handbook-H3387-013-000-ES",
+ "source": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/NY-Handbook-H3387-013-000-ES.pdf",
+ "status": "draft-unreviewed",
+ "pages": 60,
+ "min_word_recall": 0.98,
+ "min_word_precision": 0.98,
+ "min_order_ratio": 0.95,
+ "page_specs": [
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "CSNY25MD0262135_000"
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 1,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "New York",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Le damos la bienvenida",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "a la comunidad",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Manual para miembros del Programa UnitedHealthcare Dual Comp",
+     15
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Esta página se dejó en blanco intencionalmente.",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Números de teléfono importantes",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Departamento de Servicios para Miembros . . . . . . . . . . ",
+     88
+    ],
+    [
+     "paragraph",
+     0,
+     "Su médico de cabecera . . . . . . . . . . . . . . . . . . . ",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "Línea de enfermería . . . . . . . . . . . . . . . . . . . . ",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "Departamento de Autorización Previa . . . . . . . . . . . . ",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "Departamento de Farmacia . . . . . . . . . . . . . . . . . .",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Transporte . . . . . . . . . . . . . . . . . . . . . . . . .",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "Departamento de Salud del estado de Nueva York (Quejas) . . ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "New York Medicaid CHOICE . . . . . . . . . . . . . . . . . .",
+     36
+    ],
+    [
+     "paragraph",
+     0,
+     "Línea directa del programa Growing Up Healthy del estado de ",
+     55
+    ],
+    [
+     "paragraph",
+     0,
+     "Departamento de Servicios Financieros del estado de Nueva Yo",
+     13
+    ],
+    [
+     "heading",
+     4,
+     "Departamentos de Servicios Sociales de los condados del nort",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Departamento de Servicios Sociales del condado de Erie . . .",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Departamento de Servicios Sociales del condado de Genesee . ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Departamento de Servicios Sociales del condado de Monroe . .",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Departamento de Servicios Sociales del condado de Niagara . ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Departamento de Servicios Sociales del condado de Orleans . ",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Departamento de Servicios Sociales del condado de Wyoming . ",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Índice",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Le damos la bienvenida al Programa UnitedHealthcare (UHC) Du",
+     65
+    ],
+    [
+     "paragraph",
+     0,
+     "Ayuda de Servicios para Miembros. . . . . . . . . . . . . . ",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "Elegibilidad para la inscripción en el Programa MAP . . . . ",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicios cubiertos por el Programa UHC Dual Complete NY-Y00",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "Deducibles y copagos para los servicios cubiertos por Medica",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicios de administración de la atención . . . . . . . . .",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicios cubiertos adicionales. . . . . . . . . . . . . . .",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicios de Medicaid que no están cubiertos por nuestro pla",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicios que no están cubiertos por UHC Dual Complete NY-Y0",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Procesos de autorización de servicios, apelaciones y quejas.",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Sección 1: Solicitud de autorización de servicio (también co",
+     62
+    ],
+    [
+     "paragraph",
+     0,
+     "Sección 2: Apelaciones de nivel 1 (también conocidas como ap",
+     69
+    ],
+    [
+     "paragraph",
+     0,
+     "Sección 3: Apelaciones de nivel 2. . . . . . . . . . . . . .",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "Sección 4: Apelaciones externas solo para Medicaid. . . . . ",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "Sección 5: Qué hacer si tiene una queja sobre nuestro plan .",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "Cancelación de la inscripción en el Programa UHC Dual Comple",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Otros detalles del Plan . . . . . . . . . . . . . . . . . . ",
+     56
+    ],
+    [
+     "paragraph",
+     0,
+     "Competencia cultural y lingüística. . . . . . . . . . . . . ",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "Derechos y responsabilidades de los miembros. . . . . . . . ",
+     38
+    ],
+    [
+     "paragraph",
+     0,
+     "Directrices Anticipadas. . . . . . . . . . . . . . . . . . .",
+     51
+    ],
+    [
+     "paragraph",
+     0,
+     "Información disponible a pedido . . . . . . . . . . . . . . ",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "Opción de aviso electrónico. . . . . . . . . . . . . . . . .",
+     50
+    ],
+    [
+     "paragraph",
+     0,
+     "Avisos del plan de salud sobre las prácticas de privacidad .",
+     35
+    ],
+    [
+     "paragraph",
+     0,
+     "4 ¿Tiene alguna pregunta? Llame de forma gratuita a Servicio",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Bienvenido al Programa UnitedHealthcare",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "(UHC) Dual Complete NY-Y001",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "(HMO D-SNP) Medicaid Advantage Plus",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Bienvenido al Programa UnitedHealthcare (UHC) Dual Complete ",
+     68
+    ],
+    [
+     "paragraph",
+     0,
+     "Este manual le informa sobre los beneficios adicionales que ",
+     95
+    ],
+    [
+     "heading",
+     1,
+     "Ayuda de Servicios para Miembros",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "En Servicios para Miembros, hay alguien que puede ayudarle:",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Del 1 de abril al 30 de septiembre, de lunes a viernes, de",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• Del 1 de octubre al 31 de marzo, los 7 días de la semana, ",
+     21
+    ],
+    [
+     "item",
+     1,
+     "• Llame al 1-866-547-0772, TTY/TDD 711 Si nos llama fuera de",
+     25
+    ],
+    [
+     "heading",
+     4,
+     "Línea de enfermería fuera del horario de atención",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Si tiene preguntas sobre su atención de la salud y no puede ",
+     69
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Bienvenido a UnitedHealthcare Dual Complete NY-Y001",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Servicios de interpretación",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "UHC Dual Complete NY-Y001 entiende que nuestros miembros son",
+     95
+    ],
+    [
+     "heading",
+     4,
+     "Servicios para las personas con problemas visuales, de audic",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "El plan proporciona un número TTY/TDD 711 para las personas ",
+     121
+    ],
+    [
+     "heading",
+     1,
+     "Elegibilidad para la inscripción en el Programa MAP",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "MAP es un programa para personas que cuentan con Medicare y ",
+     26
+    ],
+    [
+     "item",
+     1,
+     "1. Tiene 18 años o más.",
+     6
+    ],
+    [
+     "item",
+     1,
+     "2. Reside en el área de servicio del plan, que es el condado",
+     21
+    ],
+    [
+     "item",
+     1,
+     "3. Tiene Medicaid.",
+     3
+    ],
+    [
+     "item",
+     1,
+     "4. Tiene evidencia de cobertura de la Parte A y B de Medicar",
+     13
+    ],
+    [
+     "item",
+     1,
+     "5. Es elegible para recibir el nivel de atención de una resi",
+     30
+    ],
+    [
+     "item",
+     1,
+     "6. En el momento de la inscripción, puede regresar o permane",
+     38
+    ],
+    [
+     "item",
+     1,
+     "7. Se espera que requiera al menos uno de los siguientes ser",
+     43
+    ],
+    [
+     "item",
+     2,
+     "a. Servicios de enfermería en el hogar",
+     7
+    ],
+    [
+     "item",
+     2,
+     "b. Terapias en el hogar",
+     5
+    ],
+    [
+     "item",
+     2,
+     "c. Servicios de asistencia médica en el hogar",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "6 ¿Tiene alguna pregunta? Llame de forma gratuita a Servicio",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan",
+    "https://regs.health.ny.gov/search-title-18?search_api_fulltext=505.14"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Bienvenido a UnitedHealthcare Dual Complete NY-Y001",
+     6
+    ],
+    [
+     "item",
+     2,
+     "d. Servicios de atención personal (PCS) en el hogar (Nivel 2",
+     11
+    ],
+    [
+     "item",
+     2,
+     "e. Atención de la salud diurna para adultos",
+     8
+    ],
+    [
+     "item",
+     2,
+     "f. Servicios privados de enfermería",
+     5
+    ],
+    [
+     "item",
+     2,
+     "g. Servicios de atención personal dirigidos por el consumido",
+     9
+    ],
+    [
+     "item",
+     1,
+     "8. Debe inscribirse en el plan UHC Dual Complete NY-Y001 Med",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "* El nivel 2 requiere asistencia física con las actividades ",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "Debe elegir uno de los médicos del plan para que sea su médi",
+     39
+    ],
+    [
+     "heading",
+     4,
+     "Igualdad de acceso a la inscripción",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "UHC Dual Complete NY-Y001 aceptará inscripciones de personas",
+     89
+    ],
+    [
+     "paragraph",
+     0,
+     "UHC Dual Complete NY-Y001 pagará directamente a los proveedo",
+     54
+    ],
+    [
+     "paragraph",
+     0,
+     "Debe elegir uno de los médicos del plan para que sea su médi",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "La cobertura explicada en este manual entrará en vigencia a ",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Bienvenido a UnitedHealthcare Dual Complete NY-Y001",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Programa New York Independent Assessor (NYIAP): proceso de e",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "El NYIAP llevará a cabo una evaluación inicial para las pers",
+     35
+    ],
+    [
+     "item",
+     1,
+     "• Evaluación de salud comunitaria (CHA): la CHA se utiliza p",
+     54
+    ],
+    [
+     "item",
+     1,
+     "• Cita clínica y orden del médico (Practitioner Order, PO): ",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "El NYIAP programará tanto la cita clínica como la CHA. Un mi",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "Anualmente, dado que está inscrito en MLTC, UHC Dual Complet",
+     152
+    ],
+    [
+     "paragraph",
+     0,
+     "Una vez que el NYIAP haya completado el proceso de evaluació",
+     65
+    ],
+    [
+     "heading",
+     4,
+     "Inscripción en UHC Dual Complete NY-Y001",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "La cobertura que se explica en este manual entrará en vigenc",
+     129
+    ],
+    [
+     "paragraph",
+     0,
+     "8 ¿Tiene alguna pregunta? Llame de forma gratuita a Servicio",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Bienvenido a UnitedHealthcare Dual Complete NY-Y001",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Como parte del proceso de inscripción, y después de la llama",
+     35
+    ],
+    [
+     "item",
+     1,
+     "• Se debe realizar una evaluación integral de la salud dentr",
+     22
+    ],
+    [
+     "item",
+     1,
+     "• Se evaluará la seguridad de su hogar.",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Se explicarán las reglas y responsabilidades de la membres",
+     21
+    ],
+    [
+     "item",
+     1,
+     "• Una vez que el personal de enfermería registrado complete ",
+     45
+    ],
+    [
+     "heading",
+     4,
+     "Denegación de la inscripción",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare puede decidir que un solicitante no es eleg",
+     82
+    ],
+    [
+     "paragraph",
+     0,
+     "Para retirar su solicitud o acuerdo de inscripción, debe ind",
+     73
+    ],
+    [
+     "paragraph",
+     0,
+     "Si se determina que usted no es clínicamente elegible para U",
+     49
+    ],
+    [
+     "item",
+     1,
+     "• No cumple los requisitos de salud y seguridad.",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• No necesita servicios de atención comunitarios a largo pla",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• No necesita un nivel de atención de una residencia de anci",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Si no retira su solicitud, esta se procesará como una denega",
+     19
+    ],
+    [
+     "heading",
+     4,
+     "Tarjeta de identificación de miembro del plan",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Recibirá su tarjeta de identificación de UHC Dual Complete N",
+     67
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Servicios cubiertos por el Programa",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "UHC Dual Complete NY-Y001 MAP",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "Deducibles y copagos para los servicios cubiertos",
+     7
+    ],
+    [
+     "heading",
+     1,
+     "por Medicare",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Muchos de los servicios que recibe, incluidos los servicios ",
+     169
+    ],
+    [
+     "paragraph",
+     0,
+     "Si existe una prima mensual para los beneficios (consulte el",
+     59
+    ],
+    [
+     "heading",
+     1,
+     "Servicios de administración de la atención",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Como miembro de nuestro plan, obtendrá servicios de administ",
+     149
+    ],
+    [
+     "paragraph",
+     0,
+     "10 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Beneficios y servicios",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "de la atención que será responsable de administrar todos sus",
+     148
+    ],
+    [
+     "heading",
+     4,
+     "Cómo puede ayudarlo su administrador de la atención",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Completará una evaluación individual e integral de su salud ",
+     31
+    ],
+    [
+     "item",
+     1,
+     "• Le ayudará a crear su plan de servicio centrado en la pers",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Se asegurará de que se consulten los profesionales de la s",
+     25
+    ],
+    [
+     "item",
+     1,
+     "• Le dará información para ayudarlo a elegir proveedores de ",
+     23
+    ],
+    [
+     "item",
+     1,
+     "• Se comunicará con usted por teléfono cada mes, como mínimo",
+     22
+    ],
+    [
+     "item",
+     1,
+     "• Si su afección cambia o es hospitalizado, su administrador",
+     30
+    ],
+    [
+     "item",
+     1,
+     "• Se asegurará de que su plan de servicio centrado en la per",
+     26
+    ],
+    [
+     "item",
+     1,
+     "• Controlará su estado de salud para garantizar que reciba l",
+     24
+    ],
+    [
+     "item",
+     1,
+     "• Le entregará información sobre los recursos de la comunida",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• Se asegurará de que los servicios que recibe en su hogar s",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• Lo ayudará a coordinar su atención y sus necesidades de se",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Le brindará información, según corresponda, sobre los serv",
+     22
+    ],
+    [
+     "heading",
+     4,
+     "Comunicación con su administrador de la atención",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Si tiene preguntas o inquietudes sobre su atención de la sal",
+     112
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Beneficios y servicios",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Cambio de administrador de la atención",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Si no está satisfecho con su administrador de la atención, e",
+     38
+    ],
+    [
+     "heading",
+     4,
+     "De qué modo trabajará su administrador de la atención con su",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Su administrador de la atención puede asegurarse de que su",
+     20
+    ],
+    [
+     "item",
+     1,
+     "• Se compartirá una copia de su plan de servicio centrado en",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• Su administrador de la atención trabajará con su PCP perso",
+     31
+    ],
+    [
+     "item",
+     1,
+     "• Su administrador de la atención le informará a su PCP pers",
+     22
+    ],
+    [
+     "heading",
+     1,
+     "Servicios cubiertos adicionales",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Dado que tiene Medicaid y califica para el Programa MAP, nue",
+     87
+    ],
+    [
+     "heading",
+     4,
+     "Atención fuera de la red",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Si no puede encontrar un proveedor en nuestro plan, con la c",
+     60
+    ],
+    [
+     "paragraph",
+     0,
+     "Antes de ver a cualquier proveedor fuera de la red para serv",
+     65
+    ],
+    [
+     "paragraph",
+     0,
+     "12 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Beneficios y servicios",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Algunos servicios cubiertos requieren autorización previa (a",
+     138
+    ],
+    [
+     "paragraph",
+     0,
+     "Beneficios de UHC Dual Complete NY-Y001 Se requiere autoriza",
+     10
+    ],
+    [
+     "heading",
+     4,
+     "Atención de la salud diurna para adultos",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "✔",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Audiología",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "✔",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicios de atención personal dirigidos por el consumidor ✔",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "Atención dental*",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "✔",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Equipos médicos duraderos (Durable Medical Equipment, DME) ✔",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Transporte en casos de emergencia",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Comidas entregadas en el hogar o comidas en un entorno grupa",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicios de atención de la salud en el hogar no cubiertos p",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "Atención de la salud mental para pacientes hospitalizados qu",
+     24
+    ],
+    [
+     "heading",
+     4,
+     "Servicios médicos sociales",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "✔",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Suministros médicos",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Beneficios y servicios",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Beneficios de UHC Dual Complete NY-Y001 Se requiere autoriza",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Atención en una residencia de ancianos no cubierta por Medic",
+     22
+    ],
+    [
+     "heading",
+     4,
+     "Nutrición",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "✔",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Optometría",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicios de rehabilitación para pacientes ambulatorios ✔",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Cuidado personal",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "✔",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "(como ayuda para bañarse, comer, vestirse, ir al baño y cami",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Sistema de respuesta a emergencias personales ✔",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Enfermería privada",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "✔",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Prótesis y ortopedia*",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "✔",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Atención diurna social",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "✔",
+     1
+    ],
+    [
+     "heading",
+     4,
+     "Apoyo social/ambiental",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "✔",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "(como servicios de tareas domésticas, modificación de la cas",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "* Algunos servicios requieren autorización previa. Su provee",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Si los beneficios de UHC Dual Complete NY-Y001 no tienen una",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "14 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Beneficios y servicios",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Servicios de salud conductual cubiertos (salud mental y adic",
+     9
+    ],
+    [
+     "heading",
+     4,
+     "Atención de la salud mental para pacientes adultos ambulator",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Tratamiento de día continuo (Continuing Day Treatment, CDT",
+     47
+    ],
+    [
+     "item",
+     1,
+     "• Hospitalización parcial (Partial Hospitalization, PH): Un ",
+     30
+    ],
+    [
+     "heading",
+     4,
+     "Atención de la salud mental de rehabilitación para pacientes",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Tratamiento asertivo comunitario (Assertive Community Trea",
+     60
+    ],
+    [
+     "item",
+     1,
+     "• Servicios de rehabilitación y tratamiento de salud mental ",
+     45
+    ],
+    [
+     "item",
+     1,
+     "• Servicios personalizados orientados a la recuperación (Per",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicios de salud mental y adicción de rehabilitación para ",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicios para la recuperación y el empoderamiento orientado",
+     84
+    ],
+    [
+     "item",
+     1,
+     "• Rehabilitación psicosocial (Psychosocial Rehabilitation, P",
+     34
+    ],
+    [
+     "item",
+     1,
+     "• Apoyos y tratamiento psiquiátrico comunitario (Community P",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Beneficios y servicios",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Capacitación y apoyo familiar (Family Support and Training",
+     28
+    ],
+    [
+     "item",
+     1,
+     "• Servicios de empoderamiento - Apoyos entre pares: Este ser",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "– Cómo vivir con problemas de salud y ser independiente.",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "– Obtener ayuda para tomar decisiones sobre su propia recupe",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "– Encontrar recursos y apoyos naturales.",
+     6
+    ],
+    [
+     "heading",
+     4,
+     "Servicios para casos de crisis de salud mental para adultos",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Programa integral de emergencia psiquiátrica (Comprehensiv",
+     41
+    ],
+    [
+     "item",
+     1,
+     "• Servicios móviles y telefónicos para casos de crisis: Un s",
+     27
+    ],
+    [
+     "item",
+     1,
+     "• Programas residenciales para casos de crisis: Residencia a",
+     55
+    ],
+    [
+     "heading",
+     4,
+     "Servicios de adicciones para pacientes adultos ambulatorios",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Los centros de tratamiento de opioides (Opioid Treatment Cen",
+     73
+    ],
+    [
+     "heading",
+     4,
+     "Servicios residenciales de adicción para adultos",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Los servicios residenciales son para personas que necesitan ",
+     48
+    ],
+    [
+     "paragraph",
+     0,
+     "16 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Beneficios y servicios",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Servicios de rehabilitación de adicciones para adultos",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Los centros estatales de tratamiento de adicciones (State Op",
+     86
+    ],
+    [
+     "paragraph",
+     0,
+     "Los programas de rehabilitación de adicciones para pacientes",
+     75
+    ],
+    [
+     "paragraph",
+     0,
+     "Los programas de desintoxicación supervisada médicamente par",
+     56
+    ],
+    [
+     "heading",
+     4,
+     "Limitaciones",
+     1
+    ],
+    [
+     "item",
+     1,
+     "• La atención en una residencia de ancianos se cubre para la",
+     39
+    ],
+    [
+     "item",
+     1,
+     "• La fórmula enteral y los suplementos nutricionales se limi",
+     32
+    ],
+    [
+     "item",
+     2,
+     "1. Personas que se alimentan mediante una sonda que no puede",
+     28
+    ],
+    [
+     "item",
+     2,
+     "2. Personas con trastornos metabólicos congénitos raros que ",
+     25
+    ],
+    [
+     "paragraph",
+     0,
+     "En ciertas condiciones, los adultos que tienen VIH, SIDA o u",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "La cobertura de ciertas enfermedades hereditarias del metabo",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan",
+    "http://www.988lifeline.org"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Beneficios y servicios",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Telesalud",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Puede recibir algunos servicios a través de telesalud cuando",
+     39
+    ],
+    [
+     "heading",
+     2,
+     "Servicios dentales",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan cubre coronas y tratamientos",
+     51
+    ],
+    [
+     "paragraph",
+     0,
+     "Para obtener más información sobre estos servicios, llame a ",
+     16
+    ],
+    [
+     "heading",
+     2,
+     "Servicio móvil de evaluación y respuesta telefónica para cas",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Community Plan cubre el servicio móvil de e",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Podrá presentar su tarjeta de UnitedHealthcare Community Pla",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "Los equipos móviles para casos de crisis pueden brindarle ay",
+     37
+    ],
+    [
+     "item",
+     1,
+     "• mayor ansiedad,",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• depresión,",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• estrés debido a un evento o cambio importante en la vida,",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• necesidad de hablar con alguien para prevenir una recidiva",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Usted y su familia pueden llamar y hablar con un profesional",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Si tiene una crisis, puede llamar o enviar un mensaje de tex",
+     31
+    ],
+    [
+     "paragraph",
+     0,
+     "Para obtener más información sobre estos servicios, llame a ",
+     54
+    ],
+    [
+     "paragraph",
+     0,
+     "18 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Beneficios y servicios",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Atención fuera del área de servicio",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Debe informar a su administrador de la atención cuando viaje",
+     41
+    ],
+    [
+     "heading",
+     2,
+     "Servicios de emergencia",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Servicio de emergencia significa la aparición repentina de u",
+     74
+    ],
+    [
+     "paragraph",
+     0,
+     "Si es hospitalizado, un familiar u otro cuidador debe comuni",
+     84
+    ],
+    [
+     "heading",
+     2,
+     "Procedimientos de atención de transición",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Los nuevos inscritos en el plan UHC Dual Complete NY-Y001 pu",
+     78
+    ],
+    [
+     "paragraph",
+     0,
+     "Si su proveedor abandona la red, puede continuar un curso de",
+     55
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan",
+    "http://www.health.ny.gov/mfp",
+    "http://www.ilny.org",
+    "mailto:mfp@health.ny.gov"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Beneficios y servicios",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "Pago deducible mensual",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Pago deducible de Medicaid/monto excedente/ingreso neto mens",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Algunos miembros pueden tener un pago deducible mensual, un ",
+     76
+    ],
+    [
+     "paragraph",
+     0,
+     "Los pagos deducibles o los NAMI se pueden efectuar mediante ",
+     28
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare P.O. Box 785462 Philadelphia PA 19178-5462",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Si tiene preguntas, comuníquese con su coordinador de atenci",
+     29
+    ],
+    [
+     "heading",
+     2,
+     "Money Follows the Person (MFP)/Open Doors",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "En esta sección, se explican los servicios y los apoyos disp",
+     54
+    ],
+    [
+     "item",
+     1,
+     "• Ha vivido en una residencia de ancianos durante tres meses",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Tiene necesidades de salud que se pueden satisfacer a trav",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "El MFP/Open Doors cuenta con personas, llamadas especialista",
+     56
+    ],
+    [
+     "item",
+     1,
+     "• Proporcionan información sobre servicios y apoyo en la com",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Buscan servicios que se ofrecen en la comunidad para ayuda",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Lo visitan o llaman después de mudarse para asegurarse de ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Para obtener más información sobre el MFP/Open Doors, o para",
+     49
+    ],
+    [
+     "paragraph",
+     0,
+     "20 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Beneficios y servicios",
+     3
+    ],
+    [
+     "heading",
+     1,
+     "Servicios de Medicaid que no están cubiertos por",
+     8
+    ],
+    [
+     "heading",
+     1,
+     "nuestro plan",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Existen algunos servicios de Medicaid que UHC Dual Complete ",
+     80
+    ],
+    [
+     "heading",
+     2,
+     "Farmacia",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "La mayoría de los medicamentos con receta están cubiertos po",
+     75
+    ],
+    [
+     "heading",
+     2,
+     "Los servicios que se enumeran a continuación están disponibl",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "de Medicaid regular",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Determinados servicios de salud mental, que incluyen:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Servicios de administración de la atención de salud en el ",
+     20
+    ],
+    [
+     "item",
+     1,
+     "• Servicios de rehabilitación para residentes en Residencias",
+     32
+    ],
+    [
+     "item",
+     1,
+     "• Tratamiento diurno aprobado por la OMH",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Rehabilitación residencial para jóvenes aprobado por la OA",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Clínicas certificadas de salud conductual comunitaria (Cer",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Centro residencial de tratamiento (Residential Treatment F",
+     13
+    ],
+    [
+     "heading",
+     4,
+     "Para inscritos en el Programa MAP hasta los 21 años",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Servicios de tratamiento y apoyo para niños y familiares (",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• Servicios basados en el hogar y la comunidad (Home and Com",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Beneficios y servicios",
+     3
+    ],
+    [
+     "heading",
+     4,
+     "Determinados servicios para discapacidad intelectual y disca",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Terapias a largo plazo",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Tratamiento diurno",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Coordinación de servicios de Medicaid",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Servicios recibidos bajo el subsidio de servicios basados ",
+     15
+    ],
+    [
+     "heading",
+     4,
+     "Otros servicios de Medicaid",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Tratamiento de observación directa por tuberculosis",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Administración de casos VIH COBRA",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Medicamentos para mejorar la ovulación médicamente necesar",
+     30
+    ],
+    [
+     "heading",
+     4,
+     "Planificación familiar",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• Los miembros pueden visitar cualquier médico o clínica de ",
+     27
+    ],
+    [
+     "heading",
+     4,
+     "Transporte que no sea de emergencia",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "Cobertura de Medicaid regular y coordinación a cargo del age",
+     53
+    ],
+    [
+     "heading",
+     1,
+     "Servicios que no están cubiertos por UHC Dual Complete",
+     9
+    ],
+    [
+     "heading",
+     1,
+     "NY-Y001 o Medicaid",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Debe pagar los servicios que no estén cubiertos por UHC Dual",
+     46
+    ],
+    [
+     "item",
+     1,
+     "• Cirugía cosmética, si no es médicamente necesaria",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Artículos para su comodidad y personales",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Tratamiento de infertilidad",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Servicios de un proveedor que no forme parte del plan fuer",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "Si tiene alguna pregunta, llame a Servicios para Miembros al",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "22 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Procesos de autorización de servicios,",
+     5
+    ],
+    [
+     "heading",
+     1,
+     "apelaciones y quejas",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Usted tiene Medicare y también recibe asistencia de Medicaid",
+     67
+    ],
+    [
+     "paragraph",
+     0,
+     "Sin embargo, para algunos de sus beneficios de Medicaid, tam",
+     34
+    ],
+    [
+     "heading",
+     1,
+     "Sección 1:",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Solicitud de autorización de servicio (también conocida",
+     7
+    ],
+    [
+     "heading",
+     1,
+     "como solicitud de decisión de cobertura)",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "La información de esta sección se aplica a todos sus benefic",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "La solicitud de aprobación para un tratamiento o servicio se",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "Para obtener la aprobación de tratamientos o servicios, su m",
+     46
+    ],
+    [
+     "paragraph",
+     0,
+     "Autorizaremos los servicios por un monto determinado y duran",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Algunos servicios y tratamientos médicos de Medicare o Medic",
+     54
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Procesos de autorización de servicios, apelaciones y quejas",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Autorización previa",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Algunos servicios cubiertos requieren autorización previa (a",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "La lista a continuación incluye ejemplos de tratamientos y s",
+     26
+    ],
+    [
+     "item",
+     1,
+     "• Ingresos en centros hospitalarios: incluye hospitalización",
+     22
+    ],
+    [
+     "item",
+     1,
+     "• Pruebas radiológicas avanzadas, como exploraciones nuclear",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Determinados servicios dentales",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Pruebas de diagnóstico cardíaco",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Medicamentos de quimioterapia y administración de estos me",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Cirugía cosmética y reconstructiva",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Equipo médico duradero que supere los $500",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Todas las sillas de ruedas eléctricas",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Servicios de atención de la salud investigativa o experime",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Cirugía de derivación gástrica",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Servicios de atención de la salud en el hogar",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Servicios basados en el hogar y la comunidad, incluidos: –",
+     47
+    ],
+    [
+     "item",
+     1,
+     "• Algunos servicios de salud mental o abuso de sustancias",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Servicios fuera de la red o fuera del estado",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Terapia física, ocupacional y del habla",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Prótesis y ortopedia que supere los $500",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Servicios de trasplante",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "** Comuníquese con su médico o con Servicios para Miembros p",
+     52
+    ],
+    [
+     "paragraph",
+     0,
+     "24 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Procesos de autorización de servicios, apelaciones y quejas",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Para obtener información sobre los beneficios y servicios cu",
+     27
+    ],
+    [
+     "heading",
+     4,
+     "Revisión concurrente",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "También puede solicitar a UHC Dual Complete NY-Y001 obtener ",
+     23
+    ],
+    [
+     "heading",
+     4,
+     "Revisión retrospectiva",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "A veces, realizamos una revisión de la atención médica que r",
+     40
+    ],
+    [
+     "heading",
+     4,
+     "¿Qué sucede después de que recibimos su solicitud de autoriz",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "El plan de salud tiene un equipo de revisión para asegurarno",
+     73
+    ],
+    [
+     "paragraph",
+     0,
+     "Podemos decidir denegar una solicitud de autorización de ser",
+     93
+    ],
+    [
+     "paragraph",
+     0,
+     "Después de recibir su solicitud, la revisaremos según un pro",
+     98
+    ],
+    [
+     "paragraph",
+     0,
+     "Le avisaremos a usted y a su proveedor por teléfono y por es",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Procesos de autorización de servicios, apelaciones y quejas",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "Proceso estándar",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Por lo general, utilizamos el plazo estándar para informarle",
+     30
+    ],
+    [
+     "item",
+     1,
+     "• Una revisión estándar para una solicitud de autorización p",
+     99
+    ],
+    [
+     "item",
+     1,
+     "• Podemos demorar hasta 14 días calendario adicionales si so",
+     78
+    ],
+    [
+     "item",
+     1,
+     "• Si cree que no deberíamos tardar más días, puede presentar",
+     75
+    ],
+    [
+     "paragraph",
+     0,
+     "Si no le damos nuestra respuesta en un plazo de 14 días cale",
+     27
+    ],
+    [
+     "item",
+     1,
+     "• Si nuestra respuesta es afirmativa a la totalidad o a part",
+     27
+    ],
+    [
+     "item",
+     1,
+     "• Si nuestra respuesta es negativa a la totalidad o a parte ",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "26 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Procesos de autorización de servicios, apelaciones y quejas",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "Proceso acelerado",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Si su salud lo requiere, solicítenos que le proporcionemos u",
+     14
+    ],
+    [
+     "item",
+     2,
+     "• Una revisión rápida de una solicitud de autorización previ",
+     47
+    ],
+    [
+     "item",
+     2,
+     "• Podemos demorar hasta 14 días calendario adicionales si de",
+     81
+    ],
+    [
+     "item",
+     2,
+     "• Si cree que no deberíamos tardar más días, puede presentar",
+     54
+    ],
+    [
+     "item",
+     2,
+     "• Si no le damos nuestra respuesta en un plazo de 72 horas (",
+     44
+    ],
+    [
+     "paragraph",
+     0,
+     "Para obtener una autorización de servicio rápida, debe cumpl",
+     11
+    ],
+    [
+     "item",
+     1,
+     "1. Solicita cobertura para atención médica que aún no ha rec",
+     32
+    ],
+    [
+     "item",
+     1,
+     "2. Usar los plazos estándares podría dañar gravemente su vid",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Si su proveedor nos informa que su salud requiere una autori",
+     22
+    ],
+    [
+     "paragraph",
+     0,
+     "Si solicita una autorización de servicio rápida por su cuent",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "Si decidimos que su afección médica no cumple los requisitos",
+     32
+    ],
+    [
+     "item",
+     2,
+     "• En la carta, se indicará que si su proveedor solicita la a",
+     21
+    ],
+    [
+     "item",
+     2,
+     "• Además, en la carta se explicará cómo puede presentar una ",
+     64
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Procesos de autorización de servicios, apelaciones y quejas",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Si nuestra respuesta es afirmativa a la totalidad o a parte ",
+     60
+    ],
+    [
+     "paragraph",
+     0,
+     "Si nuestra respuesta es negativa a la totalidad o a parte de",
+     53
+    ],
+    [
+     "paragraph",
+     0,
+     "Si no recibe nuestra respuesta oportunamente, significa que ",
+     38
+    ],
+    [
+     "heading",
+     2,
+     "Si cambiamos un servicio que ya recibe",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• En la mayoría de los casos, si tomamos la decisión de redu",
+     36
+    ],
+    [
+     "item",
+     1,
+     "• Si revisamos atención que recibió en el pasado, tomaremos ",
+     78
+    ],
+    [
+     "paragraph",
+     0,
+     "También puede tener derechos especiales de Medicare si final",
+     64
+    ],
+    [
+     "heading",
+     2,
+     "Qué hacer si desea apelar una decisión acerca de su atención",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Si denegamos su solicitud de cobertura de un artículo o serv",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• Si nuestra respuesta es negativa, tiene derecho a presenta",
+     33
+    ],
+    [
+     "item",
+     1,
+     "• Si decide presentar una apelación, significa que pasa al n",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "28 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Procesos de autorización de servicios, apelaciones y quejas",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• UHC Dual Complete NY-Y001 también puede explicarle los pro",
+     77
+    ],
+    [
+     "heading",
+     1,
+     "Sección 2:",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Apelaciones de nivel 1 (también conocidas como",
+     7
+    ],
+    [
+     "heading",
+     1,
+     "apelaciones a nivel de plan)",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "La información de esta sección se aplica a todos sus benefic",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "Existen algunos tratamientos y servicios que necesitan aprob",
+     78
+    ],
+    [
+     "paragraph",
+     0,
+     "Si recibe un Aviso de Determinación de Cobertura Integrada y",
+     42
+    ],
+    [
+     "heading",
+     4,
+     "Puede presentar una apelación de nivel 1:",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Cuando apela una decisión por primera vez, se denomina apela",
+     70
+    ],
+    [
+     "heading",
+     4,
+     "Pasos para presentar una apelación de nivel 1:",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Si no está conforme con nuestra decisión, tiene sesenta y ",
+     51
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan",
+    "https://www.cms.gov/Medicare/CMS-Forms/CMS-Forms/downloads/cms1696.pdf"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Procesos de autorización de servicios, apelaciones y quejas",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "tiempo para presentar su apelación. Algunos ejemplos de caus",
+     37
+    ],
+    [
+     "item",
+     1,
+     "• Si apelará una decisión que tomamos sobre la cobertura de ",
+     122
+    ],
+    [
+     "item",
+     1,
+     "• Puede presentar una apelación por su cuenta o pedir a una ",
+     239
+    ],
+    [
+     "item",
+     1,
+     "• No lo trataremos diferente ni actuaremos incorrectamente p",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• Puede presentar dicha apelación por teléfono o por escrito",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Para presentar la apelación de nivel 1 por escrito, envíel",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "30 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Procesos de autorización de servicios, apelaciones y quejas",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Continuación de su servicio o artículo mientras apela una de",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Si los servicios que recibe se cancelaron, denegaron o reduj",
+     27
+    ],
+    [
+     "item",
+     1,
+     "• Si decidimos cambiar o suspender la cobertura de un servic",
+     24
+    ],
+    [
+     "item",
+     1,
+     "• Si no está de acuerdo con la medida, puede presentar una a",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• Continuaremos cubriendo el servicio o el artículo si solic",
+     50
+    ],
+    [
+     "item",
+     1,
+     "• Si cumple con esta fecha límite, podrá seguir recibiendo e",
+     43
+    ],
+    [
+     "item",
+     1,
+     "• Nota: Si su proveedor le pide que continuemos con un servi",
+     32
+    ],
+    [
+     "heading",
+     4,
+     "¿Qué sucede después de que recibimos su apelación de nivel 1",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• En un plazo de 15 días luego de solicitar una apelación es",
+     38
+    ],
+    [
+     "item",
+     1,
+     "• Le enviaremos una copia del expediente de su caso, sin car",
+     83
+    ],
+    [
+     "item",
+     1,
+     "• Profesionales de salud calificados que no tomaron la prime",
+     29
+    ],
+    [
+     "item",
+     1,
+     "• Las decisiones que no sean clínicas estarán a cargo de per",
+     26
+    ],
+    [
+     "item",
+     1,
+     "• También puede proporcionar información en persona o por es",
+     30
+    ],
+    [
+     "item",
+     1,
+     "• Le daremos las razones de nuestra decisión y nuestra funda",
+     55
+    ],
+    [
+     "heading",
+     4,
+     "Plazos para una apelación estándar",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Si estamos utilizando los plazos de apelación estándar, de",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Procesos de autorización de servicios, apelaciones y quejas",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Le comunicaremos nuestra decisión antes si su afección de ",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Sin embargo, si solicita más tiempo o si necesitamos recop",
+     222
+    ],
+    [
+     "paragraph",
+     0,
+     "Si nuestra respuesta es afirmativa a la totalidad o a parte ",
+     52
+    ],
+    [
+     "paragraph",
+     0,
+     "Si nuestra respuesta es negativa a la totalidad o a parte de",
+     60
+    ],
+    [
+     "heading",
+     4,
+     "Plazos para una apelación acelerada",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Si usamos los plazos rápidos, debemos darle nuestra respue",
+     32
+    ],
+    [
+     "item",
+     1,
+     "• Si solicita más tiempo o si necesitamos recopilar más info",
+     71
+    ],
+    [
+     "item",
+     1,
+     "• Si no le damos una respuesta en un plazo de 72 horas (o al",
+     47
+    ],
+    [
+     "paragraph",
+     0,
+     "32 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Procesos de autorización de servicios, apelaciones y quejas",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Si nuestra respuesta es afirmativa a la totalidad o a parte ",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "Si nuestra respuesta es negativa a la totalidad o a parte de",
+     61
+    ],
+    [
+     "item",
+     1,
+     "• Durante la apelación de nivel 2, una organización de revis",
+     38
+    ],
+    [
+     "item",
+     1,
+     "• Analizamos esta organización y explicamos qué sucede en el",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "En cualquier momento durante el proceso, usted o alguien de ",
+     34
+    ],
+    [
+     "heading",
+     1,
+     "Sección 3:",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Apelaciones de nivel 2",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "La información de esta sección se aplica a todos sus benefic",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "Si denegamos su apelación de nivel 1, su caso pasará automát",
+     47
+    ],
+    [
+     "item",
+     1,
+     "• La Oficina de Audiencias es una agencia independiente del ",
+     25
+    ],
+    [
+     "item",
+     1,
+     "• Enviaremos la información sobre su apelación a esta organi",
+     31
+    ],
+    [
+     "item",
+     1,
+     "• Tiene derecho a proporcionar a la Oficina de Audiencias in",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• Los revisores de la Oficina de Audiencias analizarán deten",
+     28
+    ],
+    [
+     "item",
+     1,
+     "• Si obtuvo una apelación acelerada a nuestro plan en el niv",
+     45
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Procesos de autorización de servicios, apelaciones y quejas",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "a su apelación de nivel 2 en un plazo de 72 horas desde que ",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• Si la Oficina de Audiencias necesita reunir más informació",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Si obtuvo una apelación estándar en el nivel 1, también obte",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• Si obtuvo una apelación estándar a nuestro plan en el nive",
+     22
+    ],
+    [
+     "item",
+     1,
+     "• La organización de revisión debe darle una respuesta a su ",
+     65
+    ],
+    [
+     "item",
+     1,
+     "• Si la Oficina de Audiencias necesita reunir más informació",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Si calificó para la continuación de los beneficios cuando pr",
+     51
+    ],
+    [
+     "paragraph",
+     0,
+     "La Oficina de Audiencias le informará por escrito su decisió",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• Si la Oficina de Audiencias da una respuesta afirmativa a ",
+     44
+    ],
+    [
+     "item",
+     1,
+     "• Si la Oficina de Audiencias da una respuesta negativa a la",
+     56
+    ],
+    [
+     "paragraph",
+     0,
+     "Si la Oficina de Audiencias da una respuesta negativa a la t",
+     26
+    ],
+    [
+     "item",
+     1,
+     "• Hay dos niveles más en el proceso de apelaciones después d",
+     23
+    ],
+    [
+     "item",
+     1,
+     "• Si se rechaza su apelación de nivel 2, deberá decidir si d",
+     45
+    ],
+    [
+     "item",
+     1,
+     "• El Consejo de Apelaciones de Medicare gestiona la apelació",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "En cualquier momento durante el proceso, usted o alguien de ",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "34 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Procesos de autorización de servicios, apelaciones y quejas",
+     8
+    ],
+    [
+     "heading",
+     1,
+     "Sección 4:",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Apelaciones externas solo para Medicaid",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Usted o su médico pueden solicitar una apelación externa sol",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "Puede solicitar al estado de Nueva York (el estado) una apel",
+     34
+    ],
+    [
+     "item",
+     1,
+     "• No es médicamente necesario.",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Es experimental o está en investigación.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• No es diferente de la atención que puede recibir en la red",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• Está disponible a través de un proveedor participante que ",
+     20
+    ],
+    [
+     "paragraph",
+     0,
+     "Esto se denomina apelación externa porque la deciden revisor",
+     60
+    ],
+    [
+     "paragraph",
+     0,
+     "Antes de apelar al estado:",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Debe presentar una apelación de nivel 1 ante el plan y obt",
+     21
+    ],
+    [
+     "item",
+     1,
+     "• Si no recibió el servicio y solicita una apelación acelera",
+     31
+    ],
+    [
+     "item",
+     1,
+     "• Usted y el plan pueden acordar omitir el proceso de apelac",
+     21
+    ],
+    [
+     "item",
+     1,
+     "• Puede probar que el plan no siguió las reglas correctament",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "Tiene 4 meses después de recibir el Aviso de decisión de ape",
+     49
+    ],
+    [
+     "paragraph",
+     0,
+     "Para solicitar una apelación externa, rellene una solicitud ",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• Puede llamar a Servicios para Miembros al 1-866-547-0772, ",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan",
+    "http://www.dfs.ny.gov"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Procesos de autorización de servicios, apelaciones y quejas",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Usted y sus médicos tendrán que proporcionar información s",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• La solicitud de apelación externa explica qué información ",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Estas son algunas maneras de obtener una solicitud:",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Llame al Departamento de Servicios Financieros al 1-800-40",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Ingrese al sitio web del Departamento de Servicios Financi",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Comuníquese con el plan de salud al 1-866-547-0772, TTY/TD",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "El revisor tomará una decisión sobre su apelación externa en",
+     53
+    ],
+    [
+     "paragraph",
+     0,
+     "Puede obtener una decisión más rápida si el médico indica qu",
+     73
+    ],
+    [
+     "paragraph",
+     0,
+     "En cualquier momento durante el proceso, usted o alguien de ",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "36 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan",
+    "https://www.cms.gov/Medicare/CMS-Forms/CMS-Forms/downloads/cms1696.pdf"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Procesos de autorización de servicios, apelaciones y quejas",
+     8
+    ],
+    [
+     "heading",
+     1,
+     "Sección 5:",
+     2
+    ],
+    [
+     "heading",
+     1,
+     "Qué hacer si tiene una queja sobre nuestro plan",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "La información de esta sección se aplica a todos sus benefic",
+     33
+    ],
+    [
+     "paragraph",
+     0,
+     "Esperamos que nuestro plan lo satisfaga. Si tiene algún prob",
+     66
+    ],
+    [
+     "paragraph",
+     0,
+     "Puede pedir a una persona de su confianza que presente la qu",
+     51
+    ],
+    [
+     "paragraph",
+     0,
+     "Solo alguien que usted indique por escrito puede representar",
+     135
+    ],
+    [
+     "item",
+     1,
+     "• No lo trataremos diferente ni actuaremos incorrectamente p",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Puede presentar la queja por teléfono o por escrito.",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Puede presentar una queja por escrito; para ello, envíe su",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare UHC Dual Complete NY-Y001 P.O. Box 6103, Ma",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Procesos de autorización de servicios, apelaciones y quejas",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Cómo presentar una queja:",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Normalmente, el primer paso es llamar a Servicios para Mie",
+     64
+    ],
+    [
+     "item",
+     1,
+     "• Si no desea llamar (o si llamó y no quedó satisfecho), pue",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Puede escribirnos para presentar su queja. Debe enviarla a l",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "UHC Dual Complete NY-Y001 P.O. Box 6103 Mail Stop CA124-0187",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Independientemente de si llama o escribe, debe comunicarse",
+     32
+    ],
+    [
+     "heading",
+     4,
+     "Qué sucede después:",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Si es posible, le responderemos de inmediato. Si nos llama",
+     37
+    ],
+    [
+     "item",
+     1,
+     "• Respondemos a las quejas en un plazo de 30 días calendario",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Si usted presenta una queja porque denegamos su solicitud ",
+     42
+    ],
+    [
+     "item",
+     1,
+     "• Si necesitamos más información y la demora es conveniente ",
+     43
+    ],
+    [
+     "item",
+     1,
+     "• Sin embargo, si ya nos solicitó una autorización de servic",
+     42
+    ],
+    [
+     "paragraph",
+     0,
+     "– Cuando nos solicitó una autorización de servicio acelerada",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "– Cuando crea que no estamos cumpliendo los plazos para prop",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "– Cuando se revisa una autorización de servicio que realizam",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "38 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Procesos de autorización de servicios, apelaciones y quejas",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "– Cuando no le comunicamos una decisión a tiempo y no remiti",
+     25
+    ],
+    [
+     "item",
+     1,
+     "• Si no estamos de acuerdo con la totalidad o parte de su qu",
+     51
+    ],
+    [
+     "heading",
+     2,
+     "Apelaciones de quejas",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Si está en desacuerdo con una decisión tomada sobre su queja",
+     34
+    ],
+    [
+     "heading",
+     4,
+     "Cómo presentar una apelación de la queja:",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Si no está conforme con lo que decidimos, tiene al menos s",
+     28
+    ],
+    [
+     "item",
+     1,
+     "• Puede hacerlo usted mismo o pedir a una persona de su conf",
+     22
+    ],
+    [
+     "item",
+     1,
+     "• La apelación de la queja se debe realizar por escrito.",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "– Si presenta una apelación por teléfono, se debe realizar u",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "– Después de su llamada, le enviaremos un formulario con el ",
+     16
+    ],
+    [
+     "paragraph",
+     0,
+     "– Si está de acuerdo con nuestro resumen, debe firmar el for",
+     24
+    ],
+    [
+     "heading",
+     4,
+     "Qué sucede después de recibir su apelación de la queja:",
+     10
+    ],
+    [
+     "paragraph",
+     0,
+     "Después de recibir su apelación de la queja, le enviaremos u",
+     21
+    ],
+    [
+     "item",
+     1,
+     "• Quién está trabajando en su apelación de la queja",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Cómo comunicarse con esa persona",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Si necesitamos más información",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Su apelación de la queja será revisada por una o más persona",
+     32
+    ],
+    [
+     "paragraph",
+     0,
+     "Si su apelación de la queja implica asuntos clínicos, uno o ",
+     43
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan",
+    "http://www.icannys.org",
+    "mailto:ican@cssny.org"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Procesos de autorización de servicios, apelaciones y quejas",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Le informaremos nuestra decisión en el plazo de 30 días hábi",
+     68
+    ],
+    [
+     "paragraph",
+     0,
+     "Si aún no queda conforme, usted o alguien que lo represente ",
+     31
+    ],
+    [
+     "heading",
+     2,
+     "Defensor del participante",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "El defensor del participante, es decir, la Red Independiente",
+     73
+    ],
+    [
+     "paragraph",
+     0,
+     "Comuníquese con la Red para obtener más información sobre lo",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Independent Consumer Advocacy Network (ICAN) 633 Third Avenu",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Sitio web: www.icannys.org",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Correo electrónico: ican@cssny.org",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Teléfono: 1-844-614-8800 (Servicio de retransmisión de TTY: ",
+     18
+    ],
+    [
+     "heading",
+     1,
+     "Cancelación de la inscripción en el Programa UHC",
+     8
+    ],
+    [
+     "heading",
+     1,
+     "Dual Complete NY-Y001 MAP",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Los inscritos no serán dados de baja de Medicaid Advantage P",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• Alta utilización de servicios médicos cubiertos, una afecc",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• Disminución de la capacidad mental o comportamiento no coo",
+     37
+    ],
+    [
+     "paragraph",
+     0,
+     "40 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Procesos de autorización de servicios, apelaciones y quejas",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Puede optar por cancelar su inscripción voluntariamente",
+     7
+    ],
+    [
+     "paragraph",
+     0,
+     "Puede solicitar abandonar el Programa UHC Dual Complete NY-Y",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "Para solicitar la cancelación de la inscripción, llame a su ",
+     29
+    ],
+    [
+     "paragraph",
+     0,
+     "Puede cancelar su inscripción en los beneficios regulares de",
+     68
+    ],
+    [
+     "heading",
+     4,
+     "Tendrá que abandonar el Programa UHC Dual Complete NY-Y001 M",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Ya no está inscrito en UHC Dual Complete NY-Y001 para su c",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• Deja de ser elegible para Medicaid.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Necesita atención en una residencia de ancianos, pero no e",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• Ha estado fuera del área de servicio del plan durante más ",
+     17
+    ],
+    [
+     "item",
+     1,
+     "• Se muda permanentemente fuera del área de servicio de UHC ",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Ya no es elegible para el nivel de atención en residencias",
+     64
+    ],
+    [
+     "item",
+     1,
+     "• Durante una reevaluación mientras vive en la comunidad, de",
+     27
+    ],
+    [
+     "item",
+     1,
+     "• No ha recibido uno de los servicios de CBLTSS, como atenci",
+     72
+    ],
+    [
+     "item",
+     1,
+     "• Se une a un Programa de exención de servicios basados en e",
+     34
+    ],
+    [
+     "item",
+     1,
+     "• Participa en un programa residencial de la Oficina de Salu",
+     43
+    ],
+    [
+     "item",
+     1,
+     "• Usted se negó a completar una reevaluación requerida.",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Procesos de autorización de servicios, apelaciones y quejas",
+     8
+    ],
+    [
+     "heading",
+     4,
+     "Podemos pedirle que abandone el Programa UHC Dual Complete N",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Usted, un familiar, un cuidador informal u otro miembro de",
+     26
+    ],
+    [
+     "item",
+     1,
+     "• Proporciona intencionalmente información fraudulenta en un",
+     23
+    ],
+    [
+     "item",
+     1,
+     "• No completó ni presentó el consentimiento o divulgación ne",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• No paga ni coordina el pago del monto de dinero, según lo ",
+     49
+    ],
+    [
+     "paragraph",
+     0,
+     "Antes de cancelar su inscripción de manera involuntaria, UHC",
+     112
+    ],
+    [
+     "paragraph",
+     0,
+     "42 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Otros detalles del plan",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Competencia cultural y lingüística",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "UHC Dual Complete NY-Y001 respeta sus creencias y es sensibl",
+     75
+    ],
+    [
+     "heading",
+     1,
+     "Derechos y responsabilidades de los miembros",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "UHC Dual Complete NY-Y001 hará todo lo posible para garantiz",
+     63
+    ],
+    [
+     "heading",
+     4,
+     "Derechos de los miembros",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Tiene derecho a recibir atención médicamente necesaria.",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Tiene derecho a contar con acceso oportuno a la atención y",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Tiene derecho a la privacidad de sus registros médicos y c",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Tiene derecho a obtener información sobre opciones y alter",
+     26
+    ],
+    [
+     "item",
+     1,
+     "• Tiene derecho a obtener información en un idioma que compr",
+     21
+    ],
+    [
+     "item",
+     1,
+     "• Tiene derecho a obtener la información necesaria para dar ",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• Tiene derecho a ser tratado con dignidad y respeto.",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Tiene derecho a obtener una copia de sus registros médicos",
+     21
+    ],
+    [
+     "item",
+     1,
+     "• Tiene derecho a participar en las decisiones sobre su aten",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• Tiene derecho a permanecer libre de toda restricción o ais",
+     21
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Otros detalles del plan",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Tiene derecho a obtener atención sin importar el sexo, la ",
+     31
+    ],
+    [
+     "item",
+     1,
+     "• Tiene derecho a saber dónde, cuándo y cómo obtener los ser",
+     46
+    ],
+    [
+     "item",
+     1,
+     "• Tiene derecho a quejarse ante el Departamento de Salud del",
+     48
+    ],
+    [
+     "item",
+     1,
+     "• Tiene derecho a designar una persona para que hable en su ",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• Tiene derecho a solicitar asistencia al programa del defen",
+     12
+    ],
+    [
+     "heading",
+     4,
+     "Responsabilidades de los miembros",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Recibir servicios cubiertos a través de UHC Dual Complete ",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Usar proveedores de la red de UHC Dual Complete NY-Y001 pa",
+     27
+    ],
+    [
+     "item",
+     1,
+     "• Obtener una autorización previa para los servicios cubiert",
+     21
+    ],
+    [
+     "item",
+     1,
+     "• Recibir atención de su médico si se presenta un cambio en ",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• Compartir información de salud completa y precisa con los ",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Informar al personal de UHC Dual Complete NY-Y001 sobre cu",
+     26
+    ],
+    [
+     "item",
+     1,
+     "• Seguir el plan de atención recomendado por el personal de ",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• Cooperar y ser respetuoso con el personal de UHC Dual Comp",
+     34
+    ],
+    [
+     "item",
+     1,
+     "• Notificar a UHC Dual Complete NY-Y001 en el transcurso de ",
+     25
+    ],
+    [
+     "item",
+     1,
+     "• Notificar a su equipo de atención de la salud de UHC Dual ",
+     36
+    ],
+    [
+     "item",
+     1,
+     "• Informar a UHC Dual Complete NY-Y001 antes de mudarse de f",
+     27
+    ],
+    [
+     "item",
+     1,
+     "• Hacerse responsable por sus acciones, si rechaza el tratam",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• Cumplir sus obligaciones financieras.",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "44 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Otros detalles del plan",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Directrices anticipadas",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Las directrices anticipadas son documentos legales que garan",
+     80
+    ],
+    [
+     "paragraph",
+     0,
+     "Es su derecho hacer directrices anticipadas como desee. Es i",
+     64
+    ],
+    [
+     "heading",
+     1,
+     "Información disponible a pedido",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Información sobre la estructura y el funcionamiento de UHC",
+     13
+    ],
+    [
+     "item",
+     1,
+     "• Criterios de revisión clínica específicos relacionados con",
+     25
+    ],
+    [
+     "item",
+     1,
+     "• Políticas y procedimientos sobre información médica proteg",
+     8
+    ],
+    [
+     "item",
+     1,
+     "• Descripción por escrito de los acuerdos organizativos y pr",
+     21
+    ],
+    [
+     "item",
+     1,
+     "• Políticas de acreditación de proveedores",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Una copia reciente del estado financiero certificado de UH",
+     30
+    ],
+    [
+     "item",
+     1,
+     "• Llame a Servicios para Miembros para obtener información e",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan",
+    "http://www.myuhc.com"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Otros detalles del plan",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Opción de aviso electrónico",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "UHC Dual Complete NY-Y001 y nuestros proveedores pueden envi",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "También podemos enviarle comunicaciones sobre su Manual para",
+     34
+    ],
+    [
+     "paragraph",
+     0,
+     "Podemos enviarle estos avisos por correo electrónico y a tra",
+     23
+    ],
+    [
+     "paragraph",
+     0,
+     "Para solicitar avisos electrónicos, comuníquese con nosotros",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "Por teléfono: 1-866-547-0772, TTY 711",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "En línea: www.myuhc.com",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Correo postal: UHC Dual Complete NY-Y001 P.O. Box 30753 Salt",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "Cuando se comunique con nosotros, deberá hacer lo siguiente:",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Informarnos cómo desea recibir los avisos que normalmente ",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Decirnos cómo desea recibir los avisos que normalmente se ",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Proporcionarnos su información de contacto (número de telé",
+     18
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Dual Complete One le informará por correo p",
+     17
+    ],
+    [
+     "paragraph",
+     0,
+     "46 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Otros detalles del plan",
+     4
+    ],
+    [
+     "heading",
+     1,
+     "Avisos del plan de salud sobre las prácticas de Privacidad",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "EL PRESENTE AVISO DESCRIBE CÓMO SE PUEDE USAR Y DIVULGAR SU ",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "Y CÓMO USTED PUEDE TENER ACCESO A ESTA INFORMACIÓN. LÉALO DE",
+     11
+    ],
+    [
+     "paragraph",
+     0,
+     "Vigente a partir del 1 de enero de 2024",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Por ley, debemos1 proteger la privacidad de su información m",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• Cómo podemos usar su información médica.",
+     7
+    ],
+    [
+     "item",
+     1,
+     "• Cuándo podemos compartir su información médica con otras p",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Qué derechos tiene sobre su información médica.",
+     8
+    ],
+    [
+     "paragraph",
+     0,
+     "Por ley, debemos respetar los términos de este aviso.",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "La información médica es información sobre su salud o servic",
+     54
+    ],
+    [
+     "heading",
+     4,
+     "Cómo recopilamos, usamos y compartimos su información",
+     7
+    ],
+    [
+     "heading",
+     4,
+     "Recopilamos, usamos y compartimos su información de salud co",
+     11
+    ],
+    [
+     "item",
+     1,
+     "• Usted o su representante legal.",
+     6
+    ],
+    [
+     "item",
+     1,
+     "• Determinados organismos gubernamentales. Para verificar qu",
+     14
+    ],
+    [
+     "paragraph",
+     0,
+     "Tenemos derecho a recopilar, usar y compartir su información",
+     42
+    ],
+    [
+     "item",
+     1,
+     "• Para recibir un pago. Para procesar pagos y pagar reclamac",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• Para tratamiento o manejo de la atención. Para ayudar con ",
+     34
+    ],
+    [
+     "item",
+     1,
+     "• Para operaciones de atención de la salud. Para realizar su",
+     43
+    ],
+    [
+     "item",
+     1,
+     "• Para proporcionarle información sobre programas o producto",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Otros detalles del plan",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Podemos brindarle información acerca de otros tratamientos, ",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• Para los patrocinadores del plan. Si recibe un seguro de s",
+     50
+    ],
+    [
+     "item",
+     1,
+     "• Para propósitos de suscripción. Para tomar decisiones de s",
+     20
+    ],
+    [
+     "item",
+     1,
+     "• Para recordatorios sobre beneficios o atención. Podemos en",
+     20
+    ],
+    [
+     "item",
+     1,
+     "• Para comunicaciones con usted. Podemos ponernos en contact",
+     26
+    ],
+    [
+     "heading",
+     4,
+     "Podemos recopilar, usar y compartir su información médica de",
+     12
+    ],
+    [
+     "item",
+     1,
+     "• Según sea requerido por ley. Para cumplir con las leyes qu",
+     14
+    ],
+    [
+     "item",
+     1,
+     "• Para las personas que participan en su atención. Un famili",
+     85
+    ],
+    [
+     "item",
+     1,
+     "• Para actividades de salud pública. Por ejemplo, para evita",
+     21
+    ],
+    [
+     "item",
+     1,
+     "• Para denunciar abuso, abandono o violencia doméstica. Pode",
+     39
+    ],
+    [
+     "item",
+     1,
+     "• Para actividades de supervisión de la salud a un organismo",
+     33
+    ],
+    [
+     "item",
+     1,
+     "• Para procedimientos judiciales o administrativos. Por ejem",
+     18
+    ],
+    [
+     "item",
+     1,
+     "• Para hacer cumplir la ley. Para localizar a una persona pe",
+     16
+    ],
+    [
+     "item",
+     1,
+     "• Para evitar amenazas a la salud o a la seguridad. A organi",
+     29
+    ],
+    [
+     "item",
+     1,
+     "• Para las funciones del gobierno. Para uso militar y de vet",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• Para indemnización de trabajadores. Si sufrió una herida e",
+     19
+    ],
+    [
+     "item",
+     1,
+     "• Para investigación. Por ejemplo, para estudiar una enferme",
+     26
+    ],
+    [
+     "paragraph",
+     0,
+     "48 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Otros detalles del plan",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Para proporcionar información acerca de defunciones. Por e",
+     45
+    ],
+    [
+     "item",
+     1,
+     "• Para trasplantes de órganos. Por ejemplo, para ayudar en l",
+     22
+    ],
+    [
+     "item",
+     1,
+     "• Para las instituciones penitenciarias o de aplicación de l",
+     42
+    ],
+    [
+     "item",
+     1,
+     "• Para nuestros socios comerciales. Para brindarle servicios",
+     28
+    ],
+    [
+     "item",
+     1,
+     "• Otras restricciones. Las leyes federales y estatales puede",
+     28
+    ],
+    [
+     "item",
+     2,
+     "1. Trastorno por consumo de alcohol y sustancias",
+     8
+    ],
+    [
+     "item",
+     2,
+     "2. Información biométrica",
+     3
+    ],
+    [
+     "item",
+     2,
+     "3. Abuso o abandono de niños o adultos, incluido el abuso se",
+     12
+    ],
+    [
+     "item",
+     2,
+     "4. Enfermedades contagiosas",
+     3
+    ],
+    [
+     "item",
+     2,
+     "5. Información genética",
+     3
+    ],
+    [
+     "item",
+     2,
+     "6. VIH/sida",
+     2
+    ],
+    [
+     "item",
+     2,
+     "7. Salud mental",
+     3
+    ],
+    [
+     "item",
+     2,
+     "8. Información de menores",
+     4
+    ],
+    [
+     "item",
+     2,
+     "9. Medicamentos recetados",
+     3
+    ],
+    [
+     "item",
+     2,
+     "10. Salud reproductiva",
+     3
+    ],
+    [
+     "item",
+     2,
+     "11. Enfermedades de transmisión sexual",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "Solo usaremos o compartiremos su información médica según se",
+     98
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Otros detalles del plan",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Sus derechos",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "Usted tiene los siguientes derechos.",
+     5
+    ],
+    [
+     "item",
+     1,
+     "• Pedirnos que limitemos el uso o la divulgación para tratam",
+     74
+    ],
+    [
+     "item",
+     1,
+     "• Solicitar el envío de comunicaciones confidenciales de una",
+     74
+    ],
+    [
+     "item",
+     1,
+     "• Ver u obtener una copia de determinada información médica.",
+     66
+    ],
+    [
+     "item",
+     1,
+     "• Solicitar una enmienda. Si cree que la información médica ",
+     79
+    ],
+    [
+     "item",
+     1,
+     "• Recibir un informe de la divulgación de su información méd",
+     45
+    ],
+    [
+     "item",
+     2,
+     "(ii) con usted o con su consentimiento; (iii) con institucio",
+     36
+    ],
+    [
+     "item",
+     1,
+     "• Obtener una copia en papel de este aviso. Puede pedir una ",
+     27
+    ],
+    [
+     "item",
+     1,
+     "• En algunos estados, puede tener derecho a solicitar que el",
+     66
+    ],
+    [
+     "paragraph",
+     0,
+     "50 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan",
+    "https://www.uhc.com/privacy/entities-fn-v2"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Otros detalles del plan",
+     4
+    ],
+    [
+     "heading",
+     4,
+     "Cómo usar sus derechos",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Para comunicarse con su plan de salud. Si tiene alguna pre",
+     50
+    ],
+    [
+     "item",
+     1,
+     "• Para presentar una solicitud por escrito. Envíela por corr",
+     25
+    ],
+    [
+     "item",
+     1,
+     "• Para presentar una queja. Si cree que sus derechos de priv",
+     24
+    ],
+    [
+     "paragraph",
+     0,
+     "También puede notificarlo al secretario del Departamento de ",
+     27
+    ],
+    [
+     "paragraph",
+     0,
+     "1 Este Aviso sobre Prácticas de Privacidad de Información Mé",
+     39
+    ],
+    [
+     "heading",
+     1,
+     "Aviso de Privacidad de la Información Financiera",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "ESTE AVISO LE INFORMA CÓMO SE PUEDE USAR Y COMPARTIR SU INFO",
+     12
+    ],
+    [
+     "paragraph",
+     0,
+     "FINANCIERA. REVÍSELO DETENIDAMENTE.",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Vigente a partir del 1 de enero de 2024",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Nosotros2 protegemos su “información financiera” (financial ",
+     28
+    ],
+    [
+     "heading",
+     4,
+     "Información que recopilamos",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Obtenemos información financiera a partir de sus solicitud",
+     22
+    ],
+    [
+     "item",
+     1,
+     "• Obtenemos información financiera a partir de sus transacci",
+     22
+    ],
+    [
+     "heading",
+     4,
+     "Divulgación de información financiera",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Solo compartiremos información financiera según lo permita l",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "¿Tiene alguna pregunta? Llame de forma gratuita a Servicios ",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan",
+    "https://www.uhc.com/privacy/entities-fn-v2"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     4,
+     "Otros detalles del plan",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Podemos compartir su información financiera para realizar nu",
+     24
+    ],
+    [
+     "item",
+     1,
+     "• Podemos compartir su información financiera para procesar ",
+     9
+    ],
+    [
+     "item",
+     1,
+     "• Podemos compartir su información financiera para mantener ",
+     10
+    ],
+    [
+     "item",
+     1,
+     "• Podemos compartir su información financiera para responder",
+     15
+    ],
+    [
+     "item",
+     1,
+     "• Podemos compartir su información financiera con compañías ",
+     14
+    ],
+    [
+     "heading",
+     4,
+     "Confidencialidad y seguridad",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Limitamos el acceso a su información financiera a empleados ",
+     18
+    ],
+    [
+     "heading",
+     4,
+     "Preguntas sobre este aviso",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Llame al número de teléfono gratuito para miembros que se en",
+     39
+    ],
+    [
+     "paragraph",
+     0,
+     "2 Para los propósitos de este Aviso de Privacidad de la Info",
+     299
+    ],
+    [
+     "paragraph",
+     0,
+     "52 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://ocrportal.hhs.gov/ocr/smartscreen/main.jsf",
+    "https://www.hhs.gov/civil-rights/filing-a-complaint/index.html",
+    "mailto:UHC_Civil_Rights%40uhc.com?subject="
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     3,
+     "NOTIFICACIÓN DE LA NO-DISCRIMINACIÓN",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "UnitedHealthcare Dual Complete NY-Y001 (HMO D-SNP) cumple co",
+     46
+    ],
+    [
+     "heading",
+     2,
+     "UnitedHealthcare Dual Complete NY-Y001 (HMO D-SNP)",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "provee lo siguiente:",
+     3
+    ],
+    [
+     "heading",
+     2,
+     "• Asistencia y servicios gratuitos de ayuda para las persona",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "con discapacidades en su comunicación con nosotros, con:",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "◦Intérpretes calificados en el lenguaje de señas",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "◦Información por escrito en diferentes formatos (letras de",
+     8
+    ],
+    [
+     "heading",
+     2,
+     "mayor tamaño, audición, formatos electrónicos accesibles,",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "otros formatos)",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "• Servicios gratuitos con diversos idiomas para personas par",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "quienes el inglés no es su lengua materna, como:",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "◦Intérpretes calificados",
+     2
+    ],
+    [
+     "heading",
+     2,
+     "◦Información impresa en diversos idiomas",
+     5
+    ],
+    [
+     "heading",
+     2,
+     "Si usted necesita estos servicios, por favor llame a",
+     9
+    ],
+    [
+     "heading",
+     2,
+     "UnitedHealthcare Dual Complete NY-Y001 (HMO D-SNP)",
+     6
+    ],
+    [
+     "heading",
+     2,
+     "al 1-866-547-0772. Para servicios de TTY/TDD, llame al 711.",
+     9
+    ],
+    [
+     "paragraph",
+     0,
+     "Si usted piensa que UnitedHealthcare Dual Complete NY-Y001 (",
+     147
+    ],
+    [
+     "paragraph",
+     0,
+     "53",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "CSNY24MP0168488_001",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "ATTENTION: Language assistance services, free of",
+     6
+    ],
+    [
+     "paragraph",
+     0,
+     "English",
+     1
+    ],
+    [
+     "heading",
+     2,
+     "charge, are available to you. Call 1-866-547-0772,",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "TTY/TDD 711.",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "ATENCIÓN: si habla español, tiene a su disposición servicios",
+     41
+    ],
+    [
+     "paragraph",
+     0,
+     "TTY/TDD 711 ،",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "1 - 866 - 547-0772",
+     5
+    ],
+    [
+     "paragraph",
+     0,
+     "주의: 한국어를사용하시는경우, 언어지원서비스를무료로이용하실수",
+     3
+    ],
+    [
+     "paragraph",
+     0,
+     "Korean",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "있습니다1-866-547-0772, TTY/TDD 711.번으로전화해주십시오. ВНИМАНИЕ: Если в",
+     85
+    ],
+    [
+     "paragraph",
+     0,
+     "Creole סערוויסעס שפראך הילף אײך פאר פארהאן אידיש,זענען אי ר ",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "פון אפצאל פריי UWAGA: Jeżeli mówisz po polsku, możesz skorzy",
+     130
+    ],
+    [
+     "paragraph",
+     0,
+     "54",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [
+    "https://www.hhs.gov/civil-rights/filing-a-complaint/index.html",
+    "mailto:UHC_Civil_Rights%40uhc.com?subject="
+   ],
+   "column_regions": 1,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     2,
+     "Aviso de Derechos Civiles",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "La empresa cumple con las leyes federales de derechos civile",
+     30
+    ],
+    [
+     "paragraph",
+     0,
+     "Si piensa que le han tratado en forma injusta debido a su se",
+     29
+    ],
+    [
+     "item",
+     1,
+     "• En línea: UHC_Civil_Rights@uhc.com",
+     4
+    ],
+    [
+     "item",
+     1,
+     "• Por correo postal: Civil Rights Coordinator UnitedHealthca",
+     19
+    ],
+    [
+     "paragraph",
+     0,
+     "Debe enviar la queja en un plazo de 60 días desde que se ent",
+     77
+    ],
+    [
+     "paragraph",
+     0,
+     "También puede presentar una queja ante el Departamento de Sa",
+     15
+    ],
+    [
+     "paragraph",
+     0,
+     "EE. UU.",
+     2
+    ],
+    [
+     "item",
+     1,
+     "• En línea:",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Por teléfono:",
+     3
+    ],
+    [
+     "item",
+     1,
+     "• Por correo postal:",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "https://www.hhs.gov/civil-rights/filing-a-complaint/index.ht",
+     24
+    ],
+    [
+     "heading",
+     2,
+     "Ofrecemos servicios gratuitos para ayudarle a comunicarse",
+     7
+    ],
+    [
+     "heading",
+     2,
+     "con nosotros, como cartas en otros idiomas o en letra grande",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "O puede solicitar un intérprete. Para solicitar ayuda, llame",
+     10
+    ],
+    [
+     "heading",
+     2,
+     "número de teléfono gratuito que se encuentra en el frente de",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "folleto o en su tarjeta de identificación de miembro (TTY 71",
+     11
+    ],
+    [
+     "heading",
+     2,
+     "de lunes a viernes, de 8 a.m. a 8 p.m., hora del este.",
+     13
+    ],
+    [
+     "paragraph",
+     0,
+     "55",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 39,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "我们提供免费口译服务，解答您对我们的健康或药物计划的任何疑问。如需",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "寻找一名口译员，请使用您的会员身份证上的免费电话号码联系我们。一名与您讲相同语言的人",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "可以为您提供帮助。这是一项免费服务。",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "我們提供免費的口譯服務，可回答您可能對我們的健康或藥物計劃的任何",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "問題。如需口譯員，請撥打您的會員識別卡上的免付費電話號碼聯絡我們。會說您的語言的人可",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "協助您。這是免費服務。",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Chúng tôi có dịch vụ thông dịch viên miễn phí để trả lời các",
+     71
+    ],
+    [
+     "paragraph",
+     0,
+     "56",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 39,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "건강또는의약품플랜에관한질문에답변해드리기위해무료통역서비스를",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "제공합니다통역서비스를이용하려면가입자 카드에있는수신자부담전화번호로전화해",
+     2
+    ],
+    [
+     "paragraph",
+     0,
+     "주십시오한국어를사용하는통역사가도움을드릴수있습니다이서비스는무료입니다",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "Если у Вас возникнут какие-либо вопросы о нашем плане медици",
+     58
+    ],
+    [
+     "paragraph",
+     0,
+     "لدينا خدمات ترجمة فورية للرد على أي أسئلة قد تكون لديك حول ا",
+     40
+    ],
+    [
+     "paragraph",
+     0,
+     "हमार स्वास्थ्य या दवा प्लान के बार में आपक ककसी भी प्रश्न का",
+     56
+    ],
+    [
+     "paragraph",
+     0,
+     "当社の医療または処方薬プランに関する質問にお答えするために、無料の通訳サー",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "ビスをご利用いただけます。通訳が必要な場合には、会員IDカードに記載されているフリーダ",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "イヤル番号を使用して、当社までお問い合わせください。お客様の言語を話す通訳者がお手伝",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "いいたします。これは無料のサービスです。",
+     1
+    ],
+    [
+     "paragraph",
+     0,
+     "57",
+     1
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "Visítenos en línea en myuhc.com/CommunityPlan.",
+    "Índice"
+   ],
+   "watermark": [],
+   "links": [
+    "http://myuhc.com/CommunityPlan"
+   ],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "heading",
+     1,
+     "Estamos aquí para usted",
+     4
+    ],
+    [
+     "paragraph",
+     0,
+     "Recuerde que siempre estamos disponibles para responder cual",
+     69
+    ],
+    [
+     "paragraph",
+     0,
+     "58 ¿Tiene alguna pregunta? Llame de forma gratuita a Servici",
+     16
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": [
+    [
+     "paragraph",
+     0,
+     "Esta página se dejó en blanco intencionalmente.",
+     7
+    ]
+   ]
+  },
+  {
+   "needs_ocr": false,
+   "furniture": [
+    "© 2024 United HealthCare Services, Inc. Todos los derechos reservados."
+   ],
+   "watermark": [],
+   "links": [],
+   "column_regions": 0,
+   "images": 0,
+   "blocks": []
+  }
+ ]
+}
