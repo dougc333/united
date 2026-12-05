@@ -274,13 +274,58 @@ def _page_tables(page, cfg: dict) -> list[tuple[object, str]]:
     return found
 
 
+def page_uncertainty(page, page_recs: list[dict], cfg: dict) -> dict:
+    """Continuous [0, 1] per-page uncertainty score for Milestone 3 routing (accept / docling / teacher)."""
+    score = 0.0
+    reasons: list[str] = []
+    layout = cfg.get("layout", "")
+    is_form = layout == "fillable-form"
+
+    # 1. Borderline candidate rejected by _is_real_table (e.g. 'Plan costs', orphaned header, clipped grid)
+    if not is_form:
+        raw_lines = [t for t in page.find_tables(strategy="lines").tables if t.row_count and t.col_count]
+        if len(raw_lines) > len(page_recs):
+            # Ignore pure 1-row tiny banners (<20pt) so we only escalate real borderline tables
+            real_dropped = [t for t in raw_lines if (t.bbox[3] - t.bbox[1]) >= 22.0 and (t.bbox[2] - t.bbox[0]) >= 80.0]
+            if len(real_dropped) > len(page_recs):
+                score += 0.50
+                reasons.append("candidate_filtered_disagreement")
+
+    # 2. Missed horizontal-rules-only / borderless table on non-form pages where strategy="lines" found 0
+    if not is_form and not page_recs:
+        alt = [
+            t for t in page.find_tables(horizontal_strategy="lines", vertical_strategy="text").tables
+            if t.row_count >= 2 and t.col_count >= 2 and (t.bbox[3] - t.bbox[1]) >= 36.0
+        ]
+        if alt:
+            rows = clean_rows(alt[0].extract())
+            filled = sum(1 for r in rows for c in r if c)
+            if filled >= 6:
+                score += 0.45
+                reasons.append("hlines_text_disagreement")
+
+    # 3. Quality signals on extracted tables
+    for r in page_recs:
+        unres = (r.get("footnote_check") or {}).get("unresolved") or []
+        if unres:
+            score += 0.35
+            reasons.append(f"unresolved_footnote:{','.join(unres)}")
+        if r.get("empty_ratio", 0.0) > 0.35:
+            score += 0.35
+            reasons.append("high_empty_cell_ratio")
+
+    score = round(min(score, 1.0), 3)
+    route = "escalate_teacher" if score >= 0.65 else ("escalate_docling" if score >= 0.35 else "accept")
+    return {"score": score, "route": route, "reasons": reasons}
+
+
 def pymupdf_job(task: dict, force: bool, layout_only: bool = False) -> dict:
     import pymupdf
     folder = OUT / "pymupdf" / task["group"] / safe(task["document_id"])
     done = folder / ("layout.json" if layout_only else "tables.json")
     if done.exists() and not force:
         return {"skipped": True}
-    t0, tables, errors, layout = time.perf_counter(), [], [], {}
+    t0, tables, errors, layout, uncertain_pages = time.perf_counter(), [], [], {}, []
     folder.mkdir(parents=True, exist_ok=True)
     with pymupdf.open(ROOT / task["source"]) as doc:
         first_size = (doc[0].rect.width, doc[0].rect.height) if len(doc) else None
@@ -291,6 +336,7 @@ def pymupdf_job(task: dict, force: bool, layout_only: bool = False) -> dict:
                 page = doc[pno - 1]
                 pw, ph = round(page.rect.width, 2), round(page.rect.height, 2)
                 prev_y1 = 0.0
+                page_recs: list[dict] = []
                 for n, (tab, strat) in enumerate(_page_tables(page, cfg)):
                     rows = clean_rows(tab.extract())
                     if not rows:
@@ -306,7 +352,9 @@ def pymupdf_job(task: dict, force: bool, layout_only: bool = False) -> dict:
                     if not layout_only:
                         write_table(folder, base, rows, context_above=ctx, footnote=fn_text)
                     cols = max((len(r) for r in rows), default=0)
-                    rec = {"file": base, "page": pno, "rows": len(rows), "cols": cols, "strategy": strat}
+                    filled_n = sum(1 for r in rows for c in r if c)
+                    empty_ratio = round(1.0 - filled_n / max(len(rows) * max(cols, 1), 1), 3)
+                    rec = {"file": base, "page": pno, "rows": len(rows), "cols": cols, "strategy": strat, "empty_ratio": empty_ratio}
                     if ctx:
                         rec["context_above"] = ctx
                     if fn_text:
@@ -314,6 +362,7 @@ def pymupdf_job(task: dict, force: bool, layout_only: bool = False) -> dict:
                     if fn_check["markers"]:
                         rec["footnote_check"] = fn_check
                     tables.append(rec)
+                    page_recs.append(rec)
                     lrec = {
                         "page": pno, "bbox": full_bbox, "table_bottom": raw_bbox[3],
                         "page_w": pw, "page_h": ph, "rows": len(rows), "cols": cols, "strategy": strat,
@@ -326,13 +375,17 @@ def pymupdf_job(task: dict, force: bool, layout_only: bool = False) -> dict:
                     if fn_check["markers"]:
                         lrec["footnote_check"] = fn_check
                     layout[base] = lrec
+                u = page_uncertainty(page, page_recs, cfg)
+                if u["route"] != "accept":
+                    uncertain_pages.append({"page": pno, **u})
             except Exception as e:  # noqa: BLE001
                 errors.append({"page": pno, "error": f"{type(e).__name__}: {str(e)[:150]}"})
     write_layout(folder, task, "pymupdf", layout)
     if not layout_only:
         (folder / "tables.json").write_text(json.dumps({
             "source": task["source"], "engine": "pymupdf", "family": cfg.get("family"),
-            "tables": tables, "errors": errors, "seconds": round(time.perf_counter() - t0, 2),
+            "tables": tables, "uncertain_pages": uncertain_pages,
+            "errors": errors, "seconds": round(time.perf_counter() - t0, 2),
         }, indent=1))
     return {"tables": len(tables), "errors": len(errors)}
 
@@ -456,18 +509,45 @@ def _task_for_pdf(pdf_arg: str) -> dict:
     return {"group": group, "document_id": Path(rel).stem, "source": rel, "table_pages": None}
 
 
+def _tasks_from_group_dirs(group_prefixes: tuple[str, ...] | None, limit: int | None) -> list[dict]:
+    """Build extraction tasks directly from group-NN-*/files.txt (works across all 60 groups)."""
+    rows: list[dict] = []
+    for gdir in sorted(ROOT.glob("group-*")):
+        if not gdir.is_dir():
+            continue
+        if group_prefixes and gdir.name[:8] not in group_prefixes:
+            continue
+        fl = gdir / "files.txt"
+        if not fl.exists():
+            continue
+        for line in fl.read_text().splitlines():
+            rel = line.strip()
+            if rel and (ROOT / rel).is_file():
+                rows.append({"group": gdir.name, "document_id": Path(rel).stem, "source": rel, "table_pages": None})
+    return rows[:limit] if limit else rows
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--engine", choices=["pymupdf", "docling", "mineru", "both"], default="both")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--limit", type=int)
     ap.add_argument("--groups", default="01,02,03,04,05")
+    ap.add_argument("--all-groups", action="store_true", help="Scan all 60 group-*/files.txt folders")
+    ap.add_argument("--from-groups", action="store_true", help="Read PDFs from group-NN-*/files.txt instead of pdfs-with-tables.json")
     ap.add_argument("--pdf", help="Re-extract a single PDF (scans all pages with detector_config + footnote/context pass)")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--layout-only", action="store_true")
     ap.add_argument("--no-postprocess", action="store_true")
     a = ap.parse_args()
-    rows = [_task_for_pdf(a.pdf)] if a.pdf else tasks(a.limit, tuple(f"group-{g.strip()}" for g in a.groups.split(",")))
+    if a.pdf:
+        rows = [_task_for_pdf(a.pdf)]
+    elif a.all_groups:
+        rows = _tasks_from_group_dirs(None, a.limit)
+    elif a.from_groups:
+        rows = _tasks_from_group_dirs(tuple(f"group-{g.strip()}" for g in a.groups.split(",")), a.limit)
+    else:
+        rows = tasks(a.limit, tuple(f"group-{g.strip()}" for g in a.groups.split(",")))
     print(f"{len(rows)} PDFs with tables")
     for eng in (["pymupdf", "docling"] if a.engine == "both" else [a.engine]):
         run(eng, rows, a.workers, a.force or bool(a.pdf), a.layout_only)
