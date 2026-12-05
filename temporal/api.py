@@ -21,12 +21,13 @@ from temporalio.client import Client, WorkflowExecutionStatus
 from temporalio.service import RPCError
 
 import categories as C
+from table_workflow import QUEUE as TABLE_QUEUE, TableExtractionWorkflow, TableParams
 from workflows import AllCategoriesWorkflow, CategoryWorkflow, QCWorkflow
 from review_diagnostics import diagnose as diagnose_review_page
 
 app = FastAPI()
 _client: Client | None = None
-KNOWN_QUEUES = [C.QUEUE, "united-group05", "sec-document-tools"]
+KNOWN_QUEUES = [C.QUEUE, TABLE_QUEUE, "united-group05", "sec-document-tools"]
 
 SCHEMA = {
     "task_queue": C.QUEUE,
@@ -188,6 +189,70 @@ async def signal(group: str, action: str):
         raise HTTPException(404)
     await (await client()).get_workflow_handle(f"united-{group}").signal(action)
     return {"ok": True}
+
+
+_TABLE_WORKER: subprocess.Popen | None = None
+
+
+async def _ensure_table_worker(c: Client) -> None:
+    """Start temporal/table_worker.py on demand if no worker is polling the united-tables queue."""
+    global _TABLE_WORKER
+    r = await c.workflow_service.describe_task_queue(
+        DescribeTaskQueueRequest(
+            namespace="default",
+            task_queue=TaskQueue(name=TABLE_QUEUE),
+            task_queue_type=TaskQueueType.TASK_QUEUE_TYPE_WORKFLOW,
+        )
+    )
+    if r.pollers:
+        return
+    if _TABLE_WORKER is None or _TABLE_WORKER.poll() is not None:
+        _TABLE_WORKER = subprocess.Popen(
+            [sys.executable, str(Path(__file__).resolve().parent / "table_worker.py")],
+            cwd=C.ROOT,
+            start_new_session=True,
+            stdin=subprocess.DEVNULL,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+
+
+@app.post("/api/extract-tables")
+async def start_table_extraction(body: dict = Body(...)):
+    """Start TableExtractionWorkflow on queue united-tables for the requested group numbers."""
+    raw_groups = body.get("groups") or []
+    if isinstance(raw_groups, str):
+        raw_groups = [g.strip() for g in raw_groups.split(",") if g.strip()]
+    groups = [str(g).strip().zfill(2) for g in raw_groups if re.fullmatch(r"\d{1,2}", str(g).strip())]
+    if not groups:
+        raise HTTPException(400, "Provide one or more group numbers (e.g. ['06', '07', ...])")
+    engine = body.get("engine", "pymupdf")
+    if engine not in ("pymupdf", "docling", "mineru", "both"):
+        raise HTTPException(400, "engine must be pymupdf, docling, mineru, or both")
+    force = bool(body.get("force", False))
+    limit = int(body.get("limit") or 0)
+    rsi_repair = bool(body.get("rsi_repair", False))
+    max_usd = float(body.get("max_usd") or 5.0)
+    model = str(body.get("model") or "fireworks:accounts/fireworks/models/deepseek-v3")
+    c = await client()
+    await _ensure_table_worker(c)
+    ts = datetime.now(timezone.utc).strftime("%H%M%S")
+    wid = f"united-tables-{engine}-{'-'.join(groups)}-{ts}"
+    await c.start_workflow(
+        TableExtractionWorkflow.run,
+        TableParams(groups=groups, engine=engine, limit=limit, force=force, join=True, rsi_repair=rsi_repair, max_usd=max_usd, model=model),
+        id=wid,
+        task_queue=TABLE_QUEUE,
+    )
+    return {"started": wid, "queue": TABLE_QUEUE, "groups": groups, "engine": engine, "rsi_repair": rsi_repair, "max_usd": max_usd}
+
+
+@app.get("/api/extract-tables/{wid}")
+async def table_extraction_state(wid: str):
+    status, state = await live_state(wid)
+    if status is None:
+        raise HTTPException(404, "unknown workflow id")
+    return {"id": wid, "status": status, "state": state}
 
 
 # ---------------------------------------------------------------- review (QC approval pages)

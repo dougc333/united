@@ -109,6 +109,102 @@ def parse_teacher_boxes(text: str, page_w: float, page_h: float) -> list[dict]:
     return out
 
 
+NOUS_BASE = os.environ.get("NOUS_API_BASE", "https://inference-api.nousresearch.com/v1")
+
+TEXT_LAYOUT_PROMPT = """You are a strict PDF table detector and coordinate repair teacher.
+You are given the structured text lines and horizontal/vertical rules of one PDF page, with ALL coordinates normalized to 0..1000 (0=top/left, 1000=bottom/right), plus any existing candidate boxes from PyMuPDF.
+
+Definition of a TABLE (include ONLY true 2D tables):
+- YES: 2+ columns and 2+ rows (or an orphaned table header/continuation at a page break) where row labels pair with column values (benefit schedules, copay grids, drug formularies, fee schedules, aligned key-value tables). Include any footnote printed directly below a table inside its box.
+- NO: Tables of Contents (dot leaders / page numbers), charts/bar graphs/infographics, multi-column flowing prose/newsletters, 1-row shaded section banners, bulleted lists without aligned value columns, or blank fillable form lines.
+
+Return JSON ONLY (no markdown prose):
+{
+  "tables": [
+    {
+      "box_2d": [ymin, xmin, ymax, xmax],
+      "has_footnote": true | false,
+      "reason": "<short label>"
+    }
+  ]
+}
+Return {"tables": []} if there are no true tables on this page.
+
+PAGE LAYOUT (normalized 0..1000):
+"""
+
+
+def render_page_layout_text(pdf_rel: str, page_no: int, student_boxes: list[dict]) -> tuple[str, float, float]:
+    """Serialize page text lines + wide horizontal rules + candidate boxes on a 0..1000 grid for text-only LLMs (DeepSeek)."""
+    import pymupdf
+
+    with pymupdf.open(ROOT / pdf_rel) as doc:
+        pg = doc[page_no - 1]
+        w, h = float(pg.rect.width), float(pg.rect.height)
+        sx, sy = 1000.0 / max(w, 1.0), 1000.0 / max(h, 1.0)
+        lines = []
+        for b in pg.get_text("dict")["blocks"]:
+            if b.get("type") != 0:
+                continue
+            for ln in b["lines"]:
+                txt = "".join(s["text"] for s in ln["spans"]).strip()
+                if not txt:
+                    continue
+                x0, y0, x1, y1 = ln["bbox"]
+                lines.append((round(y0 * sy), round(x0 * sx), round(y1 * sy), round(x1 * sx), txt[:140]))
+        lines.sort()
+        hlines = []
+        for d in pg.get_drawings():
+            r = d.get("rect")
+            if r and r.width >= w * 0.40 and r.height <= 4:
+                hlines.append(round(r.y0 * sy))
+        cand = [
+            [round(b["bbox"][1] * sy), round(b["bbox"][0] * sx), round(b["bbox"][3] * sy), round(b["bbox"][2] * sx)]
+            for b in student_boxes
+        ]
+    parts = [f"Candidate boxes [ymin,xmin,ymax,xmax]: {json.dumps(cand)}"]
+    if hlines:
+        parts.append(f"Wide horizontal lines at y: {sorted(set(hlines))[:40]}")
+    parts.append("Text lines [ymin,xmin,ymax,xmax] text:")
+    for y0, x0, y1, x1, txt in lines[:180]:
+        parts.append(f"[{y0},{x0},{y1},{x1}] {txt}")
+    return "\n".join(parts), w, h
+
+
+def call_nous(
+    pdf_rel: str,
+    page_no: int,
+    student_boxes: list[dict],
+    model: str,
+    api_key: str,
+) -> tuple[str, float, float]:
+    """Call Nous Research OpenAI-compatible API (DeepSeek text-layout mode, or vision if model name contains 'vl'/'vision')."""
+    import httpx
+
+    headers = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}
+    is_vision = any(tok in model.lower() for tok in ("vl", "vision", "pixtral", "llava"))
+    if is_vision:
+        png, pw, ph = render_page_png(pdf_rel, page_no, student_boxes)
+        content: object = [
+            {"type": "text", "text": PROMPT},
+            {"type": "image_url", "image_url": {"url": "data:image/png;base64," + base64.b64encode(png).decode()}},
+        ]
+    else:
+        layout_txt, pw, ph = render_page_layout_text(pdf_rel, page_no, student_boxes)
+        content = TEXT_LAYOUT_PROMPT + layout_txt
+
+    body = {
+        "model": model,
+        "messages": [{"role": "user", "content": content}],
+        "temperature": 0.0,
+        "max_tokens": 800,
+    }
+    r = httpx.post(f"{NOUS_BASE}/chat/completions", json=body, headers=headers, timeout=180)
+    r.raise_for_status()
+    msg = (r.json().get("choices") or [{}])[0].get("message") or {}
+    return str(msg.get("content") or ""), pw, ph
+
+
 def call_gemini(png: bytes, model: str, api_key: str) -> str:
     import httpx
 
@@ -129,6 +225,69 @@ def call_gemini(png: bytes, model: str, api_key: str) -> str:
     return "".join(p.get("text", "") for p in parts)
 
 
+OPENAI_PROVIDERS = {
+    "fireworks": (os.environ.get("FIREWORKS_API_BASE", "https://api.fireworks.ai/inference/v1"), "FIREWORKS_API_KEY", 0.0008),
+    "nous": (os.environ.get("NOUS_API_BASE", "https://inference-api.nousresearch.com/v1"), "NOUS_API_KEY", 0.0010),
+}
+
+
+def call_openai_compat(
+    base_url: str,
+    pdf_rel: str,
+    page_no: int,
+    student_boxes: list[dict],
+    model: str,
+    api_key: str,
+) -> tuple[str, float, float]:
+    """Call Fireworks AI or Nous Research OpenAI-compatible API (text-layout coordinates for DeepSeek, or vision for VL models)."""
+    import httpx
+
+    headers = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}
+    is_vision = any(tok in model.lower() for tok in ("vl", "vision", "pixtral", "llava"))
+    if is_vision:
+        png, pw, ph = render_page_png(pdf_rel, page_no, student_boxes)
+        content: object = [
+            {"type": "text", "text": PROMPT},
+            {"type": "image_url", "image_url": {"url": "data:image/png;base64," + base64.b64encode(png).decode()}},
+        ]
+    else:
+        layout_txt, pw, ph = render_page_layout_text(pdf_rel, page_no, student_boxes)
+        content = TEXT_LAYOUT_PROMPT + layout_txt
+
+    body = {
+        "model": model,
+        "messages": [{"role": "user", "content": content}],
+        "temperature": 0.0,
+        "max_tokens": 800,
+    }
+    r = httpx.post(f"{base_url}/chat/completions", json=body, headers=headers, timeout=180)
+    r.raise_for_status()
+    msg = (r.json().get("choices") or [{}])[0].get("message") or {}
+    return str(msg.get("content") or ""), pw, ph
+
+
+def resolve_provider(model_spec: str) -> tuple[str, str, str]:
+    """Parse 'fireworks:<model>', 'nous:<model>', or 'gemini:<model>' -> (provider, model_id, api_key)."""
+    if model_spec.startswith("fireworks:"):
+        prov, mid = "fireworks", model_spec.split(":", 1)[1]
+    elif model_spec.startswith("nous:"):
+        prov, mid = "nous", model_spec.split(":", 1)[1]
+    elif model_spec.startswith("gemini:"):
+        prov, mid = "gemini", model_spec.split(":", 1)[1]
+    elif "fireworks" in model_spec.lower():
+        prov, mid = "fireworks", model_spec
+    elif "deepseek" in model_spec.lower() or "hermes" in model_spec.lower():
+        prov, mid = "nous", model_spec
+    else:
+        prov, mid = "gemini", model_spec
+    if prov in OPENAI_PROVIDERS:
+        _, env_var, _ = OPENAI_PROVIDERS[prov]
+        key = os.environ.get(env_var, "")
+    else:
+        key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY") or ""
+    return prov, mid, key
+
+
 def repair_page(
     pdf_rel: str,
     page_no: int,
@@ -139,21 +298,29 @@ def repair_page(
     budget: dict,
     max_usd: float,
 ) -> tuple[list[dict], bool]:
-    ckey = f"{pdf_rel}|{page_no}|{model}"
+    prov, mid, env_key = resolve_provider(model)
+    key = api_key or env_key
+    ckey = f"{pdf_rel}|{page_no}|{prov}:{mid}"
     if ckey in cache:
         return cache[ckey]["boxes"], True
-    if budget["spent_usd"] + EST_COST_PER_PAGE_USD > max_usd:
+    cost = OPENAI_PROVIDERS[prov][2] if prov in OPENAI_PROVIDERS else EST_COST_PER_PAGE_USD
+    if budget["spent_usd"] + cost > max_usd:
         raise RuntimeError(f"Budget cap reached (${budget['spent_usd']:.3f} >= ${max_usd:.2f})")
 
-    png, pw, ph = render_page_png(pdf_rel, page_no, student_boxes)
-    raw = call_gemini(png, model, api_key)
+    if prov in OPENAI_PROVIDERS:
+        base_url = OPENAI_PROVIDERS[prov][0]
+        raw, pw, ph = call_openai_compat(base_url, pdf_rel, page_no, student_boxes, mid, key)
+    else:
+        png, pw, ph = render_page_png(pdf_rel, page_no, student_boxes)
+        raw = call_gemini(png, mid, key)
+
     repaired = parse_teacher_boxes(raw, pw, ph)
     cache[ckey] = {
         "at": datetime.now().astimezone().isoformat(timespec="seconds"),
         "boxes": repaired,
         "raw": raw[:800],
     }
-    budget["spent_usd"] = round(budget["spent_usd"] + EST_COST_PER_PAGE_USD, 4)
+    budget["spent_usd"] = round(budget["spent_usd"] + cost, 4)
     budget["calls"] += 1
     save_json(CACHE_FILE, cache)
     save_json(BUDGET_FILE, budget)
@@ -166,9 +333,10 @@ def eval_hybrid(args: argparse.Namespace) -> None:
     import extract
     import rsi_eval
 
-    api_key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
+    prov, mid, api_key = resolve_provider(args.model)
     if not api_key:
-        raise SystemExit("Set GEMINI_API_KEY (or GOOGLE_API_KEY) before running --eval-hybrid")
+        env_name = OPENAI_PROVIDERS[prov][1] if prov in OPENAI_PROVIDERS else "GEMINI_API_KEY"
+        raise SystemExit(f"Set {env_name} before running --eval-hybrid with {args.model}")
 
     seed = {s["id"]: s for s in load_json(DEDUP / "seed-set.json", [])}
     gold = load_json(DEDUP / "gold-boxes.json", {})
@@ -218,7 +386,7 @@ def eval_hybrid(args: argparse.Namespace) -> None:
     }
     report = {
         "at": datetime.now().astimezone().isoformat(timespec="seconds"),
-        "mode": f"hybrid_v5+{args.model}",
+        "mode": f"hybrid_v5+{prov}:{mid}",
         "teacher_pages": teacher_used,
         "cache_hits": cache_hits,
         "est_total_spent_usd": budget["spent_usd"],
@@ -234,9 +402,10 @@ def eval_hybrid(args: argparse.Namespace) -> None:
 
 
 def repair_uncertain_file(args: argparse.Namespace) -> None:
-    api_key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
+    prov, _, api_key = resolve_provider(args.model)
     if not api_key:
-        raise SystemExit("Set GEMINI_API_KEY (or GOOGLE_API_KEY) before running --from-uncertain")
+        env_name = OPENAI_PROVIDERS[prov][1] if prov in OPENAI_PROVIDERS else "GEMINI_API_KEY"
+        raise SystemExit(f"Set {env_name} before running --from-uncertain with {args.model}")
     data = load_json(args.from_uncertain, {})
     pages = (data.get("escalate_teacher") or []) + (data.get("escalate_docling") or [])
     cache = load_json(CACHE_FILE, {})
@@ -251,8 +420,8 @@ def repair_uncertain_file(args: argparse.Namespace) -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--model", default="gemini-2.5-flash", help="Gemini Vision model ID (default: gemini-2.5-flash)")
-    ap.add_argument("--max-usd", type=float, default=2.0, help="Hard dollar circuit-breaker (default: $2.00)")
+    ap.add_argument("--model", default="fireworks:accounts/fireworks/models/deepseek-v3", help="fireworks:<model> (default), nous:<model>, or gemini:<model>")
+    ap.add_argument("--max-usd", type=float, default=5.0, help="Hard dollar circuit-breaker (default: $5.00)")
     ap.add_argument("--iou", type=float, default=0.70)
     ap.add_argument("--eval-hybrid", action="store_true", help="Benchmark Student + Teacher hybrid on 135 gold pages")
     ap.add_argument("--only-failures", type=Path, help="Limit Teacher calls to failing pages from a prior rsi-eval JSON")
