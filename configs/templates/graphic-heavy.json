@@ -1,0 +1,34 @@
+{
+  "layout": "graphic-heavy",
+  "stages": ["figures", "tables", "footnotes", "merge", "text"],
+  "table": {
+    "strategy": "lines",
+    "min_drawings": 8,
+    "escalate_to_docling_if": {
+      "empty_cell_ratio_gt": 0.35,
+      "min_rows_mismatch": 1
+    }
+  },
+  "footnote": {
+    "max_start_gap": 14,
+    "max_line_gap": 6,
+    "smaller_ratio": 0.95,
+    "allow_same_size_marker": true,
+    "marker_regex": "^(\\*|†|‡|\\d+[.)]?\\s|note:|source:)"
+  },
+  "merge": {
+    "bottom": 0.78,
+    "top": 0.22,
+    "edge_tol": 0.08,
+    "header_similarity": 0.75
+  },
+  "figure": {
+    "mode": "always",
+    "mask_before_tables": true,
+    "min_drawings": 40,
+    "min_image_area_ratio": 0.05
+  },
+  "ocr": {
+    "min_words": 5
+  }
+}

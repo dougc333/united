@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 from types import SimpleNamespace
 
-from src.eval_pipeline import (
+from src.rag_eval import (
     append_evals,
     error_path,
     evidence_offsets,

@@ -1,0 +1,150 @@
+/* Table engine review split-pane & legend styles */
+
+.review-shell {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 52px);
+}
+
+.review-shell header,
+.review-shell footer {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 6px 12px;
+  background: #f1f5f9;
+  border-bottom: 1px solid #cbd5e1;
+  flex-wrap: wrap;
+}
+
+.review-shell footer {
+  border-top: 1px solid #cbd5e1;
+  border-bottom: 0;
+}
+
+.review-shell .stats {
+  margin-left: auto;
+  color: #475569;
+  font-size: 12px;
+}
+
+.review-shell .panes {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+}
+
+.review-shell .left,
+.review-shell .right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.review-shell .left {
+  border-right: 1px solid #cbd5e1;
+}
+
+.review-shell .left iframe {
+  flex: 1;
+  border: 0;
+}
+
+.review-shell .paneTitle {
+  padding: 6px 10px;
+  font-size: 12px;
+  color: #1e293b;
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+  word-break: break-all;
+}
+
+.review-shell .paneTitle .sub {
+  color: #64748b;
+  font-size: 11px;
+  margin-top: 2px;
+}
+
+.review-shell .tabs {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  padding: 6px 10px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.review-shell .sep {
+  width: 1px;
+  height: 20px;
+  background: #cbd5e1;
+  margin: 0 6px;
+}
+
+.review-shell button {
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  border-radius: 5px;
+  padding: 4px 9px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.review-shell button.on {
+  background: #0f172a;
+  color: #fff;
+  border-color: #0f172a;
+  font-weight: 600;
+}
+
+.review-shell button.nav {
+  font-weight: 600;
+  background: #eff6ff;
+  border-color: #93c5fd;
+}
+
+.review-shell button.choice.sel {
+  background: #15803d;
+  color: #fff;
+  border-color: #15803d;
+}
+
+.review-shell button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.review-shell .content {
+  flex: 1;
+  overflow: auto;
+  padding: 8px 12px;
+}
+
+.review-shell .tbl { margin-bottom: 14px; }
+.review-shell .tblhead { font-size: 12px; color: #475569; margin-bottom: 4px; }
+.review-shell .htmlframe { width: 100%; height: 280px; border: 1px solid #cbd5e1; resize: vertical; }
+.review-shell pre { margin: 0; padding: 8px; background: #f8fafc; border: 1px solid #e2e8f0; overflow: auto; font: 12px ui-monospace, monospace; max-height: 60vh; }
+.review-shell .empty { padding: 24px; color: #64748b; }
+.review-shell footer input { flex: 1; min-width: 160px; padding: 4px 8px; border: 1px solid #cbd5e1; border-radius: 5px; }
+.review-shell .saved { color: #475569; font-size: 12px; }
+.review-shell .mini { padding: 1px 7px; font-size: 11px; margin-right: 4px; }
+.review-shell .footpath { flex-basis: 100%; font-size: 12px; color: #334155; user-select: all; word-break: break-all; }
+.review-shell .footpath code { font: 12px ui-monospace, monospace; }
+.review-shell .drawbar { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; margin-top: 4px; }
+.review-shell .hint { color: #64748b; font-size: 11px; flex-basis: 100%; }
+.review-shell .lastbadge { background: #fef3c7; border: 1px solid #f59e0b; border-radius: 5px; padding: 3px 8px; font-weight: 600; }
+.review-shell button.lastbtn { background: #fffbeb; border-color: #f59e0b; }
+.review-shell .mergebar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; padding: 5px 10px; border-bottom: 1px solid #e2e8f0; background: #f8fafc; }
+.review-shell label.pick { margin-right: 8px; font-weight: 600; color: #1d4ed8; cursor: pointer; }
+.review-shell input.goto { width: 4.5em; padding: 2px 6px; border: 1px solid #cbd5e1; border-radius: 4px; }
+.review-shell .dupbar { padding: 4px 10px; background: #fef3c7; border-bottom: 1px solid #f59e0b; font-size: 13px; }
+.review-shell .colbar { padding: 4px 10px; background: #dbeafe; border-bottom: 1px solid #2563eb; font-size: 13px; }
+.review-shell .pagehtml { margin-left: 8px; font-size: 12px; }
+
+.review-shell .legend { margin-left: 8px; }
+.review-shell .legend i { display: inline-block; width: 10px; height: 10px; margin: 0 3px 0 6px; vertical-align: middle; border: 2px solid; }
+.review-shell .legend i.pymupdf { border-color: #1a56db; }
+.review-shell .legend i.docling { border-color: #e03131; border-style: dashed; }
+.review-shell .legend i.user { border-color: #2f9e44; border-style: dashed; }
+.review-shell .legend i.mineru { border-color: #9c36b5; border-style: double; border-width: 4px; width: 6px; height: 6px; }
+.review-shell .legend i.man { border-color: #0c8599; border-style: dotted; }

@@ -1,10 +1,11 @@
-"""Table review server: serves the PDF, the extracted tables of both engines, and stores which engine is better.
+"""Table review server: serves PDFs, extracted tables, gold/box-judge views, and group review proxies.
 
     bin/py -m uvicorn server:app --app-dir table-review --port 8790
-    open http://127.0.0.1:8790/            (serves ui/dist after `cd table-review/ui && npm install && npm run build`)
-
-Reads table-extraction/{pymupdf,docling}/<group>/<pdf>/ (written by src/table/extract_tables.py); writes only choices.json.
+    open http://127.0.0.1:8790/
 """
+from __future__ import annotations
+
+import asyncio
 import csv
 import hashlib
 import json
@@ -16,7 +17,7 @@ from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
 
-from fastapi import Body, FastAPI, HTTPException
+from fastapi import Body, FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse, HTMLResponse, PlainTextResponse, Response
 from fastapi.staticfiles import StaticFiles
 
@@ -24,17 +25,29 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 EXT = ROOT / "table-extraction"
 CHOICES = HERE / "choices.json"
-BOOKMARK = HERE / "bookmark.json"   # only the latest bookmark is kept
+BOOKMARK = HERE / "bookmark.json"
 ENGINES = ("pymupdf", "docling", "mineru")
 FORMATS = {"csv": "text/csv", "md": "text/markdown", "html": "text/html"}
 NAME = re.compile(r"^[\w.\-]+$")
-FILE = re.compile(r"^(p\d{4}-t\d+|m\d{4}-\d{4}-\d+|x\d{4})$")  # per-page table, joined across pages (merged/), or drawn by hand (manual/)
+FILE = re.compile(r"^(p\d{4}-t\d+|m\d{4}-\d{4}-\d+|x\d{4})$")
 lock = threading.Lock()
+
 sys.path.insert(0, str(ROOT / "src" / "table"))
+sys.path.insert(0, str(ROOT / "src" / "dedup"))
 sys.path.insert(0, str(ROOT / "src"))
-from extract_tables import clean_rows, to_csv, to_html, to_md  # noqa: E402
-from merge_tables import norm, repeated_header_rows  # noqa: E402
+from extract import clean_rows, mineru_tables, to_csv, to_html, to_md  # noqa: E402
+from merge import norm, repeated_header_rows  # noqa: E402
+
 app = FastAPI()
+
+
+@app.middleware("http")
+async def no_stale_ui(request: Request, call_next):
+    """index.html names the hashed JS bundle, so the browser must revalidate it on every load (else it keeps an old build)."""
+    resp = await call_next(request)
+    if request.url.path in ("/", "/index.html"):
+        resp.headers["Cache-Control"] = "no-cache"
+    return resp
 
 LAYOUTS = ROOT / "pdf-layouts.json"   # from src/make_60_groups/write_pdf_layouts.py
 _LAY: dict = {"mtime": None, "by_path": {}}
@@ -159,6 +172,200 @@ def items():
     return {"items": out, "choices": read_choices(), "bookmark": bm}
 
 
+@app.get("/api/groups")
+def groups():
+    """The group-NN-* folders for the home page: title, PDF count, review-app port (8770 + N - 1) and whether it is running, duplicate counts."""
+    import socket
+    dup: dict[str, int] = defaultdict(int)
+    f = ROOT / "duplicate-groups.csv"
+    if f.exists():
+        seen = set()
+        for r in csv.DictReader(f.open(encoding="utf-8")):
+            if (r["group"], r["dup_id"]) not in seen:
+                seen.add((r["group"], r["dup_id"]))
+                dup[r["group"]] += 1
+    extracted = {p.name for p in (EXT / "pymupdf").glob("*")} if (EXT / "pymupdf").exists() else set()
+    out = []
+    for d in sorted(ROOT.glob("group-*")):
+        m = re.match(r"group-(\d+)-", d.name)
+        if not m or not d.is_dir():
+            continue
+        n = int(m.group(1))
+        title = d.name
+        rd = d / "README.md"
+        if rd.exists():
+            t = rd.read_text(errors="replace").splitlines()[:1]
+            title = re.sub(r"^#\s*Group \d+:\s*", "", t[0]) if t else d.name
+        fl = d / "files.txt"
+        port = 8770 + n - 1
+        with socket.socket() as sk:
+            sk.settimeout(0.05)
+            up = sk.connect_ex(("127.0.0.1", port)) == 0
+        out.append({"n": n, "name": d.name, "title": title, "pdfs": len(fl.read_text().split()) if fl.exists() else 0,
+                    "port": port, "running": up, "has_review": (d / "src" / "serve_review.py").exists(), "ready": (d / "out" / "qc-base.json").exists(),
+                    "review_url": f"/g/{d.name}/src/review.html",
+                    "dup_groups": dup.get(d.name, 0), "tables_extracted": d.name in extracted})
+    return sorted(out, key=lambda g: g["n"])
+
+
+DEDUP = ROOT / "dedup"
+DECISIONS = DEDUP / "decisions.json"   # reviewer verdicts for the Duplicates page: {"exact/<group>/<id>" or "split/<case>": {verdict, note, at}}
+
+
+@app.get("/api/dups")
+def dups():
+    """Duplicate groups for the Duplicates page: exact = duplicate-groups.csv (src/dedup/list_duplicates.py), split = split-table-cases.csv."""
+    exact: dict[tuple, dict] = {}
+    f = ROOT / "duplicate-groups.csv"
+    if f.exists():
+        for r in csv.DictReader(f.open(encoding="utf-8")):
+            g = exact.setdefault((r["group"], r["dup_id"]), {
+                "key": f"exact/{r['group']}/{r['dup_id']}", "group": r["group"], "dup_id": r["dup_id"], "signals": r["signals"],
+                "size": int(r["size"]), "canonical": r["canonical"], "members": []})
+            g["members"].append({"path": r["path"], "canonical": r["is_canonical"] == "True", "signals": r["member_signals"]})
+    split: dict[str, dict] = {}
+    f = ROOT / "split-table-cases.csv"
+    if f.exists():
+        for r in csv.DictReader(f.open(encoding="utf-8")):
+            c = split.setdefault(r["case"], {"key": f"split/{r['case']}", "case": int(r["case"]), "table_rows": int(r["table_rows"]), "members": []})
+            c["members"].append({"path": r["pdf_path"], "first": int(r["first_page"]), "last": int(r["last_page"]), "pieces": int(r["pieces"])})
+    for c in split.values():
+        c["whole"] = sum(m["pieces"] == 1 for m in c["members"])
+        c["split"] = len(c["members"]) - c["whole"]
+    dec = json.loads(DECISIONS.read_text()) if DECISIONS.exists() else {}
+    return {"exact": sorted(exact.values(), key=lambda g: (-g["size"], g["key"])),
+            "split": sorted(split.values(), key=lambda c: c["case"]), "decisions": dec}
+
+
+JUDGE = ROOT / "dedup" / "box-judge"
+
+
+@app.get("/api/judge")
+def judge():
+    """Box-judge harness for the #/judge page: offline test results, the test cases, and one run per provider (src/dedup/box_judge.py)."""
+    rd = lambda f: json.loads(f.read_text()) if f.exists() else None
+    cases = rd(JUDGE / "cases.json") or []
+    runs = {r["provider"]: r for r in (json.loads(f.read_text()) for f in sorted(JUDGE.glob("run-*.json")))}
+    return {"tests": rd(JUDGE / "tests.json") or [], "runs": runs,
+            "cases": [{k: c[k] for k in ("id", "pdf", "kind", "truth", "pieces", "labels")} | {"pages": [b["page"] for b in c["boxes"]]} for c in cases]}
+
+
+@app.get("/api/judge-image")
+def judge_image(id: str, i: int = 0, scale: float = 0.8):
+    sys.path.insert(0, str(ROOT / "src" / "dedup"))
+    import box_judge
+    c = next((c for c in json.loads((JUDGE / "cases.json").read_text()) if c["id"] == id), None)
+    if not c or not 0 <= i < len(c["boxes"]):
+        raise HTTPException(404)
+    return Response(box_judge.render(c, scale, guide=True)[i], media_type="image/png", headers={"Cache-Control": "max-age=600"})
+
+
+BOX_VERDICTS = DEDUP / "box-verdicts.json"   # per-PDF review of the purple boxes: {"<case>": {"<pdf path>": {verdict: pass|fail, reason, note, at}}}
+FAIL_REASONS = ("truncated", "shifted", "oversized", "wrong_table", "missing_piece", "footnote_missing", "other")
+
+
+@app.get("/api/box-verdicts")
+def box_verdicts():
+    return json.loads(BOX_VERDICTS.read_text()) if BOX_VERDICTS.exists() else {}
+
+
+@app.put("/api/box-verdict")
+def box_verdict(body: dict = Body(...)):
+    case, path, verdict = str(body.get("case", "")), body.get("path", ""), body.get("verdict")
+    reason = body.get("reason")
+    if not re.fullmatch(r"\d{1,2}", case) or not isinstance(path, str) or not path.startswith("pdfs/") or ".." in path \
+            or verdict not in ("pass", "fail", None) or (reason is not None and reason not in FAIL_REASONS):
+        raise HTTPException(400)
+    with lock:
+        data = json.loads(BOX_VERDICTS.read_text()) if BOX_VERDICTS.exists() else {}
+        if verdict is None:
+            data.get(case, {}).pop(path, None)
+        else:
+            data.setdefault(case, {})[path] = {"verdict": verdict, "reason": reason if verdict == "fail" else None, "note": str(body.get("note", ""))[:500],
+                                               "at": datetime.now().astimezone().isoformat(timespec="seconds")}
+        DEDUP.mkdir(exist_ok=True)
+        tmp = BOX_VERDICTS.with_suffix(".tmp")
+        tmp.write_text(json.dumps(data, indent=1, sort_keys=True))
+        tmp.replace(BOX_VERDICTS)
+    return {"ok": True, "reviewed": len(data.get(case, {}))}
+
+
+SEED = DEDUP / "seed-set.json"
+GOLD = DEDUP / "gold-boxes.json"   # human-confirmed boxes: {"<pdf>|<page>": {status, boxes: [{id, bbox, table_bottom?}], engine_boxes, note, at}}
+GOLD_STATUS = ("confirmed", "edited", "no_table", "unsure")
+
+
+@app.get("/api/gold")
+def gold():
+    """Seed items to label (src/dedup/dedup.py seed-set) with saved gold boxes in PDF points."""
+    if not SEED.exists():
+        raise HTTPException(404, "run `bin/py src/dedup/dedup.py seed-set` first")
+    return {"items": json.loads(SEED.read_text()), "gold": json.loads(GOLD.read_text()) if GOLD.exists() else {}}
+
+
+@app.put("/api/gold-item")
+def gold_item(body: dict = Body(...)):
+    pdf, page, status = body.get("pdf", ""), body.get("page"), body.get("status")
+    if not isinstance(pdf, str) or not pdf.startswith("pdfs/") or ".." in pdf or not isinstance(page, int) or page < 1 \
+            or status not in (*GOLD_STATUS, None):
+        raise HTTPException(400)
+    boxes = body.get("boxes") or []
+    if not isinstance(boxes, list) or len(boxes) > 20:
+        raise HTTPException(400)
+    clean = []
+    for b in boxes:
+        bb = b.get("bbox") if isinstance(b, dict) else None
+        if not (isinstance(bb, list) and len(bb) == 4 and all(isinstance(v, (int, float)) for v in bb)) or bb[0] >= bb[2] or bb[1] >= bb[3]:
+            raise HTTPException(400, "bad box")
+        rec = {"id": str(b.get("id", ""))[:20], "bbox": [round(float(v), 2) for v in bb]}
+        tb = b.get("table_bottom")
+        if tb is not None:
+            if not isinstance(tb, (int, float)) or not bb[1] < tb <= bb[3]:
+                raise HTTPException(400, "table_bottom must lie inside the box")
+            rec["table_bottom"] = round(float(tb), 2)
+        clean.append(rec)
+    if status == "no_table" and clean:
+        raise HTTPException(400, "no_table cannot have boxes")
+    key = f"{pdf}|{page}"
+    with lock:
+        data = json.loads(GOLD.read_text()) if GOLD.exists() else {}
+        if status is None:
+            data.pop(key, None)
+        else:
+            data[key] = {"pdf": pdf, "page": page, "status": status, "boxes": clean, "engine_boxes": body.get("engine_boxes") or [],
+                         "note": str(body.get("note", ""))[:500], "at": datetime.now().astimezone().isoformat(timespec="seconds")}
+        DEDUP.mkdir(exist_ok=True)
+        tmp = GOLD.with_suffix(".tmp")
+        tmp.write_text(json.dumps(data, indent=1, sort_keys=True))
+        tmp.replace(GOLD)
+    return {"ok": True, "count": len(data)}
+
+
+@app.get("/api/split-boxes")
+def split_boxes():
+    """Table bounding boxes per case and PDF (src/dedup/split_boxes.py), for the purple boxes on the split-table view."""
+    f = DEDUP / "split-boxes.json"
+    return Response(f.read_text() if f.exists() else "{}", media_type="application/json")
+
+
+@app.put("/api/dup-decision")
+def dup_decision(body: dict = Body(...)):
+    k, verdict = body.get("key", ""), body.get("verdict")
+    if not re.match(r"^(exact/[\w.\-]+/\d+|split/\d+)$", k) or verdict not in ("same", "different", "unsure", None):
+        raise HTTPException(400)
+    with lock:
+        data = json.loads(DECISIONS.read_text()) if DECISIONS.exists() else {}
+        if verdict is None:
+            data.pop(k, None)
+        else:
+            data[k] = {"verdict": verdict, "note": str(body.get("note", ""))[:500], "at": datetime.now().astimezone().isoformat(timespec="seconds")}
+        DEDUP.mkdir(exist_ok=True)
+        tmp = DECISIONS.with_suffix(".tmp")
+        tmp.write_text(json.dumps(data, indent=1, sort_keys=True))
+        tmp.replace(DECISIONS)
+    return {"ok": True, "count": len(data)}
+
+
 @app.get("/api/pdf")
 def pdf(path: str):
     p = (ROOT / path).resolve()
@@ -189,6 +396,23 @@ def render(path: str, page: int, scale: float = 1.6):
         if not 1 <= page <= len(d):
             raise HTTPException(404)
         png = d[page - 1].get_pixmap(matrix=pymupdf.Matrix(scale, scale)).tobytes("png")
+    return Response(png, media_type="image/png", headers={"Cache-Control": "max-age=3600"})
+
+
+@app.get("/api/crop")
+def crop(path: str, page: int, x0: float, y0: float, x1: float, y1: float, pw: float, scale: float = 1.8, pad: float = 8, tb: float | None = None):
+    """PNG of one rectangle of a page (bbox in the extraction's page units, pw = that page width), for the box review."""
+    import pymupdf
+    with pymupdf.open(safe_pdf(path)) as d:
+        if not 1 <= page <= len(d):
+            raise HTTPException(404)
+        pg = d[page - 1]
+        k = pg.rect.width / pw
+        r = (pymupdf.Rect(x0 * k, y0 * k, x1 * k, y1 * k) + (-pad, -pad, pad, pad)) & pg.rect
+        if tb is not None and y0 < tb < y1:     # footnote part (below the table's bottom edge): tinted, with a dashed divider
+            pg.draw_rect(pymupdf.Rect(x0 * k, tb * k, x1 * k, y1 * k), color=None, fill=(0.49, 0.13, 0.81), fill_opacity=0.12)
+            pg.draw_line((x0 * k, tb * k), (x1 * k, tb * k), color=(0.49, 0.13, 0.81), width=1.2, dashes="[4 3] 0")
+        png = pg.get_pixmap(matrix=pymupdf.Matrix(scale, scale), clip=r).tobytes("png")
     return Response(png, media_type="image/png", headers={"Cache-Control": "max-age=3600"})
 
 
@@ -244,10 +468,8 @@ _mineru_lock = threading.Lock()
 
 
 def mineru_rows(src: Path, page: int, bbox: list[float]) -> list[list[str]]:
-    """MinerU on just the boxed region: crop it into a one-page PDF (text stays text) and run the local mineru-kit (~15-30 s).
-    Every table MinerU finds in the crop is stacked top to bottom into one grid."""
+    """Run MinerU on a single cropped table box and stack all detected tables into one grid."""
     import pymupdf
-    import mineru_engine
     with _mineru_lock, pymupdf.open(src) as doc, tempfile.TemporaryDirectory() as tmp:
         pg = doc[page - 1]
         r = (pymupdf.Rect(bbox) + (-6, -6, 6, 6)) & pg.rect
@@ -256,7 +478,7 @@ def mineru_rows(src: Path, page: int, bbox: list[float]) -> list[list[str]]:
         np_.show_pdf_page(np_.rect, doc, page - 1, clip=r)
         f = Path(tmp) / "box.pdf"
         out.save(f)
-        tabs = sorted(mineru_engine.mineru_tables(f, [1]), key=lambda t: t["bbox"][1])
+        tabs = sorted(mineru_tables(f, [1]), key=lambda t: t["bbox"][1])
     rows = [row for t in tabs for row in clean_rows(t["rows"])]
     width = max((len(r) for r in rows), default=0)
     return [r + [""] * (width - len(r)) for r in rows]
@@ -442,6 +664,89 @@ def bookmark(body: dict = Body(...)):
     return bm
 
 
-dist = HERE / "ui" / "dist"
+# ---- group review apps, served under /g/<group-folder>/ ----
+# Each group's src/serve_review.py (its approvals/flags API and review.html) is started on first use on its old port (8770 + N - 1)
+# and proxied here, so everything is reached through this one port. review.html and its scripts call absolute /api/... URLs;
+# those are rewritten to /g/<group>/api/... on the way through.
+import socket
+import subprocess
+import time
+import httpx
+
+GROUP = re.compile(r"^group-(\d+)-[\w\-]+$")
+BACKENDS: dict[str, subprocess.Popen] = {}
+HOP = {"content-length", "content-encoding", "transfer-encoding", "connection", "keep-alive"}
+API_URL = re.compile(r"""(['"`])/api/""")
+
+
+def group_port(name: str) -> int:
+    return 8770 + int(GROUP.match(name).group(1)) - 1
+
+
+def port_up(port: int) -> bool:
+    with socket.socket() as sk:
+        sk.settimeout(0.2)
+        return sk.connect_ex(("127.0.0.1", port)) == 0
+
+
+def ensure_backend(name: str) -> int:
+    d = ROOT / name
+    if not GROUP.match(name) or not (d / "src" / "serve_review.py").is_file():
+        raise HTTPException(404, "unknown group")
+    port = group_port(name)
+    with lock:
+        if port_up(port):
+            return port
+        if not (d / "out" / "qc-base.json").exists():
+            raise HTTPException(503, f"{name} has no out/qc-base.json yet: run `python src/qc.py build` in that folder")
+        BACKENDS[name] = subprocess.Popen([sys.executable, "src/serve_review.py", str(port)], cwd=d, start_new_session=True,
+                                          stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    for _ in range(150):
+        if port_up(port):
+            return port
+        if BACKENDS[name].poll() is not None:
+            raise HTTPException(502, f"{name} review server exited with code {BACKENDS[name].returncode}")
+        time.sleep(0.2)
+    raise HTTPException(504, f"{name} review server did not start")
+
+
+@app.api_route("/g/{name}/{rest:path}", methods=["GET", "POST"])
+def group_app(name: str, rest: str, request: Request):
+    port = ensure_backend(name)
+    url = f"http://127.0.0.1:{port}/{rest}" + (f"?{request.url.query}" if request.url.query else "")
+    body = asyncio.run(request.body()) if request.method == "POST" else None
+    r = httpx.request(request.method, url, content=body, headers={"Content-Type": request.headers.get("content-type", "application/json")} if body else None, timeout=120)
+    headers = {k: v for k, v in r.headers.items() if k.lower() not in HOP}
+    ctype = r.headers.get("content-type", "")
+    content = r.content
+    if "html" in ctype or "javascript" in ctype:
+        content = API_URL.sub(lambda m: f"{m.group(1)}/g/{name}/api/", r.text).encode()
+    return Response(content, status_code=r.status_code, headers=headers)
+
+
+import os
+
+TEMPORAL_API = os.environ.get("TEMPORAL_API_URL", "http://localhost:8780")
+
+
+@app.api_route("/temporal-api/{rest:path}", methods=["GET", "POST"])
+def temporal_proxy(rest: str, request: Request):
+    url = f"{TEMPORAL_API}/api/{rest}" + (f"?{request.url.query}" if request.url.query else "")
+    body = asyncio.run(request.body()) if request.method == "POST" else None
+    try:
+        r = httpx.request(
+            request.method,
+            url,
+            content=body,
+            headers={"Content-Type": request.headers.get("content-type", "application/json")} if body else None,
+            timeout=60,
+        )
+    except httpx.ConnectError:
+        raise HTTPException(502, f"Temporal API unreachable at {TEMPORAL_API}")
+    headers = {k: v for k, v in r.headers.items() if k.lower() not in HOP}
+    return Response(r.content, status_code=r.status_code, headers=headers)
+
+
+dist = ROOT / "ui" / "dist"
 if dist.exists():
     app.mount("/", StaticFiles(directory=dist, html=True), name="ui")

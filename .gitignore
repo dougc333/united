@@ -21,6 +21,9 @@ page-html/
 .venv-united/
 
 # review UI build and dependencies, personal review state
+ui/node_modules/
+ui/dist/
+.vite/
 table-review/ui/node_modules/
 table-review/ui/dist/
 table-review/bookmark.json
