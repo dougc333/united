@@ -11,29 +11,27 @@ import matplotlib.pyplot as plt
 import streamlit as st
 from transformers import AutoTokenizer
 
-from src.eval_pipeline import (
+from src.rag_eval import (
+    EMBEDDING_MODEL_NAME,
+    POLICIES,
     append_evals,
+    count_tokens,
     error_path,
     eval_path,
+    extract_pages,
+    find_pdfs,
     generate_page_evals,
     grade_ranked,
     load_evals,
     load_page_errors,
+    page_spans,
     pdf_digest,
     rank_queries,
     relevant_chunk_ids,
     render_page_png,
     result_path,
-    page_spans,
-    update_page_error,
-)
-from src.pdf_chunking import (
-    EMBEDDING_MODEL_NAME,
-    POLICIES,
-    count_tokens,
-    extract_pages,
-    find_pdfs,
     split_pdf,
+    update_page_error,
 )
 
 
