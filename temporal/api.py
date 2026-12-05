@@ -21,7 +21,7 @@ from temporalio.client import Client, WorkflowExecutionStatus
 from temporalio.service import RPCError
 
 import categories as C
-from table_workflow import QUEUE as TABLE_QUEUE, TableExtractionWorkflow, TableParams
+from table_workflow import QUEUE as TABLE_QUEUE, ChunkGateParams, ChunkGateWorkflow, TableExtractionWorkflow, TableParams
 from workflows import AllCategoriesWorkflow, CategoryWorkflow, QCWorkflow
 from review_diagnostics import diagnose as diagnose_review_page
 
@@ -233,7 +233,7 @@ async def start_table_extraction(body: dict = Body(...)):
     limit = int(body.get("limit") or 0)
     rsi_repair = bool(body.get("rsi_repair", False))
     max_usd = float(body.get("max_usd") or 5.0)
-    model = str(body.get("model") or "fireworks:accounts/fireworks/models/deepseek-v3")
+    model = str(body.get("model") or "fireworks:accounts/fireworks/models/deepseek-v4p1-flash")
     c = await client()
     await _ensure_table_worker(c)
     ts = datetime.now(timezone.utc).strftime("%H%M%S")
@@ -249,6 +249,45 @@ async def start_table_extraction(body: dict = Body(...)):
 
 @app.get("/api/extract-tables/{wid}")
 async def table_extraction_state(wid: str):
+    status, state = await live_state(wid)
+    if status is None:
+        raise HTTPException(404, "unknown workflow id")
+    return {"id": wid, "status": status, "state": state}
+
+
+@app.post("/api/chunk-gate")
+async def start_chunk_gate(body: dict = Body(...)):
+    """Start ChunkGateWorkflow on queue united-tables for group specs like '01-17', ['01','02'], or 'all'."""
+    raw = body.get("groups")
+    groups: list[str] = []
+    if isinstance(raw, str) and raw.strip() and raw.strip().lower() != "all":
+        for part in raw.split(","):
+            part = part.strip()
+            if "-" in part:
+                a, b = part.split("-", 1)
+                if a.strip().isdigit() and b.strip().isdigit():
+                    groups.extend(f"{n:02d}" for n in range(int(a), int(b) + 1))
+            elif part.isdigit():
+                groups.append(f"{int(part):02d}")
+    elif isinstance(raw, list):
+        groups = [str(g).strip().zfill(2) for g in raw if re.fullmatch(r"\d{1,2}", str(g).strip())]
+    max_rows = int(body.get("max_rows") or 25)
+    c = await client()
+    await _ensure_table_worker(c)
+    ts = datetime.now(timezone.utc).strftime("%H%M%S")
+    tag = f"{groups[0]}-{groups[-1]}" if len(groups) > 2 else ("-".join(groups) if groups else "all")
+    wid = f"united-chunk-gate-{tag}-{ts}"
+    await c.start_workflow(
+        ChunkGateWorkflow.run,
+        ChunkGateParams(groups=groups, max_rows=max_rows),
+        id=wid,
+        task_queue=TABLE_QUEUE,
+    )
+    return {"started": wid, "queue": TABLE_QUEUE, "groups": groups or "all", "max_rows": max_rows}
+
+
+@app.get("/api/chunk-gate/{wid}")
+async def chunk_gate_state(wid: str):
     status, state = await live_state(wid)
     if status is None:
         raise HTTPException(404, "unknown workflow id")

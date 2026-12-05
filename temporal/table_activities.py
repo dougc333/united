@@ -74,7 +74,7 @@ def teacher_repair_groups(groups: list[str], max_usd: float, model: str) -> dict
 
     cache = teacher_repair.load_json(teacher_repair.CACHE_FILE, {})
     budget = teacher_repair.load_json(teacher_repair.BUDGET_FILE, {"spent_usd": 0.0, "calls": 0})
-    repaired_items, cache_hits, errors = [], 0, 0
+    repaired_items, cache_hits, errors, sample_error = [], 0, 0, ""
     for rec in uncertain:
         try:
             boxes, from_cache = teacher_repair.repair_page(
@@ -84,8 +84,12 @@ def teacher_repair_groups(groups: list[str], max_usd: float, model: str) -> dict
             repaired_items.append({**rec, "repaired_boxes": boxes, "from_cache": from_cache})
         except RuntimeError:
             break  # hit --max-usd circuit breaker cleanly
-        except Exception:  # noqa: BLE001
+        except Exception as exc:  # noqa: BLE001
             errors += 1
+            if not sample_error:
+                sample_error = f"{type(exc).__name__}: {str(exc)[:240]}"
+            if errors >= 5 and not repaired_items:
+                break  # fail fast on bad model id / auth / endpoint errors
 
     out_file = root / "dedup" / f"rsi-repair-{'-'.join(g.strip().zfill(2) for g in groups)}.json"
     teacher_repair.save_json(out_file, {
@@ -96,6 +100,7 @@ def teacher_repair_groups(groups: list[str], max_usd: float, model: str) -> dict
         "repaired": len(repaired_items),
         "cache_hits": cache_hits,
         "errors": errors,
+        "sample_error": sample_error,
         "spent_usd": budget["spent_usd"],
         "items": repaired_items,
     })
@@ -104,6 +109,20 @@ def teacher_repair_groups(groups: list[str], max_usd: float, model: str) -> dict
         "repaired": len(repaired_items),
         "cache_hits": cache_hits,
         "errors": errors,
+        "sample_error": sample_error,
         "spent_usd": budget["spent_usd"],
         "out_file": str(out_file.relative_to(root)),
     }
+
+
+@activity.defn
+def chunk_gate_groups(groups: list[str], max_rows: int = 25) -> dict:
+    """Run automated Python table-detection audit & chunking quality gate (src/chunk_gate.py)."""
+    root = Path(__file__).resolve().parents[1]
+    if str(root / "src") not in sys.path:
+        sys.path.insert(0, str(root / "src"))
+    import chunk_gate
+
+    prefixes = {f"group-{str(g).strip().zfill(2)}" for g in groups if str(g).strip()} if groups else None
+    rep = chunk_gate.run_gate(prefixes, max_rows)
+    return {k: v for k, v in rep.items() if k != "by_group"} | {"report_file": "dedup/chunk-gate-report.json"}

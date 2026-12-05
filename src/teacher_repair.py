@@ -226,7 +226,7 @@ def call_gemini(png: bytes, model: str, api_key: str) -> str:
 
 
 OPENAI_PROVIDERS = {
-    "fireworks": (os.environ.get("FIREWORKS_API_BASE", "https://api.fireworks.ai/inference/v1"), "FIREWORKS_API_KEY", 0.0008),
+    "fireworks": (os.environ.get("FIREWORKS_API_BASE", "https://api.fireworks.ai/inference/v1"), "FIREWORKS_API_KEY", 0.0005),
     "nous": (os.environ.get("NOUS_API_BASE", "https://inference-api.nousresearch.com/v1"), "NOUS_API_KEY", 0.0010),
 }
 
@@ -239,11 +239,11 @@ def call_openai_compat(
     model: str,
     api_key: str,
 ) -> tuple[str, float, float]:
-    """Call Fireworks AI or Nous Research OpenAI-compatible API (text-layout coordinates for DeepSeek, or vision for VL models)."""
+    """Call Fireworks AI or Nous Research OpenAI-compatible API (vision PNG for multimodal models like DeepSeek V4.1 Flash, text-layout for text-only models)."""
     import httpx
 
     headers = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}
-    is_vision = any(tok in model.lower() for tok in ("vl", "vision", "pixtral", "llava"))
+    is_vision = any(tok in model.lower() for tok in ("vl", "vision", "pixtral", "llava", "deepseek-v4"))
     if is_vision:
         png, pw, ph = render_page_png(pdf_rel, page_no, student_boxes)
         content: object = [
@@ -420,7 +420,7 @@ def repair_uncertain_file(args: argparse.Namespace) -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--model", default="fireworks:accounts/fireworks/models/deepseek-v3", help="fireworks:<model> (default), nous:<model>, or gemini:<model>")
+    ap.add_argument("--model", default="fireworks:accounts/fireworks/models/deepseek-v4p1-flash", help="fireworks:<model> (default), nous:<model>, or gemini:<model>")
     ap.add_argument("--max-usd", type=float, default=5.0, help="Hard dollar circuit-breaker (default: $5.00)")
     ap.add_argument("--iou", type=float, default=0.70)
     ap.add_argument("--eval-hybrid", action="store_true", help="Benchmark Student + Teacher hybrid on 135 gold pages")

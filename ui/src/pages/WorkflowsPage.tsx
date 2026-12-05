@@ -45,7 +45,7 @@ export default function WorkflowsPage() {
   const [extEngine, setExtEngine] = useState("pymupdf");
   const [extForce, setExtForce] = useState(false);
   const [extRsi, setExtRsi] = useState(true);
-  const [extModel, setExtModel] = useState("fireworks:accounts/fireworks/models/deepseek-v3");
+  const [extModel, setExtModel] = useState("fireworks:accounts/fireworks/models/deepseek-v4p1-flash");
   const [extMaxUsd, setExtMaxUsd] = useState("5.00");
   const [extBusy, setExtBusy] = useState(false);
   const [extWid, setExtWid] = useState<string | null>(null);
@@ -58,7 +58,25 @@ export default function WorkflowsPage() {
       tables?: number;
       errors?: number;
       skipped?: number;
-      rsi_repair?: { uncertain_total?: number; repaired?: number; spent_usd?: number; out_file?: string; reason?: string } | null;
+      rsi_repair?: { uncertain_total?: number; repaired?: number; errors?: number; sample_error?: string; spent_usd?: number; out_file?: string; reason?: string } | null;
+    };
+  } | null>(null);
+  const [cgGroups, setCgGroups] = useState("01-17");
+  const [cgMaxRows, setCgMaxRows] = useState("25");
+  const [cgBusy, setCgBusy] = useState(false);
+  const [cgWid, setCgWid] = useState<string | null>(null);
+  const [cgState, setCgState] = useState<{
+    status?: string;
+    state?: {
+      phase?: string;
+      report?: {
+        total_logical_tables?: number;
+        total_table_dups_collapsed?: number;
+        total_quarantined?: number;
+        total_chunks_accepted?: number;
+        est_tokens_p50?: number;
+        est_tokens_p95?: number;
+      } | null;
     };
   } | null>(null);
   const cats = usePoll<TemporalCategory[]>("/temporal-api/categories", 2500);
@@ -77,6 +95,34 @@ export default function WorkflowsPage() {
     const t = setInterval(poll, 2000);
     return () => { live = false; clearInterval(t); };
   }, [extWid]);
+
+  useEffect(() => {
+    if (!cgWid) return;
+    let live = true;
+    const poll = () =>
+      apiGet<NonNullable<typeof cgState>>(`/temporal-api/chunk-gate/${encodeURIComponent(cgWid)}`)
+        .then((d) => { if (live) setCgState(d); })
+        .catch(() => {});
+    poll();
+    const t = setInterval(poll, 2000);
+    return () => { live = false; clearInterval(t); };
+  }, [cgWid]);
+
+  const startChunkGate = async () => {
+    setCgBusy(true);
+    try {
+      const res = await apiPost<{ started: string }>("/temporal-api/chunk-gate", {
+        groups: cgGroups,
+        max_rows: parseInt(cgMaxRows, 10) || 25,
+      });
+      setCgWid(res.started);
+      setCgState({ status: "RUNNING", state: { phase: "starting" } });
+    } catch (e) {
+      alert(`Could not start chunk gate: ${e instanceof Error ? e.message : String(e)}`);
+    } finally {
+      setCgBusy(false);
+    }
+  };
 
   const startTableExtract = async () => {
     setExtBusy(true);
@@ -207,9 +253,51 @@ export default function WorkflowsPage() {
               </div>
             ) : null}
             {extState.state?.rsi_repair && (
-              <span className="font-medium text-emerald-800">
+              <span className={extState.state.rsi_repair.sample_error ? "font-medium text-red-700" : "font-medium text-emerald-800"}>
                 RSI: {extState.state.rsi_repair.repaired ?? 0}/{extState.state.rsi_repair.uncertain_total ?? 0} repaired ($
-                {extState.state.rsi_repair.spent_usd ?? 0}) {extState.state.rsi_repair.reason ?? ""}
+                {extState.state.rsi_repair.spent_usd ?? 0}){extState.state.rsi_repair.errors ? ` · ${extState.state.rsi_repair.errors} err` : ""} {extState.state.rsi_repair.reason ?? extState.state.rsi_repair.sample_error ?? ""}
+              </span>
+            )}
+          </div>
+        )}
+      </div>
+
+      <div className="rounded-lg border border-slate-200 bg-white p-4 shadow-sm">
+        <div className="flex flex-wrap items-center gap-3 text-sm">
+          <span className="font-semibold text-slate-900">Chunk Quality Gate (Temporal, $0)</span>
+          <label className="flex items-center gap-1.5 text-xs text-slate-600">
+            Groups
+            <input
+              className="w-32 rounded border border-slate-300 px-2 py-1 font-mono text-xs text-slate-900"
+              value={cgGroups}
+              onChange={(e) => setCgGroups(e.target.value)}
+              placeholder="01-17 or all"
+            />
+          </label>
+          <label className="flex items-center gap-1 text-xs text-slate-600">
+            Max rows/chunk
+            <input
+              className="w-14 rounded border border-slate-300 px-1.5 py-1 font-mono text-xs text-slate-900"
+              value={cgMaxRows}
+              onChange={(e) => setCgMaxRows(e.target.value)}
+            />
+          </label>
+          <button
+            className="rounded-md bg-indigo-700 px-3 py-1.5 text-xs font-semibold text-white hover:bg-indigo-800 disabled:opacity-50"
+            disabled={cgBusy}
+            onClick={startChunkGate}
+          >
+            {cgBusy ? "Starting…" : "Run Chunk Gate"}
+          </button>
+        </div>
+        {cgWid && cgState && (
+          <div className="mt-3 flex flex-wrap items-center gap-3 border-t border-slate-100 pt-2.5 text-xs text-slate-700">
+            <StatusBadge tone={statusTone(cgState.status)}>{cgState.status ?? "RUNNING"}</StatusBadge>
+            <code className="text-slate-500">{cgWid}</code>
+            <span>{cgState.state?.phase}</span>
+            {cgState.state?.report && (
+              <span className="font-medium text-indigo-800">
+                {cgState.state.report.total_chunks_accepted ?? 0} accepted · {cgState.state.report.total_table_dups_collapsed ?? 0} dups collapsed · {cgState.state.report.total_quarantined ?? 0} quarantined (p50 {cgState.state.report.est_tokens_p50 ?? 0} / p95 {cgState.state.report.est_tokens_p95 ?? 0} tok)
               </span>
             )}
           </div>
