@@ -1,5 +1,4 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
-import "./style.css";
 import DRAW_JS from "../components/iframeDraw.js?raw";
 
 const ENGINES = ["pymupdf", "docling", "mineru"];

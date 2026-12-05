@@ -103,14 +103,22 @@ def merge_pdf(engine: str, folder: Path) -> dict | None:
             rows += more
         first, last = layout[chain[0]]["page"], layout[chain[-1]]["page"]
         base = f"m{first:04d}-{last:04d}-{n}"
+        ctx = layout[chain[0]].get("context_above")
+        fns = [layout[f]["footnote"] for f in chain if layout[f].get("footnote")]
+        fn_text = " ".join(dict.fromkeys(fns)) if fns else None
         merged_dir.mkdir(exist_ok=True)
         (merged_dir / f"{base}.csv").write_text(to_csv(rows), encoding="utf-8")
-        (merged_dir / f"{base}.html").write_text(to_html(rows), encoding="utf-8")
-        (merged_dir / f"{base}.md").write_text(to_md(rows), encoding="utf-8")
-        result["merged"].append({
+        (merged_dir / f"{base}.html").write_text(to_html(rows, context_above=ctx, footnote=fn_text), encoding="utf-8")
+        (merged_dir / f"{base}.md").write_text(to_md(rows, context_above=ctx, footnote=fn_text), encoding="utf-8")
+        mrec = {
             "file": base, "pages": [first, last], "members": chain, "rows": len(rows),
             "cols": layout[chain[0]]["cols"], "repeated_header_rows_dropped": dropped,
-        })
+        }
+        if ctx:
+            mrec["context_above"] = ctx
+        if fn_text:
+            mrec["footnote"] = fn_text
+        result["merged"].append(mrec)
     if result["merged"]:
         (merged_dir / "merged.json").write_text(json.dumps(result, indent=1))
     return result

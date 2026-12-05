@@ -100,6 +100,9 @@ export interface GoldSeedItem {
   page: number;
   kind: "table" | "no_table";
   case: number | null;
+  layout?: string;
+  group?: string;
+  split?: "dev" | "holdout";
   page_w: number;
   page_h: number;
   engine_boxes: { bbox: [number, number, number, number]; table_bottom?: number }[];

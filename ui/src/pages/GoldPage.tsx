@@ -54,10 +54,14 @@ export default function GoldPage() {
   const dirty = Boolean(cur && !sameBoxes(boxes, gold[cur.id]?.boxes ?? engine));
   const go = (delta: number) => setIdx((v) => clamp(v + delta, 0, Math.max(list.length - 1, 0)));
 
-  const save = (forced?: "unsure" | null) => {
+  const save = (forced?: "unsure" | "no_table" | null) => {
     if (!cur) return;
     const status =
       forced === null ? null : forced ?? (boxes.length === 0 ? "no_table" : sameBoxes(boxes, engine) ? "confirmed" : "edited");
+    if (status === "no_table") {
+      setBoxes([]);
+      setSelected(null);
+    }
     apiPut("/api/gold-item", {
       pdf: cur.pdf,
       page: cur.page,
@@ -109,6 +113,7 @@ export default function GoldPage() {
       if (tag === "INPUT" || tag === "TEXTAREA") return;
       const step = e.shiftKey ? 5 : 1;
       if (e.key === "s") actionsRef.current.save();
+      else if (e.key === "n") actionsRef.current.save("no_table");
       else if (e.key === "u") actionsRef.current.save("unsure");
       else if (e.key === "d") setTool("draw");
       else if (e.key === "v") setTool("select");
@@ -174,13 +179,18 @@ export default function GoldPage() {
                 }`}
               >
                 <span className="truncate">
-                  {it.kind === "table" ? `case ${it.case}` : "no table"} · {shortPath(it.pdf).split("/").pop()} · p{it.page}
+                  {it.layout ?? (it.case != null ? `case ${it.case}` : it.kind)} · {shortPath(it.pdf).split("/").pop()} · p{it.page}
                 </span>
-                {saved && (
-                  <StatusBadge tone={saved.status === "unsure" ? "warning" : saved.status === "edited" ? "danger" : "success"}>
-                    {saved.status.replace("_", " ")}
-                  </StatusBadge>
-                )}
+                <span className="flex flex-none items-center gap-1">
+                  {it.split && (
+                    <StatusBadge tone={it.split === "holdout" ? "warning" : "neutral"}>{it.split}</StatusBadge>
+                  )}
+                  {saved && (
+                    <StatusBadge tone={saved.status === "unsure" ? "warning" : saved.status === "edited" ? "danger" : "success"}>
+                      {saved.status.replace("_", " ")}
+                    </StatusBadge>
+                  )}
+                </span>
               </div>
             );
           })}
@@ -193,8 +203,10 @@ export default function GoldPage() {
                 <span className="font-semibold">
                   {Math.min(idx, list.length - 1) + 1} / {list.length}
                 </span>
+                {cur.layout && <StatusBadge tone="info">{cur.layout}</StatusBadge>}
+                {cur.split && <StatusBadge tone={cur.split === "holdout" ? "warning" : "neutral"}>{cur.split}</StatusBadge>}
                 <span className="text-slate-600">
-                  {cur.kind === "table" ? `case ${cur.case}: detector boxes` : "PyMuPDF found no table — save as is or draw one"}
+                  {cur.engine_boxes.length ? `${cur.engine_boxes.length} detected box(es)` : "no detected box — save as no table or draw one"}
                 </span>
                 <code className="text-xs text-slate-500">
                   {shortPath(cur.pdf)} · p{cur.page}
@@ -220,6 +232,16 @@ export default function GoldPage() {
                 <button
                   className="rounded border border-slate-300 bg-white px-2.5 py-1 disabled:opacity-40"
                   onClick={() => {
+                    setBoxes([]);
+                    setSelected(null);
+                  }}
+                  disabled={boxes.length === 0}
+                >
+                  Clear all boxes
+                </button>
+                <button
+                  className="rounded border border-slate-300 bg-white px-2.5 py-1 disabled:opacity-40"
+                  onClick={() => {
                     setBoxes(withIds(cur.engine_boxes));
                     setSelected(null);
                   }}
@@ -233,6 +255,13 @@ export default function GoldPage() {
               <div className="flex flex-wrap items-center gap-2 text-sm">
                 <button className="rounded bg-emerald-700 px-3 py-1.5 text-xs font-semibold text-white hover:bg-emerald-800" onClick={() => save()}>
                   {boxes.length === 0 ? "Save: no table (s)" : dirty || !sameBoxes(boxes, engine) ? "Save my boxes (s)" : "Boxes are right (s)"}
+                </button>
+                <button
+                  className="rounded bg-rose-700 px-3 py-1.5 text-xs font-semibold text-white hover:bg-rose-800"
+                  onClick={() => save("no_table")}
+                  title="Mark all detected boxes on this page as false positives (not tables)"
+                >
+                  Not a table (n)
                 </button>
                 <button className="rounded border border-slate-300 bg-white px-2.5 py-1 text-xs" onClick={() => save("unsure")}>
                   Unsure (u)

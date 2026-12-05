@@ -1,0 +1,31 @@
+{
+  "family": "eoc-702x810",
+  "extends": "single-column-text",
+  "table": {
+    "strategy": "lines",
+    "fallback_horizontal_lines": true,
+    "min_horizontal_lines": 3,
+    "min_drawings": 6
+  },
+  "context_above": {
+    "enabled": true,
+    "max_gap": 24,
+    "max_block_gap": 18,
+    "max_lines": 8
+  },
+  "footnote": {
+    "max_start_gap": 16,
+    "max_line_gap": 8,
+    "smaller_ratio": 0.96,
+    "allow_same_size_marker": true,
+    "allow_muted_color": true,
+    "stop_at_filled_rect": true,
+    "marker_regex": "^(\\*|†|‡|Ω|\\d+[.)]?\\s|note:|source:|medicaid coverage|for complete information)"
+  },
+  "merge": {
+    "bottom": 0.78,
+    "top": 0.22,
+    "edge_tol": 0.06,
+    "header_similarity": 0.80
+  }
+}

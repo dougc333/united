@@ -3,7 +3,11 @@
   "stages": ["forms", "tables", "footnotes", "merge", "text"],
   "table": {
     "strategy": "lines",
+    "fallback_horizontal_lines": false,
     "min_drawings": 8,
+    "min_nonempty_rows": 2,
+    "min_nonempty_cols": 2,
+    "max_empty_cell_ratio": 0.65,
     "escalate_to_docling_if": {
       "empty_cell_ratio_gt": 0.40,
       "min_rows_mismatch": 2

@@ -38,8 +38,9 @@ def deep_merge(base: dict[str, Any], override: dict[str, Any]) -> dict[str, Any]
 
 
 def infer_layout(group_name: str) -> str:
+    head = group_name.split("/", 1)[0]
     for layout in LAYOUTS:
-        if group_name.endswith(layout):
+        if head.endswith(layout) or layout in head:
             return layout
     return "single-column-text"
 
@@ -56,7 +57,7 @@ def infer_family(
 
     if "newsletter" in g or (w, h) == (585, 774):
         return "newsletter-585x774"
-    if "evidence-of-coverage" in g or (w, h) == (702, 810):
+    if "evidence-of-coverage" in g or "enrollmentkit" in g or "-ek-" in g or (w, h) == (702, 810):
         return "eoc-702x810"
     if "provider-directory" in g:
         return "provider-dir"

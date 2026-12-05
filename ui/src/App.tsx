@@ -8,13 +8,14 @@ import ReviewPage from "./pages/ReviewPage.jsx";
 import WorkflowsPage from "./pages/WorkflowsPage";
 
 function parseRoute(hash: string): { key: RouteKey; param: string } {
-  if (hash.startsWith("#/duplicates")) {
-    return { key: "duplicates", param: decodeURIComponent(hash.split("/")[2] ?? "") };
+  const clean = hash.replace(/^#\/?/, "");
+  if (clean.startsWith("duplicates") || clean.startsWith("dups")) {
+    return { key: "duplicates", param: decodeURIComponent(clean.split("/")[1] ?? "") };
   }
-  if (hash === "#/gold") return { key: "gold", param: "" };
-  if (hash === "#/judge") return { key: "judge", param: "" };
-  if (hash === "#/review") return { key: "review", param: "" };
-  if (hash.startsWith("#/workflows")) return { key: "workflows", param: "" };
+  if (clean.startsWith("gold")) return { key: "gold", param: "" };
+  if (clean.startsWith("judge")) return { key: "judge", param: "" };
+  if (clean.startsWith("review")) return { key: "review", param: "" };
+  if (clean.startsWith("workflows")) return { key: "workflows", param: "" };
   return { key: "home", param: "" };
 }
 
