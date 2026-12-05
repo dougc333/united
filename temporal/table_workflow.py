@@ -17,7 +17,7 @@ from temporalio import workflow
 from temporalio.common import RetryPolicy
 
 with workflow.unsafe.imports_passed_through():
-    from table_activities import extract_pdf, join_tables, table_tasks
+    from table_activities import chunk_gate_groups, extract_pdf, join_tables, table_tasks, teacher_repair_groups
 
 QUEUE = "united-tables"
 PARALLEL = {"pymupdf": 6, "docling": 3, "mineru": 1}      # Docling loads models per process: keep it small
@@ -32,13 +32,16 @@ class TableParams:
     force: bool = False             # redo PDFs that already have results
     layout_only: bool = False       # Docling layout pass only
     join: bool = True               # join tables across pages at the end
+    rsi_repair: bool = False        # run Teacher LLM repair on uncertain_pages after extraction
+    max_usd: float = 5.0            # hard dollar circuit-breaker for Teacher LLM calls
+    model: str = "fireworks:accounts/fireworks/models/deepseek-v4p1-flash"  # Fireworks DeepSeek V4.1 Flash (Vision, serverless)
 
 
 @workflow.defn
 class TableExtractionWorkflow:
     def __init__(self) -> None:
         self.s = {"phase": "starting", "engine": "", "total": 0, "done": 0, "tables": 0, "errors": 0, "skipped": 0,
-                  "failed": 0, "failures": [], "started_at": None}
+                  "failed": 0, "failures": [], "rsi_repair": None, "started_at": None}
         self.paused = False
 
     @workflow.query
@@ -81,5 +84,42 @@ class TableExtractionWorkflow:
         if p.join and not p.layout_only:
             s["phase"] = "joining pages"
             await workflow.execute_activity(join_tables, args=[p.engine, p.limit], start_to_close_timeout=timedelta(minutes=30))
+        if p.rsi_repair and not p.layout_only:
+            s["phase"] = f"RSI teacher repair ({p.model})"
+            s["rsi_repair"] = await workflow.execute_activity(
+                teacher_repair_groups,
+                args=[p.groups, p.max_usd, p.model],
+                start_to_close_timeout=timedelta(minutes=30),
+                retry_policy=RetryPolicy(maximum_attempts=1),
+            )
         s["phase"] = "done"
         return s
+
+
+@dataclass
+class ChunkGateParams:
+    groups: list[str] = field(default_factory=list)   # empty = all extracted groups
+    max_rows: int = 25
+
+
+@workflow.defn
+class ChunkGateWorkflow:
+    def __init__(self) -> None:
+        self.s: dict = {"phase": "starting", "report": None, "started_at": None}
+
+    @workflow.query
+    def state(self) -> dict:
+        return self.s
+
+    @workflow.run
+    async def run(self, p: ChunkGateParams) -> dict:
+        self.s["started_at"] = workflow.now().isoformat()
+        self.s["phase"] = "auditing & chunking tables"
+        self.s["report"] = await workflow.execute_activity(
+            chunk_gate_groups,
+            args=[p.groups, p.max_rows],
+            start_to_close_timeout=timedelta(minutes=15),
+            retry_policy=RetryPolicy(maximum_attempts=1),
+        )
+        self.s["phase"] = "done"
+        return self.s
