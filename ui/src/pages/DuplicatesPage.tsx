@@ -7,6 +7,66 @@ import type { DupData, ExactGroup, SplitBoxes, SplitCase, SplitMember, Verdict }
 
 const VERDICT_LABELS: Record<Verdict, string> = { same: "Same", different: "Different", unsure: "Unsure" };
 
+const SIGNAL_META: Record<string, { label: string; desc: string; pill: string; banner: string }> = {
+  "shingles+tables": {
+    label: "Exact Shingles + Tables",
+    desc: "Full 5-word text shingle set AND all extracted tables match identically (true exact duplicate PDF).",
+    pill: "bg-emerald-100 text-emerald-800 border-emerald-200",
+    banner: "border-emerald-200 bg-emerald-50 text-emerald-900",
+  },
+  shingles: {
+    label: "Exact Shingles Only",
+    desc: "Full 5-word text shingle set matches identically (caught by text shingling; no table match).",
+    pill: "bg-purple-100 text-purple-800 border-purple-200",
+    banner: "border-purple-200 bg-purple-50 text-purple-900",
+  },
+  tables: {
+    label: "Exact Tables Only (No Shingle Match)",
+    desc: "Extracted tables match identically, but full document text differs (different pages/policy text).",
+    pill: "bg-amber-100 text-amber-900 border-amber-200",
+    banner: "border-amber-200 bg-amber-50 text-amber-900",
+  },
+  near_dup_shingles: {
+    label: "Near-Dup Shingles",
+    desc: "Tables match identically AND 5-word text shingle Jaccard >= 70% (near-identical document with minor edits/dates/plan codes).",
+    pill: "bg-indigo-100 text-indigo-800 border-indigo-200",
+    banner: "border-indigo-200 bg-indigo-50 text-indigo-900",
+  },
+  partial_overlap: {
+    label: "Partial Shingle Overlap",
+    desc: "Tables match identically and >= 70% of the shorter PDF's 5-word shingles appear in the longer PDF (shared sections + distinct extra pages).",
+    pill: "bg-teal-100 text-teal-800 border-teal-200",
+    banner: "border-teal-200 bg-teal-50 text-teal-900",
+  },
+  tables_only_distinct: {
+    label: "Distinct Text (Tables Only)",
+    desc: "Tables match identically, but 5-word text shingle overlap is < 70% (distinct documents sharing a boilerplate table).",
+    pill: "bg-amber-100 text-amber-900 border-amber-200",
+    banner: "border-amber-200 bg-amber-50 text-amber-900",
+  },
+};
+
+function effectiveSignal(g: ExactGroup): string {
+  if (g.signals === "tables" && g.near_dup && g.near_dup.label !== "unscored") {
+    return g.near_dup.label;
+  }
+  return g.signals;
+}
+
+function SignalBadge({ sig, pct }: { sig: string; pct?: number | null }) {
+  const m = SIGNAL_META[sig] ?? {
+    label: sig,
+    desc: "",
+    pill: "bg-slate-100 text-slate-700 border-slate-200",
+    banner: "",
+  };
+  return (
+    <span className={`inline-block rounded-full border px-2 py-0.5 text-[11px] font-semibold ${m.pill}`}>
+      {m.label}{pct != null ? ` (${Math.round(pct * 100)}%)` : ""}
+    </span>
+  );
+}
+
 function ExactDetail({ g }: { g: ExactGroup }) {
   const canon = g.members.find((m) => m.canonical) ?? g.members[0];
   const [selected, setSelected] = useState<string>(canon.path);
@@ -15,21 +75,51 @@ function ExactDetail({ g }: { g: ExactGroup }) {
     setSelected(g.members.find((m) => !m.canonical)?.path ?? canon.path);
   }, [g.key]);
 
+  const eff = effectiveSignal(g);
+  const sm = SIGNAL_META[eff];
+  const nd = g.near_dup;
+  const topPct = eff === "partial_overlap" ? nd?.max_containment : nd?.max_jaccard;
+
   return (
     <div className="space-y-3">
+      {sm && (
+        <div className={`flex flex-wrap items-center gap-2 rounded-lg border px-3 py-2 text-xs ${sm.banner}`}>
+          <SignalBadge sig={eff} pct={topPct} />
+          <span>{sm.desc}</span>
+          {nd && nd.avg_jaccard != null && (
+            <span className="ml-auto font-mono text-[11px]">
+              Jaccard {Math.round(nd.avg_jaccard * 100)}% · Containment {Math.round((nd.avg_containment ?? 0) * 100)}%
+            </span>
+          )}
+        </div>
+      )}
       <div className="max-h-44 overflow-y-auto rounded border border-slate-200 bg-white">
-        {g.members.map((m) => (
-          <div
-            key={m.path}
-            onClick={() => setSelected(m.path)}
-            className={`cursor-pointer border-b border-slate-100 px-3 py-1.5 text-xs ${
-              selected === m.path ? "bg-blue-50 font-medium text-blue-900" : "hover:bg-slate-50"
-            }`}
-          >
-            {m.canonical && <span className="mr-1.5 font-bold text-emerald-700">canonical</span>}
-            {shortPath(m.path)} <span className="ml-1 text-slate-400">{m.signals}</span>
-          </div>
-        ))}
+        {g.members.map((m) => {
+          const ms = nd?.members?.[m.path];
+          return (
+            <div
+              key={m.path}
+              onClick={() => setSelected(m.path)}
+              className={`flex cursor-pointer items-center justify-between gap-2 border-b border-slate-100 px-3 py-1.5 text-xs ${
+                selected === m.path ? "bg-blue-50 font-medium text-blue-900" : "hover:bg-slate-50"
+              }`}
+            >
+              <span className="truncate">
+                {m.canonical && <span className="mr-1.5 font-bold text-emerald-700">canonical</span>}
+                {shortPath(m.path)}
+                {ms?.pages ? <span className="ml-1 text-slate-400">({ms.pages}p)</span> : null}
+              </span>
+              <span className="flex items-center gap-1.5">
+                {ms && ms.jaccard != null && ms.label !== "anchor" && (
+                  <span className="font-mono text-[11px] text-slate-500">
+                    J:{Math.round(ms.jaccard * 100)}% C:{Math.round((ms.containment ?? 0) * 100)}%
+                  </span>
+                )}
+                <SignalBadge sig={ms && ms.label !== "anchor" && ms.label !== "unscored" ? ms.label : m.signals} />
+              </span>
+            </div>
+          );
+        })}
       </div>
       <ComparePanes
         key={g.key + selected}
@@ -138,7 +228,7 @@ export default function DuplicatesPage({ initialGroup = "" }: { initialGroup?: s
     let list: (ExactGroup | SplitCase)[] = tab === "exact" ? data.exact : data.split;
     if (tab === "exact") {
       list = (list as ExactGroup[])
-        .filter((g) => (signal === "all" || g.signals === signal) && (grp === "all" || g.group === grp))
+        .filter((g) => (signal === "all" || effectiveSignal(g) === signal || g.signals === signal) && (grp === "all" || g.group === grp))
         .sort((a, b) => a.group.localeCompare(b.group) || b.size - a.size);
     }
     if (onlyOpen) list = list.filter((item) => !data.decisions[item.key]);
@@ -164,7 +254,7 @@ export default function DuplicatesPage({ initialGroup = "" }: { initialGroup?: s
     return map;
   }, [data.exact]);
 
-  const signals = useMemo(() => ["all", ...new Set(data.exact.map((g) => g.signals))], [data.exact]);
+  const signals = useMemo(() => ["all", ...new Set(data.exact.map((g) => effectiveSignal(g)))], [data.exact]);
 
   const saveDecision = (verdict: Verdict | null) => {
     if (!item) return;
@@ -245,10 +335,18 @@ export default function DuplicatesPage({ initialGroup = "" }: { initialGroup?: s
                     curKey === r.key ? "bg-blue-50 font-medium text-blue-900" : "hover:bg-slate-50"
                   }`}
                 >
-                  <span className="truncate">
-                    {isExact
-                      ? `#${eg.dup_id} · ${eg.size} PDFs (${eg.signals})`
-                      : `case ${sc.case} · ${sc.table_rows}-row · ${sc.members.length} PDFs (${sc.whole}w/${sc.split}s)`}
+                  <span className="flex min-w-0 items-center gap-1.5 truncate">
+                    <span className="truncate">
+                      {isExact
+                        ? `#${eg.dup_id} · ${eg.size} PDFs`
+                        : `case ${sc.case} · ${sc.table_rows}-row · ${sc.members.length} PDFs (${sc.whole}w/${sc.split}s)`}
+                    </span>
+                    {isExact && (
+                      <SignalBadge
+                        sig={effectiveSignal(eg)}
+                        pct={effectiveSignal(eg) === "partial_overlap" ? eg.near_dup?.max_containment : eg.near_dup?.max_jaccard}
+                      />
+                    )}
                   </span>
                   {dec && (
                     <StatusBadge tone={dec.verdict === "same" ? "success" : dec.verdict === "different" ? "danger" : "warning"}>
@@ -265,10 +363,24 @@ export default function DuplicatesPage({ initialGroup = "" }: { initialGroup?: s
           {item ? (
             <div className="space-y-3">
               <div className="flex flex-wrap items-center gap-2 rounded-lg border border-slate-200 bg-white p-2.5 text-xs">
-                <span className="font-semibold text-slate-900">
-                  {tab === "exact"
-                    ? `${(item as ExactGroup).group} · group ${(item as ExactGroup).dup_id} · ${(item as ExactGroup).signals}`
-                    : `case ${(item as SplitCase).case}: ${(item as SplitCase).table_rows}-row table (${(item as SplitCase).whole} whole / ${(item as SplitCase).split} split)`}
+                <span className="flex items-center gap-2 font-semibold text-slate-900">
+                  {tab === "exact" ? (
+                    <>
+                      <span>
+                        {(item as ExactGroup).group} · group {(item as ExactGroup).dup_id}
+                      </span>
+                      <SignalBadge
+                        sig={effectiveSignal(item as ExactGroup)}
+                        pct={
+                          effectiveSignal(item as ExactGroup) === "partial_overlap"
+                            ? (item as ExactGroup).near_dup?.max_containment
+                            : (item as ExactGroup).near_dup?.max_jaccard
+                        }
+                      />
+                    </>
+                  ) : (
+                    `case ${(item as SplitCase).case}: ${(item as SplitCase).table_rows}-row table (${(item as SplitCase).whole} whole / ${(item as SplitCase).split} split)`
+                  )}
                 </span>
                 {(["same", "different", "unsure"] as Verdict[]).map((v) => (
                   <button

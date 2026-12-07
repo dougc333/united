@@ -125,5 +125,28 @@ Per-layout highlights on Student `v5`: `fillable form` 100%, `scanned` 100%, `tw
 - **Completed Temporal Chunk Gate run (`united-chunk-gate-01-17-171328`, `$0`):**
   - Groups `01–17`: **`4,178` chunks accepted**, **`3,034` exact duplicate tables collapsed**, **`452` quarantined** (`p50 = 402` / `p95 = 794` tokens) — only 1 additional table quarantined across all 5 newly extracted groups `13–17`.
   - Outputs updated: `dedup/chunk-gate-report.json`, `dedup/chunks-ready.jsonl`, `dedup/chunk-gate-quarantine.jsonl`.
+- **Merged PR #29 (`14a6ec8` on `main`):** `https://github.com/dougc333/united/pull/29` (`9f8e31b` + `741c888` merged cleanly, branch `rsi-chunk-gate-fireworks` deleted).
+
+## 12. Checkpoint — 2026-12-05 09:24
+
+- **Added `#/chunks` (Chunk Review) page:**
+  - `table-review/server.py`: added `GET /api/chunk-gate-summary`, `GET /api/chunks`, and `GET /api/chunk-quarantine` (paginated, filterable by `group`, `reason`, `q`; `py_compile` verified).
+  - `ui/src/pages/ChunksPage.tsx`, `ui/src/components/Navbar.tsx`, `ui/src/App.tsx`: added **Scorecard**, **Ready Chunks**, and **Quarantine Inspector** sub-tabs with inline PDF page preview (`/api/render`).
+
+## 13. Checkpoint — 2026-12-05 17:15
+
+- **Completed `10–12` Fireworks DeepSeek V4.1 Flash Vision RSI:** `581` pages repaired for `+$0.2905` (`dedup/rsi-budget.json`: `1,081` cumulative calls = `500` Gemini `$2.00` + `581` Fireworks `$0.2905` → **`$2.2905` total**).
+- **Added full demo & eval suite (uncommitted, ready for PR #30):**
+  - `src/resolve_chunks.py` + `ui/src/pages/ResolvedChunksPage.tsx` (`#/resolved`, near-dup table resolution `-17%` chunks)
+  - `src/dedup/near_dup_tables.py` + `ui/src/pages/DuplicatesPage.tsx` (5-word shingle scoring across `tables`-only dup groups: `55` `near_dup_shingles`, `21` `partial_overlap`, `41` `tables_only_distinct`)
+  - `src/chunk_gate.py` (longest-PDF cluster selection + optional nullable `program`/`state`/`plan_id`/`year`/`scope` routing metadata) + `ui/src/pages/ChunksPage.tsx` (cluster browse drawer, clickable blue `Dups Collapsed` tab, inline quarantine Markdown, colored `Document:`/`Section:` + `Verify JSONL` modal)
+  - `src/tier1_eval.py` + `Tier1EvalWorkflow` (`cluster_bm25_routed`: `83.8% @1`, `91.2% @5`, `0.862 MRR`, `0.00% Dup@5`, `0` wrong plans) + `ui/src/pages/BenchmarksPage.tsx` (`#/benchmarks` automated 1-click demo dashboard + 80-query Tier-1 eval inspector).
+- **Queued `$0` PyMuPDF full-corpus extraction on Temporal (`united-tables`):**
+  - `united-tables-pymupdf-21-24-26-27-28-29-30-033654` (`groups=["21","24","26","27","28","29","30"]`, `force=false`, `rsi_repair=false`)
+  - `united-tables-pymupdf-31-32-...-60-033654` (`groups=["31".."60"]`, `force=false`, `rsi_repair=false`).
+- **Added near-duplicate resolver (`src/resolve_chunks.py`) & `#/resolved` (Resolved Chunks) page (leaving `#/chunks` untouched for before/after demo):**
+  - Ran `python3 src/resolve_chunks.py` over `dedup/chunks-ready.jsonl` (`01–17`): **`4,178` → `3,467` resolved chunks (`-17.0%`)**, **`711` near-duplicate chunks collapsed across `181` clusters**, **`7,211` source links preserved** (`p50 = 397 / p95 = 831` tokens).
+  - Example verified: `3309_Pre-Sale/p0010-t0#part1` merged `4` near-duplicate chunks (including `4003v1_Pre-Sale/p0045-t0`), recovered `+3` missing rows, and preserved all `19` source PDFs on one canonical chunk.
+  - Added `GET /api/resolved-summary`, `GET /api/resolved-chunks`, `POST /api/resolve-chunks` (`table-review/server.py`) and `ui/src/pages/ResolvedChunksPage.tsx` (`#/resolved`).
 
   

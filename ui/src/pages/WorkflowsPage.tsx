@@ -79,6 +79,20 @@ export default function WorkflowsPage() {
       } | null;
     };
   } | null>(null);
+  const [t1Busy, setT1Busy] = useState(false);
+  const [t1Wid, setT1Wid] = useState<string | null>(null);
+  const [t1State, setT1State] = useState<{
+    status?: string;
+    state?: {
+      phase?: string;
+      report?: {
+        corpus_pdfs?: number;
+        canonical_longest_vectors?: number;
+        docs_with_first3_text?: number;
+        modes?: { mode: string; cluster_hit1: number; cluster_hit5: number; cluster_mrr: number; dup_pollution_at5: number }[];
+      } | null;
+    };
+  } | null>(null);
   const cats = usePoll<TemporalCategory[]>("/temporal-api/categories", 2500);
   const queues = usePoll<TemporalQueue[]>("/temporal-api/queues", 3000);
   const workflows = usePoll<TemporalWorkflow[]>("/temporal-api/workflows", 3000);
@@ -121,6 +135,31 @@ export default function WorkflowsPage() {
       alert(`Could not start chunk gate: ${e instanceof Error ? e.message : String(e)}`);
     } finally {
       setCgBusy(false);
+    }
+  };
+
+  useEffect(() => {
+    if (!t1Wid) return;
+    let live = true;
+    const poll = () =>
+      apiGet<NonNullable<typeof t1State>>(`/temporal-api/tier1-eval/${encodeURIComponent(t1Wid)}`)
+        .then((d) => { if (live) setT1State(d); })
+        .catch(() => {});
+    poll();
+    const t = setInterval(poll, 2000);
+    return () => { live = false; clearInterval(t); };
+  }, [t1Wid]);
+
+  const startTier1Eval = async () => {
+    setT1Busy(true);
+    try {
+      const res = await apiPost<{ started: string }>("/temporal-api/tier1-eval", { with_pymupdf: true });
+      setT1Wid(res.started);
+      setT1State({ status: "RUNNING", state: { phase: "starting" } });
+    } catch (e) {
+      alert(`Could not start Tier-1 eval: ${e instanceof Error ? e.message : String(e)}`);
+    } finally {
+      setT1Busy(false);
     }
   };
 
@@ -299,6 +338,44 @@ export default function WorkflowsPage() {
               <span className="font-medium text-indigo-800">
                 {cgState.state.report.total_chunks_accepted ?? 0} accepted · {cgState.state.report.total_table_dups_collapsed ?? 0} dups collapsed · {cgState.state.report.total_quarantined ?? 0} quarantined (p50 {cgState.state.report.est_tokens_p50 ?? 0} / p95 {cgState.state.report.est_tokens_p95 ?? 0} tok)
               </span>
+            )}
+          </div>
+        )}
+      </div>
+
+      <div className="rounded-lg border border-slate-200 bg-white p-4 shadow-sm">
+        <div className="flex flex-wrap items-center gap-3 text-sm">
+          <span className="font-semibold text-slate-900">Tier-1 Document Router Eval (Temporal, 4,429 PDFs, $0)</span>
+          <span className="text-xs text-slate-500">First 3 pages + cluster aliases + longest-PDF dedup</span>
+          <button
+            className="rounded-md bg-teal-700 px-3 py-1.5 text-xs font-semibold text-white hover:bg-teal-800 disabled:opacity-50"
+            disabled={t1Busy}
+            onClick={startTier1Eval}
+          >
+            {t1Busy ? "Starting…" : "Run Tier-1 Eval"}
+          </button>
+        </div>
+        {t1Wid && t1State && (
+          <div className="mt-3 space-y-1.5 border-t border-slate-100 pt-2.5 text-xs text-slate-700">
+            <div className="flex flex-wrap items-center gap-3">
+              <StatusBadge tone={statusTone(t1State.status)}>{t1State.status ?? "RUNNING"}</StatusBadge>
+              <code className="text-slate-500">{t1Wid}</code>
+              <span>{t1State.state?.phase}</span>
+              {t1State.state?.report && (
+                <span className="text-slate-500">
+                  {t1State.state.report.docs_with_first3_text}/{t1State.state.report.corpus_pdfs} PDFs with 3p text →{" "}
+                  {t1State.state.report.canonical_longest_vectors} canonical vectors
+                </span>
+              )}
+            </div>
+            {t1State.state?.report?.modes && (
+              <div className="flex flex-wrap gap-3 font-mono text-[11px] text-teal-900">
+                {t1State.state.report.modes.map((m) => (
+                  <span key={m.mode} className="rounded bg-teal-50 px-2 py-0.5">
+                    {m.mode}: @1 {(m.cluster_hit1 * 100).toFixed(1)}% · @5 {(m.cluster_hit5 * 100).toFixed(1)}% · MRR {m.cluster_mrr.toFixed(3)} · Dup@5 {(m.dup_pollution_at5 * 100).toFixed(1)}%
+                  </span>
+                ))}
+              </div>
             )}
           </div>
         )}

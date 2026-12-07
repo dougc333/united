@@ -17,7 +17,7 @@ from temporalio import workflow
 from temporalio.common import RetryPolicy
 
 with workflow.unsafe.imports_passed_through():
-    from table_activities import chunk_gate_groups, extract_pdf, join_tables, table_tasks, teacher_repair_groups
+    from table_activities import chunk_gate_groups, extract_pdf, join_tables, table_tasks, teacher_repair_groups, tier1_eval_activity
 
 QUEUE = "united-tables"
 PARALLEL = {"pymupdf": 6, "docling": 3, "mineru": 1}      # Docling loads models per process: keep it small
@@ -119,6 +119,34 @@ class ChunkGateWorkflow:
             chunk_gate_groups,
             args=[p.groups, p.max_rows],
             start_to_close_timeout=timedelta(minutes=15),
+            retry_policy=RetryPolicy(maximum_attempts=1),
+        )
+        self.s["phase"] = "done"
+        return self.s
+
+
+@dataclass
+class Tier1EvalParams:
+    with_pymupdf: bool = True
+
+
+@workflow.defn
+class Tier1EvalWorkflow:
+    def __init__(self) -> None:
+        self.s: dict = {"phase": "starting", "report": None, "started_at": None}
+
+    @workflow.query
+    def state(self) -> dict:
+        return self.s
+
+    @workflow.run
+    async def run(self, p: Tier1EvalParams) -> dict:
+        self.s["started_at"] = workflow.now().isoformat()
+        self.s["phase"] = "building Tier-1 index & running evals"
+        self.s["report"] = await workflow.execute_activity(
+            tier1_eval_activity,
+            args=[p.with_pymupdf],
+            start_to_close_timeout=timedelta(minutes=20),
             retry_policy=RetryPolicy(maximum_attempts=1),
         )
         self.s["phase"] = "done"

@@ -1,0 +1,592 @@
+{
+ "provider": "mock-yes",
+ "summary": {
+  "n": 39,
+  "parsed": 39,
+  "parse_failures": 0,
+  "errors": 0,
+  "accuracy": 0.154,
+  "false_accept": 1.0,
+  "false_reject": 0.0,
+  "per_defect": {
+   "truncated": {
+    "n": 6,
+    "flagged": 0,
+    "named_right": 0
+   },
+   "oversized": {
+    "n": 6,
+    "flagged": 0,
+    "named_right": 0
+   },
+   "shifted": {
+    "n": 6,
+    "flagged": 0,
+    "named_right": 0
+   },
+   "wrong_table": {
+    "n": 6,
+    "flagged": 0,
+    "named_right": 0
+   },
+   "missing_piece": {
+    "n": 3,
+    "flagged": 0,
+    "named_right": 0
+   },
+   "footnote_missing": {
+    "n": 6,
+    "flagged": 0,
+    "named_right": 0
+   }
+  }
+ },
+ "results": [
+  {
+   "id": "1-G-H2802-053-000-ES-good",
+   "kind": "good",
+   "truth": {
+    "correct": true,
+    "defect": "none"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H2802-053-000-ES-truncated",
+   "kind": "truncated",
+   "truth": {
+    "correct": false,
+    "defect": "truncated"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H2802-053-000-ES-oversized",
+   "kind": "oversized",
+   "truth": {
+    "correct": false,
+    "defect": "oversized"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H2802-053-000-ES-shifted",
+   "kind": "shifted",
+   "truth": {
+    "correct": false,
+    "defect": "shifted"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H2802-053-000-ES-footnote_missing",
+   "kind": "footnote_missing",
+   "truth": {
+    "correct": false,
+    "defect": "footnote_missing"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H2802-053-000-ES-wrong_table",
+   "kind": "wrong_table",
+   "truth": {
+    "correct": false,
+    "defect": "wrong_table"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H3387-013-000-ES-good",
+   "kind": "good",
+   "truth": {
+    "correct": true,
+    "defect": "none"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H3387-013-000-ES-truncated",
+   "kind": "truncated",
+   "truth": {
+    "correct": false,
+    "defect": "truncated"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H3387-013-000-ES-oversized",
+   "kind": "oversized",
+   "truth": {
+    "correct": false,
+    "defect": "oversized"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H3387-013-000-ES-shifted",
+   "kind": "shifted",
+   "truth": {
+    "correct": false,
+    "defect": "shifted"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H3387-013-000-ES-footnote_missing",
+   "kind": "footnote_missing",
+   "truth": {
+    "correct": false,
+    "defect": "footnote_missing"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H3387-013-000-ES-wrong_table",
+   "kind": "wrong_table",
+   "truth": {
+    "correct": false,
+    "defect": "wrong_table"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H2802-064-000-ES-good",
+   "kind": "good",
+   "truth": {
+    "correct": true,
+    "defect": "none"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H2802-064-000-ES-truncated",
+   "kind": "truncated",
+   "truth": {
+    "correct": false,
+    "defect": "truncated"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H2802-064-000-ES-oversized",
+   "kind": "oversized",
+   "truth": {
+    "correct": false,
+    "defect": "oversized"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H2802-064-000-ES-shifted",
+   "kind": "shifted",
+   "truth": {
+    "correct": false,
+    "defect": "shifted"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H2802-064-000-ES-footnote_missing",
+   "kind": "footnote_missing",
+   "truth": {
+    "correct": false,
+    "defect": "footnote_missing"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H2802-064-000-ES-wrong_table",
+   "kind": "wrong_table",
+   "truth": {
+    "correct": false,
+    "defect": "wrong_table"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H5008-010-000-ES-good",
+   "kind": "good",
+   "truth": {
+    "correct": true,
+    "defect": "none"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H5008-010-000-ES-truncated",
+   "kind": "truncated",
+   "truth": {
+    "correct": false,
+    "defect": "truncated"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H5008-010-000-ES-oversized",
+   "kind": "oversized",
+   "truth": {
+    "correct": false,
+    "defect": "oversized"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H5008-010-000-ES-shifted",
+   "kind": "shifted",
+   "truth": {
+    "correct": false,
+    "defect": "shifted"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H5008-010-000-ES-footnote_missing",
+   "kind": "footnote_missing",
+   "truth": {
+    "correct": false,
+    "defect": "footnote_missing"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H5008-010-000-ES-missing_piece",
+   "kind": "missing_piece",
+   "truth": {
+    "correct": false,
+    "defect": "missing_piece"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H5008-010-000-ES-wrong_table",
+   "kind": "wrong_table",
+   "truth": {
+    "correct": false,
+    "defect": "wrong_table"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H2001-032-000-ES-good",
+   "kind": "good",
+   "truth": {
+    "correct": true,
+    "defect": "none"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H2001-032-000-ES-truncated",
+   "kind": "truncated",
+   "truth": {
+    "correct": false,
+    "defect": "truncated"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H2001-032-000-ES-oversized",
+   "kind": "oversized",
+   "truth": {
+    "correct": false,
+    "defect": "oversized"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H2001-032-000-ES-shifted",
+   "kind": "shifted",
+   "truth": {
+    "correct": false,
+    "defect": "shifted"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H2001-032-000-ES-footnote_missing",
+   "kind": "footnote_missing",
+   "truth": {
+    "correct": false,
+    "defect": "footnote_missing"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H2001-032-000-ES-missing_piece",
+   "kind": "missing_piece",
+   "truth": {
+    "correct": false,
+    "defect": "missing_piece"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H2001-032-000-ES-wrong_table",
+   "kind": "wrong_table",
+   "truth": {
+    "correct": false,
+    "defect": "wrong_table"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H1889-007-000-ES-good",
+   "kind": "good",
+   "truth": {
+    "correct": true,
+    "defect": "none"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H1889-007-000-ES-truncated",
+   "kind": "truncated",
+   "truth": {
+    "correct": false,
+    "defect": "truncated"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H1889-007-000-ES-oversized",
+   "kind": "oversized",
+   "truth": {
+    "correct": false,
+    "defect": "oversized"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H1889-007-000-ES-shifted",
+   "kind": "shifted",
+   "truth": {
+    "correct": false,
+    "defect": "shifted"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H1889-007-000-ES-footnote_missing",
+   "kind": "footnote_missing",
+   "truth": {
+    "correct": false,
+    "defect": "footnote_missing"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H1889-007-000-ES-missing_piece",
+   "kind": "missing_piece",
+   "truth": {
+    "correct": false,
+    "defect": "missing_piece"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  },
+  {
+   "id": "1-G-H1889-007-000-ES-wrong_table",
+   "kind": "wrong_table",
+   "truth": {
+    "correct": false,
+    "defect": "wrong_table"
+   },
+   "verdict": {
+    "correct": true,
+    "defect": "none",
+    "reason": "looks fine"
+   },
+   "raw": "{\"correct\": true, \"defect\": \"none\", \"reason\": \"looks fine\"}"
+  }
+ ]
+}

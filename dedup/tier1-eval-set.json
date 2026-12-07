@@ -1,0 +1,1489 @@
+{
+  "at": "2026-12-05T12:45:05-08:00",
+  "count": 80,
+  "queries": [
+    {
+      "id": "plan-01",
+      "category": "exact_plan_id",
+      "query": "2025 Hawaii Medicaid H2406-051 benefits copay deductible",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2025/enrollmentkit/en/2025-HI-EK-H2406-051-000-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2025/enrollmentkit/en/2025-HI-EK-H2406-051-000-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "HI",
+        "plan_id": "H2406-051",
+        "year": "2025",
+        "group": "group-02-forms-single-column-text"
+      },
+      "expect_filters": {
+        "plan_id": "H2406-051",
+        "state": "HI",
+        "year": "2025"
+      },
+      "notes": ""
+    },
+    {
+      "id": "plan-02",
+      "category": "exact_plan_id",
+      "query": "2026 Alabama D-SNP H0432-009 benefits copay deductible",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AL-EG-H0432-009-000-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AL-EG-H0432-009-000-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "D-SNP",
+        "state": "AL",
+        "plan_id": "H0432-009",
+        "year": "2026",
+        "group": "group-05-evidence-of-coverage-single-column-text"
+      },
+      "expect_filters": {
+        "plan_id": "H0432-009",
+        "state": "AL",
+        "year": "2026"
+      },
+      "notes": ""
+    },
+    {
+      "id": "plan-03",
+      "category": "exact_plan_id",
+      "query": "2026 Alabama D-SNP H0432-013 benefits copay deductible",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AL-EG-H0432-013-000-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AL-EG-H0432-013-000-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "D-SNP",
+        "state": "AL",
+        "plan_id": "H0432-013",
+        "year": "2026",
+        "group": "group-05-evidence-of-coverage-single-column-text"
+      },
+      "expect_filters": {
+        "plan_id": "H0432-013",
+        "state": "AL",
+        "year": "2026"
+      },
+      "notes": ""
+    },
+    {
+      "id": "plan-04",
+      "category": "exact_plan_id",
+      "query": "2026 Alabama D-SNP H1889-009 benefits copay deductible",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AL-EG-H1889-009-000-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AL-EG-H1889-009-000-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "D-SNP",
+        "state": "AL",
+        "plan_id": "H1889-009",
+        "year": "2026",
+        "group": "group-05-evidence-of-coverage-single-column-text"
+      },
+      "expect_filters": {
+        "plan_id": "H1889-009",
+        "state": "AL",
+        "year": "2026"
+      },
+      "notes": ""
+    },
+    {
+      "id": "plan-05",
+      "category": "exact_plan_id",
+      "query": "2026 Alabama D-SNP H2802-044 benefits copay deductible",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AL-EG-H2802-044-000-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AL-EG-H2802-044-000-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "D-SNP",
+        "state": "AL",
+        "plan_id": "H2802-044",
+        "year": "2026",
+        "group": "group-05-evidence-of-coverage-single-column-text"
+      },
+      "expect_filters": {
+        "plan_id": "H2802-044",
+        "state": "AL",
+        "year": "2026"
+      },
+      "notes": ""
+    },
+    {
+      "id": "plan-06",
+      "category": "exact_plan_id",
+      "query": "2026 Alabama D-SNP H2802-064 benefits copay deductible",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AL-EG-H2802-064-000-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AL-EG-H2802-064-000-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "D-SNP",
+        "state": "AL",
+        "plan_id": "H2802-064",
+        "year": "2026",
+        "group": "group-05-evidence-of-coverage-single-column-text"
+      },
+      "expect_filters": {
+        "plan_id": "H2802-064",
+        "state": "AL",
+        "year": "2026"
+      },
+      "notes": ""
+    },
+    {
+      "id": "plan-07",
+      "category": "exact_plan_id",
+      "query": "2026 Arkansas D-SNP H2001-034 benefits copay deductible",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AR-EG-H2001-034-000-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AR-EG-H2001-034-000-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "D-SNP",
+        "state": "AR",
+        "plan_id": "H2001-034",
+        "year": "2026",
+        "group": "group-05-evidence-of-coverage-single-column-text"
+      },
+      "expect_filters": {
+        "plan_id": "H2001-034",
+        "state": "AR",
+        "year": "2026"
+      },
+      "notes": ""
+    },
+    {
+      "id": "plan-08",
+      "category": "exact_plan_id",
+      "query": "2026 Arkansas D-SNP H2001-035 benefits copay deductible",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AR-EG-H2001-035-000-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AR-EG-H2001-035-000-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "D-SNP",
+        "state": "AR",
+        "plan_id": "H2001-035",
+        "year": "2026",
+        "group": "group-05-evidence-of-coverage-single-column-text"
+      },
+      "expect_filters": {
+        "plan_id": "H2001-035",
+        "state": "AR",
+        "year": "2026"
+      },
+      "notes": ""
+    },
+    {
+      "id": "plan-09",
+      "category": "exact_plan_id",
+      "query": "2026 Arkansas D-SNP H2001-065 benefits copay deductible",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AR-EG-H2001-065-000-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AR-EG-H2001-065-000-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "D-SNP",
+        "state": "AR",
+        "plan_id": "H2001-065",
+        "year": "2026",
+        "group": "group-05-evidence-of-coverage-single-column-text"
+      },
+      "expect_filters": {
+        "plan_id": "H2001-065",
+        "state": "AR",
+        "year": "2026"
+      },
+      "notes": ""
+    },
+    {
+      "id": "plan-10",
+      "category": "exact_plan_id",
+      "query": "2026 Arizona D-SNP H0321-002 benefits copay deductible",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AZ-EG-H0321-002-000-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AZ-EG-H0321-002-000-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "D-SNP",
+        "state": "AZ",
+        "plan_id": "H0321-002",
+        "year": "2026",
+        "group": "group-05-evidence-of-coverage-single-column-text"
+      },
+      "expect_filters": {
+        "plan_id": "H0321-002",
+        "state": "AZ",
+        "year": "2026"
+      },
+      "notes": ""
+    },
+    {
+      "id": "plan-11",
+      "category": "exact_plan_id",
+      "query": "2026 Arizona D-SNP H0321-004 benefits copay deductible",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AZ-EG-H0321-004-000-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AZ-EG-H0321-004-000-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "D-SNP",
+        "state": "AZ",
+        "plan_id": "H0321-004",
+        "year": "2026",
+        "group": "group-05-evidence-of-coverage-single-column-text"
+      },
+      "expect_filters": {
+        "plan_id": "H0321-004",
+        "state": "AZ",
+        "year": "2026"
+      },
+      "notes": ""
+    },
+    {
+      "id": "plan-12",
+      "category": "exact_plan_id",
+      "query": "2026 Colorado D-SNP H0624-001 benefits copay deductible",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-CO-EG-H0624-001-000-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-CO-EG-H0624-001-000-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "D-SNP",
+        "state": "CO",
+        "plan_id": "H0624-001",
+        "year": "2026",
+        "group": "group-05-evidence-of-coverage-single-column-text"
+      },
+      "expect_filters": {
+        "plan_id": "H0624-001",
+        "state": "CO",
+        "year": "2026"
+      },
+      "notes": ""
+    },
+    {
+      "id": "plan-13",
+      "category": "exact_plan_id",
+      "query": "2026 Colorado D-SNP H0624-006 benefits copay deductible",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-CO-EG-H0624-006-000-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-CO-EG-H0624-006-000-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "D-SNP",
+        "state": "CO",
+        "plan_id": "H0624-006",
+        "year": "2026",
+        "group": "group-05-evidence-of-coverage-single-column-text"
+      },
+      "expect_filters": {
+        "plan_id": "H0624-006",
+        "state": "CO",
+        "year": "2026"
+      },
+      "notes": ""
+    },
+    {
+      "id": "plan-14",
+      "category": "exact_plan_id",
+      "query": "2026 Colorado D-SNP H2001-052 benefits copay deductible",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-CO-EG-H2001-052-000-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-CO-EG-H2001-052-000-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "D-SNP",
+        "state": "CO",
+        "plan_id": "H2001-052",
+        "year": "2026",
+        "group": "group-05-evidence-of-coverage-single-column-text"
+      },
+      "expect_filters": {
+        "plan_id": "H2001-052",
+        "state": "CO",
+        "year": "2026"
+      },
+      "notes": ""
+    },
+    {
+      "id": "plan-15",
+      "category": "exact_plan_id",
+      "query": "2026 Colorado D-SNP H2001-053 benefits copay deductible",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-CO-EG-H2001-053-000-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-CO-EG-H2001-053-000-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "D-SNP",
+        "state": "CO",
+        "plan_id": "H2001-053",
+        "year": "2026",
+        "group": "group-05-evidence-of-coverage-single-column-text"
+      },
+      "expect_filters": {
+        "plan_id": "H2001-053",
+        "state": "CO",
+        "year": "2026"
+      },
+      "notes": ""
+    },
+    {
+      "id": "plan-16",
+      "category": "exact_plan_id",
+      "query": "2026 Connecticut D-SNP H2001-031 benefits copay deductible",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-CT-EG-H2001-031-000-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-CT-EG-H2001-031-000-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "D-SNP",
+        "state": "CT",
+        "plan_id": "H2001-031",
+        "year": "2026",
+        "group": "group-05-evidence-of-coverage-single-column-text"
+      },
+      "expect_filters": {
+        "plan_id": "H2001-031",
+        "state": "CT",
+        "year": "2026"
+      },
+      "notes": ""
+    },
+    {
+      "id": "plan-17",
+      "category": "exact_plan_id",
+      "query": "2026 Connecticut D-SNP H2001-062 benefits copay deductible",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-CT-EG-H2001-062-000-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-CT-EG-H2001-062-000-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "D-SNP",
+        "state": "CT",
+        "plan_id": "H2001-062",
+        "year": "2026",
+        "group": "group-05-evidence-of-coverage-single-column-text"
+      },
+      "expect_filters": {
+        "plan_id": "H2001-062",
+        "state": "CT",
+        "year": "2026"
+      },
+      "notes": ""
+    },
+    {
+      "id": "plan-18",
+      "category": "exact_plan_id",
+      "query": "2026 Connecticut D-SNP H2001-066 benefits copay deductible",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-CT-EG-H2001-066-000-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-CT-EG-H2001-066-000-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "D-SNP",
+        "state": "CT",
+        "plan_id": "H2001-066",
+        "year": "2026",
+        "group": "group-10-evidence-of-coverage-eg-h-two-column-text"
+      },
+      "expect_filters": {
+        "plan_id": "H2001-066",
+        "state": "CT",
+        "year": "2026"
+      },
+      "notes": ""
+    },
+    {
+      "id": "medicaid-01",
+      "category": "state_medicaid",
+      "query": "Florida Medicaid Community Plan Medicaid Disclaimer FL LTC",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/campaigns/sect1557/Medicaid_Disclaimer_FL-LTC.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/campaigns/sect1557/Medicaid_Disclaimer_FL-LTC.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "FL",
+        "plan_id": "",
+        "year": "",
+        "group": "group-02-forms-single-column-text"
+      },
+      "expect_filters": {
+        "state": "FL"
+      },
+      "notes": "forms single column text"
+    },
+    {
+      "id": "medicaid-02",
+      "category": "state_medicaid",
+      "query": "2025 Hawaii Medicaid Community Plan 2025 HI EK H2406 051 000 EN",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2025/enrollmentkit/en/2025-HI-EK-H2406-051-000-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2025/enrollmentkit/en/2025-HI-EK-H2406-051-000-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "HI",
+        "plan_id": "H2406-051",
+        "year": "2025",
+        "group": "group-02-forms-single-column-text"
+      },
+      "expect_filters": {
+        "state": "HI",
+        "year": "2025"
+      },
+      "notes": "forms single column text"
+    },
+    {
+      "id": "medicaid-03",
+      "category": "state_medicaid",
+      "query": "New Mexico Medicaid Community Plan NM Traditional Healing Reimbursement VAS",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/NM-Traditional-Healing-Reimbursement-VAS.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/NM-Traditional-Healing-Reimbursement-VAS.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "NM",
+        "plan_id": "",
+        "year": "",
+        "group": "group-02-forms-single-column-text"
+      },
+      "expect_filters": {
+        "state": "NM"
+      },
+      "notes": "forms single column text"
+    },
+    {
+      "id": "medicaid-04",
+      "category": "state_medicaid",
+      "query": "New York Medicaid Community Plan NY Medicaid Children Family Support Services 01012020",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/NY-Medicaid-Children-Family-Support-Services-01012020.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/NY-Medicaid-Children-Family-Support-Services-01012020.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "NY",
+        "plan_id": "",
+        "year": "",
+        "group": "group-11-summary-benefits-plan-documents-single-column-text"
+      },
+      "expect_filters": {
+        "state": "NY"
+      },
+      "notes": "summary benefits plan documents single column text"
+    },
+    {
+      "id": "medicaid-05",
+      "category": "state_medicaid",
+      "query": "Pennsylvania Medicaid Community Plan PA Chip Application ES",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/PA_Chip_Application_ES.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/PA_Chip_Application_ES.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "PA",
+        "plan_id": "",
+        "year": "",
+        "group": "group-11-summary-benefits-plan-documents-single-column-text"
+      },
+      "expect_filters": {
+        "state": "PA"
+      },
+      "notes": "summary benefits plan documents single column text"
+    },
+    {
+      "id": "medicaid-06",
+      "category": "state_medicaid",
+      "query": "Rhode Island Medicaid Community Plan RI Medicaid ANOC EN",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI-Medicaid-ANOC-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI-Medicaid-ANOC-EN.pdf",
+      "cluster_key": "exact/group-11-summary-benefits-plan-documents-single-column-text/1",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "RI",
+        "plan_id": "",
+        "year": "",
+        "group": "group-11-summary-benefits-plan-documents-single-column-text"
+      },
+      "expect_filters": {
+        "state": "RI"
+      },
+      "notes": "summary benefits plan documents single column text"
+    },
+    {
+      "id": "medicaid-07",
+      "category": "state_medicaid",
+      "query": "Texas Medicaid Community Plan TX Zika Benefit Notice",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/TX_Zika_Benefit_Notice.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/TX_Zika_Benefit_Notice.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "TX",
+        "plan_id": "",
+        "year": "",
+        "group": "group-11-summary-benefits-plan-documents-single-column-text"
+      },
+      "expect_filters": {
+        "state": "TX"
+      },
+      "notes": "summary benefits plan documents single column text"
+    },
+    {
+      "id": "medicaid-08",
+      "category": "state_medicaid",
+      "query": "Virginia Medicaid Community Plan VA Cardinal Care Enhanced Benefits EN bf469f55a7",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/VA-Cardinal-Care-Enhanced-Benefits-EN-bf469f55a7.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/VA-Cardinal-Care-Enhanced-Benefits-EN-bf469f55a7.pdf",
+      "cluster_key": "exact/group-15-summary-benefits-plan-documents-two-column-text/1",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "VA",
+        "plan_id": "",
+        "year": "",
+        "group": "group-15-summary-benefits-plan-documents-two-column-text"
+      },
+      "expect_filters": {
+        "state": "VA"
+      },
+      "notes": "summary benefits plan documents two column text"
+    },
+    {
+      "id": "medicaid-09",
+      "category": "state_medicaid",
+      "query": "Arizona Medicaid Community Plan AZ Citizenship Fact Sheet",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/AZ-Citizenship-Fact-Sheet.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/AZ-Citizenship-Fact-Sheet.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "AZ",
+        "plan_id": "",
+        "year": "",
+        "group": "group-16-other-uhc-two-column-text"
+      },
+      "expect_filters": {
+        "state": "AZ"
+      },
+      "notes": "other uhc two column text"
+    },
+    {
+      "id": "medicaid-10",
+      "category": "state_medicaid",
+      "query": "Mississippi Medicaid Community Plan MS ER Diversion MSCAN bf469f55a7",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/MS-ER-Diversion-MSCAN-bf469f55a7.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/MS-ER-Diversion-MSCAN-bf469f55a7.pdf",
+      "cluster_key": "exact/group-16-other-uhc-two-column-text/2",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "MS",
+        "plan_id": "",
+        "year": "",
+        "group": "group-16-other-uhc-two-column-text"
+      },
+      "expect_filters": {
+        "state": "MS"
+      },
+      "notes": "other uhc two column text"
+    },
+    {
+      "id": "medicaid-11",
+      "category": "state_medicaid",
+      "query": "Washington Medicaid Community Plan WA Appeals Griev Proces",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/faq/WA-Appeals-Griev-Proces.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/faq/WA-Appeals-Griev-Proces.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "WA",
+        "plan_id": "",
+        "year": "",
+        "group": "group-06-guides-how-to-single-column-text"
+      },
+      "expect_filters": {
+        "state": "WA"
+      },
+      "notes": "guides how to single column text"
+    },
+    {
+      "id": "medicaid-12",
+      "category": "state_medicaid",
+      "query": "New Jersey Medicaid Community Plan NJ essex smiles",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-essex-smiles.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-essex-smiles.pdf",
+      "cluster_key": "exact/group-16-other-uhc-two-column-text/1",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "NJ",
+        "plan_id": "",
+        "year": "",
+        "group": "group-16-other-uhc-two-column-text"
+      },
+      "expect_filters": {
+        "state": "NJ"
+      },
+      "notes": "other uhc two column text"
+    },
+    {
+      "id": "medicaid-13",
+      "category": "state_medicaid",
+      "query": "Maryland Medicaid Community Plan MD PDL",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/MD-PDL/MD-PDL.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/MD-PDL/MD-PDL.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "MD",
+        "plan_id": "",
+        "year": "",
+        "group": "group-18-drug-list-formulary-single-column-text"
+      },
+      "expect_filters": {
+        "state": "MD"
+      },
+      "notes": "drug list formulary single column text"
+    },
+    {
+      "id": "medicaid-14",
+      "category": "state_medicaid",
+      "query": "Nebraska Medicaid Community Plan NE PDL",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/NE-PDL/NE-PDL.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/NE-PDL/NE-PDL.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "NE",
+        "plan_id": "",
+        "year": "",
+        "group": "group-18-drug-list-formulary-single-column-text"
+      },
+      "expect_filters": {
+        "state": "NE"
+      },
+      "notes": "drug list formulary single column text"
+    },
+    {
+      "id": "medicaid-15",
+      "category": "state_medicaid",
+      "query": "Colorado Medicaid Community Plan CO PDL",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/co/CO-PDL.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/co/CO-PDL.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "CO",
+        "plan_id": "",
+        "year": "",
+        "group": "group-18-drug-list-formulary-single-column-text"
+      },
+      "expect_filters": {
+        "state": "CO"
+      },
+      "notes": "drug list formulary single column text"
+    },
+    {
+      "id": "medicaid-16",
+      "category": "state_medicaid",
+      "query": "Indiana Medicaid Community Plan IN Drug Reimbursement Form EN",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/dmr/IN-Drug-Reimbursement-Form-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/dmr/IN-Drug-Reimbursement-Form-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "IN",
+        "plan_id": "",
+        "year": "",
+        "group": "group-02-forms-single-column-text"
+      },
+      "expect_filters": {
+        "state": "IN"
+      },
+      "notes": "forms single column text"
+    },
+    {
+      "id": "dup-cluster-01",
+      "category": "duplicate_cluster_member",
+      "query": "SafeTrip 3309 Pre Sale",
+      "target_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/3309_Pre-Sale.pdf",
+      "canonical_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9203_Pre-Sale.pdf",
+      "cluster_key": "exact/group-01-pre-sale-material/1",
+      "target_meta": {
+        "program": "SafeTrip",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-01-pre-sale-material"
+      },
+      "expect_filters": {},
+      "notes": "signal=tables; shorter (16p) -> canonical longest (42p)"
+    },
+    {
+      "id": "dup-cluster-02",
+      "category": "duplicate_cluster_member",
+      "query": "SafeTrip 9806 Pre Sale",
+      "target_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9806_Pre-Sale.pdf",
+      "canonical_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4006v2_Pre-sale.pdf",
+      "cluster_key": "exact/group-01-pre-sale-material/2",
+      "target_meta": {
+        "program": "SafeTrip",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-01-pre-sale-material"
+      },
+      "expect_filters": {},
+      "notes": "signal=tables; shorter (19p) -> canonical longest (21p)"
+    },
+    {
+      "id": "dup-cluster-03",
+      "category": "duplicate_cluster_member",
+      "query": "SafeTrip 4009v2 Pre Sale",
+      "target_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4009v2_Pre-Sale.pdf",
+      "canonical_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5009_Pre-Sale.pdf",
+      "cluster_key": "exact/group-01-pre-sale-material/3",
+      "target_meta": {
+        "program": "SafeTrip",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-01-pre-sale-material"
+      },
+      "expect_filters": {},
+      "notes": "signal=tables; shorter (18p) -> canonical longest (22p)"
+    },
+    {
+      "id": "dup-cluster-04",
+      "category": "duplicate_cluster_member",
+      "query": "SafeTrip 9006 Pre Sale",
+      "target_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9006_Pre-Sale.pdf",
+      "canonical_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5006_Pre-Sale.pdf",
+      "cluster_key": "exact/group-01-pre-sale-material/4",
+      "target_meta": {
+        "program": "SafeTrip",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-01-pre-sale-material"
+      },
+      "expect_filters": {},
+      "notes": "signal=tables; shorter (21p) -> canonical longest (23p)"
+    },
+    {
+      "id": "dup-cluster-05",
+      "category": "duplicate_cluster_member",
+      "query": "SafeTrip 3303 Pre Sale",
+      "target_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/3303_Pre-Sale.pdf",
+      "canonical_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9209_Pre-Sale.pdf",
+      "cluster_key": "exact/group-01-pre-sale-material/5",
+      "target_meta": {
+        "program": "SafeTrip",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-01-pre-sale-material"
+      },
+      "expect_filters": {},
+      "notes": "signal=tables; shorter (25p) -> canonical longest (35p)"
+    },
+    {
+      "id": "dup-cluster-06",
+      "category": "duplicate_cluster_member",
+      "query": "SafeTrip 9403 Pre Sale",
+      "target_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9403_Pre-Sale.pdf",
+      "canonical_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5003_Pre-Sale.pdf",
+      "cluster_key": "exact/group-01-pre-sale-material/6",
+      "target_meta": {
+        "program": "SafeTrip",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-01-pre-sale-material"
+      },
+      "expect_filters": {},
+      "notes": "signal=tables; shorter (26p) -> canonical longest (30p)"
+    },
+    {
+      "id": "dup-cluster-07",
+      "category": "duplicate_cluster_member",
+      "query": "SafeTrip 9603 Pre Sale",
+      "target_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9603_Pre-Sale.pdf",
+      "canonical_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4003v2_Pre-sale.pdf",
+      "cluster_key": "exact/group-01-pre-sale-material/7",
+      "target_meta": {
+        "program": "SafeTrip",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-01-pre-sale-material"
+      },
+      "expect_filters": {},
+      "notes": "signal=tables; shorter (25p) -> canonical longest (25p)"
+    },
+    {
+      "id": "dup-cluster-08",
+      "category": "duplicate_cluster_member",
+      "query": "SafeTrip 7006 Pre sale",
+      "target_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/7006_Pre-sale.pdf",
+      "canonical_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/7003_Pre-sale.pdf",
+      "cluster_key": "exact/group-01-pre-sale-material/8",
+      "target_meta": {
+        "program": "SafeTrip",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-01-pre-sale-material"
+      },
+      "expect_filters": {},
+      "notes": "signal=tables; shorter (29p) -> canonical longest (36p)"
+    },
+    {
+      "id": "dup-cluster-09",
+      "category": "duplicate_cluster_member",
+      "query": "SafeTrip 9309 Pre Sale",
+      "target_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9309_Pre-Sale.pdf",
+      "canonical_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9809_Pre-Sale.pdf",
+      "cluster_key": "exact/group-01-pre-sale-material/9",
+      "target_meta": {
+        "program": "SafeTrip",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-01-pre-sale-material"
+      },
+      "expect_filters": {},
+      "notes": "signal=tables; shorter (16p) -> canonical longest (17p)"
+    },
+    {
+      "id": "dup-cluster-10",
+      "category": "duplicate_cluster_member",
+      "query": "Medicare Disenrollment Form PFFS",
+      "target_path": "pdfs/www.uhc.com/medicare/content/dam/shared/documents/Disenrollment_Form_PFFS.pdf",
+      "canonical_path": "pdfs/www.aarpmedicareplans.com/content/dam/shared/documents/Disenrollment_Form_PFFS.pdf",
+      "cluster_key": "exact/group-02-forms-single-column-text/1",
+      "target_meta": {
+        "program": "Medicare",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-02-forms-single-column-text"
+      },
+      "expect_filters": {},
+      "notes": "signal=shingles; shorter (6p) -> canonical longest (6p)"
+    },
+    {
+      "id": "dup-cluster-11",
+      "category": "duplicate_cluster_member",
+      "query": "Medicaid 2011 SocialSecurityNumberPrivacy TN",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-SocialSecurityNumberPrivacy-TN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-SocialSecurityNumberPrivacy-NJ.pdf",
+      "cluster_key": "exact/group-02-forms-single-column-text/10",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-02-forms-single-column-text"
+      },
+      "expect_filters": {},
+      "notes": "signal=shingles; shorter (1p) -> canonical longest (1p)"
+    },
+    {
+      "id": "dup-cluster-12",
+      "category": "duplicate_cluster_member",
+      "query": "New Jersey Medicaid NJ Flu FAQs EN",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NJ-Flu-FAQs-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/Flu-FAQs-EN.pdf",
+      "cluster_key": "exact/group-02-forms-single-column-text/11",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "NJ",
+        "plan_id": "",
+        "year": "",
+        "group": "group-02-forms-single-column-text"
+      },
+      "expect_filters": {},
+      "notes": "signal=shingles; shorter (2p) -> canonical longest (2p)"
+    },
+    {
+      "id": "dup-cluster-13",
+      "category": "duplicate_cluster_member",
+      "query": "Indiana Medicaid IN PathWays Get the Right Care EN",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-PathWays-Get-the-Right-Care-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-HCC-PathWays-Get-the-Right-Care-EN.pdf",
+      "cluster_key": "exact/group-02-forms-single-column-text/12",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "IN",
+        "plan_id": "",
+        "year": "",
+        "group": "group-02-forms-single-column-text"
+      },
+      "expect_filters": {},
+      "notes": "signal=shingles; shorter (1p) -> canonical longest (1p)"
+    },
+    {
+      "id": "dup-cluster-14",
+      "category": "duplicate_cluster_member",
+      "query": "Indiana Medicaid IN PathWays Get the Right Care ES",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-PathWays-Get-the-Right-Care-ES.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-HCC-PathWays-Get-the-Right-Care-ES.pdf",
+      "cluster_key": "exact/group-02-forms-single-column-text/13",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "IN",
+        "plan_id": "",
+        "year": "",
+        "group": "group-02-forms-single-column-text"
+      },
+      "expect_filters": {},
+      "notes": "signal=shingles; shorter (1p) -> canonical longest (1p)"
+    },
+    {
+      "id": "dup-cluster-15",
+      "category": "duplicate_cluster_member",
+      "query": "Michigan Medicaid MI Medicaid DentalGuide",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/MI_Medicaid_DentalGuide.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/MI_Medicaid_DentalGuide-bf469f55a7.pdf",
+      "cluster_key": "exact/group-02-forms-single-column-text/14",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "MI",
+        "plan_id": "",
+        "year": "",
+        "group": "group-02-forms-single-column-text"
+      },
+      "expect_filters": {},
+      "notes": "signal=shingles+tables; shorter (9p) -> canonical longest (9p)"
+    },
+    {
+      "id": "dup-cluster-16",
+      "category": "duplicate_cluster_member",
+      "query": "Colorado Medicaid CO Drug Reimbursement Form",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-Drug-Reimbursement-Form.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NM-Pharmacy-Direct-Reimbursement-Form.pdf",
+      "cluster_key": "exact/group-02-forms-single-column-text/15",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "CO",
+        "plan_id": "",
+        "year": "",
+        "group": "group-02-forms-single-column-text"
+      },
+      "expect_filters": {},
+      "notes": "signal=tables; shorter (3p) -> canonical longest (6p)"
+    },
+    {
+      "id": "neardup-01",
+      "category": "near_dup_near_dup_shingles",
+      "query": "SafeTrip 9203 Pre Sale",
+      "target_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9203_Pre-Sale.pdf",
+      "canonical_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9203_Pre-Sale.pdf",
+      "cluster_key": "exact/group-01-pre-sale-material/1",
+      "target_meta": {
+        "program": "SafeTrip",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-01-pre-sale-material"
+      },
+      "expect_filters": {},
+      "notes": "label=near_dup_shingles, max_j=0.893, max_c=0.984"
+    },
+    {
+      "id": "neardup-02",
+      "category": "near_dup_near_dup_shingles",
+      "query": "SafeTrip 4006v2 Pre sale",
+      "target_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4006v2_Pre-sale.pdf",
+      "canonical_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4006v2_Pre-sale.pdf",
+      "cluster_key": "exact/group-01-pre-sale-material/2",
+      "target_meta": {
+        "program": "SafeTrip",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-01-pre-sale-material"
+      },
+      "expect_filters": {},
+      "notes": "label=near_dup_shingles, max_j=0.847, max_c=0.923"
+    },
+    {
+      "id": "neardup-03",
+      "category": "near_dup_near_dup_shingles",
+      "query": "SafeTrip 5009 Pre Sale",
+      "target_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5009_Pre-Sale.pdf",
+      "canonical_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5009_Pre-Sale.pdf",
+      "cluster_key": "exact/group-01-pre-sale-material/3",
+      "target_meta": {
+        "program": "SafeTrip",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-01-pre-sale-material"
+      },
+      "expect_filters": {},
+      "notes": "label=near_dup_shingles, max_j=0.835, max_c=0.987"
+    },
+    {
+      "id": "neardup-04",
+      "category": "near_dup_near_dup_shingles",
+      "query": "SafeTrip 5006 Pre Sale",
+      "target_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5006_Pre-Sale.pdf",
+      "canonical_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5006_Pre-Sale.pdf",
+      "cluster_key": "exact/group-01-pre-sale-material/4",
+      "target_meta": {
+        "program": "SafeTrip",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-01-pre-sale-material"
+      },
+      "expect_filters": {},
+      "notes": "label=near_dup_shingles, max_j=0.858, max_c=0.989"
+    },
+    {
+      "id": "neardup-05",
+      "category": "near_dup_near_dup_shingles",
+      "query": "SafeTrip 9209 Pre Sale",
+      "target_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9209_Pre-Sale.pdf",
+      "canonical_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9209_Pre-Sale.pdf",
+      "cluster_key": "exact/group-01-pre-sale-material/5",
+      "target_meta": {
+        "program": "SafeTrip",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-01-pre-sale-material"
+      },
+      "expect_filters": {},
+      "notes": "label=near_dup_shingles, max_j=0.711, max_c=0.967"
+    },
+    {
+      "id": "neardup-06",
+      "category": "near_dup_near_dup_shingles",
+      "query": "SafeTrip 5003 Pre Sale",
+      "target_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5003_Pre-Sale.pdf",
+      "canonical_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/5003_Pre-Sale.pdf",
+      "cluster_key": "exact/group-01-pre-sale-material/6",
+      "target_meta": {
+        "program": "SafeTrip",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-01-pre-sale-material"
+      },
+      "expect_filters": {},
+      "notes": "label=near_dup_shingles, max_j=0.889, max_c=0.99"
+    },
+    {
+      "id": "neardup-07",
+      "category": "near_dup_near_dup_shingles",
+      "query": "SafeTrip 4003v2 Pre sale",
+      "target_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4003v2_Pre-sale.pdf",
+      "canonical_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/4003v2_Pre-sale.pdf",
+      "cluster_key": "exact/group-01-pre-sale-material/7",
+      "target_meta": {
+        "program": "SafeTrip",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-01-pre-sale-material"
+      },
+      "expect_filters": {},
+      "notes": "label=near_dup_shingles, max_j=0.892, max_c=0.946"
+    },
+    {
+      "id": "neardup-08",
+      "category": "near_dup_near_dup_shingles",
+      "query": "SafeTrip 7003 Pre sale",
+      "target_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/7003_Pre-sale.pdf",
+      "canonical_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/7003_Pre-sale.pdf",
+      "cluster_key": "exact/group-01-pre-sale-material/8",
+      "target_meta": {
+        "program": "SafeTrip",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-01-pre-sale-material"
+      },
+      "expect_filters": {},
+      "notes": "label=near_dup_shingles, max_j=0.81, max_c=0.97"
+    },
+    {
+      "id": "neardup-09",
+      "category": "near_dup_near_dup_shingles",
+      "query": "SafeTrip 9809 Pre Sale",
+      "target_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9809_Pre-Sale.pdf",
+      "canonical_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9809_Pre-Sale.pdf",
+      "cluster_key": "exact/group-01-pre-sale-material/9",
+      "target_meta": {
+        "program": "SafeTrip",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-01-pre-sale-material"
+      },
+      "expect_filters": {},
+      "notes": "label=near_dup_shingles, max_j=0.834, max_c=0.927"
+    },
+    {
+      "id": "neardup-10",
+      "category": "near_dup_partial_overlap",
+      "query": "New Mexico Medicaid NM Pharmacy Direct Reimbursement Form",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NM-Pharmacy-Direct-Reimbursement-Form.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NM-Pharmacy-Direct-Reimbursement-Form.pdf",
+      "cluster_key": "exact/group-02-forms-single-column-text/15",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "NM",
+        "plan_id": "",
+        "year": "",
+        "group": "group-02-forms-single-column-text"
+      },
+      "expect_filters": {},
+      "notes": "label=partial_overlap, max_j=0.392, max_c=0.808"
+    },
+    {
+      "id": "neardup-11",
+      "category": "near_dup_partial_overlap",
+      "query": "New York Medicaid NY CommunityPlan Member Notification PCP Referral Letter EN",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-CommunityPlan-Member-Notification-PCP_Referral-Letter-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-CommunityPlan-Member-Notification-PCP_Referral-Letter-EN.pdf",
+      "cluster_key": "exact/group-02-forms-single-column-text/17",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "NY",
+        "plan_id": "",
+        "year": "",
+        "group": "group-02-forms-single-column-text"
+      },
+      "expect_filters": {},
+      "notes": "label=partial_overlap, max_j=0.549, max_c=0.715"
+    },
+    {
+      "id": "neardup-12",
+      "category": "near_dup_near_dup_shingles",
+      "query": "Other pharmacy surest adv essential ppaca prevent med list sept26",
+      "target_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-surest-adv-essential-ppaca-prevent-med-list-sept26.pdf",
+      "canonical_path": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-surest-adv-essential-ppaca-prevent-med-list-sept26.pdf",
+      "cluster_key": "exact/group-03-other-uhc-single-column-text/4",
+      "target_meta": {
+        "program": "Other",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-03-other-uhc-single-column-text"
+      },
+      "expect_filters": {},
+      "notes": "label=near_dup_shingles, max_j=0.892, max_c=0.943"
+    },
+    {
+      "id": "content-01",
+      "category": "first3_content_no_filename",
+      "query": "levels of unmet behavioral health needs among people of all ages CDC",
+      "target_path": "pdfs/bhw.hrsa.gov/sites/default/files/bureau-health-workforce/data-research/Behavioral-Health-Workforce-Brief-2025.pdf",
+      "canonical_path": "pdfs/bhw.hrsa.gov/sites/default/files/bureau-health-workforce/data-research/Behavioral-Health-Workforce-Brief-2025.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Other",
+        "state": "",
+        "plan_id": "",
+        "year": "2025",
+        "group": "group-09-studies-reports-articles-single-column-text"
+      },
+      "expect_filters": {},
+      "notes": "pages=21, layout=single-column text"
+    },
+    {
+      "id": "content-02",
+      "category": "first3_content_no_filename",
+      "query": "TRIMESTER PROGRESS PROFIT The R O I of Caregiving Benefits Benefits and",
+      "target_path": "pdfs/go.vivvi.com/hubfs/The-R.O.I.-of-Caregiving-Benefits_WhitePaper_Vivvi_The-Fifth-Trimester_2024.pdf",
+      "canonical_path": "pdfs/go.vivvi.com/hubfs/The-R.O.I.-of-Caregiving-Benefits_WhitePaper_Vivvi_The-Fifth-Trimester_2024.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Other",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-11-summary-benefits-plan-documents-single-column-text"
+      },
+      "expect_filters": {},
+      "notes": "pages=14, layout=single-column text"
+    },
+    {
+      "id": "content-03",
+      "category": "first3_content_no_filename",
+      "query": "Introduction Expenditures on hospital care in the United States increased by 11",
+      "target_path": "pdfs/hcup-us.ahrq.gov/reports/statbriefs/sb311-ED-visit-costs-2021.pdf",
+      "canonical_path": "pdfs/hcup-us.ahrq.gov/reports/statbriefs/sb311-ED-visit-costs-2021.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Other",
+        "state": "",
+        "plan_id": "",
+        "year": "2021",
+        "group": "group-19-studies-reports-articles-two-column-text"
+      },
+      "expect_filters": {},
+      "notes": "pages=13, layout=two-column text"
+    },
+    {
+      "id": "content-04",
+      "category": "first3_content_no_filename",
+      "query": "of the Health Care Cost Institute HCCI I am pleased to present",
+      "target_path": "pdfs/healthcostinstitute.org/wp-content/uploads/images/pdfs/HCCI_2022_Health_Care_Cost_and_Utilization_Report.pdf",
+      "canonical_path": "pdfs/healthcostinstitute.org/wp-content/uploads/images/pdfs/HCCI_2022_Health_Care_Cost_and_Utilization_Report.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Other",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-19-studies-reports-articles-two-column-text"
+      },
+      "expect_filters": {},
+      "notes": "pages=29, layout=two-column text"
+    },
+    {
+      "id": "content-05",
+      "category": "first3_content_no_filename",
+      "query": "Analysis of Doula Care from a Public Health Framework By Ariel Eastburn",
+      "target_path": "pdfs/healthlaw.org/wp-content/uploads/2024/01/2024-01-22-BixbyNHeLP-Cost-Benefit-Analysis-of-Doula-Care.pdf",
+      "canonical_path": "pdfs/healthlaw.org/wp-content/uploads/2024/01/2024-01-22-BixbyNHeLP-Cost-Benefit-Analysis-of-Doula-Care.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Other",
+        "state": "",
+        "plan_id": "",
+        "year": "2024",
+        "group": "group-11-summary-benefits-plan-documents-single-column-text"
+      },
+      "expect_filters": {},
+      "notes": "pages=16, layout=single-column text"
+    },
+    {
+      "id": "content-06",
+      "category": "first3_content_no_filename",
+      "query": "AUTHORS Foluso Agboola MBBS MPH Senior Vice President of Research Institute for",
+      "target_path": "pdfs/icer.org/wp-content/uploads/2025/10/ICER_2025_Launch-Price-and-Access-Final-Report_For-Publication.pdf",
+      "canonical_path": "pdfs/icer.org/wp-content/uploads/2025/10/ICER_2025_Launch-Price-and-Access-Final-Report_For-Publication.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Other",
+        "state": "",
+        "plan_id": "",
+        "year": "2025",
+        "group": "group-09-studies-reports-articles-single-column-text"
+      },
+      "expect_filters": {},
+      "notes": "pages=118, layout=single-column text"
+    },
+    {
+      "id": "content-07",
+      "category": "first3_content_no_filename",
+      "query": "Workforce C Nicole Mason PhD Jeff Hayes PhD A new national survey",
+      "target_path": "pdfs/iwpr.org/wp-content/uploads/2022/03/The-Pandemic-Effect_Survey-Brief_FINAL.pdf",
+      "canonical_path": "pdfs/iwpr.org/wp-content/uploads/2022/03/The-Pandemic-Effect_Survey-Brief_FINAL.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Other",
+        "state": "",
+        "plan_id": "",
+        "year": "2022",
+        "group": "group-09-studies-reports-articles-single-column-text"
+      },
+      "expect_filters": {},
+      "notes": "pages=9, layout=single-column text"
+    },
+    {
+      "id": "content-08",
+      "category": "first3_content_no_filename",
+      "query": "to Comprehensive Pain Therapies 2021 Edition P O Box 850 Rocklin CA",
+      "target_path": "pdfs/med.stanford.edu/content/dam/sm/pain/documents/ACPA-Stanford-Resource-Guide-to-Chronic-Pain-Management-2021-Edition-4-18-21-.pdf",
+      "canonical_path": "pdfs/med.stanford.edu/content/dam/sm/pain/documents/ACPA-Stanford-Resource-Guide-to-Chronic-Pain-Management-2021-Edition-4-18-21-.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Other",
+        "state": "",
+        "plan_id": "",
+        "year": "2021",
+        "group": "group-06-guides-how-to-single-column-text"
+      },
+      "expect_filters": {},
+      "notes": "pages=212, layout=single-column text"
+    },
+    {
+      "id": "content-09",
+      "category": "first3_content_no_filename",
+      "query": "Gap How to Improve Lives and Economies for All I N S",
+      "target_path": "pdfs/reports.weforum.org/docs/WEF_Blueprint_to_Close_the_Women%E2%80%99s_Health_Gap_2025.pdf",
+      "canonical_path": "pdfs/reports.weforum.org/docs/WEF_Blueprint_to_Close_the_Women%E2%80%99s_Health_Gap_2025.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Other",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-09-studies-reports-articles-single-column-text"
+      },
+      "expect_filters": {},
+      "notes": "pages=62, layout=single-column text"
+    },
+    {
+      "id": "content-10",
+      "category": "first3_content_no_filename",
+      "query": "Amira Mouna August 2021 Table of Contents SECTION Page Executive Summary 1",
+      "target_path": "pdfs/themengesgroup.com/wp-content/uploads/2022/06/medicaid_expansion_impacts_report_menges_group_august_2021_final.pdf",
+      "canonical_path": "pdfs/themengesgroup.com/wp-content/uploads/2022/06/medicaid_expansion_impacts_report_menges_group_august_2021_final.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "",
+        "plan_id": "",
+        "year": "2022",
+        "group": "group-19-studies-reports-articles-two-column-text"
+      },
+      "expect_filters": {},
+      "notes": "pages=28, layout=two-column text"
+    },
+    {
+      "id": "content-11",
+      "category": "first3_content_no_filename",
+      "query": "is not a product of a systematic review Readers are encouraged to",
+      "target_path": "pdfs/www.aaos.org/globalassets/about/bylaws-library/information-statements/1040-obesity-and-musculoskeletal-care.pdf",
+      "canonical_path": "pdfs/www.aaos.org/globalassets/about/bylaws-library/information-statements/1040-obesity-and-musculoskeletal-care.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Other",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-02-forms-single-column-text"
+      },
+      "expect_filters": {},
+      "notes": "pages=10, layout=single-column text"
+    },
+    {
+      "id": "content-12",
+      "category": "first3_content_no_filename",
+      "query": "Reference Manual of Pediatric Dentistry Chicago IL American Academy of Pediatric Dentistry",
+      "target_path": "pdfs/www.aapd.org/globalassets/media/policies_guidelines/bp_adoleshealth.pdf",
+      "canonical_path": "pdfs/www.aapd.org/globalassets/media/policies_guidelines/bp_adoleshealth.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Other",
+        "state": "",
+        "plan_id": "",
+        "year": "",
+        "group": "group-17-guides-how-to-two-column-text"
+      },
+      "expect_filters": {},
+      "notes": "pages=12, layout=two-column text"
+    },
+    {
+      "id": "year-01",
+      "category": "year_disambiguation",
+      "query": "2026 Arizona Medicaid AZ ABD Newsletter Spring 2026 EN",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/spring/AZ-ABD-Newsletter-Spring-2026-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/spring/AZ-ABD-Newsletter-Spring-2026-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "AZ",
+        "plan_id": "",
+        "year": "2026",
+        "group": "group-24-newsletter-two-column-text"
+      },
+      "expect_filters": {
+        "state": "AZ",
+        "year": "2026"
+      },
+      "notes": "hard negative exists in 2025: AZ-ABD-Newsletter-Fall-2025-ES"
+    },
+    {
+      "id": "year-02",
+      "category": "year_disambiguation",
+      "query": "2026 Florida Medicaid FL Medicaid Newsletter Spring 2026 EN",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/spring/FL-Medicaid-Newsletter-Spring-2026-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/spring/FL-Medicaid-Newsletter-Spring-2026-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "FL",
+        "plan_id": "",
+        "year": "2026",
+        "group": "group-24-newsletter-two-column-text"
+      },
+      "expect_filters": {
+        "state": "FL",
+        "year": "2026"
+      },
+      "notes": "hard negative exists in 2025: FL-Medicaid-Newsletter-Spring-2025-CRE"
+    },
+    {
+      "id": "year-03",
+      "category": "year_disambiguation",
+      "query": "2026 Hawaii Medicaid HI Medicaid Newsletter Spring 2026 CHI",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/spring/HI-Medicaid-Newsletter-Spring-2026-CHI.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/spring/HI-Medicaid-Newsletter-Spring-2026-CHI.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "HI",
+        "plan_id": "",
+        "year": "2026",
+        "group": "group-24-newsletter-two-column-text"
+      },
+      "expect_filters": {
+        "state": "HI",
+        "year": "2026"
+      },
+      "notes": "hard negative exists in 2025: 2025-HI-EK-H2406-051-000-EN"
+    },
+    {
+      "id": "year-04",
+      "category": "year_disambiguation",
+      "query": "2026 Indiana Medicaid IN 2026 03 04 PathWays HERO Council Minutes",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-2026-03-04-PathWays-HERO-Council-Minutes.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-2026-03-04-PathWays-HERO-Council-Minutes.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "IN",
+        "plan_id": "",
+        "year": "2026",
+        "group": "group-02-forms-single-column-text"
+      },
+      "expect_filters": {
+        "state": "IN",
+        "year": "2026"
+      },
+      "notes": "hard negative exists in 2025: IN-ABD-Newsletter-Fall-2025-EN"
+    },
+    {
+      "id": "year-05",
+      "category": "year_disambiguation",
+      "query": "2026 Kansas Medicaid KS ABD Newsletter Spring 2026 EN",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/spring/KS-ABD-Newsletter-Spring-2026-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/spring/KS-ABD-Newsletter-Spring-2026-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "KS",
+        "plan_id": "",
+        "year": "2026",
+        "group": "group-24-newsletter-two-column-text"
+      },
+      "expect_filters": {
+        "state": "KS",
+        "year": "2026"
+      },
+      "notes": "hard negative exists in 2025: KS-ABD-Newsletter-Fall-2025-EN"
+    },
+    {
+      "id": "year-06",
+      "category": "year_disambiguation",
+      "query": "2026 Kentucky Medicaid KY Medicaid Newsletter Spring 2026 EN",
+      "target_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/spring/KY-Medicaid-Newsletter-Spring-2026-EN.pdf",
+      "canonical_path": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/spring/KY-Medicaid-Newsletter-Spring-2026-EN.pdf",
+      "cluster_key": "",
+      "target_meta": {
+        "program": "Medicaid",
+        "state": "KY",
+        "plan_id": "",
+        "year": "2026",
+        "group": "group-24-newsletter-two-column-text"
+      },
+      "expect_filters": {
+        "state": "KY",
+        "year": "2026"
+      },
+      "notes": "hard negative exists in 2025: KY-Medicaid-Newsletter-Spring-2025-EN"
+    }
+  ]
+}

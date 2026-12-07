@@ -1,0 +1,176 @@
+{
+  "at": "2026-12-05T12:11:08-08:00",
+  "groups_evaluated": 17,
+  "total_pdfs_scanned": 974,
+  "total_pdfs_skipped_dup": 60,
+  "total_logical_tables": 6833,
+  "total_table_dups_collapsed": 3008,
+  "total_quarantined": 452,
+  "total_chunks_accepted": 3967,
+  "est_tokens_p50": 403,
+  "est_tokens_p95": 938,
+  "drop_reasons": {
+    "dup_table_exact": 3008,
+    "dup_pdf_shorter_in_cluster": 373,
+    "too_small_grid": 298,
+    "empty_table": 90,
+    "too_small_text": 33,
+    "low_density": 29,
+    "no_context_anchor": 2
+  },
+  "by_group": {
+    "group-01-pre-sale-material": {
+      "pdfs_scanned": 49,
+      "pdfs_skipped_dup": 16,
+      "logical_tables": 23,
+      "table_dups_collapsed": 14,
+      "quarantined": 0,
+      "chunks_accepted": 9,
+      "chunks_with_heading": 6
+    },
+    "group-02-forms-single-column-text": {
+      "pdfs_scanned": 94,
+      "pdfs_skipped_dup": 3,
+      "logical_tables": 191,
+      "table_dups_collapsed": 4,
+      "quarantined": 4,
+      "chunks_accepted": 189,
+      "chunks_with_heading": 103
+    },
+    "group-03-other-uhc-single-column-text": {
+      "pdfs_scanned": 38,
+      "pdfs_skipped_dup": 3,
+      "logical_tables": 64,
+      "table_dups_collapsed": 19,
+      "quarantined": 0,
+      "chunks_accepted": 73,
+      "chunks_with_heading": 44
+    },
+    "group-04-sample-medical-policy-single-column-text": {
+      "pdfs_scanned": 42,
+      "pdfs_skipped_dup": 0,
+      "logical_tables": 257,
+      "table_dups_collapsed": 9,
+      "quarantined": 0,
+      "chunks_accepted": 336,
+      "chunks_with_heading": 108
+    },
+    "group-05-evidence-of-coverage-single-column-text": {
+      "pdfs_scanned": 329,
+      "pdfs_skipped_dup": 7,
+      "logical_tables": 4524,
+      "table_dups_collapsed": 2590,
+      "quarantined": 0,
+      "chunks_accepted": 2171,
+      "chunks_with_heading": 906
+    },
+    "group-06-guides-how-to-single-column-text": {
+      "pdfs_scanned": 65,
+      "pdfs_skipped_dup": 0,
+      "logical_tables": 27,
+      "table_dups_collapsed": 0,
+      "quarantined": 5,
+      "chunks_accepted": 22,
+      "chunks_with_heading": 5
+    },
+    "group-07-notices-letters-addenda-single-column-text": {
+      "pdfs_scanned": 17,
+      "pdfs_skipped_dup": 1,
+      "logical_tables": 5,
+      "table_dups_collapsed": 0,
+      "quarantined": 0,
+      "chunks_accepted": 5,
+      "chunks_with_heading": 3
+    },
+    "group-08-flyer-brochure-one-pager-single-column-text": {
+      "pdfs_scanned": 33,
+      "pdfs_skipped_dup": 1,
+      "logical_tables": 5,
+      "table_dups_collapsed": 0,
+      "quarantined": 0,
+      "chunks_accepted": 5,
+      "chunks_with_heading": 4
+    },
+    "group-09-studies-reports-articles-single-column-text": {
+      "pdfs_scanned": 45,
+      "pdfs_skipped_dup": 1,
+      "logical_tables": 254,
+      "table_dups_collapsed": 1,
+      "quarantined": 186,
+      "chunks_accepted": 75,
+      "chunks_with_heading": 32
+    },
+    "group-10-evidence-of-coverage-eg-h-two-column-text": {
+      "pdfs_scanned": 42,
+      "pdfs_skipped_dup": 1,
+      "logical_tables": 881,
+      "table_dups_collapsed": 331,
+      "quarantined": 227,
+      "chunks_accepted": 326,
+      "chunks_with_heading": 142
+    },
+    "group-11-summary-benefits-plan-documents-single-column-text": {
+      "pdfs_scanned": 30,
+      "pdfs_skipped_dup": 1,
+      "logical_tables": 81,
+      "table_dups_collapsed": 0,
+      "quarantined": 18,
+      "chunks_accepted": 63,
+      "chunks_with_heading": 21
+    },
+    "group-12-other-medicare-single-column-text": {
+      "pdfs_scanned": 5,
+      "pdfs_skipped_dup": 0,
+      "logical_tables": 35,
+      "table_dups_collapsed": 0,
+      "quarantined": 11,
+      "chunks_accepted": 24,
+      "chunks_with_heading": 12
+    },
+    "group-13-other-cdc-two-column-text": {
+      "pdfs_scanned": 6,
+      "pdfs_skipped_dup": 0,
+      "logical_tables": 17,
+      "table_dups_collapsed": 0,
+      "quarantined": 0,
+      "chunks_accepted": 25,
+      "chunks_with_heading": 24
+    },
+    "group-14-member-handbook-getting-started-two-column-text": {
+      "pdfs_scanned": 47,
+      "pdfs_skipped_dup": 0,
+      "logical_tables": 140,
+      "table_dups_collapsed": 7,
+      "quarantined": 0,
+      "chunks_accepted": 160,
+      "chunks_with_heading": 84
+    },
+    "group-15-summary-benefits-plan-documents-two-column-text": {
+      "pdfs_scanned": 18,
+      "pdfs_skipped_dup": 1,
+      "logical_tables": 26,
+      "table_dups_collapsed": 10,
+      "quarantined": 0,
+      "chunks_accepted": 62,
+      "chunks_with_heading": 32
+    },
+    "group-16-other-uhc-two-column-text": {
+      "pdfs_scanned": 89,
+      "pdfs_skipped_dup": 25,
+      "logical_tables": 299,
+      "table_dups_collapsed": 23,
+      "quarantined": 1,
+      "chunks_accepted": 418,
+      "chunks_with_heading": 294
+    },
+    "group-17-guides-how-to-two-column-text": {
+      "pdfs_scanned": 25,
+      "pdfs_skipped_dup": 0,
+      "logical_tables": 4,
+      "table_dups_collapsed": 0,
+      "quarantined": 0,
+      "chunks_accepted": 4,
+      "chunks_with_heading": 3
+    }
+  }
+}

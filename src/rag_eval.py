@@ -38,7 +38,7 @@ POLICIES = (
 # ---------------------------------------------------------------- chunking
 def find_pdfs(root: Path) -> list[Path]:
     return sorted(
-        (p for p in root.rglob("*") if p.is_file() and p.suffix.lower() == ".pdf"),
+        (p for p in root.rglob("*") if p.is_file() and p.suffix.lower() == ".pdf" and p.relative_to(root).parts[:1] != ("quarantine",)),
         key=lambda p: str(p.relative_to(root)).casefold(),
     )
 
