@@ -3,6 +3,7 @@
     bin/py src/quarantine.py list
     bin/py src/quarantine.py add    pdfs/.../X.pdf
     bin/py src/quarantine.py remove pdfs/.../X.pdf
+    bin/py src/quarantine.py timeout pdfs/.../X.pdf 3600   # per-PDF extract_pdf timeout in seconds (default 540)
     bin/py src/quarantine.py split  pdfs/.../X.pdf      # -> quarantine/X/page-0001.pdf, page-0002.pdf, ...
 
 Quarantining does not move the PDF. It adds the path to quarantine.json, which extract.py's task builders read so
@@ -21,6 +22,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 QFILE = ROOT / "quarantine.json"
 QDIR = ROOT / "quarantine"
+TFILE = ROOT / "pdf-timeouts.json"   # source path -> extract_pdf timeout in seconds (default DEFAULT_TIMEOUT)
+DEFAULT_TIMEOUT = 540
 
 
 def _load() -> dict:
@@ -53,6 +56,26 @@ def remove(source: str) -> bool:
     had = d.pop(source, None) is not None
     _save(d)
     return had
+
+
+def timeouts() -> dict[str, int]:
+    return json.loads(TFILE.read_text()) if TFILE.exists() else {}
+
+
+def get_timeout(source: str) -> int | None:
+    """The per-PDF extract_pdf timeout in seconds, or None for the default."""
+    return timeouts().get(source)
+
+
+def set_timeout(source: str, seconds: int | None) -> None:
+    d = timeouts()
+    if seconds is None or seconds <= DEFAULT_TIMEOUT:
+        d.pop(source, None)
+    else:
+        d[source] = int(seconds)
+    with tempfile.NamedTemporaryFile("w", dir=ROOT, delete=False, suffix=".tmp") as f:
+        json.dump(d, f, indent=1, sort_keys=True)
+    Path(f.name).replace(TFILE)
 
 
 def split_dir(source: str) -> Path:
@@ -91,6 +114,8 @@ if __name__ == "__main__":
         add(rest[0], " ".join(rest[1:]))
     elif cmd == "remove":
         print("removed" if remove(rest[0]) else "not quarantined")
+    elif cmd == "timeout":
+        set_timeout(rest[0], int(rest[1]))
     elif cmd == "split":
         print(split_pdf(rest[0], lambda i, n: print(f"{i}/{n}", flush=True)), "pages")
     else:

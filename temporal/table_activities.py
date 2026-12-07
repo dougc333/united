@@ -41,7 +41,7 @@ def extract_pdf(engine: str, task: dict, force: bool, layout_only: bool) -> dict
         text=True,
         capture_output=True,
         cwd=str(TABLE_SRC.parents[1]),
-        timeout=540 if engine == "pymupdf" else 5200,
+        timeout=(task.get("timeout_s") or 540) if engine == "pymupdf" else 5200,
     )
     if proc.returncode != 0:
         err = (proc.stderr or proc.stdout or f"subprocess exited with code {proc.returncode}").strip()
