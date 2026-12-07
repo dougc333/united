@@ -987,7 +987,7 @@ def _failed_entry(r: dict) -> dict:
     return {**r, "group": FAILED_GROUP, "source": rel, "pages": pages,
             "size_mb": round(p.stat().st_size / 1e6, 1) if p.is_file() else None,
             "finished": (folder / "tables.json").exists(), "partial_tables": len(files), "table_pages": table_pages,
-            "quarantined": Q.is_quarantined(rel), "split_dir": str(sd.relative_to(ROOT)),
+            "quarantined": Q.is_quarantined(rel), "timeout_s": Q.get_timeout(rel) or Q.DEFAULT_TIMEOUT, "split_dir": str(sd.relative_to(ROOT)),
             "split_pages": sum(1 for _ in sd.glob("page-*.pdf")) if sd.is_dir() else 0,
             "splitting": bool(proc and proc.poll() is None),
             "split_error": bool(proc and proc.poll() not in (None, 0))}
@@ -1015,6 +1015,18 @@ def failed_pdf_quarantine(body: dict = Body(...)):
     else:
         Q.remove(src)
     return {"ok": True, "quarantined": Q.is_quarantined(src)}
+
+
+@app.put("/api/failed-pdf-timeout")
+def failed_pdf_timeout(body: dict = Body(...)):
+    """{doc, timeout_s}: per-PDF extract_pdf timeout for the next table run (values <= the 540 s default clear the override)."""
+    import quarantine as Q
+    src = _failed_source(body.get("doc", ""))
+    t = int(body.get("timeout_s") or 0)
+    if t < 0 or t > 6 * 3600:
+        raise HTTPException(400, "timeout_s must be 0..21600")
+    Q.set_timeout(src, t)
+    return {"ok": True, "timeout_s": Q.get_timeout(src) or Q.DEFAULT_TIMEOUT}
 
 
 @app.post("/api/failed-pdf-split")

@@ -13,6 +13,7 @@ interface FailedPdf {
   partial_tables: number;
   table_pages: number[];
   quarantined: boolean;
+  timeout_s: number;
   split_dir: string;
   split_pages: number;
   splitting: boolean;
@@ -47,6 +48,8 @@ export default function FailedPdfsPage() {
 
   const setQuarantine = (r: FailedPdf, quarantined: boolean) =>
     apiPut("/api/failed-pdf-quarantine", { doc: r.document_id, quarantined }).then(load).catch((e) => setError(String(e)));
+  const setTimeoutS = (r: FailedPdf, timeout_s: number) =>
+    apiPut("/api/failed-pdf-timeout", { doc: r.document_id, timeout_s }).then(load).catch((e) => setError(String(e)));
   const split = (r: FailedPdf) => {
     if (r.split_pages > 0 && !r.splitting && r.split_pages >= (r.pages ?? 0)) return;
     apiPost("/api/failed-pdf-split", { doc: r.document_id }).then(load).catch((e) => setError(String(e)));
@@ -114,6 +117,19 @@ export default function FailedPdfsPage() {
                 >
                   {r.quarantined ? "Quarantined \u2013 unquarantine" : "Quarantine"}
                 </button>
+                <label className="ml-2 inline-flex items-center gap-1 text-xs text-slate-600" title="extract_pdf timeout for the next table run (default 540 s)">
+                  timeout
+                  <input
+                    key={`${r.document_id}-${r.timeout_s}`}
+                    type="number"
+                    min={540}
+                    step={60}
+                    defaultValue={r.timeout_s}
+                    onBlur={(e) => Number(e.target.value) !== r.timeout_s && setTimeoutS(r, Number(e.target.value))}
+                    className="w-20 rounded border border-slate-300 px-1 py-0.5"
+                  />
+                  s
+                </label>
               </td>
               <td onClick={(e) => e.stopPropagation()}>
                 {r.splitting ? (

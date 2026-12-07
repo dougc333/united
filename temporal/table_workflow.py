@@ -71,7 +71,8 @@ class TableExtractionWorkflow:
                     await workflow.wait_condition(lambda: not self.paused)
                     try:
                         r = await workflow.execute_activity(extract_pdf, args=[eng, t, p.force, p.layout_only],
-                                                            start_to_close_timeout=TIMEOUT[eng], retry_policy=RetryPolicy(maximum_attempts=2))
+                                                            start_to_close_timeout=max(TIMEOUT[eng], timedelta(seconds=t.get("timeout_s", 0) + 120)),
+                                                            retry_policy=RetryPolicy(maximum_attempts=2))
                         s["tables"] += r["tables"]
                         s["errors"] += r["errors"]
                         s["skipped"] += r["skipped"]

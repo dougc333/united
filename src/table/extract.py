@@ -515,6 +515,7 @@ def _tasks_from_group_dirs(group_prefixes: tuple[str, ...] | None, limit: int | 
     """Build extraction tasks directly from group-NN-*/files.txt (works across all 60 groups)."""
     rows: list[dict] = []
     skip = quarantine.quarantined()
+    timeouts = quarantine.timeouts()
     for gdir in sorted(ROOT.glob("group-*")):
         if not gdir.is_dir():
             continue
@@ -526,7 +527,8 @@ def _tasks_from_group_dirs(group_prefixes: tuple[str, ...] | None, limit: int | 
         for line in fl.read_text().splitlines():
             rel = line.strip()
             if rel and rel not in skip and (ROOT / rel).is_file():
-                rows.append({"group": gdir.name, "document_id": Path(rel).stem, "source": rel, "table_pages": None})
+                rows.append({"group": gdir.name, "document_id": Path(rel).stem, "source": rel, "table_pages": None,
+                             **({"timeout_s": timeouts[rel]} if rel in timeouts else {})})
     return rows[:limit] if limit else rows
 
 
