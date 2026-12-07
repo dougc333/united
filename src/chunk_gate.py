@@ -29,22 +29,84 @@ ROOT = Path(__file__).resolve().parents[1]
 EXT = ROOT / "table-extraction" / "pymupdf"
 DEDUP = ROOT / "dedup"
 DUP_CSV = ROOT / "duplicate-groups.csv"
+LAYOUTS_JSON = ROOT / "pdf-layouts.json"
 
 BOILERPLATE_CELL = re.compile(r"^(\s*|[-–—]+|n/?a|none|null)$", re.I)
 TOC_DOTS = re.compile(r"\.{4,}|\s+\d{1,3}\s*$")
 GENERIC_COL = re.compile(r"^(col\s*\d+|column\s*\d+|unnamed.*|\d+)$", re.I)
+CMS_RE = re.compile(r"\b([HSRE]\d{4})[-_](\d{3})(?:[-_](\d{3}))?\b", re.I)
+YEAR_RE = re.compile(r"\b(202[0-9])\b")
+STATE_RE = re.compile(
+    r"(?:^|[-_/])(AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC|PR)(?:[-_/]|$)"
+)
 
 
-def load_non_canonical_pdfs() -> set[str]:
-    """Return relative PDF paths marked non-canonical in duplicate-groups.csv."""
+def extract_routing_meta(source_path: str) -> dict:
+    """Extract optional routing metadata (None when absent) plus scope ('plan' | 'state' | 'general')."""
+    pl = source_path.lower()
+    m_cms = CMS_RE.search(source_path)
+    plan_id = f"{m_cms.group(1).upper()}-{m_cms.group(2)}" if m_cms else None
+    m_st = STATE_RE.search(source_path)
+    state = m_st.group(1) if m_st else None
+    m_yr = YEAR_RE.search(source_path)
+    year = m_yr.group(1) if m_yr else None
+    if any(k in pl for k in ("dsnp", "d-snp", "dual-complete", "dualcomplete", "eg-h")):
+        program = "D-SNP"
+    elif any(k in pl for k in ("medicaid", "community-plan", "communityplan", "chip", "kancare", "tenncare")):
+        program = "Medicaid"
+    elif "safetrip" in pl:
+        program = "SafeTrip"
+    elif any(k in pl for k in ("medicare", "mapd", "eoc", "anoc", "part-d", "pdp")) or plan_id:
+        program = "Medicare"
+    else:
+        program = None
+    scope = "plan" if plan_id else ("state" if state else "general")
+    return {"program": program, "state": state, "plan_id": plan_id, "year": year, "scope": scope}
+
+
+def load_duplicate_clusters() -> tuple[set[str], dict[str, dict]]:
+    """For each duplicate group in duplicate-groups.csv, keep the LONGEST PDF (by page count)
+    for indexing/chunking and mark the rest as skipped, while returning cluster browse metadata
+    keyed by the winning longest PDF's relative path."""
     drop: set[str] = set()
+    by_winner: dict[str, dict] = {}
     if not DUP_CSV.exists():
-        return drop
+        return drop, by_winner
+
+    page_counts: dict[str, int] = {}
+    if LAYOUTS_JSON.exists():
+        for r in json.loads(LAYOUTS_JSON.read_text(encoding="utf-8")):
+            if r.get("path"):
+                page_counts[r["path"]] = int(r.get("pages") or 0)
+
+    clusters: dict[tuple[str, str], dict] = {}
     with DUP_CSV.open(encoding="utf-8", newline="") as f:
         for r in csv.DictReader(f):
-            if r.get("is_canonical") == "False" and r.get("path"):
-                drop.add(r["path"].strip())
-    return drop
+            p = (r.get("path") or "").strip()
+            if not p:
+                continue
+            key = (r["group"].strip(), r["dup_id"].strip())
+            c = clusters.setdefault(key, {"group": key[0], "dup_id": key[1], "signals": r.get("signals", ""), "members": []})
+            c["members"].append({"path": p, "pages": page_counts.get(p, 0), "orig_canonical": r.get("is_canonical") == "True"})
+
+    for c in clusters.values():
+        members = c["members"]
+        # Pick longest page-count PDF (tie-break: original canonical flag, then deterministic path)
+        winner = max(members, key=lambda m: (m["pages"], 1 if m["orig_canonical"] else 0, m["path"]))
+        wpath = winner["path"]
+        for m in members:
+            if m["path"] != wpath:
+                drop.add(m["path"])
+        by_winner[wpath] = {
+            "key": f"exact/{c['group']}/{c['dup_id']}",
+            "group": c["group"],
+            "dup_id": c["dup_id"],
+            "signals": c["signals"],
+            "canonical_path": wpath,
+            "canonical_pages": winner["pages"],
+            "members": [{"path": m["path"], "pages": m["pages"]} for m in sorted(members, key=lambda x: (-x["pages"], x["path"]))],
+        }
+    return drop, by_winner
 
 
 def norm_cell(s: object) -> str:
@@ -198,7 +260,7 @@ def parse_group_arg(spec: str) -> set[str]:
 
 
 def run_gate(group_prefixes: set[str] | None, max_rows_per_chunk: int) -> dict:
-    non_canonical = load_non_canonical_pdfs()
+    non_canonical, winner_clusters = load_duplicate_clusters()
     seen_hashes: dict[str, dict] = {}
     accepted_chunks: list[dict] = []
     quarantine: list[dict] = []
@@ -225,10 +287,13 @@ def run_gate(group_prefixes: set[str] | None, max_rows_per_chunk: int) -> dict:
         for pdf_dir in sorted(p for p in gdir.iterdir() if p.is_dir()):
             gs["pdfs_scanned"] += 1
             ltabs = logical_tables(pdf_dir)
-            if ltabs and ltabs[0]["source"] in non_canonical:
+            src_path = ltabs[0]["source"] if ltabs else ""
+            if src_path and src_path in non_canonical:
                 gs["pdfs_skipped_dup"] += 1
-                reasons["dup_pdf_non_canonical"] += len(ltabs)
+                reasons["dup_pdf_shorter_in_cluster"] += len(ltabs)
                 continue
+            dup_cluster = winner_clusters.get(src_path)
+            routing_meta = extract_routing_meta(src_path)
 
             for t in ltabs:
                 gs["logical_tables"] += 1
@@ -280,6 +345,7 @@ def run_gate(group_prefixes: set[str] | None, max_rows_per_chunk: int) -> dict:
                         "group": gdir.name,
                         "pdf": pdf_dir.name,
                         "source": t["source"],
+                        **routing_meta,
                         "file": t["file"],
                         "kind": t["kind"],
                         "pages": t["pages"],
@@ -288,6 +354,7 @@ def run_gate(group_prefixes: set[str] | None, max_rows_per_chunk: int) -> dict:
                         "has_footnote": bool(t["footnote"]),
                         "est_tokens": est_tokens,
                         "also_in": [],
+                        "dup_cluster": dup_cluster,
                         "text": text,
                     }
                     if first_chunk_rec is None:

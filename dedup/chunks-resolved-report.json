@@ -1,0 +1,294 @@
+{
+  "at": "2026-12-05T10:53:53-08:00",
+  "before_chunks": 4178,
+  "after_chunks": 3467,
+  "near_dup_clusters": 181,
+  "near_dup_chunks_collapsed": 711,
+  "reduction_pct": 17.0,
+  "total_sources_preserved": 7211,
+  "est_tokens_p50": 397,
+  "est_tokens_p95": 831,
+  "jaccard_min": 0.75,
+  "contain_min": 0.85,
+  "top_merges": [
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-AL-EG-H0432-009-000-EN/m0024-0025-3#part1",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 66,
+      "extra_rows_added": 119,
+      "total_sources": 71
+    },
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-MI-EG-H2001-039-000-EN/p0012-t0#part1",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 32,
+      "extra_rows_added": 27,
+      "total_sources": 36
+    },
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-CT-EG-H2001-066-000-ES/m0014-0015-2#part1",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 24,
+      "extra_rows_added": 23,
+      "total_sources": 28
+    },
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-CT-EG-H2001-031-000-ES/m0014-0015-2#part2",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 24,
+      "extra_rows_added": 1,
+      "total_sources": 25
+    },
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-IN-EG-H2385-001-000-ES/m0016-0019-2#part2",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 19,
+      "extra_rows_added": 24,
+      "total_sources": 28
+    },
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-CT-EG-H2001-031-000-EN/p0015-t0#part1",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 19,
+      "extra_rows_added": 20,
+      "total_sources": 24
+    },
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-IN-EG-H2385-001-000-ES/m0016-0019-2#part1",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 17,
+      "extra_rows_added": 17,
+      "total_sources": 36
+    },
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-AR-EG-H2001-034-000-EN/m0004-0005-0#part1",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 16,
+      "extra_rows_added": 53,
+      "total_sources": 142
+    },
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-WI-EG-H5253-024-000-EN/m0016-0017-3#part1",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 15,
+      "extra_rows_added": 25,
+      "total_sources": 32
+    },
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-CT-EG-H2001-031-000-EN/p0018-t0#part1",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 12,
+      "extra_rows_added": 7,
+      "total_sources": 31
+    },
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-CO-EG-H0624-001-000-EN/p0012-t0#part1",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 12,
+      "extra_rows_added": 35,
+      "total_sources": 22
+    },
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-OK-EG-H5322-031-000-EN/m0005-0006-0#part1",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 12,
+      "extra_rows_added": 11,
+      "total_sources": 22
+    },
+    {
+      "chunk_id": "group-03-other-uhc-single-column-text/pharmacy-uhc-NY-advantage-essential-ppaca-preventive-med-list-may-2026/p0004-t0#part1",
+      "group": "group-03-other-uhc-single-column-text",
+      "near_dup_merged": 11,
+      "extra_rows_added": 12,
+      "total_sources": 17
+    },
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-AR-EG-H2001-034-000-EN/p0011-t0#part1",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 11,
+      "extra_rows_added": 11,
+      "total_sources": 15
+    },
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-AL-EG-H1889-009-000-EN/m0009-0010-2#part1",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 10,
+      "extra_rows_added": 17,
+      "total_sources": 131
+    },
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-MS-EG-H5008-011-000-ES/p0023-t0#part1",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 10,
+      "extra_rows_added": 7,
+      "total_sources": 33
+    },
+    {
+      "chunk_id": "group-03-other-uhc-single-column-text/pharmacy-uhc-NY-traditional-access-enhanced-ppaca-preventive-med-list-may-2026/p0003-t0#part1",
+      "group": "group-03-other-uhc-single-column-text",
+      "near_dup_merged": 10,
+      "extra_rows_added": 6,
+      "total_sources": 15
+    },
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-GA-EG-H2406-052-000-EN/m0004-0006-0#part1",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 10,
+      "extra_rows_added": 18,
+      "total_sources": 13
+    },
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-GA-EG-H2406-052-000-ES/m0006-0008-0#part1",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 10,
+      "extra_rows_added": 11,
+      "total_sources": 13
+    },
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-CT-EG-H2001-031-000-EN/m0011-0012-2#part1",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 10,
+      "extra_rows_added": 15,
+      "total_sources": 12
+    },
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-TX-EG-H0609-052-000-ES/m0005-0006-0#part1",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 9,
+      "extra_rows_added": 11,
+      "total_sources": 13
+    },
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-NY-EG-H3387-014-002-EN/m0012-0014-1#part2",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 9,
+      "extra_rows_added": 6,
+      "total_sources": 10
+    },
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-OH-EG-H5253-059-000-EN/m0015-0016-2#part1",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 8,
+      "extra_rows_added": 2,
+      "total_sources": 98
+    },
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-MI-EG-H2247-003-000-EN/m0004-0005-0#part1",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 8,
+      "extra_rows_added": 18,
+      "total_sources": 12
+    },
+    {
+      "chunk_id": "group-05-evidence-of-coverage-single-column-text/2026-IN-EG-H2385-001-000-ES/p0013-t0#part1",
+      "group": "group-05-evidence-of-coverage-single-column-text",
+      "near_dup_merged": 8,
+      "extra_rows_added": 8,
+      "total_sources": 10
+    }
+  ],
+  "by_group": {
+    "group-01-pre-sale-material": {
+      "before_chunks": 8,
+      "after_chunks": 4,
+      "near_dups_collapsed": 4,
+      "total_sources": 22
+    },
+    "group-02-forms-single-column-text": {
+      "before_chunks": 189,
+      "after_chunks": 182,
+      "near_dups_collapsed": 8,
+      "total_sources": 563
+    },
+    "group-03-other-uhc-single-column-text": {
+      "before_chunks": 73,
+      "after_chunks": 43,
+      "near_dups_collapsed": 54,
+      "total_sources": 120
+    },
+    "group-04-sample-medical-policy-single-column-text": {
+      "before_chunks": 336,
+      "after_chunks": 329,
+      "near_dups_collapsed": 7,
+      "total_sources": 345
+    },
+    "group-05-evidence-of-coverage-single-column-text": {
+      "before_chunks": 2171,
+      "after_chunks": 1578,
+      "near_dups_collapsed": 600,
+      "total_sources": 4563
+    },
+    "group-06-guides-how-to-single-column-text": {
+      "before_chunks": 22,
+      "after_chunks": 22,
+      "near_dups_collapsed": 0,
+      "total_sources": 22
+    },
+    "group-07-notices-letters-addenda-single-column-text": {
+      "before_chunks": 5,
+      "after_chunks": 5,
+      "near_dups_collapsed": 0,
+      "total_sources": 5
+    },
+    "group-08-flyer-brochure-one-pager-single-column-text": {
+      "before_chunks": 5,
+      "after_chunks": 5,
+      "near_dups_collapsed": 0,
+      "total_sources": 5
+    },
+    "group-09-studies-reports-articles-single-column-text": {
+      "before_chunks": 75,
+      "after_chunks": 75,
+      "near_dups_collapsed": 0,
+      "total_sources": 76
+    },
+    "group-10-evidence-of-coverage-eg-h-two-column-text": {
+      "before_chunks": 326,
+      "after_chunks": 307,
+      "near_dups_collapsed": 11,
+      "total_sources": 484
+    },
+    "group-11-summary-benefits-plan-documents-single-column-text": {
+      "before_chunks": 63,
+      "after_chunks": 61,
+      "near_dups_collapsed": 2,
+      "total_sources": 63
+    },
+    "group-12-other-medicare-single-column-text": {
+      "before_chunks": 24,
+      "after_chunks": 24,
+      "near_dups_collapsed": 0,
+      "total_sources": 24
+    },
+    "group-13-other-cdc-two-column-text": {
+      "before_chunks": 25,
+      "after_chunks": 25,
+      "near_dups_collapsed": 0,
+      "total_sources": 25
+    },
+    "group-14-member-handbook-getting-started-two-column-text": {
+      "before_chunks": 220,
+      "after_chunks": 210,
+      "near_dups_collapsed": 10,
+      "total_sources": 230
+    },
+    "group-15-summary-benefits-plan-documents-two-column-text": {
+      "before_chunks": 52,
+      "after_chunks": 43,
+      "near_dups_collapsed": 9,
+      "total_sources": 73
+    },
+    "group-16-other-uhc-two-column-text": {
+      "before_chunks": 580,
+      "after_chunks": 550,
+      "near_dups_collapsed": 6,
+      "total_sources": 587
+    },
+    "group-17-guides-how-to-two-column-text": {
+      "before_chunks": 4,
+      "after_chunks": 4,
+      "near_dups_collapsed": 0,
+      "total_sources": 4
+    }
+  }
+}

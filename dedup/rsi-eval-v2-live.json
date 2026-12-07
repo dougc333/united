@@ -1,0 +1,357 @@
+{
+ "at": "2026-12-05T00:47:27-08:00",
+ "mode": "live_student",
+ "iou_threshold": 0.7,
+ "seconds": 15.59,
+ "summary": {
+  "all": {
+   "pages": 135,
+   "tp": 21,
+   "fp": 25,
+   "fn": 9,
+   "precision": 0.4565,
+   "recall": 0.7,
+   "f1": 0.5526,
+   "mean_iou": 0.977,
+   "exact_page_rate": 0.8222
+  },
+  "dev": {
+   "pages": 95,
+   "tp": 13,
+   "fp": 13,
+   "fn": 6,
+   "precision": 0.5,
+   "recall": 0.6842,
+   "f1": 0.5778,
+   "mean_iou": 0.9742,
+   "exact_page_rate": 0.8421
+  },
+  "holdout": {
+   "pages": 40,
+   "tp": 8,
+   "fp": 12,
+   "fn": 3,
+   "precision": 0.4,
+   "recall": 0.7273,
+   "f1": 0.5161,
+   "mean_iou": 0.9814,
+   "exact_page_rate": 0.775
+  }
+ },
+ "by_layout": {
+  "fillable form": {
+   "pages": 15,
+   "tp": 0,
+   "fp": 2,
+   "fn": 0,
+   "precision": 0.0,
+   "recall": 1.0,
+   "f1": 0.0,
+   "mean_iou": 0.0,
+   "exact_page_rate": 0.8667
+  },
+  "graphic-heavy": {
+   "pages": 21,
+   "tp": 0,
+   "fp": 0,
+   "fn": 2,
+   "precision": 1.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "mean_iou": 0.0,
+   "exact_page_rate": 0.9524
+  },
+  "scanned / image-only": {
+   "pages": 14,
+   "tp": 1,
+   "fp": 2,
+   "fn": 1,
+   "precision": 0.3333,
+   "recall": 0.5,
+   "f1": 0.4,
+   "mean_iou": 0.9406,
+   "exact_page_rate": 0.8571
+  },
+  "single-column text": {
+   "pages": 28,
+   "tp": 12,
+   "fp": 2,
+   "fn": 5,
+   "precision": 0.8571,
+   "recall": 0.7059,
+   "f1": 0.7742,
+   "mean_iou": 0.9895,
+   "exact_page_rate": 0.8571
+  },
+  "table-heavy": {
+   "pages": 25,
+   "tp": 3,
+   "fp": 12,
+   "fn": 0,
+   "precision": 0.2,
+   "recall": 1.0,
+   "f1": 0.3333,
+   "mean_iou": 0.9524,
+   "exact_page_rate": 0.6
+  },
+  "two-column text": {
+   "pages": 32,
+   "tp": 5,
+   "fp": 7,
+   "fn": 1,
+   "precision": 0.4167,
+   "recall": 0.8333,
+   "f1": 0.5556,
+   "mean_iou": 0.9691,
+   "exact_page_rate": 0.8438
+  }
+ },
+ "failures": [
+  {
+   "id": "pdfs/static1.squarespace.com/static/62043c6fe162bf3ffdc5f475/t/643d54e2b57d942b2d6678c0/1681741026795/2023+Sioux+Falls+PIT+Report.pdf|2",
+   "layout": "table-heavy",
+   "split": "dev",
+   "gold_boxes": 0,
+   "pred_boxes": 2,
+   "fp": 2,
+   "fn": 0,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.ey.com/content/dam/ey-unified-site/ey-com/en-us/insights/insurance/documents/ey-limra-workforce-benefits-study-final-2025_page_10.pdf|1",
+   "layout": "table-heavy",
+   "split": "dev",
+   "gold_boxes": 0,
+   "pred_boxes": 1,
+   "fp": 1,
+   "fn": 0,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.mercer.com/assets/us/en_us/shared-assets/local/attachments/pdf-2023-us-health-and-benefits-strategies-for-2024-survey-report.pdf|26",
+   "layout": "two-column text",
+   "split": "holdout",
+   "gold_boxes": 0,
+   "pred_boxes": 3,
+   "fp": 3,
+   "fn": 0,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/images/grandparents-day/Grandfamilies-Guide-ES.pdf|3",
+   "layout": "two-column text",
+   "split": "dev",
+   "gold_boxes": 0,
+   "pred_boxes": 1,
+   "fp": 1,
+   "fn": 0,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2025/enrollmentkit/es/2025-HI-EK-H2406-051-000-ES.pdf|17",
+   "layout": "single-column text",
+   "split": "holdout",
+   "gold_boxes": 2,
+   "pred_boxes": 2,
+   "fp": 2,
+   "fn": 2,
+   "best_iou": 0.639
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AL-EG-H0432-009-000-EN.pdf|19",
+   "layout": "single-column text",
+   "split": "dev",
+   "gold_boxes": 1,
+   "pred_boxes": 0,
+   "fp": 0,
+   "fn": 1,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-CT-EG-H2001-066-000-EN.pdf|17",
+   "layout": "two-column text",
+   "split": "holdout",
+   "gold_boxes": 1,
+   "pred_boxes": 0,
+   "fp": 0,
+   "fn": 1,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/eligibility/MS-Beneficiary-Workshop-2020-Spring-Schedule.pdf|1",
+   "layout": "table-heavy",
+   "split": "holdout",
+   "gold_boxes": 0,
+   "pred_boxes": 1,
+   "fp": 1,
+   "fn": 0,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/AZ-LTC-InNetwork-Dental-Providers-Preventative-General-Dentistry-Child.pdf|1",
+   "layout": "scanned / image-only",
+   "split": "dev",
+   "gold_boxes": 1,
+   "pred_boxes": 1,
+   "fp": 1,
+   "fn": 1,
+   "best_iou": 0.56
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/dmr/ID-Drug-Reimbursement-Form-EN.pdf|2",
+   "layout": "scanned / image-only",
+   "split": "holdout",
+   "gold_boxes": 0,
+   "pred_boxes": 1,
+   "fp": 1,
+   "fn": 0,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-MCD-SCN-Handbook-Addendum-EN.pdf|2",
+   "layout": "table-heavy",
+   "split": "dev",
+   "gold_boxes": 0,
+   "pred_boxes": 1,
+   "fp": 1,
+   "fn": 0,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-PRIME-Annual-Notice-EN.pdf|2",
+   "layout": "table-heavy",
+   "split": "dev",
+   "gold_boxes": 0,
+   "pred_boxes": 1,
+   "fp": 1,
+   "fn": 0,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-Flyer-Annual-Care-Checklist-Male-EN.pdf|1",
+   "layout": "two-column text",
+   "split": "dev",
+   "gold_boxes": 0,
+   "pred_boxes": 2,
+   "fp": 2,
+   "fn": 0,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MS-Severe-Weather-Notice.pdf|1",
+   "layout": "table-heavy",
+   "split": "holdout",
+   "gold_boxes": 0,
+   "pred_boxes": 1,
+   "fp": 1,
+   "fn": 0,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/fmla-absence-mgmt-quick-reference-guide-B2B-%20flier.pdf|1",
+   "layout": "table-heavy",
+   "split": "dev",
+   "gold_boxes": 0,
+   "pred_boxes": 1,
+   "fp": 1,
+   "fn": 0,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Healthier-Weight.pdf|1",
+   "layout": "table-heavy",
+   "split": "holdout",
+   "gold_boxes": 0,
+   "pred_boxes": 2,
+   "fp": 2,
+   "fn": 0,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/IndividualAndFamilies/PDF/PDF-UA_Medication-List_a11y.pdf|1",
+   "layout": "fillable form",
+   "split": "dev",
+   "gold_boxes": 0,
+   "pred_boxes": 1,
+   "fp": 1,
+   "fn": 0,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/IndividualAndFamilies/PDF/PDF-UA_PCP-Medical-Appointment-Checklist_a11y.pdf|1",
+   "layout": "fillable form",
+   "split": "holdout",
+   "gold_boxes": 0,
+   "pred_boxes": 1,
+   "fp": 1,
+   "fn": 0,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-OK.pdf|2",
+   "layout": "graphic-heavy",
+   "split": "dev",
+   "gold_boxes": 2,
+   "pred_boxes": 0,
+   "fp": 0,
+   "fn": 2,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/cost-management-biosimilars-article.pdf|1",
+   "layout": "two-column text",
+   "split": "dev",
+   "gold_boxes": 0,
+   "pred_boxes": 1,
+   "fp": 1,
+   "fn": 0,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/multigenerational-workforces-placemat.pdf|1",
+   "layout": "table-heavy",
+   "split": "dev",
+   "gold_boxes": 0,
+   "pred_boxes": 1,
+   "fp": 1,
+   "fn": 0,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-TX_CONSUMER_CHOICE-IEX-2026.pdf|9",
+   "layout": "single-column text",
+   "split": "dev",
+   "gold_boxes": 1,
+   "pred_boxes": 0,
+   "fp": 0,
+   "fn": 1,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/safetrip/policy-documents/9009_Pre-Sale.pdf|10",
+   "layout": "single-column text",
+   "split": "dev",
+   "gold_boxes": 1,
+   "pred_boxes": 0,
+   "fp": 0,
+   "fn": 1,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.unitedhealthgroup.com/content/dam/UHG/PDF/2026/2026-07-UHG-Prescription-Drugs-Drove-2025-Cost-Increases.pdf|1",
+   "layout": "table-heavy",
+   "split": "holdout",
+   "gold_boxes": 0,
+   "pred_boxes": 1,
+   "fp": 1,
+   "fn": 0,
+   "best_iou": 0.0
+  }
+ ],
+ "gate": {
+  "accepted": true,
+  "delta_dev_f1": 0.1334,
+  "delta_holdout_f1": 0.0399,
+  "reason": "ACCEPT: dev F1 +0.1334, holdout F1 +0.0399"
+ }
+}

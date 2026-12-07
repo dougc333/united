@@ -30,6 +30,7 @@ for _p in (ROOT / "src", ROOT / "src" / "dedup"):
         sys.path.insert(0, str(_p))
 import boxes  # noqa: E402
 import detector_config  # noqa: E402
+import quarantine  # noqa: E402
 MINERU_KIT = os.environ.get("MINERU_KIT") or shutil.which("mineru-kit") or str(Path.home() / ".local/share/uv/tools/mineru/bin/mineru-kit")
 
 
@@ -39,7 +40,8 @@ def safe(name: str) -> str:
 
 
 def tasks(limit: int | None, groups: tuple[str, ...]) -> list[dict]:
-    rows = [r for r in json.loads(SCAN.read_text()) if r["group"][:8] in groups]
+    skip = quarantine.quarantined()
+    rows = [r for r in json.loads(SCAN.read_text()) if r["group"][:8] in groups and r.get("source") not in skip]
     rows.sort(key=lambda r: (r["group"], r["document_id"]))
     return rows[:limit] if limit else rows
 
@@ -512,6 +514,7 @@ def _task_for_pdf(pdf_arg: str) -> dict:
 def _tasks_from_group_dirs(group_prefixes: tuple[str, ...] | None, limit: int | None) -> list[dict]:
     """Build extraction tasks directly from group-NN-*/files.txt (works across all 60 groups)."""
     rows: list[dict] = []
+    skip = quarantine.quarantined()
     for gdir in sorted(ROOT.glob("group-*")):
         if not gdir.is_dir():
             continue
@@ -522,7 +525,7 @@ def _tasks_from_group_dirs(group_prefixes: tuple[str, ...] | None, limit: int | 
             continue
         for line in fl.read_text().splitlines():
             rel = line.strip()
-            if rel and (ROOT / rel).is_file():
+            if rel and rel not in skip and (ROOT / rel).is_file():
                 rows.append({"group": gdir.name, "document_id": Path(rel).stem, "source": rel, "table_pages": None})
     return rows[:limit] if limit else rows
 

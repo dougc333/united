@@ -35,6 +35,25 @@ export interface ExactMember {
   signals: string;
 }
 
+export interface NearDupMemberScore {
+  jaccard: number | null;
+  containment: number | null;
+  label: string;
+  pages: number;
+  text_source: string;
+}
+
+export interface NearDupInfo {
+  label: string;
+  anchor_path: string;
+  anchor_pages: number;
+  max_jaccard: number | null;
+  avg_jaccard: number | null;
+  max_containment: number | null;
+  avg_containment: number | null;
+  members: Record<string, NearDupMemberScore>;
+}
+
 export interface ExactGroup {
   key: string;
   group: string;
@@ -43,6 +62,7 @@ export interface ExactGroup {
   size: number;
   canonical: string;
   members: ExactMember[];
+  near_dup?: NearDupInfo;
 }
 
 export interface SplitMember {

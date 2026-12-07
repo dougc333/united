@@ -1,0 +1,10 @@
+[
+ {"document_id":"CO-RAE-Provider-Directory-EN","failure":"pool crash","detail":"BrokenProcessPool before the 2026-12-07 worker restart"},
+ {"document_id":"NM-Provider-Directory-SW","failure":"pool crash","detail":"BrokenProcessPool before the 2026-12-07 worker restart"},
+ {"document_id":"CO-PRIME-Provider-Directory-EN","failure":"timeout","detail":"extract_pdf exceeded 540 s"},
+ {"document_id":"MS-CAN-Provider-Directory-North-EN","failure":"timeout","detail":"extract_pdf exceeded 540 s"},
+ {"document_id":"NY-EP-Provider-Directory-Richmond","failure":"timeout","detail":"extract_pdf exceeded 540 s (only 320 pages: suspect a slow page)"},
+ {"document_id":"MS-CHIP-Provider-Directory-North-EN","failure":"timeout","detail":"extract_pdf exceeded 540 s"},
+ {"document_id":"NY-Medicaid-Provider-Directory-Upstate-East","failure":"timeout","detail":"extract_pdf exceeded 540 s"},
+ {"document_id":"NY-Wellness4Me-Provider-Directory-Bronx","failure":"timeout","detail":"extract_pdf exceeded 540 s"}
+]

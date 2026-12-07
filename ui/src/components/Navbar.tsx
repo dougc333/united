@@ -1,6 +1,6 @@
 import React from "react";
 
-export type RouteKey = "home" | "review" | "gold" | "duplicates" | "judge" | "workflows";
+export type RouteKey = "home" | "review" | "gold" | "duplicates" | "judge" | "chunks" | "resolved" | "benchmarks" | "workflows" | "failed";
 
 const LINKS: { key: RouteKey; href: string; label: string }[] = [
   { key: "home", href: "#/", label: "Groups" },
@@ -8,7 +8,11 @@ const LINKS: { key: RouteKey; href: string; label: string }[] = [
   { key: "gold", href: "#/gold", label: "Gold Boxes" },
   { key: "duplicates", href: "#/duplicates", label: "Duplicates" },
   { key: "judge", href: "#/judge", label: "Box Judge" },
+  { key: "chunks", href: "#/chunks", label: "Chunks" },
+  { key: "resolved", href: "#/resolved", label: "Resolved" },
+  { key: "benchmarks", href: "#/benchmarks", label: "Benchmarks" },
   { key: "workflows", href: "#/workflows", label: "Workflows" },
+  { key: "failed", href: "#/failed", label: "Failed PDFs" },
 ];
 
 export default function Navbar({ active }: { active: RouteKey }) {

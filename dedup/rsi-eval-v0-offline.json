@@ -1,0 +1,301 @@
+{
+ "at": "2026-12-05T00:38:06-08:00",
+ "mode": "offline_engine_boxes",
+ "iou_threshold": 0.7,
+ "seconds": 0.0,
+ "summary": {
+  "all": {
+   "pages": 135,
+   "tp": 11,
+   "fp": 7,
+   "fn": 19,
+   "precision": 0.6111,
+   "recall": 0.3667,
+   "f1": 0.4583,
+   "mean_iou": 0.9951,
+   "exact_page_rate": 0.8593
+  },
+  "dev": {
+   "pages": 95,
+   "tp": 6,
+   "fp": 2,
+   "fn": 13,
+   "precision": 0.75,
+   "recall": 0.3158,
+   "f1": 0.4444,
+   "mean_iou": 1.0,
+   "exact_page_rate": 0.8737
+  },
+  "holdout": {
+   "pages": 40,
+   "tp": 5,
+   "fp": 5,
+   "fn": 6,
+   "precision": 0.5,
+   "recall": 0.4545,
+   "f1": 0.4762,
+   "mean_iou": 0.9893,
+   "exact_page_rate": 0.825
+  }
+ },
+ "by_layout": {
+  "fillable form": {
+   "pages": 15,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "mean_iou": 0.0,
+   "exact_page_rate": 1.0
+  },
+  "graphic-heavy": {
+   "pages": 21,
+   "tp": 0,
+   "fp": 0,
+   "fn": 2,
+   "precision": 1.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "mean_iou": 0.0,
+   "exact_page_rate": 0.9524
+  },
+  "scanned / image-only": {
+   "pages": 14,
+   "tp": 0,
+   "fp": 0,
+   "fn": 2,
+   "precision": 1.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "mean_iou": 0.0,
+   "exact_page_rate": 0.8571
+  },
+  "single-column text": {
+   "pages": 28,
+   "tp": 11,
+   "fp": 7,
+   "fn": 6,
+   "precision": 0.6111,
+   "recall": 0.6471,
+   "f1": 0.6286,
+   "mean_iou": 0.9951,
+   "exact_page_rate": 0.75
+  },
+  "table-heavy": {
+   "pages": 25,
+   "tp": 0,
+   "fp": 0,
+   "fn": 3,
+   "precision": 1.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "mean_iou": 0.0,
+   "exact_page_rate": 0.88
+  },
+  "two-column text": {
+   "pages": 32,
+   "tp": 0,
+   "fp": 0,
+   "fn": 6,
+   "precision": 1.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "mean_iou": 0.0,
+   "exact_page_rate": 0.8125
+  }
+ },
+ "failures": [
+  {
+   "id": "pdfs/med.stanford.edu/content/dam/sm/pain/documents/ACPA-Stanford-Resource-Guide-to-Chronic-Pain-Management-2021-Edition-4-18-21-.pdf|137",
+   "layout": "single-column text",
+   "split": "dev",
+   "gold_boxes": 1,
+   "pred_boxes": 0,
+   "fp": 0,
+   "fn": 1,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.cdc.gov/pcd/issues/2012/pdf/11_0244.pdf|8",
+   "layout": "two-column text",
+   "split": "holdout",
+   "gold_boxes": 1,
+   "pred_boxes": 0,
+   "fp": 0,
+   "fn": 1,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2025/enrollmentkit/es/2025-HI-EK-H2406-051-000-ES.pdf|17",
+   "layout": "single-column text",
+   "split": "holdout",
+   "gold_boxes": 2,
+   "pred_boxes": 2,
+   "fp": 2,
+   "fn": 2,
+   "best_iou": 0.639
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AL-EG-H0432-009-000-EN.pdf|19",
+   "layout": "single-column text",
+   "split": "dev",
+   "gold_boxes": 1,
+   "pred_boxes": 2,
+   "fp": 2,
+   "fn": 1,
+   "best_iou": 0.334
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-CT-EG-H2001-066-000-EN.pdf|17",
+   "layout": "two-column text",
+   "split": "holdout",
+   "gold_boxes": 1,
+   "pred_boxes": 0,
+   "fp": 0,
+   "fn": 1,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/AZ-DD-InNetwork-Dental-Providers-Sedation-Services-Adult.pdf|1",
+   "layout": "scanned / image-only",
+   "split": "dev",
+   "gold_boxes": 1,
+   "pred_boxes": 0,
+   "fp": 0,
+   "fn": 1,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/AZ-LTC-InNetwork-Dental-Providers-Preventative-General-Dentistry-Child.pdf|1",
+   "layout": "scanned / image-only",
+   "split": "dev",
+   "gold_boxes": 1,
+   "pred_boxes": 0,
+   "fp": 0,
+   "fn": 1,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/dmr/IN-Drug-Reimbursement-Form-ES.pdf|1",
+   "layout": "single-column text",
+   "split": "holdout",
+   "gold_boxes": 0,
+   "pred_boxes": 2,
+   "fp": 2,
+   "fn": 0,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findaprovider/WI-NEandCentralProvDir.pdf|13",
+   "layout": "two-column text",
+   "split": "dev",
+   "gold_boxes": 1,
+   "pred_boxes": 0,
+   "fp": 0,
+   "fn": 1,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/NM-Medicaid-TurquoiseCare-Handbook-EN.pdf|82",
+   "layout": "two-column text",
+   "split": "holdout",
+   "gold_boxes": 1,
+   "pred_boxes": 0,
+   "fp": 0,
+   "fn": 1,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/MI-Food-Services-Directory.pdf|1",
+   "layout": "table-heavy",
+   "split": "dev",
+   "gold_boxes": 1,
+   "pred_boxes": 0,
+   "fp": 0,
+   "fn": 1,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-CHP-Annual-Notice-EN.pdf|2",
+   "layout": "table-heavy",
+   "split": "holdout",
+   "gold_boxes": 1,
+   "pred_boxes": 0,
+   "fp": 0,
+   "fn": 1,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-NHP-Annual-Notice-EN.pdf|2",
+   "layout": "single-column text",
+   "split": "dev",
+   "gold_boxes": 1,
+   "pred_boxes": 0,
+   "fp": 0,
+   "fn": 1,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MO-DoulaDirectory.pdf|2",
+   "layout": "table-heavy",
+   "split": "dev",
+   "gold_boxes": 1,
+   "pred_boxes": 0,
+   "fp": 0,
+   "fn": 1,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NJ-Doula-Directory.pdf|1",
+   "layout": "two-column text",
+   "split": "dev",
+   "gold_boxes": 1,
+   "pred_boxes": 0,
+   "fp": 0,
+   "fn": 1,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2025-Updates-to-your-Prescription-Drug-List-OK.pdf|2",
+   "layout": "graphic-heavy",
+   "split": "dev",
+   "gold_boxes": 2,
+   "pred_boxes": 0,
+   "fp": 0,
+   "fn": 2,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/WF22400121-H-UHC-Member-Summaries-JAN27-Special-Savings-Rx-4-Tier.pdf|2",
+   "layout": "two-column text",
+   "split": "dev",
+   "gold_boxes": 1,
+   "pred_boxes": 0,
+   "fp": 0,
+   "fn": 1,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/uhc-eblf-leave-behind-brochure.pdf|7",
+   "layout": "single-column text",
+   "split": "dev",
+   "gold_boxes": 1,
+   "pred_boxes": 0,
+   "fp": 0,
+   "fn": 1,
+   "best_iou": 0.0
+  },
+  {
+   "id": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-TX_SANITAS-IEX-2026.pdf|9",
+   "layout": "single-column text",
+   "split": "holdout",
+   "gold_boxes": 0,
+   "pred_boxes": 1,
+   "fp": 1,
+   "fn": 0,
+   "best_iou": 0.0
+  }
+ ]
+}

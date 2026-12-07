@@ -147,7 +147,7 @@ def scan(path: str) -> dict:
 
 def pdf_paths(limit: int | None = None) -> list[str]:
     """Every PDF under ROOT, sorted (the scan order; also used by temporal/scan_activities.py)."""
-    return sorted(str(p) for p in ROOT.rglob("*") if p.suffix.lower() == ".pdf")[:limit]
+    return sorted(str(p) for p in ROOT.rglob("*") if p.suffix.lower() == ".pdf" and "quarantine" not in p.relative_to(ROOT).parts[:1])[:limit]
 
 
 def main() -> None:

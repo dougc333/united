@@ -1,0 +1,343 @@
+{
+  "at": "2026-12-05T12:45:06-08:00",
+  "corpus_pdfs": 4429,
+  "canonical_longest_vectors": 3723,
+  "duplicate_pdfs_collapsed": 706,
+  "docs_with_first3_text": 2815,
+  "eval_queries": 80,
+  "modes": [
+    {
+      "mode": "flat_bm25 (4,429 naive)",
+      "indexed_vectors": 4429,
+      "queries": 80,
+      "exact_hit1": 0.662,
+      "exact_hit5": 0.887,
+      "exact_mrr": 0.763,
+      "cluster_hit1": 0.825,
+      "cluster_hit3": 0.875,
+      "cluster_hit5": 0.912,
+      "cluster_mrr": 0.852,
+      "dup_pollution_at5": 0.0675,
+      "dup_slots_in_top5": 27,
+      "wrong_plan_top1": 0,
+      "wrong_year_top1": 5,
+      "by_category": {
+        "duplicate_cluster_member": {
+          "n": 16,
+          "cluster_hit1": 0.875,
+          "cluster_hit5": 1.0,
+          "dup_slots": 15
+        },
+        "exact_plan_id": {
+          "n": 18,
+          "cluster_hit1": 1.0,
+          "cluster_hit5": 1.0,
+          "dup_slots": 0
+        },
+        "first3_content_no_filename": {
+          "n": 12,
+          "cluster_hit1": 1.0,
+          "cluster_hit5": 1.0,
+          "dup_slots": 2
+        },
+        "near_dup_near_dup_shingles": {
+          "n": 10,
+          "cluster_hit1": 1.0,
+          "cluster_hit5": 1.0,
+          "dup_slots": 0
+        },
+        "near_dup_partial_overlap": {
+          "n": 2,
+          "cluster_hit1": 0.5,
+          "cluster_hit5": 1.0,
+          "dup_slots": 1
+        },
+        "state_medicaid": {
+          "n": 16,
+          "cluster_hit1": 0.625,
+          "cluster_hit5": 0.812,
+          "dup_slots": 9
+        },
+        "year_disambiguation": {
+          "n": 6,
+          "cluster_hit1": 0.167,
+          "cluster_hit5": 0.333,
+          "dup_slots": 0
+        }
+      },
+      "sample_misses": [
+        {
+          "id": "medicaid-01",
+          "category": "state_medicaid",
+          "query": "Florida Medicaid Community Plan Medicaid Disclaimer FL LTC",
+          "expected": "pdfs/www.uhc.com/communityplan/assets/campaigns/sect1557/Medicaid_Disclaimer_FL-LTC.pdf",
+          "got_top1": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-LTC-Provider-Directory-Region-I.pdf"
+        },
+        {
+          "id": "medicaid-13",
+          "category": "state_medicaid",
+          "query": "Maryland Medicaid Community Plan MD PDL",
+          "expected": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/MD-PDL/MD-PDL.pdf",
+          "got_top1": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1558000-MD-PDL.pdf"
+        },
+        {
+          "id": "medicaid-15",
+          "category": "state_medicaid",
+          "query": "Colorado Medicaid Community Plan CO PDL",
+          "expected": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/co/CO-PDL.pdf",
+          "got_top1": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/CO-Small-Grp-Medical-PDL-Eff-Sept2026.pdf"
+        },
+        {
+          "id": "year-01",
+          "category": "year_disambiguation",
+          "query": "2026 Arizona Medicaid AZ ABD Newsletter Spring 2026 EN",
+          "expected": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/spring/AZ-ABD-Newsletter-Spring-2026-EN.pdf",
+          "got_top1": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/AZ-ABD-Newsletter-Spring-2025-EN.pdf"
+        },
+        {
+          "id": "year-02",
+          "category": "year_disambiguation",
+          "query": "2026 Florida Medicaid FL Medicaid Newsletter Spring 2026 EN",
+          "expected": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/spring/FL-Medicaid-Newsletter-Spring-2026-EN.pdf",
+          "got_top1": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/FL-Medicaid-Newsletter-Spring-2023-EN.pdf"
+        },
+        {
+          "id": "year-05",
+          "category": "year_disambiguation",
+          "query": "2026 Kansas Medicaid KS ABD Newsletter Spring 2026 EN",
+          "expected": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/spring/KS-ABD-Newsletter-Spring-2026-EN.pdf",
+          "got_top1": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/KS-ABD-Newsletter-Spring-2024-EN.pdf"
+        },
+        {
+          "id": "year-06",
+          "category": "year_disambiguation",
+          "query": "2026 Kentucky Medicaid KY Medicaid Newsletter Spring 2026 EN",
+          "expected": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/spring/KY-Medicaid-Newsletter-Spring-2026-EN.pdf",
+          "got_top1": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/KY-Medicaid-Newsletter-Spring-2024-EN.pdf"
+        }
+      ]
+    },
+    {
+      "mode": "cluster_bm25 (+aliases, longest-PDF)",
+      "indexed_vectors": 3723,
+      "queries": 80,
+      "exact_hit1": 0.65,
+      "exact_hit5": 0.713,
+      "exact_mrr": 0.671,
+      "cluster_hit1": 0.812,
+      "cluster_hit3": 0.887,
+      "cluster_hit5": 0.912,
+      "cluster_mrr": 0.847,
+      "dup_pollution_at5": 0.0,
+      "dup_slots_in_top5": 0,
+      "wrong_plan_top1": 0,
+      "wrong_year_top1": 5,
+      "by_category": {
+        "duplicate_cluster_member": {
+          "n": 16,
+          "cluster_hit1": 0.812,
+          "cluster_hit5": 1.0,
+          "dup_slots": 0
+        },
+        "exact_plan_id": {
+          "n": 18,
+          "cluster_hit1": 1.0,
+          "cluster_hit5": 1.0,
+          "dup_slots": 0
+        },
+        "first3_content_no_filename": {
+          "n": 12,
+          "cluster_hit1": 1.0,
+          "cluster_hit5": 1.0,
+          "dup_slots": 0
+        },
+        "near_dup_near_dup_shingles": {
+          "n": 10,
+          "cluster_hit1": 1.0,
+          "cluster_hit5": 1.0,
+          "dup_slots": 0
+        },
+        "near_dup_partial_overlap": {
+          "n": 2,
+          "cluster_hit1": 0.5,
+          "cluster_hit5": 1.0,
+          "dup_slots": 0
+        },
+        "state_medicaid": {
+          "n": 16,
+          "cluster_hit1": 0.625,
+          "cluster_hit5": 0.812,
+          "dup_slots": 0
+        },
+        "year_disambiguation": {
+          "n": 6,
+          "cluster_hit1": 0.167,
+          "cluster_hit5": 0.333,
+          "dup_slots": 0
+        }
+      },
+      "sample_misses": [
+        {
+          "id": "medicaid-01",
+          "category": "state_medicaid",
+          "query": "Florida Medicaid Community Plan Medicaid Disclaimer FL LTC",
+          "expected": "pdfs/www.uhc.com/communityplan/assets/campaigns/sect1557/Medicaid_Disclaimer_FL-LTC.pdf",
+          "got_top1": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-LTC-Provider-Directory-Region-I.pdf"
+        },
+        {
+          "id": "medicaid-13",
+          "category": "state_medicaid",
+          "query": "Maryland Medicaid Community Plan MD PDL",
+          "expected": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/MD-PDL/MD-PDL.pdf",
+          "got_top1": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1558000-MD-PDL.pdf"
+        },
+        {
+          "id": "medicaid-15",
+          "category": "state_medicaid",
+          "query": "Colorado Medicaid Community Plan CO PDL",
+          "expected": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/co/CO-PDL.pdf",
+          "got_top1": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/CO-Small-Grp-Medical-PDL-Eff-Sept2026.pdf"
+        },
+        {
+          "id": "year-01",
+          "category": "year_disambiguation",
+          "query": "2026 Arizona Medicaid AZ ABD Newsletter Spring 2026 EN",
+          "expected": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/spring/AZ-ABD-Newsletter-Spring-2026-EN.pdf",
+          "got_top1": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/AZ-ABD-Newsletter-Spring-2025-EN.pdf"
+        },
+        {
+          "id": "year-02",
+          "category": "year_disambiguation",
+          "query": "2026 Florida Medicaid FL Medicaid Newsletter Spring 2026 EN",
+          "expected": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/spring/FL-Medicaid-Newsletter-Spring-2026-EN.pdf",
+          "got_top1": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/spring/FL-Medicaid-Newsletter-Spring-2023-EN.pdf"
+        },
+        {
+          "id": "year-05",
+          "category": "year_disambiguation",
+          "query": "2026 Kansas Medicaid KS ABD Newsletter Spring 2026 EN",
+          "expected": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/spring/KS-ABD-Newsletter-Spring-2026-EN.pdf",
+          "got_top1": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/KS-ABD-Newsletter-Spring-2024-EN.pdf"
+        },
+        {
+          "id": "year-06",
+          "category": "year_disambiguation",
+          "query": "2026 Kentucky Medicaid KY Medicaid Newsletter Spring 2026 EN",
+          "expected": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/spring/KY-Medicaid-Newsletter-Spring-2026-EN.pdf",
+          "got_top1": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/KY-Medicaid-Newsletter-Spring-2024-EN.pdf"
+        }
+      ]
+    },
+    {
+      "mode": "cluster_bm25_routed (+aliases+filters)",
+      "indexed_vectors": 3723,
+      "queries": 80,
+      "exact_hit1": 0.688,
+      "exact_hit5": 0.738,
+      "exact_mrr": 0.705,
+      "cluster_hit1": 0.838,
+      "cluster_hit3": 0.887,
+      "cluster_hit5": 0.912,
+      "cluster_mrr": 0.862,
+      "dup_pollution_at5": 0.0,
+      "dup_slots_in_top5": 0,
+      "wrong_plan_top1": 0,
+      "wrong_year_top1": 1,
+      "by_category": {
+        "duplicate_cluster_member": {
+          "n": 16,
+          "cluster_hit1": 0.75,
+          "cluster_hit5": 0.875,
+          "dup_slots": 0
+        },
+        "exact_plan_id": {
+          "n": 18,
+          "cluster_hit1": 1.0,
+          "cluster_hit5": 1.0,
+          "dup_slots": 0
+        },
+        "first3_content_no_filename": {
+          "n": 12,
+          "cluster_hit1": 0.917,
+          "cluster_hit5": 0.917,
+          "dup_slots": 0
+        },
+        "near_dup_near_dup_shingles": {
+          "n": 10,
+          "cluster_hit1": 1.0,
+          "cluster_hit5": 1.0,
+          "dup_slots": 0
+        },
+        "near_dup_partial_overlap": {
+          "n": 2,
+          "cluster_hit1": 0.5,
+          "cluster_hit5": 1.0,
+          "dup_slots": 0
+        },
+        "state_medicaid": {
+          "n": 16,
+          "cluster_hit1": 0.625,
+          "cluster_hit5": 0.812,
+          "dup_slots": 0
+        },
+        "year_disambiguation": {
+          "n": 6,
+          "cluster_hit1": 0.833,
+          "cluster_hit5": 0.833,
+          "dup_slots": 0
+        }
+      },
+      "sample_misses": [
+        {
+          "id": "medicaid-01",
+          "category": "state_medicaid",
+          "query": "Florida Medicaid Community Plan Medicaid Disclaimer FL LTC",
+          "expected": "pdfs/www.uhc.com/communityplan/assets/campaigns/sect1557/Medicaid_Disclaimer_FL-LTC.pdf",
+          "got_top1": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-LTC-Provider-Directory-Region-I.pdf"
+        },
+        {
+          "id": "medicaid-13",
+          "category": "state_medicaid",
+          "query": "Maryland Medicaid Community Plan MD PDL",
+          "expected": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/MD-PDL/MD-PDL.pdf",
+          "got_top1": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/ifp/pdls/IFP1558000-MD-PDL.pdf"
+        },
+        {
+          "id": "medicaid-15",
+          "category": "state_medicaid",
+          "query": "Colorado Medicaid Community Plan CO PDL",
+          "expected": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/co/CO-PDL.pdf",
+          "got_top1": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/CO-Small-Grp-Medical-PDL-Eff-Sept2026.pdf"
+        },
+        {
+          "id": "dup-cluster-12",
+          "category": "duplicate_cluster_member",
+          "query": "New Jersey Medicaid NJ Flu FAQs EN",
+          "expected": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/Flu-FAQs-EN.pdf",
+          "got_top1": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-capemay-smiles.pdf"
+        },
+        {
+          "id": "dup-cluster-16",
+          "category": "duplicate_cluster_member",
+          "query": "Colorado Medicaid CO Drug Reimbursement Form",
+          "expected": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NM-Pharmacy-Direct-Reimbursement-Form.pdf",
+          "got_top1": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/iex-marketplace/sample-medical-policy/Sample-Medical-Policy-CO-IEX-2026.pdf"
+        },
+        {
+          "id": "content-10",
+          "category": "first3_content_no_filename",
+          "query": "Amira Mouna August 2021 Table of Contents SECTION Page Executive Summary 1",
+          "expected": "pdfs/themengesgroup.com/wp-content/uploads/2022/06/medicaid_expansion_impacts_report_menges_group_august_2021_final.pdf",
+          "got_top1": "pdfs/med.stanford.edu/content/dam/sm/pain/documents/ACPA-Stanford-Resource-Guide-to-Chronic-Pain-Management-2021-Edition-4-18-21-.pdf"
+        },
+        {
+          "id": "year-02",
+          "category": "year_disambiguation",
+          "query": "2026 Florida Medicaid FL Medicaid Newsletter Spring 2026 EN",
+          "expected": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2026/spring/FL-Medicaid-Newsletter-Spring-2026-EN.pdf",
+          "got_top1": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-FL-EG-H1045-038-000-ES.pdf"
+        }
+      ]
+    }
+  ]
+}

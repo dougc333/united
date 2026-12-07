@@ -21,16 +21,33 @@ def table_tasks(groups: list[str], limit: int) -> list[dict]:
 
 @activity.defn
 def extract_pdf(engine: str, task: dict, force: bool, layout_only: bool) -> dict:
-    """Extract tables from one PDF with PyMuPDF, Docling, or MinerU."""
-    import extract
+    """Extract tables from one PDF in an isolated subprocess so a single corrupt/OOM PDF never kills the worker."""
+    import json
+    import subprocess
 
-    jobs = {"pymupdf": extract.pymupdf_job, "docling": extract.docling_job, "mineru": extract.mineru_job}
-    result = jobs[engine](task, force, layout_only)
-    return {
-        "tables": result.get("tables", 0),
-        "errors": result.get("errors", 0),
-        "skipped": bool(result.get("skipped")),
-    }
+    code = (
+        "import json, sys; "
+        f"sys.path.insert(0, {str(TABLE_SRC)!r}); "
+        "import extract; "
+        "jobs = {'pymupdf': extract.pymupdf_job, 'docling': extract.docling_job, 'mineru': extract.mineru_job}; "
+        "args = json.loads(sys.stdin.read()); "
+        "r = jobs[args['engine']](args['task'], args['force'], args['layout_only']); "
+        "print(json.dumps({'tables': r.get('tables', 0), 'errors': r.get('errors', 0), 'skipped': bool(r.get('skipped'))}))"
+    )
+    payload = json.dumps({"engine": engine, "task": task, "force": force, "layout_only": layout_only})
+    proc = subprocess.run(
+        [sys.executable, "-c", code],
+        input=payload,
+        text=True,
+        capture_output=True,
+        cwd=str(TABLE_SRC.parents[1]),
+        timeout=540 if engine == "pymupdf" else 5200,
+    )
+    if proc.returncode != 0:
+        err = (proc.stderr or proc.stdout or f"subprocess exited with code {proc.returncode}").strip()
+        raise RuntimeError(f"extract_pdf({engine}, {task.get('document_id')}) exited {proc.returncode}: {err[-300:]}")
+    last_line = [ln for ln in proc.stdout.splitlines() if ln.strip()][-1]
+    return json.loads(last_line)
 
 
 @activity.defn
@@ -126,3 +143,23 @@ def chunk_gate_groups(groups: list[str], max_rows: int = 25) -> dict:
     prefixes = {f"group-{str(g).strip().zfill(2)}" for g in groups if str(g).strip()} if groups else None
     rep = chunk_gate.run_gate(prefixes, max_rows)
     return {k: v for k, v in rep.items() if k != "by_group"} | {"report_file": "dedup/chunk-gate-report.json"}
+
+
+@activity.defn
+def tier1_eval_activity(with_pymupdf: bool = True) -> dict:
+    """Run duplicate-aware Tier-1 Document Router eval across all 4,429 PDFs (src/tier1_eval.py)."""
+    root = Path(__file__).resolve().parents[1]
+    if str(root / "src") not in sys.path:
+        sys.path.insert(0, str(root / "src"))
+    import tier1_eval
+
+    rep = tier1_eval.run_eval(with_pymupdf=with_pymupdf)
+    return {
+        "at": rep["at"],
+        "corpus_pdfs": rep["corpus_pdfs"],
+        "canonical_longest_vectors": rep["canonical_longest_vectors"],
+        "docs_with_first3_text": rep["docs_with_first3_text"],
+        "eval_queries": rep["eval_queries"],
+        "modes": [{k: m[k] for k in ("mode", "indexed_vectors", "cluster_hit1", "cluster_hit5", "cluster_mrr", "dup_pollution_at5", "wrong_plan_top1", "wrong_year_top1")} for m in rep["modes"]],
+        "report_file": "dedup/tier1-eval-report.json",
+    }

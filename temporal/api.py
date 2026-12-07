@@ -21,7 +21,7 @@ from temporalio.client import Client, WorkflowExecutionStatus
 from temporalio.service import RPCError
 
 import categories as C
-from table_workflow import QUEUE as TABLE_QUEUE, ChunkGateParams, ChunkGateWorkflow, TableExtractionWorkflow, TableParams
+from table_workflow import QUEUE as TABLE_QUEUE, ChunkGateParams, ChunkGateWorkflow, TableExtractionWorkflow, TableParams, Tier1EvalParams, Tier1EvalWorkflow
 from workflows import AllCategoriesWorkflow, CategoryWorkflow, QCWorkflow
 from review_diagnostics import diagnose as diagnose_review_page
 
@@ -292,6 +292,43 @@ async def chunk_gate_state(wid: str):
     if status is None:
         raise HTTPException(404, "unknown workflow id")
     return {"id": wid, "status": status, "state": state}
+
+
+@app.post("/api/tier1-eval")
+async def start_tier1_eval(body: dict = Body(default={})):
+    """Start Tier1EvalWorkflow on queue united-tables across all 4,429 PDFs."""
+    with_pymupdf = bool(body.get("with_pymupdf", True))
+    c = await client()
+    await _ensure_table_worker(c)
+    ts = datetime.now(timezone.utc).strftime("%H%M%S")
+    wid = f"united-tier1-eval-{ts}"
+    await c.start_workflow(
+        Tier1EvalWorkflow.run,
+        Tier1EvalParams(with_pymupdf=with_pymupdf),
+        id=wid,
+        task_queue=TABLE_QUEUE,
+    )
+    return {"started": wid, "queue": TABLE_QUEUE, "with_pymupdf": with_pymupdf}
+
+
+@app.get("/api/tier1-eval/{wid}")
+async def tier1_eval_state(wid: str):
+    status, state = await live_state(wid)
+    if status is None:
+        raise HTTPException(404, "unknown workflow id")
+    return {"id": wid, "status": status, "state": state}
+
+
+@app.post("/api/workflows/{wid}/terminate")
+async def terminate_workflow(wid: str, body: dict = Body(default={})):
+    """Terminate a running Temporal workflow immediately."""
+    c = await client()
+    reason = str(body.get("reason") or "terminated from UI")
+    try:
+        await c.get_workflow_handle(wid).terminate(reason=reason)
+    except RPCError as e:
+        raise HTTPException(404, str(e)[:200])
+    return {"terminated": wid}
 
 
 # ---------------------------------------------------------------- review (QC approval pages)

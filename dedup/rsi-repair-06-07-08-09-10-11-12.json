@@ -1,0 +1,19 @@
+{
+ "at": "2026-12-05T04:45:05-08:00",
+ "groups": [
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12"
+ ],
+ "model": "fireworks:accounts/fireworks/models/deepseek-v3",
+ "uncertain_total": 732,
+ "repaired": 0,
+ "cache_hits": 0,
+ "errors": 732,
+ "spent_usd": 2.0,
+ "items": []
+}
