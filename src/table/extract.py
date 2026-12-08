@@ -254,6 +254,84 @@ def _is_real_table(page, tab, strat: str, tcfg: dict) -> bool:
     return True
 
 
+class _BoxTable:
+    """A one-column ruled box (stacked rows) PyMuPDF's find_tables ignores. Quacks like pymupdf's Table for the job loop."""
+    col_count = 1
+
+    def __init__(self, page, bbox, edges):
+        self.page, self.bbox, self._edges = page, tuple(bbox), edges
+        self.row_count = len(edges) - 1
+
+    def extract(self):
+        import pymupdf
+        x0, _, x1, _ = self.bbox
+        out = []
+        for ya, yb in zip(self._edges, self._edges[1:]):
+            txt = self.page.get_text("text", clip=pymupdf.Rect(x0 + 1, ya + 0.5, x1 - 1, yb - 0.5))
+            out.append([" ".join(txt.split())])
+        return out
+
+
+def _merged_cover(spans: list[tuple[float, float]], lo: float, hi: float, tol: float = 3.0) -> bool:
+    """True if the (y0, y1) spans, merged, cover [lo, hi] within tol."""
+    cur = lo
+    for a, b in sorted(spans):
+        if a > cur + tol:
+            break
+        cur = max(cur, b)
+    return cur >= hi - tol
+
+
+def _one_column_boxes(page, found: list, tcfg: dict) -> list:
+    """Stacked rows between full-width horizontal rules joined by left and right vertical rules (e.g. a banner / paragraph /
+    banner / paragraph box). find_tables needs >= 2 columns, so these are missed. Returns _BoxTable objects."""
+    pw = page.rect.width
+    hl, vl = [], []
+    for d in page.get_drawings():
+        r = d.get("rect")
+        if not r:
+            continue
+        if r.height <= 1.5 and r.width >= pw * 0.25:
+            hl.append((round((r.y0 + r.y1) / 2, 1), r.x0, r.x1))
+        elif r.width <= 1.5 and r.height >= 4:
+            vl.append(((r.x0 + r.x1) / 2, r.y0, r.y1))
+    if len(hl) < 3:
+        return []
+    out = []
+    used: set[int] = set()
+    hl.sort()
+    for i, (y, x0, x1) in enumerate(hl):
+        if i in used:
+            continue
+        chain, edges = [i], [y]
+        for j in range(i + 1, len(hl)):
+            yj, xj0, xj1 = hl[j]
+            if j in used or abs(xj0 - x0) > 3 or abs(xj1 - x1) > 3:
+                continue
+            if yj - edges[-1] < 4:                       # same rule drawn twice
+                continue
+            left = [(a, b) for vx, a, b in vl if abs(vx - x0) <= 3]
+            right = [(a, b) for vx, a, b in vl if abs(vx - x1) <= 3]
+            if _merged_cover(left, edges[-1], yj) and _merged_cover(right, edges[-1], yj):
+                chain.append(j)
+                edges.append(yj)
+            else:
+                break
+        if len(edges) >= tcfg.get("box_min_rows", 2) + 1:
+            used.update(chain)
+            bbox = (x0, edges[0], x1, edges[-1])
+            if (bbox[3] - bbox[1]) < tcfg.get("min_height_pt", 24.0) or (x1 - x0) < pw * 0.4:
+                continue
+            if any(_overlaps(bbox, t.bbox) for t, _ in found):
+                continue
+            bt = _BoxTable(page, bbox, edges)
+            rows = bt.extract()
+            filled = [r[0] for r in rows if r[0]]
+            if len(filled) >= max(2, len(rows) // 2 + 1):
+                out.append(bt)
+    return out
+
+
 def _page_tables(page, cfg: dict) -> list[tuple[object, str]]:
     tcfg = cfg.get("table", {})
     primary = tcfg.get("strategy", "lines")
@@ -272,6 +350,9 @@ def _page_tables(page, cfg: dict) -> list[tuple[object, str]]:
                 and not any(_overlaps(t.bbox, ex.bbox) for ex, _ in found)
             ):
                 found.append((t, "hlines+text"))
+    if tcfg.get("one_column_boxes", False):
+        for bt in _one_column_boxes(page, found, tcfg):
+            found.append((bt, "rules-1col"))
     found.sort(key=lambda pair: pair[0].bbox[1])
     return found
 

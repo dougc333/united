@@ -58,23 +58,28 @@ const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&l
 // to the table (blue = PyMuPDF, orange = Docling). A table that continues over a page break shows both pieces.
 const HANDLES = ["nw", "ne", "sw", "se"].map((c) => `<div class="h ${c}" data-c="${c}"></div>`).join("");
 
-function renderedDoc(item, sizes) {
-  const boxes = [];
+function renderedDoc(item, sizes, docItems = [item]) {
+  const boxes = [], seen = new Set();
   // a table joined across a page break has one box per page; mark the edges that continue so the pieces read as one box
-  for (const eng of ENGINES) for (const e of item[eng]) (e.boxes || []).forEach((b, i, all) =>
-    boxes.push({ ...b, eng, file: e.file, manual: e.kind === "manual", joinPrev: i > 0, joinNext: i < all.length - 1, pages: e.pages }));
-  const last = Math.max(item.page, ...boxes.map((b) => b.page));
-  const from = Math.max(1, item.page - 1), to = Math.min(sizes.length, Math.max(last + 1, item.page + 2));
-  const first = boxes.filter((b) => b.page === item.page).sort((x, y) => x.bbox[1] - y.bbox[1])[0];
+  // every table of the document is drawn; the ones that belong to the table being reviewed are solid, the rest are faded
+  for (const it of docItems) for (const eng of ENGINES) for (const e of it[eng]) {
+    if (seen.has(eng + e.file)) continue;
+    seen.add(eng + e.file);
+    (e.boxes || []).forEach((b, i, all) =>
+      boxes.push({ ...b, eng, file: e.file, cur: it.key === item.key, manual: e.kind === "manual", joinPrev: i > 0, joinNext: i < all.length - 1, pages: e.pages }));
+  }
+  const pgs = [item.page, ...boxes.map((b) => b.page)];
+  const from = Math.max(1, Math.min(...pgs) - 1), to = Math.min(sizes.length, Math.max(...pgs) + 1);
+  const first = boxes.filter((b) => b.cur && b.page === item.page).sort((x, y) => x.bbox[1] - y.bbox[1])[0];
   let html = "";
   for (let p = from; p <= to; p++) {
     const [w, h] = sizes[p - 1];
     const src = `/api/render?path=${encodeURIComponent(item.source)}&page=${p}`;
-    html += `<div class="pg" id="pg${p}" data-page="${p}" data-w="${w}" data-h="${h}" style="aspect-ratio:${w}/${h}"><img src="${src}"><span class="n">page ${p}</span>`;
+    html += `<div class="pg" id="pg${p}" data-page="${p}" data-w="${w}" data-h="${h}" style="aspect-ratio:${w}/${h}"><img loading="lazy" src="${src}"><span class="n">page ${p}</span>`;
     for (const b of boxes.filter((x) => x.page === p)) {
       const [x0, y0, x1, y1] = b.bbox;
       const id = b === first ? ' id="target"' : "";
-      const cls = `box ${b.manual ? "man" : b.eng}${b.joinPrev ? " nt" : ""}${b.joinNext ? " nb" : ""}`;
+      const cls = `box ${b.manual ? "man" : b.eng}${b.cur ? "" : " oth"}${b.joinPrev ? " nt" : ""}${b.joinNext ? " nb" : ""}`;
       const tag = (b.joinNext ? `<span class="tag bot">▼ continues on page ${b.page + 1}</span>` : "") +
         (b.joinPrev ? `<span class="tag top">▲ continued from page ${b.page - 1}</span>` : "");
       html += `<div class="${cls}"${id} title="${b.manual ? "saved hand-drawn piece " : ""}${esc(b.eng)} ${esc(b.file)} — drag a corner to turn it into an editable box" style="left:${(x0 / w) * 100}%;top:${(y0 / h) * 100}%;width:${((x1 - x0) / w) * 100}%;height:${((y1 - y0) / h) * 100}%">${tag}${HANDLES}</div>`;
@@ -84,7 +89,7 @@ function renderedDoc(item, sizes) {
   const css = "body{margin:0;background:#5b5b5b}.pg{position:relative;margin:8px auto;width:calc(100% - 16px);background:#fff;box-shadow:0 1px 4px #0008}" +
     ".pg img{display:block;width:100%;height:100%}.n{position:absolute;right:4px;top:2px;font:11px sans-serif;background:#000a;color:#fff;padding:1px 5px;border-radius:3px}" +
     ".box{position:absolute;box-sizing:border-box;border:2px solid}.pymupdf{border-color:#1a56db;background:#1a56db22}.docling{border-color:#e03131;border-style:dashed;background:#e0313122}.mineru{border-color:#9c36b5;border-style:double;border-width:4px;background:#9c36b522}" +
-    ".man{border-color:#0c8599;border-style:dotted;background:none}.nb{border-bottom:0}.nt{border-top:0}.tag{position:absolute;left:0;font:10px sans-serif;color:#fff;padding:0 4px;white-space:nowrap}" +
+    ".oth{opacity:.55}.man{border-color:#0c8599;border-style:dotted;background:none}.nb{border-bottom:0}.nt{border-top:0}.tag{position:absolute;left:0;font:10px sans-serif;color:#fff;padding:0 4px;white-space:nowrap}" +
     ".h{position:absolute;width:11px;height:11px;background:#2f9e44;border:1px solid #fff;box-sizing:border-box;z-index:5}.h.nw{left:-6px;top:-6px;cursor:nwse-resize}.h.ne{right:-6px;top:-6px;cursor:nesw-resize}" +
     ".h.sw{left:-6px;bottom:-6px;cursor:nesw-resize}.h.se{right:-6px;bottom:-6px;cursor:nwse-resize}" +
     ".user .x{z-index:6;position:absolute;right:-2px;top:-15px;background:#c92a2a;color:#fff;font:12px/13px sans-serif;padding:0 5px;cursor:pointer;border-radius:2px}.user .x:hover{background:#7d1212}" +
@@ -95,7 +100,7 @@ function renderedDoc(item, sizes) {
   return `<!doctype html><meta charset="utf-8"><style>${css}</style>${html}<script>${js}\n${DRAW_JS}</script>`;
 }
 
-function PdfPane({ item, onManual }) {
+function PdfPane({ item, docItems, onManual }) {
   const [mode, setMode] = useState("pages");
   const [sizes, setSizes] = useState({});
   const [draw, setDraw] = useState(false);
@@ -104,14 +109,23 @@ function PdfPane({ item, onManual }) {
   const [pmode, setPmode] = useState("overlay");   // how "page as HTML" renders the page
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState("");
+  const [saved, setSaved] = useState("");
   const frame = useRef(null);
+  const [auto, setAuto] = useState(() => localStorage.getItem("autoExtract") || "pymupdf");   // engine to run as soon as a box is drawn
+  const autoRef = useRef(auto), extractRef = useRef(null), prevLen = useRef(0);
+  autoRef.current = auto;
   useEffect(() => {
     if (sizes[item.source]) return;
     fetch(`/api/pdfinfo?path=${encodeURIComponent(item.source)}`).then((r) => r.json()).then((d) => setSizes((s) => ({ ...s, [item.source]: d.sizes })));
   }, [item.source]);
-  useEffect(() => { setDrawn([]); setMsg(""); }, [item.key]);
+  useEffect(() => { setDrawn([]); setMsg(""); setSaved(""); }, [item.key]);
   useEffect(() => {
-    const on = (e) => { if (e.source === frame.current?.contentWindow && e.data?.type === "boxes") { setDrawn(e.data.boxes); setHasSel(!!e.data.selected); } };
+    const on = (e) => { if (e.source === frame.current?.contentWindow && e.data?.type === "boxes") {
+      const bx = e.data.boxes;
+      setDrawn(bx); setHasSel(!!e.data.selected);
+      if (autoRef.current !== "off" && bx.length > prevLen.current) extractRef.current(autoRef.current, bx);   // a new box: extract it right away
+      prevLen.current = bx.length;
+    } };
     window.addEventListener("message", on);
     return () => window.removeEventListener("message", on);
   }, []);
@@ -122,20 +136,21 @@ function PdfPane({ item, onManual }) {
     window.addEventListener("keydown", k);
     return () => window.removeEventListener("keydown", k);
   }, []);
-  const extract = (engine) => {
+  const extract = (engine, bx = drawn) => {
     setBusy(true); setMsg(`extracting with ${LABEL[engine]}…${engine === "docling" ? " (the first Docling run loads its models, ~20 s)" : engine === "mineru" ? " (MinerU is slow: ~15-30 s per box)" : ""}`);
     fetch("/api/manual", { method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ group: item.group, pdf: item.pdf, source: item.source, engine, anchor_page: item.page, boxes: drawn }) })
+      body: JSON.stringify({ group: item.group, pdf: item.pdf, source: item.source, engine, anchor_page: item.page, boxes: bx }) })
       .then((r) => r.json().then((j) => (r.ok ? j : Promise.reject(j.detail || "failed"))))
       .then((j) => {
         setMsg(`${LABEL[engine]}: ` + j.boxes.map((b) => (b.error ? `p${b.page} ${b.error}` : `p${b.page} ${b.rows} rows`)).join(" · ") +
           (j.boxes.filter((b) => b.file).length > 1 ? " — tick the portions on the right and press Merge" : ""));
-        post({ type: "clear" }); setDraw(false);
+        post({ type: "clear" }); prevLen.current = 0; if (autoRef.current === "off") setDraw(false);
         if (j.boxes.some((b) => b.file)) onManual(j.key, engine);
       })
       .catch((e) => setMsg(`failed: ${e}`))
       .finally(() => setBusy(false));
   };
+  extractRef.current = extract;
   const pages = mode === "pages" && sizes[item.source];
   return (
     <div className="left">
@@ -155,11 +170,22 @@ function PdfPane({ item, onManual }) {
             {" "}<a href={`/api/pagehtml?path=${encodeURIComponent(item.source)}&page=${item.page}&mode=${pmode}`} target="_blank" rel="noreferrer">open</a>
             {" · "}<a href={`/api/pagehtml?path=${encodeURIComponent(item.source)}&page=${item.page}&mode=${pmode}&download=true`}>download</a> p{item.page}
           </span>
+          {" · "}
+          <button className="mini" title="Save this page (PNG + link to the PDF) in layout_data/pdf for training table-detection models"
+            onClick={() => { setSaved("saving…"); fetch("/api/layout-sample", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ source: item.source, page: item.page }) })
+              .then((r) => r.ok ? r.json() : r.json().then((j) => Promise.reject(j.detail || r.status)))
+              .then((j) => setSaved(`saved p${item.page} (${j.saved} total)`)).catch((e) => setSaved(`failed: ${e}`)); }}>
+            💾 save page for layout data
+          </button>{saved && <span className="hint"> {saved}</span>}
           {mode === "pages" && <span className="legend"><i className="pymupdf" /> PyMuPDF <i className="docling" /> Docling <i className="mineru" /> MinerU <i className="user" /> your box <i className="man" /> saved piece</span>}
         </div>
         {pages && (
           <div className="sub drawbar">
             <button className={draw ? "on mini" : "mini"} onClick={() => setDraw((d) => !d)}>{draw ? "drawing… (drag on a page)" : "✏ Draw table box"}</button>
+            <label className="mini" title="run this engine on a box the moment you finish drawing it, then show the result on the right">auto-extract{" "}
+              <select value={auto} onChange={(e) => { setAuto(e.target.value); localStorage.setItem("autoExtract", e.target.value); }}>
+                <option value="pymupdf">PyMuPDF</option><option value="docling">Docling</option><option value="off">off</option>
+              </select></label>
             <button className="mini" disabled={!drawn.length || busy} onClick={() => extract("pymupdf")}>PyMuPDF extract ({drawn.length})</button>
             <button className="mini" disabled={!drawn.length || busy} onClick={() => extract("docling")}>Docling extract ({drawn.length})</button>
             <button className="mini" disabled={!drawn.length || busy} onClick={() => extract("mineru")} title="slow: about 15-30 s per box">MinerU extract ({drawn.length})</button>
@@ -171,7 +197,7 @@ function PdfPane({ item, onManual }) {
       </div>
       {!pages
         ? <iframe key={item.key + mode} title="pdf" src={nativeUrl(item)} />
-        : <iframe ref={frame} key={item.key + mode} title="pdf" srcDoc={renderedDoc(item, sizes[item.source])} onLoad={() => post({ type: "draw", on: draw })} />}
+        : <iframe ref={frame} key={item.key + mode} title="pdf" srcDoc={renderedDoc(item, sizes[item.source], docItems)} onLoad={() => post({ type: "draw", on: draw })} />}
     </div>
   );
 }
@@ -203,10 +229,20 @@ export default function Review() {
   const [sel, setSel] = useState({ pymupdf: [], docling: [], mineru: [] });   // portions ticked for merging, per engine, for the current item
   const [mergeMsg, setMergeMsg] = useState("");
 
-  const load = () => fetch("/api/items").then((r) => r.json()).then(setData);
+  const [loading, setLoading] = useState(true);
+  const [loadErr, setLoadErr] = useState("");
+  const load = (refresh = false) => {
+    setLoading(true);
+    setLoadErr("");
+    return fetch(`/api/items${refresh ? "?refresh=true" : ""}`)
+      .then((r) => (r.ok ? r.json() : Promise.reject(`HTTP ${r.status}`)))
+      .then((d) => { setData(d); return d; })
+      .catch((e) => setLoadErr(String(e)))
+      .finally(() => setLoading(false));
+  };
   const [bookmark, setBookmark] = useState(null);
   useEffect(() => {   // on power-up: load, then jump to the saved bookmark
-    fetch("/api/items").then((r) => r.json()).then((d) => { setData(d); if (d.bookmark) { setBookmark(d.bookmark); setPendingKey(d.bookmark.key); } });
+    load().then((d) => { if (d?.bookmark) { setBookmark(d.bookmark); setPendingKey(d.bookmark.key); } });
   }, []);
   const groups = useMemo(() => [...new Set(data.items.map((i) => i.group))], [data]);
   const pdfs = useMemo(() => [...new Set(data.items.filter((i) => !group || i.group === group).map((i) => i.pdf))], [data, group]);
@@ -225,15 +261,46 @@ export default function Review() {
     const t = setTimeout(() => fetch("/api/bookmark", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ key: item.key }) }), 600);
     return () => clearTimeout(t);
   }, [item?.key]);
+  // reload just one PDF's items (after a hand-drawn extract or merge) instead of all 56k, and splice them in place
+  const reloadDoc = (it) =>
+    fetch(`/api/items?group=${encodeURIComponent(it.group)}&pdf=${encodeURIComponent(it.pdf)}&refresh=true`)
+      .then((r) => (r.ok ? r.json() : Promise.reject(`HTTP ${r.status}`)))
+      .then((d) => setData((cur) => {
+        const fresh = new Map(d.items.map((i) => [i.key, i]));
+        const out = cur.items.map((i) => (fresh.has(i.key) ? { ...i, ...fresh.get(i.key), layout: i.layout, dup_of: i.dup_of, dup_total: i.dup_total } : i))
+          .filter((i) => i.group !== it.group || i.pdf !== it.pdf || fresh.has(i.key));
+        const have = new Set(out.map((i) => i.key));
+        const add = d.items.filter((i) => !have.has(i.key));
+        if (add.length) { const at = out.map((i) => i.group === it.group && i.pdf === it.pdf).lastIndexOf(true); out.splice(at + 1, 0, ...add); }
+        return { ...cur, items: out };
+      }))
+      .catch((e) => setLoadErr(String(e)));
+  const docItems = useMemo(() => (item ? data.items.filter((i) => i.group === item.group && i.pdf === item.pdf) : []), [data, item?.group, item?.pdf]);
+  const samePdf = (a, b) => a && b && a.group === b.group && a.pdf === b.pdf;
+  const docStarts = useMemo(() => list.reduce((a, it, i) => (i === 0 || !samePdf(list[i - 1], it) ? [...a, i] : a), []), [list]);
+  const curDoc = Math.max(0, docStarts.filter((st) => st <= Math.min(idx, list.length - 1)).length - 1);
+  const goDoc = (n) => docStarts.length && setIdx(docStarts[Math.min(Math.max(n, 0), docStarts.length - 1)]);
+  // the right-hand panel lists every table of the document (each page's tables), not just the first page's
+  const viewItem = useMemo(() => !item ? item : docItems.length < 2 ? item : ({ ...item,
+    pymupdf: docItems.flatMap((i) => i.pymupdf), docling: docItems.flatMap((i) => i.docling), mineru: docItems.flatMap((i) => i.mineru || []) }), [item, docItems]);
   const saved = item && data.choices[item.key];
   useEffect(() => { setNote(saved?.note ?? ""); setSel({ pymupdf: [], docling: [], mineru: [] }); setMergeMsg(""); }, [item?.key]);
+  const [specMsg, setSpecMsg] = useState("");
+  useEffect(() => { setSpecMsg(""); }, [item?.key, engine]);
+  const saveSpec = () => {
+    setSpecMsg("saving…");
+    fetch("/api/spec-tables", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ group: item.group, pdf: item.pdf, engine, files: sel[engine] }) })
+      .then((r) => r.json().then((j) => (r.ok ? j : Promise.reject(j.detail || "failed"))))
+      .then((j) => setSpecMsg(`saved ${j.saved} box${j.saved === 1 ? "" : "es"} (${j.tables} table${j.tables === 1 ? "" : "s"}) to ${j.spec}`))
+      .catch((e) => setSpecMsg(`failed: ${typeof e === "string" ? e : JSON.stringify(e)}`));
+  };
   const toggle = (file) => setSel((s) => ({ ...s, [engine]: s[engine].includes(file) ? s[engine].filter((x) => x !== file) : [...s[engine], file] }));
   const merge = () => {
     setMergeMsg("merging…");
     fetch("/api/manual/merge", { method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ group: item.group, pdf: item.pdf, engine, anchor_page: item.page, files: sel[engine] }) })
       .then((r) => r.json().then((j) => (r.ok ? j : Promise.reject(j.detail || "failed"))))
-      .then((j) => { setMergeMsg(`merged into ${j.file} (${j.rows} rows)`); setSel((s) => ({ ...s, [engine]: [] })); return load().then(() => setPendingKey(item.key)); })
+      .then((j) => { setMergeMsg(`merged into ${j.file} (${j.rows} rows)`); setSel((s) => ({ ...s, [engine]: [] })); return reloadDoc(item).then(() => setPendingKey(item.key)); })
       .catch((e) => setMergeMsg(`merge failed: ${typeof e === "string" ? e : JSON.stringify(e)}`));
   };
   useEffect(() => { setIdx(0); }, [group, pdf, onlyOpen, onlyBoth, onlyMulti, onlyDiff, minRows, hideDup]);
@@ -266,8 +333,8 @@ export default function Review() {
   useEffect(() => {
     const onKey = (e) => {
       if (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA" || e.target.tagName === "SELECT") return;
-      if (e.key === "ArrowRight") setIdx((i) => Math.min(i + 1, list.length - 1));
-      else if (e.key === "ArrowLeft") setIdx((i) => Math.max(i - 1, 0));
+      if (e.key === "ArrowRight") goDoc(curDoc + 1);
+      else if (e.key === "ArrowLeft") goDoc(curDoc - 1);
       else if (e.key === "1") save("pymupdf");
       else if (e.key === "2") save("docling");
       else if (e.key === "3") save("mineru");
@@ -300,18 +367,18 @@ export default function Review() {
         <label title="only one engine found it, or they differ in columns or by more than 2 rows"><input type="checkbox" checked={onlyDiff} onChange={(e) => setOnlyDiff(e.target.checked)} /> engines disagree</label>
         <label title="hide small tables">min rows <input className="goto" type="number" min="0" value={minRows} onChange={(e) => setMinRows(+e.target.value || 0)} onKeyDown={(e) => e.stopPropagation()} /></label>
         <label title="identical table text (after merging across pages) already seen earlier in the list"><input type="checkbox" checked={hideDup} onChange={(e) => setHideDup(e.target.checked)} /> hide duplicates</label>
-        <button className="nav" onClick={() => setIdx((i) => Math.max(i - 1, 0))} disabled={!list.length || idx <= 0}>◀ Prev table</button>
-        <span title="type a table number and press Enter">go to <input className="goto" type="number" min="1" max={list.length} key={idx} defaultValue={list.length ? Math.min(idx, list.length - 1) + 1 : 0}
-          onKeyDown={(e) => { if (e.key === "Enter") { const n = parseInt(e.target.value, 10); if (n >= 1) setIdx(Math.min(n, list.length) - 1); e.target.blur(); } e.stopPropagation(); }} /> / {list.length}</span>
-        <button className="nav" onClick={() => setIdx((i) => Math.min(i + 1, list.length - 1))} disabled={!list.length || idx >= list.length - 1}>Next table ▶</button>
-        <button onClick={load} title="reload items (Docling is still writing)">↻</button>
+        <button className="nav" onClick={() => goDoc(curDoc - 1)} disabled={!list.length || curDoc <= 0}>◀ Prev document</button>
+        <span title="type a document number and press Enter">go to <input className="goto" type="number" min="1" max={docStarts.length} key={curDoc} defaultValue={docStarts.length ? curDoc + 1 : 0}
+          onKeyDown={(e) => { if (e.key === "Enter") { const n = parseInt(e.target.value, 10); if (n >= 1) goDoc(n - 1); e.target.blur(); } e.stopPropagation(); }} /> / {docStarts.length}</span>
+        <button className="nav" onClick={() => goDoc(curDoc + 1)} disabled={!list.length || curDoc >= docStarts.length - 1}>Next document ▶</button>
+        <button onClick={() => load(true)} title="reload items (Docling is still writing)">↻</button>
         {last && (item?.key === last.key
           ? <span className="lastbadge">★ last reviewed table ({LABEL[last.better]})</span>
           : <button className="lastbtn" onClick={goLast} title={`${last.group}/${last.pdf} page ${last.page}`}>★ go to last reviewed: {last.pdf} p{last.page}</button>)}
         <a href="#/">← Home</a> <a href="#/duplicates">Duplicates →</a>
         <span className="stats">reviewed {total}: PyMuPDF {counts.pymupdf || 0} · Docling {counts.docling || 0} · MinerU {counts.mineru || 0} · tie {counts.tie || 0} · neither {counts.neither || 0}</span>
       </header>
-      {!item ? <div className="empty">No tables match the filters.</div> : (
+      {!item ? <div className="empty">{loading ? "Loading tables…" : loadErr ? `Failed to load /api/items (${loadErr}) — make sure table-review/server.py is running on port 8790.` : "No tables match the filters."}</div> : (
         <>
           {item.layout && (item.layout.layout === "two-column text" || item.layout.two_col_pages.length > 0) && (
             <div className="colbar" title="two_col test in src/make_60_groups/similar_harness_scan.py page_features(): 6+ lines in each half, few crossing the midline">
@@ -328,7 +395,7 @@ export default function Review() {
             </div>
           )}
           <div className="panes">
-            <PdfPane item={item} onManual={(k, eng) => load().then(() => { setPendingKey(k); setEngine(eng); })} />
+            <PdfPane item={item} docItems={docItems} onManual={(k, eng) => reloadDoc(item).then(() => { setPendingKey(k); setEngine(eng); })} />
             <div className="right">
               <div className="tabs">
                 {ENGINES.map((e) => (
@@ -342,10 +409,12 @@ export default function Review() {
                 ))}
               </div>
               <div className="mergebar">
+                <button className="nav" disabled={!(viewItem?.[engine]?.length)} onClick={saveSpec}
+                  title="write the boxes of the ticked tables (or all of this engine's tables in the document) into the PDF's spec file">Save boxes to spec ({sel[engine].length || "all"})</button>{specMsg && <span className="hint"> {specMsg}</span>}
                 <button className="nav" disabled={sel[engine].length < 2} onClick={merge}>Merge selected tables ({sel[engine].length})</button>
                 <span className="hint">{mergeMsg || "Tick “merge” on two or more portions (e.g. the page-11 piece and the page-12 piece); they are joined in page order."}</span>
               </div>
-              <div className="content"><TableView engine={engine} item={item} fmt={fmt} onChanged={load} sel={sel[engine]} toggle={toggle} /></div>
+              <div className="content"><TableView engine={engine} item={viewItem} fmt={fmt} onChanged={load} sel={sel[engine]} toggle={toggle} /></div>
             </div>
           </div>
           <footer>
