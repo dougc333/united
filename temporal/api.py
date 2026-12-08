@@ -21,7 +21,7 @@ from temporalio.client import Client, WorkflowExecutionStatus
 from temporalio.service import RPCError
 
 import categories as C
-from table_workflow import QUEUE as TABLE_QUEUE, ChunkGateParams, ChunkGateWorkflow, TableExtractionWorkflow, TableParams, Tier1EvalParams, Tier1EvalWorkflow
+from table_workflow import QUEUE as TABLE_QUEUE, BothScoreParams, BothScoreWorkflow, ChunkGateParams, ChunkGateWorkflow, TableExtractionWorkflow, TableParams, Tier1EvalParams, Tier1EvalWorkflow
 from workflows import AllCategoriesWorkflow, CategoryWorkflow, QCWorkflow
 from review_diagnostics import diagnose as diagnose_review_page
 
@@ -245,6 +245,26 @@ async def start_table_extraction(body: dict = Body(...)):
         task_queue=TABLE_QUEUE,
     )
     return {"started": wid, "queue": TABLE_QUEUE, "groups": groups, "engine": engine, "rsi_repair": rsi_repair, "max_usd": max_usd}
+
+
+@app.post("/api/score-both")
+async def start_both_score(body: dict = Body(default={})):
+    """Start BothScoreWorkflow: PyMuPDF + Docling on a random sample of non-duplicate PDFs, scored and gated for review."""
+    raw = body.get("groups") or ["01", "02", "03"]
+    if isinstance(raw, str):
+        raw = [g.strip() for g in raw.split(",") if g.strip()]
+    groups = [str(g).strip().zfill(2) for g in raw if re.fullmatch(r"\d{1,2}", str(g).strip())]
+    if not groups:
+        raise HTTPException(400, "Provide one or more group numbers")
+    c = await client()
+    await _ensure_table_worker(c)
+    wid = f"united-both-score-{datetime.now(timezone.utc).strftime('%Y%m%d-%H%M%S')}"
+    await c.start_workflow(
+        BothScoreWorkflow.run,
+        BothScoreParams(groups=groups, sample=int(body.get("sample") or 100), seed=int(body.get("seed") or 7),
+                        max_pages=int(body.get("max_pages") or 40), force=bool(body.get("force", False))),
+        id=wid, task_queue=TABLE_QUEUE)
+    return {"started": wid, "queue": TABLE_QUEUE, "groups": groups}
 
 
 @app.get("/api/extract-tables/{wid}")

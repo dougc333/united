@@ -17,7 +17,7 @@ from temporalio import workflow
 from temporalio.common import RetryPolicy
 
 with workflow.unsafe.imports_passed_through():
-    from table_activities import chunk_gate_groups, extract_pdf, join_tables, table_tasks, teacher_repair_groups, tier1_eval_activity
+    from table_activities import chunk_gate_groups, extract_pdf, join_tables, pick_score_sample, score_both_engines, table_tasks, teacher_repair_groups, tier1_eval_activity
 
 QUEUE = "united-tables"
 PARALLEL = {"pymupdf": 6, "docling": 3, "mineru": 1}      # Docling loads models per process: keep it small
@@ -152,3 +152,60 @@ class Tier1EvalWorkflow:
         )
         self.s["phase"] = "done"
         return self.s
+
+
+@dataclass
+class BothScoreParams:
+    groups: list[str] = field(default_factory=lambda: ["01", "02", "03"])
+    sample: int = 100               # PDFs to score
+    seed: int = 7                   # same seed + same groups = same sample
+    max_pages: int = 40             # skip long PDFs: Docling runs on every page here
+    force: bool = False             # re-extract PDFs that already have output (new code / config)
+    redo_untimed: bool = False      # instead of sampling: re-extract the scored PDFs that have no per-page timing (older code)
+
+
+@workflow.defn
+class BothScoreWorkflow:
+    """Run PyMuPDF and Docling on a random sample of NON-duplicate PDFs, score how well they agree, and gate every PDF for review.
+    Duplicates (duplicate-groups.csv non-canonical copies, near-duplicate members) and already-scored PDFs are never picked.
+    Rows land in table-extraction/both-engine-scores.json with gate = pending_review; the Table Review page shows them.
+    Workflow id: united-both-score-<ts>.  Task queue: united-tables."""
+
+    def __init__(self) -> None:
+        self.s = {"phase": "starting", "engine": "", "total": 0, "done": 0, "failed": 0, "failures": [], "sample": None,
+                  "summary": None, "started_at": None}
+
+    @workflow.query
+    def state(self) -> dict:
+        return self.s
+
+    @workflow.run
+    async def run(self, p: BothScoreParams) -> dict:
+        s = self.s
+        s["started_at"] = workflow.now().isoformat()
+        s["phase"] = "picking sample"
+        pick = await workflow.execute_activity(pick_score_sample, args=[p.groups, p.sample, p.seed, p.max_pages, p.redo_untimed],
+                                               start_to_close_timeout=timedelta(minutes=15))
+        tasks = pick["tasks"]
+        s["sample"] = {k: v for k, v in pick.items() if k != "tasks"} | {"picked": len(tasks)}
+        for eng in ("pymupdf", "docling"):
+            s.update(phase=f"extracting ({eng})", engine=eng, total=len(tasks), done=0)
+            sem = asyncio.Semaphore(PARALLEL[eng])
+
+            async def one(t: dict) -> None:
+                async with sem:
+                    try:
+                        await workflow.execute_activity(extract_pdf, args=[eng, t, p.force or bool(t.get("redo")), False],
+                                                        start_to_close_timeout=max(TIMEOUT[eng], timedelta(seconds=t.get("timeout_s", 0) + 120)),
+                                                        retry_policy=RetryPolicy(maximum_attempts=2))
+                    except Exception as e:  # noqa: BLE001 - failed twice: count it, score what exists
+                        s["failed"] += 1
+                        if len(s["failures"]) < 20:
+                            s["failures"].append({"pdf": f"{t['group']}/{t['document_id']}", "engine": eng, "error": str(e)[:200]})
+                    s["done"] += 1
+            await asyncio.gather(*(one(t) for t in tasks))
+        s["phase"] = "scoring + gating for review"
+        run_id = workflow.info().workflow_id
+        s["summary"] = await workflow.execute_activity(score_both_engines, args=[tasks, run_id], start_to_close_timeout=timedelta(minutes=15))
+        s["phase"] = "done"
+        return s

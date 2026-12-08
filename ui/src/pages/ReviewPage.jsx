@@ -220,6 +220,11 @@ export default function Review() {
   const [onlyDiff, setOnlyDiff] = useState(false);    // the two engines disagree: different shape, or only one found it
   const [minRows, setMinRows] = useState(0);
   const [hideDup, setHideDup] = useState(false);   // keep only the first copy of identical tables
+  const [scored, setScored] = useState("");   // "" | "both" (run on PyMuPDF + Docling by BothScoreWorkflow) | "pending" (still gated for review)
+  const [both, setBoth] = useState({ rows: {}, summary: null });
+  const loadBoth = () => fetch("/api/both-scores").then((r) => (r.ok ? r.json() : null)).then((d) => d && setBoth(d)).catch(() => {});
+  useEffect(() => { loadBoth(); }, []);
+  const setGate = (key, gate) => fetch("/api/both-gate", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ key, gate }) }).then(loadBoth);
   const [idx, setIdx] = useState(0);
   const [engine, setEngine] = useState("pymupdf");
   const [fmt, setFmt] = useState("html");
@@ -252,8 +257,9 @@ export default function Review() {
       (!onlyOpen || !data.choices[i.key]) && (!onlyBoth || (i.pymupdf.length && i.docling.length)) &&
       (!onlyMulti || [...i.pymupdf, ...i.docling].some((e) => e.pages && e.pages[1] > e.pages[0])) &&
       (!onlyDiff || disagree(i)) && (!hideDup || !i.dup_of) &&
+      (!scored || (both.rows[`${i.group}/${i.pdf}`] && (scored !== "pending" || both.rows[`${i.group}/${i.pdf}`].gate === "pending_review"))) &&
       (!minRows || Math.max(0, ...[...i.pymupdf, ...i.docling].map((e) => e.rows || 0)) >= minRows)),
-    [data, group, pdf, onlyOpen, onlyBoth, onlyMulti, onlyDiff, minRows, hideDup],
+    [data, group, pdf, onlyOpen, onlyBoth, onlyMulti, onlyDiff, minRows, hideDup, scored, both],
   );
   const item = list[Math.min(idx, list.length - 1)];
   useEffect(() => {   // the latest table viewed is the only bookmark kept; the app reopens there
@@ -359,12 +365,17 @@ export default function Review() {
         </select>
         <select value={pdf} onChange={(e) => setPdf(e.target.value)}>
           <option value="">All PDFs ({pdfs.length})</option>
-          {pdfs.map((p) => <option key={p} value={p}>{p}{last?.pdf === p && (!group || last.group === group) ? "  ★ last reviewed" : ""}</option>)}
+          {pdfs.map((p) => <option key={p} value={p}>{both.rows[`${group || data.items.find((i) => i.pdf === p)?.group}/${p}`] ? "⚖ " : ""}{p}{last?.pdf === p && (!group || last.group === group) ? "  ★ last reviewed" : ""}</option>)}
         </select>
         <label><input type="checkbox" checked={onlyOpen} onChange={(e) => setOnlyOpen(e.target.checked)} /> unreviewed only</label>
         <label><input type="checkbox" checked={onlyBoth} onChange={(e) => setOnlyBoth(e.target.checked)} /> both engines found a table</label>
         <label title="tables that continue onto the next page"><input type="checkbox" checked={onlyMulti} onChange={(e) => setOnlyMulti(e.target.checked)} /> spans pages</label>
         <label title="only one engine found it, or they differ in columns or by more than 2 rows"><input type="checkbox" checked={onlyDiff} onChange={(e) => setOnlyDiff(e.target.checked)} /> engines disagree</label>
+        <select value={scored} onChange={(e) => { setScored(e.target.value); setIdx(0); }} title="PDFs that BothScoreWorkflow ran on PyMuPDF and Docling (⚖)">
+          <option value="">all PDFs</option>
+          <option value="both">⚖ scored on both engines ({both.summary?.pdfs ?? 0})</option>
+          <option value="pending">⚖ awaiting review ({both.summary?.gates?.pending_review ?? 0})</option>
+        </select>
         <label title="hide small tables">min rows <input className="goto" type="number" min="0" value={minRows} onChange={(e) => setMinRows(+e.target.value || 0)} onKeyDown={(e) => e.stopPropagation()} /></label>
         <label title="identical table text (after merging across pages) already seen earlier in the list"><input type="checkbox" checked={hideDup} onChange={(e) => setHideDup(e.target.checked)} /> hide duplicates</label>
         <button className="nav" onClick={() => goDoc(curDoc - 1)} disabled={!list.length || curDoc <= 0}>◀ Prev document</button>
@@ -387,6 +398,19 @@ export default function Review() {
               {item.layout.two_col_pages.includes(item.page) && <b> · this page is flagged</b>}
             </div>
           )}
+          {both.rows[`${item.group}/${item.pdf}`] && (() => {
+            const r = both.rows[`${item.group}/${item.pdf}`], t = (e) => (e.seconds_per_page != null ? `${e.seconds_per_page.toFixed(2)} s/page` : "n/a");
+            return (
+              <div className={`scorebar ${r.gate}`} title="PyMuPDF and Docling were both run on every page of this PDF. Docling model load time is not counted.">
+                ⚖ scored on both engines · agreement {r.agreement == null ? "n/a (no tables)" : `${Math.round(r.agreement * 100)}%`} · {r.matched} matched, {r.pymupdf_only} PyMuPDF only, {r.docling_only} Docling only
+                {" "}· PyMuPDF {t(r.pymupdf)} · Docling {t(r.docling)}{r.needs_attention ? " · ⚠ needs attention" : ""} ·{" "}
+                <b>{r.gate === "pending_review" ? "awaiting review" : r.gate}</b>
+                {r.gate !== "approved" && <button className="mini" onClick={() => setGate(r.key, "approved")}>approve</button>}
+                {r.gate !== "rejected" && <button className="mini" onClick={() => setGate(r.key, "rejected")}>reject</button>}
+                {r.gate !== "pending_review" && <button className="mini" onClick={() => setGate(r.key, "pending_review")}>reset</button>}
+              </div>
+            );
+          })()}
           {item.dup_total > 1 && (
             <div className="dupbar">
               {item.dup_of

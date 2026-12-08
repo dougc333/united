@@ -8,6 +8,8 @@ from __future__ import annotations
 
 import argparse
 import csv
+import functools
+import hashlib
 import html
 import io
 import json
@@ -97,6 +99,33 @@ def write_table(folder: Path, base: str, rows: list[list[str]], context_above: d
     (folder / f"{base}.csv").write_text(to_csv(rows), encoding="utf-8")
     (folder / f"{base}.html").write_text(to_html(rows, context_above=context_above, footnote=footnote), encoding="utf-8")
     (folder / f"{base}.md").write_text(to_md(rows, context_above=context_above, footnote=footnote), encoding="utf-8")
+
+
+@functools.lru_cache(maxsize=1)
+def _code_version() -> dict:
+    """Which code made the output: hash of this file (always) plus git commit/dirty flag (when available)."""
+    info = {"code_sha": hashlib.sha1(Path(__file__).read_bytes()).hexdigest()[:10], "git_commit": None, "git_dirty": None}
+    try:
+        git = lambda *a: subprocess.run(["git", "-C", str(ROOT), *a], capture_output=True, text=True, timeout=10, check=True).stdout.strip()  # noqa: E731
+        info["git_commit"] = git("rev-parse", "--short", "HEAD")
+        info["git_dirty"] = bool(git("status", "--porcelain", "--", "src/table", "src/detector_config.py", "src/boxes.py", "configs"))
+    except Exception:  # noqa: BLE001 - not a git checkout / git missing: code_sha still identifies the code
+        pass
+    return info
+
+
+def extractor_info(engine: str, cfg: dict | None = None) -> dict:
+    """Provenance block written into tables.json so stale output can be found after the code changes."""
+    info = {**_code_version(), "library": None, "config_sha": None}
+    try:
+        lib = {"pymupdf": "pymupdf", "docling": "docling", "mineru": "mineru"}[engine]
+        from importlib import metadata
+        info["library"] = f"{lib} {metadata.version(lib)}"
+    except Exception:  # noqa: BLE001
+        pass
+    if cfg is not None:
+        info["config_sha"] = hashlib.sha1(json.dumps(cfg, sort_keys=True, default=str).encode()).hexdigest()[:10]
+    return info
 
 
 def write_layout(folder: Path, task: dict, engine: str, layout: dict) -> None:
@@ -494,18 +523,21 @@ def pymupdf_job(task: dict, force: bool, layout_only: bool = False) -> dict:
     write_layout(folder, task, "pymupdf", layout)
     if not layout_only:
         (folder / "tables.json").write_text(json.dumps({
-            "source": task["source"], "engine": "pymupdf", "family": cfg.get("family"),
+            "source": task["source"], "engine": "pymupdf", "family": cfg.get("family"), "extractor": extractor_info("pymupdf", cfg),
             "tables": tables, "uncertain_pages": uncertain_pages,
-            "errors": errors, "seconds": round(time.perf_counter() - t0, 2),
+            "errors": errors, "seconds": (sec := round(time.perf_counter() - t0, 2)),
+            "pages_processed": len(pages), "seconds_per_page": round(sec / max(1, len(pages)), 3),
         }, indent=1))
     return {"tables": len(tables), "errors": len(errors)}
 
 
 _CONV = None
+_CONV_FORMAT = None
+_CONV_READY = False
 
 
 def docling_job(task: dict, force: bool, layout_only: bool = False) -> dict:
-    global _CONV
+    global _CONV, _CONV_FORMAT, _CONV_READY
     folder = OUT / "docling" / task["group"] / safe(task["document_id"])
     done = folder / ("layout.json" if layout_only else "tables.json")
     if done.exists() and not force:
@@ -516,9 +548,20 @@ def docling_job(task: dict, force: bool, layout_only: bool = False) -> dict:
         from docling.document_converter import DocumentConverter, PdfFormatOption
         opts = PdfPipelineOptions(do_ocr=False, do_table_structure=True)
         _CONV = DocumentConverter(format_options={InputFormat.PDF: PdfFormatOption(pipeline_options=opts)})
+        _CONV_FORMAT = InputFormat.PDF
+    load_s = 0.0
+    if not _CONV_READY:   # models load lazily on first use: do it here so `seconds` is pure processing time
+        tl = time.perf_counter()
+        _CONV.initialize_pipeline(_CONV_FORMAT)
+        load_s, _CONV_READY = round(time.perf_counter() - tl, 2), True
     t0, tables, errors, layout = time.perf_counter(), [], [], {}
     folder.mkdir(parents=True, exist_ok=True)
-    lo, hi = min(task["table_pages"]), max(task["table_pages"])
+    if task.get("table_pages"):
+        lo, hi = min(task["table_pages"]), max(task["table_pages"])
+    else:   # no page list (group tasks): the whole PDF
+        import pymupdf
+        with pymupdf.open(ROOT / task["source"]) as _d:
+            lo, hi = 1, max(1, len(_d))
     try:
         res = _CONV.convert(str(ROOT / task["source"]), page_range=(lo, hi))
         doc = res.document
@@ -547,8 +590,10 @@ def docling_job(task: dict, force: bool, layout_only: bool = False) -> dict:
     write_layout(folder, task, "docling", layout)
     if not layout_only:
         (folder / "tables.json").write_text(json.dumps({
-            "source": task["source"], "engine": "docling", "page_range": [lo, hi],
-            "tables": tables, "errors": errors, "seconds": round(time.perf_counter() - t0, 2),
+            "source": task["source"], "engine": "docling", "extractor": extractor_info("docling"), "page_range": [lo, hi],
+            "tables": tables, "errors": errors, "seconds": (sec := round(time.perf_counter() - t0, 2)),
+            "pages_processed": hi - lo + 1, "seconds_per_page": round(sec / (hi - lo + 1), 3),
+            "model_load_seconds": load_s,   # excluded from `seconds`; 0 when this process already had the models loaded
         }, indent=1))
     return {"tables": len(tables), "errors": len(errors)}
 
@@ -579,7 +624,7 @@ def mineru_job(task: dict, force: bool, layout_only: bool = False) -> dict:
         errors.append({"error": f"{type(e).__name__}: {str(e)[:200]}"})
     write_layout(folder, task, "mineru", layout)
     (folder / "tables.json").write_text(json.dumps({
-        "source": task["source"], "engine": "mineru", "pages": pages,
+        "source": task["source"], "engine": "mineru", "extractor": extractor_info("mineru"), "pages": pages,
         "tables": tables, "errors": errors, "seconds": round(time.perf_counter() - t0, 2),
     }, indent=1))
     return {"tables": len(tables), "errors": len(errors)}
