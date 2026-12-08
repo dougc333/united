@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Run docling-serve (FastAPI) on http://127.0.0.1:5001 using the dougc333/docling fork.
+# Setup (once):  uv venv --python 3.12 ~/docling-serve/.venv
+#                uv pip install --python ~/docling-serve/.venv/bin/python docling-serve \
+#                  "docling-slim[standard,service-client,models-remote,format-opendocument] @ git+https://github.com/dougc333/docling@main"
+# Use it from the table pipeline:  DOCLING_SERVE_URL=http://127.0.0.1:5001 bin/py temporal/table_worker.py
+# (the worker keeps converting in-process when DOCLING_SERVE_URL is not set).  API docs: http://127.0.0.1:5001/docs
+set -euo pipefail
+VENV="${DOCLING_SERVE_VENV:-$HOME/docling-serve/.venv}"
+export DOCLING_DEBUG_PROFILE_PIPELINE_TIMINGS=true   # per-stage times in every response -> page_seconds in tables.json
+exec "$VENV/bin/docling-serve" run --host "${DOCLING_SERVE_HOST:-127.0.0.1}" --port "${DOCLING_SERVE_PORT:-5001}" "$@"

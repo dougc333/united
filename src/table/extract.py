@@ -128,6 +128,8 @@ def extractor_info(engine: str, cfg: dict | None = None) -> dict:
         lib = {"pymupdf": "pymupdf", "docling": "docling", "mineru": "mineru"}[engine]
         from importlib import metadata
         info["library"] = f"{lib} {metadata.version(lib)}"
+        if engine == "docling" and os.environ.get("DOCLING_SERVE_URL"):
+            info["library"] = _docling_serve_version(os.environ["DOCLING_SERVE_URL"].rstrip("/"))
     except Exception:  # noqa: BLE001
         pass
     if cfg is not None:
@@ -552,11 +554,13 @@ def _docling_page_seconds(res, convert_s: float) -> dict[str, float]:
     """Seconds Docling spent on each page. Docling profiles its stages (settings.debug.profile_pipeline_timings): parse, layout,
     layout post-processing, table structure and assembly are timed per page (layout per batch of pages, shared evenly over the batch);
     document-level steps are shared evenly. The shares are scaled so they add up to the measured convert time."""
-    pages = [p.page_no for p in res.pages]
+    return _page_seconds_from([p.page_no for p in res.pages], {k: list(v.times) for k, v in res.timings.items()}, convert_s)
+
+
+def _page_seconds_from(pages: list[int], t: dict[str, list[float]], convert_s: float) -> dict[str, float]:
     n = len(pages)
     if not n:
         return {}
-    t = {k: list(v.times) for k, v in res.timings.items()}
     raw = [0.0] * n
     for stage in ("page_parse", "layout_postprocess", "table_structure", "page_assemble", "ocr"):
         for i, v in enumerate(t.get(stage, [])[:n]):
@@ -570,6 +574,41 @@ def _docling_page_seconds(res, convert_s: float) -> dict[str, float]:
     raw = [r + shared for r in raw]
     tot = sum(raw) or 1.0
     return {str(pn): round(convert_s * r / tot, 3) for pn, r in zip(pages, raw)}
+
+
+def docling_serve_url() -> str:
+    """DOCLING_SERVE_URL (e.g. http://127.0.0.1:5001) makes docling_job convert through a running docling-serve instead of in-process."""
+    return os.environ.get("DOCLING_SERVE_URL", "").rstrip("/")
+
+
+@functools.lru_cache(maxsize=1)
+def _docling_serve_version(url: str) -> str:
+    import requests
+    try:
+        v = requests.get(url + "/version", timeout=10).json()
+        return f"docling {v.get('docling')} via docling-serve {v.get('docling-serve')}"
+    except Exception:  # noqa: BLE001
+        return "docling via docling-serve"
+
+
+def _convert_via_server(url: str, src: Path, lo: int, hi: int):
+    """Convert pages lo..hi of a PDF with docling-serve. Returns (DoclingDocument, per-page seconds). Model load happens once, in the
+    server, so there is none to count here; the server's own processing_time is the convert time."""
+    import requests
+    from docling_core.types.doc import DoclingDocument
+
+    with src.open("rb") as fh:
+        r = requests.post(url + "/v1/convert/file", files={"files": (src.name, fh, "application/pdf")}, timeout=5200,
+                          data={"to_formats": "json", "do_ocr": "false", "include_images": "false", "do_table_structure": "true",
+                                "page_range": [str(lo), str(hi)]})
+    r.raise_for_status()
+    body = r.json()
+    if body.get("status") not in ("success", "partial_success"):
+        raise RuntimeError(f"docling-serve status {body.get('status')}: {str(body.get('errors'))[:200]}")
+    doc = DoclingDocument.model_validate(body["document"]["json_content"])
+    pages = sorted(int(k) for k in doc.pages)
+    t = {k: list(v.get("times", [])) for k, v in (body.get("timings") or {}).items()}
+    return doc, _page_seconds_from(pages, t, float(body.get("processing_time") or 0.0))
 
 
 def _docling_contexts(doc) -> dict:
@@ -618,7 +657,8 @@ def docling_job(task: dict, force: bool, layout_only: bool = False) -> dict:
     done = folder / ("layout.json" if layout_only else "tables.json")
     if done.exists() and not force:
         return {"skipped": True}
-    if _CONV is None:
+    serve = docling_serve_url()
+    if _CONV is None and not serve:
         from docling.datamodel.base_models import InputFormat
         from docling.datamodel.pipeline_options import PdfPipelineOptions
         from docling.document_converter import DocumentConverter, PdfFormatOption
@@ -628,7 +668,7 @@ def docling_job(task: dict, force: bool, layout_only: bool = False) -> dict:
         _CONV = DocumentConverter(format_options={InputFormat.PDF: PdfFormatOption(pipeline_options=opts)})
         _CONV_FORMAT = InputFormat.PDF
     load_s = 0.0
-    if not _CONV_READY:   # models load lazily on first use: do it here so `seconds` is pure processing time
+    if not serve and not _CONV_READY:   # models load lazily on first use: do it here so `seconds` is pure processing time
         tl = time.perf_counter()
         _CONV.initialize_pipeline(_CONV_FORMAT)
         load_s, _CONV_READY = round(time.perf_counter() - tl, 2), True
@@ -642,10 +682,13 @@ def docling_job(task: dict, force: bool, layout_only: bool = False) -> dict:
         with pymupdf.open(ROOT / task["source"]) as _d:
             lo, hi = 1, max(1, len(_d))
     try:
-        tc = time.perf_counter()
-        res = _CONV.convert(str(ROOT / task["source"]), page_range=(lo, hi))
-        page_seconds = _docling_page_seconds(res, time.perf_counter() - tc)
-        doc = res.document
+        if serve:
+            doc, page_seconds = _convert_via_server(serve, ROOT / task["source"], lo, hi)
+        else:
+            tc = time.perf_counter()
+            res = _CONV.convert(str(ROOT / task["source"]), page_range=(lo, hi))
+            page_seconds = _docling_page_seconds(res, time.perf_counter() - tc)
+            doc = res.document
         ctxs = _docling_contexts(doc)
         seen: dict[int, int] = {}
         for tab in doc.tables:
