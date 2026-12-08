@@ -332,6 +332,28 @@ def _one_column_boxes(page, found: list, tcfg: dict) -> list:
     return out
 
 
+def _text_len(tab) -> int:
+    return sum(len("".join(c.split())) for r in tab.extract() for c in r if c)
+
+
+def _collapse_with_strict(page, tab, tcfg: dict):
+    """strategy="lines" splits a table at every stray vertical edge, which gives many half-empty columns. When strategy=
+    "lines_strict" finds the same box with the same rows, fewer columns and no less text, its grid is the real one: use it.
+    Only tried for tables with >= 3 columns that are mostly empty (find_tables is the slow call, so it is not run for the rest)."""
+    if tab.col_count < 3:
+        return None
+    rows = tab.extract()
+    cells = [c for r in rows for c in r]
+    if not cells or sum(1 for c in cells if c) / len(cells) > tcfg.get("strict_collapse_max_fill", 0.65):
+        return None
+    base = _text_len(tab)
+    for st in page.find_tables(strategy="lines_strict").tables:
+        if (st.row_count == tab.row_count and 2 <= st.col_count < tab.col_count
+                and all(abs(a - b) <= 4 for a, b in zip(st.bbox, tab.bbox)) and _text_len(st) >= 0.98 * base):
+            return st
+    return None
+
+
 def _page_tables(page, cfg: dict) -> list[tuple[object, str]]:
     tcfg = cfg.get("table", {})
     primary = tcfg.get("strategy", "lines")
@@ -340,6 +362,12 @@ def _page_tables(page, cfg: dict) -> list[tuple[object, str]]:
         for t in page.find_tables(strategy=primary).tables
         if t.row_count and t.col_count and _is_real_table(page, t, primary, tcfg)
     ]
+    if primary == "lines" and tcfg.get("strict_collapse", True):
+        collapsed = []
+        for t, strat in found:
+            st = _collapse_with_strict(page, t, tcfg)
+            collapsed.append((st, "lines_strict") if st is not None else (t, strat))
+        found = collapsed
     if tcfg.get("fallback_horizontal_lines", False) and _wide_hlines(page) >= tcfg.get("min_horizontal_lines", 4):
         alt = page.find_tables(horizontal_strategy="lines", vertical_strategy="text").tables
         for t in alt:
