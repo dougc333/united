@@ -37,6 +37,7 @@ sys.path.insert(0, str(ROOT / "src" / "dedup"))
 sys.path.insert(0, str(ROOT / "src"))
 from extract import clean_rows, mineru_tables, to_csv, to_html, to_md  # noqa: E402
 from merge import norm, repeated_header_rows  # noqa: E402
+import both_score  # noqa: E402
 
 app = FastAPI()
 
@@ -190,6 +191,24 @@ def items(group: str = "", pdf: str = "", dedup: bool = False, refresh: bool = F
     _ITEMS_CACHE.update({"at": _time.time(), "key": ck, "data": {"items": out}})
     bm = json.loads(BOOKMARK.read_text()) if BOOKMARK.exists() else None
     return {"items": out, "choices": read_choices(), "bookmark": bm}
+
+
+@app.get("/api/both-scores")
+def both_scores():
+    """PDFs that were run on both PyMuPDF and Docling (BothScoreWorkflow), keyed group/pdf, with their review gate."""
+    rows = both_score.read_scores()
+    return {"rows": rows, "summary": both_score.summary(rows)}
+
+
+@app.put("/api/both-gate")
+def both_gate(body: dict = Body(...)):
+    """Approve / reject / reset one scored PDF: {key: "group/pdf", gate: pending_review|approved|rejected, note}."""
+    try:
+        return both_score.set_gate(str(body.get("key", "")), str(body.get("gate", "")), str(body.get("note", "")))
+    except KeyError:
+        raise HTTPException(404, "that PDF was not scored on both engines")
+    except ValueError as e:
+        raise HTTPException(400, str(e))
 
 
 @app.get("/api/groups")

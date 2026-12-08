@@ -148,3 +148,8 @@
 .review-shell .legend i.user { border-color: #2f9e44; border-style: dashed; }
 .review-shell .legend i.mineru { border-color: #9c36b5; border-style: double; border-width: 4px; width: 6px; height: 6px; }
 .review-shell .legend i.man { border-color: #0c8599; border-style: dotted; }
+
+.scorebar { padding: 4px 10px; font-size: 12px; background: #eef3ff; border-bottom: 1px solid #c8d4f5; }
+.scorebar.approved { background: #e8f7ec; border-color: #b7e0c3; }
+.scorebar.rejected { background: #fdecec; border-color: #f0c0c0; }
+.scorebar .mini { margin-left: 6px; }

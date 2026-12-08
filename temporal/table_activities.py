@@ -163,3 +163,20 @@ def tier1_eval_activity(with_pymupdf: bool = True) -> dict:
         "modes": [{k: m[k] for k in ("mode", "indexed_vectors", "cluster_hit1", "cluster_hit5", "cluster_mrr", "dup_pollution_at5", "wrong_plan_top1", "wrong_year_top1")} for m in rep["modes"]],
         "report_file": "dedup/tier1-eval-report.json",
     }
+
+
+@activity.defn
+def pick_score_sample(groups: list[str], n: int, seed: int, max_pages: int) -> dict:
+    """Random non-duplicate PDFs from the groups that are not scored yet (src/table/both_score.py)."""
+    import both_score
+
+    return both_score.pick_sample(groups, n, seed, max_pages)
+
+
+@activity.defn
+def score_both_engines(tasks: list[dict], run_id: str) -> dict:
+    """Compare PyMuPDF and Docling on every task, store the rows gated as pending_review, return the run summary."""
+    import both_score
+
+    rows = [both_score.score_pdf(t) for t in tasks]
+    return both_score.write_scores(rows, run_id)
