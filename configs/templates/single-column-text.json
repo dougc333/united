@@ -3,6 +3,7 @@
   "stages": ["tables", "footnotes", "merge", "text"],
   "table": {
     "strategy": "lines",
+    "one_column_boxes": true,
     "min_drawings": 8,
     "escalate_to_docling_if": {
       "empty_cell_ratio_gt": 0.45,

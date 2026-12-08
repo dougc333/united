@@ -147,27 +147,47 @@ def mark_duplicates(items: list[dict]) -> None:
                 first[h] = i["key"]
 
 
+_ITEMS_CACHE: dict = {"at": 0.0, "key": None, "data": None}
+
+
 @app.get("/api/items")
-def items():
+def items(group: str = "", pdf: str = "", dedup: bool = False, refresh: bool = False):
     """One item per (group, pdf, first page) that has a table in either engine; each engine lists its tables there."""
+    import time as _time
+    now = _time.time()
+    ck = (group, pdf, dedup)
+    if not refresh and _ITEMS_CACHE["data"] is not None and _ITEMS_CACHE["key"] == ck and (now - _ITEMS_CACHE["at"]) < 30:
+        return {**_ITEMS_CACHE["data"], "choices": read_choices(),
+                "bookmark": json.loads(BOOKMARK.read_text()) if BOOKMARK.exists() else None}
     found: dict[str, dict] = {}
+    pat = f"{group}/{pdf}/tables.json" if group and pdf and NAME.match(group) and NAME.match(pdf) else \
+        f"{group}/*/tables.json" if group and NAME.match(group) else "*/*/tables.json"
     for eng in ENGINES:
-        for meta_path in sorted((EXT / eng).glob("*/*/tables.json")):
-            group, pdf = meta_path.parent.parent.name, meta_path.parent.name
-            source = json.loads(meta_path.read_text())["source"]
-            for t in logical_tables(eng, meta_path.parent):
-                it = found.setdefault(key(group, pdf, t["page"]), {
-                    "key": key(group, pdf, t["page"]), "group": group, "pdf": pdf, "page": t["page"], "source": source,
+        for meta_path in sorted((EXT / eng).glob(pat)):
+            grp, pdf = meta_path.parent.parent.name, meta_path.parent.name
+            try:
+                source = json.loads(meta_path.read_text())["source"]
+                ltabs = logical_tables(eng, meta_path.parent)
+            except Exception:  # noqa: BLE001
+                continue
+            for t in ltabs:
+                it = found.setdefault(key(grp, pdf, t["page"]), {
+                    "key": key(grp, pdf, t["page"]), "group": grp, "pdf": pdf, "page": t["page"], "source": source,
                     "source_abs": str(ROOT / source), "pymupdf": [], "docling": [], "mineru": [], "top": None, "page_h": None})
                 it[eng].append({k: t.get(k) for k in ("file", "kind", "pages", "rows", "cols", "boxes", "merged_from")})
                 if t["top"] is not None and t["pages"][0] == t["page"] and (it["top"] is None or t["top"] < it["top"]):
                     it["top"], it["page_h"] = t["top"], t["page_h"]
-    done = {eng: {p.parent.parent.name + "/" + p.parent.name for p in (EXT / eng).glob("*/*/tables.json")} for eng in ENGINES}
+    done = {eng: {p.parent.parent.name + "/" + p.parent.name for p in (EXT / eng).glob(pat)} for eng in ENGINES}
     out = sorted(found.values(), key=lambda i: (i["group"], i["pdf"], i["page"], i["top"] or 0))
     for i in out:
         i["layout"] = layout_info(i["source"])
         i["docling_done"] = f"{i['group']}/{i['pdf']}" in done["docling"]
-    mark_duplicates(out)
+    if (dedup or len(out) <= 5000) and not pdf:   # a one-PDF reload cannot judge duplicates; the UI keeps the old flags
+        mark_duplicates(out)
+    else:
+        for i in out:
+            i["dup_of"], i["dup_total"] = None, 1
+    _ITEMS_CACHE.update({"at": _time.time(), "key": ck, "data": {"items": out}})
     bm = json.loads(BOOKMARK.read_text()) if BOOKMARK.exists() else None
     return {"items": out, "choices": read_choices(), "bookmark": bm}
 
@@ -545,6 +565,98 @@ def add_manual(folder: Path, rows: list[list[str]], boxes: list[dict], anchor: i
                                "created": datetime.now().astimezone().isoformat(timespec="seconds"), **(extra or {})})
         mj.write_text(json.dumps(data, indent=1))
     return name
+
+
+LAYOUT_DATA = ROOT / "layout_data" / "pdf"
+
+
+@app.post("/api/layout-sample")
+def layout_sample(body: dict = Body(...)):
+    """Save one page as a sample for later table-detection (layout) models, e.g. Hugging Face fine-tuning:
+    layout_data/pdf/<stem>-<hash>.pdf (symlink to the source), <stem>-<hash>-pNNNN.png, and an index.json row
+    {source, pdf, page, png, page_size_pt, saved_at}. body: {source, page}."""
+    import pymupdf
+    source, page = str(body.get("source", "")), int(body.get("page", 0))
+    src = safe_pdf(source)
+    key = f"{src.stem}-{hashlib.sha1(source.encode()).hexdigest()[:6]}"
+    LAYOUT_DATA.mkdir(parents=True, exist_ok=True)
+    link = LAYOUT_DATA / f"{key}.pdf"
+    if not link.is_symlink() and not link.exists():
+        link.symlink_to(src)
+    with pymupdf.open(src) as d:
+        if not 1 <= page <= len(d):
+            raise HTTPException(404, "no such page")
+        png = LAYOUT_DATA / f"{key}-p{page:04d}.png"
+        pg = d[page - 1]
+        png.write_bytes(pg.get_pixmap(matrix=pymupdf.Matrix(2, 2)).tobytes("png"))
+        size = [round(pg.rect.width, 2), round(pg.rect.height, 2)]
+    idx_file = LAYOUT_DATA / "index.json"
+    idx = json.loads(idx_file.read_text()) if idx_file.exists() else []
+    idx = [r for r in idx if not (r["source"] == source and r["page"] == page)]
+    idx.append({"source": source, "pdf": link.name, "page": page, "png": png.name, "page_size_pt": size, "png_scale": 2,
+                "saved_at": datetime.now().isoformat(timespec="seconds")})
+    tmp = idx_file.with_suffix(".tmp")
+    tmp.write_text(json.dumps(idx, indent=1))
+    tmp.replace(idx_file)
+    return {"png": str(png), "pdf": str(link), "saved": len(idx)}
+
+
+@app.post("/api/spec-tables")
+def spec_tables(body: dict = Body(...)):
+    """Write table bounding boxes into <group>/specs/<pdf>.json, in page_specs[page-1]["tables"].
+    body: {group, pdf, engine, files: [table file ids; empty = every table of that engine in the PDF]}.
+    Each box is {table_id, bbox [x0,y0,x1,y1] PDF points from the top-left, page, title, title_in_box, rows, cols, source,
+    file, continues_from, continues_to, saved_at}. A table across a page break gets one entry per page. Re-saving a table replaces
+    its entries; other tables on the page are kept."""
+    group, pdf, engine = str(body.get("group", "")), str(body.get("pdf", "")), body.get("engine")
+    want = set(body.get("files") or [])
+    if engine not in ENGINES or not (NAME.match(group) and NAME.match(pdf)):
+        raise HTTPException(400)
+    folder = EXT / engine / group / pdf
+    spec_path = ROOT / group / "specs" / f"{pdf}.json"
+    if not (folder / "tables.json").is_file() or not spec_path.is_file():
+        raise HTTPException(404, "no extraction or no spec file for this PDF")
+    spec = json.loads(spec_path.read_text())
+    pages = spec.get("page_specs") or []
+    ctx = {t["file"]: t.get("context_above") for t in json.loads((folder / "tables.json").read_text())["tables"]}
+    now = datetime.now().astimezone().isoformat(timespec="seconds")
+    entries = []
+    for t in logical_tables(engine, folder):
+        if want and t["file"] not in want:
+            continue
+        csv_p = folder / ({"m": "merged", "x": "manual"}.get(t["file"][0], ".")) / f"{t['file']}.csv"
+        title, in_box = None, False
+        try:
+            with csv_p.open(newline="", encoding="utf-8") as f:
+                rows = [[c.strip() for c in r] for r in csv.reader(f)]
+            if len(rows) > 1 and sum(1 for c in rows[0] if c) == 1:   # a one-cell first row is the table's own title, e.g. "Details"
+                title, in_box = next(c for c in rows[0] if c), True
+        except OSError:
+            pass
+        if title is None and isinstance(ctx.get(t["file"]), dict):
+            title = ctx[t["file"]].get("heading") or None
+        n = len(t["boxes"])
+        for i, b in enumerate(t["boxes"]):
+            entries.append({"table_id": f"{engine}:{t['file']}", "page": b["page"], "bbox": [round(v, 2) for v in b["bbox"]],
+                            "origin": "top-left, PDF points", "title": title, "title_in_box": in_box, "rows": t["rows"], "cols": t["cols"],
+                            "source": "manual" if t["kind"] == "manual" else engine, "file": t["file"],
+                            "continues_from": t["boxes"][i - 1]["page"] if i else None,
+                            "continues_to": t["boxes"][i + 1]["page"] if i < n - 1 else None, "saved_at": now})
+    if not entries:
+        raise HTTPException(404, "no table with a box to save")
+    ids = {e["table_id"] for e in entries}
+    for ps in pages:
+        if ps.get("tables"):
+            ps["tables"] = [x for x in ps["tables"] if x.get("table_id") not in ids]
+    for e in entries:
+        if not 1 <= e["page"] <= len(pages):
+            continue
+        pages[e["page"] - 1].setdefault("tables", []).append({k: v for k, v in e.items() if k != "page"})
+    with lock:
+        tmp = spec_path.with_suffix(".tmp")
+        tmp.write_text(json.dumps(spec, indent=1, ensure_ascii=False))
+        tmp.replace(spec_path)
+    return {"saved": len(entries), "tables": len(ids), "spec": str(spec_path.relative_to(ROOT))}
 
 
 @app.post("/api/manual")
