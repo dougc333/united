@@ -166,11 +166,11 @@ def tier1_eval_activity(with_pymupdf: bool = True) -> dict:
 
 
 @activity.defn
-def pick_score_sample(groups: list[str], n: int, seed: int, max_pages: int, redo_untimed: bool = False) -> dict:
+def pick_score_sample(groups: list[str], n: int, seed: int, max_pages: int, redo_untimed: bool = False, redo_all: bool = False) -> dict:
     """Random non-duplicate PDFs from the groups that are not scored yet (src/table/both_score.py)."""
     import both_score
 
-    return both_score.pick_sample(groups, n, seed, max_pages, redo_untimed)
+    return both_score.pick_sample(groups, n, seed, max_pages, redo_untimed, redo_all)
 
 
 @activity.defn

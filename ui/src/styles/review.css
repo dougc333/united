@@ -153,3 +153,5 @@
 .scorebar.approved { background: #e8f7ec; border-color: #b7e0c3; }
 .scorebar.rejected { background: #fdecec; border-color: #f0c0c0; }
 .scorebar .mini { margin-left: 6px; }
+
+.review-shell .legend i.ctx { border-color: #d97706; background: #fbbf2455; }

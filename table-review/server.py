@@ -73,6 +73,15 @@ def read_choices() -> dict:
     return json.loads(CHOICES.read_text()) if CHOICES.exists() else {}
 
 
+def slim_context(l: dict | None) -> dict | None:
+    """The heading / caption box above a table (layout.json context_above), with the page it is on."""
+    c = (l or {}).get("context_above")
+    if not c or not c.get("bbox"):
+        return None
+    return {"heading": c.get("heading", ""), "heading_path": c.get("heading_path"), "caption": c.get("caption", ""),
+            "bbox": c["bbox"], "page": l["page"], "page_w": l["page_w"], "page_h": l["page_h"]}
+
+
 def logical_tables(engine: str, folder: Path) -> list[dict]:
     """Tables of one PDF as the reviewer sees them: a table that continues over a page break is ONE entry (from merged/)."""
     meta = json.loads((folder / "tables.json").read_text())
@@ -89,10 +98,10 @@ def logical_tables(engine: str, folder: Path) -> list[dict]:
         if t["file"] in chain_of:
             m = chain_of[t["file"]]
             out.append({**base, "file": m["file"], "kind": "merged", "page": m["pages"][0], "pages": m["pages"], "rows": m["rows"], "cols": m["cols"],
-                        "boxes": [box(f) for f in m["members"] if f in lay]})
+                        "boxes": [box(f) for f in m["members"] if f in lay], "context": slim_context(lay.get(m["members"][0]))})
         elif t["file"] not in hidden:
             out.append({**base, "file": t["file"], "kind": "page", "page": t["page"], "pages": [t["page"], t["page"]], "rows": t["rows"], "cols": t["cols"],
-                        "boxes": [box(t["file"])] if l else []})
+                        "boxes": [box(t["file"])] if l else [], "context": slim_context(l)})
     mp = folder / "manual" / "manual.json"
     for m in (json.loads(mp.read_text())["manual"] if mp.exists() else []):
         b0 = m["boxes"][0]
@@ -175,7 +184,7 @@ def items(group: str = "", pdf: str = "", dedup: bool = False, refresh: bool = F
                 it = found.setdefault(key(grp, pdf, t["page"]), {
                     "key": key(grp, pdf, t["page"]), "group": grp, "pdf": pdf, "page": t["page"], "source": source,
                     "source_abs": str(ROOT / source), "pymupdf": [], "docling": [], "mineru": [], "top": None, "page_h": None})
-                it[eng].append({k: t.get(k) for k in ("file", "kind", "pages", "rows", "cols", "boxes", "merged_from")})
+                it[eng].append({k: t.get(k) for k in ("file", "kind", "pages", "rows", "cols", "boxes", "merged_from", "context")})
                 if t["top"] is not None and t["pages"][0] == t["page"] and (it["top"] is None or t["top"] < it["top"]):
                     it["top"], it["page_h"] = t["top"], t["page_h"]
     done = {eng: {p.parent.parent.name + "/" + p.parent.name for p in (EXT / eng).glob(pat)} for eng in ENGINES}
@@ -207,7 +216,12 @@ def both_detail(key: str):
     if not row or not NAME.match(row["group"]) or not NAME.match(row["pdf"]):
         raise HTTPException(404, "that PDF was not scored on both engines")
     pages: dict[int, dict] = {}
+    secs: dict[str, dict] = {}
     for eng in ("pymupdf", "docling"):
+        try:
+            secs[eng] = json.loads((EXT / eng / row["group"] / row["pdf"] / "tables.json").read_text()).get("page_seconds") or {}
+        except Exception:  # noqa: BLE001
+            secs[eng] = {}
         try:
             lay = json.loads((EXT / eng / row["group"] / row["pdf"] / "layout.json").read_text()).get("tables") or {}
         except Exception:  # noqa: BLE001
@@ -215,8 +229,9 @@ def both_detail(key: str):
         for file, t in lay.items():
             pg = pages.setdefault(int(t["page"]), {"w": t.get("page_w"), "h": t.get("page_h"), "pymupdf": [], "docling": []})
             pg["w"], pg["h"] = pg["w"] or t.get("page_w"), pg["h"] or t.get("page_h")
-            pg[eng].append({"file": file, "bbox": t["bbox"], "rows": t.get("rows"), "cols": t.get("cols")})
-    return {"row": row, "pages": [{"page": n, **pages[n]} for n in sorted(pages)]}
+            pg[eng].append({"file": file, "bbox": t["bbox"], "rows": t.get("rows"), "cols": t.get("cols"), "context": slim_context(t)})
+    # seconds each engine spent on every page of the PDF (Docling's are its measured stage times shared out per page)
+    return {"row": row, "pages": [{"page": n, **pages[n]} for n in sorted(pages)], "page_seconds": secs}
 
 
 @app.put("/api/both-gate")
