@@ -54,8 +54,21 @@ def duplicate_sources() -> set[str]:
 
 
 # ---------------------------------------------------------------- sample
-def pick_sample(groups: list[str], n: int, seed: int, max_pages: int) -> dict:
+def untimed_tasks() -> list[dict]:
+    """Scored PDFs whose engines were run before per-page timing existed (older code): re-extract them with the current code."""
+    out = []
+    for r in read_scores().values():
+        if any(r[e]["seconds_per_page"] is None for e in ("pymupdf", "docling")):
+            out.append({"group": r["group"], "document_id": r["pdf"], "source": r["source"],
+                        "table_pages": list(range(1, r["pages"] + 1)), "redo": True})
+    return out
+
+
+def pick_sample(groups: list[str], n: int, seed: int, max_pages: int, redo_untimed: bool = False) -> dict:
     import pymupdf
+    if redo_untimed:
+        t = untimed_tasks()
+        return {"tasks": t, "candidates": len(t), "skipped_duplicates": 0, "skipped_already_scored": 0, "skipped_too_long": 0, "unreadable": 0}
     import sys
     sys.path.insert(0, str(ROOT / "src" / "table"))
     import extract

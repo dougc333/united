@@ -200,6 +200,25 @@ def both_scores():
     return {"rows": rows, "summary": both_score.summary(rows)}
 
 
+@app.get("/api/both-detail")
+def both_detail(key: str):
+    """Per-page table boxes of both engines for one scored PDF (key group/pdf), in PDF points, top-left origin."""
+    row = both_score.read_scores().get(key)
+    if not row or not NAME.match(row["group"]) or not NAME.match(row["pdf"]):
+        raise HTTPException(404, "that PDF was not scored on both engines")
+    pages: dict[int, dict] = {}
+    for eng in ("pymupdf", "docling"):
+        try:
+            lay = json.loads((EXT / eng / row["group"] / row["pdf"] / "layout.json").read_text()).get("tables") or {}
+        except Exception:  # noqa: BLE001
+            lay = {}
+        for file, t in lay.items():
+            pg = pages.setdefault(int(t["page"]), {"w": t.get("page_w"), "h": t.get("page_h"), "pymupdf": [], "docling": []})
+            pg["w"], pg["h"] = pg["w"] or t.get("page_w"), pg["h"] or t.get("page_h")
+            pg[eng].append({"file": file, "bbox": t["bbox"], "rows": t.get("rows"), "cols": t.get("cols")})
+    return {"row": row, "pages": [{"page": n, **pages[n]} for n in sorted(pages)]}
+
+
 @app.put("/api/both-gate")
 def both_gate(body: dict = Body(...)):
     """Approve / reject / reset one scored PDF: {key: "group/pdf", gate: pending_review|approved|rejected, note}."""

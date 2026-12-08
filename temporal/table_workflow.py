@@ -161,6 +161,7 @@ class BothScoreParams:
     seed: int = 7                   # same seed + same groups = same sample
     max_pages: int = 40             # skip long PDFs: Docling runs on every page here
     force: bool = False             # re-extract PDFs that already have output (new code / config)
+    redo_untimed: bool = False      # instead of sampling: re-extract the scored PDFs that have no per-page timing (older code)
 
 
 @workflow.defn
@@ -183,7 +184,7 @@ class BothScoreWorkflow:
         s = self.s
         s["started_at"] = workflow.now().isoformat()
         s["phase"] = "picking sample"
-        pick = await workflow.execute_activity(pick_score_sample, args=[p.groups, p.sample, p.seed, p.max_pages],
+        pick = await workflow.execute_activity(pick_score_sample, args=[p.groups, p.sample, p.seed, p.max_pages, p.redo_untimed],
                                                start_to_close_timeout=timedelta(minutes=15))
         tasks = pick["tasks"]
         s["sample"] = {k: v for k, v in pick.items() if k != "tasks"} | {"picked": len(tasks)}
@@ -194,7 +195,7 @@ class BothScoreWorkflow:
             async def one(t: dict) -> None:
                 async with sem:
                     try:
-                        await workflow.execute_activity(extract_pdf, args=[eng, t, p.force, False],
+                        await workflow.execute_activity(extract_pdf, args=[eng, t, p.force or bool(t.get("redo")), False],
                                                         start_to_close_timeout=max(TIMEOUT[eng], timedelta(seconds=t.get("timeout_s", 0) + 120)),
                                                         retry_policy=RetryPolicy(maximum_attempts=2))
                     except Exception as e:  # noqa: BLE001 - failed twice: count it, score what exists
