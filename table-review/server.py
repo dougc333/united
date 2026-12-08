@@ -604,50 +604,55 @@ def layout_sample(body: dict = Body(...)):
 @app.post("/api/spec-tables")
 def spec_tables(body: dict = Body(...)):
     """Write table bounding boxes into <group>/specs/<pdf>.json, in page_specs[page-1]["tables"].
-    body: {group, pdf, engine, files: [table file ids; empty = every table of that engine in the PDF]}.
+    body: {group, pdf, engine, files: [table file ids of that engine]}; with no files (or engine "all") every table of every engine in the PDF.
     Each box is {table_id, bbox [x0,y0,x1,y1] PDF points from the top-left, page, title, title_in_box, rows, cols, source,
     file, continues_from, continues_to, saved_at}. A table across a page break gets one entry per page. Re-saving a table replaces
     its entries; other tables on the page are kept."""
     group, pdf, engine = str(body.get("group", "")), str(body.get("pdf", "")), body.get("engine")
     want = set(body.get("files") or [])
-    if engine not in ENGINES or not (NAME.match(group) and NAME.match(pdf)):
+    if (engine not in ENGINES and engine != "all") or not (NAME.match(group) and NAME.match(pdf)):
         raise HTTPException(400)
-    folder = EXT / engine / group / pdf
     spec_path = ROOT / group / "specs" / f"{pdf}.json"
-    if not (folder / "tables.json").is_file() or not spec_path.is_file():
-        raise HTTPException(404, "no extraction or no spec file for this PDF")
+    if not spec_path.is_file():
+        raise HTTPException(404, "no spec file for this PDF")
+    engines = [engine] if engine in ENGINES and want else [e for e in ENGINES if (EXT / e / group / pdf / "tables.json").is_file()]
     spec = json.loads(spec_path.read_text())
     pages = spec.get("page_specs") or []
-    ctx = {t["file"]: t.get("context_above") for t in json.loads((folder / "tables.json").read_text())["tables"]}
     now = datetime.now().astimezone().isoformat(timespec="seconds")
     entries = []
-    for t in logical_tables(engine, folder):
-        if want and t["file"] not in want:
-            continue
-        csv_p = folder / ({"m": "merged", "x": "manual"}.get(t["file"][0], ".")) / f"{t['file']}.csv"
-        title, in_box = None, False
-        try:
-            with csv_p.open(newline="", encoding="utf-8") as f:
-                rows = [[c.strip() for c in r] for r in csv.reader(f)]
-            if len(rows) > 1 and sum(1 for c in rows[0] if c) == 1:   # a one-cell first row is the table's own title, e.g. "Details"
-                title, in_box = next(c for c in rows[0] if c), True
-        except OSError:
-            pass
-        if title is None and isinstance(ctx.get(t["file"]), dict):
-            title = ctx[t["file"]].get("heading") or None
-        n = len(t["boxes"])
-        for i, b in enumerate(t["boxes"]):
-            entries.append({"table_id": f"{engine}:{t['file']}", "page": b["page"], "bbox": [round(v, 2) for v in b["bbox"]],
-                            "origin": "top-left, PDF points", "title": title, "title_in_box": in_box, "rows": t["rows"], "cols": t["cols"],
-                            "source": "manual" if t["kind"] == "manual" else engine, "file": t["file"],
-                            "continues_from": t["boxes"][i - 1]["page"] if i else None,
-                            "continues_to": t["boxes"][i + 1]["page"] if i < n - 1 else None, "saved_at": now})
+    for eng in engines:
+        folder = EXT / eng / group / pdf
+        if not (folder / "tables.json").is_file():
+            raise HTTPException(404, f"no {eng} extraction for this PDF")
+        ctx = {t["file"]: t.get("context_above") for t in json.loads((folder / "tables.json").read_text())["tables"]}
+        for t in logical_tables(eng, folder):
+            if want and t["file"] not in want:
+                continue
+            csv_p = folder / ({"m": "merged", "x": "manual"}.get(t["file"][0], ".")) / f"{t['file']}.csv"
+            title, in_box = None, False
+            try:
+                with csv_p.open(newline="", encoding="utf-8") as f:
+                    rows = [[c.strip() for c in r] for r in csv.reader(f)]
+                if len(rows) > 1 and sum(1 for c in rows[0] if c) == 1:   # a one-cell first row is the table's own title, e.g. "Details"
+                    title, in_box = next(c for c in rows[0] if c), True
+            except OSError:
+                pass
+            if title is None and isinstance(ctx.get(t["file"]), dict):
+                title = ctx[t["file"]].get("heading") or None
+            n = len(t["boxes"])
+            for i, b in enumerate(t["boxes"]):
+                entries.append({"table_id": f"{eng}:{t['file']}", "page": b["page"], "bbox": [round(v, 2) for v in b["bbox"]],
+                                "origin": "top-left, PDF points", "title": title, "title_in_box": in_box, "rows": t["rows"], "cols": t["cols"],
+                                "source": "manual" if t["kind"] == "manual" else eng, "file": t["file"],
+                                "continues_from": t["boxes"][i - 1]["page"] if i else None,
+                                "continues_to": t["boxes"][i + 1]["page"] if i < n - 1 else None, "saved_at": now})
     if not entries:
         raise HTTPException(404, "no table with a box to save")
     ids = {e["table_id"] for e in entries}
     for ps in pages:
-        if ps.get("tables"):
-            ps["tables"] = [x for x in ps["tables"] if x.get("table_id") not in ids]
+        if ps.get("tables"):   # a whole-document save also clears older entries of those engines (tables deleted since)
+            ps["tables"] = [x for x in ps["tables"]
+                            if x.get("table_id") not in ids and (want or str(x.get("table_id", "")).split(":")[0] not in engines)]
     for e in entries:
         if not 1 <= e["page"] <= len(pages):
             continue

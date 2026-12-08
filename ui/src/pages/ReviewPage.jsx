@@ -289,7 +289,7 @@ export default function Review() {
   useEffect(() => { setSpecMsg(""); }, [item?.key, engine]);
   const saveSpec = () => {
     setSpecMsg("saving…");
-    fetch("/api/spec-tables", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ group: item.group, pdf: item.pdf, engine, files: sel[engine] }) })
+    fetch("/api/spec-tables", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ group: item.group, pdf: item.pdf, engine: sel[engine].length ? engine : "all", files: sel[engine] }) })
       .then((r) => r.json().then((j) => (r.ok ? j : Promise.reject(j.detail || "failed"))))
       .then((j) => setSpecMsg(`saved ${j.saved} box${j.saved === 1 ? "" : "es"} (${j.tables} table${j.tables === 1 ? "" : "s"}) to ${j.spec}`))
       .catch((e) => setSpecMsg(`failed: ${typeof e === "string" ? e : JSON.stringify(e)}`));
@@ -409,8 +409,8 @@ export default function Review() {
                 ))}
               </div>
               <div className="mergebar">
-                <button className="nav" disabled={!(viewItem?.[engine]?.length)} onClick={saveSpec}
-                  title="write the boxes of the ticked tables (or all of this engine's tables in the document) into the PDF's spec file">Save boxes to spec ({sel[engine].length || "all"})</button>{specMsg && <span className="hint"> {specMsg}</span>}
+                <button className="nav" disabled={!ENGINES.some((e) => viewItem?.[e]?.length)} onClick={saveSpec}
+                  title="write the boxes of the ticked tables, or of every table of every engine in the whole document if none are ticked, into the PDF's spec file">Save boxes to spec ({sel[engine].length || "whole document"})</button>{specMsg && <span className="hint"> {specMsg}</span>}
                 <button className="nav" disabled={sel[engine].length < 2} onClick={merge}>Merge selected tables ({sel[engine].length})</button>
                 <span className="hint">{mergeMsg || "Tick “merge” on two or more portions (e.g. the page-11 piece and the page-12 piece); they are joined in page order."}</span>
               </div>
