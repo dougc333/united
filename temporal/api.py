@@ -262,7 +262,7 @@ async def start_both_score(body: dict = Body(default={})):
     await c.start_workflow(
         BothScoreWorkflow.run,
         BothScoreParams(groups=groups, sample=int(body.get("sample") or 100), seed=int(body.get("seed") or 7),
-                        max_pages=int(body.get("max_pages") or 40), force=bool(body.get("force", False))),
+                        max_pages=int(body.get("max_pages") or 40), force=bool(body.get("force", False)), per_group=int(body.get("per_group") or 0), min_pages=int(body.get("min_pages") or 1)),
         id=wid, task_queue=TABLE_QUEUE)
     return {"started": wid, "queue": TABLE_QUEUE, "groups": groups}
 

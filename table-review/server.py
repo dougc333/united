@@ -245,6 +245,88 @@ def both_gate(body: dict = Body(...)):
         raise HTTPException(400, str(e))
 
 
+# ---- whole-document Docling markdown review (<pdf_name>.md in table-extraction/docling/<group>/<pdf>/)
+MD_REVIEW = EXT / "markdown-review.json"
+TABLE_MD = re.compile(r"^p\d{4}-t\d+\.md$")
+_MD_LOCK = threading.Lock()
+_SRC_MAP: dict[tuple[str, str], str] = {}
+
+
+def _md_sources() -> dict[tuple[str, str], str]:
+    """(group, output folder name) -> source PDF path, for every PDF in every group (built once)."""
+    if not _SRC_MAP:
+        import extract
+        for t in extract._tasks_from_group_dirs(None, None):
+            _SRC_MAP[(t["group"], extract.safe(t["document_id"]))] = t["source"]
+    return _SRC_MAP
+
+
+def _md_reviews() -> dict:
+    try:
+        return json.loads(MD_REVIEW.read_text())
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def _md_file(folder: Path) -> Path | None:
+    """The whole-document markdown in an extraction folder: a .md that is not one of the per-table pNNNN-tN.md files."""
+    for f in sorted(folder.glob("*.md")):
+        if not TABLE_MD.match(f.name):
+            return f
+    return None
+
+
+@app.get("/api/doc-markdown-list")
+def doc_markdown_list():
+    """Every PDF with a whole-document Docling markdown file, with its review gate."""
+    src, rev, out = _md_sources(), _md_reviews(), []
+    for gdir in sorted((EXT / "docling").glob("group-*")):
+        for d in sorted(p for p in gdir.iterdir() if p.is_dir()):
+            f = _md_file(d)
+            if not f:
+                continue
+            key = f"{gdir.name}/{d.name}"
+            r = rev.get(key) or {}
+            out.append({"key": key, "group": gdir.name, "pdf": d.name, "source": src.get((gdir.name, d.name), ""),
+                        "chars": f.stat().st_size, "gate": r.get("gate", "pending_review"), "note": r.get("note", "")})
+    counts: dict[str, int] = defaultdict(int)
+    for r in out:
+        counts[r["gate"]] += 1
+    return {"items": out, "counts": dict(counts)}
+
+
+@app.get("/api/doc-markdown")
+def doc_markdown(key: str):
+    group, _, pdf = key.partition("/")
+    if not NAME.match(group) or not NAME.match(pdf):
+        raise HTTPException(404)
+    f = _md_file(EXT / "docling" / group / pdf)
+    if not f:
+        raise HTTPException(404, "no whole-document markdown for that PDF")
+    return {"key": key, "file": f.name, "md": f.read_text(encoding="utf-8"), "source": _md_sources().get((group, pdf), "")}
+
+
+@app.put("/api/doc-markdown-gate")
+def doc_markdown_gate(body: dict = Body(...)):
+    """Approve / reject / reset one PDF's markdown: {key: "group/pdf", gate: pending_review|approved|rejected, note}."""
+    key, gate = str(body.get("key", "")), str(body.get("gate", ""))
+    group, _, pdf = key.partition("/")
+    if gate not in ("pending_review", "approved", "rejected"):
+        raise HTTPException(400, "gate must be pending_review, approved or rejected")
+    if not NAME.match(group) or not NAME.match(pdf) or not _md_file(EXT / "docling" / group / pdf):
+        raise HTTPException(404, "no markdown for that PDF")
+    with _MD_LOCK:
+        data = _md_reviews()
+        if gate == "pending_review":
+            data.pop(key, None)
+        else:
+            data[key] = {"gate": gate, "note": str(body.get("note", "")), "at": datetime.now().isoformat(timespec="seconds")}
+        tmp = MD_REVIEW.with_suffix(".tmp")
+        tmp.write_text(json.dumps(data, indent=1, sort_keys=True))
+        tmp.replace(MD_REVIEW)
+    return {"key": key, "gate": gate}
+
+
 @app.get("/api/groups")
 def groups():
     """The group-NN-* folders for the home page: title, PDF count, review-app port (8770 + N - 1) and whether it is running, duplicate counts."""
@@ -1150,7 +1232,7 @@ def _failed_entry(r: dict) -> dict:
     if p.is_file():
         with pymupdf.open(p) as d:
             pages = len(d)
-    files = sorted(folder.glob("p*-t*.md")) if folder.is_dir() else []
+    files = sorted(folder.glob("p[0-9][0-9][0-9][0-9]-t*.md")) if folder.is_dir() else []
     table_pages = sorted({int(f.name[1:5]) for f in files})
     sd = Q.split_dir(rel)
     proc = _splits.get(doc)

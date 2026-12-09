@@ -64,7 +64,8 @@ def untimed_tasks(all_rows: bool = False) -> list[dict]:
     return out
 
 
-def pick_sample(groups: list[str], n: int, seed: int, max_pages: int, redo_untimed: bool = False, redo_all: bool = False) -> dict:
+def pick_sample(groups: list[str], n: int, seed: int, max_pages: int, redo_untimed: bool = False, redo_all: bool = False, per_group: int = 0, min_pages: int = 1) -> dict:
+    """per_group > 0: stratified sample, at most that many PDFs from each group (n stays the overall cap)."""
     import pymupdf
     if redo_untimed or redo_all:
         t = untimed_tasks(all_rows=redo_all)
@@ -82,21 +83,25 @@ def pick_sample(groups: list[str], n: int, seed: int, max_pages: int, redo_untim
     cand = [t for t in cand if t["source"] not in dup and row_key(t["group"], t["document_id"]) not in done]
     random.Random(seed).shuffle(cand)
     picked, too_long, unreadable = [], 0, 0
+    per: dict[str, int] = {}
     for t in cand:
         if len(picked) >= n:
             break
+        if per_group and per.get(t["group"], 0) >= per_group:
+            continue
         try:
             with pymupdf.open(ROOT / t["source"]) as d:
                 pages = len(d)
         except Exception:  # noqa: BLE001
             unreadable += 1
             continue
-        if not 1 <= pages <= max_pages:
+        if not max(1, min_pages) <= pages <= max_pages:
             too_long += 1
             continue
         picked.append({**t, "table_pages": list(range(1, pages + 1))})   # the same pages for both engines
+        per[t["group"]] = per.get(t["group"], 0) + 1
     return {"tasks": picked, "candidates": len(cand), "skipped_duplicates": skipped_dup, "skipped_already_scored": skipped_done,
-            "skipped_too_long": too_long, "unreadable": unreadable}
+            "skipped_too_long": too_long, "unreadable": unreadable, "per_group": per}
 
 
 # ---------------------------------------------------------------- scoring

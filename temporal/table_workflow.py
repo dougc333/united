@@ -162,6 +162,8 @@ class BothScoreParams:
     max_pages: int = 40             # skip long PDFs: Docling runs on every page here
     force: bool = False             # re-extract PDFs that already have output (new code / config)
     redo_all: bool = False          # instead of sampling: re-extract EVERY scored PDF with the current code (keeps their review gates)
+    per_group: int = 0              # > 0: stratified, at most this many PDFs from each group (sample stays the overall cap)
+    min_pages: int = 1              # skip PDFs shorter than this
     redo_untimed: bool = False      # instead of sampling: re-extract the scored PDFs that have no per-page timing (older code)
 
 
@@ -185,7 +187,7 @@ class BothScoreWorkflow:
         s = self.s
         s["started_at"] = workflow.now().isoformat()
         s["phase"] = "picking sample"
-        pick = await workflow.execute_activity(pick_score_sample, args=[p.groups, p.sample, p.seed, p.max_pages, p.redo_untimed, p.redo_all],
+        pick = await workflow.execute_activity(pick_score_sample, args=[p.groups, p.sample, p.seed, p.max_pages, p.redo_untimed, p.redo_all, p.per_group, p.min_pages],
                                                start_to_close_timeout=timedelta(minutes=15))
         tasks = pick["tasks"]
         s["sample"] = {k: v for k, v in pick.items() if k != "tasks"} | {"picked": len(tasks)}
