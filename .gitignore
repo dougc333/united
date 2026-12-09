@@ -2,6 +2,16 @@
 __pycache__/
 *.pyc
 .venv/
+node_modules/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Raw feature scan is larger than GitHub's per-file limit; commit the zip instead.
+similar_harness_features.json
 
 # Per-page PDFs split out of quarantined files (src/quarantine.py)
 quarantine/
