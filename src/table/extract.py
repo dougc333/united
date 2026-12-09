@@ -598,7 +598,9 @@ def _convert_via_server(url: str, src: Path, lo: int, hi: int):
     from docling_core.types.doc import DoclingDocument
 
     with src.open("rb") as fh:
+        key = os.environ.get("DOCLING_SERVE_API_KEY", "")   # set when the server (e.g. a Colab tunnel) requires X-Api-Key
         r = requests.post(url + "/v1/convert/file", files={"files": (src.name, fh, "application/pdf")}, timeout=5200,
+                          headers={"X-Api-Key": key} if key else {},
                           data={"to_formats": "json", "do_ocr": "false", "include_images": "false", "do_table_structure": "true",
                                 "page_range": [str(lo), str(hi)]})
     r.raise_for_status()
