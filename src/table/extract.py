@@ -58,17 +58,30 @@ def to_csv(rows: list[list[str]]) -> str:
     return buf.getvalue()
 
 
+def context_html(context_above: dict | None) -> str:
+    """The heading / caption found above a table, as a small HTML block placed before the <table>."""
+    if not (context_above and context_above.get("text")):
+        return ""
+    h, c = context_above.get("heading"), context_above.get("caption")
+    parts = ([f"<strong>{html.escape(h)}</strong>"] if h else []) + ([f"<div>{html.escape(c)}</div>"] if c else [])
+    return f'<div class="table-context" style="margin-bottom:6px;color:#334155">{" ".join(parts) or html.escape(context_above["text"])}</div>\n'
+
+
+def context_md(context_above: dict | None) -> list[str]:
+    if not (context_above and context_above.get("text")):
+        return []
+    out = [f"**{context_above['heading']}**"] if context_above.get("heading") else []
+    if context_above.get("caption"):
+        out.append(f"> {context_above['caption']}")
+    return out + [""]
+
+
 def to_html(rows: list[list[str]], context_above: dict | None = None, footnote: str | None = None) -> str:
     def tr(cells, tag):
         return "<tr>" + "".join(f"<{tag}>{html.escape(c)}</{tag}>" for c in cells) + "</tr>"
     head, body = (rows[:1], rows[1:]) if rows else ([], [])
     cols = max((len(r) for r in rows), default=1)
-    prefix = ""
-    if context_above and context_above.get("text"):
-        h = context_above.get("heading")
-        c = context_above.get("caption")
-        parts = ([f"<strong>{html.escape(h)}</strong>"] if h else []) + ([f"<div>{html.escape(c)}</div>"] if c else [])
-        prefix = f'<div class="table-context" style="margin-bottom:6px;color:#334155">{" ".join(parts) or html.escape(context_above["text"])}</div>\n'
+    prefix = context_html(context_above)
     tfoot = f"\n<tfoot><tr><td colspan=\"{cols}\" style=\"font-size:11px;color:#475569;border-top:1px dashed #94a3b8\">{html.escape(footnote)}</td></tr></tfoot>" if footnote else ""
     return (prefix + "<table>\n<thead>\n" + "\n".join(tr(r, "th") for r in head) + "\n</thead>\n<tbody>\n"
             + "\n".join(tr(r, "td") for r in body) + "\n</tbody>" + tfoot + "\n</table>\n")
@@ -80,13 +93,7 @@ def to_md(rows: list[list[str]], context_above: dict | None = None, footnote: st
     width = max(len(r) for r in rows)
     rows = [r + [""] * (width - len(r)) for r in rows]
     esc = lambda c: c.replace("|", "\\|")
-    out: list[str] = []
-    if context_above and context_above.get("text"):
-        if context_above.get("heading"):
-            out.append(f"**{context_above['heading']}**")
-        if context_above.get("caption"):
-            out.append(f"> {context_above['caption']}")
-        out.append("")
+    out: list[str] = context_md(context_above)
     out.append("| " + " | ".join(esc(c) for c in rows[0]) + " |")
     out.append("|" + "---|" * width)
     out += ["| " + " | ".join(esc(c) for c in r) + " |" for r in rows[1:]]
@@ -121,6 +128,8 @@ def extractor_info(engine: str, cfg: dict | None = None) -> dict:
         lib = {"pymupdf": "pymupdf", "docling": "docling", "mineru": "mineru"}[engine]
         from importlib import metadata
         info["library"] = f"{lib} {metadata.version(lib)}"
+        if engine == "docling" and os.environ.get("DOCLING_SERVE_URL"):
+            info["library"] = _docling_serve_version(os.environ["DOCLING_SERVE_URL"].rstrip("/"))
     except Exception:  # noqa: BLE001
         pass
     if cfg is not None:
@@ -466,12 +475,14 @@ def pymupdf_job(task: dict, force: bool, layout_only: bool = False) -> dict:
     if done.exists() and not force:
         return {"skipped": True}
     t0, tables, errors, layout, uncertain_pages = time.perf_counter(), [], [], {}, []
+    page_seconds: dict[int, float] = {}
     folder.mkdir(parents=True, exist_ok=True)
     with pymupdf.open(ROOT / task["source"]) as doc:
         first_size = (doc[0].rect.width, doc[0].rect.height) if len(doc) else None
         cfg = detector_config.load_config(task["group"] + "/" + task["source"], producer=doc.metadata.get("producer", ""), page_size=first_size)
         pages = task["table_pages"] if task.get("table_pages") else list(range(1, len(doc) + 1))
         for pno in pages:
+            _tp = time.perf_counter()
             try:
                 page = doc[pno - 1]
                 pw, ph = round(page.rect.width, 2), round(page.rect.height, 2)
@@ -520,6 +531,8 @@ def pymupdf_job(task: dict, force: bool, layout_only: bool = False) -> dict:
                     uncertain_pages.append({"page": pno, **u})
             except Exception as e:  # noqa: BLE001
                 errors.append({"page": pno, "error": f"{type(e).__name__}: {str(e)[:150]}"})
+            finally:
+                page_seconds[pno] = round(time.perf_counter() - _tp, 3)
     write_layout(folder, task, "pymupdf", layout)
     if not layout_only:
         (folder / "tables.json").write_text(json.dumps({
@@ -527,6 +540,7 @@ def pymupdf_job(task: dict, force: bool, layout_only: bool = False) -> dict:
             "tables": tables, "uncertain_pages": uncertain_pages,
             "errors": errors, "seconds": (sec := round(time.perf_counter() - t0, 2)),
             "pages_processed": len(pages), "seconds_per_page": round(sec / max(1, len(pages)), 3),
+            "page_seconds": {str(k): v for k, v in page_seconds.items()},
         }, indent=1))
     return {"tables": len(tables), "errors": len(errors)}
 
@@ -536,25 +550,132 @@ _CONV_FORMAT = None
 _CONV_READY = False
 
 
+def _docling_page_seconds(res, convert_s: float) -> dict[str, float]:
+    """Seconds Docling spent on each page. Docling profiles its stages (settings.debug.profile_pipeline_timings): parse, layout,
+    layout post-processing, table structure and assembly are timed per page (layout per batch of pages, shared evenly over the batch);
+    document-level steps are shared evenly. The shares are scaled so they add up to the measured convert time."""
+    return _page_seconds_from([p.page_no for p in res.pages], {k: list(v.times) for k, v in res.timings.items()}, convert_s)
+
+
+def _page_seconds_from(pages: list[int], t: dict[str, list[float]], convert_s: float) -> dict[str, float]:
+    n = len(pages)
+    if not n:
+        return {}
+    raw = [0.0] * n
+    for stage in ("page_parse", "layout_postprocess", "table_structure", "page_assemble", "ocr"):
+        for i, v in enumerate(t.get(stage, [])[:n]):
+            raw[i] += v
+    lay = t.get("layout", [])
+    for j, v in enumerate(lay):   # one entry per batch of pages: split over that batch
+        lo, hi = j * n // len(lay), (j + 1) * n // len(lay)
+        for i in range(lo, hi):
+            raw[i] += v / max(1, hi - lo)
+    shared = sum(sum(t.get(k, [])) for k in ("doc_assemble", "reading_order", "doc_enrich")) / n
+    raw = [r + shared for r in raw]
+    tot = sum(raw) or 1.0
+    return {str(pn): round(convert_s * r / tot, 3) for pn, r in zip(pages, raw)}
+
+
+def docling_serve_url() -> str:
+    """DOCLING_SERVE_URL (e.g. http://127.0.0.1:5001) makes docling_job convert through a running docling-serve instead of in-process."""
+    return os.environ.get("DOCLING_SERVE_URL", "").rstrip("/")
+
+
+@functools.lru_cache(maxsize=1)
+def _docling_serve_version(url: str) -> str:
+    import requests
+    try:
+        v = requests.get(url + "/version", timeout=10).json()
+        return f"docling {v.get('docling')} via docling-serve {v.get('docling-serve')}"
+    except Exception:  # noqa: BLE001
+        return "docling via docling-serve"
+
+
+def _convert_via_server(url: str, src: Path, lo: int, hi: int):
+    """Convert pages lo..hi of a PDF with docling-serve. Returns (DoclingDocument, per-page seconds). Model load happens once, in the
+    server, so there is none to count here; the server's own processing_time is the convert time."""
+    import requests
+    from docling_core.types.doc import DoclingDocument
+
+    with src.open("rb") as fh:
+        key = os.environ.get("DOCLING_SERVE_API_KEY", "")   # set when the server (e.g. a Colab tunnel) requires X-Api-Key
+        r = requests.post(url + "/v1/convert/file", files={"files": (src.name, fh, "application/pdf")}, timeout=5200,
+                          headers={"X-Api-Key": key} if key else {},
+                          data={"to_formats": "json", "do_ocr": "false", "include_images": "false", "do_table_structure": "true",
+                                "page_range": [str(lo), str(hi)]})
+    r.raise_for_status()
+    body = r.json()
+    if body.get("status") not in ("success", "partial_success"):
+        raise RuntimeError(f"docling-serve status {body.get('status')}: {str(body.get('errors'))[:200]}")
+    doc = DoclingDocument.model_validate(body["document"]["json_content"])
+    pages = sorted(int(k) for k in doc.pages)
+    t = {k: list(v.get("times", [])) for k, v in (body.get("timings") or {}).items()}
+    return doc, _page_seconds_from(pages, t, float(body.get("processing_time") or 0.0))
+
+
+def _docling_contexts(doc) -> dict:
+    """Heading and caption for each Docling table, in the same shape PyMuPDF's context_above uses.
+    The heading is the closest section header / title before the table in reading order (it can be on an earlier page:
+    heading_page says where); heading_path is the whole chain of parent headings ending in it; the caption is Docling's own
+    caption for the table."""
+    from docling_core.types.doc import DocItemLabel
+    from docling_core.types.doc.document import TableItem
+
+    out: dict = {}
+    head = None
+    path: list[tuple[int, str]] = []   # open headings, outermost first: (level, text); same rule as Docling's HierarchicalChunker
+    for item, _lvl in doc.iterate_items():
+        if getattr(item, "label", None) in (DocItemLabel.SECTION_HEADER, DocItemLabel.TITLE):
+            txt = " ".join((getattr(item, "text", "") or "").split())
+            if txt:
+                head = item
+                lvl = 0 if item.label == DocItemLabel.TITLE else getattr(item, "level", 1)
+                while path and path[-1][0] >= lvl:
+                    path.pop()
+                path.append((lvl, txt))
+        elif isinstance(item, TableItem):
+            h = " ".join(head.text.split()) if head else ""
+            try:
+                cap = " ".join((item.caption_text(doc) or "").split())
+            except Exception:  # noqa: BLE001
+                cap = ""
+            if not (h or cap):
+                continue
+            ctx = {"heading": h, "heading_path": [t for _l, t in path], "caption": cap,
+                   "text": " ".join(x for x in (h, cap) if x), "source": "docling"}
+            if head is not None and head.prov and item.prov:
+                hp, tp = head.prov[0], item.prov[0]
+                ctx["heading_page"] = hp.page_no
+                if hp.page_no == tp.page_no:   # same page: where the heading sits (top-left origin, PDF points)
+                    b = hp.bbox.to_top_left_origin(doc.pages[hp.page_no].size.height)
+                    ctx["bbox"] = [round(v, 2) for v in (b.l, b.t, b.r, b.b)]
+            out[item.self_ref] = ctx
+    return out
+
+
 def docling_job(task: dict, force: bool, layout_only: bool = False) -> dict:
     global _CONV, _CONV_FORMAT, _CONV_READY
     folder = OUT / "docling" / task["group"] / safe(task["document_id"])
     done = folder / ("layout.json" if layout_only else "tables.json")
     if done.exists() and not force:
         return {"skipped": True}
-    if _CONV is None:
+    serve = docling_serve_url()
+    if _CONV is None and not serve:
         from docling.datamodel.base_models import InputFormat
         from docling.datamodel.pipeline_options import PdfPipelineOptions
         from docling.document_converter import DocumentConverter, PdfFormatOption
+        from docling.datamodel.settings import settings
+        settings.debug.profile_pipeline_timings = True   # per-stage times, used for the per-page seconds below
         opts = PdfPipelineOptions(do_ocr=False, do_table_structure=True)
         _CONV = DocumentConverter(format_options={InputFormat.PDF: PdfFormatOption(pipeline_options=opts)})
         _CONV_FORMAT = InputFormat.PDF
     load_s = 0.0
-    if not _CONV_READY:   # models load lazily on first use: do it here so `seconds` is pure processing time
+    if not serve and not _CONV_READY:   # models load lazily on first use: do it here so `seconds` is pure processing time
         tl = time.perf_counter()
         _CONV.initialize_pipeline(_CONV_FORMAT)
         load_s, _CONV_READY = round(time.perf_counter() - tl, 2), True
     t0, tables, errors, layout = time.perf_counter(), [], [], {}
+    page_seconds: dict[str, float] = {}
     folder.mkdir(parents=True, exist_ok=True)
     if task.get("table_pages"):
         lo, hi = min(task["table_pages"]), max(task["table_pages"])
@@ -563,8 +684,17 @@ def docling_job(task: dict, force: bool, layout_only: bool = False) -> dict:
         with pymupdf.open(ROOT / task["source"]) as _d:
             lo, hi = 1, max(1, len(_d))
     try:
-        res = _CONV.convert(str(ROOT / task["source"]), page_range=(lo, hi))
-        doc = res.document
+        if serve:
+            doc, page_seconds = _convert_via_server(serve, ROOT / task["source"], lo, hi)
+        else:
+            tc = time.perf_counter()
+            res = _CONV.convert(str(ROOT / task["source"]), page_range=(lo, hi))
+            page_seconds = _docling_page_seconds(res, time.perf_counter() - tc)
+            doc = res.document
+        ctxs = _docling_contexts(doc)
+        if not layout_only:   # whole-document markdown from Docling, named after the PDF
+            md_name = f"{Path(task['source']).stem}.md"
+            (folder / md_name).write_text(doc.export_to_markdown(), encoding="utf-8")
         seen: dict[int, int] = {}
         for tab in doc.tables:
             page = tab.prov[0].page_no if tab.prov else 0
@@ -572,18 +702,19 @@ def docling_job(task: dict, force: bool, layout_only: bool = False) -> dict:
             base = f"p{page:04d}-t{n}"
             df = tab.export_to_dataframe(doc)
             rows = clean_rows([list(map(str, df.columns))] + df.values.tolist())
+            ctx = ctxs.get(tab.self_ref)
             if not layout_only:
                 (folder / f"{base}.csv").write_text(df.to_csv(index=False), encoding="utf-8")
-                (folder / f"{base}.html").write_text(tab.export_to_html(doc), encoding="utf-8")
-                (folder / f"{base}.md").write_text(tab.export_to_markdown(doc) + "\n", encoding="utf-8")
-            tables.append({"file": base, "page": page, "rows": len(rows), "cols": df.shape[1]})
+                (folder / f"{base}.html").write_text(context_html(ctx) + tab.export_to_html(doc), encoding="utf-8")
+                (folder / f"{base}.md").write_text("\n".join(context_md(ctx)) + ("\n" if ctx else "") + tab.export_to_markdown(doc) + "\n", encoding="utf-8")
+            tables.append({"file": base, "page": page, "rows": len(rows), "cols": df.shape[1], **({"context_above": ctx} if ctx else {})})
             if tab.prov:
                 ph = doc.pages[page].size.height
                 b = tab.prov[0].bbox.to_top_left_origin(ph)
                 layout[base] = {
                     "page": page, "bbox": [round(v, 2) for v in (b.l, b.t, b.r, b.b)],
                     "page_w": round(doc.pages[page].size.width, 2), "page_h": round(ph, 2),
-                    "rows": len(rows), "cols": int(df.shape[1]),
+                    "rows": len(rows), "cols": int(df.shape[1]), **({"context_above": ctx} if ctx else {}),
                 }
     except Exception as e:  # noqa: BLE001
         errors.append({"error": f"{type(e).__name__}: {str(e)[:200]}"})
@@ -591,9 +722,11 @@ def docling_job(task: dict, force: bool, layout_only: bool = False) -> dict:
     if not layout_only:
         (folder / "tables.json").write_text(json.dumps({
             "source": task["source"], "engine": "docling", "extractor": extractor_info("docling"), "page_range": [lo, hi],
+            "markdown": md_name if "md_name" in locals() else None,
             "tables": tables, "errors": errors, "seconds": (sec := round(time.perf_counter() - t0, 2)),
             "pages_processed": hi - lo + 1, "seconds_per_page": round(sec / (hi - lo + 1), 3),
             "model_load_seconds": load_s,   # excluded from `seconds`; 0 when this process already had the models loaded
+            "page_seconds": page_seconds,
         }, indent=1))
     return {"tables": len(tables), "errors": len(errors)}
 

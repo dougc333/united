@@ -6,11 +6,14 @@ type Row = {
   matched: number; pymupdf_only: number; docling_only: number; agreement: number | null; mean_iou: number | null;
   needs_attention: boolean; gate: "pending_review" | "approved" | "rejected"; gate_note?: string; run_id?: string;
 };
-type Box = { file: string; bbox: number[]; rows: number | null; cols: number | null };
+type Ctx = { heading: string; heading_path?: string[] | null; caption: string; bbox: number[]; page: number };
+type Box = { file: string; bbox: number[]; rows: number | null; cols: number | null; context?: Ctx | null };
 type Page = { page: number; w: number; h: number; pymupdf: Box[]; docling: Box[] };
 type Summary = { pdfs: number; pdfs_with_tables: number; gates: Record<string, number>; mean_agreement: number | null; needs_attention: number; pymupdf_seconds_per_page: number | null; docling_seconds_per_page: number | null };
 
 const COLOR = { pymupdf: "#2563eb", docling: "#ea580c" } as const;
+const CTX = "#16a34a";
+const ctxLabel = (c: Ctx) => [c.heading_path && c.heading_path.length > 1 ? c.heading_path.join(" › ") : c.heading, c.caption].filter(Boolean).join(" — ");
 const GATE_LABEL = { pending_review: "awaiting review", approved: "approved", rejected: "rejected" } as const;
 const pct = (v: number | null) => (v == null ? "n/a" : `${Math.round(v * 100)}%`);
 const spp = (v: number | null | undefined) => (v == null ? "n/a" : `${v.toFixed(2)} s`);
@@ -24,8 +27,9 @@ export default function ScoredPage() {
   const [onlyTables, setOnlyTables] = useState(true);
   const [sel, setSel] = useState("");
   const [detail, setDetail] = useState<Page[] | null>(null);
+  const [secs, setSecs] = useState<{ pymupdf: Record<string, number>; docling: Record<string, number> }>({ pymupdf: {}, docling: {} });
   const [pageNo, setPageNo] = useState(0);
-  const [show, setShow] = useState({ pymupdf: true, docling: true });
+  const [show, setShow] = useState({ pymupdf: true, docling: true, headings: true });
 
   const load = () =>
     fetch("/api/both-scores")
@@ -50,6 +54,7 @@ export default function ScoredPage() {
     fetch(`/api/both-detail?key=${encodeURIComponent(cur.key)}`)
       .then((r) => r.json())
       .then((d) => {
+        setSecs(d.page_seconds ?? { pymupdf: {}, docling: {} });
         const pages: Page[] = d.pages;
         // pages where the engines differ first, then the rest
         const differs = (p: Page) => p.pymupdf.length !== p.docling.length;
@@ -79,6 +84,13 @@ export default function ScoredPage() {
   });
 
   const pg = detail?.[pageNo];
+  const sec = (e: "pymupdf" | "docling", n: number) => secs[e]?.[String(n)];
+  const fmt = (v: number | undefined) => (v == null ? "n/a" : v < 10 ? `${v.toFixed(2)} s` : `${v.toFixed(1)} s`);
+  const allPages = useMemo(() => {
+    const nums = [...new Set([...Object.keys(secs.pymupdf), ...Object.keys(secs.docling)].map(Number))].sort((a, b) => a - b);
+    const max = Math.max(0.001, ...nums.flatMap((n) => [secs.pymupdf[String(n)] ?? 0, secs.docling[String(n)] ?? 0]));
+    return { nums, max };
+  }, [secs]);
   const engineLine = (e: "pymupdf" | "docling", r: Row) =>
     `${e === "pymupdf" ? "PyMuPDF" : "Docling"}: ${r[e].tables} tables, ${spp(r[e].seconds_per_page)}/page${r[e].errors ? `, ${r[e].errors} errors` : ""}`;
 
@@ -138,6 +150,7 @@ export default function ScoredPage() {
                 <span>agreement <b>{pct(cur.agreement)}</b> (mean IoU {cur.mean_iou ?? "n/a"})</span>
                 <label style={{ color: COLOR.pymupdf }}><input type="checkbox" checked={show.pymupdf} onChange={(e) => setShow({ ...show, pymupdf: e.target.checked })} /> {engineLine("pymupdf", cur)}</label>
                 <label style={{ color: COLOR.docling }}><input type="checkbox" checked={show.docling} onChange={(e) => setShow({ ...show, docling: e.target.checked })} /> {engineLine("docling", cur)}</label>
+                <label style={{ color: CTX }}><input type="checkbox" checked={show.headings} onChange={(e) => setShow({ ...show, headings: e.target.checked })} /> heading / section above each table</label>
                 {cur.docling.model_load_seconds != null && <span className="text-slate-400">Docling model load {cur.docling.model_load_seconds}s (not counted)</span>}
               </div>
               {detail === null && <div className="text-slate-500">Loading…</div>}
@@ -152,11 +165,41 @@ export default function ScoredPage() {
                         p{p.page} <span className="opacity-70">{p.pymupdf.length}/{p.docling.length}</span>
                       </button>
                     ))}
+                    <span className="self-center text-slate-500">page {pg.page}: <b style={{ color: COLOR.pymupdf }}>PyMuPDF {fmt(sec("pymupdf", pg.page))}</b> · <b style={{ color: COLOR.docling }}>Docling {fmt(sec("docling", pg.page))}</b></span>
                     <span className="self-center text-slate-400">orange = engines found a different number of tables (PyMuPDF/Docling)</span>
                   </div>
+                  {allPages.nums.length > 0 && (
+                    <div className="mb-3 max-w-[900px] rounded border border-slate-200 bg-white p-2 text-[10px]">
+                      <div className="mb-1 text-slate-600">Processing time per page (s): <span style={{ color: COLOR.pymupdf }}>■ PyMuPDF</span> <span style={{ color: COLOR.docling }}>■ Docling</span>. Docling model load is not included; its per-page values are its measured stage times shared out per page.</div>
+                      <div className="flex items-end gap-1 overflow-x-auto">
+                        {allPages.nums.map((n) => (
+                          <div key={n} className="flex w-8 shrink-0 flex-col items-center" title={`page ${n}: PyMuPDF ${fmt(sec("pymupdf", n))} · Docling ${fmt(sec("docling", n))}`}>
+                            <div className="flex h-14 items-end gap-0.5">
+                              <div style={{ height: `${((sec("pymupdf", n) ?? 0) / allPages.max) * 100}%`, background: COLOR.pymupdf }} className="w-2 min-h-[1px]" />
+                              <div style={{ height: `${((sec("docling", n) ?? 0) / allPages.max) * 100}%`, background: COLOR.docling }} className="w-2 min-h-[1px]" />
+                            </div>
+                            <button className={`mt-0.5 ${pg.page === n ? "font-bold text-blue-700" : "text-slate-500"}`} onClick={() => { const i = detail!.findIndex((p) => p.page === n); if (i >= 0) setPageNo(i); }}>{n}</button>
+                            <span className="text-[9px] text-slate-400">{fmt(sec("pymupdf", n)).replace(" s", "")}/{fmt(sec("docling", n)).replace(" s", "")}</span>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  )}
                   <div className="relative inline-block max-w-full border border-slate-300 bg-white" style={{ width: "min(100%, 900px)" }}>
                     <img key={cur.source + pg.page} src={`/api/render?path=${encodeURIComponent(cur.source)}&page=${pg.page}&scale=1.4`} alt={`page ${pg.page}`} className="block w-full" />
                     <svg className="absolute inset-0 h-full w-full" viewBox={`0 0 ${pg.w} ${pg.h}`} preserveAspectRatio="none">
+                      {show.headings && (["pymupdf", "docling"] as const).filter((e) => show[e]).flatMap((e) =>
+                        pg[e].filter((b) => b.context).map((b) => {
+                          const c = b.context as Ctx, t = ctxLabel(c);
+                          return (
+                            <g key={"c" + e + b.file}>
+                              <rect x={c.bbox[0]} y={c.bbox[1]} width={c.bbox[2] - c.bbox[0]} height={c.bbox[3] - c.bbox[1]} fill={CTX} fillOpacity={0.15}
+                                stroke={CTX} strokeWidth={1.6} strokeDasharray={e === "docling" ? "5 3" : undefined} />
+                              <text x={c.bbox[0]} y={Math.max(9, c.bbox[1] - 3)} fontSize={9} fill={CTX} fontWeight={700}>{(e === "pymupdf" ? "PyMuPDF" : "Docling") + ": " + (t.length > 80 ? t.slice(0, 79) + "…" : t)}</text>
+                            </g>
+                          );
+                        }),
+                      )}
                       {(["pymupdf", "docling"] as const).filter((e) => show[e]).flatMap((e) =>
                         pg[e].map((b) => (
                           <g key={e + b.file}>

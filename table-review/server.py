@@ -73,6 +73,15 @@ def read_choices() -> dict:
     return json.loads(CHOICES.read_text()) if CHOICES.exists() else {}
 
 
+def slim_context(l: dict | None) -> dict | None:
+    """The heading / caption box above a table (layout.json context_above), with the page it is on."""
+    c = (l or {}).get("context_above")
+    if not c or not c.get("bbox"):
+        return None
+    return {"heading": c.get("heading", ""), "heading_path": c.get("heading_path"), "caption": c.get("caption", ""),
+            "bbox": c["bbox"], "page": l["page"], "page_w": l["page_w"], "page_h": l["page_h"]}
+
+
 def logical_tables(engine: str, folder: Path) -> list[dict]:
     """Tables of one PDF as the reviewer sees them: a table that continues over a page break is ONE entry (from merged/)."""
     meta = json.loads((folder / "tables.json").read_text())
@@ -89,10 +98,10 @@ def logical_tables(engine: str, folder: Path) -> list[dict]:
         if t["file"] in chain_of:
             m = chain_of[t["file"]]
             out.append({**base, "file": m["file"], "kind": "merged", "page": m["pages"][0], "pages": m["pages"], "rows": m["rows"], "cols": m["cols"],
-                        "boxes": [box(f) for f in m["members"] if f in lay]})
+                        "boxes": [box(f) for f in m["members"] if f in lay], "context": slim_context(lay.get(m["members"][0]))})
         elif t["file"] not in hidden:
             out.append({**base, "file": t["file"], "kind": "page", "page": t["page"], "pages": [t["page"], t["page"]], "rows": t["rows"], "cols": t["cols"],
-                        "boxes": [box(t["file"])] if l else []})
+                        "boxes": [box(t["file"])] if l else [], "context": slim_context(l)})
     mp = folder / "manual" / "manual.json"
     for m in (json.loads(mp.read_text())["manual"] if mp.exists() else []):
         b0 = m["boxes"][0]
@@ -175,7 +184,7 @@ def items(group: str = "", pdf: str = "", dedup: bool = False, refresh: bool = F
                 it = found.setdefault(key(grp, pdf, t["page"]), {
                     "key": key(grp, pdf, t["page"]), "group": grp, "pdf": pdf, "page": t["page"], "source": source,
                     "source_abs": str(ROOT / source), "pymupdf": [], "docling": [], "mineru": [], "top": None, "page_h": None})
-                it[eng].append({k: t.get(k) for k in ("file", "kind", "pages", "rows", "cols", "boxes", "merged_from")})
+                it[eng].append({k: t.get(k) for k in ("file", "kind", "pages", "rows", "cols", "boxes", "merged_from", "context")})
                 if t["top"] is not None and t["pages"][0] == t["page"] and (it["top"] is None or t["top"] < it["top"]):
                     it["top"], it["page_h"] = t["top"], t["page_h"]
     done = {eng: {p.parent.parent.name + "/" + p.parent.name for p in (EXT / eng).glob(pat)} for eng in ENGINES}
@@ -207,7 +216,12 @@ def both_detail(key: str):
     if not row or not NAME.match(row["group"]) or not NAME.match(row["pdf"]):
         raise HTTPException(404, "that PDF was not scored on both engines")
     pages: dict[int, dict] = {}
+    secs: dict[str, dict] = {}
     for eng in ("pymupdf", "docling"):
+        try:
+            secs[eng] = json.loads((EXT / eng / row["group"] / row["pdf"] / "tables.json").read_text()).get("page_seconds") or {}
+        except Exception:  # noqa: BLE001
+            secs[eng] = {}
         try:
             lay = json.loads((EXT / eng / row["group"] / row["pdf"] / "layout.json").read_text()).get("tables") or {}
         except Exception:  # noqa: BLE001
@@ -215,8 +229,9 @@ def both_detail(key: str):
         for file, t in lay.items():
             pg = pages.setdefault(int(t["page"]), {"w": t.get("page_w"), "h": t.get("page_h"), "pymupdf": [], "docling": []})
             pg["w"], pg["h"] = pg["w"] or t.get("page_w"), pg["h"] or t.get("page_h")
-            pg[eng].append({"file": file, "bbox": t["bbox"], "rows": t.get("rows"), "cols": t.get("cols")})
-    return {"row": row, "pages": [{"page": n, **pages[n]} for n in sorted(pages)]}
+            pg[eng].append({"file": file, "bbox": t["bbox"], "rows": t.get("rows"), "cols": t.get("cols"), "context": slim_context(t)})
+    # seconds each engine spent on every page of the PDF (Docling's are its measured stage times shared out per page)
+    return {"row": row, "pages": [{"page": n, **pages[n]} for n in sorted(pages)], "page_seconds": secs}
 
 
 @app.put("/api/both-gate")
@@ -228,6 +243,88 @@ def both_gate(body: dict = Body(...)):
         raise HTTPException(404, "that PDF was not scored on both engines")
     except ValueError as e:
         raise HTTPException(400, str(e))
+
+
+# ---- whole-document Docling markdown review (<pdf_name>.md in table-extraction/docling/<group>/<pdf>/)
+MD_REVIEW = EXT / "markdown-review.json"
+TABLE_MD = re.compile(r"^p\d{4}-t\d+\.md$")
+_MD_LOCK = threading.Lock()
+_SRC_MAP: dict[tuple[str, str], str] = {}
+
+
+def _md_sources() -> dict[tuple[str, str], str]:
+    """(group, output folder name) -> source PDF path, for every PDF in every group (built once)."""
+    if not _SRC_MAP:
+        import extract
+        for t in extract._tasks_from_group_dirs(None, None):
+            _SRC_MAP[(t["group"], extract.safe(t["document_id"]))] = t["source"]
+    return _SRC_MAP
+
+
+def _md_reviews() -> dict:
+    try:
+        return json.loads(MD_REVIEW.read_text())
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def _md_file(folder: Path) -> Path | None:
+    """The whole-document markdown in an extraction folder: a .md that is not one of the per-table pNNNN-tN.md files."""
+    for f in sorted(folder.glob("*.md")):
+        if not TABLE_MD.match(f.name):
+            return f
+    return None
+
+
+@app.get("/api/doc-markdown-list")
+def doc_markdown_list():
+    """Every PDF with a whole-document Docling markdown file, with its review gate."""
+    src, rev, out = _md_sources(), _md_reviews(), []
+    for gdir in sorted((EXT / "docling").glob("group-*")):
+        for d in sorted(p for p in gdir.iterdir() if p.is_dir()):
+            f = _md_file(d)
+            if not f:
+                continue
+            key = f"{gdir.name}/{d.name}"
+            r = rev.get(key) or {}
+            out.append({"key": key, "group": gdir.name, "pdf": d.name, "source": src.get((gdir.name, d.name), ""),
+                        "chars": f.stat().st_size, "gate": r.get("gate", "pending_review"), "note": r.get("note", "")})
+    counts: dict[str, int] = defaultdict(int)
+    for r in out:
+        counts[r["gate"]] += 1
+    return {"items": out, "counts": dict(counts)}
+
+
+@app.get("/api/doc-markdown")
+def doc_markdown(key: str):
+    group, _, pdf = key.partition("/")
+    if not NAME.match(group) or not NAME.match(pdf):
+        raise HTTPException(404)
+    f = _md_file(EXT / "docling" / group / pdf)
+    if not f:
+        raise HTTPException(404, "no whole-document markdown for that PDF")
+    return {"key": key, "file": f.name, "md": f.read_text(encoding="utf-8"), "source": _md_sources().get((group, pdf), "")}
+
+
+@app.put("/api/doc-markdown-gate")
+def doc_markdown_gate(body: dict = Body(...)):
+    """Approve / reject / reset one PDF's markdown: {key: "group/pdf", gate: pending_review|approved|rejected, note}."""
+    key, gate = str(body.get("key", "")), str(body.get("gate", ""))
+    group, _, pdf = key.partition("/")
+    if gate not in ("pending_review", "approved", "rejected"):
+        raise HTTPException(400, "gate must be pending_review, approved or rejected")
+    if not NAME.match(group) or not NAME.match(pdf) or not _md_file(EXT / "docling" / group / pdf):
+        raise HTTPException(404, "no markdown for that PDF")
+    with _MD_LOCK:
+        data = _md_reviews()
+        if gate == "pending_review":
+            data.pop(key, None)
+        else:
+            data[key] = {"gate": gate, "note": str(body.get("note", "")), "at": datetime.now().isoformat(timespec="seconds")}
+        tmp = MD_REVIEW.with_suffix(".tmp")
+        tmp.write_text(json.dumps(data, indent=1, sort_keys=True))
+        tmp.replace(MD_REVIEW)
+    return {"key": key, "gate": gate}
 
 
 @app.get("/api/groups")
@@ -1135,7 +1232,7 @@ def _failed_entry(r: dict) -> dict:
     if p.is_file():
         with pymupdf.open(p) as d:
             pages = len(d)
-    files = sorted(folder.glob("p*-t*.md")) if folder.is_dir() else []
+    files = sorted(folder.glob("p[0-9][0-9][0-9][0-9]-t*.md")) if folder.is_dir() else []
     table_pages = sorted({int(f.name[1:5]) for f in files})
     sd = Q.split_dir(rel)
     proc = _splits.get(doc)

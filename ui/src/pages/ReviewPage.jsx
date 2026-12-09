@@ -59,7 +59,7 @@ const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&l
 const HANDLES = ["nw", "ne", "sw", "se"].map((c) => `<div class="h ${c}" data-c="${c}"></div>`).join("");
 
 function renderedDoc(item, sizes, docItems = [item]) {
-  const boxes = [], seen = new Set();
+  const boxes = [], ctxs = [], seen = new Set();
   // a table joined across a page break has one box per page; mark the edges that continue so the pieces read as one box
   // every table of the document is drawn; the ones that belong to the table being reviewed are solid, the rest are faded
   for (const it of docItems) for (const eng of ENGINES) for (const e of it[eng]) {
@@ -67,6 +67,7 @@ function renderedDoc(item, sizes, docItems = [item]) {
     seen.add(eng + e.file);
     (e.boxes || []).forEach((b, i, all) =>
       boxes.push({ ...b, eng, file: e.file, cur: it.key === item.key, manual: e.kind === "manual", joinPrev: i > 0, joinNext: i < all.length - 1, pages: e.pages }));
+    if (e.context) ctxs.push({ ...e.context, eng, file: e.file, cur: it.key === item.key });   // heading / caption found above the table
   }
   const pgs = [item.page, ...boxes.map((b) => b.page)];
   const from = Math.max(1, Math.min(...pgs) - 1), to = Math.min(sizes.length, Math.max(...pgs) + 1);
@@ -84,11 +85,17 @@ function renderedDoc(item, sizes, docItems = [item]) {
         (b.joinPrev ? `<span class="tag top">▲ continued from page ${b.page - 1}</span>` : "");
       html += `<div class="${cls}"${id} title="${b.manual ? "saved hand-drawn piece " : ""}${esc(b.eng)} ${esc(b.file)} — drag a corner to turn it into an editable box" style="left:${(x0 / w) * 100}%;top:${(y0 / h) * 100}%;width:${((x1 - x0) / w) * 100}%;height:${((y1 - y0) / h) * 100}%">${tag}${HANDLES}</div>`;
     }
+    for (const c of ctxs.filter((x) => x.page === p)) {
+      const [x0, y0, x1, y1] = c.bbox;
+      const label = [c.heading_path && c.heading_path.length > 1 ? c.heading_path.join(" › ") : c.heading, c.caption].filter(Boolean).join(" — ");
+      html += `<div class="ctx ${c.eng}${c.cur ? "" : " oth"}" title="${esc(c.eng)} heading above ${esc(c.file)}: ${esc(label)}" style="left:${(x0 / w) * 100}%;top:${(y0 / h) * 100}%;width:${((x1 - x0) / w) * 100}%;height:${((y1 - y0) / h) * 100}%"><span class="ct">${esc(label.length > 70 ? label.slice(0, 69) + "…" : label || c.eng + " heading")}</span></div>`;
+    }
     html += "</div>";
   }
   const css = "body{margin:0;background:#5b5b5b}.pg{position:relative;margin:8px auto;width:calc(100% - 16px);background:#fff;box-shadow:0 1px 4px #0008}" +
     ".pg img{display:block;width:100%;height:100%}.n{position:absolute;right:4px;top:2px;font:11px sans-serif;background:#000a;color:#fff;padding:1px 5px;border-radius:3px}" +
     ".box{position:absolute;box-sizing:border-box;border:2px solid}.pymupdf{border-color:#1a56db;background:#1a56db22}.docling{border-color:#e03131;border-style:dashed;background:#e0313122}.mineru{border-color:#9c36b5;border-style:double;border-width:4px;background:#9c36b522}" +
+    ".ctx{position:absolute;box-sizing:border-box;border:2px solid #d97706;background:#fbbf2433;pointer-events:none}.ctx.docling{border-style:dashed}.ct{position:absolute;left:0;top:-13px;font:9px sans-serif;background:#d97706;color:#fff;padding:0 3px;white-space:nowrap}" +
     ".oth{opacity:.55}.man{border-color:#0c8599;border-style:dotted;background:none}.nb{border-bottom:0}.nt{border-top:0}.tag{position:absolute;left:0;font:10px sans-serif;color:#fff;padding:0 4px;white-space:nowrap}" +
     ".h{position:absolute;width:11px;height:11px;background:#2f9e44;border:1px solid #fff;box-sizing:border-box;z-index:5}.h.nw{left:-6px;top:-6px;cursor:nwse-resize}.h.ne{right:-6px;top:-6px;cursor:nesw-resize}" +
     ".h.sw{left:-6px;bottom:-6px;cursor:nesw-resize}.h.se{right:-6px;bottom:-6px;cursor:nwse-resize}" +
@@ -177,7 +184,7 @@ function PdfPane({ item, docItems, onManual }) {
               .then((j) => setSaved(`saved p${item.page} (${j.saved} total)`)).catch((e) => setSaved(`failed: ${e}`)); }}>
             💾 save page for layout data
           </button>{saved && <span className="hint"> {saved}</span>}
-          {mode === "pages" && <span className="legend"><i className="pymupdf" /> PyMuPDF <i className="docling" /> Docling <i className="mineru" /> MinerU <i className="user" /> your box <i className="man" /> saved piece</span>}
+          {mode === "pages" && <span className="legend"><i className="pymupdf" /> PyMuPDF <i className="docling" /> Docling <i className="mineru" /> MinerU <i className="user" /> your box <i className="man" /> saved piece <i className="ctx" /> heading above table</span>}
         </div>
         {pages && (
           <div className="sub drawbar">
