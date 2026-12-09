@@ -90,6 +90,9 @@ Single pages of the same PDFs, `colab/run_pages.py`, local `docling-serve` on 12
 | 21:42-21:57 | 36,383 to 38,940 (38,118 in the bucket; 38,940 counted on the VM at 21:56:51) | 2.3-2.9 pages/s | 5 errors total (unchanged). Browser disconnected from Colab around 21:51; the VM stayed up and the job kept running. Bucket syncs now take 13-19 min, so the bucket count lags the VM. |
 | 21:57-22:04 | 39,060 to 39,977 (bucket; synced up to 22:04:12) | 2.3 pages/s (job log: 909 pages in 400 s) | 5 errors total (unchanged) |
 | 22:04-22:22 | 39,977 to 42,017 (bucket; synced up to 22:17:42) | 2.9 pages/s (job log: 2,056 pages in 809 s = 2.5; bucket count 3.2 over the last 10.7 min) | 5 errors total (unchanged); VM had 42,435 files at 22:20:32, i.e. ~420 not yet synced |
+| 22:22-22:42 | 42,017 to 45,225 (bucket; synced up to 22:38:09) | 2.5 pages/s | 5 errors total (unchanged) |
+| 22:42-23:02 | 45,225 to 48,389 (bucket; synced up to 22:58:57) | 2.6 pages/s | 5 errors total (unchanged) |
+| 23:16 | 51,333 files | restarted with the HTML patch | new pages now also write page-NNN.html; 0 errors after restart |
 
 - 0 errors so far; all six servers healthy. The rate depends on the content, not on the setup: dense directory and formulary tables are about 4x slower per page than plan documents.
 - Six very large directory PDFs hold 4,433 of the 70,450 pages (the biggest has 2,872); the pharmacy formulary PDFs (~750 table pages each) come later. Estimate for the remainder: 2 to 4 hours; the final figure will replace this when the run finishes.
@@ -99,3 +102,20 @@ Single pages of the same PDFs, `colab/run_pages.py`, local `docling-serve` on 12
 - Do not trust the job's own `done` counter for rate: it counts pages skipped on resume. Count `*.md` files instead.
 - PDFium is not thread-safe: all pypdfium2 calls in the job run under one lock.
 - Single-page requests are slower per page than whole-PDF requests (0.33 s/page on the same L4, 3.0 pages/s), so 6.4 pages/s from four servers is about 2x the single-server whole-PDF rate.
+
+## Table extraction with a corrective LLM loop
+
+`src/correct/` is a FastAPI server (port 8791) that takes a **PNG/JPEG or a single-page PDF** containing a table, sends the page image to a vision LLM, and repeats up to `max_loop` rounds until the result is verified or stops improving. It returns the final HTML plus every table as a grid, markdown and CSV.
+
+```bash
+bin/py -m uvicorn server:app --app-dir src/correct --port 8791        # needs NOUS_API_KEY (or CORRECT_BASE_URL / CORRECT_API_KEY_ENV / CORRECT_MODEL)
+curl -s localhost:8791/api/extract -F file=@table.png -F mode=text   -F max_loop=3
+curl -s localhost:8791/api/extract -F file=@page.pdf  -F mode=visual -F max_loop=4 -F include_render=true
+```
+
+| mode | what you get | how each round is checked |
+| --- | --- | --- |
+| `text` | text equivalent: clean HTML (headings, lists, tables with colspan/rowspan) | word overlap against the PDF text layer, or Tesseract OCR for images and scans; the loop rejects candidates that lose words or invent text, and a draft with no table always gets at least one model round |
+| `visual` | visual equivalent: HTML with a safe subset of inline CSS (borders, shading, alignment, bold, widths) | each candidate is rendered back to an image (PyMuPDF) and compared with the source by layout similarity; the model also sees its own rendering next to the source |
+
+Other form fields: `target` (stop early), `page` (for a multi-page PDF), `draft` (starting point), `save` (writes HTML and one CSV per table under `table-extraction/corrections/uploads/`). The older `POST /api/correct` still works on PDFs already under `pdfs/`. Tests use fake models, no network: `bin/py -m unittest tests.test_extract_tables tests.test_correct_loop`.

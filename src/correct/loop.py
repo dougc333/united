@@ -178,8 +178,12 @@ def page_inputs(pdf_path, page: int, scale: float = 1.6) -> tuple[bytes, str, st
     return png, text, draft
 
 
+def has_table(x: str) -> bool:
+    return bool(re.search(r"<table", x or "", re.I) or re.search(r"^\s*\|[\s:|-]+\|\s*$", x or "", re.M))
+
+
 def correct_page(png: bytes, ref_text: str, draft: str, draft_format: str = "markdown", llm: LLM = vision_llm,
-                 max_iters: int = 3, target: float = 0.98) -> dict:
+                 max_iters: int = 3, target: float = 0.98, prefer_structure: bool = False) -> dict:
     ref = words(ref_text)
     cur_html = sanitize(draft) if draft_format == "html" else draft
     best = score(cur_html if draft_format == "html" else draft, ref)       # markdown words score fine through the same tokenizer
@@ -200,6 +204,11 @@ def correct_page(png: bytes, ref_text: str, draft: str, draft_format: str = "mar
         s = score(cand, ref)
         changes = r.get("changes") or []
         accepted = bool(cand) and (better(s, best) if best["scored"] else bool(changes) or best_html is None)
+        # Word overlap cannot see table structure: when asked to extract tables, a draft with none may be replaced by a
+        # candidate that has one, as long as the words are kept.
+        if prefer_structure and bool(cand) and not accepted and not has_table(cur_html) and has_table(cand) and (
+                not best["scored"] or (s["scored"] and s["f1"] >= best["f1"] - PRECISION_SLACK)):
+            accepted = True
         iters.append({"iter": i, "recall": s["recall"], "precision": s["precision"], "accepted": accepted, "changes": changes,
                       "usage": r.get("usage", {}), "done": bool(r.get("done"))})
         if not accepted:

@@ -8,7 +8,8 @@ The only outside traffic is to the GCS bucket ($BUCKET): the PDFs in, the markdo
 
 Reads  $BUCKET/todo_pages.json   [{source, group, document_id, pages:[...]}]
        $BUCKET/pdfs_tables.zip   the source PDFs, stored at their pdfs/... paths
-Writes $BUCKET/md/<source path without .pdf>/page-NNN.md   (synced every few minutes; skipped on restart if already there)
+Writes $BUCKET/md/<source path without .pdf>/page-NNN.md and page-NNN.html (Docling HTML; pages finished before this was added have only .md)
+       (synced every few minutes; a page is skipped on restart if its .md is already there)
        $BUCKET/md/_progress.json, _errors.jsonl
 """
 import concurrent.futures as cf
@@ -99,8 +100,16 @@ def pages_pdf(doc, idxs):
             n.close()
 
 
+def html_of(d, k=None):
+    """Docling HTML for one page (or the whole document); '' if the export fails, so a bad HTML export never loses the markdown."""
+    try:
+        return d.export_to_html(page_no=k) if k else d.export_to_html()
+    except Exception:  # noqa: BLE001
+        return ""
+
+
 def convert_many(pdf_bytes, count):
-    """Markdown for each page of a small multi-page PDF: list of `count` strings."""
+    """(markdown, html) for each page of a small multi-page PDF: list of `count` pairs."""
     r = requests.post(next_url() + "/v1/convert/file", files={"files": ("pages.pdf", pdf_bytes, "application/pdf")}, timeout=1800,
                       data={"to_formats": "json", "do_ocr": "false", "include_images": "false", "do_table_structure": "true"})
     r.raise_for_status()
@@ -110,7 +119,7 @@ def convert_many(pdf_bytes, count):
     d = DoclingDocument.model_validate(body["document"]["json_content"])
     if len(d.pages) != count:
         raise RuntimeError(f"expected {count} pages, got {len(d.pages)}")
-    return [d.export_to_markdown(page_no=k) for k in range(1, count + 1)]
+    return [(d.export_to_markdown(page_no=k), html_of(d, k)) for k in range(1, count + 1)]
 
 
 def convert(pdf_bytes):
@@ -120,7 +129,8 @@ def convert(pdf_bytes):
     body = r.json()
     if body.get("status") not in ("success", "partial_success"):
         raise RuntimeError(str(body.get("errors"))[:200])
-    return DoclingDocument.model_validate(body["document"]["json_content"]).export_to_markdown()
+    d = DoclingDocument.model_validate(body["document"]["json_content"])
+    return d.export_to_markdown(), html_of(d)
 
 
 def do_pdf(job):
@@ -139,9 +149,13 @@ def do_pdf(job):
             errors += len(todo)
             open(f"{OUT}/_errors.jsonl", "a").write(json.dumps({"source": src, "page": None, "error": f"open: {e}"[:200]}) + "\n")
         return
-    def save(p, md):
+    def save(p, pair):
+        md, html = pair
         path = md_path(src, p)
         os.makedirs(os.path.dirname(path), exist_ok=True)
+        if html:                                                      # html first: a page with page-NNN.md always has its html
+            open(path[:-3] + ".html.tmp", "w", encoding="utf-8").write(html)
+            os.replace(path[:-3] + ".html.tmp", path[:-3] + ".html")
         open(path + ".tmp", "w", encoding="utf-8").write(md)
         os.replace(path + ".tmp", path)
 
@@ -159,8 +173,8 @@ def do_pdf(job):
         chunk = todo[i:i + CHUNK]
         errs = {}
         try:
-            for p, md in zip(chunk, convert_many(pages_pdf(doc, [p - 1 for p in chunk]), len(chunk))):
-                save(p, md)
+            for p, pair in zip(chunk, convert_many(pages_pdf(doc, [p - 1 for p in chunk]), len(chunk))):
+                save(p, pair)
         except Exception:  # noqa: BLE001      # whole chunk failed: fall back to one page per request
             for p in chunk:
                 e = single(p)
