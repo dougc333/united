@@ -690,6 +690,9 @@ def docling_job(task: dict, force: bool, layout_only: bool = False) -> dict:
             page_seconds = _docling_page_seconds(res, time.perf_counter() - tc)
             doc = res.document
         ctxs = _docling_contexts(doc)
+        if not layout_only:   # whole-document markdown from Docling, named after the PDF
+            md_name = f"{Path(task['source']).stem}.md"
+            (folder / md_name).write_text(doc.export_to_markdown(), encoding="utf-8")
         seen: dict[int, int] = {}
         for tab in doc.tables:
             page = tab.prov[0].page_no if tab.prov else 0
@@ -717,6 +720,7 @@ def docling_job(task: dict, force: bool, layout_only: bool = False) -> dict:
     if not layout_only:
         (folder / "tables.json").write_text(json.dumps({
             "source": task["source"], "engine": "docling", "extractor": extractor_info("docling"), "page_range": [lo, hi],
+            "markdown": md_name if "md_name" in locals() else None,
             "tables": tables, "errors": errors, "seconds": (sec := round(time.perf_counter() - t0, 2)),
             "pages_processed": hi - lo + 1, "seconds_per_page": round(sec / (hi - lo + 1), 3),
             "model_load_seconds": load_s,   # excluded from `seconds`; 0 when this process already had the models loaded
