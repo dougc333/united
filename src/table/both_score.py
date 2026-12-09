@@ -64,7 +64,7 @@ def untimed_tasks(all_rows: bool = False) -> list[dict]:
     return out
 
 
-def pick_sample(groups: list[str], n: int, seed: int, max_pages: int, redo_untimed: bool = False, redo_all: bool = False, per_group: int = 0) -> dict:
+def pick_sample(groups: list[str], n: int, seed: int, max_pages: int, redo_untimed: bool = False, redo_all: bool = False, per_group: int = 0, min_pages: int = 1) -> dict:
     """per_group > 0: stratified sample, at most that many PDFs from each group (n stays the overall cap)."""
     import pymupdf
     if redo_untimed or redo_all:
@@ -95,7 +95,7 @@ def pick_sample(groups: list[str], n: int, seed: int, max_pages: int, redo_untim
         except Exception:  # noqa: BLE001
             unreadable += 1
             continue
-        if not 1 <= pages <= max_pages:
+        if not max(1, min_pages) <= pages <= max_pages:
             too_long += 1
             continue
         picked.append({**t, "table_pages": list(range(1, pages + 1))})   # the same pages for both engines
