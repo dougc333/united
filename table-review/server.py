@@ -9,6 +9,7 @@ import asyncio
 import csv
 import hashlib
 import json
+import os
 import re
 import sys
 import tempfile
@@ -324,6 +325,96 @@ def doc_markdown_gate(body: dict = Body(...)):
         tmp = MD_REVIEW.with_suffix(".tmp")
         tmp.write_text(json.dumps(data, indent=1, sort_keys=True))
         tmp.replace(MD_REVIEW)
+    return {"key": key, "gate": gate}
+
+
+# ---- Table Pages review: the per-page markdown produced by the Colab page job, beside the source page image ----
+TP_TODO = EXT / "table-pages-todo.json"           # [{source, group, document_id, pages:[...]}] (copy of the Colab job's to-do list)
+TP_MD = Path(os.environ.get("TABLE_PAGES_MD", EXT / "colab-md"))   # <TP_MD>/<source minus .pdf>/page-NNN.md (gcloud storage rsync of $BUCKET/md)
+TP_REVIEW = EXT / "table-page-reviews.json"       # {"<source>#<page>": {gate, note, at}}
+TP_GATES = ("pending_review", "approved", "rejected", "not_table")
+_TP_LOCK = threading.Lock()
+_TP: dict = {}
+
+
+def _tp_pages() -> list[dict]:
+    """Every (PDF, page) the Colab job converts, flagged 'docling' when Docling found a table there, else 'pymupdf' (built once)."""
+    if "pages" not in _TP:
+        import extract
+        todo = json.loads(TP_TODO.read_text()) if TP_TODO.exists() else []
+        out = []
+        for j in todo:
+            folder = EXT / "docling" / j["group"] / extract.safe(j["document_id"])
+            dl = {int(m.group(1)) for f in folder.glob("p*-t*.md") if (m := re.match(r"^p(\d{4})-t\d+\.md$", f.name))} if folder.is_dir() else set()
+            for pg in j["pages"]:
+                out.append({"key": f"{j['source']}#{pg}", "source": j["source"], "group": j["group"], "pdf": j["document_id"],
+                            "page": pg, "flag": "docling" if pg in dl else "pymupdf"})
+        _TP["pages"] = out
+    return _TP["pages"]
+
+
+def _tp_md_path(source: str, page: int) -> Path:
+    p = (TP_MD / source[:-4] / f"page-{page:03d}.md").resolve() if source.endswith(".pdf") else None
+    if p is None or not p.is_relative_to(TP_MD.resolve()):
+        raise HTTPException(404)
+    return p
+
+
+def _tp_reviews() -> dict:
+    try:
+        return json.loads(TP_REVIEW.read_text())
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+@app.get("/api/table-pages")
+def table_pages(gate: str = "pending_review", group: str = "", flag: str = "", has_md: str = "", q: str = "", offset: int = 0, limit: int = 200):
+    """Filtered, paged list of table pages with review state, plus whole-set counts."""
+    pages, rev = _tp_pages(), _tp_reviews()
+    ql = q.lower()
+    counts: dict[str, int] = defaultdict(int)
+    out = []
+    for it in pages:
+        g = (rev.get(it["key"]) or {}).get("gate", "pending_review")
+        counts[g] += 1
+        if gate not in ("", "all") and g != gate:
+            continue
+        if group and it["group"] != group or flag and it["flag"] != flag or ql and ql not in it["source"].lower():
+            continue
+        out.append(it | {"gate": g})
+    if has_md in ("yes", "no"):
+        out = [it for it in out if _tp_md_path(it["source"], it["page"]).is_file() == (has_md == "yes")]
+    groups = sorted({it["group"] for it in pages})
+    return {"total": len(out), "counts": dict(counts), "all": len(pages), "groups": groups, "items": out[offset:offset + limit],
+            "md_root": str(TP_MD), "md_root_exists": TP_MD.is_dir()}
+
+
+@app.get("/api/table-page-md")
+def table_page_md(source: str, page: int):
+    f = _tp_md_path(source, page)
+    if not f.is_file():
+        raise HTTPException(404, "no markdown for that page yet (not converted, or not pulled from the bucket)")
+    return {"md": f.read_text(encoding="utf-8")}
+
+
+@app.put("/api/table-page-gate")
+def table_page_gate(body: dict = Body(...)):
+    """{source, page, gate: pending_review|approved|rejected|not_table, note}."""
+    source, page, gate = str(body.get("source", "")), int(body.get("page", 0)), str(body.get("gate", ""))
+    key = f"{source}#{page}"
+    if gate not in TP_GATES:
+        raise HTTPException(400, f"gate must be one of {TP_GATES}")
+    if not any(it["key"] == key for it in _tp_pages()):
+        raise HTTPException(404, "not a table page in the to-do list")
+    with _TP_LOCK:
+        data = _tp_reviews()
+        if gate == "pending_review":
+            data.pop(key, None)
+        else:
+            data[key] = {"gate": gate, "note": str(body.get("note", "")), "at": datetime.now().isoformat(timespec="seconds")}
+        tmp = TP_REVIEW.with_suffix(".tmp")
+        tmp.write_text(json.dumps(data, indent=1, sort_keys=True))
+        tmp.replace(TP_REVIEW)
     return {"key": key, "gate": gate}
 
 

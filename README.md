@@ -89,6 +89,7 @@ Single pages of the same PDFs, `colab/run_pages.py`, local `docling-serve` on 12
 | 21:22-21:42 | 33,669 to 36,383 | 2.3 pages/s | 5 errors total (unchanged), all 504 gateway timeouts on single pages (retry at end) |
 | 21:42-21:57 | 36,383 to 38,940 (38,118 in the bucket; 38,940 counted on the VM at 21:56:51) | 2.3-2.9 pages/s | 5 errors total (unchanged). Browser disconnected from Colab around 21:51; the VM stayed up and the job kept running. Bucket syncs now take 13-19 min, so the bucket count lags the VM. |
 | 21:57-22:04 | 39,060 to 39,977 (bucket; synced up to 22:04:12) | 2.3 pages/s (job log: 909 pages in 400 s) | 5 errors total (unchanged) |
+| 22:04-22:22 | 39,977 to 42,017 (bucket; synced up to 22:17:42) | 2.9 pages/s (job log: 2,056 pages in 809 s = 2.5; bucket count 3.2 over the last 10.7 min) | 5 errors total (unchanged); VM had 42,435 files at 22:20:32, i.e. ~420 not yet synced |
 
 - 0 errors so far; all six servers healthy. The rate depends on the content, not on the setup: dense directory and formulary tables are about 4x slower per page than plan documents.
 - Six very large directory PDFs hold 4,433 of the 70,450 pages (the biggest has 2,872); the pharmacy formulary PDFs (~750 table pages each) come later. Estimate for the remainder: 2 to 4 hours; the final figure will replace this when the run finishes.
