@@ -43,4 +43,21 @@ Skew: 164 PDFs are over 1,000 pages, and together they hold 356,098 pages, about
 
 
 
-There is a streamlit app here but I removed the docs. README.md files written by AI are incomprenhensble. 
+There is a streamlit app here but I removed the docs. README.md files written by AI are incomprenhensble.
+
+## Docling throughput: measured
+
+Same workload on each machine unless noted: whole PDFs converted through `docling-serve` (`do_ocr=false`, `do_table_structure=true`, no page range), 3 PDFs in parallel, server warm, 99 PDFs from groups 01–03 (`colab/pdfs100.zip`). Benchmark script: `colab/bench_whole.py`; the T4 numbers come from the original run in `colab/docling_md_l4.ipynb`.
+
+| Machine | Pages | Wall | s / PDF | s / page | Pages / s | Errors |
+| --- | --- | --- | --- | --- | --- | --- |
+| Colab T4 (High-RAM) | 545 | 207 s | 2.09 | 0.38 | 2.6 | 1 (504 gateway timeout) |
+| Colab L4 | 582 | 193 s | 1.93 | 0.33 | 3.0 | 0 |
+| Mac, local `docling-serve` (groups 04–30 scoring run, different PDFs) | | | | ~1.03 | ~1.0 | 1 of 1,329 |
+
+- The L4 is about 13% faster per page than the T4 (0.33 vs 0.38 s). Docling's models are small, so most of the time is PDF parsing and HTTP, not GPU inference; a bigger GPU would mainly help through extra CPU cores and more parallel workers.
+- The L4 run converted 37 more pages than the T4 run: the one PDF that timed out on the T4 completed here, and the T4 count excludes it.
+- The Mac row is a different PDF set (groups 04–30) and was measured through the Temporal workflow, so treat it as an order of magnitude, not a controlled comparison.
+- A100 was not measured: Colab had no capacity for it when we tried, and the L4 was judged good enough.
+- At 0.33 s/page, the 70,450 table pages would take about 6.5 h and all 544,590 pages about 50 h on one L4. The cost table above assumed 2–5 pages/s on an L4; 3.0 pages/s measured sits inside that range.
+- Page-by-page conversion (one single-page PDF per request, which is how the table-page packages are built) has not been timed yet; I will add it once the page job has run.
