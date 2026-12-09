@@ -60,4 +60,41 @@ Same workload on each machine unless noted: whole PDFs converted through `doclin
 - The Mac row is a different PDF set (groups 04–30) and was measured through the Temporal workflow, so treat it as an order of magnitude, not a controlled comparison.
 - A100 was not measured: Colab had no capacity for it when we tried, and the L4 was judged good enough.
 - At 0.33 s/page, the 70,450 table pages would take about 6.5 h and all 544,590 pages about 50 h on one L4. The cost table above assumed 2–5 pages/s on an L4; 3.0 pages/s measured sits inside that range.
-- Page-by-page conversion (one single-page PDF per request, which is how the table-page packages are built) has not been timed yet; I will add it once the page job has run.
+### Table-page job (page.md for 70,450 pages), Colab L4
+
+Single pages of the same PDFs, `colab/run_pages.py`, local `docling-serve` on 127.0.0.1 inside the Colab VM (offline models; only the GCS bucket is reached over the network). VM: 12 cores, 52 GB RAM, L4 24 GB. Rates are pages written to disk per second, counted from the output files, not from the job's own counter.
+
+| Setup | Pages / s | GPU util | Note |
+| --- | --- | --- | --- |
+| 1 server, 3 threads, 1 page per request | 1.4 | low | first attempt; est. 14 h for all pages |
+| 1 server, 8 workers, 8 threads, 16 pages per request, batch 16/64 | 0.6 | 16% | one Python process at ~127% CPU: extra workers did not help |
+| 4 servers (ports 5002-5005), 12 threads, 8 pages per request | 6.4 | 99%, 12.4 of 22.5 GB | 385 pages in 60 s, 0 errors; RAM 14 of 53 GB, CPU load ~6 of 12 |
+| **6 servers (ports 5002-5007), 18 threads, 8 pages per request** | **8.1** | **100%, 18.7 of 22.5 GB** | 485 pages in 60 s, 0 errors, CPU load ~9.5 of 12; est. ~2.3 h for all 70,450 pages |
+
+**Progress of the full run (6 servers), counted from written files:**
+
+| Time (UTC, 2026-12-09) | Files written | Rate | Content at the time |
+| --- | --- | --- | --- |
+| 17:44-17:46 | 3,582 | 8.1 pages/s (485 in 60 s) | plan documents, text-light tables |
+| 17:46-18:01 | 10,823 | 7.9 pages/s | plan documents |
+| 18:01-18:17 | 12,871 | 2.2 pages/s | provider directories (`findaprovider`), dense tables |
+| 18:17-18:18 | 12,871+53 | 1.8 pages/s (53 in 30 s) | `WI-NWProvDir`, pages 564-573 |
+| 19:03-19:22 | 16,034 to 17,741 (bucket count, lags the VM by up to 5 min) | 1.5 pages/s | provider directories / formularies; 2 errors (504 timeouts, retry at end) |
+| 19:22-19:42 | 17,741 to 19,448 | 1.4 pages/s (1.2-1.7 between checks) | pharmacy formularies; 4 errors total, all 504 gateway timeouts on single pages (retry at end) |
+| 19:42-20:02 | 19,448 to 21,557 | 1.8 pages/s (1.6-2.2 between checks) | pharmacy formularies; 5 errors total, all 504 gateway timeouts on single pages (retry at end); all 6 servers healthy |
+| 20:02-20:22 | 21,557 to 24,197 | 2.2 pages/s | 5 errors total (unchanged), all 504 gateway timeouts on single pages (retry at end) |
+| 20:22-20:42 | 24,197 to 28,207 | 3.3 pages/s (2.8-4.0 between checks) | 5 errors total (unchanged), all 504 gateway timeouts on single pages (retry at end) |
+| 20:42-21:02 | 28,207 to 30,845 | 2.2 pages/s | 5 errors total (unchanged), all 504 gateway timeouts on single pages (retry at end) |
+| 21:02-21:22 | 30,845 to 33,669 | 2.4 pages/s | 5 errors total (unchanged), all 504 gateway timeouts on single pages (retry at end) |
+| 21:22-21:42 | 33,669 to 36,383 | 2.3 pages/s | 5 errors total (unchanged), all 504 gateway timeouts on single pages (retry at end) |
+| 21:42-21:57 | 36,383 to 38,940 (38,118 in the bucket; 38,940 counted on the VM at 21:56:51) | 2.3-2.9 pages/s | 5 errors total (unchanged). Browser disconnected from Colab around 21:51; the VM stayed up and the job kept running. Bucket syncs now take 13-19 min, so the bucket count lags the VM. |
+| 21:57-22:04 | 39,060 to 39,977 (bucket; synced up to 22:04:12) | 2.3 pages/s (job log: 909 pages in 400 s) | 5 errors total (unchanged) |
+
+- 0 errors so far; all six servers healthy. The rate depends on the content, not on the setup: dense directory and formulary tables are about 4x slower per page than plan documents.
+- Six very large directory PDFs hold 4,433 of the 70,450 pages (the biggest has 2,872); the pharmacy formulary PDFs (~750 table pages each) come later. Estimate for the remainder: 2 to 4 hours; the final figure will replace this when the run finishes.
+
+- One docling-serve process is CPU-bound in Python, so running several servers side by side, each with a share of the cores, is what fills the GPU. Each server holds about 3 GB of GPU memory. Going from 4 to 6 servers added 27% (6.4 to 8.1 pages/s); "GPU util 99%" only means a kernel was running, not that the GPU was saturated. A 7th server would not fit comfortably in 22.5 GB, and CPU load is already ~9.5 of 12 cores.
+- Docling defaults are `page_batch_size=4`, `elements_batch_size=16`, one document at a time; raising them on a single server did not help.
+- Do not trust the job's own `done` counter for rate: it counts pages skipped on resume. Count `*.md` files instead.
+- PDFium is not thread-safe: all pypdfium2 calls in the job run under one lock.
+- Single-page requests are slower per page than whole-PDF requests (0.33 s/page on the same L4, 3.0 pages/s), so 6.4 pages/s from four servers is about 2x the single-server whole-PDF rate.
