@@ -17,6 +17,7 @@ import threading
 from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
+from typing import Callable
 
 from fastapi import Body, FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse, HTMLResponse, PlainTextResponse, Response
@@ -367,26 +368,142 @@ def _tp_reviews() -> dict:
         return {}
 
 
+TP_DUPS = EXT / "table-page-dups.json"            # versioned {"groups": {gid: [key, ...]}} for cross-document duplicates within one group
+TP_DUPS_VERSION = 2
+_TPD: dict = {"state": "idle", "of": {}, "groups": {}}
+
+
+def _table_sig(md: str) -> str | None:
+    """Fingerprint Markdown table contents, including substantial one-row tables.
+
+    Docling sometimes collapses a real table into one giant row (the exact failure this
+    review UI is meant to catch), so row count cannot be used as the validity test.
+    Short one-row fragments are ignored to avoid grouping incidental layout snippets.
+    """
+    rows = []
+    for line in md.splitlines():
+        t = line.strip()
+        if t.startswith("|"):
+            cells = [c.strip().lower() for c in t.strip("|").split("|")]
+            if all(re.fullmatch(r":?-{2,}:?", c) or c == "" for c in cells):
+                continue
+            cells = [re.sub(r"\s+", " ", c) for c in cells]
+            if sum(bool(c) for c in cells) >= 2:
+                rows.append("|".join(cells))
+    normalized = "\n".join(rows)
+    return hashlib.sha1(normalized.encode()).hexdigest() if len(re.sub(r"\W", "", normalized)) >= 80 else None
+
+
+def _tp_duplicate_groups(pages: list[dict], markdown: Callable[[dict], str | None]) -> dict[str, list[str]]:
+    """Exact table duplicates that occur in different documents of the same corpus group."""
+    by: dict[tuple[str, str], list[dict]] = defaultdict(list)
+    for it in pages:
+        md = markdown(it)
+        sig = _table_sig(md) if md is not None else None
+        if sig:
+            by[(it["group"], sig)].append(it)
+    groups = {}
+    for (group, sig), members in by.items():
+        if len({it["source"] for it in members}) < 2:
+            continue
+        gid = hashlib.sha1(f"{group}\0{sig}".encode()).hexdigest()[:12]
+        groups[gid] = [it["key"] for it in members]
+    return groups
+
+
+def _tp_build_dups() -> None:
+    try:
+        def read_markdown(it: dict) -> str | None:
+            f = _tp_md_path(it["source"], it["page"])
+            return f.read_text(encoding="utf-8", errors="replace") if f.is_file() else None
+
+        groups = _tp_duplicate_groups(_tp_pages(), read_markdown)
+        TP_DUPS.write_text(json.dumps({"version": TP_DUPS_VERSION, "groups": groups}))
+        _TPD["groups"] = groups
+        _TPD["of"] = {k: g for g, keys in groups.items() for k in keys}
+        _TPD["state"] = "ready"
+    except Exception:  # noqa: BLE001
+        _TPD["state"] = "idle"
+        raise
+
+
+def _tp_dups_start() -> None:
+    if _TPD["state"] != "idle":
+        return
+    _TPD["state"] = "building"
+    if TP_DUPS.exists():
+        try:
+            cached = json.loads(TP_DUPS.read_text())
+            if cached.get("version") != TP_DUPS_VERSION:
+                raise ValueError("stale duplicate cache")
+            groups = cached["groups"]
+            _TPD["groups"], _TPD["of"] = groups, {k: g for g, keys in groups.items() for k in keys}
+            _TPD["state"] = "ready"
+            return
+        except Exception:  # noqa: BLE001
+            pass
+    threading.Thread(target=_tp_build_dups, daemon=True).start()
+
+
+@app.post("/api/table-page-dups/rebuild")
+def table_page_dups_rebuild():
+    """Recompute the duplicate groups (after pulling new markdown or regenerating pages)."""
+    if _TPD["state"] == "building":
+        return {"state": "building"}
+    _TPD["state"] = "building"
+    threading.Thread(target=_tp_build_dups, daemon=True).start()
+    return {"state": "building"}
+
+
+@app.get("/api/table-page-dup-group")
+def table_page_dup_group(key: str):
+    gid = _TPD["of"].get(key)
+    rev = _tp_reviews()
+    byk = {it["key"]: it for it in _tp_pages()}
+    return {"group": gid, "members": [byk[k] | {"gate": (rev.get(k) or {}).get("gate", "pending_review")}
+                                      for k in _TPD["groups"].get(gid, []) if k in byk] if gid else []}
+
+
 @app.get("/api/table-pages")
-def table_pages(gate: str = "pending_review", group: str = "", flag: str = "", has_md: str = "", q: str = "", offset: int = 0, limit: int = 200):
+def table_pages(gate: str = "pending_review", group: str = "", flag: str = "", has_md: str = "", q: str = "", dups: str = "", offset: int = 0, limit: int = 200):
     """Filtered, paged list of table pages with review state, plus whole-set counts."""
+    _tp_dups_start()
     pages, rev = _tp_pages(), _tp_reviews()
     ql = q.lower()
     counts: dict[str, int] = defaultdict(int)
     out = []
+    first_seen: set[str] = set()
     for it in pages:
         g = (rev.get(it["key"]) or {}).get("gate", "pending_review")
         counts[g] += 1
+        gid = _TPD["of"].get(it["key"])
+        n_dup = len(_TPD["groups"].get(gid, [])) if gid else 0
         if gate not in ("", "all") and g != gate:
             continue
         if group and it["group"] != group or flag and it["flag"] != flag or ql and ql not in it["source"].lower():
             continue
-        out.append(it | {"gate": g})
+        if dups == "only" and not gid:
+            continue
+        if dups == "unique":  # one page per duplicate group, plus every page that has no duplicate
+            if gid and gid in first_seen:
+                continue
+            if gid:
+                first_seen.add(gid)
+        out.append(it | {"gate": g, "dup_group": gid, "dup_n": n_dup})
     if has_md in ("yes", "no"):
         out = [it for it in out if _tp_md_path(it["source"], it["page"]).is_file() == (has_md == "yes")]
     groups = sorted({it["group"] for it in pages})
     return {"total": len(out), "counts": dict(counts), "all": len(pages), "groups": groups, "items": out[offset:offset + limit],
-            "md_root": str(TP_MD), "md_root_exists": TP_MD.is_dir()}
+            "md_root": str(TP_MD), "md_root_exists": TP_MD.is_dir(),
+            "dups": {"state": _TPD["state"], "groups": len(_TPD["groups"]), "pages": len(_TPD["of"])}}
+
+
+@app.get("/api/table-page-html")
+def table_page_html(source: str, page: int):
+    f = _tp_md_path(source, page).with_suffix(".html")
+    if not f.is_file():
+        raise HTTPException(404, "no HTML for that page yet (not converted, or not pulled from the bucket)")
+    return {"html": f.read_text(encoding="utf-8")}
 
 
 @app.get("/api/table-page-md")
@@ -406,16 +523,233 @@ def table_page_gate(body: dict = Body(...)):
         raise HTTPException(400, f"gate must be one of {TP_GATES}")
     if not any(it["key"] == key for it in _tp_pages()):
         raise HTTPException(404, "not a table page in the to-do list")
+    keys = [key]
+    note = str(body.get("note", ""))
+    if body.get("apply_to_duplicates"):
+        gid = _TPD["of"].get(key)
+        keys += [k for k in _TPD["groups"].get(gid, []) if k != key] if gid else []
     with _TP_LOCK:
         data = _tp_reviews()
-        if gate == "pending_review":
-            data.pop(key, None)
-        else:
-            data[key] = {"gate": gate, "note": str(body.get("note", "")), "at": datetime.now().isoformat(timespec="seconds")}
+        applied = 0
+        for k in keys:
+            if k != key and (data.get(k) or {}).get("gate") not in (None, "pending_review"):
+                continue   # never overwrite a decision already made on a duplicate
+            applied += 1
+            if gate == "pending_review":
+                data.pop(k, None)
+            else:
+                data[k] = {"gate": gate, "note": note if k == key else f"same table as {key}", "at": datetime.now().isoformat(timespec="seconds")}
         tmp = TP_REVIEW.with_suffix(".tmp")
         tmp.write_text(json.dumps(data, indent=1, sort_keys=True))
         tmp.replace(TP_REVIEW)
-    return {"key": key, "gate": gate}
+    return {"key": key, "gate": gate, "applied": applied}
+
+
+# ---- Table Pages: bounding boxes on rejected pages, a single-page cropped PDF per box, and Docling on that crop ----
+TP_BOXES = EXT / "table-page-boxes.json"          # {"<source>#<page>": [[x0,y0,x1,y1], ...]} as fractions of the page (0..1, origin top-left)
+TP_CROPS = EXT / "table-page-crops"               # <TP_CROPS>/<source minus .pdf>/page-NNN-box-K.{pdf,md,html}
+DOCLING_URL = os.environ.get("DOCLING_URL", "http://127.0.0.1:5001")
+_TPB_LOCK = threading.Lock()
+
+
+def _tp_boxes() -> dict:
+    try:
+        return json.loads(TP_BOXES.read_text())
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def _crop_base(source: str, page: int, index: int) -> Path:
+    if not source.endswith(".pdf"):
+        raise HTTPException(404)
+    base = (TP_CROPS / source[:-4] / f"page-{page:03d}-box-{index + 1}").resolve()
+    if not base.is_relative_to(TP_CROPS.resolve()):
+        raise HTTPException(404)
+    return base
+
+
+def _crop_result(base: Path) -> dict | None:
+    if not base.with_suffix(".md").is_file():
+        return None
+    return {"md": base.with_suffix(".md").read_text(encoding="utf-8"),
+            "html": base.with_suffix(".html").read_text(encoding="utf-8") if base.with_suffix(".html").is_file() else "",
+            "pdf": str(base.with_suffix(".pdf").relative_to(TP_CROPS.resolve()))}
+
+
+@app.get("/api/table-page-boxes")
+def table_page_boxes(source: str, page: int):
+    """The saved boxes for one page plus any Docling results already produced for them."""
+    boxes = _tp_boxes().get(f"{source}#{page}", [])
+    results = {}
+    for i in range(len(boxes)):
+        r = _crop_result(_crop_base(source, page, i))
+        if r:
+            results[i] = r
+    return {"boxes": boxes, "results": results}
+
+
+@app.put("/api/table-page-boxes")
+def table_page_boxes_put(body: dict = Body(...)):
+    """{source, page, boxes: [[x0,y0,x1,y1], ...]} in page fractions."""
+    source, page = str(body.get("source", "")), int(body.get("page", 0))
+    key = f"{source}#{page}"
+    if not any(it["key"] == key for it in _tp_pages()):
+        raise HTTPException(404, "not a table page in the to-do list")
+    boxes = []
+    for b in body.get("boxes", []):
+        x0, y0, x1, y1 = (min(1.0, max(0.0, float(v))) for v in b)
+        if x1 - x0 > 0.005 and y1 - y0 > 0.005:
+            boxes.append([round(min(x0, x1), 4), round(min(y0, y1), 4), round(max(x0, x1), 4), round(max(y0, y1), 4)])
+    with _TPB_LOCK:
+        data = _tp_boxes()
+        if boxes:
+            data[key] = boxes
+        else:
+            data.pop(key, None)
+        tmp = TP_BOXES.with_suffix(".tmp")
+        tmp.write_text(json.dumps(data, indent=1, sort_keys=True))
+        tmp.replace(TP_BOXES)
+    return {"key": key, "boxes": boxes}
+
+
+@app.post("/api/table-page-crop-run")
+def table_page_crop_run(body: dict = Body(...)):
+    """{source, page, index, box:[x0,y0,x1,y1] fractions}: write a one-page PDF cropped to the box, run docling-serve on it,
+    save page-NNN-box-K.{pdf,md,html} and return them."""
+    import time as _time
+    import httpx
+    import pymupdf
+    from docling_core.types.doc import DoclingDocument
+    source, page, index = str(body.get("source", "")), int(body.get("page", 0)), int(body.get("index", 0))
+    x0, y0, x1, y1 = (min(1.0, max(0.0, float(v))) for v in body.get("box", []))
+    if x1 - x0 < 0.005 or y1 - y0 < 0.005:
+        raise HTTPException(400, "box is too small")
+    if not any(it["key"] == f"{source}#{page}" for it in _tp_pages()):
+        raise HTTPException(404, "not a table page in the to-do list")
+    src_path = safe_pdf(source)
+    base = _crop_base(source, page, index)
+    base.parent.mkdir(parents=True, exist_ok=True)
+    with pymupdf.open(src_path) as src:
+        if not 1 <= page <= len(src):
+            raise HTTPException(404)
+        out = pymupdf.open()
+        out.insert_pdf(src, from_page=page - 1, to_page=page - 1)
+    pg = out[0]
+    r = pg.rect
+    pg.set_cropbox(pymupdf.Rect(r.x0 + x0 * r.width, r.y0 + y0 * r.height, r.x0 + x1 * r.width, r.y0 + y1 * r.height))
+    out.save(str(base.with_suffix(".pdf")), garbage=3, deflate=True)
+    out.close()
+    t0 = _time.time()
+    try:
+        resp = httpx.post(DOCLING_URL + "/v1/convert/file", timeout=600,
+                          files={"files": ("crop.pdf", base.with_suffix(".pdf").read_bytes(), "application/pdf")},
+                          data={"to_formats": "json", "do_ocr": "false", "include_images": "false", "do_table_structure": "true"})
+        resp.raise_for_status()
+        body_json = resp.json()
+        doc = DoclingDocument.model_validate(body_json["document"]["json_content"])
+    except Exception as e:  # noqa: BLE001
+        raise HTTPException(502, f"docling-serve at {DOCLING_URL} failed: {type(e).__name__}: {str(e)[:200]}")
+    md, html = doc.export_to_markdown(page_no=1), doc.export_to_html(page_no=1)
+    base.with_suffix(".md").write_text(md, encoding="utf-8")
+    base.with_suffix(".html").write_text(html, encoding="utf-8")
+    return {"md": md, "html": html, "pdf": str(base.with_suffix(".pdf").relative_to(TP_CROPS.resolve())), "seconds": round(_time.time() - t0, 1)}
+
+
+@app.get("/api/table-crop-file")
+def table_crop_file(rel: str):
+    p = (TP_CROPS / rel).resolve()
+    if not p.is_relative_to(TP_CROPS.resolve()) or not p.is_file() or p.suffix not in (".pdf", ".md", ".html"):
+        raise HTTPException(404)
+    return FileResponse(p)
+
+
+# ---- Figure Pages review: pages flagged by src/figures/detect_figures.py, labelled by hand ----
+FP_DET = EXT / "figure-detection.jsonl"
+FP_SAMPLE = EXT / "figure-sample" / "sample.json"
+FP_REVIEW = EXT / "figure-page-reviews.json"      # {"<pdf>#<page>": {label, note, at}}
+FP_LABELS = ("pending", "chart", "diagram", "illustration", "not_figure")
+_FP_LOCK = threading.Lock()
+_FP: dict = {}
+
+
+def _fp_rule(r: dict) -> str:
+    if r.get("n_geha_img", 0) > 0:
+        return "raster"
+    if r.get("n_curve", 0) >= 50 and r.get("n_fills", 0) >= 3 and r.get("draw_frac", 0) >= 0.10:
+        return "vector"
+    return ""
+
+
+def _fp_pages() -> list[dict]:
+    """Candidate figure pages: embedded raster figures (geha rule) or strict vector graphics. Built once."""
+    if "pages" not in _FP:
+        out, sample = [], set()
+        if FP_SAMPLE.exists():
+            sample = {f"{r['pdf']}#{r['page']}" for r in json.loads(FP_SAMPLE.read_text())}
+        if FP_DET.exists():
+            for line in FP_DET.read_text().splitlines():
+                try:
+                    r = json.loads(line)
+                except ValueError:
+                    continue
+                rule = _fp_rule(r) if "error" not in r and r.get("page") else ""
+                if not rule:
+                    continue
+                key = f"{r['pdf']}#{r['page']}"
+                parts = r["pdf"].split("/")
+                out.append({"key": key, "source": r["pdf"], "pdf": parts[-1][:-4] if parts[-1].endswith(".pdf") else parts[-1],
+                            "host": parts[1] if len(parts) > 1 else "", "page": r["page"], "rule": rule, "sample": key in sample,
+                            "m": {k: r.get(k) for k in ("n_img", "img_frac", "img_w", "img_h", "n_geha_img", "n_draw", "n_rect", "n_line", "n_curve", "draw_frac")}})
+        _FP["pages"] = out
+    return _FP["pages"]
+
+
+def _fp_reviews() -> dict:
+    try:
+        return json.loads(FP_REVIEW.read_text())
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+@app.get("/api/figure-pages")
+def figure_pages(label: str = "pending", rule: str = "", q: str = "", sample: str = "", offset: int = 0, limit: int = 200):
+    """Filtered, paged candidate figure pages with review state; `rule` is raster|vector, `sample`=yes limits to the 200-page sample."""
+    pages, rev = _fp_pages(), _fp_reviews()
+    ql = q.lower()
+    counts: dict[str, int] = defaultdict(int)
+    out = []
+    for it in pages:
+        lab = (rev.get(it["key"]) or {}).get("label", "pending")
+        counts[lab] += 1
+        if label not in ("", "all") and lab != label:
+            continue
+        if rule and it["rule"] != rule or sample == "yes" and not it["sample"] or ql and ql not in it["source"].lower():
+            continue
+        out.append(it | {"label": lab})
+    by_rule = {r: sum(1 for it in pages if it["rule"] == r) for r in ("raster", "vector")}
+    return {"total": len(out), "all": len(pages), "counts": dict(counts), "by_rule": by_rule, "items": out[offset:offset + limit],
+            "detection_exists": FP_DET.exists()}
+
+
+@app.put("/api/figure-page-label")
+def figure_page_label(body: dict = Body(...)):
+    """{source, page, label: pending|chart|diagram|illustration|not_figure, note}."""
+    source, page, label = str(body.get("source", "")), int(body.get("page", 0)), str(body.get("label", ""))
+    key = f"{source}#{page}"
+    if label not in FP_LABELS:
+        raise HTTPException(400, f"label must be one of {FP_LABELS}")
+    if not any(it["key"] == key for it in _fp_pages()):
+        raise HTTPException(404, "not a candidate figure page")
+    with _FP_LOCK:
+        data = _fp_reviews()
+        if label == "pending":
+            data.pop(key, None)
+        else:
+            data[key] = {"label": label, "note": str(body.get("note", "")), "at": datetime.now().isoformat(timespec="seconds")}
+        tmp = FP_REVIEW.with_suffix(".tmp")
+        tmp.write_text(json.dumps(data, indent=1, sort_keys=True))
+        tmp.replace(FP_REVIEW)
+    return {"key": key, "label": label}
 
 
 @app.get("/api/groups")

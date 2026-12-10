@@ -13,6 +13,7 @@ import WorkflowsPage from "./pages/WorkflowsPage";
 import ScoredPage from "./pages/ScoredPage";
 import MarkdownPage from "./pages/MarkdownPage";
 import TablePagesPage from "./pages/TablePagesPage";
+import FigurePagesPage from "./pages/FigurePagesPage";
 
 function parseRoute(hash: string): { key: RouteKey; param: string } {
   const clean = hash.replace(/^#\/?/, "");
@@ -28,6 +29,7 @@ function parseRoute(hash: string): { key: RouteKey; param: string } {
   if (clean.startsWith("scored")) return { key: "scored", param: "" };
   if (clean.startsWith("markdown")) return { key: "markdown", param: "" };
   if (clean.startsWith("tablepages")) return { key: "tablepages", param: "" };
+  if (clean.startsWith("figurepages")) return { key: "figurepages", param: "" };
   if (clean.startsWith("review")) return { key: "review", param: "" };
   if (clean.startsWith("workflows")) return { key: "workflows", param: "" };
   return { key: "home", param: "" };
@@ -56,6 +58,7 @@ export default function App() {
       {route.key === "scored" && <ScoredPage />}
       {route.key === "markdown" && <MarkdownPage />}
       {route.key === "tablepages" && <TablePagesPage />}
+      {route.key === "figurepages" && <FigurePagesPage />}
       {route.key === "failed" && <FailedPdfsPage />}
       {route.key === "gold" && <GoldPage />}
       {route.key === "duplicates" && <DuplicatesPage initialGroup={route.param} />}

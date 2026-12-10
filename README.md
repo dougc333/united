@@ -106,6 +106,19 @@ Single pages of the same PDFs, `colab/run_pages.py`, local `docling-serve` on 12
 | 02:17-02:25 (HTML pass) | `.html` 34,473 in bucket (was 33,685) | 1.7 files/s by bucket count (Colab about 1.2/s by the job's own count 02:13-02:22, Mac about 0.5/s); slower content | 0 errors |
 | 02:25-02:42 (HTML pass) | `.html` 35,421 in bucket (was 34,473) | 0.9 files/s by bucket count (bucket lags); job's own count 1.4 pages/s (02:22-02:30); Mac about 0.3/s | 0 errors |
 | 02:42-03:02 (HTML pass) | `.html` 37,433 in bucket (was 35,421) | 1.6 files/s by bucket count (Colab about 1.2/s by the job's own count, Mac about 0.4/s); the 6 docling-serve processes are CPU-bound at about 140% each | 0 errors |
+| 03:02-03:36 (HTML pass) | `.html` 39,547 in bucket (was 37,433) | Colab paused 03:19-03:33 for a final sync (a G4 switch was planned, then not possible) and restarted on the same L4 at about 03:33; Mac backfill about 0.5/s meanwhile | 0 errors |
+| 03:36-04:00 (HTML pass) | `.html` 41,862 in bucket (was 39,547) | 2.2 files/s by bucket count (17.5 min): Colab about 1.8/s, Mac about 0.4/s; Colab restarted on the L4 about 03:36 | 0 errors |
+| 04:00-04:22 (HTML pass) | `.html` 46,429 in bucket (was 41,862) | 3.4 files/s by bucket count (22.5 min): Colab about 2.8/s, Mac about 0.6/s | 0 errors |
+| 04:22-04:42 (HTML pass) | `.html` 49,090 in bucket (was 46,429) | 2.2 files/s by bucket count (20 min): Colab about 1.7/s, Mac about 0.5/s | 0 errors |
+| 04:42-05:02 (HTML pass) | `.html` 51,856 in bucket (was 49,090) | 2.3 files/s by bucket count (20 min): Colab about 1.7/s, Mac about 0.6/s; browser disconnected 04:48-04:54 but the VM kept running | 0 errors |
+| 05:02-05:10 (HTML pass) | `.html` 53,552 in bucket (was 51,856) | 3.4 files/s by bucket count (8 min): Colab about 2.9/s, Mac about 0.5/s | 0 errors |
+| 05:10-05:22 (HTML pass) | `.html` 55,107 in bucket (was 53,552) | 2.2 files/s by bucket count (11.7 min): Colab about 1.7/s, Mac about 0.5/s | 0 errors |
+| 05:22-05:33 (HTML pass) | `.html` 56,335 in bucket (was 55,107) | 1.8 files/s by bucket count (11 min): Colab about 1.2/s, Mac about 0.7/s | 0 errors |
+| 05:33-05:42 (HTML pass) | `.html` 57,505 in bucket (was 56,335) | 2.2 files/s by bucket count (9 min): Colab about 1.4/s, Mac about 0.8/s | 0 errors |
+| 05:42-06:22 (HTML pass) | `.html` 64,230 in bucket (was 57,505 at 05:42) | 2.8 files/s by bucket count over 40 min (3.7/s 05:42-05:57, 2.7/s 06:02-06:22); Mac about 1.0/s, Colab about 1.7-2.7/s | 0 errors; browser disconnected about 05:50-06:20, VM kept running |
+| 06:22-06:42 (HTML pass) | `.html` 66,876 in bucket (was 64,230) | 2.2 files/s by bucket count (20 min): Colab about 1.7/s, Mac about 0.5/s | 0 errors |
+| 06:42-07:02 (HTML pass) | `.html` 69,283 in bucket (was 66,876) | 2.0 files/s by bucket count (20 min): Colab about 1.7/s, Mac about 0.3/s | 0 errors |
+| 07:02-07:20 (HTML pass) | **70,450 of 70,450 `.html` (and `.md`)**; Colab job finished 07:07:13 | HTML pass complete; Mac backfill stopped (it had written about 21,500 of the files) | 0 errors on Colab; the Mac workflow had 5 chunk-level 504 timeouts, all on pages Colab also converted |
 
 - 0 errors so far; all six servers healthy. The rate depends on the content, not on the setup: dense directory and formulary tables are about 4x slower per page than plan documents.
 - Six very large directory PDFs hold 4,433 of the 70,450 pages (the biggest has 2,872); the pharmacy formulary PDFs (~750 table pages each) come later. Estimate for the remainder: 2 to 4 hours; the final figure will replace this when the run finishes.
@@ -115,6 +128,23 @@ Single pages of the same PDFs, `colab/run_pages.py`, local `docling-serve` on 12
 - Do not trust the job's own `done` counter for rate: it counts pages skipped on resume. Count `*.md` files instead.
 - PDFium is not thread-safe: all pypdfium2 calls in the job run under one lock.
 - Single-page requests are slower per page than whole-PDF requests (0.33 s/page on the same L4, 3.0 pages/s), so 6.4 pages/s from four servers is about 2x the single-server whole-PDF rate.
+
+### HTML conversion (page-NNN.html for the 70,450 table pages): measured
+
+Docling HTML is `DoclingDocument.export_to_html(page_no=k)` on the same JSON the markdown pass already received, so it adds no extra conversion. Pages finished before the patch (about 51,300) had markdown only and were backfilled in a second pass: `HTML_ONLY=1` on Colab, plus a Temporal workflow (`united-html-backfill`) on the Mac. Colab and the Mac write to the same bucket paths; the Colab pass skips any page that already has HTML.
+
+| Where | Setup | Pages/s | Notes |
+| --- | --- | --- | --- |
+| Colab L4, `HTML_ONLY=1` | 6 docling-serve (2 workers each), 18 threads, chunk 8 | **1.4 average** (1.2 to 2.9 by content) | CPU-bound: each server at 136-145% CPU (about 8.5 of 12 cores), the job process at 9.6%, so the HTML export is not the bottleneck |
+| Mac backfill (workflow) | 1 docling-serve on CPU, 3 PDFs at a time, chunk 8 | **0.6 average** (0.3 early on small PDFs, 0.5 to 0.8 later) | about 90% CPU busy; more parallelism does not help |
+| Both together | | **2.0 average, 2.2 typical** | 28,516 to 57,505 `.html` files in 4 h 02 min (01:40 to 05:42 UTC), including a 14 min pause for a final sync |
+
+- **Compared with markdown:** the markdown pass averaged 2.5 pages/s on the same 6 servers (up to 4.3 on light content). The HTML pass on Colab averaged 1.4. I did not isolate why: the HTML export itself is cheap (the job process is at 9.6% CPU), so the likely cause is that the pages left for this pass are heavier on average, but that is an inference, not a measurement.
+- **Content decides the rate**, as in the markdown pass: dense directory and formulary pages run at 1.2 pages/s on Colab, light plan documents at 2.9 pages/s.
+- **Mac vs Colab:** the Mac is about 8 times slower than Colab at the same job (0.3 to 0.75 against 2.5 pages/s), because it has no GPU and one server.
+- **Do not trust the job's `done` counter** during the HTML pass either: it counts skipped pages. Count `*.html` files in the bucket; the bucket lags the VM by 5 to 15 minutes.
+- **Fast restart:** a restart on the same L4 cost 14 minutes (final sync, then a bucket-to-VM sync of about 110,000 files before conversion resumes). A fresh VM restores from the `cache/` tarballs (see below) with no model download and no PyPI traffic.
+- **Verification:** `POST /api/verify` (correction server, :8791) scores any of these HTML files against its source page without a model. On 60 random pages the median word recall was 0.977 and 75% reached 0.95; a few pages were empty or lost a whole table, which is what the check is for.
 
 ## Fast restart of the Colab job on a new VM
 
