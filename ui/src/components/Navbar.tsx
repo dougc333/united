@@ -1,12 +1,14 @@
 import React from "react";
 
-export type RouteKey = "home" | "review" | "scored" | "markdown" | "gold" | "duplicates" | "judge" | "chunks" | "resolved" | "benchmarks" | "workflows" | "failed";
+export type RouteKey = "home" | "review" | "scored" | "markdown" | "tablepages" | "figurepages" | "gold" | "duplicates" | "judge" | "chunks" | "resolved" | "benchmarks" | "workflows" | "failed";
 
 const LINKS: { key: RouteKey; href: string; label: string }[] = [
   { key: "home", href: "#/", label: "Groups" },
   { key: "review", href: "#/review", label: "Table Review" },
   { key: "scored", href: "#/scored", label: "Scored on Both" },
   { key: "markdown", href: "#/markdown", label: "Markdown Review" },
+  { key: "tablepages", href: "#/tablepages", label: "Table Pages" },
+  { key: "figurepages", href: "#/figurepages", label: "Figure Pages" },
   { key: "gold", href: "#/gold", label: "Gold Boxes" },
   { key: "duplicates", href: "#/duplicates", label: "Duplicates" },
   { key: "judge", href: "#/judge", label: "Box Judge" },

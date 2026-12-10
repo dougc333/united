@@ -9,6 +9,7 @@ import asyncio
 import csv
 import hashlib
 import json
+import os
 import re
 import sys
 import tempfile
@@ -16,6 +17,7 @@ import threading
 from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
+from typing import Callable
 
 from fastapi import Body, FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse, HTMLResponse, PlainTextResponse, Response
@@ -325,6 +327,752 @@ def doc_markdown_gate(body: dict = Body(...)):
         tmp.write_text(json.dumps(data, indent=1, sort_keys=True))
         tmp.replace(MD_REVIEW)
     return {"key": key, "gate": gate}
+
+
+# ---- Table Pages review: the per-page markdown produced by the Colab page job, beside the source page image ----
+TP_TODO = EXT / "table-pages-todo.json"           # [{source, group, document_id, pages:[...]}] (copy of the Colab job's to-do list)
+TP_MD = Path(os.environ.get("TABLE_PAGES_MD", EXT / "colab-md"))   # <TP_MD>/<source minus .pdf>/page-NNN.md (gcloud storage rsync of $BUCKET/md)
+TP_REVIEW = EXT / "table-page-reviews.json"       # {"<source>#<page>": {gate, note, at}}
+TP_GATES = ("pending_review", "approved", "rejected", "not_table")
+_TP_LOCK = threading.Lock()
+_TP: dict = {}
+
+
+def _tp_pages() -> list[dict]:
+    """Every (PDF, page) the Colab job converts, flagged 'docling' when Docling found a table there, else 'pymupdf' (built once)."""
+    if "pages" not in _TP:
+        import extract
+        todo = json.loads(TP_TODO.read_text()) if TP_TODO.exists() else []
+        out = []
+        for j in todo:
+            folder = EXT / "docling" / j["group"] / extract.safe(j["document_id"])
+            dl = {int(m.group(1)) for f in folder.glob("p*-t*.md") if (m := re.match(r"^p(\d{4})-t\d+\.md$", f.name))} if folder.is_dir() else set()
+            for pg in j["pages"]:
+                out.append({"key": f"{j['source']}#{pg}", "source": j["source"], "group": j["group"], "pdf": j["document_id"],
+                            "page": pg, "flag": "docling" if pg in dl else "pymupdf"})
+        _TP["pages"] = out
+    return _TP["pages"]
+
+
+def _tp_md_path(source: str, page: int) -> Path:
+    p = (TP_MD / source[:-4] / f"page-{page:03d}.md").resolve() if source.endswith(".pdf") else None
+    if p is None or not p.is_relative_to(TP_MD.resolve()):
+        raise HTTPException(404)
+    return p
+
+
+def _tp_reviews() -> dict:
+    try:
+        return json.loads(TP_REVIEW.read_text())
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+TP_DUPS = EXT / "table-page-dups.json"            # versioned {"groups": {gid: [key, ...]}} for cross-document duplicates within one group
+TP_DUPS_VERSION = 2
+_TPD: dict = {"state": "idle", "of": {}, "groups": {}}
+
+
+def _table_sig(md: str) -> str | None:
+    """Fingerprint Markdown table contents, including substantial one-row tables.
+
+    Docling sometimes collapses a real table into one giant row (the exact failure this
+    review UI is meant to catch), so row count cannot be used as the validity test.
+    Short one-row fragments are ignored to avoid grouping incidental layout snippets.
+    """
+    rows = []
+    for line in md.splitlines():
+        t = line.strip()
+        if t.startswith("|"):
+            cells = [c.strip().lower() for c in t.strip("|").split("|")]
+            if all(re.fullmatch(r":?-{2,}:?", c) or c == "" for c in cells):
+                continue
+            cells = [re.sub(r"\s+", " ", c) for c in cells]
+            if sum(bool(c) for c in cells) >= 2:
+                rows.append("|".join(cells))
+    normalized = "\n".join(rows)
+    return hashlib.sha1(normalized.encode()).hexdigest() if len(re.sub(r"\W", "", normalized)) >= 80 else None
+
+
+def _tp_duplicate_groups(pages: list[dict], markdown: Callable[[dict], str | None]) -> dict[str, list[str]]:
+    """Exact table duplicates that occur in different documents of the same corpus group."""
+    by: dict[tuple[str, str], list[dict]] = defaultdict(list)
+    for it in pages:
+        md = markdown(it)
+        sig = _table_sig(md) if md is not None else None
+        if sig:
+            by[(it["group"], sig)].append(it)
+    groups = {}
+    for (group, sig), members in by.items():
+        if len({it["source"] for it in members}) < 2:
+            continue
+        gid = hashlib.sha1(f"{group}\0{sig}".encode()).hexdigest()[:12]
+        groups[gid] = [it["key"] for it in members]
+    return groups
+
+
+def _tp_build_dups() -> None:
+    try:
+        def read_markdown(it: dict) -> str | None:
+            f = _tp_md_path(it["source"], it["page"])
+            return f.read_text(encoding="utf-8", errors="replace") if f.is_file() else None
+
+        groups = _tp_duplicate_groups(_tp_pages(), read_markdown)
+        TP_DUPS.write_text(json.dumps({"version": TP_DUPS_VERSION, "groups": groups}))
+        _TPD["groups"] = groups
+        _TPD["of"] = {k: g for g, keys in groups.items() for k in keys}
+        _TPD["state"] = "ready"
+    except Exception:  # noqa: BLE001
+        _TPD["state"] = "idle"
+        raise
+
+
+def _tp_dups_start() -> None:
+    if _TPD["state"] != "idle":
+        return
+    _TPD["state"] = "building"
+    if TP_DUPS.exists():
+        try:
+            cached = json.loads(TP_DUPS.read_text())
+            if cached.get("version") != TP_DUPS_VERSION:
+                raise ValueError("stale duplicate cache")
+            groups = cached["groups"]
+            _TPD["groups"], _TPD["of"] = groups, {k: g for g, keys in groups.items() for k in keys}
+            _TPD["state"] = "ready"
+            return
+        except Exception:  # noqa: BLE001
+            pass
+    threading.Thread(target=_tp_build_dups, daemon=True).start()
+
+
+@app.post("/api/table-page-dups/rebuild")
+def table_page_dups_rebuild():
+    """Recompute the duplicate groups (after pulling new markdown or regenerating pages)."""
+    if _TPD["state"] == "building":
+        return {"state": "building"}
+    _TPD["state"] = "building"
+    threading.Thread(target=_tp_build_dups, daemon=True).start()
+    return {"state": "building"}
+
+
+@app.get("/api/table-page-dup-group")
+def table_page_dup_group(key: str):
+    gid = _TPD["of"].get(key)
+    rev = _tp_reviews()
+    byk = {it["key"]: it for it in _tp_pages()}
+    return {"group": gid, "members": [byk[k] | {"gate": (rev.get(k) or {}).get("gate", "pending_review")}
+                                      for k in _TPD["groups"].get(gid, []) if k in byk] if gid else []}
+
+
+@app.get("/api/table-pages")
+def table_pages(gate: str = "pending_review", group: str = "", flag: str = "", has_md: str = "", q: str = "", dups: str = "", offset: int = 0, limit: int = 200):
+    """Filtered, paged list of table pages with review state, plus whole-set counts."""
+    _tp_dups_start()
+    pages, rev = _tp_pages(), _tp_reviews()
+    ql = q.lower()
+    counts: dict[str, int] = defaultdict(int)
+    out = []
+    first_seen: set[str] = set()
+    for it in pages:
+        g = (rev.get(it["key"]) or {}).get("gate", "pending_review")
+        counts[g] += 1
+        gid = _TPD["of"].get(it["key"])
+        n_dup = len(_TPD["groups"].get(gid, [])) if gid else 0
+        if gate not in ("", "all") and g != gate:
+            continue
+        if group and it["group"] != group or flag and it["flag"] != flag or ql and ql not in it["source"].lower():
+            continue
+        if dups == "only" and not gid:
+            continue
+        if dups == "unique":  # one page per duplicate group, plus every page that has no duplicate
+            if gid and gid in first_seen:
+                continue
+            if gid:
+                first_seen.add(gid)
+        out.append(it | {"gate": g, "dup_group": gid, "dup_n": n_dup})
+    if has_md in ("yes", "no"):
+        out = [it for it in out if _tp_md_path(it["source"], it["page"]).is_file() == (has_md == "yes")]
+    groups = sorted({it["group"] for it in pages})
+    return {"total": len(out), "counts": dict(counts), "all": len(pages), "groups": groups, "items": out[offset:offset + limit],
+            "md_root": str(TP_MD), "md_root_exists": TP_MD.is_dir(),
+            "dups": {"state": _TPD["state"], "groups": len(_TPD["groups"]), "pages": len(_TPD["of"])}}
+
+
+FIX_ROOT = EXT / "doc-fixes"                      # <FIX_ROOT>/<source minus .pdf>/page-NNN.* for pages outside the Colab table-page set (Markdown Review)
+_TP_KEYS: dict = {}
+
+
+def _tp_keyset() -> set:
+    if "k" not in _TP_KEYS:
+        _TP_KEYS["k"] = {it["key"] for it in _tp_pages()}
+    return _TP_KEYS["k"]
+
+
+def _fix_orig(source: str, page: int) -> Path:
+    """page-NNN.html for a Colab table page (in colab-md), else under doc-fixes/ (Docling run on that page when first needed)."""
+    if f"{source}#{page}" in _tp_keyset():
+        return _tp_md_path(source, page).with_suffix(".html")
+    if not source.endswith(".pdf"):
+        raise HTTPException(404)
+    p = (FIX_ROOT / source[:-4] / f"page-{page:03d}.html").resolve()
+    if not p.is_relative_to(FIX_ROOT.resolve()):
+        raise HTTPException(404)
+    return p
+
+
+def _check_pdf_page(source: str, page: int) -> None:
+    import pymupdf
+    with pymupdf.open(safe_pdf(source)) as d:
+        if not 1 <= page <= len(d):
+            raise HTTPException(404, "page out of range")
+
+
+_TP_VERSION = re.compile(r"^(orig|fixed|r\d+\.(iter-\d+|fixed))$")
+
+
+def _tp_html_file(source: str, page: int, version: str = "") -> Path:
+    """page-NNN.html (version ''/'orig'), page-NNN.fixed.html, or page-NNN.rN.iter-K.html / page-NNN.rN.fixed.html."""
+    orig = _fix_orig(source, page)
+    v = version or "orig"
+    if not _TP_VERSION.match(v):
+        raise HTTPException(400, "bad version")
+    return orig if v == "orig" else orig.with_name(f"{orig.stem}.{v}.html")
+
+
+def _tp_versions(source: str, page: int) -> dict:
+    orig = _tp_html_file(source, page)
+    meta_path = orig.with_name(f"{orig.stem}.corrections.json")
+    versions = [{"id": "orig", "label": "Docling original", "exists": orig.is_file()}]
+    runs = []
+    if meta_path.is_file():
+        runs = json.loads(meta_path.read_text()).get("runs", [])
+    if orig.with_name(f"{orig.stem}.fixed.html").is_file():
+        versions.append({"id": "fixed", "label": "fixed (latest accepted)", "exists": True})
+    for r in runs:
+        for it in r.get("iterations", []):
+            if it.get("file"):
+                bits = [f"run {r['run']} ({r['mode']})", f"iteration {it['iter']}", "accepted" if it.get("accepted") else "rejected"]
+                if it.get("similarity") is not None:
+                    bits.append(f"layout {it['similarity']}")
+                if it.get("recall") is not None:
+                    bits.append(f"recall {it['recall']}")
+                versions.append({"id": f"r{r['run']}.iter-{it['iter']}", "label": " · ".join(bits), "exists": True})
+    return {"versions": versions, "runs": runs}
+
+
+def _tp_save_correction(orig: Path, page: int, res: dict, mode: str, max_loop: int) -> dict:
+    """Write every iteration's HTML beside page-NNN.html and append the run to page-NNN.corrections.json (nothing is overwritten)."""
+    stem = orig.stem
+    meta_path = orig.with_name(f"{stem}.corrections.json")
+    meta = json.loads(meta_path.read_text()) if meta_path.is_file() else {"runs": []}
+    run = len(meta["runs"]) + 1
+    iters = []
+    for it in res.get("iterations", []):
+        rec = {k: v for k, v in it.items() if k != "html"}
+        if it.get("html"):
+            fn = f"{stem}.r{run}.iter-{it['iter']}.html"
+            orig.with_name(fn).write_text(it["html"], encoding="utf-8")
+            rec["file"] = fn
+        iters.append(rec)
+    final = None
+    if res.get("html") and res.get("improved"):
+        final = f"{stem}.r{run}.fixed.html"
+        orig.with_name(final).write_text(res["html"], encoding="utf-8")
+        orig.with_name(f"{stem}.fixed.html").write_text(res["html"], encoding="utf-8")
+    rec = {"run": run, "at": datetime.now().isoformat(timespec="seconds"), "mode": mode, "model": res.get("model"), "max_loop": max_loop,
+           "target": res.get("target"), "draft": orig.name, "score": res.get("score"), "similarity": res.get("similarity"),
+           "improved": bool(res.get("improved")), "iterations": iters, "final": final}
+    meta["runs"].append(rec)
+    tmp = meta_path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(meta, indent=1))
+    tmp.replace(meta_path)
+    return rec
+
+
+_TP_CORRECT_LOCK = threading.Lock()
+
+
+# ---- Save a chosen version as the page's fixed HTML, and propagate the corrected table to pages with the same table ----
+import html as _htmllib
+from collections import Counter as _Counter
+from concurrent.futures import ThreadPoolExecutor as _Pool
+_ORIG_NAME = re.compile(r"^page-(\d{3})\.html$")
+SAME_TABLE_MIN = 0.95          # word-multiset overlap needed to call two tables the same table
+_PROP_CACHE: dict = {}
+
+
+def _html_table_spans(html: str) -> list[tuple[int, int]]:
+    spans, depth, start = [], 0, None
+    for m in re.finditer(r"<(/?)table\b[^>]*>", html, re.I):
+        if not m.group(1):
+            if depth == 0:
+                start = m.start()
+            depth += 1
+        elif depth > 0:
+            depth -= 1
+            if depth == 0 and start is not None:
+                spans.append((start, m.end()))
+                start = None
+    return spans
+
+
+def _html_table_text(frag: str) -> list[list[str]]:
+    rows = []
+    for r in re.findall(r"<tr\b.*?</tr>", frag, re.S | re.I):
+        cells = [re.sub(r"\s+", " ", _htmllib.unescape(re.sub(r"<[^>]+>", " ", c))).strip().lower()
+                 for c in re.findall(r"<t[hd]\b[^>]*>(.*?)</t[hd]>", r, re.S | re.I)]
+        if any(cells):
+            rows.append(cells)
+    return rows
+
+
+def _html_table_tokens(frag: str) -> "_Counter[str]":
+    return _Counter(re.findall(r"\w+", " ".join(" ".join(r) for r in _html_table_text(frag))))
+
+
+def _same_table(a: "_Counter[str]", b: "_Counter[str]") -> float:
+    """Word-multiset overlap in 0..1, or 0 unless every number (any token with a digit) matches exactly. Ignores how the table is laid out,
+    so a table Docling collapsed into one row matches the same table split into rows, but a different plan's amounts never do."""
+    if sum(a.values()) < 25:
+        return 0.0
+    if {k: v for k, v in a.items() if any(c.isdigit() for c in k)} != {k: v for k, v in b.items() if any(c.isdigit() for c in k)}:
+        return 0.0
+    hi = sum((a | b).values())
+    return sum((a & b).values()) / hi if hi else 0.0
+
+
+def _scan_same_tables(tokens: "_Counter[str]", exclude: tuple[str, int]) -> list[tuple[str, int, list[int]]]:
+    """Every page-NNN.html (Colab pages and doc-fixes) with a table that is the same table as `tokens`: [(source, page, [table indexes])]."""
+    probes = [w.lower() for w in sorted(tokens, key=len, reverse=True) if w.isalpha()][:3]
+    files = []
+    for root in (TP_MD, FIX_ROOT):
+        if root.is_dir():
+            for dirpath, _, names in os.walk(root):
+                files += [(root, Path(dirpath, n), int(m.group(1))) for n in names if (m := _ORIG_NAME.match(n))]
+
+    def check(item):
+        root, f, pg = item
+        src = str(f.parent.relative_to(root)) + ".pdf"
+        if (src, pg) == exclude:
+            return None
+        try:
+            t = f.read_text(encoding="utf-8", errors="replace")
+        except OSError:
+            return None
+        low = t.lower()
+        if any(w not in low for w in probes):
+            return None
+        hits = [i for i, (a_, b_) in enumerate(_html_table_spans(t)) if _same_table(tokens, _html_table_tokens(t[a_:b_])) >= SAME_TABLE_MIN]
+        return (src, pg, hits) if hits else None
+
+    with _Pool(8) as ex:
+        return [r for r in ex.map(check, files) if r]
+
+
+@app.post("/api/page-fix-save")
+def page_fix_save(body: dict = Body(...)):
+    """{source, page, version}: make that version (even one the loop rejected) the page's saved corrected HTML, page-NNN.fixed.html."""
+    source, page, version = str(body.get("source", "")), int(body.get("page", 0)), str(body.get("version", ""))
+    _check_pdf_page(source, page)
+    if version in ("", "orig"):
+        raise HTTPException(400, "pick a corrected version, not the Docling original")
+    src_file = _tp_html_file(source, page, version)
+    if not src_file.is_file():
+        raise HTTPException(404, "that version does not exist")
+    orig = _fix_orig(source, page)
+    dest = orig.with_name(f"{orig.stem}.fixed.html")
+    if src_file != dest:
+        dest.write_text(src_file.read_text(encoding="utf-8"), encoding="utf-8")
+    meta_path = orig.with_name(f"{orig.stem}.corrections.json")
+    meta = json.loads(meta_path.read_text()) if meta_path.is_file() else {"runs": []}
+    meta["chosen"] = {"version": version, "at": datetime.now().isoformat(timespec="seconds"), "manual": True}
+    meta.pop("propagated_from", None)
+    meta_path.write_text(json.dumps(meta, indent=1))
+    return {"saved": dest.name, **_tp_versions(source, page)}
+
+
+@app.post("/api/page-fix-propagate")
+def page_fix_propagate(body: dict = Body(...)):
+    """{source, page, apply}: find pages whose Docling HTML has the same table(s) this page's saved fix changed (same words and numbers,
+    however the table is laid out) and, with apply=true, write page-NNN.fixed.html there with that table replaced. Docling originals are kept;
+    pages with their own hand-saved fix are never touched."""
+    source, page, apply_ = str(body.get("source", "")), int(body.get("page", 0)), bool(body.get("apply"))
+    _check_pdf_page(source, page)
+    orig = _fix_orig(source, page)
+    fixed = orig.with_name(f"{orig.stem}.fixed.html")
+    if not orig.is_file() or not fixed.is_file():
+        raise HTTPException(400, "save a corrected version for this page first (Use this version)")
+    oh, fh = orig.read_text(encoding="utf-8"), fixed.read_text(encoding="utf-8")
+    o_tabs = [(a_, b_, _html_table_tokens(oh[a_:b_])) for a_, b_ in _html_table_spans(oh)]
+    f_tabs = [(a_, b_, _html_table_tokens(fh[a_:b_])) for a_, b_ in _html_table_spans(fh)]
+    used: set[int] = set()
+    changes = []   # (original table tokens, corrected table html)
+    for oa, ob, ot in o_tabs:
+        if sum(ot.values()) < 25:
+            continue
+        best, bj = 0.0, None
+        for j, (_, _, ft) in enumerate(f_tabs):
+            if j in used or not ft:
+                continue
+            sim = sum((ot & ft).values()) / max(1, sum((ot | ft).values()))
+            if sim > best:
+                best, bj = sim, j
+        if bj is not None and best >= 0.6:
+            used.add(bj)
+            if f_tabs[bj][2] != ot:
+                changes.append((ot, fh[f_tabs[bj][0]:f_tabs[bj][1]]))
+    key = (source, page, fixed.stat().st_mtime_ns)
+    if key not in _PROP_CACHE:
+        _PROP_CACHE.clear()
+        _PROP_CACHE[key] = [(ci, _scan_same_tables(ot, (source, page))) for ci, (ot, _) in enumerate(changes)]
+    found = _PROP_CACHE[key]
+    targets = [(src, pg, ci, hits) for ci, res in found for src, pg, hits in res]
+    result = {"tables_changed": len(changes), "pages": len({(t[0], t[1]) for t in targets}), "documents": len({t[0] for t in targets}),
+              "sample": [f"{t[0].rsplit('/', 1)[-1]} p{t[1]}" for t in targets[:12]]}
+    if not apply_ or not targets:
+        return result | {"applied": 0, "skipped_manual": 0}
+    applied = skipped = 0
+    per_page: dict[tuple[str, int], list] = defaultdict(list)
+    for src, pg, ci, hits in targets:
+        per_page[(src, pg)].append((ci, hits))
+    for (src2, pg2), items in per_page.items():
+        o2 = _fix_orig(src2, pg2)
+        if not o2.is_file():
+            continue
+        f2 = o2.with_name(f"{o2.stem}.fixed.html")
+        m2 = o2.with_name(f"{o2.stem}.corrections.json")
+        meta2 = json.loads(m2.read_text()) if m2.is_file() else {"runs": []}
+        if f2.is_file() and "propagated_from" not in meta2:
+            skipped += 1                                  # this page has its own saved fix
+            continue
+        base = o2.read_text(encoding="utf-8")             # always start from the Docling original so a re-run is idempotent
+        spans = _html_table_spans(base)
+        repl = {i: changes[ci][1] for ci, hits in items for i in hits}
+        out, last = [], 0
+        for i, (a_, b_) in enumerate(spans):
+            if i in repl:
+                out += [base[last:a_], repl[i]]
+                last = b_
+        out.append(base[last:])
+        f2.write_text("".join(out), encoding="utf-8")
+        meta2["propagated_from"] = {"key": f"{source}#{page}", "at": datetime.now().isoformat(timespec="seconds")}
+        m2.write_text(json.dumps(meta2, indent=1))
+        applied += 1
+    return result | {"applied": applied, "skipped_manual": skipped}
+
+
+@app.get("/api/table-page-versions")
+def table_page_versions(source: str, page: int):
+    return _tp_versions(source, page)
+
+
+@app.post("/api/table-page-correct")
+def table_page_correct(body: dict = Body(...)):
+    """{source, page, mode: visual|text, max_loop 1-5}: correct the page's Docling HTML against its source page with the model loop.
+    Calls the vision model (costs money). Each iteration's HTML is kept beside page-NNN.html."""
+    import pymupdf
+    sys.path.insert(0, str(ROOT / "src" / "correct"))
+    import extract_tables
+    source, page = str(body.get("source", "")), int(body.get("page", 0))
+    mode, max_loop = str(body.get("mode", "visual")), int(body.get("max_loop", 3))
+    if mode not in ("visual", "text") or not 1 <= max_loop <= 5:
+        raise HTTPException(400, "mode must be visual|text and max_loop 1-5")
+    _check_pdf_page(source, page)
+    orig = _tp_html_file(source, page)
+    is_table_page = f"{source}#{page}" in _tp_keyset()
+    if not orig.is_file() and is_table_page:
+        raise HTTPException(404, "no Docling HTML for that page to correct")
+    if not os.environ.get(extract_tables.KEY_ENV):
+        raise HTTPException(400, f"{extract_tables.KEY_ENV} is not set in the review server's environment")
+    if not _TP_CORRECT_LOCK.acquire(blocking=False):
+        raise HTTPException(409, "a correction is already running; wait for it to finish")
+    try:
+        with pymupdf.open(safe_pdf(source)) as src:
+            out = pymupdf.open()
+            out.insert_pdf(src, from_page=page - 1, to_page=page - 1)
+            data = out.tobytes()
+        if not orig.is_file():                      # page outside the Colab set: run Docling on the whole page first (no model cost)
+            md0, html0 = _docling_md_html(data)
+            orig.parent.mkdir(parents=True, exist_ok=True)
+            orig.write_text(html0, encoding="utf-8")
+            orig.with_suffix(".md").write_text(md0, encoding="utf-8")
+        res = extract_tables.extract(data, mode, max_loop, None, None, orig.read_text(encoding="utf-8"),
+                                     keep_html=True, draft_format="html")
+        rec = _tp_save_correction(orig, page, res, mode, max_loop)
+    except extract_tables.BadInput as e:
+        raise HTTPException(400, str(e))
+    except HTTPException:
+        raise
+    except Exception as e:  # noqa: BLE001
+        raise HTTPException(502, f"correction failed: {type(e).__name__}: {str(e)[:200]}")
+    finally:
+        _TP_CORRECT_LOCK.release()
+    return {"run": rec, **_tp_versions(source, page)}
+
+
+@app.get("/api/table-page-html")
+def table_page_html(source: str, page: int, version: str = ""):
+    f = _tp_html_file(source, page, version)
+    if not f.is_file():
+        raise HTTPException(404, "no HTML for that page yet (not converted, or not pulled from the bucket)")
+    return {"html": f.read_text(encoding="utf-8")}
+
+
+@app.get("/api/table-page-md")
+def table_page_md(source: str, page: int):
+    f = _tp_md_path(source, page)
+    if not f.is_file():
+        raise HTTPException(404, "no markdown for that page yet (not converted, or not pulled from the bucket)")
+    return {"md": f.read_text(encoding="utf-8")}
+
+
+@app.put("/api/table-page-gate")
+def table_page_gate(body: dict = Body(...)):
+    """{source, page, gate: pending_review|approved|rejected|not_table, note}."""
+    source, page, gate = str(body.get("source", "")), int(body.get("page", 0)), str(body.get("gate", ""))
+    key = f"{source}#{page}"
+    if gate not in TP_GATES:
+        raise HTTPException(400, f"gate must be one of {TP_GATES}")
+    if not any(it["key"] == key for it in _tp_pages()):
+        raise HTTPException(404, "not a table page in the to-do list")
+    keys = [key]
+    note = str(body.get("note", ""))
+    if body.get("apply_to_duplicates"):
+        gid = _TPD["of"].get(key)
+        keys += [k for k in _TPD["groups"].get(gid, []) if k != key] if gid else []
+    with _TP_LOCK:
+        data = _tp_reviews()
+        applied = 0
+        for k in keys:
+            if k != key and (data.get(k) or {}).get("gate") not in (None, "pending_review"):
+                continue   # never overwrite a decision already made on a duplicate
+            applied += 1
+            if gate == "pending_review":
+                data.pop(k, None)
+            else:
+                data[k] = {"gate": gate, "note": note if k == key else f"same table as {key}", "at": datetime.now().isoformat(timespec="seconds")}
+        tmp = TP_REVIEW.with_suffix(".tmp")
+        tmp.write_text(json.dumps(data, indent=1, sort_keys=True))
+        tmp.replace(TP_REVIEW)
+    return {"key": key, "gate": gate, "applied": applied}
+
+
+# ---- Table Pages: bounding boxes on rejected pages, a single-page cropped PDF per box, and Docling on that crop ----
+TP_BOXES = EXT / "table-page-boxes.json"          # {"<source>#<page>": [[x0,y0,x1,y1], ...]} as fractions of the page (0..1, origin top-left)
+TP_CROPS = EXT / "table-page-crops"               # <TP_CROPS>/<source minus .pdf>/page-NNN-box-K.{pdf,md,html}
+DOCLING_URL = os.environ.get("DOCLING_URL", "http://127.0.0.1:5001")
+_TPB_LOCK = threading.Lock()
+
+
+def _tp_boxes() -> dict:
+    try:
+        return json.loads(TP_BOXES.read_text())
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def _crop_base(source: str, page: int, index: int) -> Path:
+    if not source.endswith(".pdf"):
+        raise HTTPException(404)
+    base = (TP_CROPS / source[:-4] / f"page-{page:03d}-box-{index + 1}").resolve()
+    if not base.is_relative_to(TP_CROPS.resolve()):
+        raise HTTPException(404)
+    return base
+
+
+def _crop_result(base: Path) -> dict | None:
+    if not base.with_suffix(".md").is_file():
+        return None
+    return {"md": base.with_suffix(".md").read_text(encoding="utf-8"),
+            "html": base.with_suffix(".html").read_text(encoding="utf-8") if base.with_suffix(".html").is_file() else "",
+            "pdf": str(base.with_suffix(".pdf").relative_to(TP_CROPS.resolve()))}
+
+
+@app.get("/api/table-page-boxes")
+def table_page_boxes(source: str, page: int):
+    """The saved boxes for one page plus any Docling results already produced for them."""
+    boxes = _tp_boxes().get(f"{source}#{page}", [])
+    results = {}
+    for i in range(len(boxes)):
+        r = _crop_result(_crop_base(source, page, i))
+        if r:
+            results[i] = r
+    return {"boxes": boxes, "results": results}
+
+
+@app.put("/api/table-page-boxes")
+def table_page_boxes_put(body: dict = Body(...)):
+    """{source, page, boxes: [[x0,y0,x1,y1], ...]} in page fractions."""
+    source, page = str(body.get("source", "")), int(body.get("page", 0))
+    key = f"{source}#{page}"
+    _check_pdf_page(source, page)
+    boxes = []
+    for b in body.get("boxes", []):
+        x0, y0, x1, y1 = (min(1.0, max(0.0, float(v))) for v in b)
+        if x1 - x0 > 0.005 and y1 - y0 > 0.005:
+            boxes.append([round(min(x0, x1), 4), round(min(y0, y1), 4), round(max(x0, x1), 4), round(max(y0, y1), 4)])
+    with _TPB_LOCK:
+        data = _tp_boxes()
+        if boxes:
+            data[key] = boxes
+        else:
+            data.pop(key, None)
+        tmp = TP_BOXES.with_suffix(".tmp")
+        tmp.write_text(json.dumps(data, indent=1, sort_keys=True))
+        tmp.replace(TP_BOXES)
+    return {"key": key, "boxes": boxes}
+
+
+def _docling_md_html(pdf_bytes: bytes) -> tuple[str, str]:
+    import httpx
+    from docling_core.types.doc import DoclingDocument
+    try:
+        resp = httpx.post(DOCLING_URL + "/v1/convert/file", timeout=600, files={"files": ("page.pdf", pdf_bytes, "application/pdf")},
+                          data={"to_formats": "json", "do_ocr": "false", "include_images": "false", "do_table_structure": "true"})
+        resp.raise_for_status()
+        doc = DoclingDocument.model_validate(resp.json()["document"]["json_content"])
+    except Exception as e:  # noqa: BLE001
+        raise HTTPException(502, f"docling-serve at {DOCLING_URL} failed: {type(e).__name__}: {str(e)[:200]}")
+    return doc.export_to_markdown(page_no=1), doc.export_to_html(page_no=1)
+
+
+@app.post("/api/table-page-crop-run")
+def table_page_crop_run(body: dict = Body(...)):
+    """{source, page, index, box:[x0,y0,x1,y1] fractions}: write a one-page PDF cropped to the box, run docling-serve on it,
+    save page-NNN-box-K.{pdf,md,html} and return them."""
+    import time as _time
+    import httpx
+    import pymupdf
+    from docling_core.types.doc import DoclingDocument
+    source, page, index = str(body.get("source", "")), int(body.get("page", 0)), int(body.get("index", 0))
+    x0, y0, x1, y1 = (min(1.0, max(0.0, float(v))) for v in body.get("box", []))
+    if x1 - x0 < 0.005 or y1 - y0 < 0.005:
+        raise HTTPException(400, "box is too small")
+    _check_pdf_page(source, page)
+    src_path = safe_pdf(source)
+    base = _crop_base(source, page, index)
+    base.parent.mkdir(parents=True, exist_ok=True)
+    with pymupdf.open(src_path) as src:
+        if not 1 <= page <= len(src):
+            raise HTTPException(404)
+        out = pymupdf.open()
+        out.insert_pdf(src, from_page=page - 1, to_page=page - 1)
+    pg = out[0]
+    r = pg.rect
+    pg.set_cropbox(pymupdf.Rect(r.x0 + x0 * r.width, r.y0 + y0 * r.height, r.x0 + x1 * r.width, r.y0 + y1 * r.height))
+    out.save(str(base.with_suffix(".pdf")), garbage=3, deflate=True)
+    out.close()
+    t0 = _time.time()
+    try:
+        resp = httpx.post(DOCLING_URL + "/v1/convert/file", timeout=600,
+                          files={"files": ("crop.pdf", base.with_suffix(".pdf").read_bytes(), "application/pdf")},
+                          data={"to_formats": "json", "do_ocr": "false", "include_images": "false", "do_table_structure": "true"})
+        resp.raise_for_status()
+        body_json = resp.json()
+        doc = DoclingDocument.model_validate(body_json["document"]["json_content"])
+    except Exception as e:  # noqa: BLE001
+        raise HTTPException(502, f"docling-serve at {DOCLING_URL} failed: {type(e).__name__}: {str(e)[:200]}")
+    md, html = doc.export_to_markdown(page_no=1), doc.export_to_html(page_no=1)
+    base.with_suffix(".md").write_text(md, encoding="utf-8")
+    base.with_suffix(".html").write_text(html, encoding="utf-8")
+    return {"md": md, "html": html, "pdf": str(base.with_suffix(".pdf").relative_to(TP_CROPS.resolve())), "seconds": round(_time.time() - t0, 1)}
+
+
+@app.get("/api/table-crop-file")
+def table_crop_file(rel: str):
+    p = (TP_CROPS / rel).resolve()
+    if not p.is_relative_to(TP_CROPS.resolve()) or not p.is_file() or p.suffix not in (".pdf", ".md", ".html"):
+        raise HTTPException(404)
+    return FileResponse(p)
+
+
+# ---- Figure Pages review: pages flagged by src/figures/detect_figures.py, labelled by hand ----
+FP_DET = EXT / "figure-detection.jsonl"
+FP_SAMPLE = EXT / "figure-sample" / "sample.json"
+FP_REVIEW = EXT / "figure-page-reviews.json"      # {"<pdf>#<page>": {label, note, at}}
+FP_LABELS = ("pending", "chart", "diagram", "illustration", "not_figure")
+_FP_LOCK = threading.Lock()
+_FP: dict = {}
+
+
+def _fp_rule(r: dict) -> str:
+    if r.get("n_geha_img", 0) > 0:
+        return "raster"
+    if r.get("n_curve", 0) >= 50 and r.get("n_fills", 0) >= 3 and r.get("draw_frac", 0) >= 0.10:
+        return "vector"
+    return ""
+
+
+def _fp_pages() -> list[dict]:
+    """Candidate figure pages: embedded raster figures (geha rule) or strict vector graphics. Built once."""
+    if "pages" not in _FP:
+        out, sample = [], set()
+        if FP_SAMPLE.exists():
+            sample = {f"{r['pdf']}#{r['page']}" for r in json.loads(FP_SAMPLE.read_text())}
+        if FP_DET.exists():
+            for line in FP_DET.read_text().splitlines():
+                try:
+                    r = json.loads(line)
+                except ValueError:
+                    continue
+                rule = _fp_rule(r) if "error" not in r and r.get("page") else ""
+                if not rule:
+                    continue
+                key = f"{r['pdf']}#{r['page']}"
+                parts = r["pdf"].split("/")
+                out.append({"key": key, "source": r["pdf"], "pdf": parts[-1][:-4] if parts[-1].endswith(".pdf") else parts[-1],
+                            "host": parts[1] if len(parts) > 1 else "", "page": r["page"], "rule": rule, "sample": key in sample,
+                            "m": {k: r.get(k) for k in ("n_img", "img_frac", "img_w", "img_h", "n_geha_img", "n_draw", "n_rect", "n_line", "n_curve", "draw_frac")}})
+        _FP["pages"] = out
+    return _FP["pages"]
+
+
+def _fp_reviews() -> dict:
+    try:
+        return json.loads(FP_REVIEW.read_text())
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+@app.get("/api/figure-pages")
+def figure_pages(label: str = "pending", rule: str = "", q: str = "", sample: str = "", offset: int = 0, limit: int = 200):
+    """Filtered, paged candidate figure pages with review state; `rule` is raster|vector, `sample`=yes limits to the 200-page sample."""
+    pages, rev = _fp_pages(), _fp_reviews()
+    ql = q.lower()
+    counts: dict[str, int] = defaultdict(int)
+    out = []
+    for it in pages:
+        lab = (rev.get(it["key"]) or {}).get("label", "pending")
+        counts[lab] += 1
+        if label not in ("", "all") and lab != label:
+            continue
+        if rule and it["rule"] != rule or sample == "yes" and not it["sample"] or ql and ql not in it["source"].lower():
+            continue
+        out.append(it | {"label": lab})
+    by_rule = {r: sum(1 for it in pages if it["rule"] == r) for r in ("raster", "vector")}
+    return {"total": len(out), "all": len(pages), "counts": dict(counts), "by_rule": by_rule, "items": out[offset:offset + limit],
+            "detection_exists": FP_DET.exists()}
+
+
+@app.put("/api/figure-page-label")
+def figure_page_label(body: dict = Body(...)):
+    """{source, page, label: pending|chart|diagram|illustration|not_figure, note}."""
+    source, page, label = str(body.get("source", "")), int(body.get("page", 0)), str(body.get("label", ""))
+    key = f"{source}#{page}"
+    if label not in FP_LABELS:
+        raise HTTPException(400, f"label must be one of {FP_LABELS}")
+    if not any(it["key"] == key for it in _fp_pages()):
+        raise HTTPException(404, "not a candidate figure page")
+    with _FP_LOCK:
+        data = _fp_reviews()
+        if label == "pending":
+            data.pop(key, None)
+        else:
+            data[key] = {"label": label, "note": str(body.get("note", "")), "at": datetime.now().isoformat(timespec="seconds")}
+        tmp = FP_REVIEW.with_suffix(".tmp")
+        tmp.write_text(json.dumps(data, indent=1, sort_keys=True))
+        tmp.replace(FP_REVIEW)
+    return {"key": key, "label": label}
 
 
 @app.get("/api/groups")
