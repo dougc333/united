@@ -356,7 +356,7 @@ def _page_size(png: bytes) -> tuple[float, float]:
     return (595.0, 595.0 * h / w) if w else (595.0, 842.0)
 
 
-def visual_loop(png: bytes, ref_text: str, draft_html: str, llm: VisualLLM, max_loop: int, target: float) -> dict:
+def visual_loop(png: bytes, ref_text: str, draft_html: str, llm: VisualLLM, max_loop: int, target: float, keep_html: bool = False) -> dict:
     ref = loop.words(ref_text)
     size = _page_size(png)
     cur = sanitize_visual(draft_html)
@@ -381,7 +381,7 @@ def visual_loop(png: bytes, ref_text: str, draft_html: str, llm: VisualLLM, max_
         text_ok = (not best_sc["scored"]) or (not csc["scored"]) or csc["precision"] >= best_sc["precision"] - loop.PRECISION_SLACK
         accepted = bool(cand) and text_ok and (csim > sim + SIM_MIN_GAIN or not cur or (crender is None and csc["scored"] and best_sc["scored"] and csc["f1"] > best_sc["f1"]))
         iters.append({"iter": i, "similarity": csim, "recall": csc["recall"], "precision": csc["precision"], "accepted": accepted,
-                      "changes": r.get("changes") or [], "usage": r.get("usage", {}), "done": bool(r.get("done"))})
+                      "changes": r.get("changes") or [], "usage": r.get("usage", {}), "done": bool(r.get("done")), **({"html": cand} if keep_html else {})})
         if not accepted:
             iters[-1]["stopped"] = "no verified improvement; kept the previous version"
             break
@@ -394,7 +394,8 @@ def visual_loop(png: bytes, ref_text: str, draft_html: str, llm: VisualLLM, max_
 
 
 def extract(data: bytes, mode: str = "text", max_loop: int = 3, target: float | None = None, page: int | None = None, draft: str | None = None,
-            text_model: TextLLM = text_llm, visual_model: VisualLLM = visual_llm, include_render: bool = False) -> dict:
+            text_model: TextLLM = text_llm, visual_model: VisualLLM = visual_llm, include_render: bool = False,
+            keep_html: bool = False, draft_format: str = "markdown") -> dict:
     if mode not in ("text", "visual"):
         raise BadInput("mode must be 'text' or 'visual'")
     inp = load_input(data, page)
@@ -404,17 +405,17 @@ def extract(data: bytes, mode: str = "text", max_loop: int = 3, target: float | 
         has_table = loop.has_table(d)
         # Matching the words is not enough for a table extractor: a draft with no table structure always gets at least one
         # model round, and a candidate that adds the table (keeping the words) is accepted.
-        res = loop.correct_page(inp["png"], inp["ref_text"], d, "markdown", text_model, max_loop, tgt if has_table else 2.0, prefer_structure=True)
+        res = loop.correct_page(inp["png"], inp["ref_text"], d, draft_format, text_model, max_loop, tgt if has_table else 2.0, prefer_structure=True, keep_html=keep_html)
         html, extra = res["html"], {"draft_format": res["draft_format"], "verified": res["verified"]}
         out = {"score": res["score"], "improved": res["improved"], "iterations": res["iterations"]}
     else:
         tgt = target or TARGET["visual"]
-        res = visual_loop(inp["png"], inp["ref_text"], d if draft is not None else "", visual_model, max_loop, tgt)
+        res = visual_loop(inp["png"], inp["ref_text"], d if draft is not None else "", visual_model, max_loop, tgt, keep_html)
         html, extra = res["html"], {"similarity": res["similarity"]}
         out = {"score": res["score"], "improved": res["improved"], "iterations": res["iterations"]}
         if include_render and res["render"]:
             extra["render_png_b64"] = base64.b64encode(res["render"]).decode()
-    tables = tables_from_html(html) if html else tables_from_markdown(d)
+    tables = tables_from_html(html) if html else (tables_from_html(d) if draft_format == "html" else tables_from_markdown(d))
     return {"mode": mode, "max_loop": max_loop, "target": tgt, "input": inp["kind"], "page": inp["page"], "reference": inp["reference"],
             "model": MODEL, "html": html, "tables": tables, "table_count": len(tables), **out, **extra}
 

@@ -183,7 +183,7 @@ def has_table(x: str) -> bool:
 
 
 def correct_page(png: bytes, ref_text: str, draft: str, draft_format: str = "markdown", llm: LLM = vision_llm,
-                 max_iters: int = 3, target: float = 0.98, prefer_structure: bool = False) -> dict:
+                 max_iters: int = 3, target: float = 0.98, prefer_structure: bool = False, keep_html: bool = False) -> dict:
     ref = words(ref_text)
     cur_html = sanitize(draft) if draft_format == "html" else draft
     best = score(cur_html if draft_format == "html" else draft, ref)       # markdown words score fine through the same tokenizer
@@ -210,7 +210,7 @@ def correct_page(png: bytes, ref_text: str, draft: str, draft_format: str = "mar
                 not best["scored"] or (s["scored"] and s["f1"] >= best["f1"] - PRECISION_SLACK)):
             accepted = True
         iters.append({"iter": i, "recall": s["recall"], "precision": s["precision"], "accepted": accepted, "changes": changes,
-                      "usage": r.get("usage", {}), "done": bool(r.get("done"))})
+                      "usage": r.get("usage", {}), "done": bool(r.get("done")), **({"html": cand} if keep_html else {})})
         if not accepted:
             iters[-1]["stopped"] = "no verified improvement; kept the previous version"
             break

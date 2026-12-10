@@ -29,6 +29,13 @@ export default function TablePagesPage() {
   const [pageView, setPageView] = useState<"md" | "html">("md");
   const [pageHtml, setPageHtml] = useState<string | null>(null);
   const [htmlMissing, setHtmlMissing] = useState("");
+  type Ver = { id: string; label: string; exists: boolean };
+  const [versions, setVersions] = useState<Ver[]>([]);
+  const [version, setVersion] = useState("orig");
+  const [runs, setRuns] = useState<any[]>([]);
+  const [corr, setCorr] = useState<{ busy?: boolean; err?: string; msg?: string }>({});
+  const [corrMode, setCorrMode] = useState<"visual" | "text">("visual");
+  const [corrLoops, setCorrLoops] = useState(3);
   const [raw, setRaw] = useState(false);
   const [err, setErr] = useState("");
   const [note, setNote] = useState("");
@@ -112,13 +119,38 @@ export default function TablePagesPage() {
   };
 
   useEffect(() => {
+    setVersions([]); setRuns([]); setCorr({});
+    if (!cur || pageView !== "html") { setVersion("orig"); return; }
+    fetch(`/api/table-page-versions?source=${encodeURIComponent(cur.source)}&page=${cur.page}`)
+      .then((r) => r.json())
+      .then((d) => { setVersions(d.versions ?? []); setRuns(d.runs ?? []); setVersion((d.versions ?? []).some((v: Ver) => v.id === "fixed") ? "fixed" : "orig"); })
+      .catch(() => setVersion("orig"));
+  }, [cur?.key, pageView]);
+
+  const runCorrect = () => {
+    if (!cur) return;
+    if (!window.confirm(`Correct this page's HTML against the PDF page with the vision model (${corrMode} mode, up to ${corrLoops} rounds)?\n\nThis sends the page image to the model API and costs money. Every round's HTML is kept beside page-${String(cur.page).padStart(3, "0")}.html.`)) return;
+    setCorr({ busy: true });
+    fetch("/api/table-page-correct", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ source: cur.source, page: cur.page, mode: corrMode, max_loop: corrLoops }) })
+      .then((r) => (r.ok ? r.json() : r.json().then((d) => Promise.reject(d.detail ?? String(r.status)))))
+      .then((d) => {
+        const run = d.run;
+        setVersions(d.versions ?? []); setRuns(d.runs ?? []);
+        const last = [...(run.iterations ?? [])].reverse().find((i: any) => i.file);
+        setVersion(run.final ? "fixed" : last ? `r${run.run}.iter-${last.iter}` : "orig");
+        setCorr({ msg: `Run ${run.run}: ${(run.iterations ?? []).length} round(s); ${run.improved ? "improved, fixed HTML saved" : "no verified improvement, original kept as the best"}.` });
+      })
+      .catch((e) => setCorr({ err: String(e) }));
+  };
+
+  useEffect(() => {
     setPageHtml(null); setHtmlMissing("");
     if (!cur || pageView !== "html") return;
-    fetch(`/api/table-page-html?source=${encodeURIComponent(cur.source)}&page=${cur.page}`)
+    fetch(`/api/table-page-html?source=${encodeURIComponent(cur.source)}&page=${cur.page}&version=${encodeURIComponent(version)}`)
       .then((r) => (r.ok ? r.json() : r.json().then((d) => Promise.reject(d.detail ?? String(r.status)))))
       .then((d) => setPageHtml(d.html ?? ""))
       .catch((e) => { setPageHtml(""); setHtmlMissing(String(e)); });
-  }, [cur?.key, pageView]);
+  }, [cur?.key, pageView, version]);
 
   const setGateFor = useCallback((item: Item, g: Gate) => {
     fetch("/api/table-page-gate", { method: "PUT", headers: { "content-type": "application/json" }, body: JSON.stringify({ source: item.source, page: item.page, gate: g, apply_to_duplicates: applyDups && !!item.dup_group }) })
@@ -265,10 +297,35 @@ export default function TablePagesPage() {
                       : view === "md" ? (raw ? <pre className="whitespace-pre-wrap break-words text-xs">{crop[selBox].md}</pre> : <Markdown text={crop[selBox].md ?? ""} />)
                       : <iframe title="docling html" sandbox="" className="h-[70vh] w-full border" srcDoc={crop[selBox].html} />
                   ) : pageView === "html" ? (
-                    pageHtml === null ? <div className="text-slate-500">Loading…</div>
-                      : htmlMissing ? <div className="text-sm text-slate-500">{htmlMissing}</div>
-                      : raw ? <pre className="whitespace-pre-wrap break-words text-xs">{pageHtml}</pre>
-                      : <iframe title="page html" sandbox="" className="h-[75vh] w-full border" srcDoc={pageHtml} />
+                    <div>
+                      <div className="mb-2 flex flex-wrap items-center gap-2 border-b border-slate-200 pb-2 text-xs">
+                        <label className="flex items-center gap-1">Version
+                          <select className="max-w-[22rem] rounded border px-1 py-0.5" value={version} onChange={(e) => setVersion(e.target.value)}>
+                            {(versions.length ? versions : [{ id: "orig", label: "Docling original", exists: true }]).map((v) => <option key={v.id} value={v.id}>{v.label}</option>)}
+                          </select>
+                        </label>
+                        <select className="rounded border px-1 py-0.5" value={corrMode} onChange={(e) => setCorrMode(e.target.value as "visual" | "text")} title="visual: re-render and compare layout; text: check words against the PDF text layer">
+                          <option value="visual">visual loop</option><option value="text">text loop</option>
+                        </select>
+                        <select className="rounded border px-1 py-0.5" value={corrLoops} onChange={(e) => setCorrLoops(Number(e.target.value))} title="maximum correction rounds">
+                          {[1, 2, 3, 4, 5].map((n) => <option key={n} value={n}>{n} round{n > 1 ? "s" : ""}</option>)}
+                        </select>
+                        <button className="rounded bg-purple-600 px-2 py-0.5 font-medium text-white disabled:opacity-50" disabled={corr.busy} onClick={runCorrect}>{corr.busy ? "Correcting…" : "Correct HTML to PDF"}</button>
+                        {corr.msg && <span className="text-green-700">{corr.msg}</span>}
+                        {corr.err && <span className="text-red-600">{corr.err}</span>}
+                      </div>
+                      {runs.length > 0 && (
+                        <div className="mb-2 text-xs text-slate-600">
+                          {runs.map((r) => (
+                            <div key={r.run}>Run {r.run} ({r.mode}, {r.max_loop} max): {(r.iterations ?? []).map((i: any) => `#${i.iter} ${i.accepted ? "accepted" : i.stopped ?? "rejected"}${i.similarity != null ? ` layout ${i.similarity}` : ""}${i.recall != null ? ` recall ${i.recall}` : ""}`).join(" · ")}</div>
+                          ))}
+                        </div>
+                      )}
+                      {pageHtml === null ? <div className="text-slate-500">Loading…</div>
+                        : htmlMissing ? <div className="text-sm text-slate-500">{htmlMissing}</div>
+                        : raw ? <pre className="whitespace-pre-wrap break-words text-xs">{pageHtml}</pre>
+                        : <iframe title="page html" sandbox="" className="h-[70vh] w-full border" srcDoc={pageHtml} />}
+                    </div>
                   ) : md === null ? <div className="text-slate-500">Loading…</div>
                     : mdMissing ? <div className="text-sm text-slate-500">{mdMissing}</div>
                     : raw ? <pre className="whitespace-pre-wrap break-words text-xs">{md}</pre> : <Markdown text={md} />}
