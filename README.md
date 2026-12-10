@@ -129,6 +129,17 @@ Single pages of the same PDFs, `colab/run_pages.py`, local `docling-serve` on 12
 - PDFium is not thread-safe: all pypdfium2 calls in the job run under one lock.
 - Single-page requests are slower per page than whole-PDF requests (0.33 s/page on the same L4, 3.0 pages/s), so 6.4 pages/s from four servers is about 2x the single-server whole-PDF rate.
 
+### Total time for the 70,450 table pages on the Colab L4 (UTC, 2026-12-09 to 2026-12-10)
+
+| Pass | Started | Finished | Elapsed | Average |
+| --- | --- | --- | --- | --- |
+| Markdown (`page-NNN.md`), 6 servers | 17:44 | 01:15 (page 18 of one PDF rerun at 01:35) | **about 7.5 h** | about 2.5 pages/s |
+| HTML (`page-NNN.html`), `HTML_ONLY=1`, plus the Mac backfill | about 01:35 | 07:07 | **about 5.5 h** | 2.0 pages/s combined (Colab 1.4) |
+| Both | 17:44 | 07:07 | about 13.4 h wall, including restarts and a 14 min final sync | |
+
+- The 7.5 h is the markdown pass only. The HTML pass was a separate run afterwards, because the first 51,300 pages were converted before HTML export was added.
+- Page PNGs were not produced by this job, so there is no PNG timing. PNG/HTML for the figure pages is still to do.
+
 ### HTML conversion (page-NNN.html for the 70,450 table pages): measured
 
 Docling HTML is `DoclingDocument.export_to_html(page_no=k)` on the same JSON the markdown pass already received, so it adds no extra conversion. Pages finished before the patch (about 51,300) had markdown only and were backfilled in a second pass: `HTML_ONLY=1` on Colab, plus a Temporal workflow (`united-html-backfill`) on the Mac. Colab and the Mac write to the same bucket paths; the Colab pass skips any page that already has HTML.
