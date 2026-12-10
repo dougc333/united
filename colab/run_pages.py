@@ -16,6 +16,8 @@ import concurrent.futures as cf
 import io, json, os, subprocess, sys, threading, time, urllib.request, zipfile
 
 BUCKET = os.environ["BUCKET"].rstrip("/")
+HTML_ONLY = os.environ.get("HTML_ONLY") == "1"      # second pass: add page-NNN.html to pages that already have a .md; the .md files are not touched
+SUF = "_html" if HTML_ONLY else ""              # bookkeeping files of the HTML pass are separate (_progress_html.json, _errors_html.jsonl)
 W, OUT, THREADS, SYNC_S = "/content/work", "/content/out", int(os.environ.get("THREADS", "3")), 300
 URLS = [u.strip().rstrip("/") for u in os.environ.get("DOCLING_URL", "http://127.0.0.1:5001").split(",")]   # several servers: one per process, spreads the CPU-bound work
 URL = URLS[0]
@@ -57,7 +59,7 @@ if not os.path.isdir(f"{W}/pdfs"):
     zipfile.ZipFile("/content/pdfs_tables.zip").extractall(W)
     os.remove("/content/pdfs_tables.zip")
 sh(f"gcloud storage rsync -r {BUCKET}/md {OUT}", check=False)      # resume: pull what earlier sessions finished
-for f in ("_errors.jsonl", "_progress.json"):                      # stale bookkeeping from earlier attempts does not count
+for f in (f"_errors{SUF}.jsonl", f"_progress{SUF}.json"):                      # stale bookkeeping from earlier attempts does not count
     if os.path.exists(f"{OUT}/{f}"):
         os.remove(f"{OUT}/{f}")
 jobs = json.load(open("/content/todo_pages.json"))
@@ -69,7 +71,7 @@ t0 = time.time()
 
 
 def md_path(src, page):
-    return f"{OUT}/{src[:-4]}/page-{page:03d}.md"
+    return f"{OUT}/{src[:-4]}/page-{page:03d}." + ("html" if HTML_ONLY else "md")      # the file whose presence means "done"
 
 
 def one_page_pdf(doc, i):
@@ -147,17 +149,21 @@ def do_pdf(job):
     except Exception as e:  # noqa: BLE001
         with lock:
             errors += len(todo)
-            open(f"{OUT}/_errors.jsonl", "a").write(json.dumps({"source": src, "page": None, "error": f"open: {e}"[:200]}) + "\n")
+            open(f"{OUT}/_errors{SUF}.jsonl", "a").write(json.dumps({"source": src, "page": None, "error": f"open: {e}"[:200]}) + "\n")
         return
     def save(p, pair):
         md, html = pair
         path = md_path(src, p)
         os.makedirs(os.path.dirname(path), exist_ok=True)
+        base = path.rsplit(".", 1)[0]
         if html:                                                      # html first: a page with page-NNN.md always has its html
-            open(path[:-3] + ".html.tmp", "w", encoding="utf-8").write(html)
-            os.replace(path[:-3] + ".html.tmp", path[:-3] + ".html")
-        open(path + ".tmp", "w", encoding="utf-8").write(md)
-        os.replace(path + ".tmp", path)
+            open(base + ".html.tmp", "w", encoding="utf-8").write(html)
+            os.replace(base + ".html.tmp", base + ".html")
+        elif HTML_ONLY:
+            raise RuntimeError("docling returned no HTML")
+        if not HTML_ONLY:
+            open(base + ".md.tmp", "w", encoding="utf-8").write(md)
+            os.replace(base + ".md.tmp", base + ".md")
 
     def single(p):
         err = None
@@ -183,7 +189,7 @@ def do_pdf(job):
         with lock:
             for p, e in errs.items():
                 errors += 1
-                open(f"{OUT}/_errors.jsonl", "a").write(json.dumps({"source": src, "page": p, "error": e}) + "\n")
+                open(f"{OUT}/_errors{SUF}.jsonl", "a").write(json.dumps({"source": src, "page": p, "error": e}) + "\n")
             done += len(chunk)
     with pdfium_lock:
         doc.close()
@@ -202,7 +208,7 @@ stop = threading.Event()
 
 def syncer():
     while not stop.wait(SYNC_S):
-        json.dump(progress(), open(f"{OUT}/_progress.json", "w"))
+        json.dump(progress(), open(f"{OUT}/_progress{SUF}.json", "w"))
         sh(f"gcloud storage rsync -r {OUT} {BUCKET}/md", check=False)
         print("synced", progress(), flush=True)
 
@@ -217,6 +223,6 @@ with cf.ThreadPoolExecutor(THREADS) as ex:
             last = done
             print(progress(), flush=True)
 stop.set()
-json.dump(progress() | {"finished": True}, open(f"{OUT}/_progress.json", "w"))
+json.dump(progress() | {"finished": True}, open(f"{OUT}/_progress{SUF}.json", "w"))
 sh(f"gcloud storage rsync -r {OUT} {BUCKET}/md", check=False)
 print("DONE", progress(), flush=True)

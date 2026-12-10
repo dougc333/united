@@ -417,3 +417,56 @@ def extract(data: bytes, mode: str = "text", max_loop: int = 3, target: float | 
     tables = tables_from_html(html) if html else tables_from_markdown(d)
     return {"mode": mode, "max_loop": max_loop, "target": tgt, "input": inp["kind"], "page": inp["page"], "reference": inp["reference"],
             "model": MODEL, "html": html, "tables": tables, "table_count": len(tables), **out, **extra}
+
+
+# ---------------------------------------------------------------- verify an existing HTML against the source page
+def _body(html: str) -> str:
+    m = re.search(r"<body[^>]*>(.*)</body>", html, re.S | re.I)
+    return m.group(1) if m else html
+
+
+def pdf_table_shapes(data: bytes, page: int | None) -> list[tuple[int, int]]:
+    """(rows, cols) of each table PyMuPDF finds on the PDF page: an independent count to compare the HTML's tables with."""
+    import pymupdf
+    if data[:5] != b"%PDF-":
+        return []
+    try:
+        with pymupdf.open(stream=data, filetype="pdf") as d:
+            pg = d[(page or 1) - 1]
+            return [(len(t.extract()), max((len(r) for r in t.extract()), default=0)) for t in pg.find_tables().tables]
+    except Exception:  # noqa: BLE001
+        return []
+
+
+def verify(data: bytes, html: str, page: int | None = None, min_recall: float = 0.95, min_precision: float = 0.95, min_similarity: float | None = None) -> dict:
+    """Compare an HTML (e.g. Docling's) with its source PNG or single PDF page, without any model:
+      words   recall/precision/F1 of the HTML text against the PDF text layer (OCR for an image)
+      visual  layout similarity between the source image and the HTML rendered back with PyMuPDF (informational unless min_similarity is set:
+              Docling HTML does not reproduce the page layout, so it scores 0.3-0.6; use it to judge `visual` mode output)
+      tables  tables in the HTML vs tables PyMuPDF finds on the PDF page
+    verdict: pass / review (a check failed) / unverified (no reference text).
+    min_recall is 0.95, not 0.98: Docling drops page headers and footers on purpose, which costs a few percent of recall on a good page."""
+    inp = load_input(data, page)
+    clean = sanitize_visual(_body(html))
+    sc = loop.score(clean, loop.words(inp["ref_text"])) if inp["reference"] != "none" else {"scored": False, "recall": None, "precision": None, "f1": None, "missing": [], "extra": []}
+    render = render_html(clean, _page_size(inp["png"])) if clean else None
+    sim = visual_similarity(inp["png"], render)
+    ht = tables_from_html(clean)
+    pt = pdf_table_shapes(data, inp["page"])
+    reasons = []
+    if sc["scored"]:
+        if sc["recall"] < min_recall:
+            reasons.append(f"word recall {sc['recall']} < {min_recall} (words missing from the HTML)")
+        if sc["precision"] < min_precision:
+            reasons.append(f"word precision {sc['precision']} < {min_precision} (words not on the page)")
+    if min_similarity is not None and sim < min_similarity:
+        reasons.append(f"layout similarity {sim} < {min_similarity}")
+    if not ht:
+        reasons.append("HTML has no table")
+    if pt and len(ht) != len(pt):
+        reasons.append(f"HTML has {len(ht)} table(s), PyMuPDF finds {len(pt)} on the page")
+    verdict = "unverified" if not sc["scored"] and not render else ("pass" if not reasons else "review")
+    return {"verdict": verdict, "reasons": reasons, "reference": inp["reference"], "page": inp["page"],
+            "words": {k: sc[k] for k in ("recall", "precision", "f1", "scored")} | {"missing": sc["missing"][:15], "extra": sc["extra"][:15]},
+            "visual": {"similarity": sim, "rendered": render is not None},
+            "tables": {"html": [{"rows": t["rows"], "cols": t["cols"]} for t in ht], "pymupdf": [{"rows": r, "cols": c} for r, c in pt]}}

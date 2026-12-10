@@ -93,6 +93,19 @@ Single pages of the same PDFs, `colab/run_pages.py`, local `docling-serve` on 12
 | 22:22-22:42 | 42,017 to 45,225 (bucket; synced up to 22:38:09) | 2.5 pages/s | 5 errors total (unchanged) |
 | 22:42-23:02 | 45,225 to 48,389 (bucket; synced up to 22:58:57) | 2.6 pages/s | 5 errors total (unchanged) |
 | 23:16 | 51,333 files | restarted with the HTML patch | new pages now also write page-NNN.html; 0 errors after restart |
+| 23:02-23:22 | 48,389 to 50,583 (bucket; last sync 23:13, before the restart) | about 1.8 pages/s by bucket count (lags the VM, which had 51,529 at 23:19) | 5 errors in bucket file (stale; restart cleared the VM's) |
+| 23:22-23:42 | 50,583 to 55,256 (bucket; synced 23:38; 4,233 now also have .html) | about 3.9 pages/s by bucket count (includes sync catch-up from the 23:13 lag) | 0 errors on the VM since the restart (bucket still holds the 5 old ones) |
+| 23:42-00:02 | 55,256 to 56,995 (bucket; synced 23:53; 6,710 have .html) | 1.45 pages/s by bucket count (sync lag); 2.7 pages/s since the 23:18 restart by the job's own count | 0 errors on the VM (bucket file still holds the 5 old ones) |
+| 00:02-00:22 | 56,995 to 59,316 (bucket; synced 00:16; 10,276 have .html) | 1.9 pages/s by bucket count; 1.7 pages/s by the job's own count since the last sync (slower content) | 1 error (IFP1432766-MO-PDL.pdf p18, 504 timeout; rerun at end) |
+| 00:22-00:42 | 59,316 to 63,076 (bucket; synced 00:39; 15,750 have .html) | 3.1 pages/s by bucket count (some sync catch-up); 2.65 pages/s by the job's own count | 1 error (unchanged: IFP1432766-MO-PDL.pdf p18) |
+| 00:42-01:02 | 63,076 to 67,360 (bucket; synced 00:56; 21,932 have .html) | 3.6 pages/s by bucket count; 4.3 pages/s by the job's own count (faster content) | 1 error (unchanged: IFP1432766-MO-PDL.pdf p18) |
+| 01:02-01:22 | 67,360 to 70,449 (bucket; **job finished 01:15:33**; 26,941 have .html) | 3.1 pages/s by bucket count over the 20 min (job ended at 01:15) | 1 error, never resolved: IFP1432766-MO-PDL.pdf p18 (504); 70,449 of 70,450 pages written |
+| 01:22-01:40 | **70,450 of 70,450 `.md`** (page 18 rerun at 01:35, 0 errors); 28,516 have .html | page job complete; HTML pass (HTML_ONLY=1) started about 01:35 | 0 (the bucket's old _errors.jsonl line is stale) |
+| 01:40-02:02 (HTML pass) | `.md` 70,450 (complete); `.html` 31,605 in bucket (was 28,516) | HTML: 3,089 files in 22 min by bucket count (2.3 pages/s, Colab + Mac backfill, bucket lags); job's own count 2.5 pages/s (01:46 to 01:55) | 0 errors |
+| 02:02-02:17 (HTML pass) | `.html` 33,685 in bucket (was 31,605) | 2.2 files/s by bucket count: Colab about 1.7/s (job's own count, 02:02-02:13) plus Mac backfill about 0.5/s | 0 errors |
+| 02:17-02:25 (HTML pass) | `.html` 34,473 in bucket (was 33,685) | 1.7 files/s by bucket count (Colab about 1.2/s by the job's own count 02:13-02:22, Mac about 0.5/s); slower content | 0 errors |
+| 02:25-02:42 (HTML pass) | `.html` 35,421 in bucket (was 34,473) | 0.9 files/s by bucket count (bucket lags); job's own count 1.4 pages/s (02:22-02:30); Mac about 0.3/s | 0 errors |
+| 02:42-03:02 (HTML pass) | `.html` 37,433 in bucket (was 35,421) | 1.6 files/s by bucket count (Colab about 1.2/s by the job's own count, Mac about 0.4/s); the 6 docling-serve processes are CPU-bound at about 140% each | 0 errors |
 
 - 0 errors so far; all six servers healthy. The rate depends on the content, not on the setup: dense directory and formulary tables are about 4x slower per page than plan documents.
 - Six very large directory PDFs hold 4,433 of the 70,450 pages (the biggest has 2,872); the pharmacy formulary PDFs (~750 table pages each) come later. Estimate for the remainder: 2 to 4 hours; the final figure will replace this when the run finishes.
@@ -102,6 +115,16 @@ Single pages of the same PDFs, `colab/run_pages.py`, local `docling-serve` on 12
 - Do not trust the job's own `done` counter for rate: it counts pages skipped on resume. Count `*.md` files instead.
 - PDFium is not thread-safe: all pypdfium2 calls in the job run under one lock.
 - Single-page requests are slower per page than whole-PDF requests (0.33 s/page on the same L4, 3.0 pages/s), so 6.4 pages/s from four servers is about 2x the single-server whole-PDF rate.
+
+## Fast restart of the Colab job on a new VM
+
+`colab/prep_cache.sh` (run once on the live VM) saves two tarballs to `gs://<bucket>/cache/`: the Docling model cache (`models_cache.tgz`, about 0.5 GB) and a wheelhouse of docling-serve and its dependencies (`wheels.tar`, about 0.8 GB, without torch/nvidia/triton, so the new image keeps its own GPU libraries). `colab/bootstrap_pages.sh` on a fresh VM then restores both with no Hugging Face or PyPI traffic, and falls back to them only if the tarballs are missing:
+
+```bash
+NSERVERS=30 THREADS=60 HTML_ONLY=1 bash bootstrap_pages.sh      # defaults: 6 servers, 18 threads, markdown pass
+```
+
+Sizing: each docling-serve uses about 1.4 CPU cores, 3 GB of GPU memory and 4.7 GB of RAM on the L4 VM; the CPU is the limit, so `NSERVERS` is about 0.6 x cores. Run `nproc` first.
 
 ## Table extraction with a corrective LLM loop
 

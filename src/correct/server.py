@@ -87,6 +87,27 @@ async def extract(file: UploadFile = File(..., description="PNG/JPEG image or a 
     return res
 
 
+@app.post("/api/verify")
+async def verify(file: UploadFile = File(..., description="PNG/JPEG image or single-page PDF: the source page"),
+                 html: str | None = Form(None, description="the HTML to check (e.g. Docling's page-NNN.html)"),
+                 html_file: UploadFile | None = File(None, description="or the HTML as a file"),
+                 page: int | None = Form(None, ge=1),
+                 min_recall: float = Form(0.95, gt=0, le=1), min_precision: float = Form(0.95, gt=0, le=1),
+                 min_similarity: float | None = Form(None, gt=0, le=1)):
+    """Compare an existing HTML with its source page: word recall/precision against the text layer (OCR for images), layout similarity
+    of the HTML rendered back, and table count vs PyMuPDF. No model is called."""
+    data = await file.read(MAX_UPLOAD + 1)
+    if len(data) > MAX_UPLOAD:
+        raise HTTPException(413, "file larger than 25 MB")
+    text = html if html is not None else ((await html_file.read()).decode("utf-8", "replace") if html_file else None)
+    if not text:
+        raise HTTPException(400, "send html or html_file")
+    try:
+        return extract_tables.verify(data, text, page, min_recall, min_precision, min_similarity)
+    except extract_tables.BadInput as e:
+        raise HTTPException(400, str(e)) from e
+
+
 @app.get("/api/health")
 def health():
     return {"ok": True, "model": loop.MODEL or None, "base_url": loop.BASE_URL, "api_key": bool(os.environ.get(loop.KEY_ENV))}

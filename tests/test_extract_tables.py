@@ -145,6 +145,23 @@ class Extract(unittest.TestCase):
         self.assertIn("llm error", r["iterations"][0]["stopped"])
 
 
+class Verify(unittest.TestCase):
+    def test_good_html_passes_and_wrong_html_is_flagged(self):
+        pdf = src_pdf()
+        ok = et.verify(pdf, "<html><head><style>x{}</style></head><body>" + PLAIN + "</body></html>")
+        self.assertEqual(ok["verdict"], "pass", ok["reasons"])
+        bad = et.verify(pdf, "<body><p>Some unrelated words entirely different content here</p></body>")
+        self.assertEqual(bad["verdict"], "review")
+        self.assertTrue(any("recall" in r for r in bad["reasons"]))
+        self.assertTrue(any("no table" in r for r in bad["reasons"]))
+
+    def test_recall_threshold_is_adjustable(self):
+        pdf = src_pdf()                                    # one word of 15 dropped = recall 0.933
+        html = PLAIN.replace("<td>Benefit</td>", "")
+        self.assertEqual(et.verify(pdf, html)["verdict"], "review")
+        self.assertEqual(et.verify(pdf, html, min_recall=0.9)["verdict"], "pass")
+
+
 class Endpoint(unittest.TestCase):
     def setUp(self):
         from fastapi.testclient import TestClient
