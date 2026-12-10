@@ -10,6 +10,7 @@ const GATE_DOT: Record<Gate, string> = { pending_review: "bg-slate-300", approve
 const PAGE = 200;
 type Box = [number, number, number, number];   // x0, y0, x1, y1 as fractions of the page
 type CropRes = { md?: string; html?: string; pdf?: string; seconds?: number; busy?: boolean; err?: string };
+type MergedBox = { id: string; engine: "pymupdf" | "docling" | "mineru"; file: string; pages: [number, number]; rows?: number; cols?: number; bbox: Box; page_w: number; page_h: number; part: number; parts: number };
 
 // One table page from the Colab job: the rendered source page beside the Docling page.md.
 export default function TablePagesPage() {
@@ -68,15 +69,21 @@ export default function TablePagesPage() {
   const [crop, setCrop] = useState<Record<number, CropRes>>({});
   const [selBox, setSelBox] = useState<number | null>(null);
   const [view, setView] = useState<"page" | "md" | "html">("page");
+  const [mergedBoxes, setMergedBoxes] = useState<MergedBox[]>([]);
+  const [showMerged, setShowMerged] = useState(true);
 
   useEffect(() => {
-    setBoxes([]); setCrop({}); setSelBox(null); setDrag(null); setView("page");
+    setBoxes([]); setCrop({}); setSelBox(null); setDrag(null); setView("page"); setMergedBoxes([]);
     if (!cur) return;
     setDraw(cur.gate === "rejected");
     fetch(`/api/table-page-boxes?source=${encodeURIComponent(cur.source)}&page=${cur.page}`)
       .then((r) => r.json())
       .then((d) => { setBoxes(d.boxes ?? []); setCrop(Object.fromEntries(Object.entries(d.results ?? {}).map(([k, v]) => [Number(k), v as CropRes]))); })
       .catch(() => {});
+    fetch(`/api/table-page-merged-boxes?source=${encodeURIComponent(cur.source)}&page=${cur.page}`)
+      .then((r) => r.json())
+      .then((d) => setMergedBoxes(d.boxes ?? []))
+      .catch(() => setMergedBoxes([]));
   }, [cur?.key]);
 
   useEffect(() => {
@@ -256,6 +263,7 @@ export default function TablePagesPage() {
               )}
               <div className="flex flex-wrap items-center gap-2 border-b border-slate-200 bg-slate-50 px-4 py-1.5 text-xs">
                 <label className="flex items-center gap-1 font-medium"><input type="checkbox" checked={draw} onChange={(e) => setDraw(e.target.checked)} />Draw boxes</label>
+                {!!mergedBoxes.length && <label className="flex items-center gap-1 font-medium text-violet-700"><input type="checkbox" checked={showMerged} onChange={(e) => setShowMerged(e.target.checked)} />Show {mergedBoxes.length} merged candidate{mergedBoxes.length === 1 ? "" : "s"}</label>}
                 {!boxes.length && <span className="text-slate-500">{draw ? "Drag on the page image to box the table." : "Tick Draw boxes, then drag on the page image to box the table the extractor missed or mangled."}</span>}
                 {boxes.map((_, i) => (
                   <span key={i} className={`flex items-center gap-1 rounded border px-1.5 py-0.5 ${selBox === i ? "border-blue-600 bg-blue-50" : "border-slate-300 bg-white"}`}>
@@ -271,6 +279,16 @@ export default function TablePagesPage() {
                   <div className={`relative mx-auto w-fit max-w-full select-none ${draw ? "cursor-crosshair" : ""}`} onMouseDown={onDown} onMouseMove={onMove} onMouseUp={onUp} onMouseLeave={onUp}>
                     <img key={cur.key} draggable={false} alt={`${cur.pdf} page ${cur.page}`} className="block max-w-full bg-white shadow"
                          src={`/api/render?path=${encodeURIComponent(cur.source)}&page=${cur.page}&scale=1.8`} />
+                    {showMerged && mergedBoxes.map((b) => {
+                      const color = b.engine === "docling" ? "border-violet-600 bg-violet-500/10" : b.engine === "pymupdf" ? "border-cyan-600 bg-cyan-500/10" : "border-fuchsia-600 bg-fuchsia-500/10";
+                      const tag = b.engine === "docling" ? "bg-violet-600" : b.engine === "pymupdf" ? "bg-cyan-600" : "bg-fuchsia-600";
+                      return <div key={`${b.id}:${b.part}`} className={`pointer-events-none absolute border-2 border-dashed ${color}`}
+                                  style={{ left: `${b.bbox[0] / b.page_w * 100}%`, top: `${b.bbox[1] / b.page_h * 100}%`, width: `${(b.bbox[2] - b.bbox[0]) / b.page_w * 100}%`, height: `${(b.bbox[3] - b.bbox[1]) / b.page_h * 100}%` }}>
+                        <span className={`absolute left-0 top-0 max-w-full truncate px-1 py-0.5 text-[10px] font-medium text-white ${tag}`}>
+                          merged · {b.engine} · p{b.pages[0]}–{b.pages[1]} · {b.part}/{b.parts}
+                        </span>
+                      </div>;
+                    })}
                     {boxes.map((b, i) => (
                       <div key={i} onMouseDown={(e) => { e.stopPropagation(); setSelBox(i); }}
                            className={`absolute border-2 ${selBox === i ? "border-blue-600 bg-blue-500/10" : "border-red-500 bg-red-500/5"}`}

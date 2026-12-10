@@ -368,6 +368,41 @@ def _tp_reviews() -> dict:
         return {}
 
 
+def _merged_boxes_on_page(engine: str, tables: list[dict], page: int) -> list[dict]:
+    """Flatten the current page's pieces of merged logical tables for image overlays."""
+    out = []
+    for table in tables:
+        if table.get("kind") != "merged":
+            continue
+        boxes = table.get("boxes") or []
+        for part, box in enumerate(boxes, 1):
+            if box.get("page") != page:
+                continue
+            out.append({
+                "id": f"{engine}:{table['file']}", "engine": engine, "file": table["file"],
+                "pages": table["pages"], "rows": table.get("rows"), "cols": table.get("cols"),
+                "bbox": box["bbox"], "page_w": box["page_w"], "page_h": box["page_h"],
+                "part": part, "parts": len(boxes),
+            })
+    return out
+
+
+@app.get("/api/table-page-merged-boxes")
+def table_page_merged_boxes(source: str, page: int):
+    """Bounding boxes on this page that belong to tables merged across page boundaries."""
+    item = next((it for it in _tp_pages() if it["source"] == source and it["page"] == page), None)
+    if item is None:
+        raise HTTPException(404, "not a table page in the to-do list")
+    import extract
+    boxes = []
+    for engine in ENGINES:
+        folder = EXT / engine / item["group"] / extract.safe(item["pdf"])
+        if not (folder / "tables.json").is_file():
+            continue
+        boxes.extend(_merged_boxes_on_page(engine, logical_tables(engine, folder), page))
+    return {"boxes": boxes}
+
+
 TP_DUPS = EXT / "table-page-dups.json"            # versioned {"groups": {gid: [key, ...]}} for cross-document duplicates within one group
 TP_DUPS_VERSION = 2
 _TPD: dict = {"state": "idle", "of": {}, "groups": {}}
