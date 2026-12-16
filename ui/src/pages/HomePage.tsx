@@ -94,10 +94,6 @@ export default function HomePage() {
                         –
                       </span>
                     )}
-                    <span
-                      className={`inline-block h-2 w-2 rounded-full ${g.running ? "bg-emerald-500" : "bg-slate-300"}`}
-                      title={g.running ? "Server running" : "Starts on open"}
-                    />
                   </div>
                 </td>
               </tr>

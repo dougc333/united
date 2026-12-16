@@ -1,4 +1,4 @@
-"""Table review server: serves PDFs, extracted tables, gold/box-judge views, and group review proxies.
+"""Table review server: serves PDFs, extracted tables, gold/box-judge views, and group review pages.
 
     bin/py -m uvicorn server:app --app-dir table-review --port 8790
     open http://127.0.0.1:8790/
@@ -1112,8 +1112,7 @@ def figure_page_label(body: dict = Body(...)):
 
 @app.get("/api/groups")
 def groups():
-    """The group-NN-* folders for the home page: title, PDF count, review-app port (8770 + N - 1) and whether it is running, duplicate counts."""
-    import socket
+    """The group-NN-* folders for the home page: title, PDF count, whether it has a review page and is built, duplicate counts."""
     dup: dict[str, int] = defaultdict(int)
     f = ROOT / "duplicate-groups.csv"
     if f.exists():
@@ -1135,12 +1134,8 @@ def groups():
             t = rd.read_text(errors="replace").splitlines()[:1]
             title = re.sub(r"^#\s*Group \d+:\s*", "", t[0]) if t else d.name
         fl = d / "files.txt"
-        port = 8770 + n - 1
-        with socket.socket() as sk:
-            sk.settimeout(0.05)
-            up = sk.connect_ex(("127.0.0.1", port)) == 0
         out.append({"n": n, "name": d.name, "title": title, "pdfs": len(fl.read_text().split()) if fl.exists() else 0,
-                    "port": port, "running": up, "has_review": (d / "src" / "serve_review.py").exists(), "ready": (d / "out" / "qc-base.json").exists(),
+                    "has_review": (d / "src" / "qc.py").exists(), "ready": (d / "out" / "qc-base.json").exists(),
                     "review_url": f"/g/{d.name}/src/review.html",
                     "dup_groups": dup.get(d.name, 0), "tables_extracted": d.name in extracted})
     return sorted(out, key=lambda g: g["n"])
@@ -1704,64 +1699,15 @@ def bookmark(body: dict = Body(...)):
     return bm
 
 
-# ---- group review apps, served under /g/<group-folder>/ ----
-# Each group's src/serve_review.py (its approvals/flags API and review.html) is started on first use on its old port (8770 + N - 1)
-# and proxied here, so everything is reached through this one port. review.html and its scripts call absolute /api/... URLs;
-# those are rewritten to /g/<group>/api/... on the way through.
-import socket
+# ---- group review pages, served under /g/<group-folder>/ by group_review.py ----
 import subprocess
-import time
 import httpx
 
-GROUP = re.compile(r"^group-(\d+)-[\w\-]+$")
-BACKENDS: dict[str, subprocess.Popen] = {}
+sys.path.append(str(HERE))  # appended: other apps here have a server.py of their own
+import group_review  # noqa: E402
+
 HOP = {"content-length", "content-encoding", "transfer-encoding", "connection", "keep-alive"}
-API_URL = re.compile(r"""(['"`])/api/""")
-
-
-def group_port(name: str) -> int:
-    return 8770 + int(GROUP.match(name).group(1)) - 1
-
-
-def port_up(port: int) -> bool:
-    with socket.socket() as sk:
-        sk.settimeout(0.2)
-        return sk.connect_ex(("127.0.0.1", port)) == 0
-
-
-def ensure_backend(name: str) -> int:
-    d = ROOT / name
-    if not GROUP.match(name) or not (d / "src" / "serve_review.py").is_file():
-        raise HTTPException(404, "unknown group")
-    port = group_port(name)
-    with lock:
-        if port_up(port):
-            return port
-        if not (d / "out" / "qc-base.json").exists():
-            raise HTTPException(503, f"{name} has no out/qc-base.json yet: run `python src/qc.py build` in that folder")
-        BACKENDS[name] = subprocess.Popen([sys.executable, "src/serve_review.py", str(port)], cwd=d, start_new_session=True,
-                                          stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    for _ in range(150):
-        if port_up(port):
-            return port
-        if BACKENDS[name].poll() is not None:
-            raise HTTPException(502, f"{name} review server exited with code {BACKENDS[name].returncode}")
-        time.sleep(0.2)
-    raise HTTPException(504, f"{name} review server did not start")
-
-
-@app.api_route("/g/{name}/{rest:path}", methods=["GET", "POST"])
-def group_app(name: str, rest: str, request: Request):
-    port = ensure_backend(name)
-    url = f"http://127.0.0.1:{port}/{rest}" + (f"?{request.url.query}" if request.url.query else "")
-    body = asyncio.run(request.body()) if request.method == "POST" else None
-    r = httpx.request(request.method, url, content=body, headers={"Content-Type": request.headers.get("content-type", "application/json")} if body else None, timeout=120)
-    headers = {k: v for k, v in r.headers.items() if k.lower() not in HOP}
-    ctype = r.headers.get("content-type", "")
-    content = r.content
-    if "html" in ctype or "javascript" in ctype:
-        content = API_URL.sub(lambda m: f"{m.group(1)}/g/{name}/api/", r.text).encode()
-    return Response(content, status_code=r.status_code, headers=headers)
+group_review.register(app, ROOT)
 
 
 import os

@@ -3,8 +3,6 @@ export interface GroupInfo {
   name: string;
   title: string;
   pdfs: number;
-  port: number;
-  running: boolean;
   has_review: boolean;
   ready: boolean;
   review_url: string;
