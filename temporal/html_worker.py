@@ -8,13 +8,14 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from temporalio.client import Client
 from temporalio.worker import Worker
 
-import categories as C
 from html_activities import html_list, html_pdf
 from html_workflow import PARALLEL, QUEUE, HtmlBackfillWorkflow, HtmlParams
 
+ADDRESS = "127.0.0.1:7243"
+
 
 async def main() -> None:
-    client = await Client.connect(C.ADDRESS)
+    client = await Client.connect(ADDRESS)
     if sys.argv[1:2] == ["start"]:
         h = await client.start_workflow(HtmlBackfillWorkflow.run, HtmlParams(limit=int(sys.argv[2]) if len(sys.argv) > 2 else 0),
                                         id="united-html-backfill", task_queue=QUEUE)

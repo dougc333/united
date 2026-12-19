@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RSI Loop Monitor</title>
+<meta name="claude:search" content="A monitoring dashboard for a recursive self-improvement loop over a PDF ingestion pipeline. It shows which document groups are scoring below target, the clustered error causes in each group, and the proposed fixes with accept/reject verdicts and confidence-interval forest plots. Load your own run JSON or explore the built-in sample data. Similar to an experiment tracker or A/B test review board.">
+<style>
+:root{
+  --bg:#f6f6f3;--panel:#fff;--ink:#1c1c1a;--mute:#6b6b66;--line:#e3e2dc;--soft:#f0efe9;
+  --ok:#1a7f4b;--okbg:#e4f3ea;--warn:#a96a00;--warnbg:#fbf0d9;--bad:#c0392b;--badbg:#fbe5e2;--info:#2b5fb3;--infobg:#e4ecf9;--accent:#2b5fb3;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#161614;--panel:#1f1f1c;--ink:#ecebe6;--mute:#9a9992;--line:#34332e;--soft:#2a2925;
+  --ok:#5dc08a;--okbg:#18301f;--warn:#e0a63c;--warnbg:#33290f;--bad:#ef7a6b;--badbg:#3a1a16;--info:#7fa8ee;--infobg:#17243a;--accent:#7fa8ee;}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:18px 24px 0;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between}
+h1{font-size:19px;margin:0;font-weight:650}
+.sub{color:var(--mute);font-size:12.5px;margin-top:2px}
+.badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:99px;background:var(--warnbg);color:var(--warn);font-weight:600;vertical-align:middle;margin-left:6px}
+.badge.live{background:var(--okbg);color:var(--ok)}
+.controls{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:12.5px;color:var(--mute)}
+.controls label{display:flex;align-items:center;gap:6px}
+.controls input[type=number]{width:62px;padding:4px 6px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink)}
+button,.btn{font:inherit;font-size:12.5px;padding:5px 11px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:7px;cursor:pointer}
+button:hover,.btn:hover{border-color:var(--accent)}
+nav{display:flex;gap:4px;padding:14px 24px 0;border-bottom:1px solid var(--line)}
+nav button{border:0;border-bottom:2px solid transparent;border-radius:0;background:none;padding:8px 14px;color:var(--mute);font-size:14px}
+nav button.on{color:var(--ink);border-bottom-color:var(--accent);font-weight:600}
+main{padding:18px 24px 60px;max-width:1400px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:18px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi b{display:block;font-size:24px;font-weight:650;line-height:1.1}
+.kpi span{color:var(--mute);font-size:12px}
+.split{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(320px,1fr);gap:18px;align-items:start}
+@media(max-width:1000px){.split{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.card h2{font-size:13px;margin:0;padding:11px 14px;border-bottom:1px solid var(--line);font-weight:650;display:flex;justify-content:space-between;align-items:center}
+.card h2 small{font-weight:400;color:var(--mute)}
+.pad{padding:14px}
+table{width:100%;border-collapse:collapse}
+th{font-size:11.5px;text-align:left;color:var(--mute);font-weight:600;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr.row{cursor:pointer}
+tr.row:hover td{background:var(--soft)}
+tr.row.sel td{background:var(--infobg)}
+tr:last-child td{border-bottom:0}
+.num{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.mute{color:var(--mute)}
+.chip{display:inline-block;font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:99px;white-space:nowrap}
+.chip.ok{background:var(--okbg);color:var(--ok)}.chip.warn{background:var(--warnbg);color:var(--warn)}
+.chip.bad{background:var(--badbg);color:var(--bad)}.chip.info{background:var(--infobg);color:var(--info)}.chip.none{background:var(--soft);color:var(--mute)}
+.sbar{position:relative;height:8px;background:var(--soft);border-radius:4px;min-width:90px}
+.sbar i{position:absolute;left:0;top:0;bottom:0;border-radius:4px}
+.sbar u{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink);opacity:.55}
+.cause{font-size:12.5px;max-width:230px}
+.cl{padding:12px 14px;border-bottom:1px solid var(--line)}
+.cl:last-child{border-bottom:0}
+.cl .t{display:flex;justify-content:space-between;gap:10px;font-weight:600}
+.cl .bar{height:5px;background:var(--soft);border-radius:3px;margin:6px 0}
+.cl .bar i{display:block;height:100%;background:var(--bad);border-radius:3px;opacity:.75}
+.cl .h{font-size:12.5px;color:var(--mute)}
+.files{font:11.5px ui-monospace,Menlo,monospace;color:var(--mute);margin-top:4px}
+.fix{background:var(--soft);border-radius:8px;padding:9px 11px;margin-top:8px;font-size:12.5px}
+.fix b{font-weight:600}
+.it{padding:11px 14px;border-bottom:1px solid var(--line);cursor:pointer}
+.it:hover{background:var(--soft)}.it.sel{background:var(--infobg)}.it:last-child{border-bottom:0}
+.it .t{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.it .n{font-weight:600}
+.gate{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);align-items:flex-start}
+.gate:last-child{border-bottom:0}
+.dot{width:18px;height:18px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:11px;font-weight:700;margin-top:1px}
+.dot.ok{background:var(--okbg);color:var(--ok)}.dot.bad{background:var(--badbg);color:var(--bad)}.dot.warn{background:var(--warnbg);color:var(--warn)}.dot.pend{background:var(--soft);color:var(--mute)}
+.verdict{padding:12px 14px;font-weight:650;display:flex;gap:10px;align-items:center}
+.verdict.ok{background:var(--okbg);color:var(--ok)}.verdict.bad{background:var(--badbg);color:var(--bad)}.verdict.warn{background:var(--warnbg);color:var(--warn)}.verdict.pend{background:var(--soft);color:var(--mute)}
+.forest{padding:6px 14px 14px}
+.fr{display:grid;grid-template-columns:150px 1fr 120px;gap:10px;align-items:center;padding:5px 0;font-size:12.5px}
+.fr.tg{font-weight:650}
+.track{position:relative;height:20px}
+.track .zero{position:absolute;top:0;bottom:0;width:1px;background:var(--ink);opacity:.6}
+.track .band{position:absolute;top:3px;bottom:3px;background:var(--bad);opacity:.12}
+.track .ci{position:absolute;top:9px;height:2px;background:var(--mute)}
+.track .pt{position:absolute;top:5px;width:10px;height:10px;margin-left:-5px;border-radius:50%}
+.axis{display:grid;grid-template-columns:150px 1fr 120px;gap:10px;font-size:11px;color:var(--mute)}
+.axis div:nth-child(2){position:relative;height:14px}
+.axis span{position:absolute;transform:translateX(-50%)}
+.legend{font-size:11.5px;color:var(--mute);padding:0 14px 12px}
+pre{margin:0;padding:12px 14px;font:11.5px/1.5 ui-monospace,Menlo,monospace;background:var(--soft);overflow:auto;max-height:340px}
+.empty{padding:30px;text-align:center;color:var(--mute)}
+.drop{border:2px dashed var(--line);border-radius:10px;padding:10px 14px;font-size:12.5px;color:var(--mute);margin-bottom:16px;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.drop.over{border-color:var(--accent);background:var(--infobg)}
+details{margin-top:18px}
+summary{cursor:pointer;color:var(--mute);font-size:12.5px;margin-bottom:8px}
+.cmp{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;padding:12px 14px;border-top:1px solid var(--line)}
+.cmp b{display:block;font-size:18px}.cmp span{font-size:11.5px;color:var(--mute)}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>RSI Loop Monitor <span class="badge" id="srcBadge">Sample data</span></h1>
+    <div class="sub" id="runInfo"></div>
+  </div>
+  <div class="controls">
+    <label>Target score <input type="number" id="target" value="85" min="0" max="100" step="1"></label>
+    <label title="A group may drop by at most this many points before the change is rejected">Regression margin (pts) <input type="number" id="margin" value="1" min="0" max="10" step="0.5"></label>
+  </div>
+</header>
+<nav>
+  <button id="tabG" class="on">Groups</button>
+  <button id="tabI">Iterations</button>
+  <button id="tabD">Load data</button>
+</nav>
+<main id="main"></main>
+
+<script>
+/* ---------- Sample data (replace by loading your own JSON in "Load data") ---------- */
+const GROUP_IDS=['digital','scanhi','scanlo','twocol','tables','forms','hand','long','corrupt'];
+function mk(over,base){ // per-group paired deltas; defaults are small noise around zero
+  const jit={digital:[.1,-.3,.5],scanhi:[0,-.6,.6],scanlo:[-.2,-.9,.7],twocol:[.1,-.7,.9],tables:[0,-.8,.8],forms:[.1,-.8,1],hand:[0,-.95,.95],long:[.2,-.5,.9],corrupt:[0,-.95,.95]};
+  const o={};GROUP_IDS.forEach(g=>{const j=jit[g];o[g]={d:j[0],lo:j[1],hi:j[2]}});
+  return Object.assign(o,over||{});
+}
+const SAMPLE={
+ run:{name:"geha document_ingestion_workflow · /united (4,000 PDFs)",updated:"2026-12-17 16:42",noiseRuns:5},
+ groups:[
+  {id:'digital',name:'Digital-native text',n:1420,devN:140,score:96.1,noise:.4,fail:1.2,clusters:[
+    {title:'Header/footer text merged into body',count:11,hypothesis:'Repeating page furniture is not stripped before chunking.',files:['united_00412.pdf','united_01877.pdf']}]},
+  {id:'scanhi',name:'Scanned ≥200 DPI',n:610,devN:60,score:91.4,noise:.8,fail:4.1,clusters:[
+    {title:'Stamp / watermark confuses OCR',count:14,hypothesis:'Diagonal overlay text is read as content.',files:['united_02210.pdf','united_02954.pdf']}]},
+  {id:'scanlo',name:'Scanned <150 DPI',n:340,devN:34,score:71.8,noise:2.1,fail:17.5,clusters:[
+    {title:'OCR drops characters on blurry pages',count:41,hypothesis:'Input resolution too low for the OCR model; upscaling or a second engine may help.',files:['united_00731.pdf','united_01190.pdf','united_03388.pdf']},
+    {title:'Skewed pages read in wrong order',count:12,hypothesis:'No deskew step before OCR.',files:['united_00950.pdf']}]},
+  {id:'twocol',name:'Multi-column layouts',n:480,devN:48,score:78.3,noise:1.1,fail:9.8,clusters:[
+    {title:'Columns interleaved line by line',count:33,hypothesis:'Reading order follows y-coordinate across the whole page.',files:['united_00208.pdf','united_01544.pdf','united_02871.pdf']},
+    {title:'Sidebars merged into main text',count:9,hypothesis:'Boxed sidebars are not detected as separate regions.',files:['united_02019.pdf']}]},
+  {id:'tables',name:'Tables / spanning pages',n:520,devN:52,score:74.6,noise:1.4,fail:12.3,clusters:[
+    {title:'Table header lost after page break',count:38,hypothesis:'Continuation pages are parsed as headerless tables.',files:['united_00096.pdf','united_01302.pdf','united_03112.pdf']},
+    {title:'Merged cells shift columns',count:17,hypothesis:'Row/col spans are flattened.',files:['united_00677.pdf']}]},
+  {id:'forms',name:'Forms & checkboxes',n:260,devN:26,score:83.0,noise:1.9,fail:6.2,clusters:[
+    {title:'Checkbox state not captured',count:12,hypothesis:'Checkbox glyphs are dropped as noise.',files:['united_01433.pdf','united_02266.pdf']}]},
+  {id:'hand',name:'Handwriting',n:90,devN:12,score:52.4,noise:4.2,fail:38.9,clusters:[
+    {title:'Handwritten fields unreadable',count:29,hypothesis:'Printed-text OCR cannot read cursive; likely needs routing to human review.',files:['united_00555.pdf','united_01999.pdf']}]},
+  {id:'long',name:'Very long (>150 pp)',n:180,devN:18,score:88.7,noise:1.6,fail:5.0,clusters:[
+    {title:'Page numbers drift in chunk metadata',count:8,hypothesis:'Chunker resets page counter at section breaks.',files:['united_00844.pdf']}]},
+  {id:'corrupt',name:'Corrupt / encrypted',n:100,devN:12,score:64.0,noise:3.5,fail:30.0,clusters:[
+    {title:'Owner-password PDFs rejected',count:19,hypothesis:'Parser fails instead of opening with an empty user password.',files:['united_00031.pdf','united_03701.pdf']},
+    {title:'Truncated xref table',count:11,hypothesis:'File needs a repair pass before parsing.',files:['united_02412.pdf']}]}
+ ],
+ iterations:[
+  {id:'it-5',title:'Carry header row across page breaks',kind:'parser rule',target:'tables',status:'rejected',
+   fix:'When a table starts at the top of a page with no header, reuse the previous page\'s header row.',
+   perGroup:mk({tables:{d:3.8,lo:1.9,hi:5.7},forms:{d:-2.6,lo:-4.4,hi:-0.8}}),frozen:{d:1.2,lo:-.1,hi:2.5},
+   better:31,worse:6,same:15,reason:'Helped tables, but forms regressed: form grids were mistaken for continued tables.'},
+  {id:'it-6',title:'Upscale <150 DPI scans to 300 DPI before OCR',kind:'preprocessing',target:'scanlo',status:'inconclusive',
+   fix:'Run Lanczos upscaling + light sharpen on pages under 150 DPI before OCR.',
+   perGroup:mk({scanlo:{d:1.4,lo:-1.2,hi:4.0}}),frozen:{d:.3,lo:-.4,hi:1.0},
+   better:15,worse:9,same:10,reason:'Only 34 dev docs in this group. Interval spans zero. Label more low-DPI docs before deciding.'},
+  {id:'it-7',title:'Layout-aware reading order for multi-column pages',kind:'prompt + routing',target:'twocol',status:'accepted',
+   fix:'Detect column gutters and read each column top to bottom before the next. Applies to pages with ≥2 detected columns.',
+   perGroup:mk({twocol:{d:6.2,lo:4.1,hi:8.3}}),frozen:{d:.9,lo:.2,hi:1.6},
+   better:34,worse:3,same:11,reason:'Clear gain on target; no group regressed; frozen test held.'},
+  {id:'it-8',title:'Open encrypted PDFs with empty password, repair truncated xref',kind:'parser rule',target:'corrupt',status:'proposed',
+   fix:'Try empty user password on owner-locked files; on xref errors run a reconstruct pass, then re-parse.',
+   perGroup:mk({corrupt:{d:9.0,lo:3.1,hi:14.9}}),frozen:null,
+   better:8,worse:1,same:3,reason:'Dev run complete. Frozen test set not yet run.'}
+ ]
+};
+/* ---------- state ---------- */
+let D=SAMPLE, isSample=true;
+const S={tab:'groups',sel:null,it:null,target:85,margin:1};
+const hot=window.claude&&window.claude.hot;
+function snap(){if(hot&&hot.snapshot)hot.snapshot(()=>({S}))}
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const f1=x=>(Math.round(x*10)/10).toFixed(1);
+const sg=x=>(x>0?'+':x<0?'−':'')+f1(Math.abs(x));
+
+/* ---------- gate logic ---------- */
+function gateFor(it){
+  const g=D.groups.find(x=>x.id===it.target)||{noise:0,name:it.target};
+  const t=it.perGroup[it.target];const checks=[];
+  let tstate;
+  if(t.lo>0&&t.d>=g.noise)tstate='ok';else if(t.hi<0)tstate='bad';else tstate='warn';
+  checks.push({s:tstate,t:'Target group improved',d:`${esc(g.name)}: ${sg(t.d)} pts (95% CI ${sg(t.lo)} to ${sg(t.hi)}). Noise floor ±${f1(g.noise)}. `+
+    (tstate==='ok'?'Interval is above zero and the gain exceeds noise.':tstate==='bad'?'Change made the target worse.':'Interval spans zero or gain is inside the noise band: not enough evidence.')});
+  const bad=[];D.groups.forEach(x=>{if(x.id===it.target)return;const p=it.perGroup[x.id];if(p&&p.lo<-S.margin)bad.push(x.name+' ('+sg(p.d)+', CI low '+sg(p.lo)+')')});
+  checks.push({s:bad.length?'bad':'ok',t:'No off-target regression',d:bad.length?'Possible drop beyond the −'+f1(S.margin)+' pt margin in: '+esc(bad.join('; '))+'.':'No other group\'s interval falls below −'+f1(S.margin)+' pts.'});
+  if(!it.frozen)checks.push({s:'pend',t:'Frozen test set',d:'Not run yet. Run once, only for changes that pass the checks above.'});
+  else{const fz=it.frozen;const s=fz.lo>=-S.margin?'ok':'bad';
+    checks.push({s,t:'Frozen test set held',d:`Overall ${sg(fz.d)} pts (CI ${sg(fz.lo)} to ${sg(fz.hi)}). `+(s==='ok'?'No drop beyond the margin.':'Dropped beyond the margin: likely overfit to dev.')})}
+  let v;
+  if(checks.some(c=>c.s==='bad'))v={k:'bad',t:'Reject',d:'Revert and log the reason.'};
+  else if(tstate==='warn')v={k:'warn',t:'Inconclusive',d:'Rerun, or add labeled docs to the target group.'};
+  else if(!it.frozen)v={k:'pend',t:'Awaiting frozen test',d:'Passes dev checks.'};
+  else v={k:'ok',t:'Accept',d:'Keep the change.'};
+  return{checks,v,tstate};
+}
+function groupStatus(g){
+  const its=D.iterations.filter(i=>i.target===g.id);
+  const acc=its.find(i=>gateFor(i).v.k==='ok');
+  const pend=its.find(i=>['pend','warn'].includes(gateFor(i).v.k));
+  const rej=its.find(i=>gateFor(i).v.k==='bad');
+  const below=g.score<S.target;
+  let chip;
+  if(!below)chip=['ok','On target'];
+  else if(pend){const k=gateFor(pend).v.k;chip=k==='pend'?['info','Fix awaiting frozen test']:['warn','Fix inconclusive']}
+  else if(acc)chip=['info','Fix accepted, re-measure'];
+  else if(rej)chip=['bad','Last fix rejected'];
+  else chip=['bad','No fix tried'];
+  return{below,chip,its};
+}
+
+/* ---------- views ---------- */
+function render(){
+  $('tabG').classList.toggle('on',S.tab==='groups');$('tabI').classList.toggle('on',S.tab==='iters');$('tabD').classList.toggle('on',S.tab==='data');
+  $('srcBadge').textContent=isSample?'Sample data':'Your data';$('srcBadge').className='badge'+(isSample?'':' live');
+  const r=D.run||{};$('runInfo').textContent=[r.name,r.updated&&('updated '+r.updated),r.noiseRuns&&('noise floor from '+r.noiseRuns+' baseline reruns')].filter(Boolean).join(' · ');
+  const m=$('main');
+  if(S.tab==='groups')m.innerHTML=groupsView();else if(S.tab==='iters')m.innerHTML=itersView();else m.innerHTML=dataView();
+  wire();snap();
+}
+function groupsView(){
+  const gs=D.groups.slice().sort((a,b)=>a.score-b.score);
+  if(!S.sel||!gs.find(g=>g.id===S.sel))S.sel=gs[0]&&gs[0].id;
+  const below=gs.filter(g=>g.score<S.target);
+  const total=D.groups.reduce((a,g)=>a+g.n,0);
+  const failDocs=Math.round(D.groups.reduce((a,g)=>a+g.n*g.fail/100,0));
+  const openCl=below.reduce((a,g)=>a+g.clusters.length,0);
+  let h=`<div class="kpis">
+   <div class="kpi"><b style="color:${below.length?'var(--bad)':'var(--ok)'}">${below.length}<small style="font-size:14px;color:var(--mute)"> / ${gs.length}</small></b><span>groups below ${S.target} target</span></div>
+   <div class="kpi"><b>${failDocs.toLocaleString()}</b><span>est. failing docs of ${total.toLocaleString()}</span></div>
+   <div class="kpi"><b>${openCl}</b><span>error clusters in below-target groups</span></div>
+   <div class="kpi"><b>${D.iterations.filter(i=>gateFor(i).v.k==='ok').length} / ${D.iterations.filter(i=>gateFor(i).v.k==='bad').length}</b><span>fixes accepted / rejected</span></div></div>
+   <div class="split"><div class="card"><h2>Groups <small>worst first · click a row</small></h2><div style="overflow:auto"><table>
+   <tr><th>Group</th><th class="num">Docs</th><th>Score</th><th class="num">Noise</th><th class="num">Fail %</th><th>Top cause</th><th>Fix status</th></tr>`;
+  gs.forEach(g=>{const st=groupStatus(g);const top=g.clusters.slice().sort((a,b)=>b.count-a.count)[0];
+    const col=g.score<S.target-10?'var(--bad)':g.score<S.target?'var(--warn)':'var(--ok)';
+    h+=`<tr class="row ${g.id===S.sel?'sel':''}" data-g="${esc(g.id)}"><td><b>${esc(g.name)}</b></td><td class="num">${g.n.toLocaleString()}</td>
+     <td><div style="display:flex;align-items:center;gap:8px"><div class="sbar" style="flex:1"><i style="width:${g.score}%;background:${col}"></i><u style="left:${S.target}%"></u></div><span class="num" style="min-width:36px">${f1(g.score)}</span></div></td>
+     <td class="num mute">±${f1(g.noise)}</td><td class="num">${f1(g.fail)}</td><td class="cause">${top?esc(top.title):'—'}</td>
+     <td><span class="chip ${st.chip[0]}">${esc(st.chip[1])}</span></td></tr>`});
+  h+=`</table></div></div><div id="gdetail">${groupDetail(gs.find(g=>g.id===S.sel))}</div></div>`;
+  return h;
+}
+function groupDetail(g){
+  if(!g)return'<div class="card"><div class="empty">No groups loaded.</div></div>';
+  const st=groupStatus(g);const tot=g.clusters.reduce((a,c)=>a+c.count,0)||1;
+  let h=`<div class="card"><h2>${esc(g.name)} <small>${f1(g.score)} score · ${g.n.toLocaleString()} docs</small></h2>`;
+  g.clusters.slice().sort((a,b)=>b.count-a.count).forEach(c=>{
+    h+=`<div class="cl"><div class="t"><span>${esc(c.title)}</span><span class="mute">${c.count} docs</span></div>
+     <div class="bar"><i style="width:${Math.round(c.count/tot*100)}%"></i></div>
+     <div class="h"><b>Suspected cause:</b> ${esc(c.hypothesis)}</div>
+     <div class="files">${(c.files||[]).map(esc).join(' · ')}</div></div>`});
+  h+=`</div><div class="card" style="margin-top:14px"><h2>Fixes for this group</h2>`;
+  if(!st.its.length)h+=`<div class="empty">No fix proposed yet. The loop picks the largest error cluster first.</div>`;
+  st.its.forEach(i=>{const v=gateFor(i).v;
+    h+=`<div class="cl"><div class="t"><span>${esc(i.title)}</span><span class="chip ${v.k==='pend'?'info':v.k}">${esc(v.t)}</span></div>
+     <div class="fix"><b>Change:</b> ${esc(i.fix)}</div>
+     <div class="h" style="margin-top:6px">${esc(i.reason||'')}</div>
+     <div style="margin-top:6px"><button data-it="${esc(i.id)}">Open gate review →</button></div></div>`});
+  return h+'</div>';
+}
+function itersView(){
+  const its=D.iterations;
+  if(!S.it||!its.find(i=>i.id===S.it))S.it=its.length?its[its.length-1].id:null;
+  let h=`<div class="split" style="grid-template-columns:minmax(280px,.8fr) minmax(0,1.6fr)"><div class="card"><h2>Iterations <small>newest first</small></h2>`;
+  its.slice().reverse().forEach(i=>{const v=gateFor(i).v;const g=D.groups.find(x=>x.id===i.target);
+    h+=`<div class="it ${i.id===S.it?'sel':''}" data-it="${esc(i.id)}"><div class="t"><span class="n">${esc(i.id)} · ${esc(i.title)}</span><span class="chip ${v.k==='pend'?'info':v.k}">${esc(v.t)}</span></div>
+     <div class="mute" style="font-size:12px;margin-top:3px">${esc(i.kind||'')} · targets ${esc(g?g.name:i.target)}</div></div>`});
+  h+=`</div><div>${iterDetail(its.find(i=>i.id===S.it))}</div></div>`;
+  return h;
+}
+function iterDetail(it){
+  if(!it)return'<div class="card"><div class="empty">No iterations loaded.</div></div>';
+  const gt=gateFor(it);
+  let h=`<div class="card"><div class="verdict ${gt.v.k}"><span>${esc(gt.v.t)}</span><span style="font-weight:400">${esc(gt.v.d)}</span></div>
+   <div class="pad"><div style="font-weight:650;margin-bottom:4px">${esc(it.title)}</div>
+   <div class="fix" style="margin:0 0 8px"><b>Change:</b> ${esc(it.fix)}</div>
+   <div class="mute" style="font-size:12.5px">${esc(it.reason||'')}</div></div>`;
+  if(it.better!=null)h+=`<div class="cmp"><div><b style="color:var(--ok)">${it.better}</b><span>target docs better</span></div><div><b>${it.same}</b><span>unchanged</span></div><div><b style="color:var(--bad)">${it.worse}</b><span>target docs worse</span></div></div>`;
+  h+=`</div><div class="card" style="margin-top:14px"><h2>Gate checks</h2><div class="pad" style="padding-top:4px">`;
+  const ic={ok:'✓',bad:'✕',warn:'?',pend:'…'};
+  gt.checks.forEach(c=>h+=`<div class="gate"><span class="dot ${c.s}">${ic[c.s]}</span><div><b>${esc(c.t)}</b><div class="mute" style="font-size:12.5px">${c.d}</div></div></div>`);
+  h+=`</div></div><div class="card" style="margin-top:14px"><h2>Paired change per group <small>points, 95% CI</small></h2>${forest(it)}</div>`;
+  return h;
+}
+function forest(it){
+  const rows=D.groups.map(g=>({g,p:it.perGroup[g.id]})).filter(r=>r.p);
+  if(it.frozen)rows.push({g:{id:'_f',name:'Frozen test (overall)'},p:it.frozen});
+  let lo=Math.min(-S.margin-1,...rows.map(r=>r.p.lo)),hi=Math.max(2,...rows.map(r=>r.p.hi));
+  lo=Math.floor(lo-1);hi=Math.ceil(hi+1);const X=v=>((v-lo)/(hi-lo)*100).toFixed(2);
+  let h='<div class="forest">';
+  rows.forEach(({g,p})=>{const tg=g.id===it.target;const bad=p.lo<-S.margin;const col=tg?'var(--accent)':bad?'var(--bad)':'var(--mute)';
+    h+=`<div class="fr ${tg?'tg':''}"><div>${esc(g.name)}${tg?' ★':''}</div><div class="track"><div class="band" style="left:${X(lo)}%;width:${X(-S.margin)-X(lo)}%"></div><div class="zero" style="left:${X(0)}%"></div><div class="ci" style="left:${X(p.lo)}%;width:${X(p.hi)-X(p.lo)}%;background:${col}"></div><div class="pt" style="left:${X(p.d)}%;background:${col}"></div></div><div class="num mute">${sg(p.d)} (${sg(p.lo)}, ${sg(p.hi)})</div></div>`});
+  let ticks='';for(let v=Math.ceil(lo/2)*2;v<=hi;v+=2)ticks+=`<span style="left:${X(v)}%">${v}</span>`;
+  h+=`<div class="axis"><div></div><div>${ticks}</div><div></div></div></div><div class="legend">★ target group. Shaded zone is the regression margin: an interval whose low end reaches into it blocks acceptance.</div>`;
+  return h;
+}
+function dataView(){
+  const ex=JSON.stringify({run:{name:'...',updated:'...',noiseRuns:5},
+   groups:[{id:'twocol',name:'Multi-column layouts',n:480,devN:48,score:78.3,noise:1.1,fail:9.8,clusters:[{title:'Columns interleaved',count:33,hypothesis:'...',files:['a.pdf']}]}],
+   iterations:[{id:'it-7',title:'...',kind:'prompt',target:'twocol',fix:'...',reason:'...',better:34,worse:3,same:11,
+     perGroup:{twocol:{d:6.2,lo:4.1,hi:8.3},digital:{d:0.1,lo:-0.3,hi:0.5}},frozen:{d:0.9,lo:0.2,hi:1.6}}]},null,2);
+  return `<div class="drop" id="drop"><span>Drop a JSON file here, or choose one. It stays in your browser.</span><span><input type="file" id="file" accept=".json,application/json"> <button id="reset">Use sample data</button></span></div>
+   <div id="err" style="color:var(--bad);margin-bottom:10px"></div>
+   <div class="card"><h2>Expected format <small>scores and deltas in points (0–100); CI is paired, per-document</small></h2><pre>${esc(ex)}</pre>
+   <div class="pad mute" style="font-size:12.5px"><b>score</b>: current accepted pipeline on the dev set · <b>noise</b>: spread across baseline reruns · <b>perGroup.d / lo / hi</b>: mean paired difference and 95% interval per group, same documents before and after · <b>frozen</b>: null until the frozen test set has been run once. Verdicts are computed here from these numbers, using the target and margin above, so they change if you change the margin.</div></div>`;
+}
+/* ---------- wiring ---------- */
+function wire(){
+  document.querySelectorAll('tr.row').forEach(r=>r.onclick=()=>{S.sel=r.dataset.g;render()});
+  document.querySelectorAll('[data-it]').forEach(e=>e.onclick=ev=>{S.it=e.dataset.it;S.tab='iters';render()});
+  const f=$('file');if(f){f.onchange=()=>f.files[0]&&readFile(f.files[0]);$('reset').onclick=()=>{D=SAMPLE;isSample=true;S.sel=null;S.it=null;S.tab='groups';render()};
+    const d=$('drop');['dragover','dragenter'].forEach(t=>d.addEventListener(t,e=>{e.preventDefault();d.classList.add('over')}));
+    ['dragleave','drop'].forEach(t=>d.addEventListener(t,e=>{e.preventDefault();d.classList.remove('over')}));
+    d.addEventListener('drop',e=>{const x=e.dataTransfer.files[0];if(x)readFile(x)})}
+}
+function readFile(file){
+  const r=new FileReader();r.onload=()=>{try{
+    const j=JSON.parse(r.result);
+    if(!Array.isArray(j.groups)||!Array.isArray(j.iterations))throw new Error('Needs "groups" and "iterations" arrays.');
+    j.groups.forEach(g=>{g.clusters=g.clusters||[];g.noise=g.noise||0;g.fail=g.fail||0;g.n=g.n||0});
+    j.iterations.forEach(i=>{i.perGroup=i.perGroup||{};if(!i.perGroup[i.target])throw new Error('Iteration '+i.id+' has no perGroup entry for its target "'+i.target+'".')});
+    D=j;isSample=false;S.sel=null;S.it=null;S.tab='groups';render();
+  }catch(e){const x=$('err');if(x)x.textContent='Could not load: '+e.message}};
+  r.readAsText(file);
+}
+$('tabG').onclick=()=>{S.tab='groups';render()};$('tabI').onclick=()=>{S.tab='iters';render()};$('tabD').onclick=()=>{S.tab='data';render()};
+$('target').oninput=e=>{S.target=+e.target.value||0;render()};
+$('margin').oninput=e=>{S.margin=Math.max(0,+e.target.value||0);render()};
+function boot(){$('target').value=S.target;$('margin').value=S.margin;render()}
+if(hot&&hot.ready){hot.ready(d=>{if(d&&d.S)Object.assign(S,d.S);boot()})}else boot();
+</script>
+</body>
+</html>

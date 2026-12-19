@@ -15,7 +15,7 @@ from temporalio import activity
 ROOT = Path(__file__).resolve().parent.parent
 TODO = ROOT / "table-extraction" / "table-pages-todo.json"
 OUT = ROOT / "table-extraction" / "colab-md"
-BUCKET = Path("/private/tmp/claude-501/s/410233268277/scratchpad/opt3/bucket.txt").read_text().strip()
+BUCKET = os.environ.get("GCS_BUCKET", "")
 import threading
 
 PDFIUM = threading.Lock()      # PDFium is not thread-safe and the activities run as threads of one process

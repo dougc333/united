@@ -1,11 +1,9 @@
-# Python 3.12. Versions are the ones the scripts were run with. Build the venv with bin/setup-venv.sh.
-# MinerU (optional engine) lives in its own environment: `uv tool install mineru` provides `mineru-kit`.
-pymupdf==2.2             # PyMuPDF table detection, page rendering, page_html
-pymupdf-layout==2.2      # Bundled ML page layout analysis
-pymupdf4llm==2.2         # Layout-aware PDF extraction
-docling==2.126.0         # Docling layout + TableFormer
-fastapi==0.150.0         # table-review server, temporal/api.py
-uvicorn==0.53.0
-temporalio==1.32.0       # workflows, workers, MCP client
-mcp==2.3.0               # src/mcp_server.py, temporal/mcp_server.py
-pillow==12.3.0
+# Python 3.12. Build .venv-united with bin/setup-venv.sh.
+pymupdf==2.2             # PDF parsing, rendering, geometry, dedup, rsi/
+docling==2.126.0         # Docling layout + TableFormer (pulls docling-core)
+pypdfium2==5.15.2        # PDF page rendering (temporal/html_activities.py, colab/)
+requests==2.34.2         # HTTP client (temporal/gpu_activities.py, html_activities.py, docling-serve)
+fastapi==0.150.0         # temporal/api.py
+uvicorn==0.53.0          # temporal/api.py
+temporalio==1.32.0       # temporal/ workflows, workers, api.py
+pillow==12.3.0           # image handling (aws/pipeline.py)
