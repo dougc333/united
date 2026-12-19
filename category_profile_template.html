@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corpus category profile</title>
+<style>
+:root{--bg:#f6f6f3;--panel:#fff;--ink:#1c1c1a;--mute:#6b6b66;--line:#e3e2dc;--soft:#f0efe9;--bad:#c0392b;--accent:#2b5fb3;--infobg:#e4ecf9;--warnbg:#fbf0d9;--warn:#a96a00}
+@media (prefers-color-scheme:dark){:root{--bg:#161614;--panel:#1f1f1c;--ink:#ecebe6;--mute:#9a9992;--line:#34332e;--soft:#2a2925;--bad:#ef7a6b;--accent:#7fa8ee;--infobg:#17243a;--warnbg:#33290f;--warn:#e0a63c}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,sans-serif}
+header{padding:18px 24px 6px}h1{font-size:19px;margin:0}.sub{color:var(--mute);font-size:12.5px;margin-top:3px}
+main{padding:10px 24px 60px;max-width:1300px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:10px 0 16px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}.kpi b{display:block;font-size:24px}.kpi span{color:var(--mute);font-size:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:16px}
+.card h2{font-size:13px;margin:0;padding:11px 14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.card h2 small{font-weight:400;color:var(--mute)}
+table{width:100%;border-collapse:collapse}th{font-size:11.5px;text-align:left;color:var(--mute);padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:middle}tr:last-child td{border-bottom:0}
+tr.row{cursor:pointer}tr.row:hover td{background:var(--soft)}tr.sel td{background:var(--infobg)}tr.pd td:first-child{border-left:3px solid var(--bad)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.mute{color:var(--mute)}
+.bar{height:8px;background:var(--soft);border-radius:4px;min-width:110px;position:relative}.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;background:var(--accent)}.pd .bar i{background:var(--bad)}
+.ctl{display:flex;gap:14px;align-items:center;font-size:12.5px;font-weight:400;color:var(--mute)}
+input[type=number],input[type=search]{padding:4px 7px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink);font:inherit}input[type=number]{width:64px}
+.note{background:var(--warnbg);color:var(--warn);padding:9px 14px;font-size:12.5px}
+.path{font:11.5px ui-monospace,Menlo,monospace;word-break:break-all}.scroll{max-height:420px;overflow:auto}
+.chip{display:inline-block;font-size:11px;padding:1px 7px;border-radius:99px;background:var(--soft);color:var(--mute)}
+</style>
+</head>
+<body>
+<header><h1>Corpus category profile</h1>
+<div class="sub">Built from <code>group-*/files.csv</code>. Read-only: no PDFs are moved. Provider directories are one category, merged across their four layout groups.</div></header>
+<main>
+<div class="kpis" id="kpis"></div>
+<div class="card"><h2>Categories <span class="ctl"><label>Cap pages per document at <input type="number" id="cap" value="0" min="0"> <span>(0 = no cap)</span></label></span></h2>
+<div id="catNote"></div><div style="overflow:auto"><table id="cats"></table></div></div>
+<div class="card"><h2><span id="dtitle">Documents</span><span class="ctl"><input type="search" id="q" placeholder="filter path"></span></h2><div class="scroll"><table id="docs"></table></div></div>
+<div class="card"><h2>Provider-directory membership to review <small>path says directory vs. group says directory</small></h2><div class="scroll"><table id="rev"></table></div></div>
+</main>
+<script>
+const DATA=__DATA__;
+const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const S={sel:'provider-directory',cap:0,sort:'n'};
+const fmt=n=>n.toLocaleString();
+const med=a=>{const s=[...a].sort((x,y)=>x-y);return s[Math.floor(s.length/2)]||0};
+function eff(n){return S.cap>0?Math.min(n,S.cap):n}
+function cats(){const m={};DATA.docs.forEach(d=>{const c=m[d.c]||(m[d.c]={c:d.c,docs:0,pages:0,eff:0,list:[],lay:{}});c.docs++;c.pages+=d.n;c.eff+=eff(d.n);c.list.push(d.n);c.lay[d.l]=(c.lay[d.l]||0)+1});return Object.values(m)}
+function render(){
+  const cs=cats().sort((a,b)=>b.eff-a.eff),T=cs.reduce((a,c)=>a+c.eff,0),TD=DATA.docs.length,TP=cs.reduce((a,c)=>a+c.pages,0);
+  const pd=cs.find(c=>c.c==='provider-directory');
+  $('kpis').innerHTML=`<div class="kpi"><b>${fmt(TD)}</b><span>documents</span></div><div class="kpi"><b>${fmt(T)}</b><span>${S.cap?('pages after '+S.cap+'-page cap (of '+fmt(TP)+')'):'pages'}</span></div>
+   <div class="kpi"><b style="color:var(--bad)">${pd?Math.round(pd.eff/T*100):0}%</b><span>of pages are provider directories (${pd?pd.docs:0} docs, ${pd?Math.round(pd.docs/TD*100):0}% of docs)</span></div><div class="kpi"><b>${cs.length}</b><span>document categories</span></div>`;
+  $('catNote').innerHTML=S.cap?'':'<div class="note">Without a cap, a few directory documents of thousands of pages dominate page-level counts. Try a cap of 20.</div>';
+  let h='<tr><th>Category</th><th class="num">Docs</th><th class="num">Pages</th><th>Share of pages</th><th class="num">Median pp</th><th class="num">Largest doc</th><th>Layout groups</th></tr>';
+  cs.forEach(c=>{const l=c.list;h+=`<tr class="row ${c.c===S.sel?'sel':''} ${c.c==='provider-directory'?'pd':''}" data-c="${esc(c.c)}"><td><b>${esc(c.c)}</b></td><td class="num">${fmt(c.docs)}</td><td class="num">${fmt(c.eff)}</td>
+   <td><div style="display:flex;gap:8px;align-items:center"><div class="bar" style="flex:1"><i style="width:${c.eff/T*100}%"></i></div><span class="num" style="min-width:34px">${(c.eff/T*100).toFixed(1)}%</span></div></td>
+   <td class="num">${med(l)}</td><td class="num">${fmt(Math.max(...l))}</td><td>${Object.entries(c.lay).map(([k,v])=>`<span class="chip">${esc(k)} ${v}</span>`).join(' ')}</td></tr>`});
+  $('cats').innerHTML=h;
+  const q=$('q').value.toLowerCase();
+  const ds=DATA.docs.filter(d=>d.c===S.sel&&d.p.toLowerCase().includes(q)).sort((a,b)=>b.n-a.n);
+  $('dtitle').textContent=`Documents in "${S.sel}" (${ds.length})`;
+  $('docs').innerHTML='<tr><th class="num">Pages</th><th>Group</th><th>Layout</th><th>Path</th></tr>'+ds.slice(0,500).map(d=>`<tr><td class="num">${fmt(d.n)}</td><td>${d.g}</td><td class="mute">${esc(d.l)}</td><td class="path">${esc(d.p)}</td></tr>`).join('')+(ds.length>500?`<tr><td colspan="4" class="mute">Showing first 500. Filter to narrow.</td></tr>`:'');
+  const R=DATA.review;
+  $('rev').innerHTML=`<tr><th colspan="4" class="mute">Path looks like a directory but not in a provider-directory group (${R.path_only.length})</th></tr>`+R.path_only.map(r=>`<tr><td class="num">${r.n??'-'}</td><td colspan="2" class="mute">${esc(r.c)}</td><td class="path">${esc(r.p)}</td></tr>`).join('')+
+   `<tr><th colspan="4" class="mute">In a provider-directory group but path does not say so (${R.group_only.length})</th></tr>`+R.group_only.map(r=>`<tr><td class="num">${r.n}</td><td colspan="2" class="mute">${esc(r.c)}</td><td class="path">${esc(r.p)}</td></tr>`).join('');
+  document.querySelectorAll('tr.row').forEach(r=>r.onclick=()=>{S.sel=r.dataset.c;render()});
+}
+$('cap').oninput=e=>{S.cap=Math.max(0,+e.target.value||0);render()};$('q').oninput=render;render();
+</script>
+</body>
+</html>

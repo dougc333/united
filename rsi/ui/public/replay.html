@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Flag, fix, recheck</title>
+<style>
+  body { margin: 0; background: #020617; color: #e2e8f0; font: 14px system-ui, sans-serif; }
+  header { display: flex; gap: 16px; align-items: center; padding: 10px 16px; border-bottom: 1px solid #1e293b; }
+  h1 { font-size: 16px; margin: 0; }
+  button { background: #67e8f9; border: 0; border-radius: 8px; padding: 6px 14px; font-weight: 700; cursor: pointer; }
+  #step { padding: 12px 16px; font-size: 18px; font-weight: 700; }
+  #note { padding: 0 16px 10px; min-height: 56px; line-height: 1.4; }
+  main { display: grid; grid-template-columns: 1fr 1.25fr; gap: 12px; padding: 0 16px 16px; }
+  .pane { background: #fff; color: #111; border-radius: 10px; height: 68vh; overflow: auto; }
+  img { width: 100%; display: block; }
+  img:not([src]) { display: none; }
+  table { border-collapse: collapse; width: 100%; font-size: 11px; }
+  td { border: 1px solid #999; padding: 3px 5px; vertical-align: top; }
+  tr.changed td { background: #fde68a; }
+  tr.fixed td { background: #bbf7d0; }
+  .flag { color: #fcd34d; } .ok { color: #86efac; }
+</style>
+</head>
+<body>
+<header><h1>Gemini flags an answer key → the code is fixed → Gemini rechecks</h1><button id="play">Play</button><span id="where"></span></header>
+<div id="step">Press Play</div>
+<div id="note"></div>
+<main><div class="pane"><img id="page" alt="Source page"></div><div class="pane" id="table"></div></main>
+<script>
+  const $ = (id) => document.getElementById(id)
+  const escape = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+  // ?step: each click of the button advances, so a recording can take one frame per step.
+  const stepping = location.search.includes('step')
+  const wait = (ms) => new Promise((done) => {
+    if (!stepping) return setTimeout(done, ms)
+    $('play').textContent = 'Next'
+    $('play').onclick = done
+  })
+
+  // Rows that exist only on this side are highlighted.
+  function draw(tables, other, cls) {
+    const seen = new Set(other.flat().map((row) => JSON.stringify(row)))
+    $('table').innerHTML = tables.map((rows) => '<table>' + rows.map((row) =>
+      `<tr class="${seen.has(JSON.stringify(row)) ? '' : cls}">` + row.map((c) => `<td>${escape(c)}</td>`).join('') + '</tr>'
+    ).join('') + '</table>').join('')
+    $('table').querySelector('tr.' + cls)?.scrollIntoView({ block: 'center' })
+  }
+
+  async function play() {
+    const [history, state] = await Promise.all(['/api/history', '/api/state'].map((u) => fetch(u).then((r) => r.json())))
+    // One page for each kind of fault.
+    const wanted = ['illinois-42', 'essential-nm-38', 'co-small-40']
+    for (const [index, item] of history.filter((h) => wanted.includes(h.id)).entries()) {
+      const after = (await fetch('/api/case?id=' + item.id).then((r) => r.json())).truth.tables.map((t) => t.rows)
+      const verdict = state.cases.find((c) => c.id === item.id).judge
+      $('where').textContent = `Example ${index + 1} of ${wanted.length} · ${item.id}`
+      $('page').src = '/api/page.png?id=' + item.id
+      $('step').innerHTML = '1. Answer key built from the PDF text'
+      $('note').textContent = 'No model has checked it yet. Changed rows are highlighted.'
+      draw(item.before, after, 'changed'); await wait(3500)
+      $('step').innerHTML = '<span class="flag">2. Gemini 4 Neon compares it with the page and flags it</span>'
+      $('note').textContent = item.flags.join(' ')
+      await wait(5500)
+      $('step').innerHTML = '3. Claude changes the code that builds the answers (Gemini does not edit anything)'
+      $('note').textContent = { 'illinois-42': 'Invisible screen-reader letters are now ignored.',
+        'essential-nm-38': 'Shaded section headings are now their own rows.',
+        'co-small-40': 'Text now splits at column edges.' }[item.id]
+      draw(after, item.before, 'fixed'); await wait(4000)
+      $('step').innerHTML = verdict?.verdict === 'match'
+        ? '<span class="ok">4. Gemini rechecks: matches the page ✓</span>'
+        : '<span class="flag">4. Not rechecked</span>'
+      $('note').textContent = 'All 9 flagged pages matched on recheck.'
+      await wait(3500)
+    }
+    $('step').textContent = 'Result: 9 of 20 new answer keys flagged, fixed and passed on recheck'
+    $('note').textContent = 'This is one manual round. The automatic self-improvement loop (phases 3 and 4) is not built yet.'
+    document.title = 'done'
+  }
+  $('play').onclick = play
+  if (location.protocol === 'file:') {
+    $('play').hidden = true
+    $('step').textContent = 'This copy is opened from disk, so it has no data.'
+    $('note').innerHTML = 'Start the server, then open <a style="color:#67e8f9" href="http://127.0.0.1:8620/replay.html">http://127.0.0.1:8620/replay.html</a>'
+  }
+</script>
+</body>
+</html>

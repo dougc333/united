@@ -58,3 +58,17 @@ Exact matches only; a changed word breaks the shingle hash, and tables match onl
 
 MCP tools: `start_dedup(groups, limit, force, across_groups, out)`, `check_dedup`, `pause_dedup`, `resume_dedup`.
 Standalone: `bin/py src/dedup/dedup_pdfs.py --groups 21,30`.
+
+## GPU jobs off this machine (RunPod pods, Colab runtimes)
+
+`temporal/gpu_workflow.py`, `gpu_activities.py`, `gpu_worker.py`, task queue `united-gpu` (worker: `bin/py temporal/gpu_worker.py`).
+Both workflows watch a progress JSON the job keeps writing (`{"done","total","errors","finished"}` at a `gs://`, `http(s)://` or local path).
+
+- `RunPodJobWorkflow`: creates a pod through the RunPod REST API (`RUNPOD_API_KEY` in the worker's environment), polls progress, and **always terminates the pod** when the job
+  finishes, stalls (`stall_minutes`), never starts (`start_timeout_minutes`), exceeds `max_usd` / `max_hours`, is stopped (signal `stop`) or is cancelled. The pod is named after the workflow id so a create
+  whose response was lost is still found and deleted. Start: `bin/py temporal/gpu_worker.py runpod <progress_uri> <image> [max_usd]`.
+- `ColabJobWorkflow`: Colab has no API to start or stop a runtime, so this only watches one you start. `state.commands` holds the command to paste in the Colab terminal; the final state reminds you to disconnect.
+  Start: `bin/py temporal/gpu_worker.py colab <progress_uri> gs://bucket`.
+
+Tests: `bin/py -W ignore -m unittest tests.test_gpu_workflows` (local dev server via the `temporal` CLI, fake activities, no cloud account).
+The RunPod request/response field names have not been run against a live account.

@@ -23,28 +23,28 @@ def _atomic_write_json(path: Path, payload: object, indent: int | None = None) -
 
 @activity.defn
 def dedup_plan(groups: list[str], limit: int, per_chunk: int, max_bytes: int) -> list[dict]:
-    """Split each group's PDFs into size-bounded chunks, largest files first."""
-    import dedup
+    """Split PDFs under pdfs/ into size-bounded chunks, largest files first."""
+    all_pdfs = sorted(str(p.relative_to(ROOT)) for p in (ROOT / "pdfs").rglob("*.pdf"))
+    if groups:
+        prefixes = tuple(groups)
+        all_pdfs = [p for p in all_pdfs if any(tok in p for tok in prefixes)]
+    if limit:
+        all_pdfs = all_pdfs[:limit]
 
-    group_nums = groups or sorted(p.name.split("-")[1] for p in ROOT.glob("group-*") if (p / "files.txt").exists())
-    plan = []
-    for num in group_nums:
-        name, paths = dedup.group_paths(num, limit or None)
-        sized = sorted(
-            ((p, (ROOT / p).stat().st_size if (ROOT / p).exists() else 0) for p in paths),
-            key=lambda item: -item[1],
-        )
-        chunks, batch, batch_bytes = [], [], 0
-        for path, size in sized:
-            if batch and (len(batch) >= per_chunk or batch_bytes + size > max_bytes):
-                chunks.append(batch)
-                batch, batch_bytes = [], 0
-            batch.append(path)
-            batch_bytes += size
-        if batch:
+    sized = sorted(
+        ((p, (ROOT / p).stat().st_size if (ROOT / p).exists() else 0) for p in all_pdfs),
+        key=lambda item: -item[1],
+    )
+    chunks, batch, batch_bytes = [], [], 0
+    for path, size in sized:
+        if batch and (len(batch) >= per_chunk or batch_bytes + size > max_bytes):
             chunks.append(batch)
-        plan.append({"group": name, "chunks": [{"name": f"c{i:03d}", "paths": c} for i, c in enumerate(chunks)]})
-    return plan
+            batch, batch_bytes = [], 0
+        batch.append(path)
+        batch_bytes += size
+    if batch:
+        chunks.append(batch)
+    return [{"group": "pdfs", "chunks": [{"name": f"c{i:03d}", "paths": c} for i, c in enumerate(chunks)]}]
 
 
 @activity.defn
