@@ -1,0 +1,1279 @@
+{
+  "generated_at": "2026-12-19T11:16:45+00:00",
+  "db_path": "dedup/page_dedup.db",
+  "total_docs": 4429,
+  "total_pages": 544590,
+  "pages_by_kind": {
+    "blank": 259,
+    "boilerplate_blank": 847,
+    "image_only": 5453,
+    "text": 538031
+  },
+  "exact_doc_duplicate_groups": 98,
+  "exact_doc_duplicates_removable": 102,
+  "duplicate_page_clusters": 28296,
+  "pages_in_clusters": 120309,
+  "redundant_pages_removable": 92013,
+  "redundant_pages_cross_doc": 90738,
+  "redundant_text_pages": 87715,
+  "redundant_image_pages": 3452,
+  "unique_extractable_pages": 452318,
+  "exact_doc_groups": [
+    {
+      "doc_hash": "7b1ac75e07a8aa3e7e77078b",
+      "page_count": 34,
+      "size": 3,
+      "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/CO-Small-Grp-Medical-PDL-Eff-Sept2026.pdf",
+      "members": [
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/CO-Small-Grp-Medical-PDL-Eff-Sept2026.pdf",
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/mdl/CA_Medical_PDL_20260828.pdf",
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/mdl/NM_Medical_PDL_20260828.pdf"
+      ]
+    },
+    {
+      "doc_hash": "d6c535805540ac87abc67d6f",
+      "page_count": 2,
+      "size": 3,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/WA-BHSO-Advance-Directives-EN.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/WA-BHSO-Advance-Directives-EN.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/WA-IMC-Advance-Directives-EN.pdf",
+        "pdfs/www.uhc.com/communityplan/content/dam/uhccp/plandocuments/misc/WA-IMC-Advance-Directives-EN-bf469f55a7.pdf"
+      ]
+    },
+    {
+      "doc_hash": "3fd189dc564dee5654abdceb",
+      "page_count": 2,
+      "size": 3,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/WA-BHSO-Advance-Directives-ES.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/WA-BHSO-Advance-Directives-ES.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/WA-IMC-Advance-Directives-ES.pdf",
+        "pdfs/www.uhc.com/communityplan/content/dam/uhccp/plandocuments/misc/WA-IMC-Advance-Directives-ES-bf469f55a7.pdf"
+      ]
+    },
+    {
+      "doc_hash": "262e4bef07a4f856123a2f78",
+      "page_count": 1,
+      "size": 3,
+      "canonical": "pdfs/www.uhc.com/communityplan/online_documents/ovation/pdf/mapd/en/2026/Deletions_MCORE_2026.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/online_documents/ovation/pdf/mapd/en/2026/Deletions_MCORE_2026.pdf",
+        "pdfs/www.uhc.com/communityplan/online_documents/ovation/pdf/mapd/en/2026/Deletions_MOHIO_2026.pdf",
+        "pdfs/www.uhc.com/medicare/online_documents/ovation/pdf/mapd/en/2026/Deletions_MCORE_2026.pdf"
+      ]
+    },
+    {
+      "doc_hash": "f9d8f5c286652373ad529390",
+      "page_count": 2556,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-King.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-King.pdf",
+        "pdfs/www.uhc.com/communityplan/content/dam/communityplan/plandocuments/providerdirectory/WA-Provider-Directory-King.pdf"
+      ]
+    },
+    {
+      "doc_hash": "c17509db276fb8f5711e63c2",
+      "page_count": 580,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-Thurston-Mason.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-Thurston-Mason.pdf",
+        "pdfs/www.uhc.com/communityplan/content/dam/communityplan/plandocuments/providerdirectory/WA-Provider-Directory-Thurston-Mason.pdf"
+      ]
+    },
+    {
+      "doc_hash": "ef429b4ad64f30fba8406c02",
+      "page_count": 350,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/online_documents/ovation/pdf/mapd/en/2026/Prior_Auth_MCORE_2026.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/online_documents/ovation/pdf/mapd/en/2026/Prior_Auth_MCORE_2026.pdf",
+        "pdfs/www.uhc.com/medicare/online_documents/ovation/pdf/mapd/en/2026/Prior_Auth_MCORE_2026.pdf"
+      ]
+    },
+    {
+      "doc_hash": "1066b95d8892b51825286fc7",
+      "page_count": 308,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-SW-of-Pierce.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-SW-of-Pierce.pdf",
+        "pdfs/www.uhc.com/communityplan/content/dam/communityplan/plandocuments/providerdirectory/WA-Provider-Directory-SW-of-Pierce.pdf"
+      ]
+    },
+    {
+      "doc_hash": "0bd59e938416582f2d8664e6",
+      "page_count": 237,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/new-mexico/NM-Medicaid-PDL-bf469f55a7.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/new-mexico/NM-Medicaid-PDL-bf469f55a7.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/new-mexico/NM-Medicaid-PDL.pdf"
+      ]
+    },
+    {
+      "doc_hash": "0b46b07394cead6d10fefe1e",
+      "page_count": 72,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/KY-Medicaid-Handbook-EN-bf469f55a7.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/KY-Medicaid-Handbook-EN-bf469f55a7.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/KY-Medicaid-Handbook-EN.pdf"
+      ]
+    },
+    {
+      "doc_hash": "f12655848a8a6a0c5b9bf61f",
+      "page_count": 72,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/KY-Medicaid-Handbook-ES-bf469f55a7.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/KY-Medicaid-Handbook-ES-bf469f55a7.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/es/KY-Medicaid-Handbook-ES.pdf"
+      ]
+    },
+    {
+      "doc_hash": "7d8328b11cbbfcde6453f531",
+      "page_count": 68,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-MA-EG-H2226-001-000-EN.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-MA-EG-H2226-001-000-EN.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-MA-EG-H2226-003-000-EN.pdf"
+      ]
+    },
+    {
+      "doc_hash": "97eec93a597bbd7fa8b5b520",
+      "page_count": 68,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-MA-EG-H2226-001-000-ES.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-MA-EG-H2226-001-000-ES.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-MA-EG-H2226-003-000-ES.pdf"
+      ]
+    },
+    {
+      "doc_hash": "332365f5f8c8db0dc41408e1",
+      "page_count": 52,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-MA-EG-H4610-001-000-EN.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-MA-EG-H4610-001-000-EN.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-MA-EG-H4610-002-000-EN.pdf"
+      ]
+    },
+    {
+      "doc_hash": "ca79588ea301a666d6df921e",
+      "page_count": 52,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-MA-EG-H4610-001-000-ES.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-MA-EG-H4610-001-000-ES.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-MA-EG-H4610-002-000-ES.pdf"
+      ]
+    },
+    {
+      "doc_hash": "d49c0557f20cf2ac7c884ee3",
+      "page_count": 27,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI-Medicaid-ANOC-EN.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI-Medicaid-ANOC-EN.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI-Medicaid-ANOC-ES.PDF"
+      ]
+    },
+    {
+      "doc_hash": "13005b6d306b7cfed70a4f12",
+      "page_count": 22,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-PRIME-RAE-CHP-Quality-Improvement-Report.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-PRIME-RAE-CHP-Quality-Improvement-Report.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO/CO-RAE-Annual-Quality-Report.pdf"
+      ]
+    },
+    {
+      "doc_hash": "a3d0d55a1aa8422142732650",
+      "page_count": 20,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Adults-ES-bf469f55a7.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Adults-ES-bf469f55a7.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Adults-ES.pdf"
+      ]
+    },
+    {
+      "doc_hash": "86dff136fd51b29820ae8c44",
+      "page_count": 18,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/ms-member-information/MS-Advance-Directive-bf469f55a7.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/ms-member-information/MS-Advance-Directive-bf469f55a7.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/ms-member-information/MS-Advance-Directive.pdf"
+      ]
+    },
+    {
+      "doc_hash": "71184579673080878c35afba",
+      "page_count": 16,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/images/grandparents-day/_Grandfamilies-Guide-bf469f55a7.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/images/grandparents-day/_Grandfamilies-Guide-bf469f55a7.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/images/grandparents-day/_Grandfamilies-Guide.pdf"
+      ]
+    },
+    {
+      "doc_hash": "1045a23e2843668c88090d11",
+      "page_count": 16,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Children-ES-bf469f55a7.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Children-ES-bf469f55a7.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Children-ES.pdf"
+      ]
+    },
+    {
+      "doc_hash": "59e68b332e77ca92ca220468",
+      "page_count": 14,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/fall/MD-Medicaid-Newsletter-Fall-2025-EN.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/fall/MD-Medicaid-Newsletter-Fall-2025-EN.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/fall/MD-Medicaid-Newsletter-Fall-2025-ES.pdf"
+      ]
+    },
+    {
+      "doc_hash": "c1868ad31649109328792ab0",
+      "page_count": 13,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/faq/Florida-English-Medicaid.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/faq/Florida-English-Medicaid.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/glossary/Florida-English-Medicaid-2007-1.pdf"
+      ]
+    },
+    {
+      "doc_hash": "d720a5f5f45204461f9ed842",
+      "page_count": 12,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/online_documents/ovation/pdf/mapd/en/2026/Step_Therapy_MCORE_2026.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/online_documents/ovation/pdf/mapd/en/2026/Step_Therapy_MCORE_2026.pdf",
+        "pdfs/www.uhc.com/medicare/online_documents/ovation/pdf/mapd/en/2026/Step_Therapy_MCORE_2026.pdf"
+      ]
+    },
+    {
+      "doc_hash": "fcbcf0c3c45e89a1b5294dbd",
+      "page_count": 10,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-50100100-EPO-ZD-25-SILVER-NS-INN-DEP-25-Calendar-Year-2025.pdf",
+      "members": [
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-50100100-EPO-ZD-25-SILVER-NS-INN-DEP-25-Calendar-Year-2025.pdf",
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-50100100-EPO-ZD-25-SILVER-NS-INN-DEP-25-Policy-Year-2025.pdf"
+      ]
+    },
+    {
+      "doc_hash": "a89a9686a0aebe5120dbdf17",
+      "page_count": 10,
+      "size": 2,
+      "canonical": "pdfs/www.uhceservices.com/content/dam/bne-portal/eep/UHC%20Welcome%20-%20without%20Rx%20(ASO).pdf",
+      "members": [
+        "pdfs/www.uhceservices.com/content/dam/bne-portal/eep/UHC%20Welcome%20-%20without%20Rx%20(ASO).pdf",
+        "pdfs/www.uhceservices.com/content/dam/bne-portal/eep/UHC%20Welcome%20-%20without%20Rx%20(Fully%20Insured).pdf"
+      ]
+    },
+    {
+      "doc_hash": "abb109335e742cdb8914a3ea",
+      "page_count": 9,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/MI_Medicaid_DentalGuide-bf469f55a7.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/MI_Medicaid_DentalGuide-bf469f55a7.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/MI_Medicaid_DentalGuide.pdf"
+      ]
+    },
+    {
+      "doc_hash": "48abab6cc2cc3b49f4d3d4de",
+      "page_count": 8,
+      "size": 2,
+      "canonical": "pdfs/healthactioncouncil.org/media/1hcai1ig/2024_white_paper.pdf",
+      "members": [
+        "pdfs/healthactioncouncil.org/media/1hcai1ig/2024_white_paper.pdf",
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/EI242957100_HAC_White-Paper_lr.pdf"
+      ]
+    },
+    {
+      "doc_hash": "b11a224479345ef21fd62dea",
+      "page_count": 8,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/AMC-026-KS_CAID-ENG.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/AMC-026-KS_CAID-ENG.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/AMC-026-KS_CAID-SP.pdf"
+      ]
+    },
+    {
+      "doc_hash": "7b83b1e7654dc9f2a3ae6e7f",
+      "page_count": 8,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Children-EN-bf469f55a7.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Children-EN-bf469f55a7.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Children-EN.pdf"
+      ]
+    },
+    {
+      "doc_hash": "1f0f62a615395548382d5c2a",
+      "page_count": 8,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2021/spring/KS-CHIP-Newsletter-Spring-2021-EN.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2021/spring/KS-CHIP-Newsletter-Spring-2021-EN.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2021/spring/KS-Senior-Newsletter-Spring-2021-EN.pdf"
+      ]
+    },
+    {
+      "doc_hash": "7338113ce3e7960e95a71af8",
+      "page_count": 8,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2021/spring/KS-CHIP-Newsletter-Spring-2021-ES.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2021/spring/KS-CHIP-Newsletter-Spring-2021-ES.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2021/spring/KS-Senior-Newsletter-Spring-2021-ES.pdf"
+      ]
+    },
+    {
+      "doc_hash": "e751ccd7db7387aaee69822f",
+      "page_count": 8,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/dental_product_portfolio_overview_brochure.pdf",
+      "members": [
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/dental_product_portfolio_overview_brochure.pdf",
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/PDF/dental_product_portfolio_overview_brochure.pdf"
+      ]
+    },
+    {
+      "doc_hash": "5d363ea9de5bae3e5738588b",
+      "page_count": 8,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/conversation-starters-print.pdf",
+      "members": [
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/conversation-starters-print.pdf",
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/conversation-starters.pdf"
+      ]
+    },
+    {
+      "doc_hash": "01b3c3ee91c7175dcdba82d8",
+      "page_count": 7,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/ms-member-information/MS-Advance-Health-Care-Directive-bf469f55a7.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/ms-member-information/MS-Advance-Health-Care-Directive-bf469f55a7.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/ms-member-information/MS-Advance-Health-Care-Directive.pdf"
+      ]
+    },
+    {
+      "doc_hash": "90e2cc53503f699ea7379b21",
+      "page_count": 7,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/FRDM-NG-1525100-EPO-26-PLATINUM-NS-INN-DEP-25-Calendar-Year-2026.pdf",
+      "members": [
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/FRDM-NG-1525100-EPO-26-PLATINUM-NS-INN-DEP-25-Calendar-Year-2026.pdf",
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/FRDM-NG-1525100-EPO-26-PLATINUM-NS-INN-DEP-25-Policy-Year-2026.pdf"
+      ]
+    },
+    {
+      "doc_hash": "97617de71bb5035b30ca4f9b",
+      "page_count": 7,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-50100100-EPO-ZD-26-SILVER-NS-INN-DEP-25-Calendar-Year-2026.pdf",
+      "members": [
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-50100100-EPO-ZD-26-SILVER-NS-INN-DEP-25-Calendar-Year-2026.pdf",
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-50100100-EPO-ZD-26-SILVER-NS-INN-DEP-25-Policy-Year-2026.pdf"
+      ]
+    },
+    {
+      "doc_hash": "23deda823e055d410bda528d",
+      "page_count": 6,
+      "size": 2,
+      "canonical": "pdfs/www.aarpmedicareplans.com/content/dam/shared/documents/Disenrollment_Form_PFFS.pdf",
+      "members": [
+        "pdfs/www.aarpmedicareplans.com/content/dam/shared/documents/Disenrollment_Form_PFFS.pdf",
+        "pdfs/www.uhc.com/medicare/content/dam/shared/documents/Disenrollment_Form_PFFS.pdf"
+      ]
+    },
+    {
+      "doc_hash": "ac94291fa54b8a62eb7aeb92",
+      "page_count": 6,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/disenrollment-information/Disenrollment_Form_MAPD.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/disenrollment-information/Disenrollment_Form_MAPD.pdf",
+        "pdfs/www.uhc.com/medicare/content/dam/shared/documents/Disenrollment_Form_MAPD.pdf"
+      ]
+    },
+    {
+      "doc_hash": "18993335c6103baab6ad8cb3",
+      "page_count": 6,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Adults-EN-bf469f55a7.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Adults-EN-bf469f55a7.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/KY-Advance-Directives-Adults-EN.pdf"
+      ]
+    },
+    {
+      "doc_hash": "9fee2f9eb8a79cf5e7009b64",
+      "page_count": 6,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2019/spring/KS-Medicaid-Newsletter-Spring-2019-EN.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2019/spring/KS-Medicaid-Newsletter-Spring-2019-EN.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2019/spring/KS-Senior-Newsletter-Spring-2019-EN.pdf"
+      ]
+    },
+    {
+      "doc_hash": "ee44c70b6588f5ecc7a36a6e",
+      "page_count": 6,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2019/spring/KS-Medicaid-Newsletter-Spring-2019-ES.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2019/spring/KS-Medicaid-Newsletter-Spring-2019-ES.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2019/spring/KS-Senior-Newsletter-Spring-2019-ES.pdf"
+      ]
+    },
+    {
+      "doc_hash": "37106e2bf8f1df1466811a70",
+      "page_count": 6,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/NY-Medicaid-Newsletter-Summer-2024-CHI.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/NY-Medicaid-Newsletter-Summer-2024-CHI.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/summer/NY-Medicaid-Newsletter-Summer-2024-RU.pdf"
+      ]
+    },
+    {
+      "doc_hash": "09b99b966d326a9c863422b9",
+      "page_count": 5,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/medication-authorization-forms/Medicare_PartD_Coverage_Determination_Request_Form.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/medication-authorization-forms/Medicare_PartD_Coverage_Determination_Request_Form.pdf",
+        "pdfs/www.uhc.com/medicare/content/dam/shared/documents/Medicare_PartD_Coverage_Determination_Request_Form.pdf"
+      ]
+    },
+    {
+      "doc_hash": "d2c6982ce2d38ab41d75ffd2",
+      "page_count": 5,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/ASO-TOC-COC-Form-Spanish.pdf",
+      "members": [
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/ASO-TOC-COC-Form-Spanish.pdf",
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/memberresources/forms/FI-LF-TOC-COC-Form-Spanish.pdf"
+      ]
+    },
+    {
+      "doc_hash": "d268cc380c6dfd773c9560e7",
+      "page_count": 4,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-Clinical-Practice-Guidelines-EN.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-Clinical-Practice-Guidelines-EN.pdf",
+        "pdfs/www.uhcprovider.com/content/dam/provider/docs/public/commplan/multi/clinical-guidelines/Clinical-Practice-Guidelines-UHCCP-Multi-States.pdf"
+      ]
+    },
+    {
+      "doc_hash": "de19ca8e1983d27de032a870",
+      "page_count": 4,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/TN-Get-Internet-Flyer-EN-bf469f55a7.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/TN-Get-Internet-Flyer-EN-bf469f55a7.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/TN-Get-Internet-Flyer-EN.pdf"
+      ]
+    },
+    {
+      "doc_hash": "7a37a09b2ab6043e18deae33",
+      "page_count": 3,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/authorization-forms-and-information/Auth_to_Share_Personal_Info_MA.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/authorization-forms-and-information/Auth_to_Share_Personal_Info_MA.pdf",
+        "pdfs/www.uhc.com/medicare/content/dam/shared/documents/Auth_to_Share_Personal_Info.pdf"
+      ]
+    },
+    {
+      "doc_hash": "ff2ede52aaadcbfa917afe7a",
+      "page_count": 3,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/reimbursement-forms/Medicare-Part-D-Claim-Drug-Reimbursement-Form.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/reimbursement-forms/Medicare-Part-D-Claim-Drug-Reimbursement-Form.pdf",
+        "pdfs/www.uhc.com/medicare/content/dam/shared/documents/Medicare-Part-D-Claim-Form.pdf"
+      ]
+    },
+    {
+      "doc_hash": "18b744abdfe5ba426480029b",
+      "page_count": 3,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/Direct_Member_Reimbursement_Form_1.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/Direct_Member_Reimbursement_Form_1.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadrug/dmr/KS-Drug-Reimbursement-Form.pdf"
+      ]
+    },
+    {
+      "doc_hash": "45255a7a21704e750cb177a6",
+      "page_count": 3,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/HSA-Plan-Mgt-Compare-HSA-FSA-HRA.pdf",
+      "members": [
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/HSA-Plan-Mgt-Compare-HSA-FSA-HRA.pdf",
+        "pdfs/www.uhceservices.com/content/dam/bne-portal/eep/UHC-Compare-HSA-FSA-HRA-Flier.pdf"
+      ]
+    },
+    {
+      "doc_hash": "4f41b237f2de9295c5fe9b58",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/campaigns/sect1557/Medicaid_Disclaimer_NY-Medicaid.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/campaigns/sect1557/Medicaid_Disclaimer_NY-Medicaid.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/campaigns/sect1557/Medicaid_Disclaimer_NY_ChildHealthPlus.pdf"
+      ]
+    },
+    {
+      "doc_hash": "dff07ee2bab382c2ffae4a8d",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/premium-payment-forms-and-information/Direct-Member-Reimbursement-FAQ.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/premium-payment-forms-and-information/Direct-Member-Reimbursement-FAQ.pdf",
+        "pdfs/www.uhc.com/medicare/content/dam/shared/documents/Direct_Member_Reimbursement_FAQ_111524.pdf"
+      ]
+    },
+    {
+      "doc_hash": "01e76a47a5d44fb0216d0fa5",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/premium-payment-forms-and-information/Electronic%20Funds%20Transfer_Form.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/premium-payment-forms-and-information/Electronic%20Funds%20Transfer_Form.pdf",
+        "pdfs/www.uhc.com/medicare/content/dam/shared/documents/EFT_Form.pdf"
+      ]
+    },
+    {
+      "doc_hash": "0e6d6a19896e8f7a366a7f5e",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/premium-payment-forms-and-information/Premium-SS-RR-Retirement-Deduction-Form.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/premium-payment-forms-and-information/Premium-SS-RR-Retirement-Deduction-Form.pdf",
+        "pdfs/www.uhc.com/medicare/content/dam/shared/documents/Premium_Deduction_Form.pdf"
+      ]
+    },
+    {
+      "doc_hash": "40e90bd18e6b0e4b201b3c1d",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/NJ-PPP-Program-EN.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/NJ-PPP-Program-EN.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/NJ-PPP-Participant-Info-EN.pdf"
+      ]
+    },
+    {
+      "doc_hash": "0b767dbb8a197b38a25668e3",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/VA-Cardinal-Care-Enhanced-Benefits-EN-bf469f55a7.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/VA-Cardinal-Care-Enhanced-Benefits-EN-bf469f55a7.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/VA-Cardinal-Care-Enhanced-Benefits-EN.pdf"
+      ]
+    },
+    {
+      "doc_hash": "246a50a075f88599388ce321",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/VA-Cardinal-Care-Enhanced-Benefits-ES-bf469f55a7.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/VA-Cardinal-Care-Enhanced-Benefits-ES-bf469f55a7.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/VA-Cardinal-Care-Enhanced-Benefits-ES.pdf"
+      ]
+    },
+    {
+      "doc_hash": "ed078b62fdc433c7f3972579",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/Doctor-Chat-Flyer-bf469f55a7.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/Doctor-Chat-Flyer-bf469f55a7.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/Doctor-Chat-Flyer.pdf"
+      ]
+    },
+    {
+      "doc_hash": "6844806b762ac652a45b18de",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/Flu-FAQs-EN.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/Flu-FAQs-EN.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NJ-Flu-FAQs-EN.pdf"
+      ]
+    },
+    {
+      "doc_hash": "448d07e36d94320c9bebdc2e",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-HCC-Behavioral-Health-Flyer-BUR.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-HCC-Behavioral-Health-Flyer-BUR.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Pathways-Behavioral-Health-Flyer-BUR.pdf"
+      ]
+    },
+    {
+      "doc_hash": "e225494024d7070e1fc29cd6",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Medicaid-Pathways-OnePass-Flyer-EN.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Medicaid-Pathways-OnePass-Flyer-EN.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-OnePass-Flyer-EN.pdf"
+      ]
+    },
+    {
+      "doc_hash": "232a88ffa3096a0a73548fe0",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Medicaid-Pathways-OnePass-Flyer-ES.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Medicaid-Pathways-OnePass-Flyer-ES.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-OnePass-Flyer-ES.pdf"
+      ]
+    },
+    {
+      "doc_hash": "6f8569655135b91b6b823e17",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Revocation-Release-Of-Info-EN.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Revocation-Release-Of-Info-EN.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/OH-Revocation-Release-Form.pdf"
+      ]
+    },
+    {
+      "doc_hash": "985ba1daba0a28056a99cd88",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Revocation-Release-Of-Info-ES.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Revocation-Release-Of-Info-ES.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/OH-Revocation-Release-Form-ES.pdf"
+      ]
+    },
+    {
+      "doc_hash": "d794366f1cb0d3a6f8806b56",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/MS_Farm_to_Fork_Schedule-bf469f55a7.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/MS_Farm_to_Fork_Schedule-bf469f55a7.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/MS_Farm_to_Fork_Schedule.pdf"
+      ]
+    },
+    {
+      "doc_hash": "da00039cd8d9364f83464c06",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TX-CHIP-MAC-flyer.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TX-CHIP-MAC-flyer.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TX-StarKids-MAC-Flyer.pdf"
+      ]
+    },
+    {
+      "doc_hash": "a9041b20782f885c1e232c50",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TX-Star-MAC-flyer.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TX-Star-MAC-flyer.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TX-StarPlus-MAC-flyer.pdf"
+      ]
+    },
+    {
+      "doc_hash": "8199e827365d4cc40338e7c3",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/HI-MaluKou-Brochure-bf469f55a7.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/HI-MaluKou-Brochure-bf469f55a7.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/HI-MaluKou-Brochure.pdf"
+      ]
+    },
+    {
+      "doc_hash": "7344c4ebe55773a453955873",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-DentalVirtual-Flyer.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MI-DentalVirtual-Flyer.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/MO-Virtual-Dental-Flyer.pdf"
+      ]
+    },
+    {
+      "doc_hash": "ba58ce605f1cb4c73b381f23",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2931.pdf",
+      "members": [
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P2931.pdf",
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3406.pdf"
+      ]
+    },
+    {
+      "doc_hash": "9b99390464f85f6690ca760f",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3400.pdf",
+      "members": [
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3400.pdf",
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3410.pdf"
+      ]
+    },
+    {
+      "doc_hash": "bb8747e93d68aa300e17d041",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/airline-analysis.pdf",
+      "members": [
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/airline-analysis.pdf",
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/airline-snapshot.pdf"
+      ]
+    },
+    {
+      "doc_hash": "9cda5674e9850f51dbc94dfb",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/ei3405651-lf-proposal-output-flier-int.pdf",
+      "members": [
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/ei3405651-lf-proposal-output-flier-int.pdf",
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/ei3701300-oxf-lf-proposal-output-flier-int.pdf"
+      ]
+    },
+    {
+      "doc_hash": "8587e31cbcb62c74ca6301be",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/energy-analysis.pdf",
+      "members": [
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/energy-analysis.pdf",
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/energy-snapshot.pdf"
+      ]
+    },
+    {
+      "doc_hash": "932563d4bcbf7b8dd4b32326",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/financial-analysis-snapshot.pdf",
+      "members": [
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/financial-analysis-snapshot.pdf",
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/financial-analysis.pdf"
+      ]
+    },
+    {
+      "doc_hash": "bce29968331ce6cadd062c4a",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/health-care-analysis.pdf",
+      "members": [
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/health-care-analysis.pdf",
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/health-care-snapshot.pdf"
+      ]
+    },
+    {
+      "doc_hash": "1791c425de6405539d140555",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/high-tech-snapshot.pdf",
+      "members": [
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/high-tech-snapshot.pdf",
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/industrial-snapshot-high-tech.pdf"
+      ]
+    },
+    {
+      "doc_hash": "6ed81503f2766ce9deca908f",
+      "page_count": 2,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/industrial-manufacturing-analysis.pdf",
+      "members": [
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/industrial-manufacturing-analysis.pdf",
+        "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/tl-trustedadv-industry-snapshot-industrial-manufacturing-flier.pdf"
+      ]
+    },
+    {
+      "doc_hash": "052311791f34b02595b54a81",
+      "page_count": 1,
+      "size": 2,
+      "canonical": "pdfs/downloads.aap.org/HC/EN/adolescentvaccineschedule-64b2b94747.pdf",
+      "members": [
+        "pdfs/downloads.aap.org/HC/EN/adolescentvaccineschedule-64b2b94747.pdf",
+        "pdfs/downloads.aap.org/HC/EN/adolescentvaccineschedule-a2847ee03f.pdf"
+      ]
+    },
+    {
+      "doc_hash": "b997c5313ea0d7132308cd8e",
+      "page_count": 1,
+      "size": 2,
+      "canonical": "pdfs/downloads.aap.org/HC/EN/childvaccineschedule-b9e6819157.pdf",
+      "members": [
+        "pdfs/downloads.aap.org/HC/EN/childvaccineschedule-b9e6819157.pdf",
+        "pdfs/downloads.aap.org/HC/EN/childvaccineschedule-ba809f04c2.pdf"
+      ]
+    },
+    {
+      "doc_hash": "2de2ca7ce28b8726d76c3571",
+      "page_count": 1,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/prescription-drug-mail-order-forms/Optum_Home_Delivery_Form.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plan-information-and-forms/prescription-drug-mail-order-forms/Optum_Home_Delivery_Form.pdf",
+        "pdfs/www.uhc.com/medicare/content/dam/shared/documents/Optum_Home_Delivery_Form.pdf"
+      ]
+    },
+    {
+      "doc_hash": "75b1bc916efe7ba3f8aa7b3f",
+      "page_count": 1,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-UnderstandingDentalCoverage-EN-bf469f55a7.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-UnderstandingDentalCoverage-EN-bf469f55a7.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-UnderstandingDentalCoverage-EN.pdf"
+      ]
+    },
+    {
+      "doc_hash": "1b9c18eafc6669651370a313",
+      "page_count": 1,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-UnderstandingDentalCoverage-ES-bf469f55a7.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-UnderstandingDentalCoverage-ES-bf469f55a7.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-UnderstandingDentalCoverage-ES.pdf"
+      ]
+    },
+    {
+      "doc_hash": "43ab4fa9de10fe5e059d722a",
+      "page_count": 1,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/NC-Handbook-Addendum-Transportation-EN.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/NC-Handbook-Addendum-Transportation-EN.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/NC-NEMT-Policy.pdf"
+      ]
+    },
+    {
+      "doc_hash": "16fcd63d7d4b7e92ee9c5274",
+      "page_count": 1,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-Citizenship-Arabic-RIteCare.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-Citizenship-Arabic-RIteCare.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-CitizenshipDocumentsRequiredArabic.pdf"
+      ]
+    },
+    {
+      "doc_hash": "d9186af616b7491f225c97a2",
+      "page_count": 1,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-Citizenship-Chinese-RIteCare.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-Citizenship-Chinese-RIteCare.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-CitizenshipDocumentsRequiredChinese.pdf"
+      ]
+    },
+    {
+      "doc_hash": "c4ac5da2c5fee5a5b241e5e4",
+      "page_count": 1,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-Citizenship-English-RIteCare.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-Citizenship-English-RIteCare.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-CitizenshipDocumentsRequiredEnglish.pdf"
+      ]
+    },
+    {
+      "doc_hash": "0a3c7282ec9db4f223dd2b29",
+      "page_count": 1,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-Citizenship-Nuer-RIteCare.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-Citizenship-Nuer-RIteCare.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-CitizenshipDocumentsRequiredNuer.pdf"
+      ]
+    },
+    {
+      "doc_hash": "1bc8f53f2257e19b0ae170d6",
+      "page_count": 1,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-Citizenship-Russian-RIteCare.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-Citizenship-Russian-RIteCare.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-CitizenshipDocumentsRequiredRussian.pdf"
+      ]
+    },
+    {
+      "doc_hash": "ca8a0b343293fba1ed3d6db6",
+      "page_count": 1,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-Citizenship-Spanish-RIteCare.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-Citizenship-Spanish-RIteCare.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-CitizenshipDocumentsRequiredSpanish.pdf"
+      ]
+    },
+    {
+      "doc_hash": "01cb68bb3fef279331f8c5ea",
+      "page_count": 1,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-SocialSecurityNumberPrivacy-NJ.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-SocialSecurityNumberPrivacy-NJ.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2011-SocialSecurityNumberPrivacy-TN.pdf"
+      ]
+    },
+    {
+      "doc_hash": "73193a4e6554c4a1a91b88e1",
+      "page_count": 1,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-HCC-Behavioral-Health-Flyer-EN.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-HCC-Behavioral-Health-Flyer-EN.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Pathways-Behavioral-Health-Flyer-EN.pdf"
+      ]
+    },
+    {
+      "doc_hash": "8260ee2fc16ca8cc1444fafa",
+      "page_count": 1,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-HCC-Behavioral-Health-Flyer-ES.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-HCC-Behavioral-Health-Flyer-ES.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Pathways-Behavioral-Health-Flyer-ES.pdf"
+      ]
+    },
+    {
+      "doc_hash": "c18f9156364d63226f1e074e",
+      "page_count": 1,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-HCC-PathWays-Get-the-Right-Care-EN.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-HCC-PathWays-Get-the-Right-Care-EN.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-PathWays-Get-the-Right-Care-EN.pdf"
+      ]
+    },
+    {
+      "doc_hash": "09d1761be67f03660a93bfd3",
+      "page_count": 1,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-HCC-PathWays-Get-the-Right-Care-ES.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-HCC-PathWays-Get-the-Right-Care-ES.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-PathWays-Get-the-Right-Care-ES.pdf"
+      ]
+    },
+    {
+      "doc_hash": "21c8fc9560a52a88eb6b9174",
+      "page_count": 1,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-Assignment-of-Benefits-Form.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/NY-Assignment-of-Benefits-Form.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/NY-Assignment-of-Benefits-Form-EN.pdf"
+      ]
+    },
+    {
+      "doc_hash": "dacbe1d835d204abf40cf25c",
+      "page_count": 1,
+      "size": 2,
+      "canonical": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TX-EVV-Rights-Responsibilities-Form-EN.pdf",
+      "members": [
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TX-EVV-Rights-Responsibilities-Form-EN.pdf",
+        "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TX-EVV-Rights-Responsibilities-Form-ES.pdf"
+      ]
+    }
+  ],
+  "top_clusters": [
+    {
+      "body_hash": "cce8be7389f9605a6b34325d",
+      "kind": "boilerplate_blank",
+      "doc_count": 212,
+      "page_count": 847,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-King.pdf",
+      "canonical_page": 24,
+      "sample": "1006 This page is intentionally left blank."
+    },
+    {
+      "body_hash": "826a6e0d70c966031ef7258c",
+      "kind": "text",
+      "doc_count": 175,
+      "page_count": 175,
+      "canonical_pdf": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-connecticut-access-3t-sept-2026.pdf",
+      "canonical_page": 8,
+      "sample": "3 \u0aa7\u0acd\u0aaf\u0abe\u0aa8 \u0a86\u0aaa\u0acb: \u0a9c\u0acb \u0aa4\u0aae\u0ac7 \u0a97\u0ac1\u0a9c\u0ab0\u0abe\u0aa4\u0ac0 (Gujarati) \u0aac\u0acb\u0ab2\u0aa4\u0abe \u0ab9\u0acb \u0aa4\u0acb \u0ab5\u0abf\u0aa8\u0abe \u0aae\u0ac2\u0ab2\u0acd\u0aaf\u0ac7 \u0aad\u0abe\u0ab7\u0abe\u0a95\u0ac0\u0aaf \u0aae\u0aa6\u0aa6\u0ab0\u0ac2\u0aaa \u0ab8\u0ac7\u0abf\u0abe\u0a93 \u0a85\u0aa8\u0ac7 \u0a85\u0aa8\u0acd\u0aaf \u0aab\u0acb\u0aae\u0ac7\u0a9f\u0aae\u0abe\u0abe\u0a82 \u0ab5\u0abf\u0aa8\u0abe \u0aae\u0ac2\u0ab2\u0acd\u0aaf\u0ac7 \u0ab8\u0abe\u0a82\u0a9a\u0abe\u0ab0, \u0a9c\u0ac7\u0aae \u0a95\u0ac7 \u0aae\u0acb\u0a9f\u0ac0 \u0ab5\u0abf\u0aa8\u0acd\u0a9f"
+    },
+    {
+      "body_hash": "9a36ca7b86af93189c39579b",
+      "kind": "text",
+      "doc_count": 174,
+      "page_count": 174,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-NJ-EG-H3113-005-000-EN.pdf",
+      "canonical_page": 2,
+      "sample": "Whatever comes next, UnitedHealthcare provides Medicare coverage you can count on for your whole life ahead You\u2019ve got plans. So do we. Medi"
+    },
+    {
+      "body_hash": "7e8e21f92c7c70847e37a3ee",
+      "kind": "text",
+      "doc_count": 170,
+      "page_count": 170,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/ID-IMPlus-Provider-Directory-EN.pdf",
+      "canonical_page": 721,
+      "sample": "1055 Notice of nondiscrimination Our Companies comply with applicable civil rights laws and do not discriminate on the basis of race, color,"
+    },
+    {
+      "body_hash": "a3b72dae4930b6ebe0d6f324",
+      "kind": "text",
+      "doc_count": 164,
+      "page_count": 164,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-NJ-EG-H3113-005-000-ES.pdf",
+      "canonical_page": 2,
+      "sample": "Independientemente de lo que suceda en el futuro, UnitedHealthcare ofrece cobertura de Medicare en la que puede confiar durante toda su vida"
+    },
+    {
+      "body_hash": "3306f19b336b741773656549",
+      "kind": "text",
+      "doc_count": 142,
+      "page_count": 462,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/ID-IMPlus-Provider-Directory-EN.pdf",
+      "canonical_page": 2,
+      "sample": "1022 This page is intentionally left blank. Esta p\u00e1gina se dej\u00f3 en blanco de manera intencional."
+    },
+    {
+      "body_hash": "f3e9045576c9dd0a95ca25d7",
+      "kind": "text",
+      "doc_count": 139,
+      "page_count": 139,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-MA-EG-H4610-001-000-EN.pdf",
+      "canonical_page": 37,
+      "sample": "Page 1 of 2 Beneficiary or authorized representative signature and signature date: Signature of beneficiary/authorized representative Today\u2019"
+    },
+    {
+      "body_hash": "8b8e2291d13088af11f9bc52",
+      "kind": "text",
+      "doc_count": 138,
+      "page_count": 138,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2025/enrollmentkit/es/2025-HI-EK-H2406-051-000-ES.pdf",
+      "canonical_page": 31,
+      "sample": "Antes de reunirse con un beneficiario de Medicare (o su representante autorizado), Medicare exige que los Agentes de Ventas usen este formul"
+    },
+    {
+      "body_hash": "0c815847daf0beb896ad7a7c",
+      "kind": "text",
+      "doc_count": 132,
+      "page_count": 132,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-NJ-EG-H3113-005-000-ES.pdf",
+      "canonical_page": 45,
+      "sample": "Gracias por elegir a UnitedHealthcare Si tiene preguntas, llame al n\u00famero que se encuentra en su UCard. H2385_WTEA_2026_M SP CSIN26LP0329256"
+    },
+    {
+      "body_hash": "1e6f979c8b4e0f11dc1a510b",
+      "kind": "text",
+      "doc_count": 126,
+      "page_count": 126,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-NJ-EG-H3113-005-000-ES.pdf",
+      "canonical_page": 61,
+      "sample": "Notificaci\u00f3n de no discriminaci\u00f3n Nuestras compa\u00f1\u00edas cumplen con las leyes de derechos civiles aplicables y no discriminan por raza, color, "
+    },
+    {
+      "body_hash": "a07aa16571a787f5c2e2b49a",
+      "kind": "text",
+      "doc_count": 125,
+      "page_count": 125,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2025/enrollmentkit/es/2025-HI-EK-H2406-051-000-ES.pdf",
+      "canonical_page": 32,
+      "sample": "P\u00e1gina 2 de 2 Planes Medicare Advantage (Parte C) y planes de costos Plan de una Organizaci\u00f3n para el Mantenimiento de la Salud (HMO) de Med"
+    },
+    {
+      "body_hash": "0ca6650e574c58adf77c4be3",
+      "kind": "text",
+      "doc_count": 124,
+      "page_count": 124,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2025/enrollmentkit/en/2025-HI-EK-H2406-051-000-EN.pdf",
+      "canonical_page": 30,
+      "sample": "Medicare Advantage plans (Part C) and cost plans Medicare Health Maintenance Organization (HMO) plan \u2014 A Medicare Advantage plan that provid"
+    },
+    {
+      "body_hash": "4ee81bfcba6e1eddaae0ec22",
+      "kind": "text",
+      "doc_count": 124,
+      "page_count": 124,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-NJ-EG-H3113-005-000-EN.pdf",
+      "canonical_page": 45,
+      "sample": "Name: Date of birth: Medicare ID: Qualifying clinical conditions Please select the health condition(s) that apply to you: Diabetes mellitus "
+    },
+    {
+      "body_hash": "785ebc0b46bc89ef9a36eefb",
+      "kind": "text",
+      "doc_count": 124,
+      "page_count": 124,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-OH-EG-H5253-059-000-EN.pdf",
+      "canonical_page": 28,
+      "sample": "Helpful resources You may qualify for Extra Help from Medicare Extra Help is a program for people with limited incomes and resources who nee"
+    },
+    {
+      "body_hash": "932cf7160de2051aec374405",
+      "kind": "text",
+      "doc_count": 124,
+      "page_count": 124,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-OH-EG-H1285-002-000-ES.pdf",
+      "canonical_page": 33,
+      "sample": "Recursos \u00fatiles Es posible que califique para el programa Ayuda Adicional de Medicare El programa Ayuda Adicional es para las personas con i"
+    },
+    {
+      "body_hash": "cd8cfd4062f1c7912e4e7d1d",
+      "kind": "text",
+      "doc_count": 124,
+      "page_count": 124,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-NJ-EG-H3113-005-000-EN.pdf",
+      "canonical_page": 46,
+      "sample": "Authorization to release information Completion of this document authorizes the disclosure and/or use of individually identifiable health in"
+    },
+    {
+      "body_hash": "b6f77b4cd3be920e47782248",
+      "kind": "text",
+      "doc_count": 122,
+      "page_count": 122,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-NJ-EG-H3113-005-000-ES.pdf",
+      "canonical_page": 50,
+      "sample": "N\u00famero de Identificador Nacional de Proveedor (NPI) (de 10 a 12 d\u00edgitos sin guiones) Si usted no tiene toda esta informaci\u00f3n, puede llenar e"
+    },
+    {
+      "body_hash": "c3feba4b5edf2699f19ca45a",
+      "kind": "text",
+      "doc_count": 122,
+      "page_count": 122,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-NJ-EG-H3113-005-000-ES.pdf",
+      "canonical_page": 49,
+      "sample": "Formulario de Verificaci\u00f3n de Beneficios Adicionales Para recibir su beneficio de alimentos saludables y servicios p\u00fablicos, debemos verific"
+    },
+    {
+      "body_hash": "f1dd07dcab4f4241e9ede3f2",
+      "kind": "text",
+      "doc_count": 113,
+      "page_count": 113,
+      "canonical_pdf": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-connecticut-access-3t-sept-2026.pdf",
+      "canonical_page": 10,
+      "sample": "( \u0631 \u0628\u0627\u0646 \u0628\u0648\u0644\u062a\u06d2 \u06c1\u062a \u06ba \u062a\u0648 \u0631 \u0628\u0627\u0646 \u0643\u064a \u0645\u063a\u0627\u0648\u0646 \u062d\u062f\u0645\u0627\u062b \u0627\u0648\u0631 \u0630\u062a \u06af \u0631 \u0641\u0627\u0631\u0645 \u062a\u062a \u0633 \u0645\u062a \u06ba Urdu) \u062a \u0648 \u062d\u06c1 \u0630 \u062a\u06ba : \u0627\u0643 \u0631 \u0625\u062b \u0627\u0631\u0630\u0648 \u0645\u0648\u0627\u0635\u0644\u0627\u062b\u060c \u062d \u062a \u0633\u06d2 \u0628\u0631\u06d2 \u062a \u0631\u0628\u062a\u060c \u0625\u062b \u0643\u06d2 \u0644\u062a \u06d2 "
+    },
+    {
+      "body_hash": "f22435590694514b80fce4a0",
+      "kind": "text",
+      "doc_count": 113,
+      "page_count": 113,
+      "canonical_pdf": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-connecticut-access-3t-sept-2026.pdf",
+      "canonical_page": 9,
+      "sample": "( \u0635\u062d \u0628\u062a \u0645 \u06cc\u06af\u0628 \u06cc\u062f\u060c \u062c\u062f\u0645\u0627\u062a \u0632\u0627\u062a \u06af \u0627\u0646 \u06af\u0645\u06a9 \u0632 \u0628\u0627\u0628\u06cc \u0648 \u0627\u0632\u062a \u0628\u0627\u0637\u0627\u062a Persian-Farsi) \u062a \u0648 \u062c\u0647 : \u0627\u06af \u0631 \u0628\u0647 \u0632 \u0628\u0627\u0646 \u0641\u0627\u0632\u0633\u06cc \u0632\u0627\u062a \u06af \u0627\u0646 \u062f\u0632 \u0641\u0627\u0644\u062a \u0647\u0627\u06cc \u062f\u062a \u06af \u0631\u060c \u0645\u0627\u0628\u0628\u062f \u062c\u0627\u062a \u0628"
+    },
+    {
+      "body_hash": "f78407d06810438fc517000c",
+      "kind": "text",
+      "doc_count": 113,
+      "page_count": 113,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-NJ-EG-H3113-005-000-EN.pdf",
+      "canonical_page": 47,
+      "sample": "Y0066_SSBCI_DSNP_2026_C UHEX26HM0348233_001 The healthy food and utilities bene\ufb01t is a special supplemental bene\ufb01t only available to chronic"
+    },
+    {
+      "body_hash": "cc02673b4010194188c9ffb3",
+      "kind": "text",
+      "doc_count": 111,
+      "page_count": 111,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-NJ-EG-H3113-005-000-ES.pdf",
+      "canonical_page": 51,
+      "sample": "Tenga en cuenta: Si usted es un tutor o un representante designado por un tribunal, debe llenar los campos de la siguiente p\u00e1gina y adjuntar"
+    },
+    {
+      "body_hash": "86345486d2127587a155fc1b",
+      "kind": "text",
+      "doc_count": 110,
+      "page_count": 110,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2025/enrollmentkit/es/2025-HI-EK-H2406-051-000-ES.pdf",
+      "canonical_page": 41,
+      "sample": "P\u00e1gina 8 de 8 Este plan es un Plan para Personas con Necesidades Especiales que tienen Elegibilidad Doble (Dual Eligible Special Needs Plan,"
+    },
+    {
+      "body_hash": "08970a58d19c11c3a2a0c96d",
+      "kind": "text",
+      "doc_count": 105,
+      "page_count": 105,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-NJ-EG-H3113-005-000-ES.pdf",
+      "canonical_page": 4,
+      "sample": "Visite UHC.com/CommunityPlan para buscar un proveedor o una farmacia de la red mediante los directorios en Internet. Tambi\u00e9n puede consultar"
+    },
+    {
+      "body_hash": "img:0281126f7d1ca42bbffcac1e",
+      "kind": "image_only",
+      "doc_count": 102,
+      "page_count": 102,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-NJ-EG-H3113-005-000-ES.pdf",
+      "canonical_page": 65,
+      "sample": "Notas y apuntes 65"
+    },
+    {
+      "body_hash": "img:635ece0f4a4cb4fc58767482",
+      "kind": "image_only",
+      "doc_count": 102,
+      "page_count": 102,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-NJ-EG-H3113-005-000-ES.pdf",
+      "canonical_page": 66,
+      "sample": "Notas y apuntes 66"
+    },
+    {
+      "body_hash": "img:b1662759b5a1744a6168ea9d",
+      "kind": "image_only",
+      "doc_count": 101,
+      "page_count": 101,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-NJ-EG-H3113-005-000-ES.pdf",
+      "canonical_page": 64,
+      "sample": "Notas y apuntes 64"
+    },
+    {
+      "body_hash": "img:eaf52980f4cd3889c28a41b1",
+      "kind": "image_only",
+      "doc_count": 100,
+      "page_count": 100,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-NJ-EG-H3113-005-000-ES.pdf",
+      "canonical_page": 63,
+      "sample": "Notas y apuntes 63"
+    },
+    {
+      "body_hash": "3961f1738143e315d01314c2",
+      "kind": "text",
+      "doc_count": 99,
+      "page_count": 99,
+      "canonical_pdf": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-connecticut-access-3t-sept-2026.pdf",
+      "canonical_page": 7,
+      "sample": "ATTENTION: Free language assistance services and free communications in other formats, such as large print, are available to you. Call the t"
+    },
+    {
+      "body_hash": "img:f68b6b4d348868716766e0c5",
+      "kind": "image_only",
+      "doc_count": 97,
+      "page_count": 97,
+      "canonical_pdf": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/es/2026-NJ-EG-H3113-005-000-ES.pdf",
+      "canonical_page": 62,
+      "sample": "Notas y apuntes 62"
+    }
+  ]
+}
