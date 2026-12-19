@@ -1,11 +1,9 @@
-"""Workflows for GPU page jobs outside this machine.  Task queue united-gpu (temporal/gpu_worker.py).
+"""Workflow for RunPod GPU page jobs outside this machine. Task queue united-gpu (temporal/gpu_worker.py).
 
 RunPodJobWorkflow(RunPodParams): create a pod -> wait until it runs -> poll the job's progress JSON -> ALWAYS terminate the pod at the end
   (finished, stalled, over budget, stopped, failed or cancelled). Spend is capped: hours running x price per hour must stay under max_usd.
-ColabJobWorkflow(ColabParams): Colab has no API to start or stop a runtime, so this only WATCHES one you start. It publishes the exact
-  command to paste (state.commands), waits for progress to appear, flags a stall, and reminds you to disconnect the runtime at the end.
-Both: query `state`; signal `stop` (RunPod then terminates the pod). Polling is one history entry pair per poll: keep poll_s >= 30 for
-runs of many hours."""
+Query `state`; signal `stop` to terminate the pod. Polling is one history entry pair per poll: keep poll_s >= 30 for runs of many hours.
+"""
 from __future__ import annotations
 
 import asyncio
@@ -16,7 +14,7 @@ from temporalio import workflow
 from temporalio.common import RetryPolicy
 
 with workflow.unsafe.imports_passed_through():
-    from gpu_activities import colab_commands, read_progress, runpod_create, runpod_terminate
+    from gpu_activities import read_progress, runpod_create, runpod_terminate
 
 QUEUE = "united-gpu"
 ONCE = RetryPolicy(maximum_attempts=1)
@@ -41,23 +39,12 @@ class RunPodParams:
     poll_s: float = 60.0
 
 
-@dataclass
-class ColabParams:
-    progress_uri: str
-    bucket: str = ""
-    nservers: int = 6
-    threads: int = 18
-    html_only: bool = False
-    stall_minutes: float = 30.0
-    start_timeout_minutes: float = 24 * 60.0    # you start the runtime by hand: wait up to a day
-    poll_s: float = 60.0
-
-
 def _fin(p: dict) -> bool:
     return bool(p.get("finished")) or (bool(p.get("total")) and p.get("done", 0) >= p["total"])
 
 
-class _Base:
+@workflow.defn
+class RunPodJobWorkflow:
     def __init__(self) -> None:
         self.s: dict = {"phase": "starting", "done": 0, "total": 0, "errors": 0, "note": "", "started_at": None}
         self.stop_requested = False
@@ -94,9 +81,6 @@ class _Base:
                 return "stalled"
             await workflow.sleep(timedelta(seconds=poll_s))
 
-
-@workflow.defn
-class RunPodJobWorkflow(_Base):
     @workflow.run
     async def run(self, p: RunPodParams) -> dict:
         s = self.s
@@ -132,16 +116,4 @@ class RunPodJobWorkflow(_Base):
             r = await asyncio.shield(workflow.execute_activity(runpod_terminate, args=[name, pod_id], start_to_close_timeout=timedelta(minutes=5),
                                                                retry_policy=RetryPolicy(maximum_attempts=10, maximum_interval=timedelta(minutes=2))))
             s.update(phase=f"done ({reason})", terminated=r["terminated"])
-        return {**s, "reason": reason}
-
-
-@workflow.defn
-class ColabJobWorkflow(_Base):
-    @workflow.run
-    async def run(self, p: ColabParams) -> dict:
-        s = self.s
-        s.update(started_at=workflow.now().isoformat(), commands=colab_commands(p.bucket, p.nservers, p.threads, p.html_only) if p.bucket else "")
-        s["phase"] = "waiting for you to start the Colab runtime (see state.commands)"
-        reason = await self._watch(p.progress_uri, p.poll_s, p.start_timeout_minutes, p.stall_minutes)
-        s.update(phase=f"done ({reason})", note="Disconnect the Colab runtime now: Runtime > Disconnect and delete runtime. Nothing here can do it for you.")
         return {**s, "reason": reason}
