@@ -77,7 +77,6 @@ SCHEMA = {
     "address": ADDRESS,
     "task_queues": KNOWN_QUEUES,
     "workflows": [
-        {"name": "DedupWorkflow", "queue": "united-dedup", "file": "temporal/dedup_workflow.py"},
         {"name": "PageDedupWorkflow", "queue": "united-dedup", "file": "temporal/dedup_workflow.py"},
         {"name": "step1_united", "queue": "united-step1", "file": "temporal/step1_united_workflow.py"},
         {"name": "RunPodJobWorkflow", "queue": "united-gpu", "file": "temporal/gpu_workflow.py"},
