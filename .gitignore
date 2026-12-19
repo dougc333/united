@@ -58,5 +58,14 @@ temporal_test/
 # feature-scan chunk results (temporal/scan_activities.py)
 scan-chunks/
 
-# duplicate-detection chunk results (temporal/dedup_activities.py); dedup/<group>.json are the results
+# duplicate-detection chunk results & page-level SQLite DB
 dedup/chunks/
+dedup/page_dedup.db*
+
+# local Temporal server binary & SQLite state (temporal-server/start.sh committed)
+temporal-server/temporal
+temporal-server/*.db*
+
+# RSI SQLite corpus & local runtime artifacts
+rsi/data/corpus.db*
+rsi/data/chunks/

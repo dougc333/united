@@ -1,6 +1,7 @@
-"""Activities for GPU jobs that run off this machine: RunPod pods (created and terminated through the RunPod REST API) and Colab runtimes
-(no API: the workflow only watches a runtime you start yourself). Both are monitored the same way, through a small progress JSON the job
-keeps writing: {"done": int, "total": int, "errors": int, "finished": bool}.  Read from gs://... (gcloud), http(s)://... or a local path.
+"""Activities for RunPod GPU jobs (created and terminated through the RunPod REST API).
+Monitored through a small progress JSON the job keeps writing:
+  {"done": int, "total": int, "errors": int, "finished": bool}
+Read from gs://... (gcloud), http(s)://... or a local path.
 
 RunPod calls are a thin client over https://rest.runpod.io/v1 (Bearer $RUNPOD_API_KEY). The request and response field names below follow
 RunPod's documented pod API but were written without a live account: check them against a real create/terminate before trusting a long run.
@@ -17,12 +18,6 @@ from temporalio import activity
 from temporalio.exceptions import ApplicationError
 
 RUNPOD_API = os.environ.get("RUNPOD_API_URL", "https://rest.runpod.io/v1")
-
-
-def colab_commands(bucket: str, nservers: int, threads: int, html_only: bool) -> str:
-    """What to paste into the Colab terminal (after `from google.colab import auth; auth.authenticate_user()` in a notebook cell)."""
-    return (f"gcloud storage cp {bucket}/bootstrap_pages.sh /content/ && "
-            f"NSERVERS={nservers} THREADS={threads} HTML_ONLY={1 if html_only else 0} bash /content/bootstrap_pages.sh")
 
 
 def _headers() -> dict:
