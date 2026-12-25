@@ -1,0 +1,9 @@
+.page_keys.json
+pages.jsonl
+colab/*.zip
+__pycache__/
+review/*.jpg
+review/*.json
+rounds/*/*.jsonl
+synthetic_errors/*.jpg
+synthetic_errors/pics-*.json

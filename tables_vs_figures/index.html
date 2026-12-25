@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Table or figure?</title>
+<style>
+:root{--ink:#1c2430;--soft:#5b6675;--line:#d5dae1;--bg:#eceff3;--card:#fff;--go:#1f5fbf}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,sans-serif;color:var(--ink);background:var(--bg);height:100vh;display:grid;grid-template-columns:1fr 340px}
+#view{overflow:auto;display:flex;justify-content:center;align-items:flex-start;padding:12px}
+#view img{max-width:100%;max-height:calc(100vh - 24px);background:#fff;box-shadow:0 1px 4px #0003;cursor:zoom-in}#view.zoom img{max-height:none;max-width:none;width:min(1500px,150%);cursor:zoom-out}#view.zoom{justify-content:flex-start}
+aside{background:var(--card);border-left:1px solid var(--line);padding:16px;overflow:auto;display:flex;flex-direction:column;gap:14px}
+h1{font-size:19px;margin:0}.soft{color:var(--soft);font-size:13px}.doc{overflow-wrap:anywhere;font-size:13px}
+.bar{height:6px;background:var(--bg);border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--go)}
+#keys{display:grid;gap:5px}#keys button{padding:4px 10px;line-height:1.3}button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;text-align:left;cursor:pointer;display:flex;gap:10px;align-items:baseline}
+button:hover{border-color:var(--go)}button:focus-visible{outline:2px solid var(--go)}button.on{border-color:var(--go);background:#e8f0fc}
+kbd{font:600 13px ui-monospace,monospace;min-width:22px;text-align:center;background:var(--bg);border-radius:4px;padding:1px 5px}button span{font-size:12.5px;color:var(--soft)}
+#all.on{background:var(--go);color:#fff}#all.on span{color:#fff}
+#same{display:flex;gap:8px}#same button{padding:4px;flex-direction:column;align-items:center;gap:2px;font-size:12px;width:92px}#same img{max-width:82px;max-height:106px}
+.row{display:flex;gap:6px}.row button{flex:1;justify-content:center}#last{min-height:62px;font-size:13px;border-top:1px solid var(--line);padding-top:10px}#err{color:#b3261e;font-weight:600}
+</style>
+<div id="view"><img id="big" alt="The page to label"></div>
+<aside><div><h1>Table or figure?</h1><div class="soft" id="count"></div><div class="bar"><i id="fill"></i></div></div>
+<div class="doc" id="doc"></div><div id="keys"></div>
+<button id="all"><kbd>D</kbd><div>Same answer for this whole document<br><span>Press D, then the answer. Your earlier answers stay.</span></div></button>
+<div><div class="soft">Pages from this document</div><div id="same"></div></div>
+<div class="row"><button id="undo"><kbd>U</kbd>Undo</button><button id="prev"><kbd>←</kbd></button><button id="next"><kbd>→</kbd></button></div>
+<div id="last"></div><div id="err"></div><div class="soft">Every answer is saved at once. Stop whenever you like. Click the page to zoom.</div></aside>
+<script>
+const K=[["table","T","Table","words or numbers in rows and columns"],["figure","F","Figure","chart, diagram, infographic, big numbers"],["both","B","Both","a table and a figure"],["text","X","Text","paragraphs, lists, forms, small icons"],["picture","P","Picture","a photo or drawing leads the page, no data in it"],["skip","S","Skip","can't say"]]
+const $=i=>document.getElementById(i);let P=[],at=0,whole=false,hist=[],busy=false
+const name=k=>(K.find(x=>x[0]==k)||[,,k])[2].toLowerCase()
+K.forEach(([k,c,t,d])=>{const b=document.createElement("button");b.innerHTML=`<kbd>${c}</kbd><div>${t}<br><span>${d}</span></div>`;b.dataset.k=k;b.onclick=()=>answer(k);$("keys").append(b)})
+function show(){const p=P[at],n=P.filter(x=>x.label).length;$("big").src=`/img/${p.id}.jpg`;$("view").scrollTo(0,0)
+ $("count").textContent=n==P.length?`All ${n} pages answered. Thank you!`:`${n} of ${P.length} answered`;$("fill").style.width=100*n/P.length+"%"
+ $("doc").textContent=decodeURIComponent(p.doc.split("/").pop())+`, page ${p.page} of ${p.of}`;$("doc").title=p.doc
+ document.querySelectorAll("#keys button").forEach(b=>b.classList.toggle("on",b.dataset.k==p.label));$("all").classList.toggle("on",whole)
+ $("same").replaceChildren(...P.filter(x=>x.doc==p.doc).sort((a,b)=>a.page-b.page).map(x=>{const b=document.createElement("button"),i=new Image;i.src=`/img/${x.id}s.jpg`;i.alt="";b.append(i,`p${x.page}${x.label?" "+name(x.label):""}`);b.classList.toggle("on",x==p);b.onclick=()=>{at=P.indexOf(x);show()};return b}))
+ const nx=P.slice(at+1).find(x=>!x.label);if(nx)new Image().src=`/img/${nx.id}.jpg`}
+async function save(rows){const r=await fetch("/label",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(rows)});if(!r.ok)throw 0;return r.json()}
+async function answer(k){if(busy)return;busy=true;const p=P[at],set=whole?P.filter(x=>x.doc==p.doc&&(x==p||!x.label)):[p]
+ try{const r=await save(set.map(x=>({id:x.id,label:k,how:whole?"document":"page"})));hist.push({at,old:set.map(x=>[x,x.label])});set.forEach(x=>{x.label=k;x.rules=r[x.id]})
+  const same=k==p.rules.label;$("last").textContent=`Last answer: ${name(k)}${set.length>1?` for ${set.length} pages`:""}. The rules said ${name(p.rules.label)}${same||k=="skip"?"":", so they differ"}${p.rules.why.length?": "+p.rules.why.join("; "):""}.`
+  whole=false;$("err").textContent="";let i=P.findIndex((x,j)=>j>at&&!x.label);if(i<0)i=P.findIndex(x=>!x.label);if(i>=0)at=i;show()}
+ catch(e){$("err").textContent="Not saved: the server didn't answer. Start it again, then repeat this answer."}busy=false}
+async function undo(){const h=hist.pop();if(!h||busy)return;busy=true;try{await save(h.old.map(([x,l])=>({id:x.id,label:l||null,how:"undo"})));h.old.forEach(([x,l])=>x.label=l);at=h.at;$("last").textContent="Undone.";show()}catch(e){hist.push(h);$("err").textContent="Not undone: the server didn't answer."}busy=false}
+const go=d=>{at=Math.min(P.length-1,Math.max(0,at+d));show()}
+$("undo").onclick=undo;$("prev").onclick=()=>go(-1);$("next").onclick=()=>go(1);$("all").onclick=()=>{whole=!whole;show()};$("view").onclick=()=>$("view").classList.toggle("zoom")
+addEventListener("keydown",e=>{if(e.metaKey||e.ctrlKey||e.altKey||e.repeat)return;const c=e.key.toUpperCase(),k=K.find(x=>x[1]==c);if(k)answer(k[0]);else if(c=="U"||c=="BACKSPACE")undo();else if(c=="D"){whole=!whole;show()}else if(c=="ESCAPE"){whole=false;show()}else if(c=="ARROWLEFT")go(-1);else if(c=="ARROWRIGHT")go(1);else return;e.preventDefault()})
+fetch("/state").then(r=>r.json()).then(x=>{P=x;at=Math.max(0,P.findIndex(p=>!p.label));show()})
+</script></html>
