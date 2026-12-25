@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Flywheel review</title>
+<meta name="claude:search" content="A review page for a table-reading experiment. It shows PDF pages beside the HTML that each version of a harness made, marks pages whose input was damaged on purpose, and lists dev and test error rates, spec files and the harness code.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#171513);--ink:light-dark(#171513,#f1ede6);--soft:light-dark(#e7e4df,#2a2723);--line:light-dark(#a8a29a,#5c564e);--mark:light-dark(#b3300f,#ff9d80);--hit:light-dark(#ffd9ce,#5a2415);--good:light-dark(#0b5d3b,#86dbb0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+header,main>section{padding:24px max(16px,calc((100vw - 1500px)/2))}header{background:var(--soft)}h1{font-size:36px;line-height:1.05;margin:0 0 8px}h2{font-size:24px;line-height:1.15;margin:0 0 10px}h3{font-size:17px;margin:18px 0 6px}
+p{max-width:72ch;margin:.4em 0}a{color:inherit;text-underline-offset:3px}nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px}nav a{padding:10px 0}
+button,select{font:inherit;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:inherit;cursor:pointer}button[aria-pressed=true]{background:var(--ink);color:var(--bg)}:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}.scroll{overflow-x:auto}table{border-collapse:collapse}td,th{border:1px solid var(--line);padding:5px 9px;text-align:start;vertical-align:top}
+#rates table{width:100%;max-width:900px}#rates td{font-variant-numeric:tabular-nums}#rates b{font-size:22px}
+.tag{display:inline-block;padding:1px 8px;border-radius:3px;font-size:14px;font-weight:700;border:2px solid var(--mark);color:var(--mark)}.tag.real{border-color:var(--line);color:var(--ink);font-weight:400}
+.browse{display:grid;grid-template-columns:270px minmax(0,1fr);gap:20px;align-items:start}#list{max-height:calc(100vh - 40px);overflow:auto;position:sticky;top:10px;border:1px solid var(--line)}
+#list button{display:block;width:100%;text-align:start;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:8px 10px;font-size:14px;overflow-wrap:anywhere;content-visibility:auto;contain-intrinsic-size:auto 66px}#list button[aria-current=true]{background:var(--soft);box-shadow:inset 4px 0 var(--mark)}
+.damage{border:3px solid var(--mark);padding:10px 14px;margin:10px 0}.damage.none{border:1px solid var(--line)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}img{width:100%;display:block;border:1px solid var(--line)}
+#html table{font-size:14px;width:100%;margin:10px 0}#html p{font-size:14px}.heading{font-weight:700}.footer{opacity:.75}.item{padding-inline-start:1em}tr.bad td{background:var(--hit)}
+.wrong{color:var(--mark);font-weight:700}.right{color:var(--good);font-weight:700}pre{background:var(--soft);padding:12px;margin:8px 0;overflow:auto;max-height:70vh;font-size:13px;line-height:1.45;white-space:pre-wrap;overflow-wrap:anywhere}mark{background:var(--hit);color:inherit;font-weight:700}
+details{border-top:1px solid var(--line);padding:4px 0}summary{cursor:pointer;padding:10px 0;font-weight:700}
+@media(max-width:900px){.browse,.two{grid-template-columns:minmax(0,1fr)}#list{position:static;max-height:240px}#rates td,#rates th{font-size:14px;padding:5px}}
+</style></head><body>
+<header><h1>Flywheel review</h1><p id="state">Loading the pages…</p><nav><a href="#rates">Error rates</a><a href="#pages">Pages</a><a href="#harness">Harness code</a></nav></header>
+<main>
+<section id="rates"><h2>Error rates on dev and test</h2><div class="scroll" id="table"></div>
+<p>An error is a page with at least one wrong table row. The dev and test pages here were all damaged on purpose, so this is not the error rate on real hard pages. Dev and test share no document family.</p>
+<p>The dev pages are below, one by one. The test set shows totals only, because looking at its errors would let us tune for it.</p><div id="kinds"></div></section>
+<section id="pages"><h2>Dev pages</h2><div class="row" id="filter" role="group" aria-label="Which pages"></div>
+<div class="browse"><div id="list"></div><div id="one"></div></div></section>
+<section id="harness"><h2>Harness code of round 1</h2><p>This is an exact copy of the code that Colab is running. On the Mac it is in dataflywheel/rounds/round-1/harness/work.</p><div class="row" id="versions" role="group" aria-label="Harness version"></div><div id="code"></div></section>
+</main>
+<script>{
+const $=i=>document.getElementById(i),esc=t=>String(t??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt()};`),V=['v0','v1','v2'];
+const KIND={table:['Damaged: tables','I put cells, columns or rows of the draft in the wrong place. The words stored in the PDF are intact.'],both:['Damaged: tables and words','I put cells, columns or rows of the draft in the wrong place, and removed or doubled some words.'],words:['Damaged: words','I removed some words and doubled one, in the stored words and in the draft.'],garbled:['Damaged: garbled letters','I replaced letters with unreadable signs, in the stored words and in the draft.'],scan:['Damaged: made into a scan','I removed all stored words and the draft, so the model has only the picture.'],real:['Real hard page','I did not damage this page. It has no known right answer, so it can only be tested with the code checks.']};
+const WHAT={v0:['One try','The model gets the page picture, the stored words and the draft, and answers once. No code checks.'],v1:['Code checks and corrections','Like v0. Then code compares the answer with the PDF and sends what does not fit back to the model, at most two times. The checks are skipped on pages whose stored words I damaged.'],v2:['Checks and an enlarged page','Like v1, but the model sees the upper and lower half of the page enlarged, in place of the whole page.']};
+const FILES={v0:['code/rounds.py','code/task.py']},pct=x=>Math.round(100*x)+'%';let P,A,S,C,R,show='all',at=0,view='draft',ver='v0';
+const table=(rows,bad)=>`<div class="scroll"><table>${rows.map((r,i)=>`<tr${bad.has(i)?' class="bad"':''}>${r.map((c,j)=>{if(c==='<<'&&j||c==='^^'&&i)return'';let w=1,h=1;while(j+w<r.length&&r[j+w]==='<<')w++;while(i+h<rows.length&&rows[i+h][j]==='^^')h++;return`<td colspan="${w}" rowspan="${h}">${esc(c).replace(/\n/g,'<br>')}</td>`}).join('')}</tr>`).join('')}</table></div>`;
+const html=(bs,bad=[])=>(bs||[]).map((b,i)=>b.type==='table'?table(b.rows,new Set(bad.filter(x=>x[0]===i).map(x=>x[1]))):`<p class="${esc(b.type)}">${esc(b.text)}</p>`).join('');
+const ans=(p,v)=>A.get(v+p.file),tag=p=>`<span class="tag${p.kind==='real'?' real':''}">${KIND[p.kind][0]}</span>`;
+const verdict=(p,v)=>{const a=ans(p,v);if(!a)return'no result yet';if(p.set==='dev_exact')return a.wrong?'<span class="wrong">wrong</span>':'<span class="right">right</span>';return a.faults.length?'<span class="wrong">fails checks</span>':'<span class="right">passes checks</span>'};
+const F={all:['All dev pages',()=>1],damaged:['Damaged by me',p=>p.kind!=='real'],real:['Real hard pages',p=>p.kind==='real'],...Object.fromEntries(V.map(v=>[v,[`Wrong or failing in ${v}`,p=>{const a=ans(p,v);return a&&(a.wrong||p.kind==='real'&&a.faults.length)}]]))};
+const shown=()=>P.filter(F[show][1]);
+function rates(){const get=(s,v)=>R.find(r=>r.set===s&&r.version===v),end=R.find(r=>r.set==='end');
+const cell=(r,none)=>!r?none:r.wrong==null?(r.done?`${r.done} of ${r.pages} pages done`:'no result yet'):`<b>${pct(r.wrong/r.pages)}</b><br>${r.wrong} of ${r.pages} pages<br>95% range ${pct(r.low)} to ${pct(r.high)}`;
+$('table').innerHTML=`<table><tr><th>Version</th><th>Dev error rate</th><th>Test error rate</th><th>Real hard pages that pass the code checks</th></tr>${V.map(v=>{const h=get('real',v);return`<tr><th><a href="#harness-${v}">${v}</a><br>${WHAT[v][0]}</th><td>${cell(get('dev',v))}</td><td>${cell(get('test',v),end?'not run on test':'no result yet')}</td><td>${h.pass==null?(h.done?`${h.done} of 100 done`:'no result yet'):`${h.pass} of 100`}</td></tr>`}).join('')}</table>`;
+const d=V.map(v=>get('dev',v)).filter(r=>r.kinds);$('kinds').innerHTML=d.length?`<h3>Wrong dev pages by kind of damage</h3><div class="scroll"><table><tr><th>Damage</th>${d.map(r=>`<th>${r.version}</th>`).join('')}</tr>${Object.keys(d[0].kinds).map(k=>`<tr><td>${KIND[k][0].replace('Damaged: ','')}</td>${d.map(r=>`<td>${r.kinds[k][0]} of ${r.kinds[k][1]}</td>`).join('')}</tr>`).join('')}</table></div>`:'';
+$('state').textContent=A.size?(end?'Round 1 is finished.':'Round 1 is still running, so some results are missing.'):'Round 1 is still running on Colab and has no saved answers yet. You can already see the pages, what I damaged, and the harness code.'}
+function list(){const s=shown();$('filter').innerHTML=Object.entries(F).filter(([k])=>!V.includes(k)||A.size).map(([k,f])=>`<button data-f="${k}" aria-pressed="${k===show}">${f[0]} (${P.filter(f[1]).length})</button>`).join('');
+$('list').innerHTML=s.map(p=>`<button data-p="${p.file}" aria-current="${p===P[at]}">${tag(p)}<br>${esc(p.pdf.split('/').pop())}, page ${p.page}</button>`).join('')||'<p>No pages here.</p>'}
+function one(){const p=P[at],a=ans(p,view),K=KIND[p.kind],real=p.kind==='real';if(view==='answer'&&real)view='draft';
+const views=[...V.map(v=>[v,`${v}: ${verdict(p,v)}`]),...(real?[]:[['answer','Right answer']]),['draft',real?'Input: draft':'Damaged input']];
+let body='';if(V.includes(view)){body=!a?`<p>There is no result for ${view} yet.</p>`:`${a.blocks?'':'<p class="wrong">The answer could not be read.</p>'}<p>${a.tries===1?'One try':a.tries+' tries'}.${a.rows?.length?' Coloured rows differ from the right answer.':a.wrong?' Rows are missing or in another order.':''}</p>${a.faults?.length?`<details><summary>What the code checks say about this answer (${a.faults.length})</summary><ul>${a.faults.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></details>`:''}${html(a.blocks,a.rows||[])}`}
+else if(view==='answer')body='<p>Read by code from the PDF before the damage. Two programs agreed on every table.</p>'+html(p.answer);
+else body=`<p>This is what the model got beside the picture.${p.draft_rows.length?' Coloured rows differ from the right answer.':''}</p>${p.draft.length?html(p.draft,p.draft_rows):'<p>No draft.</p>'}<details><summary>Stored words the model got</summary><pre>${esc(p.stored)||'(none)'}</pre></details>`;
+const shownV=V.includes(view)?view:null;
+$('one').innerHTML=`<div class="row"><button id="prev">Previous</button><button id="next">Next</button></div><h3>${esc(p.pdf.split('/').pop())}, page ${p.page}</h3><div class="damage${real?' none':''}">${tag(p)} ${K[1]}${real?'':' The PDF and its picture are unchanged.'}</div>
+<p><b>Spec file:</b> none was used. Round 1 has no spec files.${p.specs.length?' One that exists and fits a table here, for a later round:':' No existing spec fits a table on this page.'}</p>${p.specs.map(n=>`<details><summary>${esc(n)}.json (not used in round 1)</summary><pre>${esc(S.find(s=>s.name===n).text)}</pre></details>`).join('')}
+<p><b>Harness:</b> ${(shownV?[shownV]:V).map(v=>`<a href="#harness-${v}">code of ${v}</a>`).join(', ')}</p>
+<div class="row" role="group" aria-label="What to show">${views.map(([k,t])=>`<button data-v="${k}" aria-pressed="${k===view}">${view===k?t.replace(/<[^>]*>/g,''):t}</button>`).join('')}</div>
+<div class="two"><a href="${p.file}.jpg"><img src="${p.file}.jpg" alt="Picture of the PDF page"></a><div id="html">${body}</div></div>`}
+function code(){$('versions').innerHTML=V.map(v=>`<button data-h="${v}" aria-pressed="${v===ver}">${v}: ${WHAT[v][0]}</button>`).join('');const use=FILES[ver]||C.map(c=>c.name);
+$('code').innerHTML=`<p>${WHAT[ver][1]}</p><p><b>Spec files:</b> none in round 1.</p><p>All versions share these files. The coloured setting in rounds.py is what makes ${ver} different.</p>`+C.filter(c=>use.includes(c.name)).map((c,i)=>{let t=esc(c.text);if(!i)t=t.replace(new RegExp(`&#34;${ver}&#34;: \\{[^}]*\\}`),'<mark>$&</mark>');return`<details${i?'':' open'}><summary>${esc(c.name)}${c.name==='code/task.py'?' (the prompt and the scoring)':c.name==='code/hard.py'?' (starts the code checks)':i?'':' (runs the versions)'}</summary><pre>${t}</pre></details>`}).join('');const m=$('code').querySelector('mark');if(m){const q=m.closest('pre');q.scrollTop=m.offsetTop-q.offsetTop-60}}
+function go(){const h=location.hash.slice(1),m=h.match(/^(page|harness)-(\w+)$/);if(m?.[1]==='page'){const i=P.findIndex(p=>p.file===m[2]);if(i>=0){at=i;if(!shown().includes(P[at]))show='all';list();one()}}else if(m&&V.includes(m[2])){ver=m[2];code();$('harness').scrollIntoView()}else if(h)$(h)?.scrollIntoView()}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!P)return;const d=b.dataset;
+if(d.f){show=d.f;const s=shown();if(s.length&&!s.includes(P[at]))at=P.indexOf(s[0]);list();one()}
+else if(d.p)location.hash='page-'+d.p;else if(d.v){view=d.v;one();$('one').querySelector(`[data-v="${view}"]`).focus({preventScroll:true})}else if(d.h)location.hash='harness-'+d.h;
+else if(b.id==='prev'||b.id==='next'){const s=shown(),n=s.length,i=s.indexOf(P[at]);if(n)location.hash='page-'+s[(i+(b.id==='next'?1:n-1)+n)%n].file}});
+addEventListener('hashchange',go);
+const load=f=>fetch(f).then(r=>{if(!r.ok)throw Error(f);return r.json()});
+Promise.all(['pages','answers','specs','code','rates'].map(f=>load(f+'.json'))).then(([p,a,s,c,r])=>{P=p;A=new Map(a.map(x=>[x.version+x.file,x]));S=s;C=c;R=r;if(A.size)view='v0';rates();list();one();code();go()}).catch(e=>$('state').textContent='The data could not be loaded: '+e.message);
+}</script></body></html>

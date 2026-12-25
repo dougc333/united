@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>What did Opus fix?</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--line:#d9dde3;--soft:#f4f5f7;--ink:#1c2430;--dim:#5d6877;--blue:#1f5fbf;--good:#1e7a3c;--bad:#b3261e;--open:#8a5a00}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 -apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff}
+button,select,input{font:inherit;color:inherit;background:#fff;border:1px solid #bcc3cd;border-radius:6px;padding:5px 11px}button{cursor:pointer}button:hover{background:var(--soft)}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+.wrap{max-width:1500px;margin:0 auto;padding:0 20px}h1{font-size:20px;margin:16px 0 8px}.dim{color:var(--dim)}a{color:var(--blue)}
+table.sum{border-collapse:collapse;margin:4px 0 10px;font-variant-numeric:tabular-nums}.sum th,.sum td{text-align:right;padding:5px 14px;border-bottom:1px solid var(--line);font-weight:400}.sum th:first-child{text-align:left;padding-left:0;font-weight:600}.sum thead th{color:var(--dim)}.sum .f{color:var(--good);font-weight:600}.sum .s,.sum .n{color:var(--bad);font-weight:600}
+#bar{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:5;padding:9px 0}#bar .wrap{display:flex;gap:8px;align-items:center;flex-wrap:wrap}#bar button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}#bar input{min-width:180px}
+.row{border-bottom:1px solid var(--line);padding:16px 0 18px}.row.on{box-shadow:-12px 0 0 #fff,-16px 0 0 var(--blue)}.row header{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.row h2{font-size:15px;margin:0;font-weight:600}.row .where{margin:2px 0 10px;overflow-wrap:anywhere}
+.res{font-weight:600}.fixed{color:var(--good)}.still,.new{color:var(--bad)}.cant{color:var(--open)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.cols h3{font-size:12.5px;margin:0 0 4px;color:var(--dim);font-weight:600}
+.pic{position:relative;overflow:hidden;border:1px solid var(--line);cursor:zoom-in;background:var(--soft);display:block;width:100%;padding:0;border-radius:0}.pic img{position:absolute;display:block}.pic i{position:absolute;border:2px solid #c62828;background:#c6282814}
+.text{border:1px solid var(--line);padding:8px 10px;max-height:340px;overflow:auto;overflow-wrap:anywhere}.b{padding:4px 7px;margin:2px 0;color:var(--dim)}.b.hit{color:var(--ink);background:#fff6d8}.b small{display:block;font-size:11px;color:var(--dim)}.text table{border-collapse:collapse;font-size:12.5px}.text td,.text th{border:1px solid #bcc3cd;padding:2px 6px;text-align:left;vertical-align:top}.text tr.hit>*{background:#ffe9a8}.text th{background:var(--soft)}.skip{color:var(--dim);font-size:11.5px}.none{color:var(--dim);margin:4px 0}
+.ans{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:11px}.ans button[aria-pressed=true]{color:#fff}.ans .g[aria-pressed=true]{background:var(--good);border-color:var(--good)}.ans .r[aria-pressed=true]{background:var(--bad);border-color:var(--bad)}.ans .x[aria-pressed=true]{background:var(--dim);border-color:var(--dim)}
+dialog{border:0;padding:0;max-width:96vw;max-height:96vh}dialog img{display:block;width:min(1300px,94vw)}
+@media(max-width:900px){.cols{grid-template-columns:1fr}.wrap{padding:0 12px}.sum th,.sum td{padding:5px 8px}}
+</style></head><body>
+<div class="wrap"><h1>What did Opus fix?</h1><div id="sum"></div></div>
+<div id="bar"><div class="wrap"><span id="filters"></span><input id="find" type="search" placeholder="Find a document" aria-label="Find a document"><span id="count" class="dim" role="status"></span><a href="/boxes" style="margin-left:auto">Boxes and schema</a><a href="/">All pages</a></div></div>
+<div class="wrap" id="rows"></div><dialog id="zoom"><img alt="PDF page, enlarged"></dialog>
+<script>
+const $=s=>document.querySelector(s),make=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e}
+const KIND={words:"Words",numbers:"Numbers and codes",complete:"Missing or repeated text",order:"Reading order",levels:"Headings and lists",table_grid:"Table rows, columns, headers",table_cells:"Table cells"}
+const RES={fixed:["fixed","Fixed by Opus"],"still there":["still","Still there in Opus"],"can't tell":["cant","Not settled yet"],new:["new","Error in Opus, not on Colab’s list"]}
+let D,A,f="serious",size=40,at=-1
+const set=new URLSearchParams(location.search).get("set")||"test"
+// your answer wins over the check
+const ans=r=>A[r.id]?.answer||"",now=r=>{const a=ans(r);return a=="not an error"?"none":r.kind=="new"?(a=="opus is right"?"none":"new"):a=="opus is right"?"fixed":a=="opus is wrong"?"still there":r.outcome}
+const F=[["serious","Serious",r=>r.serious],["small","Small",r=>!r.serious],["still","Not fixed",r=>now(r)=="still there"],["new","Other errors in Opus",r=>r.kind=="new"],["cant","Not settled",r=>now(r)=="can't tell"],["mine","Not answered by me",r=>!ans(r)],["all","All",()=>1]]
+const rows=()=>D.rows.filter(r=>F.find(x=>x[0]==f)[2](r)&&r.title.toLowerCase().includes($("#find").value.toLowerCase()))
+function sum(){const n=(s,w)=>D.rows.filter(r=>r.serious==s&&now(r)==w).length,line=(t,s)=>{const c=D.rows.filter(r=>r.serious==s&&r.kind=="colab"&&now(r)!="none").length;return make("tr",{},make("th",{scope:"row",textContent:t}),make("td",{textContent:c}),make("td",{className:"f",textContent:n(s,"fixed")}),make("td",{className:"s",textContent:n(s,"still there")}),make("td",{textContent:n(s,"can't tell")}),make("td",{className:"n",textContent:n(s,"new")}))}
+ const done=D.rows.filter(ans).length
+ $("#sum").replaceChildren(make("table",{className:"sum"},make("thead",{},make("tr",{},...["","Errors after Colab","Fixed by Opus","Still there","Not settled yet","Other errors in Opus"].map(t=>make("th",{scope:"col",textContent:t})))),make("tbody",{},line("Serious",true),line("Small",false))),make("p",{className:"dim",textContent:`${D.pages} pages done by Opus so far. You have answered ${done} of ${D.rows.length} rows. Your answer replaces the check's result in this table.`}))}
+function filters(){$("#filters").replaceChildren(...F.map(([k,t,g])=>{const b=make("button",{textContent:`${t} (${D.rows.filter(g).length})`,onclick(){f=k;size=40;at=-1;draw()}});b.setAttribute("aria-pressed",k==f);b.style.marginRight="6px";return b}))}
+const src=r=>`/data/${D.set}/${encodeURIComponent(r.document)}/page-${String(r.page).padStart(3,"0")}/source.png`
+function pic(r){const[w,h]=r.size,b=r.boxes.slice(0,6),e=make("button",{className:"pic",title:"Click to enlarge the page",onclick(){$("#zoom img").src=src(r);$("#zoom").showModal()}});e.setAttribute("aria-label","PDF page, click to enlarge")
+ let x0=0,y0=0,x1=w,y1=h;if(b.length){const m=b[0];const cx=(m[0]+m[2])/2,W=Math.min(w,Math.max(w*.62,m[2]-m[0]+40));x0=Math.max(0,Math.min(w-W,cx-W/2));x1=x0+W;const H=Math.min(h,Math.max(W*.5,m[3]-m[1]+60)),cy=(m[1]+m[3])/2;y0=Math.max(0,Math.min(h-H,cy-H/2));y1=y0+H}
+ const W=x1-x0,H=y1-y0;e.style.aspectRatio=W/H;e.style.maxHeight=b.length?"none":"340px";const img=make("img",{src:src(r),alt:"",loading:"lazy"});Object.assign(img.style,{width:w/W*100+"%",left:-x0/W*100+"%",top:-y0/H*100+"%"});e.append(img)
+ for(const q of b){const i=make("i");Object.assign(i.style,{left:(q[0]-x0)/W*100+"%",top:(q[1]-y0)/H*100+"%",width:(q[2]-q[0])/W*100+"%",height:(q[3]-q[1])/H*100+"%"});e.append(i)}return e}
+const box=h=>{const e=make("div",{className:"text",dir:"auto"});e.innerHTML=h;return e} // made by bench.py: its own tags, all page text escaped
+function row(r,n){const w=RES[r.outcome],a=ans(r),isNew=r.kind=="new"
+ const btn=(v,c,t)=>{const b=make("button",{className:c,textContent:t,onclick(){at=n;answer(r,a==v?"":v)}});b.setAttribute("aria-pressed",a==v);return b}
+ const by={code:"compared by code",judge:"checked by a second Claude model"}[r.by]||"not checked yet"
+ const e=make("section",{className:"row"+(n==at?" on":"")},make("header",{},make("span",{className:"res "+w[0],textContent:w[1]}),make("h2",{textContent:r.why||KIND[r.question]})),
+  make("div",{className:"where dim"},`${r.serious?"Serious":"Small"} · ${KIND[r.question]} · ${r.title}, page ${r.page} · ${by}${r.because?": "+r.because:""}${r.you_said_no?" · You pressed “Not an error” on this one before":""}`),
+  make("div",{className:"cols"},make("div",{},make("h3",{textContent:"PDF"}),pic(r)),make("div",{},make("h3",{textContent:r.was=="after"?"After Colab":"Before Colab (Colab gave no result)"}),box(r.colab)),make("div",{},make("h3",{textContent:"Opus"}),box(r.opus))),
+  make("div",{className:"ans"},btn("opus is right","g",isNew?"Opus is right here":"Opus fixed it"),btn("opus is wrong","r",isNew?"Opus got this wrong":"Opus didn’t fix it"),btn("not an error","x",isNew?"Doesn’t matter":"Colab’s text was fine"),make("span",{className:"dim msg"})));e.dataset.id=r.id;return e}
+function draw(){sum();filters();const R=rows();$("#count").textContent=`${R.length} rows`;$("#rows").replaceChildren(...R.slice(0,size).map(row));if(R.length>size)$("#rows").append(make("p",{},make("button",{textContent:`Show ${Math.min(40,R.length-size)} more of ${R.length-size}`,onclick(){size+=40;draw()}})));if(!R.length)$("#rows").append(make("p",{className:"none",textContent:"No rows here."}))}
+async function answer(r,v){const old=A[r.id];if(v)A[r.id]={answer:v};else delete A[r.id];paint(r);let ok=false;try{ok=(await fetch("/api/bench",{method:"POST",keepalive:true,headers:{"Content-Type":"application/json"},body:JSON.stringify({set:D.set,id:r.id,answer:v})})).ok}catch{}
+ if(!ok){if(old)A[r.id]=old;else delete A[r.id]}paint(r);const m=document.querySelector(`[data-id="${CSS.escape(r.id)}"] .msg`);if(m)m.textContent=ok?(v?"Saved":"Answer removed"):"Not saved. Is server.py still running?"}
+function paint(r){sum();filters();const e=document.querySelector(`[data-id="${CSS.escape(r.id)}"]`);if(e){const n=[...$("#rows").children].indexOf(e);e.replaceWith(row(r,n))}} // the row stays in place even if the filter no longer fits
+$("#find").oninput=()=>{size=40;at=-1;draw()};$("#zoom").onclick=()=>$("#zoom").close()
+fetch("/api/bench/"+set).then(r=>r.ok?r.json():Promise.reject()).then(d=>{D=d;A=d.answers;draw()}).catch(()=>$("#rows").append(make("p",{textContent:"No comparison yet. Run bench.py, and check that server.py is running."})))
+</script></body></html>
