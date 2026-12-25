@@ -1,0 +1,191 @@
+[
+ {
+  "document": "NJ-FamilyCare-Dental-Services-",
+  "page": 60,
+  "rule": "row cut in two",
+  "verdict": "real",
+  "how": "the PDF draws a line through one row, and our table made two rows of it; rejoin with the row above"
+ },
+ {
+  "document": "NJ-FamilyCare-Dental-Services-",
+  "page": 119,
+  "rule": "row cut in two",
+  "verdict": "real",
+  "how": "the PDF draws a line through one row, and our table made two rows of it; rejoin with the row above"
+ },
+ {
+  "document": "Prior_Auth_MCORE_2026",
+  "page": 191,
+  "rule": "label missing or out of order",
+  "verdict": "real",
+  "how": "the PDF prints the last row of the table on this page; ours has a heading and a paragraph"
+ },
+ {
+  "document": "2026-WI-EG-H5253-024-000-EN",
+  "page": 11,
+  "rule": "two labels in one cell",
+  "verdict": "real",
+  "how": "two columns side by side in the PDF; our cell mixes their words"
+ },
+ {
+  "document": "2026-TX-EG-H0609-052-000-EN",
+  "page": 11,
+  "rule": "two labels in one cell",
+  "verdict": "real",
+  "how": "two columns side by side in the PDF; our cell mixes their words"
+ },
+ {
+  "document": "2026-AZ-EG-H0321-002-000-ES",
+  "page": 5,
+  "rule": "two labels in one cell",
+  "verdict": "real",
+  "how": "a heading over several rows, joined to the first of them"
+ },
+ {
+  "document": "2026-GA-EG-H3256-005-001-ES",
+  "page": 7,
+  "rule": "two labels in one cell",
+  "verdict": "real",
+  "how": "a heading over several rows, joined to the first of them"
+ },
+ {
+  "document": "2026-WA-EG-H2001-078-000-EN",
+  "page": 5,
+  "rule": "one amount missing",
+  "verdict": "real",
+  "how": "one cell under both columns in the PDF"
+ },
+ {
+  "document": "2026-WA-EG-H2001-051-000-ES",
+  "page": 7,
+  "rule": "one amount missing",
+  "verdict": "real",
+  "how": "one cell under both columns in the PDF"
+ },
+ {
+  "document": "2026-ME-EG-H2001-068-002-EN",
+  "page": 14,
+  "rule": "one amount missing",
+  "verdict": "real",
+  "how": "one cell under both columns in the PDF"
+ },
+ {
+  "document": "2026-FL-EG-H1889-026-000-EN",
+  "page": 16,
+  "rule": "one amount missing",
+  "verdict": "real",
+  "how": "one cell under both columns in the PDF"
+ },
+ {
+  "document": "2025-HI-EK-H2406-051-000-EN",
+  "page": 14,
+  "rule": "one amount missing",
+  "verdict": "real",
+  "how": "one cell under both columns in the PDF"
+ },
+ {
+  "document": "2026-GA-EG-H5322-049-001-EN",
+  "page": 18,
+  "rule": "no amount",
+  "verdict": "real",
+  "how": "one cell under both columns in the PDF"
+ },
+ {
+  "document": "2026-WA-EG-H2001-078-000-ES",
+  "page": 22,
+  "rule": "no amount",
+  "verdict": "real",
+  "how": "one cell under both columns in the PDF"
+ },
+ {
+  "document": "2026-NM-EG-H0294-049-000-EN",
+  "page": 29,
+  "rule": "row cut in two",
+  "verdict": "real",
+  "how": "the PDF draws no line above this row: it belongs to the row before it"
+ },
+ {
+  "document": "2026-VA-EG-H0421-001-000-ES",
+  "page": 28,
+  "rule": "row cut in two",
+  "verdict": "real",
+  "how": "the PDF draws no line above this row: it belongs to the row before it"
+ },
+ {
+  "document": "2026-HI-EG-H6824-002-000-ES",
+  "page": 29,
+  "rule": "row cut in two",
+  "verdict": "real",
+  "how": "the PDF draws no line above this row: it belongs to the row before it"
+ },
+ {
+  "document": "2026-MI-EG-H2247-005-000-ES",
+  "page": 25,
+  "rule": "empty cell",
+  "verdict": "real",
+  "how": "the PDF draws no line above this row: it belongs to the row before it"
+ },
+ {
+  "document": "2026-IN-EG-H2385-004-000-EN",
+  "page": 25,
+  "rule": "empty cell",
+  "verdict": "real",
+  "how": "the PDF draws no line above this row: it belongs to the row before it"
+ },
+ {
+  "document": "2026-IN-EG-H2385-004-000-ES",
+  "page": 33,
+  "rule": "empty cell",
+  "verdict": "real",
+  "how": "the PDF draws no line above this row: it belongs to the row before it"
+ },
+ {
+  "document": "2026-MA-EG-H2226-001-000-EN",
+  "page": 22,
+  "rule": "empty cell",
+  "verdict": "real",
+  "how": "the PDF draws no line above this row: it belongs to the row before it"
+ },
+ {
+  "document": "NY_EP_Subscriber_Contract_2_EN",
+  "page": 127,
+  "rule": "several rows in one",
+  "verdict": "real",
+  "how": "each amount stands beside a service of its own in the PDF; our table has them all in one row"
+ },
+ {
+  "document": "NY_EP_Subscriber_Contract_3_EN",
+  "page": 115,
+  "rule": "several rows in one",
+  "verdict": "real",
+  "how": "each amount stands beside a service of its own in the PDF; our table has them all in one row"
+ },
+ {
+  "document": "NY_EP_Subscriber_Contract_3_EN",
+  "page": 123,
+  "rule": "several rows in one",
+  "verdict": "real",
+  "how": "each amount stands beside a service of its own in the PDF; our table has them all in one row"
+ },
+ {
+  "document": "NY_EP_Subscriber_Contract_1_ES",
+  "page": 119,
+  "rule": "several rows in one",
+  "verdict": "real",
+  "how": "each amount stands beside a service of its own in the PDF; our table has them all in one row"
+ },
+ {
+  "document": "NY_EP_Subscriber_Contract_2_ES",
+  "page": 136,
+  "rule": "several rows in one",
+  "verdict": "real",
+  "how": "each amount stands beside a service of its own in the PDF; our table has them all in one row"
+ },
+ {
+  "document": "NY_EP_Subscriber_Contract_1_EN",
+  "page": 123,
+  "rule": "several rows in one",
+  "verdict": "real",
+  "how": "each amount stands beside a service of its own in the PDF; our table has them all in one row"
+ }
+]

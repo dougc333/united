@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "table": "essential_plan_costs",
+  "description": "New York Essential Plan contracts: a service and what the member pays.",
+  "recognise": {
+    "header_patterns": [
+      "cost-sharing|costos? compartidos?",
+      "(?:essential plan|plan essential).*"
+    ]
+  },
+  "cells": {
+    "names": [
+      "service",
+      "amount"
+    ],
+    "one_amount": {
+      "1": "\\$\\s?\\d|\\d\\s?%|covered in full|cubiert[oa]s? (?:en su totalidad|por completo|totalmente)"
+    }
+  },
+  "waivers": [
+    {
+      "match": "(?:up to \\$\\d+ per plan year|hasta \\$\\d+ por a[nñ]o del plan)",
+      "reason": "One service with a yearly and a part-year amount. Seen on NY-EP2-Getting-Started-EN page 5."
+    },
+    {
+      "match": "^several rows in one: 2 amounts: (?:out-of-pocket limit|l[ií]mite de gastos)",
+      "reason": "One limit, with a second one for drugs in the same cell. Seen on NY_EP_Subscriber_Contract_3_EN page 114."
+    }
+  ]
+}

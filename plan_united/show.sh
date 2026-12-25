@@ -1,0 +1,1 @@
+sqlite3 -header -column /Users/dc/plan_united/out/run.db "select substr(document,1,24) d,page p,status,reader,rounds r,words,lost,added,language l,round(usd,5) usd,seconds s,fail,substr(note,1,80) note from pages $1"

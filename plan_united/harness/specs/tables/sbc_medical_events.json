@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "table": "sbc_medical_events",
+  "description": "Summary of Benefits and Coverage: the federal form, common medical events.",
+  "recognise": {
+    "header_patterns": [
+      "common medical event",
+      "services you may need",
+      "what you will pay.*",
+      "<<",
+      "limitations.*"
+    ]
+  },
+  "cells": {
+    "names": [
+      "event",
+      "service",
+      "cost in network",
+      "cost out of network",
+      "limits"
+    ],
+    "required": [
+      1,
+      2,
+      3
+    ],
+    "ignore": "network provider|in-network|out-of-network"
+  },
+  "waivers": [
+    {
+      "match": "^empty cell: no cost in network: .*Specialty drugs",
+      "document": "NY-2026-EP-",
+      "reason": "Printed empty. Seen on NY-2026-EP-1-SBC page 2."
+    },
+    {
+      "match": "^empty cell: no cost in network: .*Physician/surgeon fees",
+      "document": "MTRO-NG-50100100-EPO-ZD-25-SILVER",
+      "reason": "Printed empty. Seen on page 3."
+    }
+  ]
+}

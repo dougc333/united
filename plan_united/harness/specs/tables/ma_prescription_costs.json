@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "version": 2,
+  "table": "ma_prescription_costs",
+  "description": "Medicare Advantage prescription drug costs: coverage stages and tiers, and what the member pays.",
+  "recognise": {
+    "titles": "(?:(?:medicare part d )?prescription drugs|medicamentos con receta)[*¹²³]*(?: \\((?:continued|cont\\.?|continuaci[oó]n)\\))?",
+    "first_row": [
+      "deductible|deducible",
+      ".*\\$.*|.*deduc.*"
+    ]
+  },
+  "values": {
+    "looks_like": "\\$\\s?\\d|\\d\\s?%|not covered|no (?:est[aá] )?cubiert|sin cobertura|no coverage|covered|cubiert|no charge|sin costo|included|incluid|allowance|cr[eé]dito|credit|unlimited|ilimitad|stage|etapa|supply|suministro",
+    "starts_like": "\\W*(?:\\$\\s?\\d|\\d+(?:\\.\\d+)?\\s?%|not covered|no coverage|sin cobertura|no (?:est[aá] )?cubiert)"
+  },
+  "headings": "(?:(?:in|out-of)-network|(?:dentro|fuera) de la red|network|benefits?|beneficios?|with(?:out)? medicaid cost share \\w+|(?:con|sin) (?:la )?(?:asistencia|protecci[oó]n)[^$]*medicaid[^$]*|uhc [^$]+|your costs?|you pay|usted paga|\\s)+\\*?",
+  "notes": ".{45,}|[¹²³*^†1-9]",
+  "waivers": [],
+  "labels": [
+    "All other drugs",
+    "Cobertura Inicial",
+    "Deducible",
+    "Deductible",
+    "Generic (including brand drugs treated as generic)",
+    "Initial Coverage",
+    "Todos los demás medicamentos"
+  ]
+}
