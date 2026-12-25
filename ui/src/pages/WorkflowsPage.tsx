@@ -27,6 +27,19 @@ interface Step1Summary {
     precomputed_docling_unique_pages: number;
     precomputed_docling_table_pages: number;
   };
+  by_route_category?: Array<{
+    category: string;
+    pages: number;
+    pct: number;
+    pdfs: number;
+    docling_already_covered: number;
+  }>;
+  multi_label_flags?: {
+    blank_form_pages: number;
+    blank_form_pdfs: number;
+    kff_ey_figure_pages: number;
+    kff_ey_figure_pdfs: number;
+  };
   by_prefilter_state?: Array<{ state: string; pages: number; pct: number; pdfs: number }>;
   by_structural_stratum?: Array<{
     stratum: string;
@@ -251,12 +264,12 @@ export default function WorkflowsPage() {
               </div>
             </div>
 
-            {step1Summary.data?.by_structural_stratum && (
+            {step1Summary.data?.by_route_category && (
               <div className="overflow-x-auto">
                 <table className="w-full border-collapse text-left text-xs">
                   <thead className="bg-slate-50 text-[11px] uppercase text-slate-600">
                     <tr>
-                      <th className="border-b px-3 py-1.5">Structural Stratum (Unique Pages)</th>
+                      <th className="border-b px-3 py-1.5">Category (route_category)</th>
                       <th className="border-b px-3 py-1.5 text-right">Unique Pages</th>
                       <th className="border-b px-3 py-1.5 text-right">Corpus %</th>
                       <th className="border-b px-3 py-1.5 text-right">Canonical PDFs</th>
@@ -264,17 +277,29 @@ export default function WorkflowsPage() {
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100">
-                    {step1Summary.data.by_structural_stratum.map((row) => (
-                      <tr key={row.stratum} className="hover:bg-slate-50">
-                        <td className="px-3 py-1.5 font-mono">{row.stratum}</td>
-                        <td className="px-3 py-1.5 text-right font-medium">{row.pages.toLocaleString()}</td>
-                        <td className="px-3 py-1.5 text-right">{row.pct.toFixed(2)}%</td>
-                        <td className="px-3 py-1.5 text-right">{row.pdfs.toLocaleString()}</td>
-                        <td className="px-3 py-1.5 text-right text-slate-600">
-                          {row.docling_already_covered.toLocaleString()}
-                        </td>
-                      </tr>
-                    ))}
+                    {step1Summary.data.by_route_category.map((row) => {
+                      const flags = step1Summary.data?.multi_label_flags;
+                      const note =
+                        row.category === "prose_or_skip" && flags
+                          ? ` (incl. ${flags.blank_form_pages.toLocaleString()} blank forms)`
+                          : row.category === "kff_ey_figures"
+                          ? " (candidate pool)"
+                          : "";
+                      return (
+                        <tr key={row.category} className="hover:bg-slate-50">
+                          <td className="px-3 py-1.5">
+                            <code className="font-mono font-semibold text-slate-900">{row.category}</code>
+                            {note && <span className="text-slate-500">{note}</span>}
+                          </td>
+                          <td className="px-3 py-1.5 text-right font-medium">{row.pages.toLocaleString()}</td>
+                          <td className="px-3 py-1.5 text-right">{row.pct.toFixed(2)}%</td>
+                          <td className="px-3 py-1.5 text-right">{row.pdfs.toLocaleString()}</td>
+                          <td className="px-3 py-1.5 text-right text-slate-600">
+                            {row.docling_already_covered.toLocaleString()}
+                          </td>
+                        </tr>
+                      );
+                    })}
                   </tbody>
                 </table>
               </div>
