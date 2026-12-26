@@ -50,3 +50,8 @@ pages = {1: [{"type": "table", "id": "b1", "box": None, "text": "", "rows": [["S
 f = join_tables.join(pages); assert len(f) == 1 and len(f[0]["rows"]) == 4 and not join_tables.check(pages, f)
 lost = copy.deepcopy(f); lost[0]["rows"].pop(); lost[0]["source"].pop(); twice = copy.deepcopy(f); twice[0]["rows"].append(twice[0]["rows"][-1]); twice[0]["source"].append(twice[0]["source"][-1])
 assert join_tables.check(pages, lost) and join_tables.check(pages, twice); print("ok  lost and doubled rows are noticed")
+# 9 words called missing: a true claim stands although the same words are elsewhere in our text
+two = [{"type": "table", "text": "", "rows": [["Doctor visit", "$15 per visit"], ["Lab", ""]]}]; claim = {"question": "complete", "printed": "$15 per visit", "shown": ""}
+pdf = "Doctor visit $15 per visit Lab $15 per visit"; full = [{**two[0], "rows": [two[0]["rows"][0], ["Lab", "$15 per visit"]]}]
+assert R.look_up(claim, two, pdf) == "stands" and R.look_up(claim, full, pdf) == "false" and R.look_up(claim, full, "") == "stands"
+print("ok  a missing cell is not excused by the same words in another row")

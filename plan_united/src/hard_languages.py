@@ -10,6 +10,7 @@ from pathlib import Path
 import pymupdf
 
 from config import HOME, PDFS
+from provider_pages import kind as provider_kind
 
 EN = set("the and of to for you your in is are or with not may this that by on if be as from will have can at we our any all plan care".split())
 ES = set("el la los las de del que y en para por su sus con una un es son se no si o al como puede usted este esta cuidado plan atención más".split()) - {"plan", "no"}
@@ -98,8 +99,8 @@ if __name__ == "__main__":
         if DIRECTORY.search(k[0]) and lang in ("Spanish", "unclear") and by_name(k[0]) == "English?":
             lang, how = "English", "address list"  # names of streets and people look Spanish
         kind = "picture or scan" if "scan" in w or "no text" in w else "garbled text" if garbled else "table" if "table" in w else "amount apart from its text" if "amount" in w else "plain"
-        go = lang in ("English", "mixed", "unclear") and doc_lang.get(k[0], "English") in ("English", "mixed", "unclear") and not DIRECTORY.search(k[0])  # the person, 2026-12-25: only English; address lists wait for their own batch
-        out.append({"rel_path": k[0], "page": k[1], "copy": r["kind"], "language": lang, "told_by": how, "type": kind, "english_version": (twin(k[0], names) or "") if lang == "Spanish" else "", "directory": "yes" if DIRECTORY.search(k[0]) else "", "go": "yes" if go else "", "why": w[:120]})
+        go = lang in ("English", "mixed", "unclear") and doc_lang.get(k[0], "English") in ("English", "mixed", "unclear") and not DIRECTORY.search(k[0]) and not provider_kind(*k)  # only English; address lists wait for their own batch
+        out.append({"rel_path": k[0], "page": k[1], "copy": r["kind"], "language": lang, "told_by": how, "type": kind, "english_version": (twin(k[0], names) or "") if lang == "Spanish" else "", "directory": "yes" if DIRECTORY.search(k[0]) or provider_kind(*k) else "", "go": "yes" if go else "", "why": w[:120]})
     with open(HOME / "planning/hard_pages.csv", "w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, out[0])
         w.writeheader()

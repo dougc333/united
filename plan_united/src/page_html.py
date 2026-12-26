@@ -26,13 +26,18 @@ def heading_level(b, blocks):
     return min(3, 1 + sizes.index(round(b["size"]))) if round(b["size"]) in sizes else 3
 
 
+# checkbox and tick signs stay as they are, also when the PDF stores them as letters of a symbol font; other signs become a plain bullet
+BOXES = {**{c: c for c in "☐□❏❑❒☑☒✓✔✗✘"}, "\uf0a8": "☐", "\uf06f": "☐", "\uf071": "❑", "\uf072": "❒", "\uf0fe": "☑", "\uf0fd": "☒", "\uf0fc": "✓"}
 LEFT, UP = "<<", "^^"  # a cell that belongs to the wider cell on its left, or the taller cell above it
 
 
 def table_rows(rows):
     """Table rows as HTML, with colspan and rowspan for the marks above."""
     out = []
+    no_names = len(rows) > 1 and not any((c or "").replace(LEFT, "").strip() for c in rows[0]) and UP not in rows[1]  # a table without printed column names
     for i, r in enumerate(rows):
+        if no_names and not i:
+            continue
         line, t = "", "td" if i else "th"
         for j, c in enumerate(r):
             if c == LEFT and j or c == UP and i:
@@ -60,7 +65,7 @@ def body_html(blocks):
             out.append(f"<h{n}{a}>{e}</h{n}>")
         elif b["type"] == "item":
             m = b.get("marker") or "\u2022"
-            m = m if m.isascii() and m != "o" else "\u2022" if m != "o" else "\u25e6"
+            m = BOXES[m] if m in BOXES else m if m.isascii() and m != "o" else "\u2022" if m != "o" else "\u25e6"
             out.append(f'<li{a}><span class="m">{html.escape(m)}</span>{e}</li>')
         elif b["type"] == "table":
             out.append(f"<table{a}>{table_rows(b['rows'])}</table>")
