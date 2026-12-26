@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "table": "handbook_services",
+  "description": "Member handbooks: a service, its description, limits and prior authorization.",
+  "recognise": {
+    "header_patterns": [
+      "service|servicio",
+      "descripti?on|descripci.n",
+      "coverage/limitations|cobertura/limitaciones",
+      "prior authorization|autorizaci.n previa|preautorizaci.n"
+    ]
+  },
+  "cells": {
+    "names": [
+      "service",
+      "description",
+      "limits",
+      "prior authorization"
+    ],
+    "required": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "heading_rows": true
+  },
+  "waivers": []
+}

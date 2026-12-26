@@ -1,0 +1,21 @@
+# Results, databases, page files and logs: made by the scripts, up to 17 GB
+/out*/
+/runs/
+/harness/runs/
+/colab/full_*/
+*.zip
+*.tar.gz
+*.db
+*.db-*
+*.log
+*.pdf
+*.png
+*.jpg
+__pycache__/
+# planning/: keep the scripts, not what they wrote
+/planning/*
+!/planning/*.py
+# Private planning notes
+/plan.md
+/cost.md
+/harness/design.md

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "table": "snp_health_needs",
+  "description": "Special needs plans: a health need, the services for it, the cost and the limits.",
+  "recognise": {
+    "header_patterns": [
+      "health need or .*|problema o necesidad.*|necesidad.*",
+      "services? you may need.*|servicios? que .*",
+      "your costs? .*|sus costos .*",
+      "limitations.*|limitaciones.*|informaci.n.*"
+    ]
+  },
+  "cells": {
+    "names": [
+      "need",
+      "service",
+      "cost",
+      "limits"
+    ],
+    "required": [
+      1,
+      2
+    ]
+  },
+  "waivers": [
+    {
+      "match": "Nurse Hotline",
+      "document": "",
+      "reason": "Printed without a service or a cost. Seen on 2026-NM-EG-H0294-049-000-ES page 21."
+    },
+    {
+      "match": "^empty cell: no cost: .*Visitas virtuales de salud mental",
+      "document": "2026-IN-EG-H2385-",
+      "reason": "Printed without a cost. Seen on 2026-IN-EG-H2385-003-000-ES page 28."
+    },
+    {
+      "match": "^empty cell: no cost: .*Over-the-counter",
+      "document": "2026-IN-EG-H2385-",
+      "reason": "Printed without a cost. Seen on the Spanish edition, 2026-IN-EG-H2385-004-000-ES page 33."
+    }
+  ]
+}
