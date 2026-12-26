@@ -1,0 +1,22 @@
+# For the whole cluster. The agent's own metrics are set up in ../k8s/agent.yaml; Substrate's parts send theirs by themselves.
+# Network flows between pods, counted by Dataplane V2. Without this the counts exist but nobody collects them.
+apiVersion: monitoring.googleapis.com/v1
+kind: ClusterPodMonitoring
+metadata: {name: advanced-datapath-observability-metrics}
+spec:
+  selector: {matchLabels: {k8s-app: cilium}}
+  endpoints:
+  - port: flowmetrics
+    interval: 60s
+    metricRelabeling:
+    - {sourceLabels: [__name__], regex: "pod_flow_(ingress|egress)_flows_count", action: keep}
+  targetLabels: {metadata: []}
+---
+# One log line for each connection that a network policy refused.
+apiVersion: networking.gke.io/v1alpha1
+kind: NetworkLogging
+metadata: {name: default}
+spec:
+  cluster:
+    allow: {log: false, delegate: false}
+    deny: {log: true, delegate: false}

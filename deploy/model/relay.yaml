@@ -1,0 +1,45 @@
+# Between the agents and the model. Made by ../deploy.sh model, which also makes the Secret and the ConfigMap.
+apiVersion: v1
+kind: Service
+metadata: {name: model, namespace: united-model}
+spec:
+  selector: {app: relay}
+  ports: [{name: http, port: 8000}]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: relay, namespace: united-model}
+spec:
+  selector: {matchLabels: {app: relay}}
+  template:
+    metadata: {labels: {app: relay}}
+    spec:
+      automountServiceAccountToken: false
+      securityContext: {runAsNonRoot: true, runAsUser: 10001, runAsGroup: 10001, seccompProfile: {type: RuntimeDefault}}
+      containers:
+      - name: relay
+        image: __IMAGE__                 # the agent's image, because Python is in it
+        command: [python, /relay/relay.py]
+        envFrom: [{secretRef: {name: model}}]
+        ports: [{name: http, containerPort: 8000}]
+        readinessProbe: {httpGet: {path: /healthz, port: http}}
+        resources: {requests: {cpu: 50m, memory: 64Mi}, limits: {memory: 128Mi}}
+        securityContext: {allowPrivilegeEscalation: false, readOnlyRootFilesystem: true, capabilities: {drop: [ALL]}}
+        volumeMounts: [{name: code, mountPath: /relay}]
+      volumes: [{name: code, configMap: {name: relay}}]
+---
+# Only the agents may use the model: the pods directly, the Substrate agents through Substrate's egress gateway
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata: {name: relay, namespace: united-model}
+spec:
+  podSelector: {}
+  policyTypes: [Ingress, Egress]
+  ingress:
+  - from:
+    - namespaceSelector: {matchLabels: {kubernetes.io/metadata.name: united-k8s}}
+    - namespaceSelector: {matchLabels: {kubernetes.io/metadata.name: ate-system}}
+      podSelector: {matchLabels: {app: atenet-egress}}
+    ports: [{protocol: TCP, port: http}]
+  egress:
+  - ports: [{protocol: TCP, port: 443}, {protocol: UDP, port: 53}, {protocol: TCP, port: 53}]

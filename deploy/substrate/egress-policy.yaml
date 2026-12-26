@@ -1,0 +1,6 @@
+# The only address a Substrate agent may reach. Each agent needs its own copy; ../deploy.sh open-substrate makes it.
+rules:
+- http:
+    hostnames: ["model.united-model.svc.cluster.local"]
+    ports:
+      numbers: [8000]

@@ -1,0 +1,29 @@
+# The test client inside the cluster, so that the Mac's own network isn't measured. It uses the agent's image because Python is in it.
+apiVersion: v1
+kind: Namespace
+metadata: {name: united-bench}
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata: {name: probe, namespace: united-bench}
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: __NAME__, namespace: united-bench, labels: {app: probe}}
+spec:
+  serviceAccountName: probe
+  automountServiceAccountToken: false
+  securityContext: {runAsNonRoot: true, runAsUser: 10001, runAsGroup: 10001, fsGroup: 10001, seccompProfile: {type: RuntimeDefault}}
+  containers:
+  - name: probe
+    image: __IMAGE__
+    command: [python, -c, "import signal; signal.signal(signal.SIGTERM, lambda *_: exit()); signal.pause()"]
+    resources: {requests: {cpu: 250m, memory: 256Mi}, limits: {memory: 1Gi}}
+    securityContext: {allowPrivilegeEscalation: false, readOnlyRootFilesystem: true, capabilities: {drop: [ALL]}}
+    volumeMounts:
+    - {name: code, mountPath: /probe}
+    - {name: router-client, mountPath: /run/router-client}
+  volumes:
+  - {name: code, configMap: {name: probe}}
+  - name: router-client
+    __CLIENT_VOLUME__

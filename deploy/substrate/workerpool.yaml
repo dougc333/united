@@ -1,0 +1,21 @@
+# The agent on Agent Substrate: a few warm worker pods that many agents take turns on.
+apiVersion: v1
+kind: Namespace
+metadata: {name: united-substrate}
+---
+apiVersion: ate.dev/v1
+kind: WorkerPool
+metadata:
+  name: united-agent
+  namespace: united-substrate
+  labels: {workload: united-agent}
+spec:
+  replicas: __WORKERS__
+  workerImage: __WORKER_IMAGE__
+  sandboxClasses:
+  - name: gvisor
+  template:
+    # One agent at a time on each worker: its limit is 1 CPU, and that is all a worker has.
+    resources:
+      requests: {cpu: 250m, memory: 1Gi}
+      limits: {cpu: "1", memory: 1Gi}

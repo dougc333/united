@@ -1,0 +1,74 @@
+# The agent on plain Kubernetes: one pod for each agent, always on.
+# A StatefulSet gives each agent a fixed name (united-agent-0, -1, ...), because a conversation lives in the memory of one pod.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: united-k8s
+  labels: {pod-security.kubernetes.io/enforce: restricted}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: united-agent, namespace: united-k8s}
+spec:
+  clusterIP: None
+  selector: {app: united-agent}
+  ports: [{name: http, port: 8080}]
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata: {name: united-agent, namespace: united-k8s}
+spec:
+  serviceName: united-agent
+  replicas: __REPLICAS__
+  podManagementPolicy: Parallel
+  selector: {matchLabels: {app: united-agent}}
+  template:
+    metadata: {labels: {app: united-agent}}
+    spec:
+      automountServiceAccountToken: false
+      terminationGracePeriodSeconds: 20
+      securityContext: {runAsNonRoot: true, runAsUser: 10001, runAsGroup: 10001, seccompProfile: {type: RuntimeDefault}}
+      containers:
+      - name: agent
+        image: __IMAGE__
+        env:
+        - {name: PLATFORM, value: k8s}
+        - {name: ALLOWED_HOSTS, value: "agent,localhost:8541,127.0.0.1:8541"}
+        - {name: MODEL_URL, value: "http://model.united-model.svc.cluster.local:8000"}
+        ports: [{name: http, containerPort: 8080}]
+        startupProbe: {httpGet: {path: /readyz, port: http}, periodSeconds: 1, failureThreshold: 120}
+        readinessProbe: {httpGet: {path: /readyz, port: http}, periodSeconds: 5}
+        livenessProbe: {httpGet: {path: /healthz, port: http}, periodSeconds: 10, timeoutSeconds: 5}
+        # The same limits as the actor on Substrate
+        resources:
+          requests: {cpu: 250m, memory: 512Mi}
+          limits: {cpu: "1", memory: 512Mi}
+        securityContext: {allowPrivilegeEscalation: false, readOnlyRootFilesystem: true, capabilities: {drop: [ALL]}}
+        volumeMounts: [{name: tmp, mountPath: /tmp}]
+      volumes: [{name: tmp, emptyDir: {}}]
+---
+# Only the test client and Google's metrics collector may connect. The agent itself may only reach the model's relay and DNS.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata: {name: united-agent, namespace: united-k8s}
+spec:
+  podSelector: {}
+  policyTypes: [Ingress, Egress]
+  ingress:
+  - from:
+    - namespaceSelector: {matchLabels: {kubernetes.io/metadata.name: united-bench}}
+    - namespaceSelector: {matchLabels: {kubernetes.io/metadata.name: gmp-system}}
+    - namespaceSelector: {matchLabels: {kubernetes.io/metadata.name: gke-gmp-system}}
+    ports: [{protocol: TCP, port: http}]
+  egress:
+  - to: [{namespaceSelector: {matchLabels: {kubernetes.io/metadata.name: united-model}}}]
+    ports: [{protocol: TCP, port: 8000}]
+  - ports: [{protocol: UDP, port: 53}, {protocol: TCP, port: 53}]
+---
+# Google's managed Prometheus reads /metrics of every agent
+apiVersion: monitoring.googleapis.com/v1
+kind: PodMonitoring
+metadata: {name: united-agent, namespace: united-k8s}
+spec:
+  selector: {matchLabels: {app: united-agent}}
+  endpoints: [{port: http, path: /metrics, interval: 30s}]

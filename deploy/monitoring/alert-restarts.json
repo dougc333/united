@@ -1,0 +1,18 @@
+{
+ "displayName": "United agent: a container keeps restarting",
+ "combiner": "OR",
+ "documentation": {
+  "content": "Usually out of memory, or an index that is missing from the image: `kubectl describe pod`.",
+  "mimeType": "text/markdown"
+ },
+ "conditions": [
+  {
+   "displayName": "United agent: a container keeps restarting",
+   "conditionPrometheusQueryLanguage": {
+    "query": "increase(kubernetes_io:container_restart_count{monitored_resource=\"k8s_container\",namespace_name=~\"united-k8s|united-substrate\"}[15m]) > 2",
+    "duration": "0s",
+    "evaluationInterval": "60s"
+   }
+  }
+ ]
+}

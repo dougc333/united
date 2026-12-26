@@ -1,0 +1,20 @@
+# Nothing goes to the build unless it is named here. held_out/ and the 19 GB of PDFs must stay out.
+*
+!agent_ui/server.py
+!agent_ui/standin.py
+!agent_ui/ui/package.json
+!agent_ui/ui/package-lock.json
+!agent_ui/ui/index.html
+!agent_ui/ui/tsconfig.json
+!agent_ui/ui/vite.config.ts
+!agent_ui/ui/src
+!search_evals/provider_search
+!search_evals/plans.json
+!search_evals/zips.csv
+!search_evals/search_config.json
+!search_evals/index_words.json
+!search_evals/limits.json
+!search_evals/results
+!search_evals/questions/questions.json
+!deploy/agent/serve.py
+**/__pycache__
