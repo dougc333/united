@@ -1,0 +1,8 @@
+# made by the scripts; kept local
+cache/
+labels.json
+labels.tmp
+sample_manifest.json
+sample_results.jsonl
+score_report.md
+__pycache__/

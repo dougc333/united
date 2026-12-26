@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Table review (blind)</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--bd:#d9dde3;--tx:#1d2330;--mut:#667085;--py:#e8730c;--dl:#7c3aed;--ok:#157f3b;--bad:#c0392b}
+*{box-sizing:border-box}body{margin:0;font:14px system-ui,sans-serif;background:var(--bg);color:var(--tx);height:100vh;display:flex;flex-direction:column}
+header{display:flex;gap:10px;align-items:center;padding:8px 12px;background:var(--card);border-bottom:1px solid var(--bd);flex-wrap:wrap}
+header .sp{flex:1}button,select{font:inherit;padding:5px 10px;border:1px solid var(--bd);border-radius:6px;background:#fff;cursor:pointer}
+button:hover{background:#eef1f5}button.on{outline:2px solid #2563eb}button:disabled{opacity:.45;cursor:default}
+.lab-table.on{background:#dff3e5;border-color:var(--ok)}.lab-no_table.on{background:#fbe3e0;border-color:var(--bad)}.lab-unsure.on{background:#fff3cd;border-color:#b7791f}
+main{flex:1;display:grid;grid-template-columns:minmax(380px,46%) 1fr;gap:10px;padding:10px;min-height:0}
+.pane{background:var(--card);border:1px solid var(--bd);border-radius:8px;overflow:auto;min-height:0}
+.pdf{position:relative;padding:8px}.wrap{position:relative;display:inline-block;line-height:0}.wrap img{max-width:100%;height:auto;display:block}
+.wrap svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.tabs{display:flex;gap:4px;padding:6px 8px;border-bottom:1px solid var(--bd);position:sticky;top:0;background:var(--card);z-index:2;align-items:center}
+.tabs button.act{background:#e8eefc;border-color:#2563eb}.body{padding:10px}
+pre{white-space:pre-wrap;font:12.5px/1.45 ui-monospace,Menlo,monospace;margin:0}
+.tbl{margin-bottom:18px}.tbl h4{margin:0 0 4px;display:flex;gap:8px;align-items:center}
+.tag{font-size:12px;padding:1px 7px;border-radius:10px;color:#fff}.tag.py{background:var(--py)}.tag.dl{background:var(--dl)}
+.tbl table{border-collapse:collapse;font-size:12.5px;width:100%}.tbl td,.tbl th{border:1px solid var(--bd);padding:3px 6px;vertical-align:top;text-align:left}
+.tbl th{background:#f0f2f6}.tbl.py table{outline:2px solid var(--py)}.tbl.dl table{outline:2px solid var(--dl)}
+.locked{color:var(--mut);padding:24px;text-align:center}.mut{color:var(--mut)}.row{display:flex;gap:6px;align-items:center;margin:6px 0;flex-wrap:wrap}
+.chip{padding:1px 8px;border-radius:10px;background:#eef1f5;font-size:12px}.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin:0 4px -2px 10px}
+.warn{background:#fff3cd;border:1px solid #e0b64a;padding:6px 10px;border-radius:6px;margin:6px 0}
+</style></head><body>
+<header>
+  <b>Table review</b>
+  <select id="split" title="Tune is for working; held-out is for the final measurement only"><option value="tune">tune</option><option value="heldout">held-out (final measurement only)</option></select>
+  <select id="filter"><option value="todo">unlabelled</option><option value="all">all</option><option value="done">labelled</option></select>
+  <button id="prev">◀</button><span id="pos" class="mut"></span><button id="next">▶</button>
+  <span id="prog" class="mut"></span><span class="sp"></span>
+  <span class="mut">Does this page contain a data table?</span>
+  <button class="lab-table" data-l="table">Table (T)</button>
+  <button class="lab-no_table" data-l="no_table">No table (N)</button>
+  <button class="lab-unsure" data-l="unsure">Unsure (U)</button>
+  <button id="peek" title="Reveal boxes and extracted tables without labelling; recorded as a peek">Peek (P)</button>
+</header>
+<main>
+  <div class="pane pdf"><div class="mut" id="src"></div><div class="wrap" id="wrap"><img id="img" alt="page"><svg id="svg" viewBox="0 0 1000 1000" preserveAspectRatio="none"></svg></div></div>
+  <div class="pane">
+    <div class="tabs"><button data-t="text" class="act">Text extract</button><button data-t="tables">Extracted tables</button><button data-t="info">Router / detectors</button>
+      <span class="legend mut"><i style="background:var(--py)"></i>PyMuPDF<i style="background:var(--dl)"></i>Docling</span></div>
+    <div class="body" id="body"></div>
+  </div>
+</main>
+<script>
+const $=s=>document.querySelector(s);let sticky=null,items=[],view=[],pos=0,tab='text',cur=null,state={},tables=null,info=null,seq=0;
+async function j(u,o){const r=await fetch(u,o);return r.status===204?null:r.json()}
+async function init(){items=await j('/api/items');refilter(0)}
+function refilter(keepI){const sp=$('#split').value,f=$('#filter').value;
+  view=items.filter(x=>x.split===sp&&(f==='all'||x.i===sticky||(f==='todo'?!x.label:!!x.label)));
+  const lab=items.filter(x=>x.split===sp&&x.label).length,tot=items.filter(x=>x.split===sp).length;
+  $('#prog').textContent=`${lab}/${tot} labelled (${sp})`;
+  pos=Math.max(0,Math.min(pos,view.length-1));if(keepI!=null&&keepI!==0){const k=view.findIndex(x=>x.i===keepI);if(k>=0)pos=k}
+  show()}
+async function show(){const my=++seq;tables=null;info=null;
+  if(!view.length){$('#pos').textContent='nothing here';$('#img').removeAttribute('src');$('#svg').innerHTML='';$('#body').innerHTML='<div class="locked">No pages in this view.</div>';return}
+  cur=view[pos];$('#pos').textContent=`${pos+1} / ${view.length}`;
+  $('#img').src=`/api/item/${cur.i}/page.png?dpi=110`;$('#svg').innerHTML='';
+  $('#src').textContent=`${cur.file} · page ${cur.page}`;
+  state=await j(`/api/item/${cur.i}/state`);if(my!==seq)return;
+  document.querySelectorAll('header [data-l]').forEach(b=>b.classList.toggle('on',state.label===b.dataset.l));
+  if(!unlocked()){j(`/api/item/${cur.i}/warm`)}           // pre-compute tables silently for later
+  const nx=view[pos+1];if(nx)fetch(`/api/item/${nx.i}/warm`);
+  await render()}
+const unlocked=()=>!!(state&&(state.label||state.peeked));
+async function render(){const my=seq;
+  document.querySelectorAll('.tabs [data-t]').forEach(b=>b.classList.toggle('act',b.dataset.t===tab));
+  $('#peek').disabled=unlocked();
+  if(unlocked()&&!tables){tables=await j(`/api/item/${cur.i}/tables`);info=await j(`/api/item/${cur.i}/info`);if(my!==seq)return}
+  drawBoxes();const b=$('#body');
+  if(tab==='text'){const t=await j(`/api/item/${cur.i}/text`);if(my!==seq)return;
+    b.innerHTML=`<div class="mut" style="margin-bottom:6px">Plain text from the PDF (reading order). This is not a detector output.</div><pre>${esc(t.text||'(no text layer)')}</pre>`;return}
+  if(!unlocked()){b.innerHTML=`<div class="locked">Label the page, or Peek, to reveal the boxes, extracted tables and router call.<br>Labelling first keeps the labels independent of the detectors.</div>`;return}
+  if(tab==='tables'){if(tables.error){b.innerHTML=`<div class="warn">Extraction error: ${esc(tables.error)}</div>`;return}
+    const mk=(k,cls,name)=>tables[k].map((t,n)=>`<div class="tbl ${cls}"><h4><span class="tag ${cls}">${name}</span>table ${n+1} <span class="mut">${t.rows}×${t.cols}</span></h4>${t.html}</div>`).join('')||`<div class="tbl"><h4><span class="tag ${cls}">${name}</span><span class="mut">no table found</span></h4></div>`;
+    const rate=k=>['ok','wrong','missed','na'].map(v=>`<button data-d="${k}" data-v="${v}" class="${(state.detectors||{})[k]===v?'on':''}">${v}</button>`).join('');
+    b.innerHTML=`<div class="row"><b>Rate each detector</b><span class="mut">ok = box and table right · wrong = bad box/table · missed = a real table not found · na</span></div>
+      <div class="row"><span class="tag py">PyMuPDF</span>${rate('pymupdf')}<span class="tag dl" style="margin-left:14px">Docling</span>${rate('docling')}</div><hr>`+mk('pymupdf','py','PyMuPDF')+mk('docling','dl','Docling');
+    b.querySelectorAll('[data-d]').forEach(x=>x.onclick=async()=>{const det={...(state.detectors||{}),[x.dataset.d]:x.dataset.v};state=await j(`/api/item/${cur.i}/label`,post({detectors:det}));render()});return}
+  if(tab==='info'){const i=info||{};b.innerHTML=`<div class="row"><span class="chip">slice: ${esc(i.slice)}</span><span class="chip">split: ${esc(i.split)}</span></div>
+    <div class="row"><span class="chip">router: ${esc(i.router_category)}</span><span class="chip">stratum: ${esc(i.router_stratum)}</span><span class="chip">precomputed Docling tables: ${i.docling_precomputed??'n/a'}</span></div>
+    <div class="row"><span class="chip">detectors: ${esc(i.detectors||'not in results')}</span><span class="chip">router vs detectors: ${esc(i.router_vs_detectors||'n/a')}</span></div>
+    <div class="row mut">${esc(i.rel_path)} · page ${i.page}</div>
+    <div class="row"><b>Your label:</b> <span class="chip">${esc(state.label||'none (peeked only)')}</span>${state.peeked?'<span class="chip" style="background:#fff3cd">peeked</span>':''}</div>
+    <textarea id="note" rows="3" style="width:100%" placeholder="note (optional)">${esc(state.note||'')}</textarea>`;
+    $('#note').onchange=async e=>{state=await j(`/api/item/${cur.i}/label`,post({note:e.target.value}))}}}
+function drawBoxes(){const s=$('#svg');s.innerHTML='';if(!tables||!unlocked())return;
+  const add=(arr,c)=>arr.forEach((t,n)=>{const[b0,b1,b2,b3]=t.box;s.insertAdjacentHTML('beforeend',`<rect x="${b0}" y="${b1}" width="${b2-b0}" height="${b3-b1}" fill="${c}22" stroke="${c}" stroke-width="3" vector-effect="non-scaling-stroke"/><text x="${b0+4}" y="${b1+22}" font-size="20" fill="${c}" font-weight="700">${n+1}</text>`)});
+  add(tables.pymupdf||[],'#e8730c');add(tables.docling||[],'#7c3aed')}
+const post=o=>({method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(o)});
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function setLabel(l){if(!cur)return;const k=cur.i;state=await j(`/api/item/${k}/label`,post({label:l}));
+  const it=items.find(x=>x.i===k);it.label=l;sticky=k;tab==='text'&&unlocked()&&(tab='tables');refilter(null);
+  // stay on this page so the reveal can be inspected; Next moves on
+  const kk=view.findIndex(x=>x.i===k);if(kk>=0)pos=kk;else pos=Math.min(pos,view.length-1);
+  if(kk>=0){tables=null;info=null;await show()}else show()}
+async function peek(){if(!cur||unlocked())return;state=await j(`/api/item/${cur.i}/peek`,post({}));items.find(x=>x.i===cur.i).peeked=true;tab='tables';tables=null;await render()}
+document.querySelectorAll('header [data-l]').forEach(b=>b.onclick=()=>setLabel(b.dataset.l));
+$('#peek').onclick=peek;$('#prev').onclick=()=>{const k=cur&&cur.i;sticky=null;refilter(null);pos=Math.max(0,view.findIndex(x=>x.i===k)-1);show()};$('#next').onclick=()=>{const k=cur&&cur.i;const before=view.findIndex(x=>x.i===k);sticky=null;refilter(null);const at=view.findIndex(x=>x.i===k);pos=at>=0?Math.min(view.length-1,at+1):Math.min(view.length-1,before);show()};
+document.querySelectorAll('.tabs [data-t]').forEach(b=>b.onclick=()=>{tab=b.dataset.t;render()});
+$('#split').onchange=()=>{if($('#split').value==='heldout'&&!confirm('The held-out set is for the final measurement only. Label it only once the tuning is finished. Continue?')){$('#split').value='tune';return}pos=0;refilter(0)};
+$('#filter').onchange=()=>{pos=0;refilter(0)};
+addEventListener('keydown',e=>{if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;const k=e.key.toLowerCase();
+  if(k==='t')setLabel('table');else if(k==='n')setLabel('no_table');else if(k==='u')setLabel('unsure');else if(k==='p')peek();
+  else if(k==='arrowright'){$('#next').click()}else if(k==='arrowleft'){$('#prev').click()}});
+init();
+</script></body></html>
