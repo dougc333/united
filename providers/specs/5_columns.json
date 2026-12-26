@@ -1,0 +1,41 @@
+{
+  "layout": "5 columns",
+  "about": "California. Names are not bold but larger than the details. A provider can have several addresses under one name.",
+  "recognize": {
+    "columns": [
+      [
+        50,
+        154,
+        259,
+        363,
+        468
+      ]
+    ],
+    "exact": 0.25,
+    "near": 0.7
+  },
+  "names": {
+    "style": "size",
+    "at_least": 7.5
+  },
+  "fields": {
+    "required": [
+      "name",
+      "address",
+      "zip",
+      "phone",
+      "npi"
+    ],
+    "optional": [
+      "provider_id",
+      "license",
+      "languages",
+      "staff_languages",
+      "interpreter_languages",
+      "hours",
+      "medical_group",
+      "hospitals",
+      "notes"
+    ]
+  }
+}

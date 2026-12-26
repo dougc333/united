@@ -1,0 +1,43 @@
+{
+  "layout": "4 columns",
+  "about": "North Carolina. Like 3 columns, with two columns of names and two of details.",
+  "recognize": {
+    "columns": [
+      [
+        43,
+        178,
+        313,
+        448
+      ]
+    ],
+    "exact": 0.25,
+    "near": 0.7
+  },
+  "names": {
+    "style": "bold"
+  },
+  "fields": {
+    "required": [
+      "name",
+      "address",
+      "zip",
+      "phone",
+      "npi"
+    ],
+    "optional": [
+      "group",
+      "provider_id",
+      "amh_tier",
+      "after_hours_phone",
+      "telehealth",
+      "cultural_competency",
+      "accepting",
+      "ages",
+      "languages",
+      "hours",
+      "web",
+      "email",
+      "hospitals"
+    ]
+  }
+}

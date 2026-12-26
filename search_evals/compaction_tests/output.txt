@@ -1,0 +1,45 @@
+
+one fact in each of 40 messages | original | kept 25 of 40 | summary calls 1, 24,024 characters sent | lost: [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+F
+one fact in each of 40 messages | no_cuts | kept 36 of 40 | summary calls 1, 61,359 characters sent | lost: [22, 23, 24, 25]
+F
+one fact in each of 40 messages | split | kept 40 of 40 | summary calls 3, 61,359 characters sent | lost: none
+.
+fact at the end of a long message | original | kept 0 of 5 | summary calls 1, 24,024 characters sent | lost: [0, 1, 2, 3, 4]
+F
+fact at the end of a long message | no_cuts | kept 5 of 5 | summary calls 1, 61,169 characters sent | lost: none
+.
+fact at the end of a long message | split | kept 5 of 5 | summary calls 3, 61,169 characters sent | lost: none
+.
+facts in search results | original | kept 0 of 40 | summary calls 1, 24,024 characters sent | lost: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+F
+facts in search results | no_cuts | kept 0 of 40 | summary calls 1, 62,069 characters sent | lost: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+F
+facts in search results | split | kept 40 of 40 | summary calls 3, 62,099 characters sent | lost: none
+.
+one fact in each of 100 messages | original | kept 44 of 100 | summary calls 3, 72,072 characters sent | lost: [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 49, 50, 51, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77]
+F
+one fact in each of 100 messages | no_cuts | kept 44 of 100 | summary calls 3, 186,977 characters sent | lost: [22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77]
+F
+one fact in each of 100 messages | split | kept 100 of 100 | summary calls 9, 184,300 characters sent | lost: none
+.
+the summary call fails | original | kept 14 of 40 | summary calls 1, 24,024 characters sent | lost: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+what the model sees in place of the lost messages: '[Conversation summary of earlier turns]\nEarlier turns summarized.'
+F
+the summary call fails | no_cuts | kept 14 of 40 | summary calls 1, 61,359 characters sent | lost: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+what the model sees in place of the lost messages: '[Conversation summary of earlier turns]\nEarlier turns summarized.'
+F
+the summary call fails | split | kept 14 of 40 | summary calls 3, 61,359 characters sent | lost: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+what the model sees in place of the lost messages: "[Conversation summary of earlier turns]\n[SUMMARY FAILED for part 1 of 3: what was said there is missing. Say so, don't guess.]\n[SUMMARY FAILED for part 2 of 3: what was said there is missing. Say so, don't gues"
+.
+=========================== short test summary info ============================
+FAILED test_fact_loss.py::test_short_messages[original] - AssertionError: ass...
+FAILED test_fact_loss.py::test_short_messages[no_cuts] - AssertionError: asse...
+FAILED test_fact_loss.py::test_end_of_a_long_message[original] - AssertionErr...
+FAILED test_fact_loss.py::test_search_results[original] - AssertionError: ass...
+FAILED test_fact_loss.py::test_search_results[no_cuts] - AssertionError: asse...
+FAILED test_fact_loss.py::test_long_session[original] - AssertionError: asser...
+FAILED test_fact_loss.py::test_long_session[no_cuts] - AssertionError: assert...
+FAILED test_fact_loss.py::test_failed_summary_is_announced[original] - Assert...
+FAILED test_fact_loss.py::test_failed_summary_is_announced[no_cuts] - Asserti...
+9 failed, 6 passed in 0.04s

@@ -1,0 +1,87 @@
+{
+  "layout": "table",
+  "about": "Tables with lines: one row of the table is one provider. The headings below tell which column holds which field; the first match counts.",
+  "recognize": {
+    "headings": [
+      "phone",
+      "name"
+    ]
+  },
+  "columns": [
+    [
+      "phone",
+      "phone|tel[eé]fono"
+    ],
+    [
+      "email",
+      "e-?mail"
+    ],
+    [
+      "web",
+      "web"
+    ],
+    [
+      "zip",
+      "zip|c[oó]digo"
+    ],
+    [
+      "state",
+      "^(provider )?(state|estado)"
+    ],
+    [
+      "city",
+      "^(provider )?(city|ciudad)"
+    ],
+    [
+      "address",
+      "^(provider )?(street )?address|^direcci"
+    ],
+    [
+      "county",
+      "count(y|ies)|area"
+    ],
+    [
+      "accepting",
+      "accepting|new members"
+    ],
+    [
+      "languages",
+      "language"
+    ],
+    [
+      "text",
+      "^text"
+    ],
+    [
+      "name",
+      "(practice|group|doula|clinic) name|^name$|^nombre|^provider( name)?$|community doula"
+    ],
+    [
+      "specialty",
+      "service|treatment|orgtype|type of|doula practice"
+    ],
+    [
+      "ages",
+      "age range"
+    ]
+  ],
+  "fields": {
+    "required": [
+      "name",
+      "address",
+      "zip",
+      "phone"
+    ],
+    "optional": [
+      "city",
+      "state",
+      "county",
+      "email",
+      "web",
+      "languages",
+      "accepting",
+      "specialty",
+      "ages"
+    ]
+  }
+}
