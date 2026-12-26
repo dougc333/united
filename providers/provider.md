@@ -116,9 +116,12 @@ The extra pages outside the 300 documents (2,042 of them were read):
 
 | Pages | First full read | Now |
 |---|---|---|
-| Practice: 2,150 pages | 99.95% | 99.98% |
-| Test: 300 pages | 99.98% | 100% |
+| Practice: 2,150 pages | 28,183 of 28,197 (99.95%) | 28,188 of 28,194 (99.98%) |
+| Test: 300 pages | 4,665 of 4,666 | 4,666 of 4,666 |
 
+Both columns cover the same pages. The percentages are weighted by how many providers each layout prints. **On the test pages the two reads are practically equal:** the difference is one New Jersey dentist entry. What the second read improved, mostly county and specialty, is not part of this score.
+
+- **Same pages only.** The scorer stops when a page of the set has no result, and `score.py compare` refuses two results with different pages.
 - **Kept apart.** Documents that share many providers, such as one region under three plans, are always in the same set. The test pages were drawn once and are not looked at while fixing.
 - **The score was tested too.** I damaged correct entries in 18 ways, such as one wrong digit, a word cut from a name, or the phone number of the next provider. The first version missed several kinds. This one noticed all of them.
 - **New Jersey dentists** only have the simpler checks, because their PDFs store the lists in another order.
