@@ -1,0 +1,60 @@
+{
+  "layout": "3 columns",
+  "about": "Most states. Names are bold; the group, provider ID and NPI follow, then the address and the phone.",
+  "recognize": {
+    "columns": [
+      [
+        43,
+        224,
+        405
+      ],
+      [
+        43,
+        225,
+        407
+      ],
+      [
+        43,
+        227,
+        408
+      ],
+      [
+        72,
+        240,
+        408
+      ],
+      [
+        72,
+        324
+      ]
+    ],
+    "exact": 0.25,
+    "near": 0.7
+  },
+  "names": {
+    "style": "bold"
+  },
+  "fields": {
+    "required": [
+      "name",
+      "address",
+      "zip",
+      "phone",
+      "npi"
+    ],
+    "optional": [
+      "group",
+      "provider_id",
+      "license",
+      "codes",
+      "accepting",
+      "ages",
+      "languages",
+      "hours",
+      "web",
+      "email",
+      "hospitals",
+      "expertise"
+    ]
+  }
+}

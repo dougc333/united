@@ -67,13 +67,13 @@ class Claude:
     def __init__(self):
         self.stop, self.used, self.week, self.first, self.cwd = "", 0.0, 0.0, None, tempfile.mkdtemp()
 
-    def talk(self, images, text_part, who, good):
+    def talk(self, images, text_part, who, good, names=("The page:", "Upper part:", "Lower part:")):
         """One new conversation. Returns (checked JSON, tokens)."""
         if self.stop:
             raise PlanUsed(self.stop)
         pic = lambda b: {"type": "image", "source": {"type": "base64", "media_type": "image/png", "data": b}}  # noqa: E731
         say = lambda s: {"type": "text", "text": s}  # noqa: E731
-        content = [x for t, b in zip(("The page:", "Upper part:", "Lower part:"), images) for x in (say(t), pic(b))] + [say(text_part)]
+        content = [x for t, b in zip(names, images) for x in (say(t), pic(b))] + [say(text_part)]
         env = {k: os.environ[k] for k in ("HOME", "PATH", "USER") if k in os.environ} | {"TERM": "dumb"}  # no API key: the Claude login is used
         spent, why, answered = {"in": 0, "out": 0}, "", set()
         for attempt in range(3):
@@ -146,11 +146,18 @@ def by_all_codes(blocks, stored):
     return c
 
 
+def really_missing(c):
+    """Words the PDF stores with a damaged joined letter ("dysfunc\u0275on", "atruby") are there if the blocks have the whole word."""
+    whole = lambda w: any(re.fullmatch(re.sub("[\u0275\ufffd]", ".{1,3}", re.sub(r"([^\w\s])", r"\\\1", w)), e) or len(w) > 4 and len(e) == len(w) + 1 and any(e[:i] + e[i + 1:] == w for i in range(len(e))) for e in c["extra"])  # noqa: E731
+    return [w for w in c["words_missing"] if not whole(w)]
+
+
 def problems(t):
     """(serious remarks of the judge, what code found)"""
     said = [i for i in t["judge"]["issues"] if i["serious"] and i["check"] != "false"]
     c = t["code"]
-    code = [f"in the stored words but not in your blocks: {', '.join(c['words_missing'][:40])}"] if len(c["words_missing"]) >= 3 else []
+    gone = really_missing(c)
+    code = [f"in the stored words but not in your blocks: {', '.join(gone[:40])}"] if len(gone) >= 3 else []
     odd = numbers(c["extra"]) + numbers(c["missing"])
     code += [f"numbers that differ from the stored words: {', '.join(odd[:40])}"] if odd else []
     code += [f"the first row of table {i} ({a!r}) looks like a title or note above the row that names the columns ({b!r})" for i, a, b in c["title_as_heading"]]
@@ -201,10 +208,10 @@ def result(folder, title, page):
     if not tries or len(tries) == 1 and any(problems(tries[0])):
         return None
     # what the judge sees in the picture decides; numbers that differ only from the stored text are noted, not counted
-    rank = lambda i: (len(problems(tries[i])[0]), len(tries[i]["code"]["title_as_heading"]) + (len(tries[i]["code"]["words_missing"]) >= 3), -i)  # noqa: E731
+    rank = lambda i: (len(problems(tries[i])[0]), len(tries[i]["code"]["title_as_heading"]) + (len(really_missing(tries[i]["code"])) >= 3), -i)  # noqa: E731
     i = min(range(len(tries)), key=rank)
     t = tries[i]
-    open_ = rank(i)[0] > 0 or len(t["code"]["words_missing"]) >= 3
+    open_ = rank(i)[0] > 0 or len(really_missing(t["code"])) >= 3
     status = "needs a person" if open_ else "clean" if i == 0 else "fixed"
     (folder / "blocks.json").write_text(json.dumps(t["blocks"], ensure_ascii=False))
     (folder / "page.html").write_text(page_html(t["blocks"], title, page, t["language"]), encoding="utf-8")

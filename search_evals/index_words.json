@@ -1,0 +1,171 @@
+{
+ "note": "Everyday words written into the search text of entries with a specialty that starts like this. Only for searching: they are in no printed entry and no answer. 'pdf': a UHC PDF explains the specialty with these words. 'general knowledge': the body part or illness that the specialty is about, written by hand by the author who also wrote the practice questions.",
+ "words": [
+  {
+   "starts": "cardiol|cardiov",
+   "words": "heart",
+   "source": "pdf",
+   "phrase": "heart doctor (cardiologist",
+   "file": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/100-6093_TakingChargeOfYourHeartDisease.pdf"
+  },
+  {
+   "starts": "ophthalmol",
+   "words": "eye",
+   "source": "pdf",
+   "phrase": "ophthalmology (eye doctor)",
+   "file": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/KY-Medicaid-Handbook-EN-bf469f55a7.pdf"
+  },
+  {
+   "starts": "optom",
+   "words": "eye",
+   "source": "pdf",
+   "phrase": "optometrist (eye doctor)",
+   "file": "pdfs/diabetes.org/sites/default/files/2023-09/EyeHealth_Resource_Dry-Eye_rev-1.pdf"
+  },
+  {
+   "starts": "podiat",
+   "words": "foot",
+   "source": "pdf",
+   "phrase": "podiatry (foot)",
+   "file": "pdfs/www.uhc.com/communityplan/assets/plandocuments/benefits/RI_RIte_Care_Benefit_Summary_English_072013.pdf"
+  },
+  {
+   "starts": "oncol",
+   "words": "cancer",
+   "source": "pdf",
+   "phrase": "oncology (cancer)",
+   "file": "pdfs/www.optum.com/content/dam/optum4/resources/sell-sheet/cgp-sell-sheet.pdf"
+  },
+  {
+   "starts": "pulmon",
+   "words": "lung",
+   "source": "pdf",
+   "phrase": "lung doctor (pulmonologist",
+   "file": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/OH-100-6093_Taking_Charge_of_Your_COPD.pdf"
+  },
+  {
+   "starts": "pediat",
+   "words": "child children",
+   "source": "pdf",
+   "phrase": "pediatrician — cares for children",
+   "file": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/KS-MemberHandbook.pdf"
+  },
+  {
+   "starts": "gynecol",
+   "words": "women",
+   "source": "pdf",
+   "phrase": "gynecologist (gyn) — cares for women",
+   "file": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/KS-MemberHandbook.pdf"
+  },
+  {
+   "starts": "obstet",
+   "words": "pregnant women",
+   "source": "pdf",
+   "phrase": "obstetrician (ob) — cares for pregnant women",
+   "file": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/KS-MemberHandbook.pdf"
+  },
+  {
+   "starts": "endocrinol",
+   "words": "diabetes",
+   "source": "pdf",
+   "phrase": "diabetes doctor (endocrinologist",
+   "file": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/OH-100-6093_Taking_Charge_of_your_Diabetes.pdf"
+  },
+  {
+   "starts": "audiol",
+   "words": "hearing",
+   "source": "pdf",
+   "phrase": "audiology (hearing)",
+   "file": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/CO-RMHP-CHP+-Handbook-EN.pdf"
+  },
+  {
+   "starts": "chiropract",
+   "words": "back",
+   "source": "pdf",
+   "phrase": "chiropractic (back)",
+   "file": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/OH-Medicaid-Handbook-EN.pdf"
+  },
+  {
+   "starts": "otolaryngol",
+   "words": "ear throat",
+   "source": "pdf",
+   "phrase": "otolaryngology treatment for ear and throat problems",
+   "file": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/CO-RMHP-CHP+-Handbook-EN.pdf"
+  },
+  {
+   "starts": "dermatol",
+   "words": "skin",
+   "source": "general knowledge"
+  },
+  {
+   "starts": "nephrol",
+   "words": "kidney",
+   "source": "general knowledge"
+  },
+  {
+   "starts": "neurol",
+   "words": "brain nerve",
+   "source": "general knowledge"
+  },
+  {
+   "starts": "orthop",
+   "words": "bone joint",
+   "source": "general knowledge"
+  },
+  {
+   "starts": "gastroent",
+   "words": "stomach digestive",
+   "source": "general knowledge"
+  },
+  {
+   "starts": "urol",
+   "words": "bladder urinary prostate",
+   "source": "general knowledge"
+  },
+  {
+   "starts": "rheumatol",
+   "words": "arthritis joint",
+   "source": "general knowledge"
+  },
+  {
+   "starts": "psychiatr|psychol",
+   "words": "mental",
+   "source": "general knowledge"
+  },
+  {
+   "starts": "allerg",
+   "words": "allergies",
+   "source": "general knowledge"
+  },
+  {
+   "starts": "infectious",
+   "words": "infection",
+   "source": "general knowledge"
+  },
+  {
+   "starts": "hematol",
+   "words": "blood",
+   "source": "general knowledge"
+  },
+  {
+   "starts": "dent",
+   "words": "tooth teeth",
+   "source": "general knowledge"
+  },
+  {
+   "starts": "endocrinol",
+   "words": "hormone thyroid",
+   "source": "general knowledge"
+  },
+  {
+   "starts": "otolaryngol",
+   "words": "nose ent",
+   "source": "general knowledge"
+  },
+  {
+   "starts": "family practice|general practice|internal medicine",
+   "words": "primary care",
+   "source": "general knowledge"
+  }
+ ]
+}

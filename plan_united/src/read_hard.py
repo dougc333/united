@@ -162,13 +162,23 @@ def by_code(blocks, printed):
     return {"usable": True, "extra": sorted(w for w in mine - own if not (len(w) > 3 and w in b)), "missing": sorted(w for w in own - mine if not (len(w) > 3 and w in a))}
 
 
+def times(quote, text):
+    """How often these words stand in the text one after the other, as whole words."""
+    q, t = [[w.casefold() for w in tokens(x)] for x in (quote, text)]
+    return sum(t[n:n + len(q)] == q for n in range(len(t) - len(q) + 1)) if q else 0
+
+
 def look_up(i, blocks, printed):
     """False claims of the judge: words it calls missing that are there, quotes that aren't in the HTML, or the PDF's text agrees with us."""
     if i.get("question") not in ("words", "numbers", "complete"):
         return "not checkable"
     p, s, text, own = squash(i.get("printed")), squash(i.get("shown")), squash(text_of(blocks)), squash(printed)
-    if s and s not in text or p and not s and p in text:
+    if s and s not in text:
         return "false"
+    if p and not s:  # called missing: false only if we have these words at least as often as the PDF does, since they can stand in another row too
+        ours, theirs = times(i["printed"], text_of(blocks)), times(i["printed"], printed)
+        if ours and ours >= theirs > 0:
+            return "false"
     if p and p == s and i["question"] != "complete" and i["printed"].split() == i["shown"].split():
         return "false"
     if p and s and len(own) > 0.5 * len(text) and p not in own and s in own:

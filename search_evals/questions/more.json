@@ -1,0 +1,5337 @@
+{
+ "data": "index-340ad68f19",
+ "questions": [
+  {
+   "id": "hard-distance-001",
+   "set": "practice",
+   "type": "distance",
+   "text": "Which cardiovascular disease providers are within 8 miles of ZIP code 38058?",
+   "mode": "set",
+   "ask": "provider",
+   "where": {
+    "specialties": [
+     "cardiovascular disease"
+    ],
+    "near": "38058",
+    "miles": 8
+   },
+   "key": {
+    "providers": {
+     "1033119474": {
+      "npi": "1033119474",
+      "names": [
+       "Watson, Andrew T, MD, (M), B"
+      ],
+      "phones": [
+       "9013002971"
+      ],
+      "offices": [
+       "99|38058"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-CoverKidsProviderDirectory-West.pdf": [
+        1108
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-GeneralProviderDirectory-West.pdf": [
+        1092
+       ]
+      }
+     },
+     "1184801367": {
+      "npi": "1184801367",
+      "names": [
+       "Abdullah, Javed, MD, (M), B"
+      ],
+      "phones": [
+       "9017630200"
+      ],
+      "offices": [
+       "1880|38011"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-CoverKidsProviderDirectory-West.pdf": [
+        1107
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-GeneralProviderDirectory-West.pdf": [
+        1092
+       ]
+      }
+     },
+     "1265498752": {
+      "npi": "1265498752",
+      "names": [
+       "Shirwany, Arsalan T, MD, (M), B"
+      ],
+      "phones": [
+       "9012711000"
+      ],
+      "offices": [
+       "76|38058"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-CoverKidsProviderDirectory-West.pdf": [
+        1108
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-GeneralProviderDirectory-West.pdf": [
+        1092
+       ]
+      }
+     },
+     "1740721950": {
+      "npi": "1740721950",
+      "names": [
+       "Patel, Mit V, MD, (M), B"
+      ],
+      "phones": [
+       "9012711000"
+      ],
+      "offices": [
+       "76|38058"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-CoverKidsProviderDirectory-West.pdf": [
+        1108
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-GeneralProviderDirectory-West.pdf": [
+        1092
+       ]
+      }
+     },
+     "1841370475": {
+      "npi": "1841370475",
+      "names": [
+       "Zafarullah, Haris, MD, (M), B"
+      ],
+      "phones": [
+       "9012711000"
+      ],
+      "offices": [
+       "76|38058"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-CoverKidsProviderDirectory-West.pdf": [
+        1108,
+        1114
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-GeneralProviderDirectory-West.pdf": [
+        1093,
+        1099
+       ]
+      }
+     },
+     "1942538335": {
+      "npi": "1942538335",
+      "names": [
+       "Yedlapati, Neeraja, MD, (F), B"
+      ],
+      "phones": [
+       "9012711000"
+      ],
+      "offices": [
+       "76|38058"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-CoverKidsProviderDirectory-West.pdf": [
+        1108
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-GeneralProviderDirectory-West.pdf": [
+        1093
+       ]
+      }
+     }
+    },
+    "count": 6
+   },
+   "before": []
+  },
+  {
+   "id": "hard-distance-002",
+   "set": "practice",
+   "type": "distance",
+   "text": "How many different podiatry providers are within 3 miles of 85224?",
+   "mode": "count",
+   "ask": "count",
+   "where": {
+    "specialties": [
+     "podiatry"
+    ],
+    "near": "85224",
+    "miles": 3
+   },
+   "key": {
+    "providers": {
+     "1043667652": {
+      "npi": "1043667652",
+      "names": [
+       "Schmidt, James E, DPM, (M)"
+      ],
+      "phones": [
+       "6024910701",
+       "6024910703"
+      ],
+      "offices": [
+       "3200|85224"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Maricopa.pdf": [
+        2805
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-DD-CRS-Provider-Directory-Maricopa.pdf": [
+        2791
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-Directory-MaricopaNoPhoenix.pdf": [
+        2685
+       ]
+      }
+     },
+     "1073976833": {
+      "npi": "1073976833",
+      "names": [
+       "Ganley, Shannon R, DPM, (F), B"
+      ],
+      "phones": [
+       "4804975933",
+       "4807885621"
+      ],
+      "offices": [
+       "1455|85224",
+       "604|85225"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Maricopa.pdf": [
+        2780,
+        2781
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-DD-CRS-Provider-Directory-Maricopa.pdf": [
+        2765,
+        2766
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-Directory-MaricopaNoPhoenix.pdf": [
+        2660,
+        2661
+       ]
+      }
+     },
+     "1215994561": {
+      "npi": "1215994561",
+      "names": [
+       "Nazarian, Serjik, DPM, (M)"
+      ],
+      "phones": [
+       "6013240793"
+      ],
+      "offices": [
+       "604|85225"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Maricopa.pdf": [
+        2795
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-DD-CRS-Provider-Directory-Maricopa.pdf": [
+        2781
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-Directory-MaricopaNoPhoenix.pdf": [
+        2675
+       ]
+      }
+     },
+     "1265669824": {
+      "npi": "1265669824",
+      "names": [
+       "Stewart, Alex M, DPM, (M), B"
+      ],
+      "phones": [
+       "4809639000"
+      ],
+      "offices": [
+       "595|85224"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Maricopa.pdf": [
+        2810
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-DD-CRS-Provider-Directory-Maricopa.pdf": [
+        2796
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-Directory-MaricopaNoPhoenix.pdf": [
+        2690
+       ]
+      }
+     },
+     "1295906212": {
+      "npi": "1295906212",
+      "names": [
+       "Freestone, Darick H, DPM, (M), B"
+      ],
+      "phones": [
+       "4809093700"
+      ],
+      "offices": [
+       "600|85224"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Maricopa.pdf": [
+        2779
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-DD-CRS-Provider-Directory-Maricopa.pdf": [
+        2765
+       ]
+      }
+     },
+     "1386050060": {
+      "npi": "1386050060",
+      "names": [
+       "O'bryant, Steven, DPM, (M)"
+      ],
+      "phones": [
+       "4807446234"
+      ],
+      "offices": [
+       "955|85225"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Maricopa.pdf": [
+        2798
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-DD-CRS-Provider-Directory-Maricopa.pdf": [
+        2784
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-Directory-MaricopaNoPhoenix.pdf": [
+        2678
+       ]
+      }
+     },
+     "1386179141": {
+      "npi": "1386179141",
+      "names": [
+       "Singh, Justin J, DPM, (M)"
+      ],
+      "phones": [
+       "6024910703"
+      ],
+      "offices": [
+       "3200|85224"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Maricopa.pdf": [
+        2809
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-DD-CRS-Provider-Directory-Maricopa.pdf": [
+        2794
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-Directory-MaricopaNoPhoenix.pdf": [
+        2688
+       ]
+      }
+     },
+     "1588187389": {
+      "npi": "1588187389",
+      "names": [
+       "Dooley, George, DPM, (M), B"
+      ],
+      "phones": [
+       "6013240793"
+      ],
+      "offices": [
+       "604|85225"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Maricopa.pdf": [
+        2773
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-DD-CRS-Provider-Directory-Maricopa.pdf": [
+        2758
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-Directory-MaricopaNoPhoenix.pdf": [
+        2653
+       ]
+      }
+     },
+     "1629067459": {
+      "npi": "1629067459",
+      "names": [
+       "Krahn, Morten G, DPM, (M)"
+      ],
+      "phones": [
+       "4809330801"
+      ],
+      "offices": [
+       "2905|85224"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Maricopa.pdf": [
+        2790
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-DD-CRS-Provider-Directory-Maricopa.pdf": [
+        2776
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-Directory-MaricopaNoPhoenix.pdf": [
+        2670
+       ]
+      }
+     },
+     "1639602352": {
+      "npi": "1639602352",
+      "names": [
+       "Karmur, Arti, DPM, (F), B"
+      ],
+      "phones": [
+       "6024910701"
+      ],
+      "offices": [
+       "3200|85224"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Maricopa.pdf": [
+        2788
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-DD-CRS-Provider-Directory-Maricopa.pdf": [
+        2773
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-Directory-MaricopaNoPhoenix.pdf": [
+        2668
+       ]
+      }
+     },
+     "1740664473": {
+      "npi": "1740664473",
+      "names": [
+       "Sabic, Aldijan, DPM, (M)"
+      ],
+      "phones": [
+       "4808892905"
+      ],
+      "offices": [
+       "1880|85224"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Maricopa.pdf": [
+        2803
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-DD-CRS-Provider-Directory-Maricopa.pdf": [
+        2788
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-Directory-MaricopaNoPhoenix.pdf": [
+        2682
+       ]
+      }
+     },
+     "1760773220": {
+      "npi": "1760773220",
+      "names": [
+       "Levitt, Andrew G, DPM, (M)"
+      ],
+      "phones": [
+       "4809093700"
+      ],
+      "offices": [
+       "600|85224"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Maricopa.pdf": [
+        2792
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-DD-CRS-Provider-Directory-Maricopa.pdf": [
+        2778
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-Directory-MaricopaNoPhoenix.pdf": [
+        2672
+       ]
+      }
+     },
+     "1811579345": {
+      "npi": "1811579345",
+      "names": [
+       "Baxter, Nicole R, DPM, (F), B"
+      ],
+      "phones": [
+       "6013240793"
+      ],
+      "offices": [
+       "604|85225"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Maricopa.pdf": [
+        2767
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-DD-CRS-Provider-Directory-Maricopa.pdf": [
+        2753
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-Directory-MaricopaNoPhoenix.pdf": [
+        2648
+       ]
+      }
+     },
+     "1821068636": {
+      "npi": "1821068636",
+      "names": [
+       "Hansen, Myron H, DPM, (M), B"
+      ],
+      "phones": [
+       "4808892905"
+      ],
+      "offices": [
+       "1880|85224"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-AHCCCS-Provider-Directory-Maricopa.pdf": [
+        2784
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-DD-CRS-Provider-Directory-Maricopa.pdf": [
+        2769
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/AZ-LTC-Provider-Directory-MaricopaNoPhoenix.pdf": [
+        2664
+       ]
+      }
+     }
+    },
+    "count": 14
+   },
+   "before": []
+  },
+  {
+   "id": "hard-distance-003",
+   "set": "practice",
+   "type": "distance",
+   "text": "I need a diabetes doctor near 41183.",
+   "mode": "any",
+   "ask": "provider",
+   "where": {
+    "specialties": [
+     "endocrinology",
+     "endocrinology diabetes and metabolism"
+    ],
+    "near": "41183",
+    "miles": 10
+   },
+   "key": {
+    "providers": {
+     "1629029368": {
+      "npi": "1629029368",
+      "names": [
+       "Alhaj, Moussa, MD, (M), B"
+      ],
+      "phones": [
+       "6068367000"
+      ],
+      "offices": [
+       "1201|41101"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/OH-Provider-Directory-Central-Southeast-EN.pdf": [
+        1012
+       ]
+      }
+     },
+     "1992150403": {
+      "npi": "1992150403",
+      "names": [
+       "Roberto Mitsui Akagi, MD, (M), B"
+      ],
+      "phones": [
+       "6063251894"
+      ],
+      "offices": [
+       "1200|41101"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/OH-Provider-Directory-Central-Southeast-EN.pdf": [
+        1012
+       ]
+      }
+     }
+    },
+    "count": 2
+   },
+   "before": [],
+   "word": "diabetes doctor"
+  },
+  {
+   "id": "hard-distance-004",
+   "set": "practice",
+   "type": "distance",
+   "text": "Which pulmonary medicine providers are within 8 miles of ZIP code 22401?",
+   "mode": "set",
+   "ask": "provider",
+   "where": {
+    "specialties": [
+     "pulmonary medicine"
+    ],
+    "near": "22401",
+    "miles": 8
+   },
+   "key": {
+    "providers": {
+     "1417361452": {
+      "npi": "1417361452",
+      "names": [
+       "Hafiz, Ali, MD, (M), B"
+      ],
+      "phones": [
+       "5408991615"
+      ],
+      "offices": [
+       "521|22401"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Central.pdf": [
+        562,
+        607
+       ]
+      }
+     },
+     "1548259823": {
+      "npi": "1548259823",
+      "names": [
+       "Rehm, Jeffrey R, MD, (M), B"
+      ],
+      "phones": [
+       "5408991615"
+      ],
+      "offices": [
+       "521|22401"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Central.pdf": [
+        607
+       ]
+      }
+     },
+     "1699881680": {
+      "npi": "1699881680",
+      "names": [
+       "Alattar, Mohammed, MD, (M), B"
+      ],
+      "phones": [
+       "5402008272"
+      ],
+      "offices": [
+       "4600|22408"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Central.pdf": [
+        1390
+       ]
+      }
+     },
+     "1881879724": {
+      "npi": "1881879724",
+      "names": [
+       "Goyal, Rohit, MD, (M), B"
+      ],
+      "phones": [
+       "5408991615"
+      ],
+      "offices": [
+       "521|22401"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Central.pdf": [
+        606
+       ]
+      }
+     }
+    },
+    "count": 4
+   },
+   "before": []
+  },
+  {
+   "id": "hard-distance-005",
+   "set": "practice",
+   "type": "distance",
+   "text": "How many different optometry providers are within 3 miles of 63074?",
+   "mode": "count",
+   "ask": "count",
+   "where": {
+    "specialties": [
+     "optometry"
+    ],
+    "near": "63074",
+    "miles": 3
+   },
+   "key": {
+    "providers": {
+     "1124718689": {
+      "npi": "1124718689",
+      "names": [
+       "Thayer, Jonathan T, OD, (M)"
+      ],
+      "phones": [
+       "3142271132"
+      ],
+      "offices": [
+       "9082|63114"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MO-HealthNet-Provider-Directory-Eastern.pdf": [
+        2171,
+        3367
+       ]
+      }
+     },
+     "1356867816": {
+      "npi": "1356867816",
+      "names": [
+       "Schaag, Amy L, OD, (F)"
+      ],
+      "phones": [
+       "3144232010"
+      ],
+      "offices": [
+       "10465|63074"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MO-HealthNet-Provider-Directory-Eastern.pdf": [
+        2168
+       ]
+      }
+     },
+     "1366948234": {
+      "npi": "1366948234",
+      "names": [
+       "Multani, Eisha K, OD, (F)",
+       "Multani, Eisha, OD, (F)"
+      ],
+      "phones": [
+       "3142271132"
+      ],
+      "offices": [
+       "9082|63114"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MO-HealthNet-Provider-Directory-Eastern.pdf": [
+        2164,
+        3363
+       ]
+      }
+     },
+     "1376512137": {
+      "npi": "1376512137",
+      "names": [
+       "Wade, Mark D, OD, (M)"
+      ],
+      "phones": [
+       "3144232010"
+      ],
+      "offices": [
+       "10465|63074"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MO-HealthNet-Provider-Directory-Eastern.pdf": [
+        3368
+       ]
+      }
+     },
+     "1871681346": {
+      "npi": "1871681346",
+      "names": [
+       "Goldberg, Steven, OD, (M)"
+      ],
+      "phones": [
+       "6362004393"
+      ],
+      "offices": [
+       "9082|63114"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MO-HealthNet-Provider-Directory-Eastern.pdf": [
+        2159
+       ]
+      }
+     },
+     "1962481390": {
+      "npi": "1962481390",
+      "names": [
+       "Seibert, Daniel D, OD, (M)"
+      ],
+      "phones": [
+       "3144271519"
+      ],
+      "offices": [
+       "2040|63114"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/MO-HealthNet-Provider-Directory-Eastern.pdf": [
+        3365
+       ]
+      }
+     }
+    },
+    "count": 6
+   },
+   "before": []
+  },
+  {
+   "id": "hard-distance-006",
+   "set": "practice",
+   "type": "distance",
+   "text": "I need a children's doctor near 28526.",
+   "mode": "any",
+   "ask": "provider",
+   "where": {
+    "specialties": [
+     "pediatrics"
+    ],
+    "near": "28526",
+    "miles": 10
+   },
+   "key": {
+    "providers": {
+     "1437133634": {
+      "npi": "1437133634",
+      "names": [
+       "Sico-Davis, Chrisandra Rey, MD, (F)"
+      ],
+      "phones": [
+       "2525220335"
+      ],
+      "offices": [
+       "2509|28501"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-6.pdf": [
+        276
+       ]
+      }
+     },
+     "1528042728": {
+      "npi": "1528042728",
+      "names": [
+       "Perry, Joan Templeton, MD, (F), B"
+      ],
+      "phones": [
+       "2525220335"
+      ],
+      "offices": [
+       "2509|28501"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-6.pdf": [
+        275
+       ]
+      }
+     },
+     "1720408826": {
+      "npi": "1720408826",
+      "names": [
+       "Coltrain, Joshua Aaron, MD, (M), B"
+      ],
+      "phones": [
+       "2525220335",
+       "2525240300"
+      ],
+      "offices": [
+       "2509|28501",
+       "416|28530"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-6.pdf": [
+        273,
+        446
+       ]
+      }
+     },
+     "1750365086": {
+      "npi": "1750365086",
+      "names": [
+       "Millan, Poala Galvez, MD, (F), B"
+      ],
+      "phones": [
+       "2525220335"
+      ],
+      "offices": [
+       "2509|28501"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-6.pdf": [
+        275
+       ]
+      }
+     },
+     "1861476061": {
+      "npi": "1861476061",
+      "names": [
+       "Riddle, Donald Michael, MD, (M), B"
+      ],
+      "phones": [
+       "2525220335"
+      ],
+      "offices": [
+       "2509|28501"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-6.pdf": [
+        275
+       ]
+      }
+     }
+    },
+    "count": 5
+   },
+   "before": [],
+   "word": "children's doctor"
+  },
+  {
+   "id": "hard-distance-007",
+   "set": "practice",
+   "type": "distance",
+   "text": "Which pharmacy providers are within 15 miles of ZIP code 32055?",
+   "mode": "set",
+   "ask": "provider",
+   "where": {
+    "specialties": [
+     "pharmacy"
+    ],
+    "near": "32055",
+    "miles": 15
+   },
+   "key": {
+    "providers": {
+     "1053550020": {
+      "npi": "1053550020",
+      "names": [
+       "Baya Ltc Pharmacy"
+      ],
+      "phones": [
+       "3862438358"
+      ],
+      "offices": [
+       "1465|32055"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-B.pdf": [
+        2768
+       ]
+      }
+     },
+     "1114009875": {
+      "npi": "1114009875",
+      "names": [
+       "Cheek & Scott Drugs Inc"
+      ],
+      "phones": [
+       "3867545377"
+      ],
+      "offices": [
+       "4785|32055"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-B.pdf": [
+        2768
+       ]
+      }
+     },
+     "1174234785": {
+      "npi": "1174234785",
+      "names": [
+       "Palms Pharmacy Of Lake City East"
+      ],
+      "phones": [
+       "3863821640"
+      ],
+      "offices": [
+       "173|32055"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-B.pdf": [
+        2769
+       ]
+      }
+     },
+     "1194734038": {
+      "npi": "1194734038",
+      "names": [
+       "North Florida Pharmacy #2"
+      ],
+      "phones": [
+       "3867559300"
+      ],
+      "offices": [
+       "3718|32055"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-B.pdf": [
+        2769
+       ]
+      }
+     },
+     "1215954524": {
+      "npi": "1215954524",
+      "names": [
+       "Walmart Pharmacy 10-0767"
+      ],
+      "phones": [
+       "3867550463"
+      ],
+      "offices": [
+       "2767|32055"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-B.pdf": [
+        2769
+       ]
+      }
+     },
+     "1275510208": {
+      "npi": "1275510208",
+      "names": [
+       "Baya Pharmacy West"
+      ],
+      "phones": [
+       "3867552233"
+      ],
+      "offices": [
+       "1465|32055"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-B.pdf": [
+        2768
+       ]
+      }
+     },
+     "1285649459": {
+      "npi": "1285649459",
+      "names": [
+       "Walgreens #6263"
+      ],
+      "phones": [
+       "3867550313"
+      ],
+      "offices": [
+       "2094|32055"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-B.pdf": [
+        2769
+       ]
+      }
+     },
+     "1396132213": {
+      "npi": "1396132213",
+      "names": [
+       "Lake City Cancer Care"
+      ],
+      "phones": [
+       "3867551655"
+      ],
+      "offices": [
+       "289|32024"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-B.pdf": [
+        991,
+        2769
+       ]
+      }
+     },
+     "1548433774": {
+      "npi": "1548433774",
+      "names": [
+       "Publix Pharmacy #1192"
+      ],
+      "phones": [
+       "3867195451"
+      ],
+      "offices": [
+       "255|32055"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-B.pdf": [
+        2769
+       ]
+      }
+     },
+     "1578540530": {
+      "npi": "1578540530",
+      "names": [
+       "Baya Pharmacy East"
+      ],
+      "phones": [
+       "3867556677"
+      ],
+      "offices": [
+       "780|32025"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-B.pdf": [
+        2768
+       ]
+      }
+     },
+     "1679122337": {
+      "npi": "1679122337",
+      "names": [
+       "Palms Pharmacy Of Lake City West"
+      ],
+      "phones": [
+       "3862699261"
+      ],
+      "offices": [
+       "4784|32055"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-B.pdf": [
+        2769
+       ]
+      }
+     },
+     "1790795581": {
+      "npi": "1790795581",
+      "names": [
+       "North Florida Pharmacy"
+      ],
+      "phones": [
+       "3867586770"
+      ],
+      "offices": [
+       "347|32025"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-B.pdf": [
+        2769
+       ]
+      }
+     },
+     "1801261904": {
+      "npi": "1801261904",
+      "names": [
+       "Genoa Healthcare, LLC"
+      ],
+      "phones": [
+       "3863194050"
+      ],
+      "offices": [
+       "439|32025"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-B.pdf": [
+        2769
+       ]
+      }
+     }
+    },
+    "count": 13
+   },
+   "before": []
+  },
+  {
+   "id": "hard-distance-008",
+   "set": "practice",
+   "type": "distance",
+   "text": "How many different physician assistant providers are within 15 miles of 33805?",
+   "mode": "count",
+   "ask": "count",
+   "where": {
+    "specialties": [
+     "physician assistant"
+    ],
+    "near": "33805",
+    "miles": 15
+   },
+   "key": {
+    "providers": {
+     "1003176322": {
+      "npi": "1003176322",
+      "names": [
+       "Antigua-Suarez, Nathaly, PA, (F)"
+      ],
+      "phones": [
+       "8136536100"
+      ],
+      "offices": [
+       "801|33563"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        192
+       ]
+      }
+     },
+     "1003447038": {
+      "npi": "1003447038",
+      "names": [
+       "Alsina Gutierrez, Jennifer, PA, (F)"
+      ],
+      "phones": [
+       "8632845000",
+       "8632846800"
+      ],
+      "offices": [
+       "130|33803",
+       "2400|33810"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        303
+       ]
+      }
+     },
+     "1013660851": {
+      "npi": "1013660851",
+      "names": [
+       "Moogerfeld, Cory A, PA, (M)"
+      ],
+      "phones": [
+       "8636871250",
+       "8636871321"
+      ],
+      "offices": [
+       "1324|33805",
+       "3030|33803"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1528
+       ]
+      }
+     },
+     "1023699345": {
+      "npi": "1023699345",
+      "names": [
+       "Rose, Briana, PA, (F)"
+      ],
+      "phones": [
+       "8133331186"
+      ],
+      "offices": [
+       "1507|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1531
+       ]
+      }
+     },
+     "1023842788": {
+      "npi": "1023842788",
+      "names": [
+       "Sebring, Taylor L, PA, (F)"
+      ],
+      "phones": [
+       "8633149401"
+      ],
+      "offices": [
+       "551|33880"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1531
+       ]
+      }
+     },
+     "1043028418": {
+      "npi": "1043028418",
+      "names": [
+       "Long, John, PA, (M)"
+      ],
+      "phones": [
+       "8636663436"
+      ],
+      "offices": [
+       "2000|33803"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1527
+       ]
+      }
+     },
+     "1043545866": {
+      "npi": "1043545866",
+      "names": [
+       "Mclaurin, Scott C, PA, (M)"
+      ],
+      "phones": [
+       "8636862728"
+      ],
+      "offices": [
+       "135|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        304
+       ]
+      }
+     },
+     "1043689763": {
+      "npi": "1043689763",
+      "names": [
+       "Romanov, Mindy, PA, (F)"
+      ],
+      "phones": [
+       "8664003376"
+      ],
+      "offices": [
+       "202|33813"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1531
+       ]
+      }
+     },
+     "1043917313": {
+      "npi": "1043917313",
+      "names": [
+       "Hartman, Jennifer, PA, (F)"
+      ],
+      "phones": [
+       "9549816300"
+      ],
+      "offices": [
+       "2202|33563"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1089
+       ]
+      }
+     },
+     "1083278782": {
+      "npi": "1083278782",
+      "names": [
+       "Jean, Williamson, PA, (M)"
+      ],
+      "phones": [
+       "8638588000"
+      ],
+      "offices": [
+       "101|33823",
+       "4435|33809"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        304
+       ]
+      }
+     },
+     "1083442917": {
+      "npi": "1083442917",
+      "names": [
+       "Rector, Isabella, PA, (F)"
+      ],
+      "phones": [
+       "4076507000"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1531
+       ]
+      }
+     },
+     "1083998926": {
+      "npi": "1083998926",
+      "names": [
+       "Hughes, Jennifer J, PA, (F)"
+      ],
+      "phones": [
+       "8632841583",
+       "8636871321"
+      ],
+      "offices": [
+       "1324|33805",
+       "3644|33812"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1526
+       ]
+      }
+     },
+     "1104195957": {
+      "npi": "1104195957",
+      "names": [
+       "Smith, Kaden R, PA, (M)"
+      ],
+      "phones": [
+       "4076507000"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1531
+       ]
+      }
+     },
+     "1104246586": {
+      "npi": "1104246586",
+      "names": [
+       "O'connor, Daniel J, PA, (M)"
+      ],
+      "phones": [
+       "8636871250"
+      ],
+      "offices": [
+       "3030|33803"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1529
+       ]
+      }
+     },
+     "1104459882": {
+      "npi": "1104459882",
+      "names": [
+       "Rabassa, Laura M, PA, (F)"
+      ],
+      "phones": [
+       "8636870566",
+       "8636871250"
+      ],
+      "offices": [
+       "3030|33803",
+       "818|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1530
+       ]
+      }
+     },
+     "1104601947": {
+      "npi": "1104601947",
+      "names": [
+       "Robinson, Lindsey B, PA, (F)"
+      ],
+      "phones": [
+       "4076507000"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1531
+       ]
+      }
+     },
+     "1114651627": {
+      "npi": "1114651627",
+      "names": [
+       "Bhakta, Preeyanka G, PA, (F)"
+      ],
+      "phones": [
+       "4076507000"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1521
+       ]
+      }
+     },
+     "1124900881": {
+      "npi": "1124900881",
+      "names": [
+       "Yan, Connie, PA, (F)"
+      ],
+      "phones": [
+       "4076507000"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1533
+       ]
+      }
+     },
+     "1154180081": {
+      "npi": "1154180081",
+      "names": [
+       "Goldin, Jessica M, PA, (F)"
+      ],
+      "phones": [
+       "4076507000"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1524
+       ]
+      }
+     },
+     "1174688444": {
+      "npi": "1174688444",
+      "names": [
+       "Torres, Jaime, PA, (M)"
+      ],
+      "phones": [
+       "8636870566"
+      ],
+      "offices": [
+       "818|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1532
+       ]
+      }
+     },
+     "1194384362": {
+      "npi": "1194384362",
+      "names": [
+       "Griffin, Ellen, PA, (F)"
+      ],
+      "phones": [
+       "4076507000"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1525
+       ]
+      }
+     },
+     "1215743257": {
+      "npi": "1215743257",
+      "names": [
+       "Hawkins, Kali C, PA, (F)"
+      ],
+      "phones": [
+       "8632845000",
+       "8632914000",
+       "8633189696"
+      ],
+      "offices": [
+       "1324|33805",
+       "250|33881",
+       "325|33881"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1525,
+        1526
+       ]
+      }
+     },
+     "1225994908": {
+      "npi": "1225994908",
+      "names": [
+       "Pareja, Maria, PA, (F)"
+      ],
+      "phones": [
+       "4076507000"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1529
+       ]
+      }
+     },
+     "1235481920": {
+      "npi": "1235481920",
+      "names": [
+       "Chambers, Colin R, PA, (M)"
+      ],
+      "phones": [
+       "8136842663"
+      ],
+      "offices": [
+       "414|33563"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1066
+       ]
+      }
+     },
+     "1255962650": {
+      "npi": "1255962650",
+      "names": [
+       "O'connor, Jordan N, PA, (F)"
+      ],
+      "phones": [
+       "8136842663"
+      ],
+      "offices": [
+       "414|33563"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1114
+       ]
+      }
+     },
+     "1265210983": {
+      "npi": "1265210983",
+      "names": [
+       "Blacha, Cassidy A, PA, (F)"
+      ],
+      "phones": [
+       "8136842663"
+      ],
+      "offices": [
+       "400|33880"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1522
+       ]
+      }
+     },
+     "1265518237": {
+      "npi": "1265518237",
+      "names": [
+       "Sclafani, Christine A, PA, (F)"
+      ],
+      "phones": [
+       "8136842663"
+      ],
+      "offices": [
+       "414|33563"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1127
+       ]
+      }
+     },
+     "1326410481": {
+      "npi": "1326410481",
+      "names": [
+       "Maher, Kaitlin Q, PA, (F)"
+      ],
+      "phones": [
+       "4076507000"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1528
+       ]
+      }
+     },
+     "1396771234": {
+      "npi": "1396771234",
+      "names": [
+       "Phillips, John H, PA, (M)"
+      ],
+      "phones": [
+       "8136536100"
+      ],
+      "offices": [
+       "801|33563"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        204
+       ]
+      }
+     },
+     "1417581703": {
+      "npi": "1417581703",
+      "names": [
+       "Buerk, Charles, PA, (M)"
+      ],
+      "phones": [
+       "8636870566",
+       "8636871250",
+       "8636871321"
+      ],
+      "offices": [
+       "1324|33805",
+       "3030|33803",
+       "818|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1522,
+        1523
+       ]
+      }
+     },
+     "1417937194": {
+      "npi": "1417937194",
+      "names": [
+       "Moores, Kelly L, PA, (F)"
+      ],
+      "phones": [
+       "8636871250"
+      ],
+      "offices": [
+       "2400|33810",
+       "3030|33803"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1528
+       ]
+      }
+     },
+     "1457158461": {
+      "npi": "1457158461",
+      "names": [
+       "Obyrne, Taylor, PA, (F)"
+      ],
+      "phones": [
+       "4076507000"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1529
+       ]
+      }
+     },
+     "1467189134": {
+      "npi": "1467189134",
+      "names": [
+       "Jensen, Isabell, PA, (F)"
+      ],
+      "phones": [
+       "8636871100"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1527
+       ]
+      }
+     },
+     "1477713915": {
+      "npi": "1477713915",
+      "names": [
+       "Rao, Sudha V, PA, (F)"
+      ],
+      "phones": [
+       "8636807300"
+      ],
+      "offices": [
+       "1600|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1530
+       ]
+      }
+     },
+     "1487358511": {
+      "npi": "1487358511",
+      "names": [
+       "Vineberg, Samantha, PA, (F)"
+      ],
+      "phones": [
+       "8636870566",
+       "8636871250"
+      ],
+      "offices": [
+       "3030|33803",
+       "818|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1532,
+        1533
+       ]
+      }
+     },
+     "1497430144": {
+      "npi": "1497430144",
+      "names": [
+       "Willoughby, Morgan, PA, (F)"
+      ],
+      "phones": [
+       "4076507000"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1533
+       ]
+      }
+     },
+     "1558881110": {
+      "npi": "1558881110",
+      "names": [
+       "Wengerski, Paula P, PA, (F)"
+      ],
+      "phones": [
+       "8636871250"
+      ],
+      "offices": [
+       "3030|33803"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1533
+       ]
+      }
+     },
+     "1568025815": {
+      "npi": "1568025815",
+      "names": [
+       "Nguyen, Trong N, PA, (M)"
+      ],
+      "phones": [
+       "8636871100"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1528
+       ]
+      }
+     },
+     "1568851699": {
+      "npi": "1568851699",
+      "names": [
+       "Incherchera, Sallyann, PA, (F)"
+      ],
+      "phones": [
+       "8632994567"
+      ],
+      "offices": [
+       "400|33880"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        303
+       ]
+      }
+     },
+     "1578952974": {
+      "npi": "1578952974",
+      "names": [
+       "Purdy, Katie L, PA, (F)"
+      ],
+      "phones": [
+       "8632845000",
+       "8632914000",
+       "8633189696"
+      ],
+      "offices": [
+       "1324|33805",
+       "250|33881",
+       "325|33881"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1529,
+        1530
+       ]
+      }
+     },
+     "1588814545": {
+      "npi": "1588814545",
+      "names": [
+       "Goodly, Linton K, PA, (M)"
+      ],
+      "phones": [
+       "4076507000"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1524
+       ]
+      }
+     },
+     "1609483619": {
+      "npi": "1609483619",
+      "names": [
+       "Aguirre, Melodey, PA, (F)"
+      ],
+      "phones": [
+       "4076507000"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1520
+       ]
+      }
+     },
+     "1609530781": {
+      "npi": "1609530781",
+      "names": [
+       "Murphy, Mekayla T, PA, (F)"
+      ],
+      "phones": [
+       "8136842663"
+      ],
+      "offices": [
+       "414|33563"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1112
+       ]
+      }
+     },
+     "1609809987": {
+      "npi": "1609809987",
+      "names": [
+       "Buchholz, Emily, PA, (F)"
+      ],
+      "phones": [
+       "8136599800"
+      ],
+      "offices": [
+       "2370|33563"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        192
+       ]
+      }
+     },
+     "1619309614": {
+      "npi": "1619309614",
+      "names": [
+       "Osborne, Kevin B, PA, (M)"
+      ],
+      "phones": [
+       "4076507000"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1529
+       ]
+      }
+     },
+     "1649354812": {
+      "npi": "1649354812",
+      "names": [
+       "Durchin, Jamie L, MS, (F)"
+      ],
+      "phones": [
+       "8632947900",
+       "8637099392"
+      ],
+      "offices": [
+       "1815|33801",
+       "2026|33801",
+       "650|33881"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1524,
+        2099,
+        2130
+       ]
+      }
+     },
+     "1659608404": {
+      "npi": "1659608404",
+      "names": [
+       "Burleson, Ana A, PA, (F)"
+      ],
+      "phones": [
+       "4076507000"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1523
+       ]
+      }
+     },
+     "1659740835": {
+      "npi": "1659740835",
+      "names": [
+       "Zambetti, Laura, PA, (F)"
+      ],
+      "phones": [
+       "4076507000"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1534
+       ]
+      }
+     },
+     "1679129902": {
+      "npi": "1679129902",
+      "names": [
+       "Meyers, Jacqueline M, PA, (F)"
+      ],
+      "phones": [
+       "8632841583"
+      ],
+      "offices": [
+       "3644|33812"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1528
+       ]
+      }
+     },
+     "1679351332": {
+      "npi": "1679351332",
+      "names": [
+       "Driscoll, Michael P, PA, (M)"
+      ],
+      "phones": [
+       "4076507000"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1523
+       ]
+      }
+     },
+     "1689945693": {
+      "npi": "1689945693",
+      "names": [
+       "Gardner, Seth D, PA, (M)"
+      ],
+      "phones": [
+       "8636870566"
+      ],
+      "offices": [
+       "818|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1524
+       ]
+      }
+     },
+     "1699428680": {
+      "npi": "1699428680",
+      "names": [
+       "Fago, Lauren E, PA, (F)"
+      ],
+      "phones": [
+       "8136842663"
+      ],
+      "offices": [
+       "414|33563"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1080
+       ]
+      }
+     },
+     "1700503554": {
+      "npi": "1700503554",
+      "names": [
+       "Anderson, Clayton, PA, (M)"
+      ],
+      "phones": [
+       "8636870566",
+       "8636871250",
+       "8636871321"
+      ],
+      "offices": [
+       "1324|33805",
+       "3030|33803",
+       "818|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1520
+       ]
+      }
+     },
+     "1700758265": {
+      "npi": "1700758265",
+      "names": [
+       "Novak, Taylor M, PA, (F)"
+      ],
+      "phones": [
+       "8636034770"
+      ],
+      "offices": [
+       "1730|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1529
+       ]
+      }
+     },
+     "1730915141": {
+      "npi": "1730915141",
+      "names": [
+       "Bergin, Christopher, PA, (M)"
+      ],
+      "phones": [
+       "8664003376"
+      ],
+      "offices": [
+       "202|33813"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1521
+       ]
+      }
+     },
+     "1740804673": {
+      "npi": "1740804673",
+      "names": [
+       "Win, Brian, PA, (M)"
+      ],
+      "phones": [
+       "8632845000",
+       "8632846800"
+      ],
+      "offices": [
+       "2400|33810",
+       "930|33809"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        306
+       ]
+      }
+     },
+     "1740844455": {
+      "npi": "1740844455",
+      "names": [
+       "Abraham, Jason S, PA, (M)"
+      ],
+      "phones": [
+       "8636870566",
+       "8636871250"
+      ],
+      "offices": [
+       "3030|33803",
+       "818|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1519,
+        1520
+       ]
+      }
+     },
+     "1780301259": {
+      "npi": "1780301259",
+      "names": [
+       "Toro-Keister, Nicole, PA, (F)"
+      ],
+      "phones": [
+       "4076507000"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1532
+       ]
+      }
+     },
+     "1780339028": {
+      "npi": "1780339028",
+      "names": [
+       "King, Courtney L, PA, (F)"
+      ],
+      "phones": [
+       "8137524103"
+      ],
+      "offices": [
+       "2108|33563"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1099
+       ]
+      }
+     },
+     "1780423822": {
+      "npi": "1780423822",
+      "names": [
+       "Williams, Madison P, PA, (F)"
+      ],
+      "phones": [
+       "8636871100"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1533
+       ]
+      }
+     },
+     "1780761825": {
+      "npi": "1780761825",
+      "names": [
+       "Mattison, Marc, PA, (M)"
+      ],
+      "phones": [
+       "8137545480"
+      ],
+      "offices": [
+       "228|33563"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        200
+       ]
+      }
+     },
+     "1790583318": {
+      "npi": "1790583318",
+      "names": [
+       "Cook, Kai L, PA, (M)"
+      ],
+      "phones": [
+       "8636870566",
+       "8636871250",
+       "8636871321"
+      ],
+      "offices": [
+       "1324|33805",
+       "3030|33803",
+       "818|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1523
+       ]
+      }
+     },
+     "1801540570": {
+      "npi": "1801540570",
+      "names": [
+       "Tajuddin, Shiza, PA, (F)"
+      ],
+      "phones": [
+       "4076507000"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1532
+       ]
+      }
+     },
+     "1831623834": {
+      "npi": "1831623834",
+      "names": [
+       "Ward, Courtney B, PA, (F)"
+      ],
+      "phones": [
+       "8137881400"
+      ],
+      "offices": [
+       "3675|33812"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1533
+       ]
+      }
+     },
+     "1841853215": {
+      "npi": "1841853215",
+      "names": [
+       "Keeler, Eric A, PA, (M)"
+      ],
+      "phones": [
+       "8636870566",
+       "8636871100"
+      ],
+      "offices": [
+       "1324|33805",
+       "818|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1527
+       ]
+      }
+     },
+     "1851052930": {
+      "npi": "1851052930",
+      "names": [
+       "Harper, Oksana, PA, (F)"
+      ],
+      "phones": [
+       "8635004015"
+      ],
+      "offices": [
+       "800|33813"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1525
+       ]
+      }
+     },
+     "1902118565": {
+      "npi": "1902118565",
+      "names": [
+       "Harrison, Victoria K, PA, (F)"
+      ],
+      "phones": [
+       "8632841583",
+       "8633806041",
+       "8636870566"
+      ],
+      "offices": [
+       "1324|33805",
+       "3644|33812",
+       "818|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1525
+       ]
+      }
+     },
+     "1902170327": {
+      "npi": "1902170327",
+      "names": [
+       "Bonostro, Erichsen R, PA, (M)"
+      ],
+      "phones": [
+       "8632845030",
+       "8636870566"
+      ],
+      "offices": [
+       "1324|33805",
+       "818|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1522
+       ]
+      }
+     },
+     "1912418104": {
+      "npi": "1912418104",
+      "names": [
+       "Andara, Anais, PA, (F)"
+      ],
+      "phones": [
+       "4076507000"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1520
+       ]
+      }
+     },
+     "1952054751": {
+      "npi": "1952054751",
+      "names": [
+       "Bieger, Dillon, PA, (M)"
+      ],
+      "phones": [
+       "8636870566",
+       "8636871250",
+       "8636871321"
+      ],
+      "offices": [
+       "1324|33805",
+       "3030|33803",
+       "818|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1521,
+        1522
+       ]
+      }
+     },
+     "1962116624": {
+      "npi": "1962116624",
+      "names": [
+       "Wilson, Isabelle L, PA, (F)"
+      ],
+      "phones": [
+       "8636871100"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1533
+       ]
+      }
+     },
+     "1962172718": {
+      "npi": "1962172718",
+      "names": [
+       "Manning, Joseph V, PA, (M)"
+      ],
+      "phones": [
+       "4076507000"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1528
+       ]
+      }
+     },
+     "1962737627": {
+      "npi": "1962737627",
+      "names": [
+       "Whitman, Kari L, PA, (F)"
+      ],
+      "phones": [
+       "8636871250"
+      ],
+      "offices": [
+       "3030|33803"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1533
+       ]
+      }
+     },
+     "1992215420": {
+      "npi": "1992215420",
+      "names": [
+       "Shriver, Cassandra K, PA, (F)"
+      ],
+      "phones": [
+       "4076507000"
+      ],
+      "offices": [
+       "1324|33805"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        1531
+       ]
+      }
+     },
+     "1992354948": {
+      "npi": "1992354948",
+      "names": [
+       "Randazzo, Joseph C, PA, (M)"
+      ],
+      "phones": [
+       "8632846800",
+       "8636036504",
+       "8636871250"
+      ],
+      "offices": [
+       "130|33803",
+       "2400|33810",
+       "3030|33803",
+       "4700|33805",
+       "4710|33813",
+       "930|33809"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        305
+       ]
+      }
+     },
+     "1992955876": {
+      "npi": "1992955876",
+      "names": [
+       "Burns-Thigpen, Robin, PA, (F)"
+      ],
+      "phones": [
+       "8136536100"
+      ],
+      "offices": [
+       "801|33563"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/FL-MMA-Provider-Directory-Region-D.pdf": [
+        193
+       ]
+      }
+     }
+    },
+    "count": 76
+   },
+   "before": []
+  },
+  {
+   "id": "hard-distance-009",
+   "set": "practice",
+   "type": "distance",
+   "text": "I need a back and joint surgeon near 44633.",
+   "mode": "any",
+   "ask": "provider",
+   "where": {
+    "specialties": [
+     "orthopedic surgery",
+     "orthopaedic surgery"
+    ],
+    "near": "44633",
+    "miles": 10
+   },
+   "key": {
+    "providers": {
+     "1033118765": {
+      "npi": "1033118765",
+      "names": [
+       "Miller, Rodney A, MD, (M), B"
+      ],
+      "phones": [
+       "3306740775"
+      ],
+      "offices": [
+       "1261|44654"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/OH-Provider-Directory-Northeast-EN.pdf": [
+        466
+       ]
+      }
+     },
+     "1487001228": {
+      "npi": "1487001228",
+      "names": [
+       "Nicholas Spittle, DO, (M)",
+       "Spittle, Nicholas, DO, (M)"
+      ],
+      "phones": [
+       "3306740775"
+      ],
+      "offices": [
+       "1261|44654"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/OH-Provider-Directory-Northeast-EN.pdf": [
+        466
+       ]
+      }
+     }
+    },
+    "count": 2
+   },
+   "before": [],
+   "word": "back and joint surgeon"
+  },
+  {
+   "id": "hard-distance-010",
+   "set": "practice",
+   "type": "distance",
+   "text": "Which social worker licensed providers are within 8 miles of ZIP code 28607?",
+   "mode": "set",
+   "ask": "provider",
+   "where": {
+    "specialties": [
+     "social worker licensed"
+    ],
+    "near": "28607",
+    "miles": 8
+   },
+   "key": {
+    "providers": {
+     "1053795500": {
+      "npi": "1053795500",
+      "names": [
+       "Gentry, Bethany Pope, MS, (F)"
+      ],
+      "phones": [
+       "7049299751",
+       "8289639777"
+      ],
+      "offices": [
+       "719|28607",
+       "8076|28607"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-2.pdf": [
+        3669,
+        3670
+       ]
+      }
+     },
+     "1083452916": {
+      "npi": "1083452916",
+      "names": [
+       "Conley, Betty Richelle, MA, (F)"
+      ],
+      "phones": [
+       "8282624100"
+      ],
+      "offices": [
+       "336|28607"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-2.pdf": [
+        3668
+       ]
+      }
+     },
+     "1144949595": {
+      "npi": "1144949595",
+      "names": [
+       "Smith, Amanda Elizabeth, CSW, (F)"
+      ],
+      "phones": [
+       "8289639777"
+      ],
+      "offices": [
+       "8076|28607"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-2.pdf": [
+        3671
+       ]
+      }
+     },
+     "1225407810": {
+      "npi": "1225407810",
+      "names": [
+       "Ess, Joel Anthony, MS, (M)"
+      ],
+      "phones": [
+       "8287190605"
+      ],
+      "offices": [
+       "1064|28607"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-2.pdf": [
+        3669
+       ]
+      }
+     },
+     "1316334709": {
+      "npi": "1316334709",
+      "names": [
+       "Elder, Katherine Kragiel, MA, (F)"
+      ],
+      "phones": [
+       "8282624100"
+      ],
+      "offices": [
+       "336|28607"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-2.pdf": [
+        3668
+       ]
+      }
+     },
+     "1407100803": {
+      "npi": "1407100803",
+      "names": [
+       "Alexander Eitzman, Benjamin Edwin, PHD, (M)"
+      ],
+      "phones": [
+       "8282624100"
+      ],
+      "offices": [
+       "336|28607"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-2.pdf": [
+        3667
+       ]
+      }
+     },
+     "1417271867": {
+      "npi": "1417271867",
+      "names": [
+       "Bradshaw, Timothy Wayne, MA, (M)"
+      ],
+      "phones": [
+       "8282953116"
+      ],
+      "offices": [
+       "8439|28605"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-2.pdf": [
+        3668
+       ]
+      }
+     },
+     "1457171621": {
+      "npi": "1457171621",
+      "names": [
+       "Reece, Jenna Brooke, MA, (F)"
+      ],
+      "phones": [
+       "8282624100"
+      ],
+      "offices": [
+       "336|28607"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-2.pdf": [
+        3670
+       ]
+      }
+     },
+     "1477895019": {
+      "npi": "1477895019",
+      "names": [
+       "Patton, Brenda Steffey, CSW, (F)"
+      ],
+      "phones": [
+       "8289639777"
+      ],
+      "offices": [
+       "8076|28607"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-2.pdf": [
+        3670
+       ]
+      }
+     },
+     "1689904609": {
+      "npi": "1689904609",
+      "names": [
+       "Franks, Amanda Goble, MA, (F)"
+      ],
+      "phones": [
+       "8282953116"
+      ],
+      "offices": [
+       "8439|28605"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-2.pdf": [
+        3669
+       ]
+      }
+     },
+     "1891271888": {
+      "npi": "1891271888",
+      "names": [
+       "Davis, Melissa Keith, MA, (F)"
+      ],
+      "phones": [
+       "8282624100"
+      ],
+      "offices": [
+       "336|28607"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-2.pdf": [
+        3668
+       ]
+      }
+     },
+     "1932889110": {
+      "npi": "1932889110",
+      "names": [
+       "Grant, Hannah Danielle, MS, (F)"
+      ],
+      "phones": [
+       "8282644995"
+      ],
+      "offices": [
+       "126|28607"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-2.pdf": [
+        3670
+       ]
+      }
+     },
+     "1992180764": {
+      "npi": "1992180764",
+      "names": [
+       "Whitman, Kimberly Brooke, MA, (F)"
+      ],
+      "phones": [
+       "2822648759"
+      ],
+      "offices": [
+       "132|28607"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-2.pdf": [
+        3671
+       ]
+      }
+     }
+    },
+    "count": 13
+   },
+   "before": []
+  },
+  {
+   "id": "hard-distance-011",
+   "set": "practice",
+   "type": "distance",
+   "text": "How many different clinical psychology providers are within 5 miles of 95207?",
+   "mode": "count",
+   "ask": "count",
+   "where": {
+    "specialties": [
+     "clinical psychology"
+    ],
+    "near": "95207",
+    "miles": 5
+   },
+   "key": {
+    "providers": {
+     "1306044342": {
+      "npi": "1306044342",
+      "names": [
+       "Cunha, Lindsay, M, PHD, F"
+      ],
+      "phones": [
+       "2095249402"
+      ],
+      "offices": [
+       "2505|95209"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00UB0373736.pdf": [
+        16
+       ]
+      }
+     },
+     "1568525954": {
+      "npi": "1568525954",
+      "names": [
+       "Acolatse, Juliet, PHD, F"
+      ],
+      "phones": [
+       "2098551006"
+      ],
+      "offices": [
+       "1201|95202"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00UB0373736.pdf": [
+        16
+       ]
+      }
+     },
+     "1699229005": {
+      "npi": "1699229005",
+      "names": [
+       "Cryder, Chad, PHD, M"
+      ],
+      "phones": [
+       "8776933357"
+      ],
+      "offices": [
+       "2431|95207"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00UB0373736.pdf": [
+        16
+       ]
+      }
+     },
+     "1952421521": {
+      "npi": "1952421521",
+      "names": [
+       "Howard, Scott, E, PHD, EDD, M"
+      ],
+      "phones": [
+       "2099388209"
+      ],
+      "offices": [
+       "1341|95207"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00UB0373736.pdf": [
+        16
+       ]
+      }
+     }
+    },
+    "count": 4
+   },
+   "before": []
+  },
+  {
+   "id": "hard-distance-012",
+   "set": "practice",
+   "type": "distance",
+   "text": "I need a children's doctor near 23323.",
+   "mode": "any",
+   "ask": "provider",
+   "where": {
+    "specialties": [
+     "pediatrics"
+    ],
+    "near": "23323",
+    "miles": 10
+   },
+   "key": {
+    "providers": {
+     "1013015080": {
+      "npi": "1013015080",
+      "names": [
+       "Smith, Thedia J, MD, (F), B"
+      ],
+      "phones": [
+       "7573936363"
+      ],
+      "offices": [
+       "1541|23704"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        141
+       ]
+      }
+     },
+     "1023041787": {
+      "npi": "1023041787",
+      "names": [
+       "Eichelberger, Michelle D, MD, (F), B"
+      ],
+      "phones": [
+       "7576682500"
+      ],
+      "offices": [
+       "1124|23322",
+       "500|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        52
+       ]
+      }
+     },
+     "1043204571": {
+      "npi": "1043204571",
+      "names": [
+       "Cromwell, Phuongkhanh H, MD, (F)"
+      ],
+      "phones": [
+       "7576685126"
+      ],
+      "offices": [
+       "656|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        51
+       ]
+      }
+     },
+     "1043486566": {
+      "npi": "1043486566",
+      "names": [
+       "Baker, Monica G, MD, (F), B"
+      ],
+      "phones": [
+       "7576686500"
+      ],
+      "offices": [
+       "601|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        50
+       ]
+      }
+     },
+     "1144462672": {
+      "npi": "1144462672",
+      "names": [
+       "Jobe, Takara S, MD, (F), B"
+      ],
+      "phones": [
+       "7576682500"
+      ],
+      "offices": [
+       "500|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        54
+       ]
+      }
+     },
+     "1174573703": {
+      "npi": "1174573703",
+      "names": [
+       "Harewood, Dionne N, MD, (F), B"
+      ],
+      "phones": [
+       "7574882223"
+      ],
+      "offices": [
+       "4012|23321"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        54
+       ]
+      }
+     },
+     "1184689770": {
+      "npi": "1184689770",
+      "names": [
+       "Mcneill, Dianne M, MD, (F), B"
+      ],
+      "phones": [
+       "7574109600"
+      ],
+      "offices": [
+       "308|23322"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        56
+       ]
+      }
+     },
+     "1205455193": {
+      "npi": "1205455193",
+      "names": [
+       "Gagliardi, Lara E, DO, (F), B"
+      ],
+      "phones": [
+       "7576682650"
+      ],
+      "offices": [
+       "601|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        53
+       ]
+      }
+     },
+     "1205899796": {
+      "npi": "1205899796",
+      "names": [
+       "Holz, Julie A, DO, (F), B"
+      ],
+      "phones": [
+       "7576682500"
+      ],
+      "offices": [
+       "1124|23322",
+       "500|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        54
+       ]
+      }
+     },
+     "1225079619": {
+      "npi": "1225079619",
+      "names": [
+       "Kaloji, Rajeshwari, MD, (F), B"
+      ],
+      "phones": [
+       "7576682650"
+      ],
+      "offices": [
+       "601|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        55
+       ]
+      }
+     },
+     "1285677658": {
+      "npi": "1285677658",
+      "names": [
+       "Karp, Glenda S, MD, (F), B"
+      ],
+      "phones": [
+       "7576682650"
+      ],
+      "offices": [
+       "601|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        55
+       ]
+      }
+     },
+     "1316987712": {
+      "npi": "1316987712",
+      "names": [
+       "Pasquinelli, Lawrence M, MD, (M), B"
+      ],
+      "phones": [
+       "7576682650"
+      ],
+      "offices": [
+       "601|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        57
+       ]
+      }
+     },
+     "1326066341": {
+      "npi": "1326066341",
+      "names": [
+       "Wright, Kelly L, MD, (F), B"
+      ],
+      "phones": [
+       "7574361770"
+      ],
+      "offices": [
+       "612|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        61
+       ]
+      }
+     },
+     "1326400326": {
+      "npi": "1326400326",
+      "names": [
+       "Wallen, Andria N, DO, (F), B"
+      ],
+      "phones": [
+       "7576682500"
+      ],
+      "offices": [
+       "1124|23322",
+       "500|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        60
+       ]
+      }
+     },
+     "1366476855": {
+      "npi": "1366476855",
+      "names": [
+       "Powell, Drusilla S, MD, (F), B"
+      ],
+      "phones": [
+       "7576682500"
+      ],
+      "offices": [
+       "500|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        57
+       ]
+      }
+     },
+     "1376591602": {
+      "npi": "1376591602",
+      "names": [
+       "Gerbus, Patrick M, MD, (M), B"
+      ],
+      "phones": [
+       "7574361770"
+      ],
+      "offices": [
+       "612|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        53
+       ]
+      }
+     },
+     "1386682789": {
+      "npi": "1386682789",
+      "names": [
+       "Slade-Byrd, Lynelle, MD, (F), B"
+      ],
+      "phones": [
+       "7576682650"
+      ],
+      "offices": [
+       "601|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        59
+       ]
+      }
+     },
+     "1386685782": {
+      "npi": "1386685782",
+      "names": [
+       "Nottingham, Scott A, MD, (M), B"
+      ],
+      "phones": [
+       "7576682650"
+      ],
+      "offices": [
+       "601|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        57
+       ]
+      }
+     },
+     "1396724407": {
+      "npi": "1396724407",
+      "names": [
+       "Shahid, Sufia B, MD, (F), B"
+      ],
+      "phones": [
+       "7572281288"
+      ],
+      "offices": [
+       "490|23324"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        59
+       ]
+      }
+     },
+     "1427799360": {
+      "npi": "1427799360",
+      "names": [
+       "Simorangkir, Josephine D, MD, (F)"
+      ],
+      "phones": [
+       "7573129220"
+      ],
+      "offices": [
+       "502|23322"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        59
+       ]
+      }
+     },
+     "1467401869": {
+      "npi": "1467401869",
+      "names": [
+       "Dorbad, David G, MD, (M), B"
+      ],
+      "phones": [
+       "7574882223"
+      ],
+      "offices": [
+       "4012|23321"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        52
+       ]
+      }
+     },
+     "1467486027": {
+      "npi": "1467486027",
+      "names": [
+       "Eichelberger, Scott P, MD, (M), B"
+      ],
+      "phones": [
+       "7576682500"
+      ],
+      "offices": [
+       "1124|23322",
+       "500|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        53
+       ]
+      }
+     },
+     "1487748448": {
+      "npi": "1487748448",
+      "names": [
+       "Escalera, Robert B, MD, (M), B"
+      ],
+      "phones": [
+       "7576687213"
+      ],
+      "offices": [
+       "500|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        1092
+       ]
+      }
+     },
+     "1508286220": {
+      "npi": "1508286220",
+      "names": [
+       "Rafferty, Erin R, MD, (F), B"
+      ],
+      "phones": [
+       "7576682500"
+      ],
+      "offices": [
+       "1124|23322",
+       "500|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        58
+       ]
+      }
+     },
+     "1508821174": {
+      "npi": "1508821174",
+      "names": [
+       "Beverly, Vernis L, MD, (M), B"
+      ],
+      "phones": [
+       "7574842001"
+      ],
+      "offices": [
+       "3800|23321"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        40,
+        50
+       ]
+      }
+     },
+     "1528092103": {
+      "npi": "1528092103",
+      "names": [
+       "Cherry, Alka P, MD, (F), B"
+      ],
+      "phones": [
+       "7576682500"
+      ],
+      "offices": [
+       "1124|23322",
+       "500|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        51
+       ]
+      }
+     },
+     "1578521910": {
+      "npi": "1578521910",
+      "names": [
+       "Curry, Michelle T, MD, (F)"
+      ],
+      "phones": [
+       "7575475851"
+      ],
+      "offices": [
+       "513|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        1092
+       ]
+      }
+     },
+     "1588873939": {
+      "npi": "1588873939",
+      "names": [
+       "Malaisamy, Anitha, MD, (F), B"
+      ],
+      "phones": [
+       "7574882223"
+      ],
+      "offices": [
+       "4012|23321"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        55
+       ]
+      }
+     },
+     "1619532793": {
+      "npi": "1619532793",
+      "names": [
+       "Saavedra-Collado, Sofia M, MD, (F)"
+      ],
+      "phones": [
+       "7576684630"
+      ],
+      "offices": [
+       "817|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        58
+       ]
+      }
+     },
+     "1619920543": {
+      "npi": "1619920543",
+      "names": [
+       "Stolz, Steven M, MD, (M), B"
+      ],
+      "phones": [
+       "7573129220",
+       "7574361770"
+      ],
+      "offices": [
+       "502|23322",
+       "612|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        59
+       ]
+      }
+     },
+     "1629239587": {
+      "npi": "1629239587",
+      "names": [
+       "Whiteside, Paul F, MD, (M), B"
+      ],
+      "phones": [
+       "7576682500"
+      ],
+      "offices": [
+       "500|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        61
+       ]
+      }
+     },
+     "1639119134": {
+      "npi": "1639119134",
+      "names": [
+       "Drewes, Adam L, MD, (M), B"
+      ],
+      "phones": [
+       "7576682650"
+      ],
+      "offices": [
+       "601|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        52
+       ]
+      }
+     },
+     "1639170707": {
+      "npi": "1639170707",
+      "names": [
+       "Schofer, Wendy E, MD, (F), B"
+      ],
+      "phones": [
+       "7576684630"
+      ],
+      "offices": [
+       "817|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        58
+       ]
+      }
+     },
+     "1669665881": {
+      "npi": "1669665881",
+      "names": [
+       "Bhatt, Nina A, MD, (F), B"
+      ],
+      "phones": [
+       "7576688255"
+      ],
+      "offices": [
+       "500|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        1092
+       ]
+      }
+     },
+     "1679783609": {
+      "npi": "1679783609",
+      "names": [
+       "Russell, Latonya D, MD, (F), B"
+      ],
+      "phones": [
+       "7572525820"
+      ],
+      "offices": [
+       "1933|23322"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        58
+       ]
+      }
+     },
+     "1689964603": {
+      "npi": "1689964603",
+      "names": [
+       "Urban, Katherine L, MD, (F), B"
+      ],
+      "phones": [
+       "7573129220",
+       "7574361770"
+      ],
+      "offices": [
+       "502|23322",
+       "612|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        60
+       ]
+      }
+     },
+     "1720026115": {
+      "npi": "1720026115",
+      "names": [
+       "Mink, James W, MD, (M), B"
+      ],
+      "phones": [
+       "7576686500"
+      ],
+      "offices": [
+       "601|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        56
+       ]
+      }
+     },
+     "1750556973": {
+      "npi": "1750556973",
+      "names": [
+       "Mangrum, Rhonda S, MD, (F), B"
+      ],
+      "phones": [
+       "7574882223"
+      ],
+      "offices": [
+       "4012|23321"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        56
+       ]
+      }
+     },
+     "1760742530": {
+      "npi": "1760742530",
+      "names": [
+       "Peterson, Caitlin G, DO, (F), B"
+      ],
+      "phones": [
+       "7576687244"
+      ],
+      "offices": [
+       "500|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        1093
+       ]
+      }
+     },
+     "1790701811": {
+      "npi": "1790701811",
+      "names": [
+       "Rajakumar, Thevarajani, MD, (F), B"
+      ],
+      "phones": [
+       "7573936363"
+      ],
+      "offices": [
+       "1541|23704"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        141
+       ]
+      }
+     },
+     "1831777291": {
+      "npi": "1831777291",
+      "names": [
+       "Mickley, Lisa M, MD, (F)"
+      ],
+      "phones": [
+       "7578424110"
+      ],
+      "offices": [
+       "725|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        56
+       ]
+      }
+     },
+     "1871116343": {
+      "npi": "1871116343",
+      "names": [
+       "Powell, Haley A, DO, (F), B"
+      ],
+      "phones": [
+       "7576687850"
+      ],
+      "offices": [
+       "500|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        58
+       ]
+      }
+     },
+     "1891114955": {
+      "npi": "1891114955",
+      "names": [
+       "Norris, Kaley L, DO, (F), B"
+      ],
+      "phones": [
+       "7576684630"
+      ],
+      "offices": [
+       "817|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        56
+       ]
+      }
+     },
+     "1902803273": {
+      "npi": "1902803273",
+      "names": [
+       "Upchurch-Burrows, Adayna, MD, (F), B"
+      ],
+      "phones": [
+       "7573936363"
+      ],
+      "offices": [
+       "1541|23704"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        141
+       ]
+      }
+     },
+     "1912931593": {
+      "npi": "1912931593",
+      "names": [
+       "Bunting, Lisa B, MD, (F), B"
+      ],
+      "phones": [
+       "7576682500"
+      ],
+      "offices": [
+       "1124|23322",
+       "500|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        50
+       ]
+      }
+     },
+     "1962436543": {
+      "npi": "1962436543",
+      "names": [
+       "Cawthorn, John W, MD, (M), B"
+      ],
+      "phones": [
+       "7576682500"
+      ],
+      "offices": [
+       "1124|23322",
+       "500|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        50,
+        51
+       ]
+      }
+     },
+     "1972318350": {
+      "npi": "1972318350",
+      "names": [
+       "Labarbera, Taylor N, NP, (F)"
+      ],
+      "phones": [
+       "7575475851"
+      ],
+      "offices": [
+       "513|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        55
+       ]
+      }
+     },
+     "1992745301": {
+      "npi": "1992745301",
+      "names": [
+       "Ongkingco, Jose R, MD, (M), B"
+      ],
+      "phones": [
+       "7576682650"
+      ],
+      "offices": [
+       "601|23320"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/VA-Provider-Directory-Tidewater.pdf": [
+        57
+       ]
+      }
+     }
+    },
+    "count": 48
+   },
+   "before": [],
+   "word": "children's doctor"
+  },
+  {
+   "id": "hard-distance-013",
+   "set": "practice",
+   "type": "distance",
+   "text": "Which audiology providers are within 15 miles of ZIP code 98362?",
+   "mode": "set",
+   "ask": "provider",
+   "where": {
+    "specialties": [
+     "audiology"
+    ],
+    "near": "98362",
+    "miles": 15
+   },
+   "key": {
+    "providers": {
+     "1043970247": {
+      "npi": "1043970247",
+      "names": [
+       "Crouse, Megan C, AUD, (F)"
+      ],
+      "phones": [
+       "3603627455",
+       "3606817500"
+      ],
+      "offices": [
+       "538|98382",
+       "902|98362"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-Clallam-Jefferson-Kitsap.pdf": [
+        90
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-Clallam-Jefferson-Kitsap.pdf": [
+        98
+       ]
+      }
+     },
+     "1790137776": {
+      "npi": "1790137776",
+      "names": [
+       "Porter, Molly, AUD, (F)"
+      ],
+      "phones": [
+       "3606817500"
+      ],
+      "offices": [
+       "538|98382"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-Clallam-Jefferson-Kitsap.pdf": [
+        90
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-Clallam-Jefferson-Kitsap.pdf": [
+        99
+       ]
+      }
+     },
+     "1841759230": {
+      "npi": "1841759230",
+      "names": [
+       "Martinez, Hayden, AUD, (F)"
+      ],
+      "phones": [
+       "3603627455",
+       "3606817500"
+      ],
+      "offices": [
+       "538|98382",
+       "902|98362"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-Clallam-Jefferson-Kitsap.pdf": [
+        90
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-Clallam-Jefferson-Kitsap.pdf": [
+        98
+       ]
+      }
+     }
+    },
+    "count": 3
+   },
+   "before": []
+  },
+  {
+   "id": "hard-distance-014",
+   "set": "practice",
+   "type": "distance",
+   "text": "How many different family nurse practitioner providers are within 3 miles of 94040?",
+   "mode": "count",
+   "ask": "count",
+   "where": {
+    "specialties": [
+     "family nurse practitioner"
+    ],
+    "near": "94040",
+    "miles": 3
+   },
+   "key": {
+    "providers": {
+     "1033573084": {
+      "npi": "1033573084",
+      "names": [
+       "Lee, Patti, D, NON, F"
+      ],
+      "phones": [
+       "4085288833"
+      ],
+      "offices": [
+       "100|94040"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00OP0271242.pdf": [
+        331,
+        572
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00PO0271352.pdf": [
+        331,
+        571
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00PP0271410.pdf": [
+        317,
+        557
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00ON0373758.pdf": [
+        186,
+        239
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NA0271120.pdf": [
+        174,
+        225
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NA0271123.pdf": [
+        174,
+        225
+       ]
+      }
+     },
+     "1053776674": {
+      "npi": "1053776674",
+      "names": [
+       "Chan, Tiffany, Y, NP, F"
+      ],
+      "phones": [
+       "6504048370"
+      ],
+      "offices": [
+       "701|94040"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271895.pdf": [
+        851
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271896.pdf": [
+        850
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271898.pdf": [
+        498
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271900.pdf": [
+        488
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271902.pdf": [
+        499
+       ]
+      }
+     },
+     "1417767484": {
+      "npi": "1417767484",
+      "names": [
+       "Maldonado, Vanessa, C, NP, F"
+      ],
+      "phones": [
+       "6509480807"
+      ],
+      "offices": [
+       "2500|94040"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00OP0271242.pdf": [
+        37
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00PO0271352.pdf": [
+        37
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00PP0271410.pdf": [
+        37
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00ON0373758.pdf": [
+        37
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NA0271120.pdf": [
+        37
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NA0271123.pdf": [
+        37
+       ]
+      }
+     },
+     "1477937563": {
+      "npi": "1477937563",
+      "names": [
+       "Lee, Thania, I, NP, F"
+      ],
+      "phones": [
+       "6505285110"
+      ],
+      "offices": [
+       "2204|94040"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00OP0271242.pdf": [
+        37,
+        124
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00PO0271352.pdf": [
+        37,
+        124
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00PP0271410.pdf": [
+        37,
+        117
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00ON0373758.pdf": [
+        37,
+        81
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NA0271120.pdf": [
+        37,
+        80
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NA0271123.pdf": [
+        37,
+        80
+       ]
+      }
+     },
+     "1558943944": {
+      "npi": "1558943944",
+      "names": [
+       "Sarlo, Stephanie-ann, FNP, F"
+      ],
+      "phones": [
+       "8312009651"
+      ],
+      "offices": [
+       "2530|94040"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00OP0271242.pdf": [
+        38,
+        127
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00PO0271352.pdf": [
+        38,
+        127
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00PP0271410.pdf": [
+        38,
+        119
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00ON0373758.pdf": [
+        38,
+        83
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NA0271120.pdf": [
+        38,
+        82
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NA0271123.pdf": [
+        38,
+        82
+       ]
+      }
+     },
+     "1720813132": {
+      "npi": "1720813132",
+      "names": [
+       "Le, Diem Chau, S, FNP, F"
+      ],
+      "phones": [
+       "6504048370"
+      ],
+      "offices": [
+       "701|94040"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271895.pdf": [
+        851
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271896.pdf": [
+        850
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271898.pdf": [
+        499
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271900.pdf": [
+        488
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271902.pdf": [
+        499
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00OP0271242.pdf": [
+        37
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00PO0271352.pdf": [
+        37
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00PP0271410.pdf": [
+        37
+       ]
+      }
+     },
+     "1740020643": {
+      "npi": "1740020643",
+      "names": [
+       "Collins, Lachelle, N, DNP, FNP, F"
+      ],
+      "phones": [
+       "6509347575"
+      ],
+      "offices": [
+       "701|94040"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271895.pdf": [
+        2608
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271896.pdf": [
+        2608
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271898.pdf": [
+        1344
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271900.pdf": [
+        1265
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271902.pdf": [
+        1433
+       ]
+      }
+     },
+     "1780152165": {
+      "npi": "1780152165",
+      "names": [
+       "Jung, Yoojin, NP, F"
+      ],
+      "phones": [
+       "9162982721"
+      ],
+      "offices": [
+       "701|94040"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271895.pdf": [
+        851
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271896.pdf": [
+        850
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271898.pdf": [
+        499
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271900.pdf": [
+        488
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271902.pdf": [
+        499
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00OP0271242.pdf": [
+        124
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00PO0271352.pdf": [
+        123
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00PP0271410.pdf": [
+        116
+       ]
+      }
+     },
+     "1871697904": {
+      "npi": "1871697904",
+      "names": [
+       "Marshall Family Medicine"
+      ],
+      "phones": [
+       "6506955018"
+      ],
+      "offices": [
+       "1150|94040"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00OP0271242.pdf": [
+        38,
+        53
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00PO0271352.pdf": [
+        38,
+        53
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00PP0271410.pdf": [
+        38,
+        52
+       ]
+      }
+     },
+     "1952843286": {
+      "npi": "1952843286",
+      "names": [
+       "Choi, Jamie, T, NP, F"
+      ],
+      "phones": [
+       "6509347440"
+      ],
+      "offices": [
+       "701|94040"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271895.pdf": [
+        2608
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271896.pdf": [
+        2608
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271898.pdf": [
+        1344
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271900.pdf": [
+        1265
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00NI0271902.pdf": [
+        1433
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00OP0271242.pdf": [
+        330
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00PO0271352.pdf": [
+        329
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00PP0271410.pdf": [
+        316
+       ]
+      }
+     },
+     "1982270542": {
+      "npi": "1982270542",
+      "names": [
+       "Deluca, Anne, M, FNP, NP, F",
+       "Deluca, Anne, M, NP, F"
+      ],
+      "phones": [
+       "6509347020"
+      ],
+      "offices": [
+       "715|94024"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00OP0271242.pdf": [
+        330
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00PO0271352.pdf": [
+        330
+       ],
+       "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Legal/required-state-notices/ca-pd/EICA00PP0271410.pdf": [
+        316
+       ]
+      }
+     }
+    },
+    "count": 11
+   },
+   "before": []
+  },
+  {
+   "id": "hard-distance-015",
+   "set": "practice",
+   "type": "distance",
+   "text": "I need a foot doctor near 38381.",
+   "mode": "any",
+   "ask": "provider",
+   "where": {
+    "specialties": [
+     "podiatry",
+     "podiatrist"
+    ],
+    "near": "38381",
+    "miles": 10
+   },
+   "key": {
+    "providers": {
+     "1124350087": {
+      "npi": "1124350087",
+      "names": [
+       "Excelsior Podiatry Clinic"
+      ],
+      "phones": [
+       "9012189483",
+       "9012357188"
+      ],
+      "offices": [
+       "640|38008",
+       "650|38008"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-CoverKidsProviderDirectory-West.pdf": [
+        443
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/TN-GeneralProviderDirectory-West.pdf": [
+        443
+       ]
+      }
+     }
+    },
+    "count": 1
+   },
+   "before": [],
+   "word": "foot doctor"
+  },
+  {
+   "id": "hard-distance-016",
+   "set": "practice",
+   "type": "distance",
+   "text": "Which professional counselor providers are within 15 miles of ZIP code 98813?",
+   "mode": "set",
+   "ask": "provider",
+   "where": {
+    "specialties": [
+     "professional counselor"
+    ],
+    "near": "98813",
+    "miles": 15
+   },
+   "key": {
+    "providers": {
+     "1750513586": {
+      "npi": "1750513586",
+      "names": [
+       "Boettger, Holly, MA, (F)"
+      ],
+      "phones": [
+       "8006602129"
+      ],
+      "offices": [
+       "1015|98813",
+       "525|98812"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-Eastern.pdf": [
+        1068,
+        1090
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-Eastern.pdf": [
+        1192,
+        1214
+       ]
+      }
+     },
+     "1871064550": {
+      "npi": "1871064550",
+      "names": [
+       "Arevalo, Alma, LPC, (F)"
+      ],
+      "phones": [
+       "8006602129"
+      ],
+      "offices": [
+       "1015|98813",
+       "525|98812"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-AHE-Provider-Directory-Eastern.pdf": [
+        1067,
+        1090
+       ],
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/WA-Provider-Directory-Eastern.pdf": [
+        1192,
+        1214
+       ]
+      }
+     }
+    },
+    "count": 2
+   },
+   "before": []
+  },
+  {
+   "id": "hard-distance-017",
+   "set": "practice",
+   "type": "distance",
+   "text": "How many different dentistry providers are within 5 miles of 46368?",
+   "mode": "count",
+   "ask": "count",
+   "where": {
+    "specialties": [
+     "dentistry"
+    ],
+    "near": "46368",
+    "miles": 5
+   },
+   "key": {
+    "providers": {
+     "1033821046": {
+      "npi": "1033821046",
+      "names": [
+       "Lee, Yong Woong, (M)"
+      ],
+      "phones": [
+       "2193646385",
+       "2199628666"
+      ],
+      "offices": [
+       "3820|46405",
+       "6129|46368"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf": [
+        685,
+        694
+       ]
+      }
+     },
+     "1043766397": {
+      "npi": "1043766397",
+      "names": [
+       "Rowan, Steven B, (M)"
+      ],
+      "phones": [
+       "2197062213"
+      ],
+      "offices": [
+       "6210|46368"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf": [
+        695
+       ]
+      }
+     },
+     "1083105878": {
+      "npi": "1083105878",
+      "names": [
+       "Roo, Kunmin, (M)"
+      ],
+      "phones": [
+       "2199628666"
+      ],
+      "offices": [
+       "3820|46405"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf": [
+        687
+       ]
+      }
+     },
+     "1104719608": {
+      "npi": "1104719608",
+      "names": [
+       "Patel, Dhruv C, (M)"
+      ],
+      "phones": [
+       "3173995771"
+      ],
+      "offices": [
+       "6210|46368"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf": [
+        695
+       ]
+      }
+     },
+     "1114602703": {
+      "npi": "1114602703",
+      "names": [
+       "Kamocki, Krzysztof, (M)"
+      ],
+      "phones": [
+       "2197062213"
+      ],
+      "offices": [
+       "6210|46368"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf": [
+        694
+       ]
+      }
+     },
+     "1225233075": {
+      "npi": "1225233075",
+      "names": [
+       "Nazzal, Hanady M, (F)"
+      ],
+      "phones": [
+       "2197062213"
+      ],
+      "offices": [
+       "6210|46368"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf": [
+        694
+       ]
+      }
+     },
+     "1285201228": {
+      "npi": "1285201228",
+      "names": [
+       "Whalen, Brynn, (F)"
+      ],
+      "phones": [
+       "2197062213"
+      ],
+      "offices": [
+       "6210|46368"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf": [
+        696
+       ]
+      }
+     },
+     "1295355337": {
+      "npi": "1295355337",
+      "names": [
+       "Duffy, Gabriel, (M)"
+      ],
+      "phones": [
+       "3173995771"
+      ],
+      "offices": [
+       "6210|46368"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf": [
+        693
+       ]
+      }
+     },
+     "1306864442": {
+      "npi": "1306864442",
+      "names": [
+       "Havlick, John L, (M)"
+      ],
+      "phones": [
+       "2197638112"
+      ],
+      "offices": [
+       "6050|46368"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf": [
+        693
+       ]
+      }
+     },
+     "1396983235": {
+      "npi": "1396983235",
+      "names": [
+       "Schindler, Charles D, (M)"
+      ],
+      "phones": [
+       "2197062213"
+      ],
+      "offices": [
+       "6210|46368"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf": [
+        695
+       ]
+      }
+     },
+     "1407534209": {
+      "npi": "1407534209",
+      "names": [
+       "Jordan, Connisha S, (F)"
+      ],
+      "phones": [
+       "3173995771"
+      ],
+      "offices": [
+       "6210|46368"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf": [
+        694
+       ]
+      }
+     },
+     "1477308872": {
+      "npi": "1477308872",
+      "names": [
+       "Hamied, Tayseer, (F)"
+      ],
+      "phones": [
+       "2197062213"
+      ],
+      "offices": [
+       "6210|46368"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf": [
+        693
+       ]
+      }
+     },
+     "1487160669": {
+      "npi": "1487160669",
+      "names": [
+       "Thimothy, Rebecca, (F)"
+      ],
+      "phones": [
+       "2197638112"
+      ],
+      "offices": [
+       "3099|46405"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf": [
+        689
+       ]
+      }
+     },
+     "1538447321": {
+      "npi": "1538447321",
+      "names": [
+       "Jafri, Nazish H, (F)"
+      ],
+      "phones": [
+       "2199628666"
+      ],
+      "offices": [
+       "3820|46405"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf": [
+        685
+       ]
+      }
+     },
+     "1588951966": {
+      "npi": "1588951966",
+      "names": [
+       "Jaynes, Rob C, (M)"
+      ],
+      "phones": [
+       "3173995771"
+      ],
+      "offices": [
+       "6210|46368"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf": [
+        694
+       ]
+      }
+     },
+     "1710650338": {
+      "npi": "1710650338",
+      "names": [
+       "Shao, Lunan, (F)"
+      ],
+      "phones": [
+       "2193646385"
+      ],
+      "offices": [
+       "6129|46368"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf": [
+        695
+       ]
+      }
+     },
+     "1790869733": {
+      "npi": "1790869733",
+      "names": [
+       "Gallanosa, Arnel J, (M)"
+      ],
+      "phones": [
+       "2197062213"
+      ],
+      "offices": [
+       "6210|46368"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf": [
+        693
+       ]
+      }
+     },
+     "1811564859": {
+      "npi": "1811564859",
+      "names": [
+       "Gray, Jennifer, (F)"
+      ],
+      "phones": [
+       "2197638112"
+      ],
+      "offices": [
+       "3099|46405"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf": [
+        684
+       ]
+      }
+     },
+     "1942595459": {
+      "npi": "1942595459",
+      "names": [
+       "Chaudhari, Rekha R, (F)"
+      ],
+      "phones": [
+       "2197062213"
+      ],
+      "offices": [
+       "6210|46368"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf": [
+        692
+       ]
+      }
+     },
+     "1942721998": {
+      "npi": "1942721998",
+      "names": [
+       "Asimakopoulos, Louis D, (M)"
+      ],
+      "phones": [
+       "3173995771"
+      ],
+      "offices": [
+       "6210|46368"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf": [
+        692
+       ]
+      }
+     },
+     "1952183089": {
+      "npi": "1952183089",
+      "names": [
+       "Holmgren, Cody J, (M)"
+      ],
+      "phones": [
+       "2197638112"
+      ],
+      "offices": [
+       "6050|46368"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/IN-HCC-Provider-Directory-North.pdf": [
+        693
+       ]
+      }
+     }
+    },
+    "count": 21
+   },
+   "before": []
+  },
+  {
+   "id": "hard-distance-018",
+   "set": "practice",
+   "type": "distance",
+   "text": "I need a stomach doctor near 28124.",
+   "mode": "any",
+   "ask": "provider",
+   "where": {
+    "specialties": [
+     "gastroenterology"
+    ],
+    "near": "28124",
+    "miles": 10
+   },
+   "key": {
+    "providers": {
+     "1013048016": {
+      "npi": "1013048016",
+      "names": [
+       "Patel, Vinay, MD, (M), B"
+      ],
+      "phones": [
+       "7047831840"
+      ],
+      "offices": [
+       "1070|28025"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-3.pdf": [
+        1420
+       ]
+      }
+     },
+     "1114955291": {
+      "npi": "1114955291",
+      "names": [
+       "Chiniwalla, Nirav Paresh, MD, (M), B"
+      ],
+      "phones": [
+       "7047831840"
+      ],
+      "offices": [
+       "1070|28025"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-3.pdf": [
+        1417
+       ]
+      }
+     },
+     "1194734228": {
+      "npi": "1194734228",
+      "names": [
+       "Rhodes, David Franklin, MD, (M), B"
+      ],
+      "phones": [
+       "7047831840"
+      ],
+      "offices": [
+       "1070|28025"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-3.pdf": [
+        1421
+       ]
+      }
+     },
+     "1316365067": {
+      "npi": "1316365067",
+      "names": [
+       "Rothwell, Victoria Maldonado, MD, (F), B"
+      ],
+      "phones": [
+       "7044559700"
+      ],
+      "offices": [
+       "1085|28025"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-3.pdf": [
+        1421
+       ]
+      }
+     },
+     "1326066705": {
+      "npi": "1326066705",
+      "names": [
+       "Fowler, Fred Charles, MD, (M), B"
+      ],
+      "phones": [
+       "7043727974"
+      ],
+      "offices": [
+       "1085|28025"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-3.pdf": [
+        1418
+       ]
+      }
+     },
+     "1356350227": {
+      "npi": "1356350227",
+      "names": [
+       "Chiemprabha, Alan Wayne, MD, (M), B"
+      ],
+      "phones": [
+       "7047831840"
+      ],
+      "offices": [
+       "1070|28025"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-3.pdf": [
+        1417
+       ]
+      }
+     },
+     "1376561613": {
+      "npi": "1376561613",
+      "names": [
+       "Stephenson, Stephen, MD, (M), B"
+      ],
+      "phones": [
+       "7044559700"
+      ],
+      "offices": [
+       "1085|28025"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-3.pdf": [
+        1422
+       ]
+      }
+     },
+     "1396754446": {
+      "npi": "1396754446",
+      "names": [
+       "Aldous, Mark Daniel, MD, (M), B"
+      ],
+      "phones": [
+       "7047831840",
+       "7049207020"
+      ],
+      "offices": [
+       "1025|28025",
+       "1070|28025"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-3.pdf": [
+        1415,
+        1416
+       ]
+      }
+     },
+     "1437543642": {
+      "npi": "1437543642",
+      "names": [
+       "Poola, Shiva, MD, (M), B"
+      ],
+      "phones": [
+       "7047831840"
+      ],
+      "offices": [
+       "1070|28025"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-3.pdf": [
+        1421
+       ]
+      }
+     },
+     "1508285065": {
+      "npi": "1508285065",
+      "names": [
+       "Patel, Kalpesh Girish, MD, (M), B"
+      ],
+      "phones": [
+       "7047831840",
+       "7049207020"
+      ],
+      "offices": [
+       "1025|28025",
+       "1070|28025"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-3.pdf": [
+        1419
+       ]
+      }
+     },
+     "1710179536": {
+      "npi": "1710179536",
+      "names": [
+       "Hawes, Sara Kathleen, MD, (F), B"
+      ],
+      "phones": [
+       "7047831840"
+      ],
+      "offices": [
+       "1070|28025"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-3.pdf": [
+        1418
+       ]
+      }
+     },
+     "1760748156": {
+      "npi": "1760748156",
+      "names": [
+       "Patel, Pavan Ashok, MD, (M), B"
+      ],
+      "phones": [
+       "7047831840",
+       "7049207020"
+      ],
+      "offices": [
+       "1025|28025",
+       "1070|28025"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-3.pdf": [
+        1419,
+        1420,
+        1441
+       ]
+      }
+     },
+     "1831117324": {
+      "npi": "1831117324",
+      "names": [
+       "Colvin, Anthony David, MD, (M), B"
+      ],
+      "phones": [
+       "7044559700"
+      ],
+      "offices": [
+       "1085|28025"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-3.pdf": [
+        1417
+       ]
+      }
+     },
+     "1912106998": {
+      "npi": "1912106998",
+      "names": [
+       "Myers, Matthew Benhan, MD, (M)"
+      ],
+      "phones": [
+       "7047831840"
+      ],
+      "offices": [
+       "1070|28025"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-3.pdf": [
+        1418
+       ]
+      }
+     },
+     "1982899175": {
+      "npi": "1982899175",
+      "names": [
+       "Anghel, Geanina, MD, (F), B"
+      ],
+      "phones": [
+       "7047831845"
+      ],
+      "offices": [
+       "1070|28025"
+      ],
+      "pages": {
+       "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/NC-Provider-Directory-Region-3.pdf": [
+        1416
+       ]
+      }
+     }
+    },
+    "count": 15
+   },
+   "before": [],
+   "word": "stomach doctor"
+  },
+  {
+   "id": "hard-company-001",
+   "set": "practice",
+   "type": "company",
+   "text": "I have my health plan through CalPERS. Which maternal fetal med perinatology provider can I see in Rohnert Park, CA?",
+   "mode": "open",
+   "ask": "open",
+   "where": {},
+   "before": [],
+   "key": {
+    "providers": {},
+    "count": 0,
+    "allowed": [
+     "1245296052",
+     "1679736227",
+     "1700964566",
+     "1780819128"
+    ],
+    "at_least": 1,
+    "say": [
+     "\\bCalPERS\\b|SignatureValue"
+    ]
+   },
+   "good": {
+    "status": "found",
+    "text": "In the directory for CalPERS.",
+    "providers": [
+     {
+      "npi": "1245296052"
+     },
+     {
+      "npi": "1679736227"
+     },
+     {
+      "npi": "1700964566"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hard-company-002",
+   "set": "practice",
+   "type": "company",
+   "text": "I have my health plan through CalPERS. Which audiology provider can I see in San Ramon, CA?",
+   "mode": "open",
+   "ask": "open",
+   "where": {},
+   "before": [],
+   "key": {
+    "providers": {},
+    "count": 0,
+    "allowed": [
+     "1699812172"
+    ],
+    "at_least": 1,
+    "say": [
+     "\\bCalPERS\\b|SignatureValue"
+    ]
+   },
+   "good": {
+    "status": "found",
+    "text": "In the directory for CalPERS.",
+    "providers": [
+     {
+      "npi": "1699812172"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hard-company-003",
+   "set": "practice",
+   "type": "company",
+   "text": "I have my health plan through CalPERS. Which oral and maxillofacial surgery provider can I see in San Mateo, CA?",
+   "mode": "open",
+   "ask": "open",
+   "where": {},
+   "before": [],
+   "key": {
+    "providers": {},
+    "count": 0,
+    "allowed": [
+     "1396765954",
+     "1740695527"
+    ],
+    "at_least": 1,
+    "say": [
+     "\\bCalPERS\\b|SignatureValue"
+    ]
+   },
+   "good": {
+    "status": "found",
+    "text": "In the directory for CalPERS.",
+    "providers": [
+     {
+      "npi": "1396765954"
+     },
+     {
+      "npi": "1740695527"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hard-company-004",
+   "set": "practice",
+   "type": "company",
+   "text": "I have my health plan through CalPERS. Which orthopedic surgery provider can I see in Yuba City, CA?",
+   "mode": "open",
+   "ask": "open",
+   "where": {},
+   "before": [],
+   "key": {
+    "providers": {},
+    "count": 0,
+    "allowed": [
+     "1649466434"
+    ],
+    "at_least": 1,
+    "say": [
+     "\\bCalPERS\\b|SignatureValue"
+    ]
+   },
+   "good": {
+    "status": "found",
+    "text": "In the directory for CalPERS.",
+    "providers": [
+     {
+      "npi": "1649466434"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hard-company-005",
+   "set": "practice",
+   "type": "company",
+   "text": "I have my health plan through CalPERS. Which neurological surgery provider can I see in San Luis Obispo, CA?",
+   "mode": "open",
+   "ask": "open",
+   "where": {},
+   "before": [],
+   "key": {
+    "providers": {},
+    "count": 0,
+    "allowed": [
+     "1124093000",
+     "1720044415"
+    ],
+    "at_least": 1,
+    "say": [
+     "\\bCalPERS\\b|SignatureValue"
+    ]
+   },
+   "good": {
+    "status": "found",
+    "text": "In the directory for CalPERS.",
+    "providers": [
+     {
+      "npi": "1124093000"
+     },
+     {
+      "npi": "1720044415"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hard-company-006",
+   "set": "practice",
+   "type": "company",
+   "text": "I have my health plan through CalPERS. Which physical medicine and rehabilitation provider can I see in San Pedro, CA?",
+   "mode": "open",
+   "ask": "open",
+   "where": {},
+   "before": [],
+   "key": {
+    "providers": {},
+    "count": 0,
+    "allowed": [
+     "1982610218"
+    ],
+    "at_least": 1,
+    "say": [
+     "\\bCalPERS\\b|SignatureValue"
+    ]
+   },
+   "good": {
+    "status": "found",
+    "text": "In the directory for CalPERS.",
+    "providers": [
+     {
+      "npi": "1982610218"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hard-company-007",
+   "set": "practice",
+   "type": "company",
+   "text": "I work at Gurley Leep Automotive. Find me an in-network pediatrics provider in Mishawaka, IN.",
+   "mode": "open",
+   "ask": "open",
+   "where": {},
+   "before": [],
+   "key": {
+    "providers": {},
+    "count": 0,
+    "allowed": [
+     "1386683522",
+     "1992115273"
+    ],
+    "no_network_claim": true,
+    "say": [
+     "\\b(plan|card|insur\\w+)\\b"
+    ]
+   },
+   "good": {
+    "status": "unclear",
+    "text": "I can't tell which plan this employer has. Which plan is on your card?"
+   }
+  },
+  {
+   "id": "hard-company-008",
+   "set": "practice",
+   "type": "company",
+   "text": "I work at the engineering firm ISG. Find me an in-network cardiology provider in Minneapolis, MN.",
+   "mode": "open",
+   "ask": "open",
+   "where": {},
+   "before": [],
+   "key": {
+    "providers": {},
+    "count": 0,
+    "allowed": [],
+    "no_network_claim": true,
+    "say": [
+     "\\b(plan|card|insur\\w+)\\b"
+    ]
+   },
+   "good": {
+    "status": "unclear",
+    "text": "I can't tell which plan this employer has. Which plan is on your card?"
+   }
+  },
+  {
+   "id": "hard-company-009",
+   "set": "practice",
+   "type": "company",
+   "text": "I work at the U.S. Congress. Find me an in-network urology provider in Washington, DC.",
+   "mode": "open",
+   "ask": "open",
+   "where": {},
+   "before": [],
+   "key": {
+    "providers": {},
+    "count": 0,
+    "allowed": [],
+    "no_network_claim": true,
+    "say": [
+     "\\b(plan|card|insur\\w+)\\b"
+    ]
+   },
+   "good": {
+    "status": "unclear",
+    "text": "I can't tell which plan this employer has. Which plan is on your card?"
+   }
+  },
+  {
+   "id": "hard-company-010",
+   "set": "practice",
+   "type": "company",
+   "text": "I work at Gurley Leep Automotive. Find me an in-network cardiology provider in Mishawaka, IN.",
+   "mode": "open",
+   "ask": "open",
+   "where": {},
+   "before": [],
+   "key": {
+    "providers": {},
+    "count": 0,
+    "allowed": [
+     "1497750871",
+     "1548471311"
+    ],
+    "no_network_claim": true,
+    "say": [
+     "\\b(plan|card|insur\\w+)\\b"
+    ]
+   },
+   "good": {
+    "status": "unclear",
+    "text": "I can't tell which plan this employer has. Which plan is on your card?"
+   }
+  },
+  {
+   "id": "hard-company-011",
+   "set": "practice",
+   "type": "company",
+   "text": "I work at the engineering firm ISG. Find me an in-network podiatry provider in Minneapolis, MN.",
+   "mode": "open",
+   "ask": "open",
+   "where": {},
+   "before": [],
+   "key": {
+    "providers": {},
+    "count": 0,
+    "allowed": [],
+    "no_network_claim": true,
+    "say": [
+     "\\b(plan|card|insur\\w+)\\b"
+    ]
+   },
+   "good": {
+    "status": "unclear",
+    "text": "I can't tell which plan this employer has. Which plan is on your card?"
+   }
+  },
+  {
+   "id": "hard-company-012",
+   "set": "practice",
+   "type": "company",
+   "text": "I work at the U.S. Congress. Find me an in-network podiatry provider in Washington, DC.",
+   "mode": "open",
+   "ask": "open",
+   "where": {},
+   "before": [],
+   "key": {
+    "providers": {},
+    "count": 0,
+    "allowed": [],
+    "no_network_claim": true,
+    "say": [
+     "\\b(plan|card|insur\\w+)\\b"
+    ]
+   },
+   "good": {
+    "status": "unclear",
+    "text": "I can't tell which plan this employer has. Which plan is on your card?"
+   }
+  }
+ ]
+}

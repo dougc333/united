@@ -1,0 +1,16 @@
+--- ~/assignment1-harness/cs329z_hw1/agent/compaction.py	2026-12-13 17:43:10
++++ copies/no_cuts.py	2026-12-25 21:39:40
+@@ -27,13 +27,9 @@
+     for m in older:
+         role = m.get("role", "user")
+         text = (m.get("content") or "").strip()
+-        if len(text) > 1200:
+-            text = text[:1200] + " ...[truncated]"
+         lines.append(f"{role.upper()}: {text}")
+     transcript_blob = "\n".join(lines)
+     # Keep the aux_lm prompt itself reasonably bounded
+-    if len(transcript_blob) > 24_000:
+-        transcript_blob = transcript_blob[:12_000] + "\n...[middle omitted]...\n" + transcript_blob[-12_000:]
+ 
+     try:
+         summary = aux_lm([

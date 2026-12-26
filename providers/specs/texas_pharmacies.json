@@ -1,0 +1,65 @@
+{
+  "variant_of": "3 columns",
+  "about": "The Texas pharmacy directory: the 3 column layout with symbols, explained at the foot of each page.",
+  "recognize": {
+    "font": "wingdings",
+    "signs": [
+      "z",
+      "\u0001",
+      "\u0002",
+      "\u0003",
+      "\u0004"
+    ]
+  },
+  "symbols": [
+    {
+      "font": "wingdings",
+      "sign": "z",
+      "means": "Durable Medical Equipment"
+    },
+    {
+      "font": "wingdings",
+      "sign": "\u0004",
+      "means": "Home Infusion Pharmacy"
+    },
+    {
+      "font": "wingdings",
+      "sign": "\u0001",
+      "means": "Retail Pharmacy"
+    },
+    {
+      "font": "wingdings",
+      "sign": "\u0002",
+      "means": "90 day Supply"
+    },
+    {
+      "font": "wingdings",
+      "sign": "\u0003",
+      "means": "LTC Pharmacy"
+    },
+    {
+      "font": "arialblack",
+      "sign": "D",
+      "means": "Delivery",
+      "stands_alone": true
+    },
+    {
+      "font": "arialblack",
+      "sign": "V",
+      "means": "Vaccinations",
+      "stands_alone": true
+    }
+  ],
+  "pictures": [
+    {
+      "width": 8.16,
+      "height": 9.36,
+      "means": "Wheelchair Accessible"
+    },
+    {
+      "width": 9.36,
+      "height": 9.36,
+      "means": "24-hour Pharmacy"
+    }
+  ]
+}

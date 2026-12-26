@@ -1,0 +1,71 @@
+{
+  "layout": "New Jersey dentists",
+  "about": "Dentists by county. Bold names without NPI; symbols stand for services, explained on page 4.",
+  "recognize": {
+    "columns": [
+      [
+        58,
+        328
+      ],
+      [
+        60,
+        330
+      ],
+      [
+        30,
+        229,
+        427
+      ]
+    ],
+    "exact": 0.08,
+    "near": 0.55,
+    "for_whole_document": true
+  },
+  "no_rule_at_top": {
+    "list_starts_at": 0.055,
+    "names_at": [
+      30,
+      229,
+      427
+    ]
+  },
+  "names": {
+    "style": "bold"
+  },
+  "clean": [
+    [
+      "[^\\w.,;:&'()/#\\- ]",
+      ""
+    ],
+    [
+      "^(Ages Serve|Languages Spoken)d?:?\\s+",
+      "\\1: "
+    ]
+  ],
+  "count_names_by_degree": "DDS|DMD",
+  "symbols": [
+    {
+      "font": "webdings",
+      "sign": "",
+      "means": "Handicapped Accessible"
+    },
+    {
+      "font": "wingdings",
+      "sign": "",
+      "means": "Special Needs Provider"
+    }
+  ],
+  "fields": {
+    "required": [
+      "name",
+      "address",
+      "zip",
+      "phone"
+    ],
+    "optional": [
+      "languages",
+      "ages",
+      "symbols"
+    ]
+  }
+}

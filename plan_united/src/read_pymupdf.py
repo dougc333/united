@@ -168,12 +168,18 @@ def level_lines(page):
     return [((r.y0 + r.y1) / 2, r.x0, r.x1) for d in page.get_drawings() for r in [pymupdf.Rect(d["rect"])] if r.height < 2 and r.width > 60]
 
 
+def _reads_as_words(text):
+    """The enrollment kits also print whole pages of plain words in the QR code font. A code has control signs or no words at all."""
+    t = text.strip()
+    return bool(t) and not re.search(r"[\x00-\x08\x0b-\x1f\x7f-\x9f]", t) and bool(re.fullmatch(r"\d{1,2}", t) or re.search(r"[^\W\d_]{2,}", t) and len(re.findall(r"[\w\s]", t)) / len(t) > 0.8)
+
+
 def hidden(page):
     """(x0, y0, x1, y1, text) of white text on a white ground: in the file, but nobody can see it."""
     pale = [s for b in page.get_text("dict", flags=FLAGS)["blocks"] for l in b.get("lines", []) for s in l["spans"]
             if s["text"].strip() and (min(s["color"] >> 16 & 255, s["color"] >> 8 & 255, s["color"] & 255) > 235 or s.get("alpha", 255) == 0)]
     # The font AllAndNone draws a QR code: its letters are the squares of a picture.
-    codes = [(*s["bbox"], s["text"]) for b in page.get_text("dict", flags=FLAGS | pymupdf.TEXT_CID_FOR_UNKNOWN_UNICODE)["blocks"] for l in b.get("lines", []) for s in l["spans"] if "AllAndNone" in s["font"]]
+    codes = [(*s["bbox"], s["text"]) for b in page.get_text("dict", flags=FLAGS | pymupdf.TEXT_CID_FOR_UNKNOWN_UNICODE)["blocks"] for l in b.get("lines", []) for s in l["spans"] if "AllAndNone" in s["font"] and not _reads_as_words(s["text"])]
     if not pale:
         return codes
     picture, out = page.get_pixmap(dpi=100, colorspace=pymupdf.csGRAY, alpha=False), []

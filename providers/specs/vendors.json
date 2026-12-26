@@ -1,0 +1,20 @@
+{
+  "layout": "vendors",
+  "about": "National Vendors: a small table without lines. The service stands over its vendors. \"See website\" can stand in place of the phone.",
+  "recognize": {
+    "phone_heading": "Phone Number",
+    "web_heading": "Web ?[Ss]ite",
+    "at_least": 3
+  },
+  "section": "National Vendors",
+  "fields": {
+    "required": [
+      "name"
+    ],
+    "optional": [
+      "phone",
+      "web",
+      "specialty"
+    ]
+  }
+}

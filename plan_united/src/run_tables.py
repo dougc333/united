@@ -20,6 +20,7 @@ from pathlib import Path
 import pymupdf
 
 import checks
+import families
 import mend_rows
 import read_pymupdf
 import read_tables
@@ -34,6 +35,7 @@ GOOD = ("correct", "list")
 def one_page(page_pdf, rel_path, page, title):
     """(blocks, check, status, reasons)"""
     tables, _ = read_tables.tables(page_pdf, rel_path, page)
+    tables = families.apply(tables, page_pdf, rel_path, page)
     blocks, _ = table_notes.drug_lines(read_pymupdf.read(page_pdf, tables))
     with pymupdf.open(page_pdf) as doc:
         blocks = mend_rows.lone_row(doc[0], blocks, None)
@@ -45,6 +47,8 @@ def one_page(page_pdf, rel_path, page, title):
         why.append(f"an amount is read apart from its text: {apart}")
     if read_pymupdf.picture_only(page_pdf):
         why.append("scan")
+    with pymupdf.open(page_pdf) as doc:
+        why += families.after(doc[0], blocks, rel_path)
     return blocks, result, "for the model" if why else "passed by code", why
 
 

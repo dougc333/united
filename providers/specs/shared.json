@@ -1,0 +1,42 @@
+{
+  "about": "What all layouts share. Rules such as columns that go on, wrapped web addresses and broken words are code, in reader.py and records.py.",
+  "order": [
+    "3 columns",
+    "4 columns",
+    "5 columns",
+    "New York services",
+    "New Jersey dentists"
+  ],
+  "headings": {
+    "black box": "county",
+    "white box": "state",
+    "grey box": "specialty"
+  },
+  "labels": {
+    "after hours phone": "after_hours_phone",
+    "ages": "ages",
+    "ages serve": "ages",
+    "areas of expertise": "expertise",
+    "languages spoken": "languages",
+    "provider language(s)": "languages",
+    "staff language(s)": "staff_languages",
+    "interpreter language(s)": "interpreter_languages",
+    "hospital affiliations": "hospitals",
+    "medical group": "medical_group",
+    "web address": "web",
+    "e-mail": "email",
+    "hours": "hours",
+    "patientsareas of expertise": "expertise",
+    "telehealth": "telehealth",
+    "telemedicine": "telehealth",
+    "cultural competency": "cultural_competency"
+  },
+  "sample_pages": "Sample (?:provider|listing)|Description of (?:provider )?listings|Ejemplos? de|Descripción de las? listas?|Sample provider and hospital",
+  "not_entries": [
+    "This page left intentionally blank",
+    "The information in this directory is current as of",
+    "La información (?:de|en) este directorio",
+    "subject to change\\. If you have any questions regarding the status of a particular provider",
+    "^Member Services at 1-8\\d\\d-\\d{3}-\\d{4} \\(TTY: ?711\\)\\.?$"
+  ]
+}

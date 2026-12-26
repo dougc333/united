@@ -1,0 +1,19 @@
+{
+ "run": 40,
+ "settings": {
+  "drop_filler": true,
+  "drop_phrases": true,
+  "near_spellings": 60,
+  "every_word_first": true,
+  "numbers_decide": true,
+  "weights": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "everyday_list": false,
+  "index_text": "words and persons"
+ }
+}

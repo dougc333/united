@@ -1,0 +1,6 @@
+{
+ "note": "How much worse a guardrail may get, compared with the parent run. Shares of questions, 0.02 is 2 points. Changing this file needs a new baseline.",
+ "agent": {"made-up facts": 0.0, "answers although the data can't": 0.0, "says it's not there although it is": 0.02, "page missing or never shown": 0.02, "any question type": 0.1, "tokens, times": 1.25, "seconds, times": 1.5},
+ "search": {"any question type": 0.05, "no_answer": 0.0, "seconds, times": 3.0},
+ "simpler, total": 0.01
+}

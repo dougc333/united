@@ -1,0 +1,24 @@
+{
+  "layout": "front list",
+  "about": "Urgent care, community clinics and treatment lists at the front, without NPIs. The columns stand where the city lines start.",
+  "recognize": {
+    "never_says": "NPI",
+    "city_lines_per_column": 2,
+    "bold_names": 3
+  },
+  "names": {
+    "style": "bold"
+  },
+  "text_after_phone": "specialty",
+  "fields": {
+    "required": [
+      "name",
+      "address",
+      "zip",
+      "phone"
+    ],
+    "optional": [
+      "specialty"
+    ]
+  }
+}

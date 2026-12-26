@@ -1,0 +1,34 @@
+{
+  "layout": "New York services",
+  "about": "Home and community services at the front of the New York directories. Nothing is bold: a name is the capital lines above \"Provider ID\".",
+  "recognize": {
+    "columns": [
+      [
+        40,
+        220,
+        399
+      ]
+    ],
+    "exact": 0.25,
+    "near": 0.45
+  },
+  "names": {
+    "style": "above provider ID"
+  },
+  "fields": {
+    "required": [
+      "name",
+      "address",
+      "zip",
+      "phone",
+      "npi"
+    ],
+    "optional": [
+      "provider_id",
+      "codes",
+      "accepting",
+      "ages",
+      "languages"
+    ]
+  }
+}
