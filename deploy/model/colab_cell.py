@@ -22,7 +22,7 @@ if not up():
 RUNNING = json.load(urllib.request.urlopen(VLLM + "/v1/models", timeout=20))["data"][0]      # whatever was started, under whatever name
 print("vLLM is running", RUNNING.get("root") or RUNNING["id"])
 
-# 2. A door with a key: only this is on the internet. vLLM's own --api-key leaves some addresses open
+# 2. A door that checks a key: only this is on the internet, because vLLM's built-in key check doesn't cover all of its addresses
 KEY = globals().get("KEY") or secrets.token_urlsafe(32)
 class Door(BaseHTTPRequestHandler):
     def log_message(self, *a): pass
