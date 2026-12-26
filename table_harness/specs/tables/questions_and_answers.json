@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "table": "questions_and_answers",
+  "description": "Frequently asked questions.",
+  "recognise": {
+    "header_patterns": [
+      "frequently asked questions.*|preguntas frecuentes.*",
+      "answers|respuestas"
+    ]
+  },
+  "cells": {
+    "names": [
+      "question",
+      "answer"
+    ],
+    "required": [
+      0,
+      1
+    ],
+    "heading_rows": false
+  },
+  "waivers": []
+}

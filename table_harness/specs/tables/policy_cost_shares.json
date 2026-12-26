@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "table": "policy_cost_shares",
+  "description": "Individual policies: what a covered service costs, and whether it counts toward the limit and the deductible.",
+  "recognise": {
+    "header_patterns": [
+      "covered health care services?",
+      "what is the co-?payment.*",
+      "does the amount you pay apply.*",
+      "does the annual deductible.*"
+    ]
+  },
+  "cells": {
+    "names": [
+      "service",
+      "amount",
+      "counts toward the limit",
+      "deductible applies"
+    ],
+    "together": [
+      2,
+      3
+    ],
+    "patterns": {
+      "2": "yes|no\\b|not applicable|n/a|none|.*\\b(?:yes|no)\\b|same as ",
+      "3": "yes|no\\b|not applicable|n/a|none|.*\\b(?:yes|no)\\b|same as "
+    },
+    "ignore": "depending upon|the amount you pay",
+    "heading_rows": true
+  },
+  "waivers": [
+    {
+      "match": "4[3-8]\\.",
+      "document": "Sample-Medical-Policy-MA-IEX-2025",
+      "reason": "The PDF prints stray numbers in these heading rows. Seen on page 111."
+    },
+    {
+      "match": "^part of a row is missing: no deductible applies: .*Hospital-based lab",
+      "document": "Sample-Medical-Policy-OH-IEX-2026",
+      "reason": "Printed empty. Seen on page 10."
+    }
+  ]
+}
