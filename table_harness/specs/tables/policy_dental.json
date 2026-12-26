@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "table": "policy_dental",
+  "description": "Individual policies: dental services and what the member pays.",
+  "recognise": {
+    "header_patterns": [
+      "what are the benefit description.*",
+      "benefits?.*amount you pay.*"
+    ]
+  },
+  "cells": {
+    "names": [
+      "service",
+      "amount"
+    ],
+    "required": [
+      0,
+      1
+    ]
+  },
+  "waivers": []
+}

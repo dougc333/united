@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "table": "ma_plan_costs",
+  "description": "Medicare Advantage premium, deductible and yearly limit, at the start of a plan summary.",
+  "recognise": {
+    "titles": "(?:medical premium, deductible and limits|prima, deducible y l[ií]mites m[eé]dicos|plan costs|costos del plan)[*¹²³]*"
+  },
+  "values": {
+    "looks_like": "\\$\\s?\\d|\\d\\s?%|not covered|no (?:est[aá] )?cubiert|sin cobertura|no coverage|covered|cubiert|no charge|sin costo|included|incluid|allowance|cr[eé]dito|credit|unlimited|ilimitad|does not have|no tiene|you pay|usted paga",
+    "starts_like": "\\W*(?:\\$\\s?\\d|\\d+(?:\\.\\d+)?\\s?%|not covered|no coverage|sin cobertura|no (?:est[aá] )?cubiert|covered|con cobertura)",
+    "first_column": 1
+  },
+  "headings": "(?:(?:in|out-of)-network|(?:dentro|fuera) de la red|network|benefits?|beneficios?|with(?:out)? medicaid cost share \\w+|(?:con|sin) (?:la )?(?:asistencia|protecci[oó]n)[^$]*medicaid[^$]*|uhc [^$]+|your costs?|you pay|usted paga|\\s)+\\*?",
+  "notes": ".{45,}|[¹²³*^†1-9]",
+  "labels": [
+    "Monthly plan premium",
+    "Prima mensual del plan",
+    "Annual medical deductible",
+    "Deducible médico anual",
+    "Part B premium reduction",
+    "Reducción de la Prima de la Parte B",
+    "Medicare cost-sharing",
+    "Costo compartido de Medicare"
+  ],
+  "waivers": []
+}

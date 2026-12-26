@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "table": "nj_dental_criteria_grid",
+  "description": "New Jersey FamilyCare dental criteria. One row for each dental code; the table runs over the whole document.",
+  "recognise": {
+    "headers": [
+      [
+        "CDT"
+      ],
+      [
+        "SHORT DESCRIPTION",
+        "SHORT - DESCRIPTION"
+      ],
+      [
+        "AGE LIMITS"
+      ],
+      [
+        "FREQUENCY LIMITS"
+      ],
+      [
+        "BENEFIT INFORMATION",
+        "DOCUMENTATION/REQUIREMENTS"
+      ],
+      [
+        "CLINICAL CRITERIA"
+      ]
+    ]
+  },
+  "columns": [
+    {
+      "name": "code",
+      "pattern": "D\\d{4}",
+      "required": true,
+      "order": "rising"
+    },
+    {
+      "name": "description",
+      "required": true
+    },
+    {
+      "name": "age limits"
+    },
+    {
+      "name": "frequency limits"
+    },
+    {
+      "name": "information"
+    },
+    {
+      "name": "criteria"
+    }
+  ],
+  "continued_row": {
+    "when_empty": [
+      "code"
+    ]
+  },
+  "not_data": "END (OF )?GRID",
+  "waivers": [
+    {
+      "match": "^order: D7300 -> D7295$",
+      "reason": "All three editions print D7295 after D7300."
+    }
+  ]
+}
