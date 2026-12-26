@@ -1,0 +1,18 @@
+{
+ "displayName": "United agent: more than 5% of requests fail",
+ "combiner": "OR",
+ "documentation": {
+  "content": "The label `platform` says which deployment. Look at the logs with `jsonPayload.severity` ERROR first.",
+  "mimeType": "text/markdown"
+ },
+ "conditions": [
+  {
+   "displayName": "United agent: more than 5% of requests fail",
+   "conditionPrometheusQueryLanguage": {
+    "query": "sum by (platform) (rate(logging_googleapis_com:user_united_request_ms_count{monitored_resource=\"k8s_container\",status=~\"5..\"}[5m])) / sum by (platform) (rate(logging_googleapis_com:user_united_request_ms_count{monitored_resource=\"k8s_container\"}[5m])) > 0.05",
+    "duration": "300s",
+    "evaluationInterval": "60s"
+   }
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "displayName": "United agent: Kubernetes and Substrate",
+ "mosaicLayout": {
+  "columns": 12,
+  "tiles": [
+   {
+    "width": 4,
+    "height": 4,
+    "widget": {
+     "title": "Chat: half of the answers are faster than",
+     "xyChart": {
+      "dataSets": [
+       {
+        "timeSeriesQuery": {
+         "timeSeriesFilter": {
+          "filter": "metric.type=\"logging.googleapis.com/user/united_request_ms\" AND resource.type=\"k8s_container\" AND metric.labels.route=\"/api/chat\"",
+          "aggregation": {
+           "alignmentPeriod": "60s",
+           "perSeriesAligner": "ALIGN_DELTA",
+           "crossSeriesReducer": "REDUCE_PERCENTILE_50",
+           "groupByFields": [
+            "metric.label.platform"
+           ]
+          }
+         }
+        },
+        "plotType": "LINE",
+        "targetAxis": "Y1"
+       }
+      ],
+      "yAxis": {
+       "label": "ms",
+       "scale": "LINEAR"
+      }
+     }
+    }
+   },
+   {
+    "xPos": 4,
+    "width": 4,
+    "height": 4,
+    "widget": {
+     "title": "Chat: 95% of the answers are faster than",
+     "xyChart": {
+      "dataSets": [
+       {
+        "timeSeriesQuery": {
+         "timeSeriesFilter": {
+          "filter": "metric.type=\"logging.googleapis.com/user/united_request_ms\" AND resource.type=\"k8s_container\" AND metric.labels.route=\"/api/chat\"",
+          "aggregation": {
+           "alignmentPeriod": "60s",
+           "perSeriesAligner": "ALIGN_DELTA",
+           "crossSeriesReducer": "REDUCE_PERCENTILE_95",
+           "groupByFields": [
+            "metric.label.platform"
+           ]
+          }
+         }
+        },
+        "plotType": "LINE",
+        "targetAxis": "Y1"
+       }
+      ],
+      "yAxis": {
+       "label": "ms",
+       "scale": "LINEAR"
+      }
+     }
+    }
+   },
+   {
+    "xPos": 8,
+    "width": 4,
+    "height": 4,
+    "widget": {
+     "title": "Requests a second, by status",
+     "xyChart": {
+      "dataSets": [
+       {
+        "timeSeriesQuery": {
+         "prometheusQuery": "sum by (platform, status) (rate(logging_googleapis_com:user_united_request_ms_count{monitored_resource=\"k8s_container\"}[5m]))"
+        },
+        "plotType": "LINE",
+        "targetAxis": "Y1"
+       }
+      ],
+      "yAxis": {
+       "label": "requests/s",
+       "scale": "LINEAR"
+      }
+     }
+    }
+   },
+   {
+    "yPos": 4,
+    "width": 4,
+    "height": 4,
+    "widget": {
+     "title": "CPU reserved, by namespace",
+     "xyChart": {
+      "dataSets": [
+       {
+        "timeSeriesQuery": {
+         "timeSeriesFilter": {
+          "filter": "metric.type=\"kubernetes.io/container/cpu/request_cores\" AND resource.type=\"k8s_container\" AND resource.labels.namespace_name=monitoring.regex.full_match(\"united-k8s|united-substrate|ate-system\")",
+          "aggregation": {
+           "alignmentPeriod": "60s",
+           "perSeriesAligner": "ALIGN_MEAN",
+           "crossSeriesReducer": "REDUCE_SUM",
+           "groupByFields": [
+            "resource.label.namespace_name"
+           ]
+          }
+         }
+        },
+        "plotType": "LINE",
+        "targetAxis": "Y1"
+       }
+      ],
+      "yAxis": {
+       "label": "CPUs",
+       "scale": "LINEAR"
+      }
+     }
+    }
+   },
+   {
+    "xPos": 4,
+    "yPos": 4,
+    "width": 4,
+    "height": 4,
+    "widget": {
+     "title": "Memory reserved, by namespace",
+     "xyChart": {
+      "dataSets": [
+       {
+        "timeSeriesQuery": {
+         "timeSeriesFilter": {
+          "filter": "metric.type=\"kubernetes.io/container/memory/request_bytes\" AND resource.type=\"k8s_container\" AND resource.labels.namespace_name=monitoring.regex.full_match(\"united-k8s|united-substrate|ate-system\")",
+          "aggregation": {
+           "alignmentPeriod": "60s",
+           "perSeriesAligner": "ALIGN_MEAN",
+           "crossSeriesReducer": "REDUCE_SUM",
+           "groupByFields": [
+            "resource.label.namespace_name"
+           ]
+          }
+         }
+        },
+        "plotType": "LINE",
+        "targetAxis": "Y1"
+       }
+      ],
+      "yAxis": {
+       "label": "bytes",
+       "scale": "LINEAR"
+      }
+     }
+    }
+   },
+   {
+    "xPos": 8,
+    "yPos": 4,
+    "width": 4,
+    "height": 4,
+    "widget": {
+     "title": "Memory in use, by namespace",
+     "xyChart": {
+      "dataSets": [
+       {
+        "timeSeriesQuery": {
+         "timeSeriesFilter": {
+          "filter": "metric.type=\"kubernetes.io/container/memory/used_bytes\" AND resource.type=\"k8s_container\" AND resource.labels.namespace_name=monitoring.regex.full_match(\"united-k8s|united-substrate|ate-system\") AND metric.labels.memory_type=\"non-evictable\"",
+          "aggregation": {
+           "alignmentPeriod": "60s",
+           "perSeriesAligner": "ALIGN_MEAN",
+           "crossSeriesReducer": "REDUCE_SUM",
+           "groupByFields": [
+            "resource.label.namespace_name"
+           ]
+          }
+         }
+        },
+        "plotType": "LINE",
+        "targetAxis": "Y1"
+       }
+      ],
+      "yAxis": {
+       "label": "bytes",
+       "scale": "LINEAR"
+      }
+     }
+    }
+   },
+   {
+    "yPos": 8,
+    "width": 4,
+    "height": 4,
+    "widget": {
+     "title": "Network received, by namespace",
+     "xyChart": {
+      "dataSets": [
+       {
+        "timeSeriesQuery": {
+         "timeSeriesFilter": {
+          "filter": "metric.type=\"kubernetes.io/pod/network/received_bytes_count\" AND resource.type=\"k8s_pod\" AND resource.labels.namespace_name=monitoring.regex.full_match(\"united-k8s|united-substrate|ate-system\")",
+          "aggregation": {
+           "alignmentPeriod": "60s",
+           "perSeriesAligner": "ALIGN_RATE",
+           "crossSeriesReducer": "REDUCE_SUM",
+           "groupByFields": [
+            "resource.label.namespace_name"
+           ]
+          }
+         }
+        },
+        "plotType": "LINE",
+        "targetAxis": "Y1"
+       }
+      ],
+      "yAxis": {
+       "label": "bytes/s",
+       "scale": "LINEAR"
+      }
+     }
+    }
+   },
+   {
+    "xPos": 4,
+    "yPos": 8,
+    "width": 4,
+    "height": 4,
+    "widget": {
+     "title": "Network sent, by namespace",
+     "xyChart": {
+      "dataSets": [
+       {
+        "timeSeriesQuery": {
+         "timeSeriesFilter": {
+          "filter": "metric.type=\"kubernetes.io/pod/network/sent_bytes_count\" AND resource.type=\"k8s_pod\" AND resource.labels.namespace_name=monitoring.regex.full_match(\"united-k8s|united-substrate|ate-system\")",
+          "aggregation": {
+           "alignmentPeriod": "60s",
+           "perSeriesAligner": "ALIGN_RATE",
+           "crossSeriesReducer": "REDUCE_SUM",
+           "groupByFields": [
+            "resource.label.namespace_name"
+           ]
+          }
+         }
+        },
+        "plotType": "LINE",
+        "targetAxis": "Y1"
+       }
+      ],
+      "yAxis": {
+       "label": "bytes/s",
+       "scale": "LINEAR"
+      }
+     }
+    }
+   },
+   {
+    "xPos": 8,
+    "yPos": 8,
+    "width": 4,
+    "height": 4,
+    "widget": {
+     "title": "Connections refused by a network policy",
+     "xyChart": {
+      "dataSets": [
+       {
+        "timeSeriesQuery": {
+         "timeSeriesFilter": {
+          "filter": "metric.type=\"logging.googleapis.com/user/united_denied_connections\" AND resource.type=\"k8s_node\" AND resource.labels.node_name!=\"\"",
+          "aggregation": {
+           "alignmentPeriod": "60s",
+           "perSeriesAligner": "ALIGN_DELTA",
+           "crossSeriesReducer": "REDUCE_SUM",
+           "groupByFields": [
+            "metric.label.direction"
+           ]
+          }
+         }
+        },
+        "plotType": "LINE",
+        "targetAxis": "Y1"
+       }
+      ],
+      "yAxis": {
+       "label": "connections",
+       "scale": "LINEAR"
+      }
+     }
+    }
+   },
+   {
+    "yPos": 12,
+    "width": 4,
+    "height": 4,
+    "widget": {
+     "title": "Substrate: time to wake an agent on its node",
+     "xyChart": {
+      "dataSets": [
+       {
+        "timeSeriesQuery": {
+         "prometheusQuery": "histogram_quantile(0.5, sum by (le) (rate({\"ate.actor.restore.duration_bucket\", \"ate.snapshot.phase\"=\"total\", \"ate.template.atespace\"=\"united\"}[5m])))",
+         "unitOverride": "s"
+        },
+        "plotType": "LINE",
+        "targetAxis": "Y1",
+        "legendTemplate": "half"
+       },
+       {
+        "timeSeriesQuery": {
+         "prometheusQuery": "histogram_quantile(0.95, sum by (le) (rate({\"ate.actor.restore.duration_bucket\", \"ate.snapshot.phase\"=\"total\", \"ate.template.atespace\"=\"united\"}[5m])))",
+         "unitOverride": "s"
+        },
+        "plotType": "LINE",
+        "targetAxis": "Y1",
+        "legendTemplate": "95%"
+       }
+      ],
+      "yAxis": {
+       "label": "seconds",
+       "scale": "LINEAR"
+      }
+     }
+    }
+   },
+   {
+    "xPos": 4,
+    "yPos": 12,
+    "width": 4,
+    "height": 4,
+    "widget": {
+     "title": "Substrate: workers, by state",
+     "xyChart": {
+      "dataSets": [
+       {
+        "timeSeriesQuery": {
+         "prometheusQuery": "sum by (\"ate.worker.state\") (avg by (\"ate.workerpool.namespace\", \"ate.workerpool.name\", \"ate.worker.state\", \"ate.sandbox.class\") ({\"ate.workerpool.workers\"}))"
+        },
+        "plotType": "LINE",
+        "targetAxis": "Y1"
+       }
+      ],
+      "yAxis": {
+       "label": "workers",
+       "scale": "LINEAR"
+      }
+     }
+    }
+   },
+   {
+    "xPos": 8,
+    "yPos": 12,
+    "width": 4,
+    "height": 4,
+    "widget": {
+     "title": "Substrate: requests waiting for a free worker",
+     "xyChart": {
+      "dataSets": [
+       {
+        "timeSeriesQuery": {
+         "prometheusQuery": "sum({\"atenet.router.parking.active\"})"
+        },
+        "plotType": "LINE",
+        "targetAxis": "Y1"
+       }
+      ],
+      "yAxis": {
+       "label": "requests",
+       "scale": "LINEAR"
+      }
+     }
+    }
+   }
+  ]
+ }
+}

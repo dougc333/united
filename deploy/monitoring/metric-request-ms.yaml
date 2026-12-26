@@ -1,0 +1,20 @@
+# Both deployments write the same log line for a request, so this one metric compares them fairly.
+name: united_request_ms
+description: Milliseconds for each request to the agent, on plain Kubernetes and on Substrate
+filter: >-
+  resource.type="k8s_container" AND resource.labels.namespace_name=("united-k8s" OR "united-substrate") AND jsonPayload.event="request"
+valueExtractor: EXTRACT(jsonPayload.ms)
+labelExtractors:
+  platform: EXTRACT(jsonPayload.platform)
+  route: EXTRACT(jsonPayload.route)
+  status: EXTRACT(jsonPayload.status)
+metricDescriptor:
+  metricKind: DELTA
+  valueType: DISTRIBUTION
+  unit: ms
+  labels:
+  - {key: platform, valueType: STRING}
+  - {key: route, valueType: STRING}
+  - {key: status, valueType: STRING}
+bucketOptions:
+  exponentialBuckets: {numFiniteBuckets: 40, growthFactor: 1.4, scale: 1}

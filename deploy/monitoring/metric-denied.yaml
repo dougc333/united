@@ -1,0 +1,13 @@
+name: united_denied_connections
+description: Connections that a network policy refused, from or to the united namespaces
+filter: >-
+  resource.type="k8s_node" AND log_id("policy-action") AND jsonPayload.disposition="deny"
+  AND (jsonPayload.src.namespace=~"^united-" OR jsonPayload.dest.namespace=~"^united-")
+labelExtractors:
+  direction: EXTRACT(jsonPayload.connection.direction)
+metricDescriptor:
+  metricKind: DELTA
+  valueType: INT64
+  unit: "1"
+  labels:
+  - {key: direction, valueType: STRING}

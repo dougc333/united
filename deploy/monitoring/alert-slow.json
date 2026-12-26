@@ -1,0 +1,18 @@
+{
+ "displayName": "United agent: chat is slow",
+ "combiner": "OR",
+ "documentation": {
+  "content": "95% of the answers should come within 3 seconds.",
+  "mimeType": "text/markdown"
+ },
+ "conditions": [
+  {
+   "displayName": "United agent: chat is slow",
+   "conditionPrometheusQueryLanguage": {
+    "query": "histogram_quantile(0.95, sum by (le, platform) (rate(logging_googleapis_com:user_united_request_ms_bucket{monitored_resource=\"k8s_container\",route=\"/api/chat\"}[5m]))) > 3000",
+    "duration": "600s",
+    "evaluationInterval": "60s"
+   }
+  }
+ ]
+}

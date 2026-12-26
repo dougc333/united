@@ -1,0 +1,26 @@
+# Not a Kubernetes object: created with `kubectl-ate create actor-template`. Templates can't be changed, so the name holds the image version.
+metadata:
+  atespace: united
+  name: __TEMPLATE__
+workerSelector:
+  matchLabels:
+    workload: united-agent
+containers:
+- name: agent
+  image: __IMAGE__
+  env:
+  - {name: PLATFORM, value: substrate}
+  - {name: PORT, value: "80"}          # the router sends requests to port 80
+  - {name: ALLOWED_HOSTS, value: "agent,localhost:8541,127.0.0.1:8541"}
+  - {name: MODEL_URL, value: "http://model.united-model.svc.cluster.local:8000"}   # the relay, see ../model
+  wakeupProbe:
+    httpGet: {path: /readyz, port: 80}
+    timeoutSeconds: 120
+  securityContext:
+    capabilities: {drop: [ALL]}
+resources:
+  limits:
+    cpuMillicores: 1000
+    memoryBytes: 536870912             # 512Mi, as on plain Kubernetes
+snapshotConfig:
+  preferredFidelity: SNAPSHOT_FIDELITY_MEMORY    # the conversation is only in memory
