@@ -1,0 +1,275 @@
+{
+ "written": "December 26, 2026",
+ "steps": [
+  {
+   "id": "scan",
+   "phase": "Count",
+   "name": "Scan every PDF and page",
+   "status": "done",
+   "what": "Count PDFs and pages, find copies and blanks, and sort every unique page by what is on it.",
+   "result": "{overview.pdfs} PDFs, {overview.raw_pages} pages, {overview.unique_pages} unique.",
+   "gate": "Every unique page has a kind. Not sorted now: {overview.not_sorted}.",
+   "next": "Run it again when new PDFs arrive.",
+   "folder": "temporal, dedup",
+   "cmd": "bin/py temporal/step1_united_worker.py start --wait",
+   "links": [
+    [
+     "Pareto tab",
+     "#pareto"
+    ]
+   ]
+  },
+  {
+   "id": "decide",
+   "phase": "Count",
+   "name": "Decide from the shares",
+   "status": "done",
+   "what": "{routes.provider.pct}% of the unique pages are in provider directories, and {routes.provider.listed_pct}% list a provider; most of the rest are name indexes. The directories repeat a few layouts, so plain code reads them, and the strong model is kept for the small rest.",
+   "result": "One kind of page in {routes.provider.pdfs} PDFs. Three layouts cover 99.8% of it.",
+   "gate": "The largest kind has a reader that costs nothing per page.",
+   "next": "",
+   "folder": "case_study",
+   "cmd": null,
+   "links": []
+  },
+  {
+   "id": "provider-read",
+   "phase": "Provider directories",
+   "name": "Read the provider directories with code",
+   "status": "done",
+   "what": "One reader per layout, with checks on names, phones, ZIP codes and NPI check digits.",
+   "result": "{datasets.provider.entries_read} printed entries read, about 110 pages a second on this Mac.",
+   "gate": "Entries that fail a check are kept apart and never dropped in silence.",
+   "next": "62% of the hospital lists are split into names; the rest is kept as printed.",
+   "folder": "providers",
+   "cmd": "",
+   "links": [
+    [
+     "Review site",
+     "http://127.0.0.1:8531"
+    ]
+   ]
+  },
+  {
+   "id": "provider-review",
+   "phase": "Provider directories",
+   "name": "A person checks provider pages",
+   "status": "working",
+   "what": "Compare the PDF page with the entries that code read from it.",
+   "result": "{datasets.provider_review.pages} pages checked, {datasets.provider_review.correct} correct, {datasets.provider_review.other} wrong. The 60 pages set aside as a test are all correct.",
+   "gate": "60 of 60 correct still allows up to about 5% wrong pages. Claiming about 1% takes 300 random pages, all correct.",
+   "next": "Draw a new random sample of 300 pages, because pages used to fix the code can't prove it. Both wrong pages came from outside the 60.",
+   "folder": "provider_review",
+   "cmd": "",
+   "links": [
+    [
+     "Review site",
+     "http://127.0.0.1:8531"
+    ]
+   ]
+  },
+  {
+   "id": "provider-db",
+   "phase": "Provider directories",
+   "name": "Load the providers into the database",
+   "status": "done",
+   "what": "Join entries of the same provider by NPI, by provider id, or by name, address and phone together.",
+   "result": "{datasets.provider.providers} providers, {datasets.provider.with_npi} with an NPI, {datasets.provider.offices} offices in providers.db.",
+   "gate": "provider_records/check.py passes, and every row keeps its PDF and page.",
+   "next": "Load again after any change from the human review.",
+   "folder": "provider_records",
+   "cmd": "bin/py provider_records/build.py",
+   "links": []
+  },
+  {
+   "id": "text",
+   "phase": "Text, tables, figures",
+   "name": "Read the text and the other tables",
+   "status": "working",
+   "what": "Free code first, then a strong model for pages that fail the checks. Drug lists have their own reader.",
+   "result": "Drug lists: 1,077,734 rows from 221 documents. {datasets.opus_review.correct} of {datasets.opus_review.pages} random hard pages read by Opus are correct.",
+   "gate": "Every page is marked read, draft or not read, and a random sample gives the error rate.",
+   "next": "The case study lists 13,296 unread pages, 2,824 drafts that failed the checks, and an unknown error rate for the pages read by free code.",
+   "folder": "plan_united, drug_lists",
+   "cmd": "",
+   "links": [
+    [
+     "Opus review",
+     "http://127.0.0.1:8872/results"
+    ]
+   ]
+  },
+  {
+   "id": "figures",
+   "phase": "Text, tables, figures",
+   "name": "Read the figures",
+   "status": "started",
+   "what": "First decide table or figure. Then save the title, the printed values as a table and a short description.",
+   "result": "74 figures were made into tables and 5 diagrams kept as pictures, in the first batch of hard pages.",
+   "gate": "The table or figure rules are scored on hand-labelled test pages.",
+   "next": "{routes.parts.kff_ey_figures.pages} pages are sorted as figures. Finish the labels, score the rules, then run the reader.",
+   "folder": "tables_vs_figures",
+   "cmd": "",
+   "links": [
+    [
+     "Table or figure",
+     "http://127.0.0.1:8797"
+    ]
+   ]
+  },
+  {
+   "id": "gate",
+   "phase": "Human gate",
+   "name": "Check by eye before going on",
+   "status": "you",
+   "what": "You label sampled pages without seeing what the readers said. Your label is the truth, and it scores every reader.",
+   "result": "{datasets.table_labels.pages} of {datasets.table_labels.of} pages labelled.",
+   "gate": "Stop here until the sample is labelled and no reader is worse than the limit you set.",
+   "next": "Label the remaining pages. Nothing after this step should count text or tables as gold before that.",
+   "folder": "rsi/eval",
+   "cmd": "",
+   "links": [
+    [
+     "Blind table review",
+     "http://127.0.0.1:8795"
+    ]
+   ]
+  },
+  {
+   "id": "medal",
+   "phase": "Datasets",
+   "name": "Mark everything bronze, silver or gold",
+   "status": "next",
+   "what": "Bronze is as read. Silver passed the code checks. Gold was confirmed by a person. The table below shows where each set stands.",
+   "result": "The counts exist, but the files don't carry the level yet.",
+   "gate": "Gold is split into train, dev and test by document family, so near copies never sit on two sides.",
+   "next": "Write the level, the reader and its version next to every page and row.",
+   "folder": "",
+   "cmd": "",
+   "links": []
+  },
+  {
+   "id": "flywheel",
+   "phase": "Improve the readers",
+   "name": "Data flywheel experiments",
+   "status": "working",
+   "what": "Take tables that two readers agree on, damage a copy, and train or prompt a model to repair it.",
+   "result": "27B with rules and checks: 24% fewer wrong dev pages, 33% were needed, so it stopped. 9B trained on 802 pages: 73% fewer wrong test pages, but 31 of 100 real hard pages pass the checks.",
+   "gate": "At least a third fewer wrong pages on dev, beyond chance, and the same direction on test, which is opened once.",
+   "next": "Judge on real hard pages, not on damaged ones. There the untrained 27B had serious errors on 63 of 93 pages, and Opus on 24 of 297 other hard pages.",
+   "folder": "dataflywheel",
+   "cmd": "",
+   "links": [
+    [
+     "Data flywheel",
+     "http://127.0.0.1:8798"
+    ]
+   ]
+  },
+  {
+   "id": "bm25",
+   "phase": "Chatbot",
+   "name": "Build the BM25 index",
+   "status": "done",
+   "what": "Word search over the provider database, plus an exact filter for lists and counts, and a tool that opens one provider.",
+   "result": "The index and three tools work, for providers only.",
+   "gate": "Every answer can name its PDF and page.",
+   "next": "Add plans, benefits and drug lists as further sources, silver or better only.",
+   "folder": "search_evals",
+   "cmd": "bin/py search_evals/build.py",
+   "links": []
+  },
+  {
+   "id": "evals",
+   "phase": "Chatbot",
+   "name": "Write the questions and lock the test set",
+   "status": "working",
+   "what": "Easy, harder and everyday questions with known answers. Search, answer, not found and long conversations are scored apart.",
+   "result": "320 easy, 134 harder and 15 everyday practice questions. 150 test questions are locked and may be opened three times; none is used.",
+   "gate": "Test questions stay closed until a version is final.",
+   "next": "Write more everyday questions the way people really ask. Only 15 exist, and they are the weakest group.",
+   "folder": "search_evals",
+   "cmd": "",
+   "links": [
+    [
+     "Evals",
+     "http://127.0.0.1:8541/#/evals"
+    ]
+   ]
+  },
+  {
+   "id": "climb",
+   "phase": "Chatbot",
+   "name": "Hill climbing",
+   "status": "paused",
+   "what": "Change one thing, measure on practice questions, keep it only if it wins.",
+   "result": "Round 1 kept two changes: filler words out, and numbers decide. Round 2 was stopped on December 26 before any change was judged.",
+   "gate": "The gain is beyond chance, no question type gets clearly worse, and no limit is broken.",
+   "next": "Finish round 2. The command starts the worker; STATUS.md in that folder has the two commands that follow. search_config.json still holds the old version, which loses to plain BM25 on saved searches (56 against 68 of 75).",
+   "folder": "search_evals",
+   "cmd": "bin/py search_evals/temporal_check.py",
+   "links": [
+    [
+     "Hill climbing",
+     "http://127.0.0.1:8541/#/climbing"
+    ]
+   ]
+  },
+  {
+   "id": "chat",
+   "phase": "Chatbot",
+   "name": "The chatbot",
+   "status": "started",
+   "what": "An agent that searches, filters, opens a provider and answers with the PDF page.",
+   "result": "The site works with fixed rules in place of a model. With Claude Opus the saved runs got 141 of 149 practice questions.",
+   "gate": "The locked test set is opened once and the score holds.",
+   "next": "Choose the model that answers, connect it to the site, then open the locked set.",
+   "folder": "agent_ui",
+   "cmd": "bin/py agent_ui/server.py",
+   "links": [
+    [
+     "Provider search agent",
+     "http://127.0.0.1:8541"
+    ]
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "name": "Provider directories",
+   "bronze": "{datasets.provider.entries_read} printed entries",
+   "silver": "{datasets.provider.entries_used} entries that passed the checks, joined into {datasets.provider.providers} providers",
+   "gold": "{datasets.provider_review.correct} pages a person found correct"
+  },
+  {
+   "name": "Drug lists",
+   "bronze": "Pages of 221 documents",
+   "silver": "1,077,734 rows",
+   "gold": "None. The 31 pages of the last check were compared by a model, not by a person"
+  },
+  {
+   "name": "Text and other tables",
+   "bronze": "Drafts by free code",
+   "silver": "Pages that passed the checks",
+   "gold": "{datasets.opus_review.correct} hard pages marked correct on the Opus review site"
+  },
+  {
+   "name": "Table or no table",
+   "bronze": "{overview.unique_pages} sorted pages",
+   "silver": "Pages where the readers agree",
+   "gold": "{datasets.table_labels.pages} of {datasets.table_labels.of} blind labels"
+  },
+  {
+   "name": "Table repair (flywheel)",
+   "bronze": "Real hard pages without a known answer",
+   "silver": "Tables that two readers agree on",
+   "gold": "20 training tables you marked correct"
+  },
+  {
+   "name": "Chatbot questions",
+   "bronze": "Questions made by code",
+   "silver": "Practice questions with answers from the database",
+   "gold": "150 locked test questions, answers from the database. No person has checked them against the PDFs yet"
+  }
+ ]
+}

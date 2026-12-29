@@ -1,0 +1,2 @@
+!gcloud storage cp gs://upheld-momentum-518817-e1-united/flywheel/train.zip /content/ && unzip -q -o /content/train.zip -d /content/flywheel
+exec(open("/content/flywheel/work/code/timing.py").read())

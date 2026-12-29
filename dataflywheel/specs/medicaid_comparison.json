@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "table": "medicaid_comparison",
+  "description": "What Medicaid covers beside what the plan covers.",
+  "recognise": {
+    "header_patterns": [
+      "benefits?|beneficios?|benefit category",
+      "medicaid.*",
+      "(?:uhc|unitedhealthcare) .*"
+    ]
+  },
+  "cells": {
+    "names": [
+      "benefit",
+      "Medicaid",
+      "plan"
+    ],
+    "required": [
+      0,
+      1,
+      2
+    ],
+    "heading_rows": true
+  },
+  "waivers": [],
+  "reading": "Three columns: the benefit, what Medicaid covers, what the plan covers. Never move a text from the Medicaid column to the plan column."
+}

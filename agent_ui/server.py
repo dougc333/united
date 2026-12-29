@@ -14,6 +14,7 @@ import time
 import uuid
 from collections import Counter, OrderedDict
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime
 from functools import lru_cache
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -306,15 +307,29 @@ PRACTICE = {"hard", "everyday", "more"}              # the sets that may be show
 
 def lines_of(name: str) -> list[dict]:
     f = EVALS / "results" / name
-    return [json.loads(x) for x in f.read_text().splitlines() if x.strip()] if f.exists() else []
+    lines = f.read_text().splitlines() if f.exists() else []
+    out = []
+    for i, x in enumerate(lines):
+        try:
+            out += [json.loads(x)] if x.strip() else []
+        except ValueError:
+            if i < len(lines) - 1:                       # the last line may be half written by a running job
+                raise
+    return out
 
 
 def agent_runs() -> list[dict]:
-    """The runs of the whole agent in the ledger, practice sets only, without the questions. A run that was repeated under the same name is shown once, the latest."""
+    """The runs of the whole agent in the ledger, practice sets only, without the questions. Answers that were graded again count once, with their latest grading,
+    and so do the fixed rules if they ran again under the same name: they always answer the same."""
     keep = ("run", "at", "kind", "name", "answers", "parent", "difference", "interval", "decision", "why", "total", "outcomes", "guardrails_broken")
-    rows = [{k: r.get(k) for k in keep} | {"n": sum(r["outcomes"].values()), "sets": r["settings"]["sets"].split(",")} for r in lines_of("ledger.jsonl")
+    real = lambda r: r["settings"]["model"] != "rules"  # noqa: E731
+    rows = [{k: r.get(k) for k in keep} | {"n": sum(r["outcomes"].values()), "sets": r["settings"]["sets"].split(","), "real": real(r), "root": r["parent"] if r["kind"] == "regrade" else r["run"]} for r in lines_of("ledger.jsonl")
             if r.get("track") == "agent" and r.get("line") == "result" and r.get("outcomes") and set(r["settings"]["sets"].split(",")) <= PRACTICE and not r["answers"].startswith("trial")]
-    return sorted({r["name"]: r for r in rows}.values(), key=lambda r: r["run"])
+    by_run = {r["run"]: r for r in rows}
+    for r in rows:                                       # the answers are as old as the first grading, and that one is their baseline
+        first = by_run.get(r["root"], r)
+        r |= {"answered": first["at"], "right_at_first": first["outcomes"].get("right", 0), "graded_again": r is not first}
+    return sorted({r["root"] if r["real"] else r["name"]: r for r in rows}.values(), key=lambda r: r["root"])
 
 
 def failures(rows: list[dict]) -> list[dict]:
@@ -327,18 +342,21 @@ def failures(rows: list[dict]) -> list[dict]:
 
 
 def model_runs() -> list[dict]:
-    """The answers of a real model: its latest grading, since a corrected grader grades the same answers again."""
-    out, ledger = [], agent_runs()
-    run = next((r for r in reversed(ledger) if "opus" in r["name"]), None)
-    rows = [r for r in lines_of(f"agent/{run['answers']}.jsonl") if r.get("from") in PRACTICE] if run else []
-    if rows:
+    """The answers of each run with a real model, the newest run first."""
+    runs = [(run, [r for r in lines_of(f"agent/{run['answers']}.jsonl") if r.get("from") in PRACTICE]) for run in agent_runs() if run["real"]]
+    out, right = [], lambda rows, ids: sum(r["outcome"] == "right" for r in rows if r["id"] in ids)
+    for i, (run, rows) in enumerate(runs):
         by_type: dict = {}
         for r in rows:
             by_type.setdefault(r["type"], Counter())[r["outcome"]] += 1
-        first = next((r for r in ledger if r["run"] == run["parent"]), None)
-        note = f"Each question was asked once, on {run['at'][:10]}." + (f" The grader was corrected later: {first['outcomes'].get('right', 0)} right at first, {run['outcomes'].get('right', 0)} now." if run["kind"] == "regrade" and first else "")
-        out.append({"id": run["answers"], "name": "Claude Opus, harder and everyday questions", "real": True, "about": note, "agent": "a model", "by_type": by_type, "total": Counter(r["outcome"] for r in rows), "n": len(rows), "failed": failures(rows)})
-    return out
+        note = f"Each question was asked once, on {run['answered'][:10]}."
+        if run["graded_again"]:
+            note += f" The grader was corrected later: {run['right_at_first']} right at first, {run['outcomes'].get('right', 0)} now."
+        if i:                                            # a fair comparison needs the same questions
+            same = {r["id"] for r in rows} & {r["id"] for r in runs[i - 1][1]}
+            note += f" On the {len(same)} questions that run {i} had too: {right(rows, same)} right, {right(runs[i - 1][1], same)} in run {i}."
+        out.append({"id": run["answers"], "name": f"Claude Opus, run {i + 1}", "real": True, "about": note, "agent": "a model", "by_type": by_type, "total": Counter(r["outcome"] for r in rows), "n": len(rows), "failed": failures(rows)})
+    return out[::-1]
 
 
 def evals() -> dict:
@@ -365,12 +383,118 @@ def kind(q: dict) -> str:
     return "everyday word" if q["type"] == "misspelled" and q["mode"] == "any" else q["type"]
 
 
+def large() -> dict:
+    """The large check: every part of the search one at a time, and the rounds after it. Everything comes from the files, so a running round shows up by itself."""
+    first, rounds = results("large-parts.json"), {}
+    for r in lines_of("ledger.jsonl"):
+        if r.get("track") != "large check":
+            continue
+        if r["line"] == "plan" and r.get("kind") == "climb":
+            rounds[r["run"]] = {k: r.get(k) for k in ("run", "at", "tries", "settings")} | {"expected": dict(x.split(": ", 1) for x in (r.get("expected") or "").split(" | ") if ": " in x), "done": [], "scores": None, "ended": None}
+        elif r["run"] in rounds and r["line"] == "try":
+            rounds[r["run"]]["done"].append({k: r.get(k) for k in ("round", "name", "decision", "why", "gains")})
+        elif r["run"] in rounds and r["line"] == "result":
+            rounds[r["run"]] |= {"scores": r["scores"], "settings": r["settings"], "ended": r["at"]}
+    now = time.time()
+    for r in rounds.values():                            # a job that stopped writes nothing, so an old one without a result isn't called running
+        r["state"] = "done" if r["ended"] else "running" if now - datetime.fromisoformat(max([r["at"], *[x["at"] for x in lines_of("ledger.jsonl") if x.get("run") == r["run"]]])).timestamp() < 3 * 3600 else "silent"
+    return {"first": first, "rounds": list(rounds.values())[::-1]}
+
+
+SHOW_LARGE = False                                   # the large check, its rounds and its questions: True brings them back to the page
+SNAPSHOT = HERE / "data/large-questions.json"
+CHECKED = {"plain": "plain", "in use": "in use", "left": "left"}      # the versions of the large check, as large-parts.json names them
+
+
+def large_questions() -> dict:
+    """The questions of the large check, each with what every version scored on it. The single results are found through the code's fingerprint, so they
+    are copied once, and only if they give the published scores: later changes in search_evals can't mix them up."""
+    first, saved = results("large-parts.json"), json.loads(SNAPSHOT.read_text()) if SNAPSHOT.exists() else None
+    if saved and (not first or saved["run"] == first["run"]):
+        return saved
+    if not first:
+        raise ValueError("The large check has no results yet.")
+    from provider_search.evals import big
+    from provider_search.pipelines.search import Settings
+    plan = next(r for r in lines_of("ledger.jsonl") if r["run"] == first["run"] and r["line"] == "plan")
+    rows = {q["id"]: {k: q[k] for k in ("id", "set", "state", "type", "text", "mode", "right")} | {"got": {}} for q in json.loads(big.FILE.read_text())["questions"]}
+    for name, settings in {"plain": {}, "in use": plan["settings"], "left": first["settings"]}.items():
+        for b in big.batches():
+            if b.startswith("asked"):
+                f = big.stored(Settings.of(settings).dict(), b)
+                if not f.exists():
+                    raise ValueError("The single results of the large check can't be read any more.")
+                for i, v in json.loads(f.read_text()).items():
+                    rows[i]["got"][name] = v
+        for side, published in first["scores"][name].items():
+            values = [r["got"][name] for r in rows.values() if r["set"] == side]
+            if len(values) != published["n"] or abs(sum(values) / len(values) - published["score"][0]) > 0.0001:
+                raise ValueError("The single results don't fit the published scores, so they are not shown.")
+    saved = {"run": first["run"], "questions": list(rows.values())}
+    SNAPSHOT.parent.mkdir(exist_ok=True)
+    part = SNAPSHOT.with_suffix(f".{uuid.uuid4().hex}.part")
+    part.write_text(json.dumps(saved))
+    os.replace(part, SNAPSHOT)
+    return saved
+
+
+@lru_cache(maxsize=1)
+def large_rows(stamp: float) -> list[dict]:
+    return large_questions()["questions"]
+
+
+def large_all() -> list[dict]:
+    if not SNAPSHOT.exists():
+        large_questions()
+    f = EVALS / "results/large-parts.json"
+    return large_rows(max(SNAPSHOT.stat().st_mtime, f.stat().st_mtime if f.exists() else 0))
+
+
+def right_answer(con, q: dict, most: int = 3) -> dict:
+    """Who should have been found, by name."""
+    who, said = [], f" {plain(q['text'])} "
+    for p in q["right"][:most]:
+        rs = con.execute("select npi, name, city, city_key, state, zip, specialties from records where provider=? order by id", (p,)).fetchall()
+        r = max(rs, key=lambda x: (f" {x['zip'][:5]} " in said if x["zip"] else False, x["state"] == q["state"] and f" {x['city_key']} " in said, x["state"] == q["state"]), default=None)      # the office that was asked for
+        who.append({"npi": r["npi"], "name": r["name"], "specialty": r["specialties"], "place": f"{r['city']}, {r['state']}"} if r else {"npi": p, "name": "", "specialty": "", "place": ""})
+    return {"mode": q["mode"], "count": len(q["right"]), "who": who}
+
+
+def shown(con, q: dict) -> dict:
+    return {k: q[k] for k in ("id", "set", "state", "type", "text", "got")} | {"right": right_answer(con, q)}
+
+
+OUTCOMES = {"": lambda g: True, "broken": lambda g: g["plain"] > g["in use"], "missed": lambda g: g["left"] < 1, "better": lambda g: g["left"] > g["plain"], "worse": lambda g: g["left"] < g["plain"]}
+PER_PAGE = 25
+
+
+def large_kinds() -> dict:
+    con, kinds = read_only(newest()[0]), OrderedDict()
+    for q in large_all():
+        kinds.setdefault(q["type"], []).append(q)
+    try:
+        return {"total": sum(map(len, kinds.values())), "kinds": [{"kind": k, "n": len(qs), "scores": {v: sum(q["got"][v] for q in qs) / len(qs) for v in CHECKED}, "examples": [shown(con, q) for q in (qs[0], qs[1], qs[-1])]} for k, qs in kinds.items()],
+                "states": {s: sorted({q["state"] for q in large_all() if q["set"] == s}) for s in ("tune", "check")}}
+    finally:
+        con.close()
+
+
+def large_list(q: dict) -> dict:
+    fits, words, start = OUTCOMES[q.get("result", "")], plain(q.get("text", "")).split(), max(0, int(q.get("start", 0)))
+    rows = [r for r in large_all() if q.get("kind", "") in ("", r["type"]) and q.get("side", "") in ("", r["set"]) and fits(r["got"]) and all(w in plain(r["text"]) for w in words)]
+    con = read_only(newest()[0])
+    try:
+        return {"total": len(rows), "start": start, "rows": [shown(con, r) for r in rows[start:start + PER_PAGE]]}
+    finally:
+        con.close()
+
+
 def climbing() -> dict:
     versions, asked = results("versions.json"), questions()
     if not versions:
         return {"versions": []}
     text = lambda ids: [{"id": i, "type": kind(asked[i]), "question": asked[i]["text"]} for i in ids if i in asked] if isinstance(ids, list) else None  # noqa: E731
-    return {**{k: v for k, v in versions.items() if k != "versions"}, "agent_runs": agent_runs(), "gamed": results("gamed.json"), "versions": [{**{k: v for k, v in x.items() if k != "questions"}, "overall": mean(x), "n": len(x.get("questions") or {}), "broke": text(x.get("broke")), "gained": text(x.get("gained"))} for x in versions["versions"]]}
+    return {**{k: v for k, v in versions.items() if k != "versions"}, "large": large() if SHOW_LARGE else None, "agent_runs": agent_runs(), "gamed": results("gamed.json"), "versions": [{**{k: v for k, v in x.items() if k != "questions"}, "overall": mean(x), "n": len(x.get("questions") or {}), "broke": text(x.get("broke")), "gained": text(x.get("gained"))} for x in versions["versions"]]}
 
 
 def mean(version: dict) -> float | None:
@@ -447,7 +571,7 @@ class H(BaseHTTPRequestHandler):
             path, current = newest()
             return self.send({"models": [{"id": k, "name": m["name"], "about": m["about"], "real": m["real"], "on": m["make"] is not None} for k, m in MODELS.items()],
                               "compaction": [{"id": k, "name": n, "about": a or "Needs a model to write the summary.", "on": k in FREE} for k, (n, a) in COMPACTION.items()],
-                              "budgets": BUDGETS, "data": {"index": path.stem, "current": current, **totals(path)}})
+                              "budgets": BUDGETS, "large": SHOW_LARGE, "data": {"index": path.stem, "current": current, **totals(path)}})
         if u.path == "/api/page":
             path, page = checked(q)
             return self.send(pdf.submit(boxes, path, page, q).result(timeout=60))
@@ -457,6 +581,10 @@ class H(BaseHTTPRequestHandler):
             return self.send(evals())
         if u.path == "/api/climbing":
             return self.send(climbing())
+        if SHOW_LARGE and u.path == "/api/large/kinds":
+            return self.send(large_kinds())
+        if SHOW_LARGE and u.path == "/api/large":
+            return self.send(large_list(q))
         if u.path == "/api/measure":
             return self.send(JOB)
         f = (DIST / unquote(u.path).lstrip("/")).resolve()

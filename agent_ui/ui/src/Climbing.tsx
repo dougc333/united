@@ -1,17 +1,17 @@
 import { useEffect, useState } from "react";
-import { get, kindName, percent, plainly, post } from "./api";
+import { get, kindName, percent, plainly, points, post } from "./api";
 import { Share } from "./Evals";
+import { Large, type LargeData } from "./Large";
 
 type Q = { id: string; type: string; question: string };
 type Version = { id: number; date: string; name: string; change: string; expected_gain: string | number | null; scores: Record<string, { n: number; first_10: number }> | null; overall: number | null; n: number; broke: Q[] | null; gained: Q[] | null; decision: string; why: string; parent?: number | null; difference?: number | null; interval?: [number, number] | null };
-type Run = { run: number; name: string; parent: number | null; difference: number | null; interval: [number, number] | null; decision: string; why: string; total: number; n: number; outcomes: Record<string, number>; sets: string[]; guardrails_broken: string[] | null };
+type Run = { run: number; name: string; parent: number | null; difference: number | null; interval: [number, number] | null; decision: string; why: string; total: number; n: number; outcomes: Record<string, number>; sets: string[]; guardrails_broken: string[] | null; graded_again: boolean; right_at_first: number };
 type Gamed = { questions: number; agents: Record<string, { score_alone: string; guardrails: string; difference: number; guardrails_broken: string[] }> };
-type Data = { metric?: string; test_total?: number | null; versions: Version[]; agent_runs?: Run[]; gamed?: Gamed | null };
+type Data = { metric?: string; test_total?: number | null; versions: Version[]; large?: LargeData | null; agent_runs?: Run[]; gamed?: Gamed | null };
 type Job = { state: "idle" | "running" | "done" | "failed"; version?: string; error?: string; seconds?: number; scores?: Record<string, { n: number; first_10: number }>; data?: string };
 const SEARCHES = [["plain", "Plain BM25"], ["better", "Better search"], ["everyday", "Better search with the fixed list of everyday words"]];
 const DECISIONS: Record<string, string> = { kept: "Kept", dropped: "Dropped", open: "Not decided", baseline: "Baseline", measured: "Only measured", failed: "Run failed", refused: "Refused" };
 const SETS: Record<string, string> = { hard: "harder", everyday: "everyday", more: "distance and company" };
-const points = (v: number) => { const s = Math.abs(100 * v).toFixed(1); return s === "0.0" ? "0.0" : (v > 0 ? "+" : "−") + s; };
 const change = (v: { difference?: number | null; interval?: [number, number] | null }) => v.difference == null ? "–" : `${points(v.difference)} points${v.interval ? ` (${points(v.interval[0])} to ${points(v.interval[1])})` : ""}`;
 const AGENTS: Record<string, string> = { refuses: "Always says it isn't there", guesses: "Guesses", "no pages": "Names no pages", "fake pages": "Makes up pages", talks: "Talks around it", "made up": "Makes up facts" };
 
@@ -54,6 +54,12 @@ export function Climbing({ open }: { open: (q: string[]) => void }) {
     const t = setInterval(() => get<Job>("/api/measure").then(setJob, () => {}), 1500);
     return () => clearInterval(t);
   }, [job.state]);
+  const running = !!d?.large?.rounds.some((r) => r.state === "running");
+  useEffect(() => {
+    if (!running) return;
+    const t = setInterval(() => get<Data>("/api/climbing").then(setD, () => {}), 30_000);
+    return () => clearInterval(t);
+  }, [running]);
   if (bad) return <main className="page"><p className="banner bad">{bad}</p></main>;
   if (!d) return <main className="page"><p className="muted">Loading</p></main>;
   if (!d.versions.length) return <main className="page"><p className="muted">No version has been measured yet.</p></main>;
@@ -62,8 +68,11 @@ export function Climbing({ open }: { open: (q: string[]) => void }) {
   const before = (i: number) => d.versions.find((v) => v.id === path[i].parent) ?? [...path.slice(0, i)].reverse().find((v) => v.decision === "kept" && v.overall != null);
   return (
     <main className="page">
+      {d.large && <Large d={d.large} />}
       <section className="card">
-        <h2>Search went from {percent(first.overall)} to {percent(kept.overall)} on the practice questions</h2>
+        <h2>Earlier steps, on {kept.n} questions only <span className="tag open">Not confirmed</span></h2>
+        <p className="banner">These gains come from a small practice set and are not confirmed. They are kept here as a record.</p>
+        <h3>Search went from {percent(first.overall)} to {percent(kept.overall)} on the small practice set</h3>
         <p>Change one thing, measure again, keep it only if it helps. The score is the share of the right providers in the first 10 results, over {kept.n} questions, without a model. Test questions: {d.test_total == null ? "not measured" : percent(d.test_total)}.</p>
         <Chart list={path.filter((v) => v.overall != null)} />
         <p className="muted">The numbers under the dots are run numbers. The line joins the kept versions.</p>
@@ -96,10 +105,10 @@ export function Climbing({ open }: { open: (q: string[]) => void }) {
       </section>}
       {!!d.agent_runs?.length && <section className="card">
         <h2>The whole agent</h2>
-        <p>Runs on practice questions, from question to answer. “Fixed rules” means no model. Compare scores only where the questions are the same. A run repeated after a grader fix is shown once, with its latest numbers.</p>
+        <p>Runs on practice questions, from question to answer. “Fixed rules” means no model. Compare scores only where the questions are the same. Answers that were graded again after a grader fix are shown once, with the latest grading.</p>
         <div className="wide"><table className="changes">
           <thead><tr><th>Run</th><th>Agent</th><th>Questions</th><th>Right</th><th>Against run</th><th>Change</th><th>Decision</th><th>Why</th></tr></thead>
-          <tbody>{d.agent_runs.map((r) => <tr key={r.run}><td>{r.run}</td><td>{plainly(r.name.replace(/^Agent: /, "")).replace(/^rules/, "Fixed rules").replace(/claude-opus[\w-]*/, "Claude Opus")}</td><td>{r.n}, {r.sets.map((s) => SETS[s] ?? s).join(", ")}</td><td>{r.outcomes.right ?? 0} <span className="muted">({percent(r.total)})</span></td><td>{r.parent ?? "–"}</td><td>{change(r)}</td><td>{DECISIONS[r.decision] ?? r.decision}</td><td>{[r.why, ...(r.guardrails_broken ?? [])].filter(Boolean).join("; ")}</td></tr>)}</tbody>
+          <tbody>{d.agent_runs.map((r) => <tr key={r.run}><td>{r.run}</td><td>{plainly(r.name.replace(/^Agent: /, "")).replace(/^rules/, "Fixed rules").replace(/claude-opus[\w-]*/, "Claude Opus")}</td><td>{r.n}, {r.sets.map((s) => SETS[s] ?? s).join(", ")}</td><td>{r.outcomes.right ?? 0} <span className="muted">({percent(r.total)})</span></td><td>{r.graded_again ? "–" : r.parent ?? "–"}</td><td>{change(r)}</td><td>{DECISIONS[r.decision] ?? r.decision}</td><td>{[r.graded_again ? `${r.right_at_first} right before the grader was corrected. Last correction: ${r.why}` : r.why, ...(r.guardrails_broken ?? [])].filter(Boolean).join("; ")}</td></tr>)}</tbody>
         </table></div>
       </section>}
       {d.gamed && <section className="card">

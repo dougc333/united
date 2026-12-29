@@ -1,0 +1,2860 @@
+[
+ {
+  "label": "both",
+  "doubt": 1,
+  "words": 408,
+  "drawings": 29,
+  "pics": 0,
+  "table_share": 0.078,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "6 rows in 5 aligned columns, no cells drawn",
+    "box": [
+     0.0588,
+     0.5354,
+     0.9194,
+     0.6263
+    ]
+   },
+   {
+    "kind": "figure",
+    "why": "2 very large numbers",
+    "box": [
+     0.143,
+     0.7203,
+     0.8464,
+     0.8819
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/thought-leadership-cost-management-digital-provider-tools-article.pdf",
+  "page": 2,
+  "of": 3,
+  "why": "doubtful",
+  "test": false,
+  "id": "p082"
+ },
+ {
+  "label": "table",
+  "doubt": 0.4,
+  "words": 254,
+  "drawings": 119,
+  "pics": 0,
+  "table_share": 0.125,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "3 rows between 4 rules, 5 columns",
+    "box": [
+     0.0647,
+     0.4217,
+     0.9325,
+     0.5657
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/PDL-Tracker-July-2026_For-NH-Regulatory.pdf",
+  "page": 2,
+  "of": 6,
+  "why": "doubtful",
+  "test": false,
+  "id": "p085"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.8,
+  "words": 831,
+  "drawings": 47,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/digital-experience-article.pdf",
+  "page": 4,
+  "of": 4,
+  "why": "random",
+  "test": false,
+  "id": "p016"
+ },
+ {
+  "label": "picture",
+  "doubt": 1,
+  "words": 346,
+  "drawings": 59,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/behavioral-health-solutions-placemat.pdf",
+  "page": 1,
+  "of": 2,
+  "why": "doubtful",
+  "test": false,
+  "id": "p088"
+ },
+ {
+  "label": "table",
+  "doubt": 0.4,
+  "words": 752,
+  "drawings": 1485,
+  "pics": 0,
+  "table_share": 0.181,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "4 rows in 11 aligned columns, no cells drawn",
+    "box": [
+     0.0486,
+     0.7908,
+     0.9399,
+     0.994
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/RI_Preventative_Care_Guidlines.pdf",
+  "page": 5,
+  "of": 8,
+  "why": "doubtful",
+  "test": false,
+  "id": "p090"
+ },
+ {
+  "label": "text",
+  "doubt": 0.6,
+  "words": 168,
+  "drawings": 45,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhceservices.com/content/dam/bne-portal/eep/UHC%20Optum%20Rx.pdf",
+  "page": 1,
+  "of": 2,
+  "why": "random",
+  "test": true,
+  "id": "p018"
+ },
+ {
+  "label": "both",
+  "doubt": 1,
+  "words": 165,
+  "drawings": 18,
+  "pics": 0,
+  "table_share": 0.112,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "8 rows in 3 aligned columns, no cells drawn",
+    "box": [
+     0.0588,
+     0.3795,
+     0.8874,
+     0.5152
+    ]
+   },
+   {
+    "kind": "figure",
+    "why": "3 very large numbers",
+    "box": [
+     0.0759,
+     0.6249,
+     0.7936,
+     0.9695
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/dental_product_portfolio_overview_brochure.pdf",
+  "page": 3,
+  "of": 8,
+  "why": "doubtful",
+  "test": false,
+  "id": "p105"
+ },
+ {
+  "label": "picture",
+  "doubt": 1,
+  "words": 294,
+  "drawings": 803,
+  "pics": 0.3,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2015/fall/KS_CHIP_Newsletter_Fall_2015_EN.pdf",
+  "page": 4,
+  "of": 4,
+  "why": "doubtful",
+  "test": false,
+  "id": "p108"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.8,
+  "words": 272,
+  "drawings": 45,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Strength-for-Health.pdf",
+  "page": 1,
+  "of": 2,
+  "why": "random",
+  "test": true,
+  "id": "p055"
+ },
+ {
+  "label": "picture",
+  "doubt": 1,
+  "words": 213,
+  "drawings": 57,
+  "pics": 0.224,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2013-Fall-KS-CAID-EN.pdf",
+  "page": 1,
+  "of": 4,
+  "why": "doubtful",
+  "test": false,
+  "id": "p119"
+ },
+ {
+  "label": "picture",
+  "doubt": 1,
+  "words": 290,
+  "drawings": 64,
+  "pics": 0.507,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Tier-1-Preferred-Labs-Flier-8884054.0.pdf",
+  "page": 1,
+  "of": 1,
+  "why": "doubtful",
+  "test": false,
+  "id": "p124"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 315,
+  "drawings": 4,
+  "pics": 0.048,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/OH-100-6093_Taking_Charge_of_Your_COPD.pdf",
+  "page": 5,
+  "of": 7,
+  "why": "random",
+  "test": true,
+  "id": "p006"
+ },
+ {
+  "label": "picture",
+  "doubt": 1,
+  "words": 281,
+  "drawings": 80,
+  "pics": 0.478,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Tier1_Blue%20Dot%20Intro_Flier_MT-1105397.0.pdf",
+  "page": 1,
+  "of": 1,
+  "why": "doubtful",
+  "test": false,
+  "id": "p131"
+ },
+ {
+  "label": "picture",
+  "doubt": 1,
+  "words": 233,
+  "drawings": 148,
+  "pics": 0.316,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/lf-surest-level-funded-ai-b2b-flier.pdf",
+  "page": 1,
+  "of": 1,
+  "why": "doubtful",
+  "test": false,
+  "id": "p132"
+ },
+ {
+  "label": "table",
+  "doubt": 0.4,
+  "words": 319,
+  "drawings": 17,
+  "pics": 0.085,
+  "table_share": 0.211,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "5 rows between 6 rules, 3 columns",
+    "box": [
+     0.0615,
+     0.447,
+     0.4897,
+     0.9406
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/summer/TN-Medicaid-Newsletter-Summer-2023-EN.pdf",
+  "page": 3,
+  "of": 9,
+  "why": "random",
+  "test": false,
+  "id": "p010"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.9,
+  "words": 235,
+  "drawings": 811,
+  "pics": 0.089,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-AHE-Getting-Started-Guide-EN.pdf",
+  "page": 2,
+  "of": 20,
+  "why": "doubtful",
+  "test": false,
+  "id": "p116"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.8,
+  "words": 193,
+  "drawings": 39,
+  "pics": 0.214,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/financial-analysis-snapshot.pdf",
+  "page": 1,
+  "of": 2,
+  "why": "doubtful",
+  "test": false,
+  "id": "p093"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.2,
+  "words": 132,
+  "drawings": 9,
+  "pics": 0.259,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/fall/HI-Medicaid-Newsletter-Fall-2024-EN.pdf",
+  "page": 1,
+  "of": 6,
+  "why": "random",
+  "test": false,
+  "id": "p004"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.8,
+  "words": 124,
+  "drawings": 68,
+  "pics": 0.442,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/TN-Chip-Newsletter-Spring-2024-EN.pdf",
+  "page": 1,
+  "of": 9,
+  "why": "doubtful",
+  "test": false,
+  "id": "p095"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.8,
+  "words": 264,
+  "drawings": 65,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-PRIME-Getting-Started-Guide-EN.pdf",
+  "page": 3,
+  "of": 12,
+  "why": "doubtful",
+  "test": false,
+  "id": "p098"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.5,
+  "words": 604,
+  "drawings": 29,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthReform/PDF/Provisions/mentalhealthparity.pdf",
+  "page": 1,
+  "of": 5,
+  "why": "random",
+  "test": false,
+  "id": "p069"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.8,
+  "words": 112,
+  "drawings": 79,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/TN-Mileage-Reimbursement-Flyer-bf469f55a7.pdf",
+  "page": 1,
+  "of": 2,
+  "why": "doubtful",
+  "test": false,
+  "id": "p101"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.8,
+  "words": 9,
+  "drawings": 3518,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/WA-Medicaid-Newsletter-Spring-2025-CHI.pdf",
+  "page": 5,
+  "of": 11,
+  "why": "doubtful",
+  "test": false,
+  "id": "p103"
+ },
+ {
+  "label": "figure",
+  "doubt": 0.0,
+  "words": 249,
+  "drawings": 2151,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [
+   {
+    "kind": "figure",
+    "why": "figure caption with drawn shapes",
+    "box": [
+     0.085,
+     0.3642,
+     0.1566,
+     0.3809
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.dietaryguidelines.gov/sites/default/files/2021-03/Dietary_Guidelines_for_Americans-2020-2025.pdf",
+  "page": 43,
+  "of": 164,
+  "why": "random",
+  "test": true,
+  "id": "p021"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.8,
+  "words": 257,
+  "drawings": 58,
+  "pics": 0.192,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2015/fall/KS_CHIP_Newsletter_Fall_2015_EN.pdf",
+  "page": 1,
+  "of": 4,
+  "why": "doubtful",
+  "test": false,
+  "id": "p109"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.8,
+  "words": 379,
+  "drawings": 389,
+  "pics": 0.367,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2015/fall/KS_CHIP_Newsletter_Fall_2015_EN.pdf",
+  "page": 2,
+  "of": 4,
+  "why": "doubtful",
+  "test": false,
+  "id": "p110"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 303,
+  "drawings": 4,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Natural-Disasters-Prepardeness-Resources.pdf",
+  "page": 2,
+  "of": 4,
+  "why": "random",
+  "test": true,
+  "id": "p014"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.8,
+  "words": 9,
+  "drawings": 3538,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/AZ-DD-Newsletter-Spring-2025-EN.pdf",
+  "page": 7,
+  "of": 12,
+  "why": "doubtful",
+  "test": false,
+  "id": "p111"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.8,
+  "words": 415,
+  "drawings": 194,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhceservices.com/content/dam/bne-portal/eep/UHC%20High%20Deductible%20Health%20Plan.pdf",
+  "page": 1,
+  "of": 2,
+  "why": "doubtful",
+  "test": false,
+  "id": "p114"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 315,
+  "drawings": 1,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/linkshealthinformation/AZ-Community-Resource-Guide-DDD.pdf",
+  "page": 18,
+  "of": 22,
+  "why": "random",
+  "test": false,
+  "id": "p022"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.8,
+  "words": 227,
+  "drawings": 129,
+  "pics": 0.313,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Pathways-Member-Rewards-Catalog-EN.pdf",
+  "page": 1,
+  "of": 2,
+  "why": "doubtful",
+  "test": false,
+  "id": "p122"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.8,
+  "words": 135,
+  "drawings": 52,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/MO-Getting-Started-Guide-EN.pdf",
+  "page": 3,
+  "of": 10,
+  "why": "doubtful",
+  "test": false,
+  "id": "p125"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 332,
+  "drawings": 6,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/images/grandparents-day/_Grandfamilies-Guide-bf469f55a7.pdf",
+  "page": 8,
+  "of": 16,
+  "why": "random",
+  "test": true,
+  "id": "p026"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.8,
+  "words": 232,
+  "drawings": 50,
+  "pics": 0.239,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2016/Spring/KS_CHIP_Spring_2016_EN.pdf",
+  "page": 1,
+  "of": 4,
+  "why": "doubtful",
+  "test": false,
+  "id": "p128"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.8,
+  "words": 294,
+  "drawings": 46,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/data-capture-and-analysis-lay-the-foundation-for-innovation.pdf",
+  "page": 2,
+  "of": 4,
+  "why": "doubtful",
+  "test": false,
+  "id": "p139"
+ },
+ {
+  "label": "table",
+  "doubt": 0.6,
+  "words": 212,
+  "drawings": 49,
+  "pics": 0,
+  "table_share": 0.282,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "5 rows of filled cells split at one place",
+    "box": [
+     0.3612,
+     0.1501,
+     0.9253,
+     0.5387
+    ]
+   },
+   {
+    "kind": "table",
+    "why": "6 rows in 2 aligned columns, no cells drawn",
+    "box": [
+     0.0883,
+     0.1652,
+     0.3385,
+     0.4152
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-CO.pdf",
+  "page": 3,
+  "of": 10,
+  "why": "random",
+  "test": true,
+  "id": "p049"
+ },
+ {
+  "label": "table",
+  "doubt": 0.0,
+  "words": 543,
+  "drawings": 1000,
+  "pics": 0.079,
+  "table_share": 0.075,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "drawn grid, 10 rows by 11 columns",
+    "box": [
+     0.0491,
+     0.469,
+     0.4956,
+     0.638
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/RI_Preventative_Care_Guidlines.pdf",
+  "page": 6,
+  "of": 8,
+  "why": "doubtful",
+  "test": false,
+  "id": "p091"
+ },
+ {
+  "label": "both",
+  "doubt": 0.7,
+  "words": 242,
+  "drawings": 59,
+  "pics": 0,
+  "table_share": 0.205,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "drawn grid, 5 rows by 3 columns",
+    "box": [
+     0.0588,
+     0.3186,
+     0.9399,
+     0.4852
+    ]
+   },
+   {
+    "kind": "table",
+    "why": "drawn grid, 2 rows by 3 columns",
+    "box": [
+     0.0588,
+     0.5768,
+     0.9399,
+     0.6433
+    ]
+   },
+   {
+    "kind": "figure",
+    "why": "3 bars of different lengths from one edge",
+    "box": [
+     0.3212,
+     0.1832,
+     0.9395,
+     0.5979
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-essential-member-update-summary-sept-2026.pdf",
+  "page": 3,
+  "of": 8,
+  "why": "doubtful",
+  "test": false,
+  "id": "p133"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 244,
+  "drawings": 5,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/images/grandparents-day/_Grandfamilies-Guide-bf469f55a7.pdf",
+  "page": 10,
+  "of": 16,
+  "why": "random",
+  "test": true,
+  "id": "p027"
+ },
+ {
+  "label": "both",
+  "doubt": 0.7,
+  "words": 242,
+  "drawings": 59,
+  "pics": 0,
+  "table_share": 0.205,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "drawn grid, 5 rows by 3 columns",
+    "box": [
+     0.0588,
+     0.3186,
+     0.9399,
+     0.4852
+    ]
+   },
+   {
+    "kind": "table",
+    "why": "drawn grid, 2 rows by 3 columns",
+    "box": [
+     0.0588,
+     0.5768,
+     0.9399,
+     0.6433
+    ]
+   },
+   {
+    "kind": "figure",
+    "why": "3 bars of different lengths from one edge",
+    "box": [
+     0.3212,
+     0.1832,
+     0.9395,
+     0.5979
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-3t-advantage-member-update-summary-sept-2026.pdf",
+  "page": 3,
+  "of": 8,
+  "why": "doubtful",
+  "test": false,
+  "id": "p136"
+ },
+ {
+  "label": "text",
+  "doubt": 0.6,
+  "words": 288,
+  "drawings": 49,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-PRIME-Getting-Started-Guide-EN.pdf",
+  "page": 5,
+  "of": 12,
+  "why": "doubtful",
+  "test": false,
+  "id": "p099"
+ },
+ {
+  "label": "table",
+  "doubt": 0.0,
+  "words": 384,
+  "drawings": 129,
+  "pics": 0,
+  "table_share": 0.523,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "drawn grid, 13 rows by 4 columns",
+    "box": [
+     0.0588,
+     0.1664,
+     0.9397,
+     0.7596
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/At-A-Glance_Maximizing-Engagement-UHC-Rewards.pdf",
+  "page": 3,
+  "of": 3,
+  "why": "random",
+  "test": true,
+  "id": "p064"
+ },
+ {
+  "label": "table",
+  "doubt": 0.6,
+  "words": 459,
+  "drawings": 4983,
+  "pics": 0,
+  "table_share": 0.158,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "5 rows in 3 aligned columns, no cells drawn",
+    "box": [
+     0.0441,
+     0.4183,
+     0.9461,
+     0.5935
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/IN-Pathways-Member-Rewards-Catalog-EN.pdf",
+  "page": 2,
+  "of": 2,
+  "why": "doubtful",
+  "test": false,
+  "id": "p123"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.6,
+  "words": 149,
+  "drawings": 25,
+  "pics": 0.029,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/MO-Getting-Started-Guide-EN.pdf",
+  "page": 2,
+  "of": 10,
+  "why": "doubtful",
+  "test": false,
+  "id": "p126"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 322,
+  "drawings": 8,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/fall/HI-Medicaid-Newsletter-Fall-2024-EN.pdf",
+  "page": 3,
+  "of": 6,
+  "why": "random",
+  "test": false,
+  "id": "p005"
+ },
+ {
+  "label": "table",
+  "doubt": 0.6,
+  "words": 501,
+  "drawings": 104,
+  "pics": 0.161,
+  "table_share": 0.275,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "15 rows in 6 aligned columns, no cells drawn",
+    "box": [
+     0.0615,
+     0.6143,
+     0.8122,
+     0.9806
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2016/Spring/KS_CHIP_Spring_2016_EN.pdf",
+  "page": 3,
+  "of": 4,
+  "why": "doubtful",
+  "test": false,
+  "id": "p129"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.5,
+  "words": 320,
+  "drawings": 21,
+  "pics": 0.098,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/TN-Chip-Newsletter-Spring-2024-EN.pdf",
+  "page": 4,
+  "of": 9,
+  "why": "doubtful",
+  "test": false,
+  "id": "p096"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 204,
+  "drawings": 0,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/NY-Updated-Childrens-Waiver-HCBS-Member-Handbook-Insert-EN.pdf",
+  "page": 2,
+  "of": 3,
+  "why": "random",
+  "test": false,
+  "id": "p040"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.5,
+  "words": 235,
+  "drawings": 15,
+  "pics": 0.238,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/spring/TN-Chip-Newsletter-Spring-2024-EN.pdf",
+  "page": 6,
+  "of": 9,
+  "why": "doubtful",
+  "test": false,
+  "id": "p097"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.5,
+  "words": 271,
+  "drawings": 37,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-AHE-Getting-Started-Guide-EN.pdf",
+  "page": 8,
+  "of": 20,
+  "why": "doubtful",
+  "test": false,
+  "id": "p117"
+ },
+ {
+  "label": "text",
+  "doubt": 0.6,
+  "words": 211,
+  "drawings": 43,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-CO.pdf",
+  "page": 10,
+  "of": 10,
+  "why": "random",
+  "test": true,
+  "id": "p051"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.5,
+  "words": 255,
+  "drawings": 24,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/data-capture-and-analysis-lay-the-foundation-for-innovation.pdf",
+  "page": 4,
+  "of": 4,
+  "why": "doubtful",
+  "test": false,
+  "id": "p140"
+ },
+ {
+  "label": "table",
+  "doubt": 0.4,
+  "words": 195,
+  "drawings": 39,
+  "pics": 0,
+  "table_share": 0.304,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "5 rows between 6 rules, 3 columns",
+    "box": [
+     0.0588,
+     0.4015,
+     0.9498,
+     0.7424
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/PDL-Tracker-July-2026_For-NH-Regulatory.pdf",
+  "page": 1,
+  "of": 6,
+  "why": "doubtful",
+  "test": false,
+  "id": "p086"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.5,
+  "words": 464,
+  "drawings": 6126,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/digital-experience-article.pdf",
+  "page": 2,
+  "of": 4,
+  "why": "random",
+  "test": false,
+  "id": "p015"
+ },
+ {
+  "label": "table",
+  "doubt": 0.4,
+  "words": 231,
+  "drawings": 102,
+  "pics": 0,
+  "table_share": 0.565,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "10 rows between 11 rules, 2 columns",
+    "box": [
+     0.0588,
+     0.0808,
+     0.9498,
+     0.7146
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/PDL-Tracker-July-2026_For-NH-Regulatory.pdf",
+  "page": 4,
+  "of": 6,
+  "why": "doubtful",
+  "test": false,
+  "id": "p087"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.8,
+  "words": 527,
+  "drawings": 346,
+  "pics": 0.085,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/RI_Preventative_Care_Guidlines.pdf",
+  "page": 8,
+  "of": 8,
+  "why": "doubtful",
+  "test": false,
+  "id": "p092"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 249,
+  "drawings": 34,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/AZ-ABD-Newsletter-Fall-2022-EN.pdf",
+  "page": 5,
+  "of": 5,
+  "why": "random",
+  "test": false,
+  "id": "p036"
+ },
+ {
+  "label": "table",
+  "doubt": 0.4,
+  "words": 129,
+  "drawings": 20,
+  "pics": 0,
+  "table_share": 0.646,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "14 rows between 15 rules, 3 columns",
+    "box": [
+     0.0588,
+     0.0909,
+     0.9408,
+     0.8232
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/WA-AHE-Getting-Started-Guide-EN.pdf",
+  "page": 6,
+  "of": 20,
+  "why": "doubtful",
+  "test": false,
+  "id": "p118"
+ },
+ {
+  "label": "table",
+  "doubt": 0.4,
+  "words": 185,
+  "drawings": 43,
+  "pics": 0,
+  "table_share": 0.079,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "drawn grid, 3 rows by 3 columns",
+    "box": [
+     0.058,
+     0.6107,
+     0.9408,
+     0.7
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-essential-member-update-summary-sept-2026.pdf",
+  "page": 1,
+  "of": 8,
+  "why": "doubtful",
+  "test": false,
+  "id": "p134"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 835,
+  "drawings": 8,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthReform/PDF/Provisions/mentalhealthparity.pdf",
+  "page": 3,
+  "of": 5,
+  "why": "random",
+  "test": false,
+  "id": "p068"
+ },
+ {
+  "label": "table",
+  "doubt": 0.4,
+  "words": 183,
+  "drawings": 43,
+  "pics": 0,
+  "table_share": 0.079,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "drawn grid, 3 rows by 3 columns",
+    "box": [
+     0.058,
+     0.6107,
+     0.9408,
+     0.7
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-3t-advantage-member-update-summary-sept-2026.pdf",
+  "page": 1,
+  "of": 8,
+  "why": "doubtful",
+  "test": false,
+  "id": "p137"
+ },
+ {
+  "label": "text",
+  "doubt": 0.3,
+  "words": 345,
+  "drawings": 36,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/data-capture-and-analysis-lay-the-foundation-for-innovation.pdf",
+  "page": 3,
+  "of": 4,
+  "why": "doubtful",
+  "test": false,
+  "id": "p141"
+ },
+ {
+  "label": "table",
+  "doubt": 0.0,
+  "words": 97,
+  "drawings": 101,
+  "pics": 0,
+  "table_share": 0.436,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "drawn grid, 5 rows by 6 columns",
+    "box": [
+     0.0366,
+     0.0912,
+     0.9725,
+     0.5571
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TN-Tenncare-Transitions-Book3.pdf",
+  "page": 55,
+  "of": 85,
+  "why": "random",
+  "test": true,
+  "id": "p061"
+ },
+ {
+  "label": "text",
+  "doubt": 0.3,
+  "words": 768,
+  "drawings": 28,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/financial-analysis-snapshot.pdf",
+  "page": 2,
+  "of": 2,
+  "why": "doubtful",
+  "test": false,
+  "id": "p094"
+ },
+ {
+  "label": "text",
+  "doubt": 0.3,
+  "words": 257,
+  "drawings": 40,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/CO-RMHP-PRIME-Getting-Started-Guide-EN.pdf",
+  "page": 7,
+  "of": 12,
+  "why": "doubtful",
+  "test": false,
+  "id": "p100"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 1301,
+  "drawings": 1,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3172.pdf",
+  "page": 2,
+  "of": 2,
+  "why": "random",
+  "test": false,
+  "id": "p062"
+ },
+ {
+  "label": "text",
+  "doubt": 0.3,
+  "words": 42,
+  "drawings": 224388,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/dental_product_portfolio_overview_brochure.pdf",
+  "page": 2,
+  "of": 8,
+  "why": "doubtful",
+  "test": false,
+  "id": "p106"
+ },
+ {
+  "label": "table",
+  "doubt": 0.2,
+  "words": 796,
+  "drawings": 86,
+  "pics": 0,
+  "table_share": 0.402,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "drawn grid, 5 rows by 2 columns",
+    "box": [
+     0.261,
+     0.2262,
+     0.9706,
+     0.7931
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/behavioral-health-solutions-placemat.pdf",
+  "page": 2,
+  "of": 2,
+  "why": "doubtful",
+  "test": false,
+  "id": "p089"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 136,
+  "drawings": 10,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/UHC-White-Paper-Student-Behavioral-Health-Report-May-2024.pdf",
+  "page": 30,
+  "of": 30,
+  "why": "random",
+  "test": true,
+  "id": "p033"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.2,
+  "words": 24,
+  "drawings": 27,
+  "pics": 0.682,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/BrokersAndConsultants/dental_product_portfolio_overview_brochure.pdf",
+  "page": 1,
+  "of": 8,
+  "why": "doubtful",
+  "test": false,
+  "id": "p107"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.2,
+  "words": 358,
+  "drawings": 15,
+  "pics": 0.613,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2013-Fall-KS-CAID-EN.pdf",
+  "page": 2,
+  "of": 4,
+  "why": "doubtful",
+  "test": false,
+  "id": "p120"
+ },
+ {
+  "label": "table",
+  "doubt": 0.4,
+  "words": 261,
+  "drawings": 16,
+  "pics": 0,
+  "table_share": 0.171,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "4 rows between 5 rules, 2 columns",
+    "box": [
+     0.0824,
+     0.2702,
+     0.9293,
+     0.4722
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Natural-Disasters-Prepardeness-Resources.pdf",
+  "page": 3,
+  "of": 4,
+  "why": "random",
+  "test": true,
+  "id": "p013"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.2,
+  "words": 524,
+  "drawings": 25,
+  "pics": 0.487,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/2013-Fall-KS-CAID-EN.pdf",
+  "page": 3,
+  "of": 4,
+  "why": "doubtful",
+  "test": false,
+  "id": "p121"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.2,
+  "words": 334,
+  "drawings": 9,
+  "pics": 0.375,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2016/Spring/KS_CHIP_Spring_2016_EN.pdf",
+  "page": 2,
+  "of": 4,
+  "why": "doubtful",
+  "test": false,
+  "id": "p130"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.8,
+  "words": 18,
+  "drawings": 53,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/Contraceptive-Services-Only-Drug-List-CA-Eff05012026.pdf",
+  "page": 1,
+  "of": 9,
+  "why": "random",
+  "test": true,
+  "id": "p071"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.8,
+  "words": 337,
+  "drawings": 42,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/thought-leadership-cost-management-digital-provider-tools-article.pdf",
+  "page": 1,
+  "of": 3,
+  "why": "doubtful",
+  "test": false,
+  "id": "p083"
+ },
+ {
+  "label": "figure",
+  "doubt": 0.4,
+  "words": 335,
+  "drawings": 56,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [
+   {
+    "kind": "figure",
+    "why": "3 very large numbers",
+    "box": [
+     0.116,
+     0.5177,
+     0.8446,
+     0.668
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/thought-leadership-cost-management-digital-provider-tools-article.pdf",
+  "page": 3,
+  "of": 3,
+  "why": "doubtful",
+  "test": false,
+  "id": "p084"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 177,
+  "drawings": 10,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TN-Tenncare-Transitions-Book3.pdf",
+  "page": 84,
+  "of": 85,
+  "why": "random",
+  "test": true,
+  "id": "p059"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 134,
+  "drawings": 1,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/misc/TN-Mileage-Reimbursement-Flyer-bf469f55a7.pdf",
+  "page": 2,
+  "of": 2,
+  "why": "doubtful",
+  "test": false,
+  "id": "p102"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 228,
+  "drawings": 1,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/WA-Medicaid-Newsletter-Spring-2025-CHI.pdf",
+  "page": 9,
+  "of": 11,
+  "why": "doubtful",
+  "test": false,
+  "id": "p104"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 337,
+  "drawings": 7,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AZ-EG-H0321-004-000-EN.pdf",
+  "page": 32,
+  "of": 52,
+  "why": "random",
+  "test": false,
+  "id": "p057"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.8,
+  "words": 311,
+  "drawings": 42,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/AZ-DD-Newsletter-Spring-2025-EN.pdf",
+  "page": 2,
+  "of": 12,
+  "why": "doubtful",
+  "test": false,
+  "id": "p112"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 360,
+  "drawings": 3,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2025/spring/AZ-DD-Newsletter-Spring-2025-EN.pdf",
+  "page": 9,
+  "of": 12,
+  "why": "doubtful",
+  "test": false,
+  "id": "p113"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.5,
+  "words": 276,
+  "drawings": 25,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthReform/PDF/Provisions/mentalhealthparity.pdf",
+  "page": 5,
+  "of": 5,
+  "why": "random",
+  "test": false,
+  "id": "p067"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 531,
+  "drawings": 19,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhceservices.com/content/dam/bne-portal/eep/UHC%20High%20Deductible%20Health%20Plan.pdf",
+  "page": 2,
+  "of": 2,
+  "why": "doubtful",
+  "test": false,
+  "id": "p115"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.8,
+  "words": 26,
+  "drawings": 42,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/MO-Getting-Started-Guide-EN.pdf",
+  "page": 1,
+  "of": 10,
+  "why": "doubtful",
+  "test": false,
+  "id": "p127"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 88,
+  "drawings": 2,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/OH-caregiver-wallet-card-EN.pdf",
+  "page": 2,
+  "of": 2,
+  "why": "random",
+  "test": false,
+  "id": "p052"
+ },
+ {
+  "label": "table",
+  "doubt": 0.0,
+  "words": 201,
+  "drawings": 44,
+  "pics": 0,
+  "table_share": 0.343,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "drawn grid, 8 rows by 3 columns",
+    "box": [
+     0.0588,
+     0.0465,
+     0.9412,
+     0.4352
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-4t-essential-member-update-summary-sept-2026.pdf",
+  "page": 2,
+  "of": 8,
+  "why": "doubtful",
+  "test": false,
+  "id": "p135"
+ },
+ {
+  "label": "table",
+  "doubt": 0.0,
+  "words": 217,
+  "drawings": 49,
+  "pics": 0,
+  "table_share": 0.363,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "drawn grid, 9 rows by 3 columns",
+    "box": [
+     0.0588,
+     0.0446,
+     0.9412,
+     0.4561
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/pharmacy-pdl-3t-advantage-member-update-summary-sept-2026.pdf",
+  "page": 2,
+  "of": 8,
+  "why": "doubtful",
+  "test": false,
+  "id": "p138"
+ },
+ {
+  "label": "table",
+  "doubt": 0.6,
+  "words": 118,
+  "drawings": 43,
+  "pics": 0,
+  "table_share": 0.13,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "5 rows between 6 rules, 2 columns",
+    "box": [
+     0.0736,
+     0.2255,
+     0.9263,
+     0.3775
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/IFP-PY2026-Updates-to-your-Prescription-Drug-List-CO.pdf",
+  "page": 7,
+  "of": 10,
+  "why": "random",
+  "test": true,
+  "id": "p050"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 473,
+  "drawings": 8,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/costmgmt-white-paper.pdf",
+  "page": 2,
+  "of": 6,
+  "why": "random",
+  "test": false,
+  "id": "p078"
+ },
+ {
+  "label": "text",
+  "doubt": 0.3,
+  "words": 339,
+  "drawings": 35,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Premium%20Designation_Program_Brochure_MT1128612.1.pdf",
+  "page": 1,
+  "of": 2,
+  "why": "random",
+  "test": false,
+  "id": "p080"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.5,
+  "words": 262,
+  "drawings": 19,
+  "pics": 0.182,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/summer/TN-Medicaid-Newsletter-Summer-2023-EN.pdf",
+  "page": 5,
+  "of": 9,
+  "why": "random",
+  "test": false,
+  "id": "p011"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 348,
+  "drawings": 40,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/images/grandparents-day/_Grandfamilies-Guide-bf469f55a7.pdf",
+  "page": 16,
+  "of": 16,
+  "why": "random",
+  "test": true,
+  "id": "p025"
+ },
+ {
+  "label": "text",
+  "doubt": 0.3,
+  "words": 101,
+  "drawings": 27,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Strength-for-Health.pdf",
+  "page": 2,
+  "of": 2,
+  "why": "random",
+  "test": true,
+  "id": "p054"
+ },
+ {
+  "label": "table",
+  "doubt": 0.6,
+  "words": 174,
+  "drawings": 48,
+  "pics": 0,
+  "table_share": 0.328,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "drawn grid, 2 rows by 4 columns",
+    "box": [
+     0.0588,
+     0.4503,
+     0.9359,
+     0.8245
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/M57233-D-Know-Your-Numbers-health-tip-flier.pdf",
+  "page": 1,
+  "of": 2,
+  "why": "random",
+  "test": false,
+  "id": "p047"
+ },
+ {
+  "label": "figure",
+  "doubt": 0.0,
+  "words": 196,
+  "drawings": 31,
+  "pics": 0.347,
+  "table_share": 0.0,
+  "regions": [
+   {
+    "kind": "figure",
+    "why": "26 bars of different lengths from one edge",
+    "box": [
+     0.3666,
+     0.1403,
+     0.8179,
+     0.5617
+    ]
+   }
+  ],
+  "dropped": [
+   "bars or lines run through it",
+   "bars or lines run through it"
+  ],
+  "rel": "pdfs/www.ey.com/content/dam/ey-unified-site/ey-com/en-us/insights/insurance/documents/ey-limra-workforce-benefits-study-final-2025_page_8.pdf",
+  "page": 1,
+  "of": 1,
+  "why": "random",
+  "test": true,
+  "id": "p079"
+ },
+ {
+  "label": "table",
+  "doubt": 0.0,
+  "words": 265,
+  "drawings": 37,
+  "pics": 0,
+  "table_share": 0.322,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "drawn grid, 4 rows by 3 columns",
+    "box": [
+     0.0588,
+     0.0816,
+     0.9412,
+     0.4464
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/At-A-Glance_Maximizing-Engagement-UHC-Rewards.pdf",
+  "page": 2,
+  "of": 3,
+  "why": "random",
+  "test": true,
+  "id": "p066"
+ },
+ {
+  "label": "table",
+  "doubt": 0.0,
+  "words": 530,
+  "drawings": 216,
+  "pics": 0,
+  "table_share": 0.472,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "drawn grid, 8 rows by 3 columns",
+    "box": [
+     0.0453,
+     0.2502,
+     0.9546,
+     0.7689
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/shop-marketplace/ny/MTRO-NG-4075650050-EPO-HSA-26-BRONZE-NS-INN-DEP-25-Policy-Year-2026.pdf",
+  "page": 1,
+  "of": 6,
+  "why": "random",
+  "test": true,
+  "id": "p075"
+ },
+ {
+  "label": "table",
+  "doubt": 0.4,
+  "words": 373,
+  "drawings": 221,
+  "pics": 0,
+  "table_share": 0.362,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "drawn grid, 3 rows by 2 columns",
+    "box": [
+     0.0606,
+     0.6617,
+     0.3361,
+     0.7508
+    ]
+   },
+   {
+    "kind": "table",
+    "why": "drawn grid, 3 rows by 2 columns",
+    "box": [
+     0.3703,
+     0.6617,
+     0.6506,
+     0.7508
+    ]
+   },
+   {
+    "kind": "table",
+    "why": "drawn grid, 3 rows by 2 columns",
+    "box": [
+     0.68,
+     0.6617,
+     0.9603,
+     0.7508
+    ]
+   },
+   {
+    "kind": "table",
+    "why": "12 rows in 3 aligned columns, no cells drawn",
+    "box": [
+     0.0626,
+     0.3151,
+     0.9596,
+     0.6355
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/newyork/NY-2026-EP-1-SBC.pdf",
+  "page": 6,
+  "of": 6,
+  "why": "random",
+  "test": true,
+  "id": "p000"
+ },
+ {
+  "label": "table",
+  "doubt": 0.0,
+  "words": 410,
+  "drawings": 222,
+  "pics": 0.212,
+  "table_share": 0.285,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "drawn grid, 5 rows by 19 columns",
+    "box": [
+     0.0245,
+     0.0272,
+     0.3255,
+     0.9737
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/OH-100-6093_Taking_Charge_of_Your_COPD.pdf",
+  "page": 1,
+  "of": 7,
+  "why": "random",
+  "test": true,
+  "id": "p008"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 437,
+  "drawings": 2,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/hcup-us.ahrq.gov/reports/statbriefs/sb311-ED-visit-costs-2021.pdf",
+  "page": 4,
+  "of": 13,
+  "why": "random",
+  "test": false,
+  "id": "p030"
+ },
+ {
+  "label": "table",
+  "doubt": 0.4,
+  "words": 791,
+  "drawings": 31,
+  "pics": 0,
+  "table_share": 0.575,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "27 rows between 28 rules, 6 columns",
+    "box": [
+     0.0275,
+     0.0631,
+     0.9725,
+     0.6717
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P5265.pdf",
+  "page": 1,
+  "of": 2,
+  "why": "random",
+  "test": false,
+  "id": "p020"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 190,
+  "drawings": 5,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/newyork/NY-2026-EP-1-SBC.pdf",
+  "page": 5,
+  "of": 6,
+  "why": "random",
+  "test": true,
+  "id": "p002"
+ },
+ {
+  "label": "figure",
+  "doubt": 0.0,
+  "words": 249,
+  "drawings": 2,
+  "pics": 0.297,
+  "table_share": 0.0,
+  "regions": [
+   {
+    "kind": "figure",
+    "why": "image under a figure caption",
+    "box": [
+     0.0777,
+     0.1976,
+     0.7928,
+     0.6129
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/hcup-us.ahrq.gov/reports/statbriefs/sb311-ED-visit-costs-2021.pdf",
+  "page": 2,
+  "of": 13,
+  "why": "random",
+  "test": false,
+  "id": "p029"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.8,
+  "words": 126,
+  "drawings": 48,
+  "pics": 0.467,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/NJ-ABD-Newsletter-Fall-2022-EN.pdf",
+  "page": 1,
+  "of": 10,
+  "why": "random",
+  "test": true,
+  "id": "p038"
+ },
+ {
+  "label": "table",
+  "doubt": 0.4,
+  "words": 302,
+  "drawings": 45,
+  "pics": 0,
+  "table_share": 0.059,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "4 rows in 6 aligned columns, no cells drawn",
+    "box": [
+     0.0663,
+     0.791,
+     0.7949,
+     0.8723
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/Contraceptive-Services-Only-Drug-List-CA-Eff05012026.pdf",
+  "page": 2,
+  "of": 9,
+  "why": "random",
+  "test": true,
+  "id": "p072"
+ },
+ {
+  "label": "text",
+  "doubt": 0.4,
+  "words": 473,
+  "drawings": 1,
+  "pics": 0.028,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/menopause.org/wp-content/uploads/press-release/lack-of-menopause-education-for-residents.pdf",
+  "page": 1,
+  "of": 2,
+  "why": "random",
+  "test": false,
+  "id": "p074"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 403,
+  "drawings": 20,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhceservices.com/content/dam/bne-portal/eep/UHC%20Optum%20Rx.pdf",
+  "page": 2,
+  "of": 2,
+  "why": "random",
+  "test": true,
+  "id": "p019"
+ },
+ {
+  "label": "figure",
+  "doubt": 0.0,
+  "words": 227,
+  "drawings": 2,
+  "pics": 0.208,
+  "table_share": 0.0,
+  "regions": [
+   {
+    "kind": "figure",
+    "why": "image under a figure caption",
+    "box": [
+     0.0784,
+     0.1691,
+     0.7294,
+     0.4888
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/hcup-us.ahrq.gov/reports/statbriefs/sb311-ED-visit-costs-2021.pdf",
+  "page": 7,
+  "of": 13,
+  "why": "random",
+  "test": false,
+  "id": "p028"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 264,
+  "drawings": 1,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/linkshealthinformation/AZ-Community-Resource-Guide-DDD.pdf",
+  "page": 16,
+  "of": 22,
+  "why": "random",
+  "test": false,
+  "id": "p024"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.2,
+  "words": 331,
+  "drawings": 0,
+  "pics": 0.217,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/AZ-ABD-Newsletter-Fall-2022-EN.pdf",
+  "page": 4,
+  "of": 5,
+  "why": "random",
+  "test": false,
+  "id": "p035"
+ },
+ {
+  "label": "table",
+  "doubt": 0.4,
+  "words": 810,
+  "drawings": 37,
+  "pics": 0,
+  "table_share": 0.637,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "31 rows between 32 rules, 7 columns",
+    "box": [
+     0.0275,
+     0.0631,
+     0.9725,
+     0.7374
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/P3172.pdf",
+  "page": 1,
+  "of": 2,
+  "why": "random",
+  "test": false,
+  "id": "p063"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.9,
+  "words": 337,
+  "drawings": 46,
+  "pics": 0.213,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/findadentist/NJ-UnderstandingDentalCoverage-EN-bf469f55a7.pdf",
+  "page": 1,
+  "of": 1,
+  "why": "random",
+  "test": true,
+  "id": "p043"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 126,
+  "drawings": 0,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/menopause.org/wp-content/uploads/press-release/lack-of-menopause-education-for-residents.pdf",
+  "page": 2,
+  "of": 2,
+  "why": "random",
+  "test": false,
+  "id": "p073"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.8,
+  "words": 412,
+  "drawings": 46,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2024/fall/HI-Medicaid-Newsletter-Fall-2024-EN.pdf",
+  "page": 4,
+  "of": 6,
+  "why": "random",
+  "test": false,
+  "id": "p003"
+ },
+ {
+  "label": "table",
+  "doubt": 0.0,
+  "words": 246,
+  "drawings": 374,
+  "pics": 0,
+  "table_share": 0.75,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "drawn grid, 11 rows by 5 columns",
+    "box": [
+     0.0458,
+     0.0807,
+     0.9544,
+     0.9057
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/newyork/NY-2026-EP-1-SBC.pdf",
+  "page": 2,
+  "of": 6,
+  "why": "random",
+  "test": true,
+  "id": "p001"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 44,
+  "drawings": 1,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.in.gov/dA/d77c6e23b0/BAC-AgendaJAN.26-4c5cf9947f.pdf",
+  "page": 2,
+  "of": 2,
+  "why": "random",
+  "test": false,
+  "id": "p044"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 285,
+  "drawings": 1,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/linkshealthinformation/AZ-Community-Resource-Guide-DDD.pdf",
+  "page": 5,
+  "of": 22,
+  "why": "random",
+  "test": false,
+  "id": "p023"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.2,
+  "words": 274,
+  "drawings": 3,
+  "pics": 1,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/TN-Tenncare-Transitions-Book3.pdf",
+  "page": 10,
+  "of": 85,
+  "why": "random",
+  "test": true,
+  "id": "p060"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.2,
+  "words": 7,
+  "drawings": 6,
+  "pics": 0.621,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/UHC-White-Paper-Student-Behavioral-Health-Report-May-2024.pdf",
+  "page": 27,
+  "of": 30,
+  "why": "random",
+  "test": true,
+  "id": "p031"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 267,
+  "drawings": 1,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/NY-Updated-Childrens-Waiver-HCBS-Member-Handbook-Insert-EN.pdf",
+  "page": 1,
+  "of": 3,
+  "why": "random",
+  "test": false,
+  "id": "p041"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 98,
+  "drawings": 0,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AZ-EG-H0321-004-000-EN.pdf",
+  "page": 24,
+  "of": 52,
+  "why": "random",
+  "test": false,
+  "id": "p058"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.2,
+  "words": 397,
+  "drawings": 3,
+  "pics": 0.031,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/OH-100-6093_Taking_Charge_of_Your_COPD.pdf",
+  "page": 4,
+  "of": 7,
+  "why": "random",
+  "test": true,
+  "id": "p007"
+ },
+ {
+  "label": "table",
+  "doubt": 0.6,
+  "words": 500,
+  "drawings": 75,
+  "pics": 0,
+  "table_share": 0.124,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "2 rows between 3 rules, 3 columns",
+    "box": [
+     0.1397,
+     0.2323,
+     0.8603,
+     0.404
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/costmgmt-white-paper.pdf",
+  "page": 6,
+  "of": 6,
+  "why": "random",
+  "test": false,
+  "id": "p076"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.2,
+  "words": 266,
+  "drawings": 4,
+  "pics": 0.309,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/NJ-ABD-Newsletter-Fall-2022-EN.pdf",
+  "page": 3,
+  "of": 10,
+  "why": "random",
+  "test": true,
+  "id": "p039"
+ },
+ {
+  "label": "table",
+  "doubt": 0.4,
+  "words": 955,
+  "drawings": 22,
+  "pics": 0,
+  "table_share": 0.687,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "17 rows between 18 rules, 5 columns",
+    "box": [
+     0.0275,
+     0.0606,
+     0.9725,
+     0.7879
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/OBM/PDFs/1P951-Options-PPO-20-Passive-Contrib-FS02-100-17981.pdf",
+  "page": 1,
+  "of": 11,
+  "why": "random",
+  "test": true,
+  "id": "p046"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.2,
+  "words": 300,
+  "drawings": 0,
+  "pics": 0.312,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/NJ-ABD-Newsletter-Fall-2022-EN.pdf",
+  "page": 8,
+  "of": 10,
+  "why": "random",
+  "test": true,
+  "id": "p037"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.2,
+  "words": 401,
+  "drawings": 1,
+  "pics": 0.143,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2022/fall/AZ-ABD-Newsletter-Fall-2022-EN.pdf",
+  "page": 3,
+  "of": 5,
+  "why": "random",
+  "test": false,
+  "id": "p034"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 517,
+  "drawings": 0,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/2026/enrollmentkit/en/2026-AZ-EG-H0321-004-000-EN.pdf",
+  "page": 21,
+  "of": 52,
+  "why": "random",
+  "test": false,
+  "id": "p056"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.6,
+  "words": 3,
+  "drawings": 0,
+  "pics": 0.552,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/handbook/en/NY-Updated-Childrens-Waiver-HCBS-Member-Handbook-Insert-EN.pdf",
+  "page": 3,
+  "of": 3,
+  "why": "random",
+  "test": false,
+  "id": "p042"
+ },
+ {
+  "label": "figure",
+  "doubt": 0.4,
+  "words": 525,
+  "drawings": 6,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [
+   {
+    "kind": "figure",
+    "why": "2 very large numbers",
+    "box": [
+     0.0556,
+     0.1222,
+     0.3307,
+     0.4473
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/costmgmt-white-paper.pdf",
+  "page": 4,
+  "of": 6,
+  "why": "random",
+  "test": false,
+  "id": "p077"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.2,
+  "words": 210,
+  "drawings": 1,
+  "pics": 0.392,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/newsletters/2023/summer/TN-Medicaid-Newsletter-Summer-2023-EN.pdf",
+  "page": 2,
+  "of": 9,
+  "why": "random",
+  "test": false,
+  "id": "p009"
+ },
+ {
+  "label": "text",
+  "doubt": 0.3,
+  "words": 40,
+  "drawings": 110,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/communityplan/assets/plandocuments/memberinformation/OH-caregiver-wallet-card-EN.pdf",
+  "page": 1,
+  "of": 2,
+  "why": "random",
+  "test": false,
+  "id": "p053"
+ },
+ {
+  "label": "table",
+  "doubt": 0.4,
+  "words": 357,
+  "drawings": 32,
+  "pics": 0,
+  "table_share": 0.136,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "4 rows in 3 aligned columns, no cells drawn",
+    "box": [
+     0.0588,
+     0.0974,
+     0.8858,
+     0.1745
+    ]
+   },
+   {
+    "kind": "table",
+    "why": "5 rows in 3 aligned columns, no cells drawn",
+    "box": [
+     0.0588,
+     0.1924,
+     0.8123,
+     0.2888
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/Premium%20Designation_Program_Brochure_MT1128612.1.pdf",
+  "page": 2,
+  "of": 2,
+  "why": "random",
+  "test": false,
+  "id": "p081"
+ },
+ {
+  "label": "picture",
+  "doubt": 1,
+  "words": 298,
+  "drawings": 42,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/e-i-articles/pdfs/digital-experience-article.pdf",
+  "page": 1,
+  "of": 4,
+  "why": "random",
+  "test": false,
+  "id": "p017"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 398,
+  "drawings": 21,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/M57233-D-Know-Your-Numbers-health-tip-flier.pdf",
+  "page": 2,
+  "of": 2,
+  "why": "random",
+  "test": false,
+  "id": "p048"
+ },
+ {
+  "label": "table",
+  "doubt": 0.0,
+  "words": 286,
+  "drawings": 49,
+  "pics": 0,
+  "table_share": 0.439,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "drawn grid, 5 rows by 3 columns",
+    "box": [
+     0.0588,
+     0.3149,
+     0.9414,
+     0.8127
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Employers/communication-resources/PDFs/At-A-Glance_Maximizing-Engagement-UHC-Rewards.pdf",
+  "page": 1,
+  "of": 3,
+  "why": "random",
+  "test": true,
+  "id": "p065"
+ },
+ {
+  "label": "table",
+  "doubt": 0.4,
+  "words": 375,
+  "drawings": 177,
+  "pics": 0,
+  "table_share": 0.778,
+  "regions": [
+   {
+    "kind": "table",
+    "why": "29 rows between 30 rules, 2 columns",
+    "box": [
+     0.06,
+     0.0455,
+     0.9424,
+     0.9268
+    ]
+   }
+  ],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/Pharmacy/PDFs/Contraceptive-Services-Only-Drug-List-CA-Eff05012026.pdf",
+  "page": 3,
+  "of": 9,
+  "why": "random",
+  "test": true,
+  "id": "p070"
+ },
+ {
+  "label": "text",
+  "doubt": 0.3,
+  "words": 213,
+  "drawings": 25,
+  "pics": 0,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/Health-Tip-Natural-Disasters-Prepardeness-Resources.pdf",
+  "page": 1,
+  "of": 4,
+  "why": "random",
+  "test": true,
+  "id": "p012"
+ },
+ {
+  "label": "text",
+  "doubt": 0.0,
+  "words": 136,
+  "drawings": 7,
+  "pics": 0.024,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.in.gov/dA/d77c6e23b0/BAC-AgendaJAN.26-4c5cf9947f.pdf",
+  "page": 1,
+  "of": 2,
+  "why": "random",
+  "test": false,
+  "id": "p045"
+ },
+ {
+  "label": "picture",
+  "doubt": 0.2,
+  "words": 59,
+  "drawings": 13,
+  "pics": 0.79,
+  "table_share": 0.0,
+  "regions": [],
+  "dropped": [],
+  "rel": "pdfs/www.uhc.com/content/dam/uhcdotcom/en/HealthAndWellness/PDF/UHC-White-Paper-Student-Behavioral-Health-Report-May-2024.pdf",
+  "page": 20,
+  "of": 30,
+  "why": "random",
+  "test": true,
+  "id": "p032"
+ }
+]

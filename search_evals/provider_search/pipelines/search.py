@@ -9,7 +9,7 @@ from functools import lru_cache
 
 from provider_search.data import HOME, digits, phones_in, plain
 from provider_search.pipelines.everyday import translate
-from provider_search.pipelines.index_text import belongs_to, variant_connection
+from provider_search.pipelines.index_text import STATES, belongs_to, variant_connection
 
 CONFIG = HOME / "search_config.json"           # the settings the agent uses; only loop.py changes it
 
@@ -24,6 +24,8 @@ class Settings:
     numbers_decide: bool = False             # an NPI or phone number in the question decides alone
     weights: tuple[float, ...] = (1.0, 1.0, 1.0, 1.0, 1.0)      # name, specialty, place, numbers, other
     everyday_list: bool = False              # the fixed list for words like "heart doctor"
+    fix_unknown: int = 0                     # only for a word that no entry has: also try up to this many known words one letter away
+    state_names: bool = False                # "Texas" also searches for TX
     index_text: str = "printed"              # what is written into the search table: see index_text.py
 
     @staticmethod
@@ -87,6 +89,16 @@ def spellings(con: sqlite3.Connection, word: str, limit: int) -> tuple[str, ...]
     return (word, *(r[0] for r in known))
 
 
+def state_codes(query: str) -> list[str]:
+    """'Charleston West Virginia' -> ['wv'], not also Virginia."""
+    text, found = f" {plain(query)} ", []
+    for code, name in sorted(STATES.items(), key=lambda x: -len(x[1])):
+        if f" {plain(name)} " in text:
+            found.append(code.lower())
+            text = text.replace(f" {plain(name)} ", " | ")
+    return found
+
+
 def search(con: sqlite3.Connection, query: str, k: int = 10, settings: Settings | None = None) -> list[tuple[int, float]]:
     """-> (record id, score), best first."""
     s = settings or current()
@@ -98,7 +110,9 @@ def search(con: sqlite3.Connection, query: str, k: int = 10, settings: Settings 
     numbers = [w for w in words if s.numbers_decide and w.isdigit() and len(w) >= 9]
     if numbers:                              # an NPI, phone number or provider id decides alone: nothing similar is offered
         return fetch(con, " OR ".join(f'"{n}"' for n in numbers), k, weights)
-    near = {w: spellings(con, w, s.near_spellings) for w in words}
+    if s.state_names:
+        words = list(dict.fromkeys([*words, *state_codes(query)]))
+    near = {w: spellings(con, w, s.near_spellings or (s.fix_unknown if not count(con, w) else 0)) for w in words}
     groups = [(sum(count(con, x) for x in near[w]), "(" + " OR ".join(f'"{x}"' for x in near[w]) + ")") for w in words]
     groups = [g for n, g in sorted(groups) if n]                    # rarest first, unknown words out
     if specialties:                          # asked for by the user, so it is the last to be given up

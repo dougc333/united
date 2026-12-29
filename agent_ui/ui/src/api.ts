@@ -17,6 +17,7 @@ export type Setup = {
   models: { id: string; name: string; about: string; real: boolean; on: boolean }[];
   compaction: { id: string; name: string; about: string; on: boolean }[];
   budgets: number[];
+  large: boolean;
   data: { index: string; current: boolean; entries: number; providers: number; directories: number };
 };
 
@@ -57,6 +58,7 @@ export const KINDS: Record<string, string> = {
   filter: "Short list", list_count: "Long list or count", same_name: "Same name", offices: "All offices", no_answer: "Not in the directories",
 };
 export const kindName = (k: string) => KINDS[k] ?? k.charAt(0).toUpperCase() + k.slice(1);
-const SETTINGS: Record<string, string> = { drop_filler: "Drop filler words", drop_phrases: "Drop whole phrases", near_spellings: "Near spellings tried", every_word_first: "Entries with every word first", numbers_decide: "Numbers decide", weights: "Weights of the fields", everyday_list: "Fixed list of everyday words", index_text: "Words in the index", distance: "Distance search", language: "Language search" };
+export const SETTINGS: Record<string, string> = { drop_filler: "Drop filler words", drop_phrases: "Drop whole phrases", near_spellings: "Near spellings tried", every_word_first: "Every word must match first", numbers_decide: "Numbers decide", weights: "Weights of the fields", everyday_list: "Fixed list of everyday words", index_text: "Words in the index", distance: "Distance search", language: "Language search" };
 /** The record names settings as the code does. */
 export const plainly = (s: string) => s.replace(/\b([a-z]+(?:_[a-z]+)*)(?=: | from )/g, (k) => SETTINGS[k] ?? k).replace(/\b(false|False)\b(?= to |$|,)/g, "off").replace(/\b(true|True)\b(?= to |$|,)/g, "on").replace(/\[1\.0(, 1\.0)+\]/g, "all equal").replace(/\[([\d., ]+)\]/g, (_, w) => w.replace(/\.0\b/g, "").replace(/, /g, " / "));
+export const points = (v: number) => { const s = Math.abs(100 * v).toFixed(1); return s === "0.0" ? "0.0" : (v > 0 ? "+" : "−") + s; };

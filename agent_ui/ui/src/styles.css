@@ -96,3 +96,8 @@ label { font-size: 13px; color: var(--muted); } select { background: var(--panel
   .app { height: auto; min-height: 100vh; } .split { grid-template-columns: minmax(0, 1fr); } .chat { order: -1; height: 82vh; } .settings { grid-template-columns: 1fr; } .office { grid-template-columns: 1fr auto; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+.scores td { vertical-align: top; } .scores th:not(:first-child) { min-width: 250px; } .score .track { display: block; position: relative; height: 10px; margin: 6px 24px 4px 0; border-radius: 5px; background: var(--track); } .track .range { position: absolute; top: 0; bottom: 0; background: var(--series); opacity: 0.45; border-radius: 3px; } .track .point { position: absolute; top: -2px; width: 4px; height: 14px; margin-left: -2px; background: var(--series); border-radius: 2px; }
+.parts td, .parts .num { vertical-align: top; } .parts td:first-child { min-width: 260px; max-width: 52ch; } .parts td.num { white-space: nowrap; } .down.flat, .tag.flat { margin-left: 0; } .card > .banner { border-radius: 8px; padding: 8px 14px; margin-top: 8px; }
+.who { display: block; } .kinds td, .browse td { vertical-align: top; } .kinds td:last-child { min-width: 320px; } .kinds .who + .who { margin-top: 4px; } .browse td:first-child { min-width: 240px; } .browse td:nth-child(4) { min-width: 230px; } .browse .num { white-space: nowrap; } .found { color: var(--green); } .missing { color: var(--red); } button.link:disabled { opacity: 0.45; cursor: default; }
+.card a { color: var(--blue); }

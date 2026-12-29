@@ -1,4 +1,4 @@
-"""Main language of every batch 2 document. No AI. Writes planning/batch2_languages.csv; only English and mixed documents go on."""
+"""Main language of every batch 2 document. No AI. Writes planning/batch2_languages.csv; only English and mixed documents go on (the person, 2026-12-25: "forget the spanish")."""
 import csv
 import sqlite3
 from collections import Counter

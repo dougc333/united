@@ -68,7 +68,7 @@ def in_our_format(message: dict) -> str:
 class Model:
     """A model behind an OpenAI-style address, such as the one of ../model/colab_cell.py. The agent's tool calls are plain text in the reply."""
     def __call__(self, messages: list[dict]) -> str:
-        body = json.dumps({"model": "agent-model", "messages": messages, "temperature": 0, "max_tokens": 4000, "chat_template_kwargs": {"enable_thinking": False}}).encode()
+        body = json.dumps({"model": "agent-model", "messages": messages, "temperature": 0, "max_tokens": 4000, "stop": ["</TOOL_CALL>"], "chat_template_kwargs": {"enable_thinking": False}}).encode()
         # Cloudflare refuses Python's usual User-Agent
         head = {"Content-Type": "application/json", "User-Agent": "united-agent", "Authorization": f"Bearer {os.environ.get('MODEL_KEY', '')}"}
         for attempt in range(3):
@@ -76,6 +76,8 @@ class Model:
                 with urllib.request.urlopen(urllib.request.Request(os.environ["MODEL_URL"].rstrip("/") + "/v1/chat/completions", body, head), timeout=100) as r:
                     choice = json.load(r)["choices"][0]
                 text = in_our_format(choice["message"])
+                if "<TOOL_CALL>" in text and "</TOOL_CALL>" not in text:
+                    text = text + "</TOOL_CALL>"
                 if choice.get("finish_reason") == "length" or not text:
                     raise OutputTruncated(text)      # the agent then asks once more
                 return text

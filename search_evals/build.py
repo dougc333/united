@@ -1,4 +1,4 @@
-"""Build the search index for the current provider data. Does nothing if it is up to date.  bin/py search_evals/build.py [--force]"""
+"""Build the search index for the current provider data. Does nothing if it is up to date.  bin/py search_evals/build.py [--force] [--clean: deletes the indexes of older data]"""
 import sys
 
 from provider_search import adapters
@@ -11,7 +11,8 @@ else:
     print(adapters.run_build_index(SOURCES, out))
     from provider_search.pipelines import plans
     print(len(plans.write([r[0] for r in read_only(out).execute("select path from documents")])), "directories with a plan name")
-    for old in RUNS.glob("index-*.db"):        # indexes are made by this script and can be made again
-        if old != out:
-            old.unlink()
     print(out)
+if "--clean" in sys.argv:                          # older indexes can be made again, but a running front end may still use one
+    for old in RUNS.glob("index-*.db"):
+        if not old.name.startswith(out.stem):
+            old.unlink()

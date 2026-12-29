@@ -95,6 +95,12 @@ class Handler(BaseHTTPRequestHandler):
         path = urllib.parse.unquote(urllib.parse.urlparse(self.path).path)
         if path == "/": return self.send((HERE / "index.html").read_bytes(), "text/html; charset=utf-8")
         if path == "/api/sets": return self.send(sorted((f.parent.name for f in DATA.glob("*/index.json")), key=lambda n: (n != "test", n)))
+        if path == "/proof": return self.send((HERE / "proof.html").read_bytes(), "text/html; charset=utf-8")
+        if path == "/api/proof":
+            f = HERE / "proof/index.json"; return self.send(f.read_bytes()) if f.exists() else self.send({"error": "nothing yet"}, code=404)
+        if m := re.fullmatch(r"/proof-page/([A-Za-z0-9._+-]+)/(page-\d+)/(colab|opus)\.html", path):
+            f = HERE / "proof" / m[1] / m[2] / f"{m[3]}.html"
+            if m[1] not in (".", "..") and f.is_file(): return self.send(f.read_bytes(), "text/html; charset=utf-8", extra=[("Content-Security-Policy", "default-src 'none'; style-src 'unsafe-inline'")])
         if path == "/boxes": return self.send((HERE / "boxes.html").read_bytes(), "text/html; charset=utf-8")
         if m := re.fullmatch(r"/api/records/([a-z0-9_-]+)", path):
             f = HERE / "records" / m[1] / "index.json"; return self.send(f.read_bytes()) if f.exists() else self.send({"error": "no records"}, code=404)

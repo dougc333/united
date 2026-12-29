@@ -12,7 +12,6 @@ import math
 import os
 import re
 import signal
-import subprocess
 import sys
 import threading
 import time
@@ -41,8 +40,9 @@ local = threading.local()
 
 
 class Test:
-    """The test pages. "first": the 60 to review first, mixed so that every part of them has all layouts. "secret": all test pages, also those not shown."""
+    """The test pages. "first": the 60 for dc, mixed so that every part of them has all layouts. "secret": all test pages, also those not shown."""
     first: list[tuple[str, int]] = []
+    kept: set[tuple[str, int]] = set()                      # the same 60, to look up
     secret: set[tuple[str, int]] = set()
 
     @classmethod
@@ -55,6 +55,7 @@ class Test:
                 order.append((place[x[2]], x[2], x))
                 place[x[2]] += 1
             cls.first = [(x[0], x[1]) for _, _, x in sorted(order)]
+        cls.kept = set(cls.first)
         cls.secret = set(cls.first)
         if (SCORE / "sets.json").exists():
             cls.secret |= {(x["path"], x["page"]) for x in json.loads((SCORE / "sets.json").read_text())["test"]}
@@ -87,12 +88,19 @@ class Test:
 
 def db():
     if not hasattr(local, "db"):
-        local.db = index.connect()
+        local.db = index.connect(file=index.FINAL)
     return local.db
 
 
 def sql(q, *a):
     return db().execute(q, a).fetchall()
+
+
+def old_sql(q, *a):
+    """The earlier reading (data/index.db). The test pages and the pages that dc answered on it are still shown from there."""
+    if not hasattr(local, "old"):
+        local.old = index.connect()
+    return local.old.execute(q, a).fetchall()
 
 
 # ---------------------------------------------------------------- answers
@@ -129,25 +137,45 @@ class Answers:
 answers: Answers
 
 
-marks_now: dict[tuple[int, int], str] = {}
+marks_now: dict[tuple, str] = {}
 
 
-def mark_now(doc: int, page: int) -> str:
-    """The mark of what the page shows now; "" when the page is not read."""
-    key = (doc, page)
+def mark_in(ask, doc: int, page: int) -> str:
+    """The mark of a page in one of the two readings; "" when the page is not read there."""
+    key = (ask is sql, doc, page)
     if key not in marks_now:
-        rows = sql("select * from rows where doc=? and page=? order by seq", doc, page)
-        read = rows or sql("select 1 from pages where doc=? and page=?", doc, page)
+        rows = ask("select * from rows where doc=? and page=? order by seq", doc, page)
+        read = rows or ask("select 1 from pages where doc=? and page=?", doc, page)
         marks_now[key] = index.mark_of(([r[c] for c in index.COLS], r["fields"]) for r in rows) if read else ""
     return marks_now[key]
+
+
+def seen_of(x) -> str | None:
+    return x.get("seen") or answers.marks.get((x["path"], x["page"], x["at"]))
+
+
+def reading(path: str, page: int, doc: int):
+    """Which reading a page shows, and why: the final one (sql), or the earlier one (old_sql) for the 60 test pages and for pages
+    that were answered on it and read differently since. So no answer changes its meaning."""
+    if (path, page) in Test.kept:
+        return old_sql, "test"
+    x = answers.by.get((path, page))
+    if x and (seen := seen_of(x)) and seen != mark_in(sql, doc, page) and seen == mark_in(old_sql, doc, page):
+        return old_sql, "answered"
+    return sql, ""
+
+
+def mark_now(path: str, doc: int, page: int) -> str:
+    """The mark of what the page shows now."""
+    return mark_in(reading(path, page, doc)[0], doc, page)
 
 
 def stale(x, doc: int) -> bool:
     """Was the page read again, with another result, after this answer?"""
     if x["layout"] == "New Jersey dentists" and x["at"] < NJ_NEW:
         return True
-    now = mark_now(doc, x["page"])
-    return bool(now) and (x.get("seen") or answers.marks.get((x["path"], x["page"], x["at"]))) != now
+    now = mark_now(x["path"], doc, x["page"])
+    return bool(now) and seen_of(x) != now
 
 
 def current(path: str, page: int, doc: int):
@@ -293,7 +321,7 @@ class Causes:
 
 
 def queue(q) -> dict:
-    """A list of pages to go through, as [document, page]. The order is worked out once, so it does not move during a review."""
+    """A list of pages to go through, as [document, page]. The order is worked out once, so it does not move while dc reviews."""
     kind, show = q.get("list", "risk"), q.get("show", "todo")
     path = {d["id"]: d["path"] for d in Docs.get()}
     if kind == "test":
@@ -362,7 +390,17 @@ def picture(doc: int, page: int) -> bytes:
 
 def entry(r) -> dict:
     x = {k: r[k] for k in ("id", "page", *index.COLS, "col", "y")}
-    return x | {"more": bool(r["more"]), "fields": json.loads(r["fields"] or "{}"), "problems": [p for p in r["problems"].split("; ") if p], "odd": [p for p in r["odd"].split("; ") if p], "boxes": []}
+    return x | {"meanings": [], "more": bool(r["more"]), "fields": json.loads(r["fields"] or "{}"), "problems": [p for p in r["problems"].split("; ") if p], "odd": [p for p in r["odd"].split("; ") if p], "boxes": []}
+
+
+def footnotes(rows: list[dict]) -> None:
+    """What the footnotes of these entries mean, as printed: [code, meaning, where it is printed]."""
+    if not rows:
+        return
+    got = {r["row"]: r for r in sql(f"""select f.row, s.here, s.facing, s.none from foot f join footsets s on s.id=f.sets where f.row in ({','.join('?' * len(rows))})""", *(r["id"] for r in rows))}
+    for r in rows:
+        if x := got.get(r["id"]):
+            r["meanings"] = [[c, m, "page"] for c, m in json.loads(x["here"] or "{}").items()] + [[c, m, "facing"] for c, m in json.loads(x["facing"] or "{}").items()] + [[c.strip(), "", "none"] for c in x["none"].split(",") if c.strip()]
 
 
 def join(boxes: list, line: list) -> None:
@@ -377,9 +415,15 @@ def page_view(doc: int, page: int) -> dict:
     d = next((x for x in Docs.get() if x["id"] == doc), None)
     if not d:
         raise KeyError("no such document")
-    got = sql("select * from pages where doc=? and page=?", doc, page)
+    ask, why = reading(d["path"], page, doc)
+    if ask is old_sql:
+        o = old_sql("select layout,run,stamp from docs where id=?", doc)[0]
+        d = d | {"layout": o["layout"], "run": o["run"], "stamp": o["stamp"]}
+    got = ask("select * from pages where doc=? and page=?", doc, page)
     info = dict(got[0]) if got else None
-    rows = [entry(r) for r in sql("select * from rows where doc=? and page=? order by seq", doc, page)]
+    rows = [entry(r) for r in ask("select * from rows where doc=? and page=? order by seq", doc, page)]
+    if ask is sql:
+        footnotes(rows)
     for i, r in enumerate(rows):
         r["n"], r["key"] = i + 1, f'{r["col"]}:{r["y"]}' + (f":{i}" if not r["y"] else "")
     layout = (info or {}).get("layout") or d["layout"]
@@ -406,10 +450,10 @@ def page_view(doc: int, page: int) -> dict:
             if cur is not None:
                 join(carried if cur == "before" else cur["boxes"], [col, y0, y1, x0, x1])
         if carried:
-            last = sql("select * from rows where doc=? and page=? order by seq desc limit 1", doc, page - 1)
+            last = ask("select * from rows where doc=? and page=? order by seq desc limit 1", doc, page - 1)
             before = {"boxes": carried, "entry": entry(last[0]) if last else None}
         if seen["flows_on"] and not seen["flows_on"][2] and rows:
-            nxt = sql("select col,y from rows where doc=? and page=? order by seq limit 1", doc, page + 1)
+            nxt = ask("select col,y from rows where doc=? and page=? order by seq limit 1", doc, page + 1)
             flows_on = bool(nxt) and (nxt[0]["col"], round(nxt[0]["y"], 1)) != tuple(seen["flows_on"][:2])
     blind = Test.blind(d["path"], page)
     if blind:
@@ -419,7 +463,8 @@ def page_view(doc: int, page: int) -> dict:
     near = {k: (sql(f"select {f}(page) p from pages where doc=? and page{op}?", doc, page)[0]["p"]) for k, f, op in (("previous", "max", "<"), ("next", "min", ">"))}
     return {"doc": {k: d[k] for k in ("id", "title", "state", "layout", "total", "pages")} | {"file": d["path"].rsplit("/", 1)[-1], "status": status(d)}, "page": page, "blind": blind, "test": (d["path"], page) in Test.first, "read": bool(info),
             "kind": (info or {}).get("kind"), "info": info and {k: info[k] for k in ("rows", "bad", "odd", "npi", "zip", "phone", "miss_npi", "miss_zip", "miss_phone", "miss_pid", "miss_name", "extra")}, "lost": json.loads(info["orphans"] or "[]") if info and info["lost"] else [],
-            "w": seen["w"], "h": seen["h"], "rows": rows, "missed": seen["missed"], "before": before, "flows_on": flows_on, "near": near, "review": None if changed else answer, "old": answer if changed else None, "seen": mark_now(doc, page)}
+            "w": seen["w"], "h": seen["h"], "rows": rows, "missed": seen["missed"], "before": before, "flows_on": flows_on, "near": near, "review": None if changed else answer, "old": answer if changed else None, "seen": mark_in(ask, doc, page),
+            "version": {"run": d["run"], "at": d["stamp"], "final": ask is sql and d["run"] in index.FINAL_RUNS, "why": why}}
 
 
 # ---------------------------------------------------------------- search
@@ -467,12 +512,14 @@ def save(x) -> dict:
     if not d or not isinstance(x["page"], int) or x["verdict"] not in ("correct", "wrong", None):
         raise ValueError("not a valid answer")
     marks = [{"entry": str(m["entry"])[:40], "field": str(m["field"])[:60], "name": str(m.get("name", ""))[:300], "npi": str(m.get("npi", ""))[:20], "value": str(m.get("value", ""))[:1000]} for m in x["marks"]][:500]
-    page = sql("select rows from pages where doc=? and page=?", d["id"], x["page"])
+    ask = reading(d["path"], x["page"], d["id"])[0]
+    page = ask("select rows from pages where doc=? and page=?", d["id"], x["page"])
+    run = d["run"] if ask is sql else old_sql("select run from docs where id=?", d["id"])[0]["run"]
     seen = x.get("seen")
     if not isinstance(seen, str):
-        seen = mark_now(d["id"], x["page"])
+        seen = mark_in(ask, d["id"], x["page"])
     row = {"path": d["path"], "page": x["page"], "verdict": x["verdict"], "note": str(x["note"])[:5000], "marks": marks, "missing": max(0, min(200, int(x["missing"]))),
-           "layout": d["layout"], "rows": page[0]["rows"] if page else 0, "run": d["run"], "seen": seen, "at": time.strftime("%Y-%m-%dT%H:%M:%S")}
+           "layout": d["layout"], "rows": page[0]["rows"] if page else 0, "run": run, "seen": seen, "at": time.strftime("%Y-%m-%dT%H:%M:%S")}
     was = answers.by.get((d["path"], x["page"]))
     if was and stale(was, d["id"]):                        # keep the answer to the earlier result at hand
         row["earlier"] = {k: was[k] for k in ("verdict", "note", "marks", "missing", "at")}
@@ -557,15 +604,8 @@ class H(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    index.DB.parent.mkdir(exist_ok=True)
-    child = subprocess.Popen(["nice", "-n", "15", sys.executable, str(HERE / "index.py"), "--watch"])
-    for _ in range(300):                                   # the very first start makes the index
-        try:
-            if index.connect().execute("select count(*) from docs").fetchone()[0]:
-                break
-        except index.sqlite3.Error:
-            pass
-        time.sleep(.2)
+    if not index.FINAL.exists() or not index.DB.exists():
+        sys.exit("The data is missing. Make it with: bin/py provider_review/build_final.py")
     answers = Answers()
     Test.load()
     pool = ProcessPoolExecutor(2, initializer=pdfwork.helper)
@@ -577,5 +617,4 @@ if __name__ == "__main__":
     except KeyboardInterrupt:
         pass
     finally:
-        child.terminate()
         pool.shutdown(wait=False, cancel_futures=True)

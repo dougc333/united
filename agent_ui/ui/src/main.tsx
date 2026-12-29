@@ -5,6 +5,7 @@ import { AgentPanel } from "./AgentPanel";
 import { ChatPanel } from "./ChatPanel";
 import { Climbing } from "./Climbing";
 import { Evals } from "./Evals";
+import { Questions } from "./Questions";
 import { PageDrawer, type Shown } from "./PageDrawer";
 import "./styles.css";
 
@@ -80,12 +81,12 @@ function App() {
           <h1>Provider search agent</h1>
           {setup && <p>{number(setup.data.entries)} entries from {number(setup.data.directories)} health insurance directories</p>}
         </div>
-        <nav aria-label="Views">{TABS.map(([id, name]) => <a key={id} href={"#/" + id} aria-current={tab === id ? "page" : undefined}>{name}</a>)}</nav>
+        <nav aria-label="Views">{TABS.map(([id, name]) => <a key={id} href={"#/" + id} aria-current={tab === id || (tab === "questions" && id === "climbing") ? "page" : undefined}>{name}</a>)}</nav>
         <span className={"pill " + (model?.real ? "real" : "standin")} title={model?.about}>{model?.real ? model.name : "Chat: fixed rules, no real model"}</span>
       </header>
       {failed && <p className="banner bad">The page can't load its data: {failed}</p>}
       {setup && !setup.data.current && <p className="banner">The directories have changed since the search index was made. Answers come from the earlier index.</p>}
-      {tab === "evals" ? <Evals open={openQuestion} /> : tab === "climbing" ? <Climbing open={openQuestion} /> : (
+      {tab === "evals" ? <Evals open={openQuestion} /> : tab === "questions" && setup?.large ? <Questions /> : tab === "climbing" || tab === "questions" ? <Climbing open={openQuestion} /> : (
         <main className="split">
           <AgentPanel turns={turns} memory={memory} setup={setup} settings={settings} busy={busy} change={restart} />
           <ChatPanel turns={turns} busy={busy} send={(m) => send(m, settings)} restart={() => restart({ model: settings.model === "eval-rules" ? "stand-in" : settings.model })} evalRules={settings.model === "eval-rules"} show={setPage} />

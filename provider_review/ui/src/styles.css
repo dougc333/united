@@ -148,3 +148,4 @@ small.ready { color: var(--good); font-weight: 600; }
 .field.marked dd { color: var(--bad); font-weight: 600; }
 .field.marked button, .flag.marked { background: var(--bad); color: #fff; }
 @media (max-width: 1000px) { .two { grid-template-columns: 1fr; } .panes { grid-template-columns: 1fr 1fr; } }
+.field dd { white-space: pre-line; }

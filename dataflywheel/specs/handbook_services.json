@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "table": "handbook_services",
+  "description": "Member handbooks: a service, its description, limits and prior authorization.",
+  "recognise": {
+    "header_patterns": [
+      "service|servicio",
+      "descripti?on|descripci.n",
+      "coverage/limitations|cobertura/limitaciones",
+      "prior authorization|autorizaci.n previa|preautorizaci.n"
+    ]
+  },
+  "cells": {
+    "names": [
+      "service",
+      "description",
+      "limits",
+      "prior authorization"
+    ],
+    "required": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "heading_rows": true
+  },
+  "waivers": [],
+  "reading": "Four columns. Each service is one row with all of its description, limits and prior authorization text, even over many lines. A heading that runs across the table is a row: its text in the first cell, then \"<<\"."
+}

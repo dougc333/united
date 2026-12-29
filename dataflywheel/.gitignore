@@ -7,3 +7,17 @@ review/*.json
 rounds/*/*.jsonl
 synthetic_errors/*.jpg
 synthetic_errors/pics-*.json
+rounds/*/results/
+colab2/*.zip
+review2/*.jpg
+review2/*.json
+rounds/*/checked.json
+rounds/*/hours.json
+corpus/
+curve/
+check16/
+check20/
+rounds/*/repaired/
+gap/judged/
+gap/home/
+colab4/gap.zip

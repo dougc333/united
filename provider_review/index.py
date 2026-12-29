@@ -25,6 +25,8 @@ OUT = ROOT / "providers/out"
 DB = Path(os.environ.get("INDEX", HERE / "data/index.db"))
 CORPUS = ROOT / "rsi/data/corpus.db"
 TAKE = re.compile(r"sample|extra|(full|extra-full)[0-9]*(-all)?")     # runs that count; the others are trials
+FINAL_RUNS = ("v3-all", "extra-v3")
+FINAL = Path(os.environ.get("FINAL", HERE / "data/v3.db"))               # the final data with the footnote meanings, made by build_final.py
 RANDOM_KEEP = 600                 # random pages kept for each layout; the site uses the first ones that hold providers
 COLS = ("name", "group", "npi", "provider_id", "license", "specialty", "section", "county", "address", "city", "state", "zip", "phone", "codes", "notes", "accepting")
 
@@ -44,8 +46,8 @@ create virtual table if not exists search using fts5(name, npi, place, specialty
 """
 
 
-def connect(write=False):
-    db = sqlite3.connect(DB, timeout=60, check_same_thread=False)
+def connect(write=False, file: Path | None = None):
+    db = sqlite3.connect(file or DB, timeout=60, check_same_thread=False)
     db.row_factory = sqlite3.Row
     if not write:
         db.execute("pragma query_only=1")

@@ -119,6 +119,7 @@ class Judge:
                         at = next((v for d in (w, i) for k, v in d.items() if "reset" in k.lower() and isinstance(v, (int, float))), None) or time.time() + 5 * 3600
                         (HERE / "claude").mkdir(exist_ok=True); (HERE / "claude/reset_at").write_text(str(int(at)))
                 if e.get("type") == "result":
+                    self.last.models = sorted(e.get("modelUsage") or {})  # which model really answered
                     u = e.get("usage") or {}; spent["out"] += u.get("output_tokens") or 0
                     spent["in"] += sum(u.get(k) or 0 for k in ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens"))
                     text = e.get("result") or ""; why = text[:300] if e.get("is_error") else why

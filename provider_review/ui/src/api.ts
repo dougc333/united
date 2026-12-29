@@ -17,13 +17,14 @@ export type Box = { col: number; box: [number, number, number, number] };
 export type Entry = {
   id: number; n: number; key: string; page: number; name: string; group: string; npi: string; provider_id: string; license: string; specialty: string; section: string; county: string;
   address: string; city: string; state: string; zip: string; phone: string; codes: string; notes: string; accepting: string; more: boolean;
-  fields: Record<string, string>; problems: string[]; odd: string[]; boxes: Box[];
+  fields: Record<string, string>; meanings: [string, string, "page" | "facing" | "none"][]; problems: string[]; odd: string[]; boxes: Box[];
 };
 export type Missed = { kind: "npi" | "zip" | "phone" | "pid" | "name"; value: string; times: number; boxes: [number, number, number, number][] };
 export type PageData = {
   doc: { id: number; title: string; state: string; layout: string; total: number; pages: number; file: string; status: Doc["status"] };
   page: number; blind: boolean; test: boolean; read: boolean; kind: string | null; info: Record<string, number> | null; w: number; h: number; lost: string[]; rows: Entry[]; missed: Missed[];
   before: { boxes: Box[]; entry: Entry | null } | null; flows_on: boolean; near: { previous: number | null; next: number | null }; review: Review | null; old: Review | null; seen: string;
+  version: { run: string; at: number; final: boolean; why: "" | "test" | "answered" };
 };
 export type Card = { doc: number; page: number; title: string; layout: string; review: Review | null; changed: boolean; test: boolean };
 export type Hit = {

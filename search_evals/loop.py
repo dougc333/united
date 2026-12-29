@@ -1,16 +1,12 @@
-"""Hill climbing with one change at a time. Every run is added to results/ledger.jsonl, dropped and failed ones too. Practice questions only, free.
+"""The record of the hill climbing. Search changes are now tried by temporal_check.py on questions/large.json, one at a time, and kept only if they also gain in states that are never tuned on.
 
-bin/py search_evals/loop.py show                                          the settings in use, and all runs
-bin/py search_evals/loop.py try     <setting>=<value> "<expected gain>"   one change to the settings in use. Kept if it passes
-bin/py search_evals/loop.py pair    <s>=<v> <s>=<v> "<expected gain>"     two changes that only work together. Each must have been tried alone
-bin/py search_evals/loop.py simpler <s>=<v> [...] "<why>"                 takes parts out together, each measured alone from the settings in use. Kept if at most a point is lost
-bin/py search_evals/loop.py measure <run> <setting>=<value> "<expected>"  one change to any run, never kept: to learn what a part does
-bin/py search_evals/loop.py baseline <current|plain> "<why>"              a new starting point, needed after new data or questions
+bin/py search_evals/loop.py show                                          the settings in use, and all runs with their number of questions and range
+bin/py search_evals/loop.py measure <run> <setting>=<value> "<expected>"  one change on the small set of 320, never kept: to learn what a part does there
 bin/py search_evals/loop.py correct <run> "<what was wrong>"              a new line, the old one stays
 bin/py search_evals/loop.py check                                         is the ledger unbroken
+bin/py search_evals/loop.py versions                                      writes results/versions.json for the front end
 
-A change is kept if the practice score rises by more than the noise (95% interval above zero) and no question type is clearly worse, and no guardrail gets worse than its limit in limits.json.
-Refused: a run after the grader, the limits, the questions or the data changed, and code that holds text or answers of a question."""
+try, pair, simpler and baseline worked on the 320 questions. They are closed: most of what they kept fell apart on 7,800 other questions."""
 import hashlib
 import json
 import sys
@@ -27,6 +23,7 @@ from provider_search.pipelines.search import CONFIG, Settings
 
 LEDGER = HOME / "results/ledger.jsonl"
 LIMITS = HOME / "limits.json"
+CLOSED = ("try", "pair", "simpler", "baseline")       # they worked on 320 questions, see above
 PRINTS = HOME / "held_out/fingerprints.json"
 GRADER = ["evals/climb.py", "evals/guardrails.py", "evals/report.py"]
 CODE = ["pipelines/search.py", "pipelines/everyday.py", "data.py", "evals/report.py", "adapters.py"]
@@ -141,6 +138,12 @@ def write_versions() -> None:
     for e in lines:
         if e["line"] == "imported":
             versions.append(e["record"] | {"id": e["run"], "imported": True})
+        elif e["line"] == "try":
+            versions.append({"id": f"{e['run']}.{e['round']} {e['name']}", "date": e["at"][:10], "name": e["name"], "change": ", ".join(f"{k}: {json.dumps(v)}" for k, v in e["change"].items()), "decision": e["decision"], "why": e["why"], "parent": e["run"],
+                             "large": {"n": plans[e["run"]].get("n"), "gains": e["gains"]}})
+        elif e["line"] == "result" and e.get("track") == "large check":
+            if e["kind"] == "climb":
+                versions.append({"id": e["run"], "date": e["at"][:10], "name": e["name"], "decision": "kept", "settings": e["settings"], "large": {"scores": e["scores"]}})
         elif e["line"] == "result" and e.get("track") != "agent":
             versions.append({"id": e["run"], "date": e["at"][:10], "name": e["name"], "change": "; ".join(f"{c['setting']} from {json.dumps(c['old'])} to {json.dumps(c['new'])}, compared with run {e['parent']}" for c in e["changes"]) or "Nothing: a starting point to compare with.",
                              "expected_gain": plans[e["run"]]["expected"], "scores": e.get("scores"), "broke": e.get("lost", []), "gained": e.get("gained", []), "decision": e["decision"], "why": e.get("why", ""), "data": e["data"], "questions": e.get("questions", {}),
@@ -158,8 +161,20 @@ def line(e: dict) -> str:
     return f"{e['run']:>3}  {e['decision']:9} {e['name']:55} {100 * e['total'] if 'total' in e else 0:5.1f}%  from {e['parent']}  {d}  gained {len(e.get('gained', []))} lost {len(e.get('lost', []))}  {e.get('why', '')}"
 
 
+def large_line(e: dict) -> str:
+    """A try, or the scores of a finished check, each with its number of questions and range."""
+    f = lambda m: f"{100 * m[0]:+.1f} [{100 * m[1]:+.1f}, {100 * m[2]:+.1f}]"  # noqa: E731
+    if e["line"] == "try":
+        return f"{e['run']:>3}  {e['decision']:9} {e['name']:40} " + "  ".join(f"{form} {s} {f(m)}" for form, g in e["gains"].items() for s, m in g.items()) + f"  {e['why'][:80]}"
+    if e["kind"] == "climb":
+        return f"{e['run']:>3}  {'kept':9} {json.dumps({k: v for k, v in e['settings'].items() if v and k not in ('weights', 'index_text')})} " + "  ".join(f"{form} {s} {f(x['score']).replace('+', '')} n={x['n']}" for form, g in e["scores"]["kept"].items() for s, x in g.items())
+    return f"{e['run']:>3}  measured  {e['name']}: keep {', '.join(e['keep'])}; drop {', '.join(e['drop'])}"
+
+
 def main(args: list[str]) -> None:
     what, rest = (args or ["help"])[0], args[1:]
+    if what in CLOSED:
+        raise Refused("320 questions are too few to keep a change. Use: temporal_check.py climb <plan.json>")
     if what == "try" and len(rest) == 2:
         p = in_use()
         print(line(run("try", p, p["settings"] | dict([value_of(rest[0])]), rest[1])))
@@ -181,7 +196,10 @@ def main(args: list[str]) -> None:
         write_versions()
     elif what == "show":
         print(CONFIG.read_text())
-        print("\n".join(line(e) for e in ledger.read(LEDGER) if e["line"] in ("imported", "result")))
+        print("\n".join(line(e) for e in ledger.read(LEDGER) if e["line"] == "imported" or (e["line"] == "result" and e.get("track") != "large check")))
+        print("\n".join(large_line(e) for e in ledger.read(LEDGER) if e.get("track") == "large check" and e["line"] in ("try", "result")))
+    elif what == "versions":
+        write_versions()
     elif what == "check":
         print(len(ledger.read(LEDGER)), "lines, unbroken")
     else:

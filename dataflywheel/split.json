@@ -1,0 +1,134 @@
+{
+ "documents": 1409,
+ "families": 543,
+ "largest": [
+  [
+   18148,
+   341,
+   "train",
+   "2026-AL-EG-H0432-009-000-EN.pdf"
+  ],
+  [
+   4166,
+   29,
+   "train",
+   "Sample-Medical-Policy-AL-IEX-2026.pdf"
+  ],
+  [
+   2524,
+   259,
+   "train",
+   "Medicaid_Disclaimer_FL-LTC.pdf"
+  ],
+  [
+   1370,
+   10,
+   "test",
+   "NY_EP_Subscriber_Contract_1_EN_2026.pdf"
+  ],
+  [
+   1183,
+   6,
+   "dev",
+   "Sample-Medical-Policy-MA-SHOP-Choice-EPO-2025.pdf"
+  ],
+  [
+   1067,
+   6,
+   "test",
+   "KS-MemberHandbook.pdf"
+  ],
+  [
+   796,
+   31,
+   "dev",
+   "3306_Pre-Sale.pdf"
+  ],
+  [
+   700,
+   2,
+   "train",
+   "Prior_Auth_MCORE_2026.pdf"
+  ],
+  [
+   632,
+   3,
+   "test",
+   "HI-QUEST-Handbook-Addendum-Transportation-EN.pdf"
+  ],
+  [
+   484,
+   1,
+   "train",
+   "2026-UHC-Administrative-Guide.pdf"
+  ],
+  [
+   475,
+   1,
+   "train",
+   "NJ-Smiles-Directory.pdf"
+  ],
+  [
+   472,
+   5,
+   "test",
+   "LA-Integrated-Health-Services-Handbook-EN.pdf"
+  ]
+ ],
+ "dropped_copies": {
+  "train": 8784,
+  "known": 179,
+  "dev": 30
+ },
+ "of_the_112_dropped": 1,
+ "sides": {
+  "train": {
+   "families": 388,
+   "documents": 1020,
+   "pages": 18944,
+   "read_by_code": 17838,
+   "with_tables_read_by_code": 5768,
+   "distinct_with_tables": 4730,
+   "hard": 1106,
+   "distinct_hard": 985,
+   "of_the_112": 0,
+   "families_with_hard_pages": 181
+  },
+  "dev": {
+   "families": 59,
+   "documents": 121,
+   "pages": 3799,
+   "read_by_code": 3298,
+   "with_tables_read_by_code": 817,
+   "distinct_with_tables": 684,
+   "hard": 501,
+   "distinct_hard": 478,
+   "of_the_112": 19,
+   "families_with_hard_pages": 39
+  },
+  "known": {
+   "families": 3,
+   "documents": 114,
+   "pages": 5711,
+   "read_by_code": 5076,
+   "with_tables_read_by_code": 1784,
+   "distinct_with_tables": 1185,
+   "hard": 635,
+   "distinct_hard": 302,
+   "of_the_112": 48,
+   "families_with_hard_pages": 3
+  },
+  "test": {
+   "families": 96,
+   "documents": 154,
+   "pages": 6578,
+   "read_by_code": 5437,
+   "with_tables_read_by_code": 1213,
+   "distinct_with_tables": 1034,
+   "hard": 1141,
+   "distinct_hard": 1108,
+   "of_the_112": 44,
+   "families_with_hard_pages": 68
+  }
+ }
+}

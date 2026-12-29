@@ -2,3 +2,6 @@ runs/
 __pycache__/
 *.db
 held_out/
+colab/package/
+colab/*.zip
+colab/out*/

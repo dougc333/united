@@ -11,7 +11,7 @@ from pathlib import Path
 HOME = Path(__file__).resolve().parent.parent
 RUNS = HOME / "runs"
 OUT = HOME.parent / "providers/out"
-SOURCES = [OUT / "full-all/providers.db", OUT / "extra-full-all/providers.db"]
+SOURCES = [OUT / "v3-all/providers.db", OUT / "extra-v3/providers.db"]
 
 
 def read_only(path: Path, any_thread: bool = False) -> sqlite3.Connection:

@@ -21,6 +21,7 @@ class Config:
     search: str = "better"              # or "everyday"
     distance: bool = True               # the filter knows miles between ZIP codes
     language: bool = True               # entries show languages, and the filter knows them
+    sources: tuple = ()                 # columns of the directories that are joined, see pipelines/sources.py: hospitals, hours, ages
     max_turns: int = 20                 # model calls for one question
     token_budget: int = 400_000         # tokens for one question
     summarize: LMCallable | None = None    # writes summaries; the agent's own model if None
@@ -55,7 +56,7 @@ class Session:
         return new
 
     def make_tools(self) -> list:
-        tools = provider_tools(self.con, self.config.search, self.config.distance, self.config.language)
+        tools = provider_tools(self.con, self.config.search, self.config.distance, self.config.language, self.config.sources)
         return (tools if self.config.cache is None else [cached(t, self.config.cache) for t in tools]) + self.compactor.tools()
 
     def log(self) -> str:

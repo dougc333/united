@@ -1,0 +1,1031 @@
+{
+ "run": 57,
+ "data": "index-e500494281",
+ "rule": "a part stays only if the search is better with it, above the noise, on the states for tuning AND on the states that are only for checking, and no kind of question gets clearly worse in either.",
+ "parts": {
+  "drop_filler": {
+   "alone, added to plain": {
+    "check": {
+     "gain": [
+      0.0857,
+      0.0692,
+      0.0993
+     ],
+     "kinds": {
+      "NPI": 0.28,
+      "ZIP code": 0.18,
+      "everyday word": 0.0467,
+      "facility": 0.01,
+      "field as printed": 0.08,
+      "field misspelled": 0.0933,
+      "last name and field": 0.0133,
+      "name misspelled": 0.1067,
+      "phone": 0.0433,
+      "short list": 0.1513,
+      "unknown NPI": 0.11
+     },
+     "n": 3900,
+     "worse": {}
+    },
+    "stays": true,
+    "tune": {
+     "gain": [
+      0.0901,
+      0.0737,
+      0.1105
+     ],
+     "kinds": {
+      "NPI": 0.2267,
+      "ZIP code": 0.22,
+      "city misspelled": 0.0333,
+      "everyday word": 0.07,
+      "field as printed": 0.08,
+      "field misspelled": 0.11,
+      "name": 0.0267,
+      "name misspelled": 0.1033,
+      "phone": 0.0833,
+      "short list": 0.1046,
+      "unknown NPI": 0.1067
+     },
+     "n": 3900,
+     "worse": {}
+    }
+   },
+   "taken out of the version in use": {
+    "check": {
+     "gain": [
+      0.0285,
+      0.0243,
+      0.0335
+     ],
+     "kinds": {
+      "ZIP code": 0.05,
+      "city misspelled": 0.0267,
+      "everyday word": 0.0167,
+      "facility": 0.0333,
+      "field as printed": 0.0367,
+      "field misspelled": 0.0333,
+      "last name and field": 0.04,
+      "name": 0.0567,
+      "name misspelled": 0.04,
+      "short list": 0.0378
+     },
+     "n": 3900,
+     "worse": {}
+    },
+    "stays": true,
+    "tune": {
+     "gain": [
+      0.0292,
+      0.0244,
+      0.0332
+     ],
+     "kinds": {
+      "ZIP code": 0.0567,
+      "city misspelled": 0.0367,
+      "everyday word": 0.0133,
+      "facility": 0.0533,
+      "field as printed": 0.0367,
+      "field misspelled": 0.0333,
+      "last name and field": 0.0433,
+      "name": 0.05,
+      "name misspelled": 0.04,
+      "short list": 0.0158
+     },
+     "n": 3900,
+     "worse": {}
+    }
+   }
+  },
+  "drop_phrases": {
+   "alone, added to plain": {
+    "check": {
+     "gain": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "kinds": {},
+     "n": 3900,
+     "worse": {}
+    },
+    "stays": false,
+    "tune": {
+     "gain": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "kinds": {},
+     "n": 3900,
+     "worse": {}
+    }
+   },
+   "taken out of the version in use": {
+    "check": {
+     "gain": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "kinds": {},
+     "n": 3900,
+     "worse": {}
+    },
+    "stays": false,
+    "tune": {
+     "gain": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "kinds": {},
+     "n": 3900,
+     "worse": {}
+    }
+   }
+  },
+  "every_word_first": {
+   "alone, added to plain": {
+    "check": {
+     "gain": [
+      -0.4956,
+      -0.5305,
+      -0.4622
+     ],
+     "kinds": {
+      "NPI": -0.61,
+      "ZIP code": -0.6667,
+      "city misspelled": -0.1033,
+      "everyday word": -0.3433,
+      "facility": -0.91,
+      "field as printed": -0.8233,
+      "field misspelled": -0.53,
+      "last name and field": -0.9633,
+      "name": -0.9967,
+      "name misspelled": -0.72,
+      "phone": -0.0867,
+      "short list": -0.5694,
+      "unknown NPI": 0.88
+     },
+     "n": 3900,
+     "worse": {
+      "NPI": [
+       -0.61,
+       -0.7081,
+       -0.5308
+      ],
+      "ZIP code": [
+       -0.6667,
+       -0.7537,
+       -0.6058
+      ],
+      "city misspelled": [
+       -0.1033,
+       -0.1641,
+       -0.0475
+      ],
+      "everyday word": [
+       -0.3433,
+       -0.4545,
+       -0.2606
+      ],
+      "facility": [
+       -0.91,
+       -0.9925,
+       -0.7643
+      ],
+      "field as printed": [
+       -0.8233,
+       -0.8785,
+       -0.7814
+      ],
+      "field misspelled": [
+       -0.53,
+       -0.6259,
+       -0.4641
+      ],
+      "last name and field": [
+       -0.9633,
+       -0.9824,
+       -0.9349
+      ],
+      "name": [
+       -0.9967,
+       -1.0,
+       -0.9892
+      ],
+      "name misspelled": [
+       -0.72,
+       -0.7753,
+       -0.6599
+      ],
+      "phone": [
+       -0.0867,
+       -0.1197,
+       -0.0633
+      ],
+      "short list": [
+       -0.5694,
+       -0.622,
+       -0.515
+      ]
+     }
+    },
+    "stays": false,
+    "tune": {
+     "gain": [
+      -0.4973,
+      -0.5361,
+      -0.4422
+     ],
+     "kinds": {
+      "NPI": -0.64,
+      "ZIP code": -0.6467,
+      "city misspelled": -0.0967,
+      "everyday word": -0.3333,
+      "facility": -0.9833,
+      "field as printed": -0.77,
+      "field misspelled": -0.48,
+      "last name and field": -0.9633,
+      "name": -0.9667,
+      "name misspelled": -0.7,
+      "phone": -0.1,
+      "short list": -0.6186,
+      "unknown NPI": 0.8333
+     },
+     "n": 3900,
+     "worse": {
+      "NPI": [
+       -0.64,
+       -0.7139,
+       -0.5468
+      ],
+      "ZIP code": [
+       -0.6467,
+       -0.7415,
+       -0.5267
+      ],
+      "city misspelled": [
+       -0.0967,
+       -0.1488,
+       -0.0603
+      ],
+      "everyday word": [
+       -0.3333,
+       -0.4425,
+       -0.2682
+      ],
+      "facility": [
+       -0.9833,
+       -1.0,
+       -0.9522
+      ],
+      "field as printed": [
+       -0.77,
+       -0.8338,
+       -0.6894
+      ],
+      "field misspelled": [
+       -0.48,
+       -0.5556,
+       -0.4272
+      ],
+      "last name and field": [
+       -0.9633,
+       -0.9861,
+       -0.9348
+      ],
+      "name": [
+       -0.9667,
+       -0.9957,
+       -0.9268
+      ],
+      "name misspelled": [
+       -0.7,
+       -0.7643,
+       -0.6311
+      ],
+      "phone": [
+       -0.1,
+       -0.1489,
+       -0.0633
+      ],
+      "short list": [
+       -0.6186,
+       -0.6633,
+       -0.5705
+      ]
+     }
+    }
+   },
+   "taken out of the version in use": {
+    "check": {
+     "gain": [
+      -0.5715,
+      -0.6037,
+      -0.541
+     ],
+     "kinds": {
+      "ZIP code": -0.6,
+      "city misspelled": -0.5967,
+      "everyday word": -0.44,
+      "facility": -0.8867,
+      "field as printed": -0.7733,
+      "field misspelled": -0.71,
+      "last name and field": -0.9433,
+      "name": -0.9367,
+      "name misspelled": -0.9,
+      "short list": -0.6427
+     },
+     "n": 3900,
+     "worse": {
+      "ZIP code": [
+       -0.6,
+       -0.6938,
+       -0.528
+      ],
+      "city misspelled": [
+       -0.5967,
+       -0.6355,
+       -0.5594
+      ],
+      "everyday word": [
+       -0.44,
+       -0.5236,
+       -0.3484
+      ],
+      "facility": [
+       -0.8867,
+       -0.9708,
+       -0.7512
+      ],
+      "field as printed": [
+       -0.7733,
+       -0.8225,
+       -0.7309
+      ],
+      "field misspelled": [
+       -0.71,
+       -0.7748,
+       -0.6612
+      ],
+      "last name and field": [
+       -0.9433,
+       -0.9701,
+       -0.9114
+      ],
+      "name": [
+       -0.9367,
+       -0.9606,
+       -0.9102
+      ],
+      "name misspelled": [
+       -0.9,
+       -0.9135,
+       -0.8794
+      ],
+      "short list": [
+       -0.6427,
+       -0.6939,
+       -0.5737
+      ]
+     }
+    },
+    "stays": false,
+    "tune": {
+     "gain": [
+      -0.5684,
+      -0.5951,
+      -0.5328
+     ],
+     "kinds": {
+      "ZIP code": -0.6133,
+      "city misspelled": -0.5867,
+      "everyday word": -0.45,
+      "facility": -0.93,
+      "field as printed": -0.72,
+      "field misspelled": -0.6767,
+      "last name and field": -0.92,
+      "name": -0.9367,
+      "name misspelled": -0.8933,
+      "short list": -0.6626
+     },
+     "n": 3900,
+     "worse": {
+      "ZIP code": [
+       -0.6133,
+       -0.691,
+       -0.5203
+      ],
+      "city misspelled": [
+       -0.5867,
+       -0.6494,
+       -0.5291
+      ],
+      "everyday word": [
+       -0.45,
+       -0.5502,
+       -0.3715
+      ],
+      "facility": [
+       -0.93,
+       -0.9592,
+       -0.8919
+      ],
+      "field as printed": [
+       -0.72,
+       -0.7726,
+       -0.6667
+      ],
+      "field misspelled": [
+       -0.6767,
+       -0.748,
+       -0.576
+      ],
+      "last name and field": [
+       -0.92,
+       -0.945,
+       -0.894
+      ],
+      "name": [
+       -0.9367,
+       -0.9616,
+       -0.9098
+      ],
+      "name misspelled": [
+       -0.8933,
+       -0.924,
+       -0.8622
+      ],
+      "short list": [
+       -0.6626,
+       -0.7145,
+       -0.6122
+      ]
+     }
+    }
+   }
+  },
+  "everyday_list": {
+   "alone, added to plain": {
+    "check": {
+     "gain": [
+      0.0054,
+      0.0021,
+      0.0093
+     ],
+     "kinds": {
+      "everyday word": 0.07
+     },
+     "n": 3900,
+     "worse": {}
+    },
+    "stays": true,
+    "tune": {
+     "gain": [
+      0.0082,
+      0.0031,
+      0.0129
+     ],
+     "kinds": {
+      "everyday word": 0.1067
+     },
+     "n": 3900,
+     "worse": {}
+    }
+   },
+   "taken out of the version in use": {
+    "check": {
+     "gain": [
+      0.0005,
+      0.0,
+      0.0012
+     ],
+     "kinds": {
+      "everyday word": 0.0067
+     },
+     "n": 3900,
+     "worse": {}
+    },
+    "stays": false,
+    "tune": {
+     "gain": [
+      0.0005,
+      0.0,
+      0.0012
+     ],
+     "kinds": {
+      "everyday word": 0.0067
+     },
+     "n": 3900,
+     "worse": {}
+    }
+   }
+  },
+  "near_spellings": {
+   "alone, added to plain": {
+    "check": {
+     "gain": [
+      -0.0112,
+      -0.0323,
+      0.011
+     ],
+     "kinds": {
+      "NPI": -0.34,
+      "ZIP code": -0.2467,
+      "city misspelled": 0.4467,
+      "everyday word": -0.0833,
+      "field as printed": -0.1067,
+      "field misspelled": 0.1633,
+      "last name and field": -0.0067,
+      "name misspelled": 0.1833,
+      "phone": -0.06,
+      "short list": -0.0959
+     },
+     "n": 3900,
+     "worse": {
+      "NPI": [
+       -0.34,
+       -0.4207,
+       -0.2778
+      ],
+      "ZIP code": [
+       -0.2467,
+       -0.2994,
+       -0.1946
+      ],
+      "everyday word": [
+       -0.0833,
+       -0.108,
+       -0.05
+      ],
+      "field as printed": [
+       -0.1067,
+       -0.1386,
+       -0.0669
+      ],
+      "phone": [
+       -0.06,
+       -0.0967,
+       -0.0299
+      ],
+      "short list": [
+       -0.0959,
+       -0.1189,
+       -0.0707
+      ]
+     }
+    },
+    "stays": false,
+    "tune": {
+     "gain": [
+      -0.0076,
+      -0.0183,
+      0.0068
+     ],
+     "kinds": {
+      "NPI": -0.32,
+      "ZIP code": -0.2133,
+      "city misspelled": 0.4267,
+      "everyday word": -0.0333,
+      "facility": -0.01,
+      "field as printed": -0.12,
+      "field misspelled": 0.1067,
+      "last name and field": -0.01,
+      "name misspelled": 0.1933,
+      "phone": -0.04,
+      "short list": -0.0749
+     },
+     "n": 3900,
+     "worse": {
+      "NPI": [
+       -0.32,
+       -0.3826,
+       -0.2727
+      ],
+      "ZIP code": [
+       -0.2133,
+       -0.2679,
+       -0.1533
+      ],
+      "field as printed": [
+       -0.12,
+       -0.1678,
+       -0.0571
+      ],
+      "phone": [
+       -0.04,
+       -0.0732,
+       -0.0172
+      ],
+      "short list": [
+       -0.0749,
+       -0.0983,
+       -0.0522
+      ]
+     }
+    }
+   },
+   "taken out of the version in use": {
+    "check": {
+     "gain": [
+      -0.0085,
+      -0.0125,
+      -0.0056
+     ],
+     "kinds": {
+      "ZIP code": -0.0267,
+      "city misspelled": 0.0133,
+      "everyday word": -0.0067,
+      "facility": -0.01,
+      "field as printed": -0.0067,
+      "field misspelled": 0.0067,
+      "last name and field": -0.03,
+      "name": -0.03,
+      "short list": -0.0233
+     },
+     "n": 3900,
+     "worse": {
+      "ZIP code": [
+       -0.0267,
+       -0.0386,
+       -0.0132
+      ],
+      "last name and field": [
+       -0.03,
+       -0.0478,
+       -0.0129
+      ],
+      "name": [
+       -0.03,
+       -0.0494,
+       -0.0121
+      ]
+     }
+    },
+    "stays": false,
+    "tune": {
+     "gain": [
+      -0.0113,
+      -0.0139,
+      -0.0071
+     ],
+     "kinds": {
+      "ZIP code": -0.0233,
+      "city misspelled": 0.0133,
+      "everyday word": -0.0067,
+      "facility": -0.02,
+      "field as printed": -0.03,
+      "field misspelled": -0.01,
+      "last name and field": -0.05,
+      "name": 0.0067,
+      "name misspelled": -0.0067,
+      "short list": -0.02
+     },
+     "n": 3900,
+     "worse": {
+      "field as printed": [
+       -0.03,
+       -0.0425,
+       -0.011
+      ],
+      "last name and field": [
+       -0.05,
+       -0.065,
+       -0.0301
+      ]
+     }
+    }
+   }
+  },
+  "numbers_decide": {
+   "alone, added to plain": {
+    "check": {
+     "gain": [
+      0.1726,
+      0.1537,
+      0.1944
+     ],
+     "kinds": {
+      "NPI": 0.3367,
+      "phone": 0.9067,
+      "unknown NPI": 1.0
+     },
+     "n": 3900,
+     "worse": {}
+    },
+    "stays": true,
+    "tune": {
+     "gain": [
+      0.1685,
+      0.1486,
+      0.191
+     ],
+     "kinds": {
+      "NPI": 0.3133,
+      "phone": 0.9,
+      "unknown NPI": 0.9767
+     },
+     "n": 3900,
+     "worse": {}
+    }
+   },
+   "taken out of the version in use": {
+    "check": {
+     "gain": [
+      0.1679,
+      0.1463,
+      0.1889
+     ],
+     "kinds": {
+      "NPI": 0.7333,
+      "phone": 0.97,
+      "unknown NPI": 0.48
+     },
+     "n": 3900,
+     "worse": {}
+    },
+    "stays": true,
+    "tune": {
+     "gain": [
+      0.1695,
+      0.1543,
+      0.1841
+     ],
+     "kinds": {
+      "NPI": 0.77,
+      "phone": 0.98,
+      "unknown NPI": 0.4533
+     },
+     "n": 3900,
+     "worse": {}
+    }
+   }
+  }
+ },
+ "keep": [
+  "drop_filler",
+  "numbers_decide"
+ ],
+ "drop": [
+  "drop_phrases",
+  "near_spellings",
+  "every_word_first",
+  "everyday_list"
+ ],
+ "scores": {
+  "plain": {
+   "tune": {
+    "n": 3900,
+    "score": [
+     0.5694,
+     0.5205,
+     0.6027
+    ],
+    "kinds": {
+     "NPI": 0.6867,
+     "ZIP code": 0.6467,
+     "city misspelled": 0.0967,
+     "everyday word": 0.3333,
+     "facility": 0.9867,
+     "field as printed": 0.77,
+     "field misspelled": 0.4833,
+     "last name and field": 0.9867,
+     "name": 0.97,
+     "name misspelled": 0.7,
+     "phone": 0.1,
+     "short list": 0.6186,
+     "unknown NPI": 0.0233
+    }
+   },
+   "check": {
+    "n": 3900,
+    "score": [
+     0.5705,
+     0.5451,
+     0.5994
+    ],
+    "kinds": {
+     "NPI": 0.6633,
+     "ZIP code": 0.67,
+     "city misspelled": 0.1033,
+     "everyday word": 0.3433,
+     "facility": 0.9133,
+     "field as printed": 0.83,
+     "field misspelled": 0.5333,
+     "last name and field": 0.9767,
+     "name": 1.0,
+     "name misspelled": 0.72,
+     "phone": 0.0933,
+     "short list": 0.5694,
+     "unknown NPI": 0.0
+    }
+   }
+  },
+  "in use": {
+   "tune": {
+    "n": 3900,
+    "score": [
+     0.2617,
+     0.2407,
+     0.2825
+    ],
+    "kinds": {
+     "NPI": 1.0,
+     "ZIP code": 0.0567,
+     "city misspelled": 0.0367,
+     "everyday word": 0.0133,
+     "facility": 0.0567,
+     "field as printed": 0.0367,
+     "field misspelled": 0.0333,
+     "last name and field": 0.0567,
+     "name": 0.0567,
+     "name misspelled": 0.04,
+     "phone": 1.0,
+     "short list": 0.0158,
+     "unknown NPI": 1.0
+    }
+   },
+   "check": {
+    "n": 3900,
+    "score": [
+     0.2614,
+     0.2347,
+     0.2864
+    ],
+    "kinds": {
+     "NPI": 1.0,
+     "ZIP code": 0.05,
+     "city misspelled": 0.0267,
+     "everyday word": 0.0167,
+     "facility": 0.0367,
+     "field as printed": 0.0433,
+     "field misspelled": 0.0367,
+     "last name and field": 0.0433,
+     "name": 0.0633,
+     "name misspelled": 0.0433,
+     "phone": 1.0,
+     "short list": 0.0378,
+     "unknown NPI": 1.0
+    }
+   }
+  },
+  "left": {
+   "tune": {
+    "n": 3900,
+    "score": [
+     0.7959,
+     0.7667,
+     0.8201
+    ],
+    "kinds": {
+     "NPI": 1.0,
+     "ZIP code": 0.8667,
+     "city misspelled": 0.13,
+     "everyday word": 0.4033,
+     "facility": 0.99,
+     "field as printed": 0.85,
+     "field misspelled": 0.5933,
+     "last name and field": 0.99,
+     "name": 0.9967,
+     "name misspelled": 0.8033,
+     "phone": 1.0,
+     "short list": 0.7231,
+     "unknown NPI": 1.0
+    }
+   },
+   "check": {
+    "n": 3900,
+    "score": [
+     0.7954,
+     0.7819,
+     0.8126
+    ],
+    "kinds": {
+     "NPI": 1.0,
+     "ZIP code": 0.85,
+     "city misspelled": 0.1033,
+     "everyday word": 0.39,
+     "facility": 0.9233,
+     "field as printed": 0.91,
+     "field misspelled": 0.6267,
+     "last name and field": 0.99,
+     "name": 1.0,
+     "name misspelled": 0.8267,
+     "phone": 1.0,
+     "short list": 0.7207,
+     "unknown NPI": 1.0
+    }
+   }
+  }
+ },
+ "settings": {
+  "drop_filler": true,
+  "drop_phrases": false,
+  "every_word_first": false,
+  "everyday_list": false,
+  "index_text": "printed",
+  "near_spellings": 0,
+  "numbers_decide": true,
+  "weights": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "left compared with in use": {
+  "tune": {
+   "n": 3900,
+   "gain": [
+    0.5342,
+    0.5003,
+    0.5563
+   ],
+   "worse": {},
+   "kinds": {
+    "ZIP code": 0.81,
+    "city misspelled": 0.0933,
+    "everyday word": 0.39,
+    "facility": 0.9333,
+    "field as printed": 0.8133,
+    "field misspelled": 0.56,
+    "last name and field": 0.9333,
+    "name": 0.94,
+    "name misspelled": 0.7633,
+    "short list": 0.7074
+   }
+  },
+  "check": {
+   "n": 3900,
+   "gain": [
+    0.5341,
+    0.5079,
+    0.5621
+   ],
+   "worse": {},
+   "kinds": {
+    "ZIP code": 0.8,
+    "city misspelled": 0.0767,
+    "everyday word": 0.3733,
+    "facility": 0.8867,
+    "field as printed": 0.8667,
+    "field misspelled": 0.59,
+    "last name and field": 0.9467,
+    "name": 0.9367,
+    "name misspelled": 0.7833,
+    "short list": 0.6829
+   }
+  },
+  "stays": true
+ },
+ "left compared with plain": {
+  "tune": {
+   "n": 3900,
+   "gain": [
+    0.2265,
+    0.2036,
+    0.2502
+   ],
+   "worse": {},
+   "kinds": {
+    "NPI": 0.3133,
+    "ZIP code": 0.22,
+    "city misspelled": 0.0333,
+    "everyday word": 0.07,
+    "field as printed": 0.08,
+    "field misspelled": 0.11,
+    "name": 0.0267,
+    "name misspelled": 0.1033,
+    "phone": 0.9,
+    "short list": 0.1046,
+    "unknown NPI": 0.9767
+   }
+  },
+  "check": {
+   "n": 3900,
+   "gain": [
+    0.225,
+    0.2025,
+    0.2481
+   ],
+   "worse": {},
+   "kinds": {
+    "NPI": 0.3367,
+    "ZIP code": 0.18,
+    "everyday word": 0.0467,
+    "facility": 0.01,
+    "field as printed": 0.08,
+    "field misspelled": 0.0933,
+    "last name and field": 0.0133,
+    "name misspelled": 0.1067,
+    "phone": 0.9067,
+    "short list": 0.1513,
+    "unknown NPI": 1.0
+   }
+  },
+  "stays": true
+ }
+}

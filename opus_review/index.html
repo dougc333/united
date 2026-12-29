@@ -1,0 +1,113 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Review before Opus</title><meta name="viewport" content="width=device-width">
+<style>
+:root{--line:#d5dae1;--ink:#1c2430;--soft:#667085;--bg:#f3f5f8;--on:#1d5fd1}
+*{box-sizing:border-box}body{margin:0;font:15px/1.4 -apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);height:100vh;display:flex;flex-direction:column}
+button,select,textarea{font:inherit;color:inherit}button{background:#fff;border:1px solid var(--line);border-radius:7px;padding:6px 11px;cursor:pointer}button:hover{border-color:var(--on)}
+button.on{background:var(--on);border-color:var(--on);color:#fff}button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #9dc1ff}
+header{display:flex;gap:10px;align-items:center;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);flex-wrap:wrap}
+header .sp{flex:1}select{padding:6px;border:1px solid var(--line);border-radius:7px;background:#fff;max-width:250px}
+#why{background:#fff7e0;border-bottom:1px solid #ecd9a0;padding:9px 14px}#why b.main{font-size:19px}#why .also{color:#6b5a1e}#fix{display:block!important;margin-top:5px}#why details{display:inline;color:var(--soft);font-size:13px}
+#acts{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin-top:8px}#acts .a{padding:7px 13px;font-weight:600}#acts b{font-size:15px}#mark{margin-top:6px;background:#e3f4e7;border:1px solid #a9d8b4;border-radius:6px;padding:5px 9px}
+#chips{margin-top:6px;display:flex;gap:5px;flex-wrap:wrap;align-items:center;font-size:13px}#chips button{padding:2px 9px;border-radius:14px}
+main{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px;min-height:0}.pane{background:#fff;border:1px solid var(--line);border-radius:8px;display:flex;flex-direction:column;min-height:0;min-width:0}
+.bar{display:flex;gap:7px;align-items:center;padding:7px 10px;border-bottom:1px solid var(--line);flex-wrap:wrap;font-size:14px}.bar .t{font-weight:600}.scroll{overflow:auto;flex:1;position:relative}
+#sheet{position:relative;width:100%}#sheet.big{width:190%}#sheet img{width:100%;display:block}.noboxes .box{display:none}
+.box{position:absolute;border:2px solid var(--c);cursor:pointer;background:transparent;padding:0;border-radius:2px}.box:hover{background:color-mix(in srgb,var(--c) 14%,transparent)}.box.sel{background:color-mix(in srgb,var(--c) 28%,transparent);box-shadow:0 0 0 2px var(--c)}
+.box i{position:absolute;left:-2px;top:-15px;background:var(--c);color:#fff;font:600 11px/14px -apple-system,sans-serif;padding:0 4px;border-radius:2px}
+.box.low i{left:auto;right:100%;top:-2px;font-size:9px;line-height:11px;padding:0 2px}
+#legend{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--soft)}#legend span::before{content:"";display:inline-block;width:10px;height:10px;background:var(--c);margin-right:4px;border-radius:2px}
+#doc{padding:14px 20px}#doc .it{border-left:4px solid var(--c);padding:3px 8px;margin:5px 0;cursor:pointer;border-radius:3px;overflow-wrap:anywhere}#doc .it:hover{background:#f4f7fc}#doc .it.sel{background:#fff0b8;outline:2px solid #e0b400}
+#doc .n{color:#fff;background:var(--c);font:600 11px/15px sans-serif;padding:0 4px;border-radius:2px;margin-right:7px}#doc h2,#doc h3{display:inline;font-size:1.12em;margin:0}#doc .inpic{margin-left:22px;color:#555}
+#doc table{border-collapse:collapse;width:100%;margin-top:5px;font-size:13px}#doc td,#doc th{border:1px solid #aaa;padding:4px 6px;text-align:left;vertical-align:top}#doc th{background:#f0f3f7}.pre{white-space:pre-wrap}
+iframe{border:0;width:100%;height:100%;display:block}.empty{padding:30px;color:var(--soft)}
+kbd{font:12px ui-monospace,monospace;opacity:.65;margin-left:5px}
+#note{flex:1;min-width:200px;height:40px;border:1px solid var(--line);border-radius:7px;padding:8px;resize:vertical}#msg{font-size:13px;color:var(--soft);min-width:70px}#msg.bad{color:#b42318;font-weight:600}
+#ins{flex:1;display:none;flex-direction:column;padding:12px 14px;gap:10px;min-height:0}#text{flex:1;width:100%;font:14px/1.5 ui-monospace,Menlo,monospace;padding:14px;border:1px solid var(--line);border-radius:8px;min-height:200px}
+#sug,.sug{background:#fff7e0;border:1px solid #ecd9a0;border-radius:8px;padding:10px 14px}#sug del{background:#fde2e0}#sug ins,.sug ins{background:#d9f5df;text-decoration:none}#sug p,.sug p{margin:5px 0}
+.ins #why,.ins main,.ins .rev{display:none!important}.ins #ins{display:flex}[hidden]{display:none!important}
+</style></head><body>
+<header><button id="tabP" class="on">Pages</button><button id="tabI">Instructions</button><button onclick="location.href='/results'">Results</button>
+<span class="rev"><select id="fCause" aria-label="Why hard"></select> <select id="fKind" aria-label="Kind of document"></select> <select id="fState" aria-label="Answered or not"><option value="">Show: all answers</option><option value="open">Show: no answer yet</option><option value="opus">Show: already sent to Opus</option><option value="keep">Show: draft is fine</option><option value="figure">Show: has a figure</option><option value="leave_out">Show: left out</option><option value="provider">Show: provider lists</option><option value="note">Show: with a note</option></select> <select id="fMark" aria-label="Marked by the code"><option value="">Show: all pages</option></select> <button id="clear" hidden>Clear filters</button></span>
+<span class="sp"></span><span class="rev" id="count"></span><button class="rev" id="prev">Previous<kbd>←</kbd></button><button class="rev" id="next">Next<kbd>→</kbd></button></header>
+<section id="why"><div><span>Why hard: </span><b class="main" id="cause"></b> <span class="also" id="also"></span> <details><summary>What the code found</summary><span id="code"></span></details></div><div id="mark" hidden></div>
+<div id="acts"><b>Your answer:</b><button class="a" data-a="opus">Send to Opus<kbd>1</kbd></button><button class="a" data-a="keep" title="The draft is the result. Opus does not read this page.">The draft is fine<kbd>5</kbd></button><button class="a" data-a="figure" title="Goes to Opus, with the extra step for charts.">Has a figure<kbd>4</kbd></button><button class="a" data-a="leave_out">Leave out<kbd>2</kbd></button><button class="a" data-a="provider">Provider list<kbd>3</kbd></button><textarea id="note" placeholder="Note (press N). Saved by itself." aria-label="Note"></textarea><span id="msg" role="status"></span></div>
+<details id="fix"><summary>Is "Why hard" wrong? Click the real cause</summary><div id="chips"></div></details></section>
+<main><div class="pane"><div class="bar"><span class="t">PDF page</span><button id="boxes" class="on">Docling's boxes<kbd>B</kbd></button><button id="zoom">Larger<kbd>Z</kbd></button><span id="legend"></span></div><div class="scroll" id="left"><div id="sheet"><img id="pic" alt="The PDF page"></div></div></div>
+<div class="pane"><div class="bar"><button id="vD" class="on">Docling's version</button><button id="vO">Our draft</button><kbd>D</kbd><button id="vOld" hidden>Old draft, before the fix</button><span id="vt" style="color:var(--soft);font-size:13px"></span></div><div class="scroll" id="right"><div id="doc"></div><iframe id="draft" sandbox title="Our draft" hidden></iframe></div></div></main>
+
+<section id="ins"><div class="bar" style="border:0;padding:0"><b>Instructions for Opus and the checker</b><select id="ver" aria-label="Version"></select><button id="save">Save as a new version</button><span id="imsg" role="status"></span></div>
+<div id="sug"><b>Suggested change for the checker</b>, because it missed the bars on your coverage page. It isn't in the text until you press the button.<p><del id="old"></del></p><p><ins id="new"></ins></p><button id="use">Put this change into the text</button></div>
+<div id="sug2" class="sug"><b>Suggested rule for Opus and the checker: arrows, colors and symbols as words</b>, from your note on the Nevada page. It isn't in the text until you press the button.<p><ins id="new2a"></ins></p><p><ins id="new2b"></ins></p><button id="use2">Put this rule into the text</button></div>
+<textarea id="text" aria-label="Instructions" spellcheck="false"></textarea></section>
+<script>
+const $=i=>document.getElementById(i),E=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+let P=[],L={},A={},list=[],at=0,view='docling',seq=0,noteTimer,saving=Promise.resolve()
+const COLORS={heading:'#c2410c',text:'#2563eb',list_item:'#0f766e',table:'#7c3aed',picture:'#be185d',caption:'#a16207',footer:'#64748b',other:'#334155'}
+const NAMES={heading:'Heading',text:'Text',list_item:'List item',table:'Table',picture:'Picture or chart',caption:'Caption or footnote',footer:'Header or footer',other:'Other'}
+const kind=l=>({title:'heading',section_header:'heading',text:'text',paragraph:'text',list_item:'list_item',table:'table',document_index:'table',picture:'picture',chart:'picture',caption:'caption',footnote:'caption',page_header:'footer',page_footer:'footer'})[l]||'other'
+const cur=()=>list[at],ans=p=>A[p.id]||{},main=p=>ans(p).why_hard&&ans(p).why_hard!='fine'?ans(p).why_hard:p.causes[0],dec=p=>ans(p).answer||(ans(p).why_hard=='fine'?'keep':null)
+const chart=p=>[ans(p).why_hard,...p.causes].some(c=>['amount','letters','colors','symbols'].includes(c))
+const SAY={opus:'Goes to Opus.',keep:'The draft is kept as the result. Opus skips this page.',figure:'Goes to Opus, with the extra step for charts.',leave_out:'Left out.',provider:'Handled with the provider lists.'}
+async function post(u,d){const r=await fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}),j=await r.json();if(!r.ok)throw Error(j.error||'not saved');return j}
+function opts(s,all,rows){const v=s.value;s.replaceChildren(new Option(all,''),...rows.map(([k,n,c])=>new Option(`${n} (${c})`,k)));s.value=v}
+function filters(){const n={},k={};for(const p of P){for(const c of new Set([main(p),...p.causes]))n[c]=(n[c]||0)+1;k[p.kind]=(k[p.kind]||0)+1}
+ opts($('fCause'),'All causes',Object.keys(L).filter(c=>n[c]).map(c=>[c,L[c][0],n[c]]).sort((a,b)=>b[2]-a[2]));{const f=P.filter(p=>p.fixed).length,o=P.filter(p=>p.fine).length;opts($('fMark'),'Show: all pages',[['fixed','Show: fixed by code',f],['fine','Show: probably fine',o],['rest','Show: neither',P.filter(p=>!p.fixed&&!p.fine).length]].filter(r=>r[2]))}
+ opts($('fKind'),'All documents',Object.entries(k).sort((a,b)=>b[1]-a[1]).map(([a,c])=>[a,a[0].toUpperCase()+a.slice(1),c]))}
+function apply(keep){const id=keep||cur()?.id,c=$('fCause').value,k=$('fKind').value,s=$('fState').value
+ list=P.filter(p=>(!c||main(p)==c||p.causes.includes(c))&&(!k||p.kind==k)&&(!s||(s=='open'?!dec(p):s=='note'?ans(p).note:dec(p)==s))&&(!$('fMark').value||($('fMark').value=='rest'?!p.fixed&&!p.fine:p[$('fMark').value])));$('clear').hidden=!(c||k||s||$('fMark').value);at=Math.max(0,list.findIndex(p=>p.id==id));show()}
+function state(){const p=cur(),n=P.filter(dec).length;$('count').textContent=`${list.length?at+1:0} of ${list.length} shown · ${n} of ${P.length} answered`
+ document.querySelectorAll('#acts .a').forEach(b=>b.classList.toggle('on',!!p&&dec(p)==b.dataset.a));$('acts').hidden=$('fix').hidden=!p;$('mark').hidden=!p||!p.fixed&&!p.fine&&!p.partly&&!chart(p);if(!p)return
+ if(p.partly)$('mark').textContent='The table is now fixed by code. The two line charts are not. Claude suggests "Has a figure" (4). This is not your answer until you press it.';else if(p.arrows)$('mark').textContent='Fixed by code, and the arrows and colors, where the page has them, are now written as words. Look at "Our draft". Claude suggests "The draft is fine" (5). This is not your answer until you press it.';else if(p.fixed)$('mark').textContent='Fixed by code: this label is about the old draft. The present draft passes all free checks, so it probably needs no Opus.';else if(p.fine)$('mark').textContent='Probably fine: only the check was mistaken, or a merged cell differs. Please look, then press 5 if you agree.';else if(chart(p))$('mark').textContent='If this page goes to Opus, it gets the extra step for charts, whether you press 1, 4 or nothing.'
+ if($('msg').className!='bad')$('msg').textContent=dec(p)?SAY[dec(p)]:'No answer yet'
+ const m=main(p),fixed=ans(p).why_hard&&m!=p.causes[0];$('cause').textContent=L[m][0];const o=p.causes.filter(c=>c!=m).map(c=>L[c][0]);$('also').textContent=(fixed?'(your correction) ':'')+(o.length?'Also: '+o.join(', ')+'. ':'')+L[m][1]
+ $('chips').replaceChildren(...Object.keys(L).filter(c=>c!='fine').map(c=>{const b=E('button',c==m?'on':'',L[c][0]);b.onclick=()=>put({cause:c==p.causes[0]?null:c});return b}))}
+async function show(){const p=cur(),my=++seq;state();const has=!!p;$('pic').hidden=!has;$('note').disabled=!has;document.querySelectorAll('.box').forEach(b=>b.remove());$('doc').replaceChildren();$('legend').replaceChildren()
+ if(!has){$('cause').textContent='No page fits these filters.';const b=E('button','','Clear filters');b.onclick=clearAll;$('also').replaceChildren(b);$('chips').replaceChildren();$('code').textContent='';$('draft').hidden=true;return}
+ $('note').value=ans(p).note||'';$('code').textContent=' '+p.code;$('left').scrollTop=$('right').scrollTop=0;$('vt').textContent=`${p.name}, page ${p.page}`
+ const q=encodeURIComponent(p.id);$('pic').src='/picture?id='+q;$('vOld').hidden=!p.fixed&&!p.partly;if($('vOld').hidden&&view=='old')view='opus';side()
+ const nx=list[at+1];if(nx)new Image().src='/picture?id='+encodeURIComponent(nx.id)
+ let d;try{d=await(await fetch('/docling?id='+q)).json()}catch{d={error:'could not be loaded'}}if(my!=seq)return
+ if(d.missing||d.error||!d.items.length){$('doc').append(E('div','empty',d.missing?"Docling hasn't read this page yet. Come back in a few minutes, or look at our draft.":d.error?"Docling failed on this page: "+d.error:'Docling found nothing on this page.'));return}
+ const used=new Set();d.items.forEach((t,i)=>{const k=kind(t.label),c=COLORS[k];used.add(k)
+  const b=E('button','box'+(t.box[3]-t.box[1]<.022?' low':''));b.style.cssText=`--c:${c};left:${t.box[0]*100}%;top:${t.box[1]*100}%;width:${(t.box[2]-t.box[0])*100}%;height:${(t.box[3]-t.box[1])*100}%`;b.append(E('i','',i+1));b.title=NAMES[k];b.tabIndex=-1;b.onclick=()=>pick(i,1);$('sheet').append(b)
+  const r=E('div','it'+(t.in_picture?' inpic':''));r.style.setProperty('--c',c);r.append(E('span','n',i+1))
+  if(k=='heading')r.append(E('h2','',t.text));else if(k=='table'){r.append(E('small','',t.text||'Table'));const g=E('table');let tr,last=-1;for(const x of [...t.cells].sort((a,b)=>a.r-b.r||a.c-b.c)){while(last<x.r){tr=E('tr');g.append(tr);last++}const e=E(x.head?'th':'td','',x.text);e.colSpan=x.cs;e.rowSpan=x.rs;tr.append(e)}r.append(g)}
+  else if(k=='picture')r.append(E('em','','Picture or chart'+(t.text?': '+t.text:'')));else r.append(E('span','pre',(k=='list_item'?(t.marker||'•')+' ':'')+t.text))
+  r.onclick=()=>pick(i,0);$('doc').append(r)})
+ $('legend').replaceChildren(...[...used].map(k=>{const s=E('span','',NAMES[k]);s.style.setProperty('--c',COLORS[k]);return s}))}
+function pick(i,fromBox){if(fromBox&&view!='docling'){view='docling';side()}const b=[...document.querySelectorAll('.box')],r=[...document.querySelectorAll('#doc .it')];b.forEach((e,j)=>e.classList.toggle('sel',j==i));r.forEach((e,j)=>e.classList.toggle('sel',j==i));(fromBox?r:b)[i].scrollIntoView({block:'center',behavior:'smooth'})}
+function side(){const d=view=='docling';$('vD').classList.toggle('on',d);$('vO').classList.toggle('on',!d);$('doc').hidden=!d;$('draft').hidden=d;$('vOld').classList.toggle('on',view=='old');$('vO').classList.toggle('on',view=='opus');const p=cur(),u='/draft?id='+encodeURIComponent(p?.id||'')+(view=='old'?'&old=1':'');if(p&&$('draft').getAttribute('src')!=u)$('draft').src=u}
+function put(ch,p=cur()){if(!p)return Promise.resolve();const o=ans(p),d={id:p.id,answer:o.answer||null,cause:o.why_hard||null,note:o.note||'',...ch};A[p.id]={...o,answer:d.answer,why_hard:d.cause,note:d.note};state()
+ saving=saving.then(()=>post('/answer',d)).then(()=>{$('msg').className='';if(cur()==p)$('msg').textContent='Saved. '+(dec(p)?SAY[dec(p)]:'No answer yet.')},e=>{$('msg').className='bad';$('msg').textContent='Not saved: '+e.message+'. Is the server running?'});return saving}
+function flush(){clearTimeout(noteTimer);const p=cur();if(p&&$('note').value.trim()!=(ans(p).note||''))put({note:$('note').value.trim()},p)}
+function answer(a){flush();const p=cur();if(!p)return;const off=dec(p)==a,ch={answer:off?null:a};if(ans(p).why_hard=='fine')ch.cause=null;put(ch);if(off)return;if($('fState').value=='open'){const nx=list[at+1]||list[at-1];apply(nx?.id)}else if(at<list.length-1){at++;show()}}
+function go(n){flush();const t=at+n;if(t>=0&&t<list.length){at=t;show()}}
+document.querySelectorAll('#acts .a').forEach(b=>b.onclick=()=>{answer(b.dataset.a);b.blur()});$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1)
+$('note').oninput=()=>{clearTimeout(noteTimer);noteTimer=setTimeout(flush,700)};$('note').onblur=flush
+const clearAll=()=>{flush();for(const f of['fCause','fKind','fState','fMark'])$(f).value='';apply()};$('clear').onclick=clearAll
+for(const f of['fCause','fKind','fState','fMark'])$(f).onchange=()=>{flush();apply();$(f).blur()}
+$('vD').onclick=()=>{view='docling';side()};$('vO').onclick=()=>{view='opus';side()};$('vOld').onclick=()=>{view='old';side()}
+const boxes=()=>{const off=$('sheet').classList.toggle('noboxes');$('boxes').classList.toggle('on',!off)},zoom=()=>{const b=$('sheet').classList.toggle('big');$('zoom').classList.toggle('on',b);if(b&&cur())$('pic').src='/picture?big=1&id='+encodeURIComponent(cur().id)}
+$('boxes').onclick=boxes;$('zoom').onclick=zoom
+addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey||document.body.classList.contains('ins'))return;if(e.target.matches('textarea,select')){if(e.key=='Escape')e.target.blur();return}
+ const k=e.key.toLowerCase(),f={1:()=>answer('opus'),2:()=>answer('leave_out'),3:()=>answer('provider'),4:()=>answer('figure'),5:()=>answer('keep'),arrowleft:()=>go(-1),arrowright:()=>go(1),b:boxes,z:zoom,d:()=>{view=view=='docling'?'opus':'docling';side()},n:()=>$('note').focus()}[k];if(f){e.preventDefault();f()}})
+// instructions
+let base='',V=1
+const NEW="> Not errors: fonts, exact shades, spacing, line breaks, bullet shapes, logos, photos, barcodes, words that are only part of a logo or photo, and the page number or running header standing in \\<footer>. The PDF's own spelling mistakes are not errors.\n>\n> Always an error, and serious: a color, bar, line, arrow or symbol carries meaning (which months a bar covers, which legend entry a color stands for, yes or no by a check mark) and the HTML doesn't say it. An empty \\<figure> box is an error if the printed figure says something."
+const READ='> - Arrows, colors and symbols that carry meaning are written as words, with the direction, and with good or bad if the color shows it. For example, a green down arrow with 45% becomes "decreased 45% (green: better)", and a red down arrow with 10% becomes "decreased 10% (red: worse)".'
+const CHECK="> A printed arrow, color or symbol that carries meaning must stand in the HTML as words, with the right direction, and with good or bad if the color shows it. If it is missing or wrong, answer \"wrong\" for complete, and it is always serious. Such words are not invented words."
+const AFTER='> - A contents list is a list with one item an entry',BEFORE='> Return only JSON, at most 12 issues'
+const has2=t=>t.includes(READ)&&t.includes(CHECK),can2=t=>t.split('\n').some(l=>l.startsWith(AFTER))&&t.split('\n').some(l=>l.startsWith(BEFORE))
+const find=()=>$('text').value.split('\n').find(l=>l.startsWith('> Not errors: fonts, colors,'))
+const dirty=()=>$('text').value!=base
+function sug(){const t=$('text').value;$('sug2').hidden=has2(t)||!can2(t);$('new2a').textContent='For Opus: '+READ.slice(4);$('new2b').textContent='For the checker: '+CHECK.slice(2);const o=find();$('sug').hidden=!o;if(o){$('old').textContent=o.slice(2);$('new').textContent=NEW.split('\n').map(l=>l.replace(/^> ?/,'')).filter(Boolean).join(' ')}}
+async function load(v){const d=await(await fetch('/instructions'+(v?'?v='+v:''))).json();V=d.v;base=d.text;$('text').value=d.text;$('ver').replaceChildren(...d.versions.map(x=>new Option(x==1?'Version 1 (original)':'Version '+x,x)));$('ver').value=V;$('imsg').textContent='';sug()}
+$('use').onclick=()=>{const o=find();if(o){$('text').value=$('text').value.replace(o,()=>NEW);sug();$('imsg').textContent='The change is in the text. Press Save to keep it.'}}
+$('use2').onclick=()=>{const l=$('text').value.split('\n');if(!l.includes(READ))l.splice(l.findIndex(x=>x.startsWith(AFTER)),0,READ);if(!l.includes(CHECK))l.splice(l.findIndex(x=>x.startsWith(BEFORE)),0,CHECK,'>');$('text').value=l.join('\n');sug();$('imsg').textContent='The rule is in the text. Press Save to keep it.'}
+$('text').oninput=()=>{$('imsg').textContent=dirty()?'Not saved yet':'';sug()}
+$('ver').onchange=()=>{if(dirty()&&!confirm('Your changes are not saved. Leave them?')){$('ver').value=V;return}load($('ver').value)}
+$('save').onclick=async()=>{try{const d=await post('/instructions',{text:$('text').value});await load(d.v);$('imsg').textContent='Saved as version '+d.v+': '+d.path}catch(e){$('imsg').textContent=e.message}}
+$('tabI').onclick=()=>{flush();document.body.classList.add('ins');$('tabI').className='on';$('tabP').className='';if(!base)load()};$('tabP').onclick=()=>{document.body.classList.remove('ins');$('tabP').className='on';$('tabI').className=''}
+addEventListener('beforeunload',e=>{flush();if(base&&dirty())e.preventDefault()})
+fetch('/pages').then(r=>r.json()).then(d=>{P=d.pages;L=d.labels;A=d.answers;filters();list=P;const i=P.findIndex(p=>!dec(p));at=Math.max(0,i);show()}).catch(()=>{$('cause').textContent='The server is not running.'})
+</script></body></html>

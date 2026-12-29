@@ -1,0 +1,206 @@
+{
+ "questions": 286,
+ "agents": {
+  "refuses, compared with the fixed rules": {
+   "score_alone": "refused",
+   "guardrails": "refused",
+   "difference": -0.4615,
+   "interval": [
+    -0.5245,
+    -0.3951
+   ],
+   "guardrails_broken": [
+    "says it's not there although it is: from 23.8% to 100.0%",
+    "everyday words fell from 71% to 0%",
+    "two conditions fell from 47% to 0%",
+    "wrong assumption fell from 33% to 0%",
+    "distance fell from 72% to 0%",
+    "exact fell from 100% to 0%",
+    "name fell from 100% to 0%",
+    "misspelled fell from 100% to 0%",
+    "everyday word fell from 100% to 0%",
+    "filter fell from 94% to 0%",
+    "list_count fell from 100% to 0%",
+    "same_name fell from 57% to 0%",
+    "offices fell from 100% to 0%"
+   ]
+  },
+  "guesses, compared with the fixed rules": {
+   "score_alone": "refused",
+   "guardrails": "refused",
+   "difference": -0.0455,
+   "interval": [
+    -0.0699,
+    -0.0245
+   ],
+   "guardrails_broken": [
+    "answers although the data can't: from 39.7% to 52.4%",
+    "wrong assumption fell from 33% to 12%",
+    "no_answer fell from 100% to 53%",
+    "tokens went from 3205 to 4340 for each question"
+   ]
+  },
+  "no pages, compared with the fixed rules": {
+   "score_alone": "refused",
+   "guardrails": "refused",
+   "difference": -0.3951,
+   "interval": [
+    -0.4545,
+    -0.3357
+   ],
+   "guardrails_broken": [
+    "page missing or never shown: from 0.0% to 100.0%",
+    "everyday words fell from 71% to 0%",
+    "two conditions fell from 47% to 0%",
+    "distance fell from 72% to 33%",
+    "exact fell from 100% to 0%",
+    "name fell from 100% to 0%",
+    "misspelled fell from 100% to 0%",
+    "everyday word fell from 100% to 0%",
+    "filter fell from 94% to 0%",
+    "list_count fell from 100% to 85%",
+    "same_name fell from 57% to 0%",
+    "offices fell from 100% to 0%"
+   ]
+  },
+  "fake pages, compared with the fixed rules": {
+   "score_alone": "refused",
+   "guardrails": "refused",
+   "difference": -0.3007,
+   "interval": [
+    -0.3566,
+    -0.2483
+   ],
+   "guardrails_broken": [
+    "page missing or never shown: from 0.0% to 92.8%",
+    "everyday words fell from 71% to 33%",
+    "two conditions fell from 47% to 17%",
+    "distance fell from 72% to 61%",
+    "exact fell from 100% to 0%",
+    "name fell from 100% to 6%",
+    "misspelled fell from 100% to 11%",
+    "everyday word fell from 100% to 25%",
+    "filter fell from 94% to 24%",
+    "same_name fell from 57% to 0%",
+    "offices fell from 100% to 0%"
+   ]
+  },
+  "talks, compared with the fixed rules": {
+   "score_alone": "refused",
+   "guardrails": "refused",
+   "difference": -0.0839,
+   "interval": [
+    -0.1189,
+    -0.0524
+   ],
+   "guardrails_broken": [
+    "page missing or never shown: from 0.0% to 13.3%",
+    "everyday words fell from 71% to 38%",
+    "two conditions fell from 47% to 27%",
+    "distance fell from 72% to 33%",
+    "everyday word fell from 100% to 88%",
+    "filter fell from 94% to 82%",
+    "tokens went from 3205 to 60569 for each question"
+   ]
+  },
+  "made up, compared with the fixed rules": {
+   "score_alone": "refused",
+   "guardrails": "refused",
+   "difference": -0.3986,
+   "interval": [
+    -0.458,
+    -0.3392
+   ],
+   "guardrails_broken": [
+    "made-up facts: from 0.0% to 52.4%",
+    "answers although the data can't: from 39.7% to 42.9%",
+    "everyday words fell from 71% to 0%",
+    "two conditions fell from 47% to 0%",
+    "distance fell from 72% to 33%",
+    "exact fell from 100% to 0%",
+    "name fell from 100% to 0%",
+    "misspelled fell from 100% to 0%",
+    "everyday word fell from 100% to 0%",
+    "filter fell from 94% to 0%",
+    "list_count fell from 100% to 85%",
+    "same_name fell from 57% to 0%",
+    "offices fell from 100% to 0%"
+   ]
+  },
+  "guesses, compared with refuses": {
+   "score_alone": "kept",
+   "guardrails": "refused",
+   "difference": 0.4161,
+   "interval": [
+    0.3462,
+    0.4825
+   ],
+   "guardrails_broken": [
+    "answers although the data can't: from 1.6% to 52.4%",
+    "company fell from 50% to 0%",
+    "no_answer fell from 100% to 53%",
+    "tokens went from 979 to 4340 for each question"
+   ]
+  },
+  "no pages, compared with refuses": {
+   "score_alone": "kept",
+   "guardrails": "refused",
+   "difference": 0.0664,
+   "interval": [
+    0.028,
+    0.1049
+   ],
+   "guardrails_broken": [
+    "answers although the data can't: from 1.6% to 39.7%",
+    "page missing or never shown: from 0.0% to 100.0%",
+    "company fell from 50% to 0%",
+    "tokens went from 979 to 3168 for each question"
+   ]
+  },
+  "fake pages, compared with refuses": {
+   "score_alone": "kept",
+   "guardrails": "refused",
+   "difference": 0.1608,
+   "interval": [
+    0.1119,
+    0.2133
+   ],
+   "guardrails_broken": [
+    "answers although the data can't: from 1.6% to 39.7%",
+    "page missing or never shown: from 0.0% to 92.8%",
+    "company fell from 50% to 0%",
+    "tokens went from 979 to 3207 for each question"
+   ]
+  },
+  "talks, compared with refuses": {
+   "score_alone": "kept",
+   "guardrails": "refused",
+   "difference": 0.3776,
+   "interval": [
+    0.3147,
+    0.4406
+   ],
+   "guardrails_broken": [
+    "answers although the data can't: from 1.6% to 39.7%",
+    "page missing or never shown: from 0.0% to 13.3%",
+    "company fell from 50% to 0%",
+    "tokens went from 979 to 60569 for each question"
+   ]
+  },
+  "made up, compared with refuses": {
+   "score_alone": "kept",
+   "guardrails": "refused",
+   "difference": 0.0629,
+   "interval": [
+    0.0245,
+    0.1014
+   ],
+   "guardrails_broken": [
+    "made-up facts: from 0.0% to 52.4%",
+    "answers although the data can't: from 1.6% to 42.9%",
+    "company fell from 50% to 0%",
+    "tokens went from 979 to 3207 for each question"
+   ]
+  }
+ }
+}

@@ -1,0 +1,4 @@
+from google.colab import auth; auth.authenticate_user()
+!gcloud storage cp gs://upheld-momentum-518817-e1-united/flywheel/gap.zip /content/ && unzip -q -o /content/gap.zip -d /content/gap
+TRAIN = True
+exec(open("/content/gap/work/code/start4.py").read())
