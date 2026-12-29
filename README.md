@@ -8,6 +8,17 @@ Reads public UnitedHealthcare PDFs and turns them into data that can be checked.
 
 The full list, with addresses and start commands, is in [start_page/README.md](start_page/README.md).
 
+## Get the PDFs
+
+The 6,747 files from www.uhc.com (19 GB) are public: [united-pdfs, release v1](https://github.com/dougc333/united-pdfs/releases/tag/v1). They are one tar file cut into 10 parts. Download all of them and unpack in this folder, with about 40 GB free:
+
+```bash
+gh release download v1 --repo dougc333/united-pdfs --pattern 'pdfs.tar.part-*'
+cat pdfs.tar.part-* | tar xf -
+```
+
+This creates `pdfs/www.uhc.com`. PDFs from other sites are not included. The documents belong to their publishers.
+
 ## Provider search agent
 
 Ask for a provider and watch each step. Then the Evals and Hill climbing tabs. In the chat, fixed rules stand in for a model.
