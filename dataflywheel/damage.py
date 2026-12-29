@@ -7,10 +7,10 @@ import copy, random, re
 KINDS = {"table": .58, "both": .12, "words": .08, "garbled": .14, "scan": .08}
 
 
-def tables(blocks, rng):
-    """One to three of the mistakes that the code's tables have on hard pages."""
+def tables(blocks, rng, steps=(1, 2, 2, 3)):
+    """One to three (round 2: three to five) of the mistakes that the code's tables have on hard pages."""
     blocks = copy.deepcopy(blocks); done = []
-    for _ in range(rng.choice((1, 2, 2, 3))):
+    for _ in range(rng.choice(steps)):
         i = rng.choice([i for i, b in enumerate(blocks) if b["type"] == "table"] or [-1])
         if i < 0: break
         t = blocks[i]; rows = t["rows"]; n, m = len(rows), len(rows[0]); join = lambda a, b: " ".join(x for x in (a, b) if x and x not in ("<<", "^^"))
@@ -39,14 +39,14 @@ def change(blocks, f):
     return [{**b, "rows": [[c if c in ("<<", "^^") else f(c) for c in r] for r in b["rows"]]} if b["type"] == "table" else {**b, "text": f(b.get("text") or "")} for b in blocks]
 
 
-def spoil(key, stored, blocks):
-    """(kind, stored words, draft) for one page. The same page is always spoiled the same way."""
+def spoil(key, stored, blocks, steps=(1, 2, 2, 3)):
+    """(kind, stored words, draft) for one page. The same page is always spoiled the same way (in round 1 not for garbled letters: the words that were hit are only in rounds.zip)."""
     rng = random.Random("flywheel " + key); has = any(b["type"] == "table" for b in blocks)
     kinds = {k: v for k, v in KINDS.items() if has or k not in ("table", "both")}
     kind = rng.choices(list(kinds), kinds.values())[0]; draft = copy.deepcopy(blocks)
     if kind in ("table", "both"):
         for _ in range(20):
-            draft, done = tables(blocks, rng)
+            draft, done = tables(blocks, rng, steps)
             if done: break
     if kind in ("words", "both"):
         words = stored.split(); gone = set()
@@ -57,7 +57,7 @@ def spoil(key, stored, blocks):
         draft = change(draft, lambda t: " ".join(w + " " + w if w == twice else w for w in t.split() if w not in gone))
     if kind == "garbled":  # a font without a letter table: each letter is some other sign, always the same one
         letters = [chr(c) for c in range(33, 127)]; to = [chr(0xE000 + c) for c in range(33, 127)] if rng.random() < .5 else ["\ufffd"] * 94
-        table = str.maketrans(dict(zip(letters, to))); share = rng.choice((.3, .6, 1)); hit = {w for w in set(stored.split()) if rng.random() < share}
+        table = str.maketrans(dict(zip(letters, to))); share = rng.choice((.3, .6, 1)); hit = {w for w in sorted(set(stored.split())) if rng.random() < share}
         f = lambda t: "\n".join(" ".join(w.translate(table) if w in hit else w for w in l.split()) for l in t.split("\n"))
         stored, draft = f(stored), change(draft, f)
     if kind == "scan": stored, draft = "", []

@@ -1,0 +1,139 @@
+{
+ "data": "index-e500494281",
+ "queries": 86,
+ "with a right provider": 75,
+ "questions": 60,
+ "versions": {
+  "plain BM25": {
+   "right": 68,
+   "of": 75,
+   "against kept": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "gained": [],
+   "lost": []
+  },
+  "kept: numbers and filler words": {
+   "right": 68,
+   "of": 75,
+   "against kept": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "gained": [],
+   "lost": []
+  },
+  "old, as in the second pass (words in the index)": {
+   "right": 56,
+   "of": 75,
+   "against kept": [
+    -0.16,
+    -0.244,
+    -0.074
+   ],
+   "gained": [],
+   "lost": [
+    "mental health counselor psychotherapy Plattsmouth NE",
+    "gynecologic oncology Long Beach CA Spanish spoken by provider",
+    "pediatric speech pathology Dunn NC Spanish spoken by provider",
+    "family practice Sanger CA Spanish spoken by provider",
+    "Lynn Uchizono Chico CA",
+    "Ariel Shuchleib Cung San Jose CA",
+    "Michael Valan San Francisco CA urology",
+    "prosthetics orthotics supplier Florida FL",
+    "orthopedic surgery Hays KS",
+    "Ariel Shuchleib Cung San Jose",
+    "Michael Valan urology San Francisco CA",
+    "neuro-oncology San Francisco"
+   ]
+  },
+  "old, with the word list": {
+   "right": 58,
+   "of": 75,
+   "against kept": [
+    -0.133,
+    -0.209,
+    -0.061
+   ],
+   "gained": [],
+   "lost": [
+    "mental health counselor psychotherapy Plattsmouth NE",
+    "gynecologic oncology Long Beach CA Spanish spoken by provider",
+    "pediatric speech pathology Dunn NC Spanish spoken by provider",
+    "family practice Sanger CA Spanish spoken by provider",
+    "Lynn Uchizono Chico CA",
+    "Michael Valan San Francisco CA urology",
+    "prosthetics orthotics supplier Florida FL",
+    "orthopedic surgery Hays KS",
+    "Michael Valan urology San Francisco CA",
+    "neuro-oncology San Francisco"
+   ]
+  },
+  "kept + every word first": {
+   "right": 61,
+   "of": 75,
+   "against kept": [
+    -0.093,
+    -0.16,
+    -0.029
+   ],
+   "gained": [],
+   "lost": [
+    "mental health counselor psychotherapy Plattsmouth NE",
+    "Lynn Uchizono Chico CA",
+    "Michael Valan San Francisco CA urology",
+    "prosthetics orthotics supplier Florida FL",
+    "orthopedic surgery Hays KS",
+    "Michael Valan urology San Francisco CA",
+    "neuro-oncology San Francisco"
+   ]
+  },
+  "kept + spelling": {
+   "right": 68,
+   "of": 75,
+   "against kept": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "gained": [],
+   "lost": []
+  },
+  "kept + spelling of unknown words": {
+   "right": 68,
+   "of": 75,
+   "against kept": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "gained": [],
+   "lost": []
+  },
+  "kept + state names": {
+   "right": 68,
+   "of": 75,
+   "against kept": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "gained": [],
+   "lost": []
+  },
+  "kept + word list": {
+   "right": 68,
+   "of": 75,
+   "against kept": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "gained": [],
+   "lost": []
+  }
+ }
+}

@@ -5,17 +5,30 @@ lives here so `united/pipelines/*.py` remain 100% pure and stateless.
 """
 from __future__ import annotations
 
+from html.parser import HTMLParser
 import json
 from pathlib import Path
 import sqlite3
 
 import pymupdf
 
-from united.types import DoclingTable, PageData, PageFeatures, WordBox
+from united.tokenizer import content_hash
+from united.types import ChunkRecord, DoclingTable, PageData, PageFeatures, WordBox
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 CORPUS_DB = REPO_ROOT / "rsi" / "data" / "corpus.db"
 DOCLING_DIR = REPO_ROOT / "table-extraction" / "docling"
+
+
+class _PlainTableText(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.parts: list[str] = []
+
+    def handle_data(self, data: str) -> None:
+        s = data.strip()
+        if s:
+            self.parts.append(s)
 
 
 def resolve_rel_path(pdf_arg: str) -> str:
@@ -64,7 +77,6 @@ def load_page_features(rel_path: str, page_num: int) -> PageFeatures:
         finally:
             con.close()
 
-    # Fallback: measure directly from PDF if not in corpus.db
     pdata = load_page_data(rel_path, page_num)
     return PageFeatures(
         rel_path=rel_path,
@@ -74,6 +86,38 @@ def load_page_features(rel_path: str, page_num: int) -> PageFeatures:
         height=pdata["height"],
         word_count=len(pdata["words"]),
     )
+
+
+def load_all_page_features(rel_path: str) -> list[PageFeatures]:
+    """Load Stage 1 geometry features for every page of `rel_path` in page order."""
+    if CORPUS_DB.is_file():
+        con = sqlite3.connect(f"file:{CORPUS_DB}?mode=ro", uri=True)
+        con.row_factory = sqlite3.Row
+        try:
+            rows = con.execute(
+                """
+                SELECT d.rel_path, o.page_num, o.kind,
+                       c.width, c.height, c.rotation, c.word_count, c.num_count, c.widget_count,
+                       c.img_count, c.img_ratio, c.geha_img_count, c.cdrawings, c.is_vector_bomb,
+                       c.n_rect, c.n_hlines, c.n_curve, c.n_fills, c.draw_frac,
+                       c.aligned_table_rows, c.col_peaks, c.form_cue, c.caption_cue
+                FROM documents d
+                JOIN page_occurrences o ON o.doc_id = d.doc_id
+                LEFT JOIN canonical_pages c ON c.dedup_key = o.dedup_key
+                WHERE d.rel_path = ?
+                ORDER BY o.page_num
+                """,
+                (rel_path,),
+            ).fetchall()
+            if rows:
+                return [PageFeatures(**{k: r[k] for k in r.keys() if r[k] is not None}) for r in rows]
+        finally:
+            con.close()
+
+    full = REPO_ROOT / rel_path
+    with pymupdf.open(str(full)) as doc:
+        n_pages = len(doc)
+    return [load_page_features(rel_path, p) for p in range(1, n_pages + 1)]
 
 
 def load_page_data(rel_path: str, page_num: int, *, render_dpi: int = 0) -> PageData:
@@ -101,6 +145,27 @@ def load_page_data(rel_path: str, page_num: int, *, render_dpi: int = 0) -> Page
             "words": words,
             "png_bytes": png_bytes,
         }
+
+
+def crop_page_region(
+    rel_path: str,
+    page_num: int,
+    bbox: tuple[float, float, float, float] | None = None,
+    *,
+    dpi: int = 180,
+) -> tuple[bytes, list[str]]:
+    """Render a cropped chart region PNG + extract annotated numeric/percentage tokens inside that bbox."""
+    full = REPO_ROOT / rel_path
+    with pymupdf.open(str(full)) as doc:
+        page = doc[page_num - 1]
+        clip = pymupdf.Rect(*bbox) if bbox is not None else page.rect
+        png_bytes = page.get_pixmap(dpi=dpi, clip=clip, alpha=False).tobytes("png")
+        tokens: list[str] = []
+        for w in page.get_text("words", clip=clip):
+            tok = str(w[4]).strip(" ,.;:()[]")
+            if tok and any(ch.isdigit() for ch in tok) and tok not in tokens:
+                tokens.append(tok)
+        return png_bytes, tokens
 
 
 def load_precomputed_docling_tables(page: PageData) -> list[DoclingTable]:
@@ -152,3 +217,44 @@ def load_precomputed_docling_tables(page: PageData) -> list[DoclingTable]:
             }
         )
     return out
+
+
+def load_precomputed_table_chunks(limit_runs: int = 400) -> list[ChunkRecord]:
+    """Load precomputed Docling tables across the corpus as `ChunkRecord`s for BM25 indexing ($0)."""
+    if not DOCLING_DIR.is_dir():
+        return []
+    chunks: list[ChunkRecord] = []
+    run_dirs = sorted(p.parent for p in DOCLING_DIR.glob("*/*/tables.json"))
+    if limit_runs > 0:
+        run_dirs = run_dirs[:limit_runs]
+
+    for rdir in run_dirs:
+        try:
+            tmeta = json.loads((rdir / "tables.json").read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        source = str(tmeta.get("source") or rdir.name)
+        for hf in sorted(rdir.glob("p*-t*.html")):
+            raw_html = hf.read_text(encoding="utf-8", errors="replace")
+            parser = _PlainTableText()
+            parser.feed(raw_html)
+            txt = " ".join(parser.parts)
+            if not txt:
+                continue
+            pnum = 1
+            if hf.stem.startswith("p") and "-t" in hf.stem:
+                try:
+                    pnum = int(hf.stem[1 : hf.stem.index("-t")])
+                except ValueError:
+                    pnum = 1
+            chunks.append(
+                {
+                    "chunk_hash": content_hash(txt, prefix="t:"),
+                    "kind": "table",
+                    "text": txt,
+                    "html": raw_html,
+                    "doc_ids": [source],
+                    "page_num": pnum,
+                }
+            )
+    return chunks

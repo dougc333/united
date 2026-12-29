@@ -1,4 +1,4 @@
-"""Data that crosses adapters.py. The agent types (ToolSpec, ToolResult, AgentConfig) come with the agent."""
+"""Data that crosses adapters.py. The agent types (ToolSpec, ToolResult, AgentConfig) come with the agent, step 3 of design.md."""
 from __future__ import annotations
 
 from typing import Literal, TypedDict

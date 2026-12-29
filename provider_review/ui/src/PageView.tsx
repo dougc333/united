@@ -313,6 +313,12 @@ function Pdf({ doc, page, data, selected, select, zoom, setZoom }: { doc: number
   );
 }
 
+/** Which reading of the PDF the page shows. */
+const VERSION = ({ version: v }: PageData) => {
+  const when = new Date(v.at * 1000).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+  return v.final ? `Final data (${v.run}), read ${when}.` : `Earlier data (${v.run}), read ${when}. ${v.why === "test" ? "Test pages stay as you checked them." : !v.why ? "This document was read only once." : "Kept because you answered this page on it; the final data reads it differently."}`;
+};
+
 function Facts({ data, selected, select, nextFailing }: { data: PageData; selected: Selected; select: (s: Selected) => void; nextFailing: () => void }) {
   const bad = data.rows.filter((r) => r.problems.length), fails = bad.length;
   const at = selected?.type === "entry" ? bad.findIndex((r) => r.key === selected.id) : -1;
@@ -330,6 +336,7 @@ function Facts({ data, selected, select, nextFailing }: { data: PageData; select
         {data.read && data.kind === "other" && !data.rows.length && ". The reader did not recognize a provider list here."}
       </p>
       {left && <p className="quiet small">{left}</p>}
+      {data.read && <p className="quiet small">{VERSION(data)}</p>}
       {data.lost.length > 0 && <p className="lost-list"><b>Read, but not part of any entry:</b> {data.lost.join(" / ")}</p>}
       {groups.map(([k, ms]) => (
         <div key={k} className="lost-list">
@@ -392,6 +399,7 @@ const Item = memo(function Item({ r, on, marks, mark, select, blind, noNpi, noSp
       <dl>
         {MAIN.filter(([k]) => !(k === "npi" && noNpi) && !(k === "specialty" && noSpecialty)).map(([k, name]) => field(k, name, String(r[k])))}
         {MORE.filter(([k]) => r[k]).map(([k, name]) => field(k, name, String(r[k])))}
+        {r.meanings.length > 0 && field("meanings", "Footnotes", r.meanings.map(([c, m, where]) => `${c}: ${where === "none" ? "no meaning printed" : m}${where === "facing" ? " (printed on the facing page)" : ""}`).join("\n"))}
         {Object.entries(r.fields).filter(([, v]) => v).map(([k, v]) => field(k, words(k), v))}
       </dl>
     </article>

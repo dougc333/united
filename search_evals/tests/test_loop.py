@@ -59,7 +59,42 @@ def loop(tmp_path, monkeypatch):
     questions = {f"q{i}": "a" for i in range(40)}
     monkeypatch.setattr(m, "score", lambda s: ({q: float(s["drop_filler"] or int(q[1:]) < 10) for q in questions}, questions))
     m.CONFIG.write_text(json.dumps({"run": None, "settings": {}}))
+    monkeypatch.setattr(m, "CLOSED", ())
     return m
+
+
+def test_changes_are_no_longer_kept_on_the_small_set():
+    import loop as m
+    for what in ("try", "pair", "simpler", "baseline"):
+        with pytest.raises(Refused, match="too few"):
+            m.main([what, "near_spellings=5", "a little better"])
+
+
+@pytest.fixture
+def big(monkeypatch):
+    """A made-up large set: 2 kinds, 2 groups of 8 states, 5 questions each."""
+    from provider_search.evals import big as m
+    qs = {f"{form}, {side}: {kind}": [{"id": f"{side}-{kind}-{st}-{i}", "state": f"{side}{st}", "type": kind} for st in range(8) for i in range(5)] for form in m.FORMS for side in m.SIDES for kind in ("name", "field")}
+    for f in (m.states, m.kinds):
+        f.cache_clear()
+    monkeypatch.setattr(m, "batches", lambda: qs)
+    yield m
+    for f in (m.states, m.kinds):
+        f.cache_clear()
+
+
+def test_a_change_must_also_gain_in_the_untouched_states(big):
+    ids = {i: 0.5 for s in big.SIDES for i in big.ids_of(s)}
+    old = {f: dict(ids) for f in big.FORMS}
+
+    def new(better=(), worse=()):
+        return {f: {i: 0.5 + 0.5 * any(f == a and i.startswith(b) for a, b in better) - 0.5 * any(f == a and i.startswith(b) for a, b in worse) for i in ids} for f in big.FORMS}
+    both = [("asked", "tune"), ("asked", "check")]
+    assert big.compare(old, new(both))["stays"]
+    assert not big.compare(old, new([("asked", "tune")]))["stays"]                                             # only where it was tuned
+    assert not big.compare(old, new([("asked", "tune"), ("keywords", "check")]))["stays"]                      # not both in one form
+    assert not big.compare(old, new(both, [("keywords", "check-name")]))["stays"]                              # breaks a kind in the other form
+    assert not big.compare(old, old)["stays"]
 
 
 def test_one_change_at_a_time(loop):

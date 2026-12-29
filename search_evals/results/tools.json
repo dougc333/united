@@ -1,0 +1,27 @@
+{
+ "data": "index-e500494281",
+ "distance, tune": {
+  "cases": 500,
+  "filter right": 500,
+  "right ones among the first 10 of the search": 0.807,
+  "search shows the whole list": 0.142
+ },
+ "distance, check": {
+  "cases": 500,
+  "filter right": 500,
+  "right ones among the first 10 of the search": 0.83,
+  "search shows the whole list": 0.178
+ },
+ "language, tune": {
+  "cases": 500,
+  "filter right": 500,
+  "right ones among the first 10 of the search": 0.911,
+  "search shows the whole list": 0.6
+ },
+ "language, check": {
+  "cases": 500,
+  "filter right": 426,
+  "right ones among the first 10 of the search": 0.884,
+  "search shows the whole list": 0.522
+ }
+}

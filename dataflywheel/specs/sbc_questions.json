@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "table": "sbc_questions",
+  "description": "Summary of Benefits and Coverage: the federal form, important questions.",
+  "recognise": {
+    "header_patterns": [
+      "important questions",
+      "answers",
+      "why this matters:?"
+    ]
+  },
+  "cells": {
+    "names": [
+      "question",
+      "answer",
+      "why"
+    ],
+    "required": [
+      0,
+      1,
+      2
+    ]
+  },
+  "waivers": [],
+  "reading": "Three columns. Each question is one row with its whole answer and its whole explanation, even when they run over many lines."
+}

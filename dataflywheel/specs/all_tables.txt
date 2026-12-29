@@ -1,0 +1,6 @@
+Rules for every table:
+- Everything inside the frame of a table belongs to it. A title or a sentence in a row across the whole width is a row: its text in the first cell, then "<<" in each other cell.
+- Drawn lines and shading decide where a row or a column ends. Lines of text with no drawn line between them stay in one cell, even a long list of codes. Without drawn lines, a new row starts where the first column starts a new entry.
+- A heading over two columns is written once, then "<<". The headings below it are a row of their own.
+- A cell beside several rows is written once, then "^^" in the rows below.
+- Every row of a table has the same number of cells. Nothing is left out because it looks like a repetition or a mistake: names are copied letter by letter as printed.

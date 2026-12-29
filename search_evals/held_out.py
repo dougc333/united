@@ -26,7 +26,7 @@ def digest() -> str:
 
 def state() -> tuple[dict | None, list[dict]]:
     lines = ledger.read(LEDGER)
-    return next((e for e in lines if e["line"] == "locked"), None), [e for e in lines if e["line"] == "opened"]
+    return next((e for e in lines if e["line"] == "locked"), None), [e for e in lines if e["line"] == "opened" and e["run"] not in {x["run"] for x in lines if x["line"] == "opening cancelled"}]
 
 
 def fingerprints(questions: list[dict]) -> None:

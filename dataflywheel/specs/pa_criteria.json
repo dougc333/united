@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "table": "pa_criteria",
+  "description": "Medicare Part D prior authorization criteria. Each drug group has the same nine labels in the same order; a group may run over two or more pages.",
+  "recognise": {
+    "headers": [
+      [
+        "PA Criteria"
+      ],
+      [
+        "Criteria Details"
+      ]
+    ]
+  },
+  "sequence": [
+    "Indications",
+    "Off-Label Uses",
+    "Exclusion Criteria",
+    "Required Medical Information",
+    "Age Restrictions",
+    "Prescriber Restrictions",
+    "Coverage Duration",
+    "Other Criteria",
+    "Prerequisite Therapy Required"
+  ],
+  "waivers": [
+    {
+      "match": "^empty cell: Prerequisite Therapy Required",
+      "reason": "Printed empty. Seen on Prior_Auth_MCORE_2026 page 160 (Lynkuet)."
+    }
+  ],
+  "reading": "Two columns. The nine labels always come in the same order, and each has its own row, also when its details are only \"N/A\". Details that run on from the page before have an empty label."
+}

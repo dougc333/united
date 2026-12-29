@@ -15,7 +15,7 @@ def get(con: sqlite3.Connection, npi: str, limit: int = 20) -> dict | None:
     offices = []
     for r in rs:
         path, page = con.execute("select path, page from sources join documents on id=document where record=? order by document, page limit 1", (r["id"],)).fetchone()
-        offices.append({"name": r["name"], "specialties": r["specialties"].split("; "), "address": r["address"], "city": r["city"], "state": r["state"], "zip": r["zip"],
+        offices.append({"record": r["id"], "name": r["name"], "specialties": r["specialties"].split("; "), "address": r["address"], "city": r["city"], "state": r["state"], "zip": r["zip"],
                         "phones": r["phones"].split(), "accepting": r["accepting"] or "not printed", "languages": r["languages"], "group": r["group"],
                         "source": {"path": path, "page": page, "plans": plans_of(con, r["id"])}})
     return {"npi": npi, "offices_total": total, "offices": offices}

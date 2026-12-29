@@ -489,7 +489,7 @@ def arrows(page, blocks):
         if not tip or not (red > 0.8 > 0.4 > green or green > 0.6 > 0.2 > red):
             return ["an arrow has another shape or color"]
         up = tip[0].y < (r.y0 + r.y1) / 2
-        row[1] = f"{'▲ increased' if up else '▼ decreased'} {row[1]} ({'red: worse' if red > green else 'green: better'})"
+        row[1] = f"{'▲ increased' if up else '▼ decreased'} {row[1]} ({'red: worse' if red > green else 'green: better'})"  # the wording dc asked for on page 59
     return []
 
 

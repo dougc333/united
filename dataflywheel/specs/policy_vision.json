@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "table": "policy_vision",
+  "description": "Individual policies: vision services, how often, and what the member pays.",
+  "recognise": {
+    "header_patterns": [
+      "vision care services?",
+      "what is the frequency.*",
+      "benefit.*amount you pay.*"
+    ]
+  },
+  "cells": {
+    "names": [
+      "service",
+      "frequency",
+      "amount"
+    ],
+    "required": [
+      0
+    ]
+  },
+  "waivers": [],
+  "reading": "One row for each service. Where the frame holds a sentence above the headings, it is the first row: its text in the first cell, then \"<<\"."
+}

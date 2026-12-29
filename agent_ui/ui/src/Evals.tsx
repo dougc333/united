@@ -95,6 +95,7 @@ export function Evals({ open }: { open: (q: string[]) => void }) {
       {d.versions && <section className="card">
         <h2>The search by itself</h2>
         <p>Share of the right providers in the first 10 results. The question is searched as it is written, without an agent or a model. Kept versions only; the others are under Hill climbing.</p>
+        <p className="banner">These gains come from a small practice set and are not confirmed.</p>
         <div className="wide"><table>
           <thead><tr><th>Question type</th><th>Questions</th>{list.map((v) => <th key={v.id}>{v.id}. {plainly(v.name)}</th>)}</tr></thead>
           <tbody>

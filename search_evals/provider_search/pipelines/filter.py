@@ -28,10 +28,10 @@ def speaks(printed: str | None, language: str) -> bool:
     return any(plain(language) in plain(n).split() or plain(language) == plain(n) for n in spoken(printed)[0])
 
 
-def run(con: sqlite3.Connection, fields: dict, limit: int = 50) -> dict:
+def run(con: sqlite3.Connection, fields: dict, limit: int = 50, fits=None) -> dict:
     """fields: any of FIELDS. accepting: 'yes' or 'no'. language: spoken by the provider, not only by the staff. near_zip and miles go together. -> total (all providers that match) and the first `limit` of them with their offices."""
     unknown = set(fields) - set(FIELDS)
-    if unknown or not fields:
+    if unknown or not (fields or fits):
         raise ValueError(f"unknown fields: {sorted(unknown)}; use {', '.join(FIELDS)}" if unknown else "give at least one field")
     if ("near_zip" in fields) != ("miles" in fields):
         raise ValueError("near_zip and miles go together")
@@ -58,6 +58,9 @@ def run(con: sqlite3.Connection, fields: dict, limit: int = 50) -> dict:
             column, value = {"name": ("name_key", name_key(v)), "city": ("city_key", plain(v)), "state": ("state", v.upper()), "zip": ("zip", v)}.get(k, (k, v))
             where.append("substr(zip,1,5)=?" if k == "zip" else f"{column}=?")
             values.append(value)
+    if fits:                                     # a test from a joined source, see sources.py: entry number -> bool
+        con.create_function("fits", 1, lambda i: bool(fits(i)))
+        where.append("fits(id)")
     each = " and ".join(where).replace(IN, EXISTS)
     test = each if fields.keys() & {"npi", "name", "city", "zip", "phone"} else " and ".join(where)
     total = con.execute(f"select count(distinct provider) from records where {test}", values).fetchone()[0]

@@ -1,8 +1,8 @@
 """One pass of the whole agent over question sets. Every answer is saved as soon as it is there, so a stopped run goes on where it was.
 
-bin/py search_evals/agent_run.py <name> <rules | claude-model-id> <set,set> <features: distance,language or none> "<expected>" [parallel] [from=<name>]
+bin/py search_evals/agent_run.py <name> <rules | claude-model-id> <set,set> <sources: distance,language,hospitals,hours,ages or none> "<expected>" [parallel] [from=<name>]
 from=<name>: compared with that run. Exactly one thing may differ: one setting, or the code of the agent. Kept only if the score rises above the noise and no guardrail breaks.
-Sets: practice, hard, everyday, more. Answers: results/agent/<name>.jsonl. A plan line goes into the ledger before the first question, a result line after the last."""
+Sets: practice, hard, everyday, more, sources. Answers: results/agent/<name>.jsonl. A plan line goes into the ledger before the first question, a result line after the last."""
 import hashlib
 import json
 import sys
@@ -17,6 +17,7 @@ from provider_search.agent.claude_lm import ClaudeLM, PlanUsed
 from provider_search.agent.rules import Rules
 from provider_search.agent.session import Config, Session
 from provider_search.data import HOME, index_path, read_only
+from provider_search.pipelines.sources import PRINTED, SOURCES
 from provider_search.evals.climb import Refused, changed, comparable, judge
 from provider_search.evals.guardrails import broken, of_agent
 from provider_search.evals import grade, grade_open  # noqa: F401  loaded now, so that a later edit can't change a running run
@@ -57,7 +58,7 @@ def main(name: str, model: str, sets: str, features: str, expected: str, paralle
     asked = [q | {"from": s} for s in sets.split(",") for q in questions(s)]
     out = HOME / "results/agent" / f"{name}.jsonl"
     out.parent.mkdir(parents=True, exist_ok=True)
-    settings = {"model": model, "distance": "distance" in features, "language": "language" in features, "search": "better", "compaction": "A", "sets": sets}
+    settings = {"model": model, "distance": "distance" in features, "language": "language" in features, **{k: True for k in PRINTED if k in features}, "search": "better", "compaction": "A", "sets": sets}
     now = {"data": index_path().stem, "questions_hash": hashlib.sha256(json.dumps(asked, sort_keys=True).encode()).hexdigest()[:12], "code": code_hash(), "grader": grader_hash(), "limits": hashlib.sha256(LIMITS.read_bytes()).hexdigest()[:12]}
     from loop import no_leaks
     no_leaks(asked)
@@ -82,7 +83,7 @@ def main(name: str, model: str, sets: str, features: str, expected: str, paralle
         if q["id"] in done or getattr(lm, "stop", ""):
             return
         con, start = read_only(index_path()), time.time()
-        s = Session(lm, con, Config(version="A", search="better", distance="distance" in features, language="language" in features))
+        s = Session(lm, con, Config(version="A", search="better", distance="distance" in features, language="language" in features, sources=tuple(k for k in PRINTED if k in features)))
         try:
             for earlier in q.get("before", []):
                 s.send(earlier)

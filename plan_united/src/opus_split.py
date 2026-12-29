@@ -1,4 +1,4 @@
-"""The Opus run split by kind: benefit and drug documents against reports and surveys, tables against figures.
+"""The Opus run split by what dc decides on: benefit and drug documents against reports and surveys, tables against figures.
 
     python opus_split.py ../planning/opus_next.csv
 """

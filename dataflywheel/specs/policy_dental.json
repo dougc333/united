@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "table": "policy_dental",
+  "description": "Individual policies: dental services and what the member pays.",
+  "recognise": {
+    "header_patterns": [
+      "what are the benefit description.*",
+      "benefits?.*amount you pay.*"
+    ]
+  },
+  "cells": {
+    "names": [
+      "service",
+      "amount"
+    ],
+    "required": [
+      0,
+      1
+    ]
+  },
+  "waivers": [],
+  "reading": "A sentence such as \"Amounts which you are required to pay...\" in the frame above the headings is the first row of the table: its text in the first cell, then \"<<\". The long list of procedure codes between two drawn lines is one cell, not one row for each code. An amount belongs to the whole list beside it. Amount cells can be empty."
+}

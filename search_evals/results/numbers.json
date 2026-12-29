@@ -1,0 +1,195 @@
+{
+ "data": "index-e500494281",
+ "forms": {
+  "phone: plain digits": {
+   "n": 30,
+   "search": 27,
+   "search, in a sentence": 27,
+   "exact tool": 30
+  },
+  "phone: dashes": {
+   "n": 30,
+   "search": 28,
+   "search, in a sentence": 28,
+   "exact tool": 30
+  },
+  "phone: dots": {
+   "n": 30,
+   "search": 28,
+   "search, in a sentence": 28,
+   "exact tool": 30
+  },
+  "phone: spaces": {
+   "n": 30,
+   "search": 29,
+   "search, in a sentence": 29,
+   "exact tool": 30
+  },
+  "phone: brackets": {
+   "n": 30,
+   "search": 30,
+   "search, in a sentence": 30,
+   "exact tool": 30
+  },
+  "phone: brackets, no space": {
+   "n": 30,
+   "search": 30,
+   "search, in a sentence": 30,
+   "exact tool": 30
+  },
+  "phone: slash": {
+   "n": 30,
+   "search": 0,
+   "search, someone else shown": 2,
+   "search, in a sentence": 0,
+   "exact tool": 30
+  },
+  "phone: +1 in front": {
+   "n": 30,
+   "search": 28,
+   "search, in a sentence": 28,
+   "exact tool": 0
+  },
+  "phone: +1 joined": {
+   "n": 30,
+   "search": 0,
+   "search, in a sentence": 0,
+   "exact tool": 0
+  },
+  "phone: 1- in front": {
+   "n": 30,
+   "search": 30,
+   "search, in a sentence": 30,
+   "exact tool": 0
+  },
+  "phone: 1 joined": {
+   "n": 30,
+   "search": 0,
+   "search, in a sentence": 0,
+   "exact tool": 0
+  },
+  "phone: 1 and brackets": {
+   "n": 30,
+   "search": 29,
+   "search, in a sentence": 29,
+   "exact tool": 0
+  },
+  "phone: extension x": {
+   "n": 30,
+   "search": 30,
+   "search, in a sentence": 30,
+   "exact tool": 0
+  },
+  "phone: extension ext.": {
+   "n": 30,
+   "search": 28,
+   "search, in a sentence": 28,
+   "exact tool": 0
+  },
+  "phone: spaces around dashes": {
+   "n": 30,
+   "search": 0,
+   "search, someone else shown": 2,
+   "search, in a sentence": 0,
+   "exact tool": 30
+  },
+  "phone: long dash": {
+   "n": 30,
+   "search": 29,
+   "search, in a sentence": 29,
+   "exact tool": 30
+  },
+  "phone: odd spaces": {
+   "n": 30,
+   "search": 29,
+   "search, in a sentence": 29,
+   "exact tool": 30
+  },
+  "phone: spaces in pairs": {
+   "n": 30,
+   "search": 0,
+   "search, someone else shown": 1,
+   "search, in a sentence": 0,
+   "exact tool": 30
+  },
+  "phone: digit by digit": {
+   "n": 30,
+   "search": 0,
+   "search, someone else shown": 3,
+   "search, in a sentence": 0,
+   "exact tool": 30
+  },
+  "phone: last 7, dash": {
+   "n": 30,
+   "search": 1,
+   "search, someone else shown": 29,
+   "search, in a sentence": 0,
+   "search, in a sentence, someone else shown": 1,
+   "exact tool": 0
+  },
+  "phone: last 7, plain": {
+   "n": 30,
+   "search": 0,
+   "search, in a sentence": 0,
+   "search, in a sentence, someone else shown": 30,
+   "exact tool": 0
+  },
+  "phone: one digit wrong": {
+   "n": 30,
+   "search": 30,
+   "search, in a sentence": 30,
+   "exact tool": 30
+  },
+  "NPI: plain digits": {
+   "n": 30,
+   "search": 30,
+   "search, in a sentence": 30,
+   "exact tool": 30
+  },
+  "NPI: spaces 4-3-3": {
+   "n": 30,
+   "search": 0,
+   "search, someone else shown": 6,
+   "search, in a sentence": 0,
+   "exact tool": 0
+  },
+  "NPI: dashes 4-3-3": {
+   "n": 30,
+   "search": 0,
+   "search, someone else shown": 4,
+   "search, in a sentence": 0,
+   "exact tool": 0
+  },
+  "NPI: dashes 3-3-4": {
+   "n": 30,
+   "search": 30,
+   "search, in a sentence": 30,
+   "exact tool": 0
+  },
+  "NPI: spaces 3-3-4": {
+   "n": 30,
+   "search": 30,
+   "search, in a sentence": 30,
+   "exact tool": 0
+  },
+  "NPI: digit by digit": {
+   "n": 30,
+   "search": 0,
+   "search, someone else shown": 1,
+   "search, in a sentence": 0,
+   "exact tool": 0
+  },
+  "NPI: NPI# in front": {
+   "n": 30,
+   "search": 30,
+   "search, in a sentence": 30,
+   "exact tool": 0
+  },
+  "NPI: one digit wrong": {
+   "n": 30,
+   "search": 30,
+   "search, in a sentence": 30,
+   "exact tool": 30
+  }
+ }
+}

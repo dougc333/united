@@ -50,3 +50,5 @@ The profile on hard and typical pages: `sample.py` draws the pages, `profile.sh`
 `disagree.py test` compares pages where the readers' boxes, order or tables differ with pages where they agree: how often Colab's version has errors there.
 
 **Table exam:** `table_exam.py 2 --look` plants 60 table mistakes and counts how many the check finds. The tested prompts and settings for the English run are in `final/`.
+
+**PDF, Colab and Opus side by side:** http://localhost:8521/proof shows Colab's errors in red (serious) and green (small), and under Opus's version why it passes. `build_proof.py` makes it, and saves every Opus page as `opus_html/<set>/opus_<document>_page-NNN.html`. `opus_html/record.json` says which model made each file, and "not recorded" where that wasn't written down at the time. `strict_check.py` and `strict_check.py --others` run the stricter check on Opus's versions.

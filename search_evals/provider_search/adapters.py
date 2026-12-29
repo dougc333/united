@@ -17,9 +17,9 @@ def run_search(con, query: str, k: int = 10, version: str | dict = "better") -> 
     return search(con, query, k, s)
 
 
-def run_filter(con, fields: dict, limit: int = 50) -> dict:
+def run_filter(con, fields: dict, limit: int = 50, fits=None) -> dict:
     from provider_search.pipelines.filter import run
-    return run(con, fields, limit)
+    return run(con, fields, limit, fits)
 
 
 def run_get_provider(con, npi: str, limit: int = 20) -> dict | None:

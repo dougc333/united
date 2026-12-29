@@ -1,0 +1,3 @@
+from google.colab import auth; auth.authenticate_user()
+!gcloud storage cp gs://upheld-momentum-518817-e1-united/flywheel/rounds.zip /content/ && unzip -q -o /content/rounds.zip -d /content/flywheel
+exec(open("/content/flywheel/work/code/start.py").read())

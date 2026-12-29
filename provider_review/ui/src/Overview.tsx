@@ -43,7 +43,7 @@ export function Overview() {
           sample of 10 pages, {n((s.status.none ?? 0) + (s.status.waiting ?? 0))} not read.
         </p>
         <div className="bar"><i style={{ width: `${Math.max(0.3, (s.pages / s.total_pages) * 100)}%` }} /></div>
-        <p className="quiet">New results show up here by themselves. You have reviewed {plural(s.reviewed, "page")} and marked {n(s.wrong)} wrong.</p>
+        <p className="quiet">These are the final results, with what the footnotes mean. You have reviewed {plural(s.reviewed, "page")} and marked {n(s.wrong)} wrong.</p>
         {s.changed > 0 && <p className="quiet">{plural(s.changed, "more answer")} {s.changed === 1 ? "is" : "are"} kept but not counted, because the pages were read again with newer code. <a href="#/page/next/mine?list=mine&show=changed">See them</a></p>}
       </section>
       {s.test.all > 0 && (

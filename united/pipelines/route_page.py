@@ -64,7 +64,15 @@ def classify_page(features: PageFeatures) -> RouteResult:
             "reason": "multi-column provider/pharmacy/dental directory -> SQL table",
         }
 
-    if kind == "image_only" or (words < 15 and (img_ratio >= 0.45 or (imgs >= 1 and not is_bomb))):
+    if is_bomb and words < 15 and nums < 3 and imgs == 0:
+        return {
+            "category": "ignore",
+            "is_blank_form": False,
+            "has_kff_ey_figure": False,
+            "reason": f"decorative vector bomb skipped (cdrawings={cdrawings})",
+        }
+
+    if (kind == "image_only" and imgs >= 1) or (words < 15 and (img_ratio >= 0.45 or (imgs >= 1 and not is_bomb))):
         return {
             "category": "raster_scans",
             "is_blank_form": False,
@@ -78,14 +86,6 @@ def classify_page(features: PageFeatures) -> RouteResult:
             "is_blank_form": True,
             "has_kff_ey_figure": False,
             "reason": f"blank fillable/flat form skipped (widgets={widgets}, form_cue={form_cue})",
-        }
-
-    if is_bomb and words < 15 and nums < 3:
-        return {
-            "category": "ignore",
-            "is_blank_form": False,
-            "has_kff_ey_figure": False,
-            "reason": f"decorative vector bomb skipped (cdrawings={cdrawings})",
         }
 
     if words < 25 and nums < 3 and aligned_rows == 0 and not has_kff_ey:

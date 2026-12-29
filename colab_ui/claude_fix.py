@@ -172,7 +172,8 @@ def main():
                     said += [f"- in the stored words but not in your blocks: {', '.join(last['code']['missing'][:40])}"] if last["code"]["missing"] else []
                     ask = f"The first picture is {size[0]} x {size[1]} pixels.\n\nWords stored in the PDF:\n{printed}\n\nYour earlier blocks:\n{json.dumps(last['raw'], ensure_ascii=False)}\n\nA reviewer and a word check remarked the following. They can be mistaken: look at the pictures for each one, and change only what the pictures show to be wrong. Return the whole page again.\n" + "\n".join(said)
                 v = judge.talk(images, ask, SYSTEM_TABLES if o.final else SYSTEM, FIXER, good)
-                now = {"raw": v["blocks"], "language": str(v.get("language") or "en")[:2], "model": FIXER, "seconds": round(time.time() - t), "tokens": dict(judge.last.tokens)}
+                now = {"raw": v["blocks"], "language": str(v.get("language") or "en")[:2], "model": FIXER, "seconds": round(time.time() - t), "tokens": dict(judge.last.tokens),
+                       "answered_by": getattr(judge.last, "models", None), "prompt": hashlib.sha256((SYSTEM_TABLES if o.final else SYSTEM).encode()).hexdigest()[:16], "at": time.strftime("%Y-%m-%d %H:%M:%S")}
                 blocks = finish(v["blocks"], size, p["size"]); place(blocks, words_of(p["rel_path"], p["page"]))
                 now["blocks"], now["html"] = blocks, breaks(page_html(blocks, p["title"], p["page"], now["language"]))
             art = html.document_fromstring(now["html"]).find(".//article")

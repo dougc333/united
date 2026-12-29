@@ -14,13 +14,14 @@ HERE = Path(__file__).resolve().parent; sys.path.insert(0, str(HERE / "colab"))
 import pictures, task
 OUT, PLAN = HERE / "synthetic_errors", Path("/Users/dc/plan_united/out_batch2"); pymupdf.TOOLS.mupdf_display_errors(False)
 MARKS = ("<<", "^^")
+STEPS, ZIP, SIZE = (1, 2, 2, 3), HERE / "colab/rounds.zip", (1300, 72)  # round 1; review2.py sets those of round 2
 SAY = {"merge columns": "two columns were run together", "split column": "one column was cut into two", "shift column": "part of a column was moved by one row", "merge rows": "two rows were run together", "swap cells": "two cells were swapped", "as text": "the table was turned into loose lines of text"}
 
 
 def tables(blocks, rng):
     """damage.tables step by step, with the same draws. src holds for each cell of the draft the cells of the right answer it came from."""
     blocks = copy.deepcopy(blocks); src = [[[{(i, r, c)} for c in range(len(row))] for r, row in enumerate(b["rows"])] if b["type"] == "table" else None for i, b in enumerate(blocks)]; done = []
-    for _ in range(rng.choice((1, 2, 2, 3))):
+    for _ in range(rng.choice(STEPS)):
         i = rng.choice([i for i, b in enumerate(blocks) if b["type"] == "table"] or [-1])
         if i < 0: break
         t = blocks[i]; rows = t["rows"]; s = src[i]; n, m = len(rows), len(rows[0]); join = lambda a, b: " ".join(x for x in (a, b) if x and x not in MARKS); hit, was = set(), copy.deepcopy(rows)
@@ -139,8 +140,8 @@ def one(j):
         page = d[int(n) - 1]
         if page.rotation: page.remove_rotation()
         t = trace(p, page.get_text(), p["answer"])
-        with zipfile.ZipFile(HERE / "colab/rounds.zip") as z: im = Image.open(io.BytesIO(z.read(f"work/pictures/{p['file']}.jpg"))).convert("RGB")
-        im.thumbnail((1300, 1300)); k = im.width / page.rect.width; words = page.get_text("words"); errors, lost = [], 0
+        with zipfile.ZipFile(ZIP) as z: im = Image.open(io.BytesIO(z.read(f"work/pictures/{p['file']}.jpg"))).convert("RGB")
+        im.thumbnail((SIZE[0], SIZE[0])); k = im.width / page.rect.width; words = page.get_text("words"); errors, lost = [], 0
         if t["steps"]:
             raw = [b for b in json.loads((PLAN / p["key"] / "blocks.json").read_text()) if b.get("type") == "table"]; at = [i for i, b in enumerate(p["answer"]) if b["type"] == "table"]; assert len(raw) == len(at)
             grids = {i: grid(page, p["answer"][i]["rows"], b["box"]) for i, b in zip(at, raw)}
@@ -169,8 +170,8 @@ def one(j):
                 draw.rectangle(q, outline="#e00000", width=3)
             if len(errors) > 1:
                 for b in boxes[:1]: x, y = max(0, (b.x0 - page.rect.x0) * k - 3 - 24 * ((i - 1) % 2)), max(0, (b.y0 - page.rect.y0) * k - 25); draw.rectangle([x, y, x + 22, y + 24], fill="#e00000"); draw.text((x + 5, y), str(i), fill="white", font=font)
-        im.save(OUT / f"{p['file']}.jpg", quality=72)
-    return {"file": p["file"], "kind": p["kind"], "name": Path(rel).name, "page": int(n), "lost": lost, "nobox": sum(not e[1] for e in errors), "errors": [[e[0], e[2], e[3]] for e in errors]}
+        im.save(OUT / f"{p['file']}.jpg", quality=SIZE[1])
+    return {"key": p["key"], "file": p["file"], "kind": p["kind"], "name": Path(rel).name, "page": int(n), "lost": lost, "nobox": sum(not e[1] for e in errors), "errors": [[e[0], e[2], e[3]] for e in errors]}
 
 
 def chart(count):

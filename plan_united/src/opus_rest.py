@@ -1,4 +1,4 @@
-"""The hard pages outside the 300: those of benefit and drug documents go to Opus, the others keep their drafts.
+"""The hard pages outside the 300: those of benefit and drug documents go to Opus, the others keep their drafts (the person's choice of 2026-12-25).
 
     python opus_rest.py   writes planning/opus_benefit.csv, opus_benefit_figures.csv and unread_drafts.csv
 """

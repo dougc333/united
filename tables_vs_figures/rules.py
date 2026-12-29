@@ -76,9 +76,12 @@ def aligned_tables(words, W):
             nums = sum(bool(NUM.match(s[3])) for s in segs) / len(segs)
             cols = st.median(len(r["s"]) for r in multi); words_in = st.median(s[2] for s in segs)
             dots = sum("....." in s[3] or "_____" in s[3] or ". . ." in s[3] for s in segs)
+            full = [(p[1] - p[0]) / max(1, q[0] - p[0]) for r in multi for p, q in zip(r["s"], r["s"][1:])]
+            running = nums < .1 and words_in >= 2.5 and st.median(full) > .72  # lines that fill their column are running text
+            boxes = sum(s[3][:1] in "☐□£¨❑❏" for s in segs) >= 3 or sum("signature" in s[3].lower() or "firma" in s[3].lower() for s in segs) >= 1  # a form
             bullets = sum(s[3].strip() in "•·-–▪■oO✓□☐*" for s in segs) / len(segs)
             last = [r["s"][-1][3] for r in multi]; toc = all(x.isdigit() for x in last) and [int(x) for x in last] == sorted(int(x) for x in last) and cols == 2
-            if not dots and not toc and bullets < .2 and (cols >= 3 and words_in <= 4 or cols >= 2 and nums >= .3 and words_in <= 5):
+            if not dots and not toc and not running and not boxes and bullets < .2 and (cols >= 3 and words_in <= 4 or cols >= 2 and nums >= .3 and words_in <= 5):
                 b = R(min(s[0] for s in segs), run[0]["y"] - 6, max(s[1] for s in segs), run[-1]["y"] + 6)
                 out.append(dict(kind="table", why=f"{len(multi)} rows in {cols:.0f} aligned columns, no cells drawn", box=b, rows=len(multi), cols=int(cols), nums=nums))
         run.clear()
@@ -140,6 +143,27 @@ def ruled_tables(draws, words, W, H):
     return out
 
 
+def tiled_tables(draws, words, W, H):
+    """Tables built from filled boxes laid edge to edge: 2 or more rows split at the same place, with words on both sides."""
+    boxes = [R(i[1]) for d in draws if d.get("fill") for i in d["items"] if i[0] == "re" and i[1].width > .08 * W and i[1].height > 9 and i[1].width < .9 * W]
+    if not 4 <= len(boxes) <= 1500: return []
+    said = lambda r: sum(r.contains(pymupdf.Point((w[0] + w[2]) / 2, (w[1] + w[3]) / 2)) and not NUM.match(w[4]) for w in words)
+    left = defaultdict(list); split = defaultdict(dict)
+    for r in boxes: left[round(r.x0 / 3)].append(r)
+    for a in boxes:
+        for k in (-1, 0, 1):
+            for b in left.get(round(a.x1 / 3) + k, []):
+                if abs(a.y0 - b.y0) < 2 and abs(a.y1 - b.y1) < 2 and abs(a.x1 - b.x0) < 3: split[round(a.x1 / 6)][round(a.y0 / 3)] = (a, b)
+    out = []
+    for rows in split.values():
+        good = [(a, b) for a, b in rows.values() if said(a) and words and any(b.contains(pymupdf.Point((w[0] + w[2]) / 2, (w[1] + w[3]) / 2)) for w in words)]
+        if len(good) >= 2 and sum(said(a) + said(b) for a, b in good) >= 6:
+            box = R(good[0][0])
+            for a, b in good: box |= a; box |= b
+            out.append(dict(kind="table", why=f"{len(good)} rows of filled cells split at one place", box=box, rows=len(good), cols=2))
+    return sorted(out, key=lambda t: -abs(t["box"]))[:1]
+
+
 def axes(words, W, H):
     """Axis scales: 4 or more numbers in a line, evenly spaced on the page and rising by the same step."""
     vals = []
@@ -192,9 +216,9 @@ def marks(draws, W, H, words):
                     r = R(i[1])
                     if r.width > 2 and r.height > 2 and abs(r) < .12 * area: bars.append((r, tuple(round(x, 2) for x in fill)))
         if d["type"] == "s" and len(its) >= 3 and set(kinds) == {"l"}:
-            pts = [i[1] for i in its] + [its[-1][2]]
-            slant = sum(abs(a.x - b_.x) > 2 and abs(a.y - b_.y) > 1 for a, b_ in zip(pts, pts[1:]))
-            if slant >= 2 and b.width > .08 * W: lines.append(b)
+            slant = sum(abs(i[1].x - i[2].x) > 2 and abs(i[1].y - i[2].y) > 1 for i in its)  # each drawn piece, not the jumps between pieces
+            joined = sum(abs(i[2] - k[1]) < 1 for i, k in zip(its, its[1:]))
+            if slant >= 2 and joined >= 2 and b.width > .08 * W: lines.append(b)
     out = []
     for side in ("left", "bottom"):  # bars lying down share a left edge, standing bars share a bottom edge
         g = defaultdict(list)
@@ -210,6 +234,7 @@ def marks(draws, W, H, words):
                 if not (len({round(s) for s in size}) >= 4 and printed >= .8 * len(v)) and st.median(sum(r.contains(pymupdf.Point((w[0] + w[2]) / 2, (w[1] + w[3]) / 2)) for w in words if not NUM.match(w[4])) for r, _ in v) > 2: continue  # shaded rows or headings
                 if len({round(s) for s in size}) < 4 and sum(bool(NUM.match(w[4])) and (b + (-30, -30, 60, 30)).contains(R(w[:4])) for w in words) < 3: continue
                 out.append(dict(kind="bars", why=f"{len(v)} bars of different lengths from one edge", box=b, lying=side == "left", n=len({round(s) for s in size})))
+    lines = [b for b in lines if sum(bool(NUM.match(w[4])) and (b + (-50, -50, 50, 50)).contains(R(w[:4])) for w in words) >= 3]
     if len(lines) >= 1:
         b = R(lines[0]); [b := b | x for x in lines]
         out.append(dict(kind="line", why=f"{len(lines)} plotted lines", box=b))
@@ -262,6 +287,7 @@ def look(page):
     def framed(t): return any(m["kind"] in ("line", "pie") and abs(m["box"] & t["box"]) > .3 * min(abs(m["box"]), abs(t["box"])) or m["kind"] == "bars" and m.get("lying") and m["n"] >= 4 and inside(m["box"], [t["box"] + (-5, -5, 5, 5)]) for m in mk)
     ruled = [t for t in ruled_tables(draws[:6000], words, W, H) if not inside(t["box"], [g["box"] for g in tabs]) and not any(inside(g["box"], [t["box"]]) for g in tabs)]
     tabs += ruled
+    if not tabs: tabs += tiled_tables(draws[:6000], words, W, H)
     frames = [t for t in tabs if framed(t)]; tabs = [t for t in tabs if t not in frames]
     grids = [t for t in tabs]
     figs = []

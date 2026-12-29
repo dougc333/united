@@ -23,12 +23,19 @@ _FENCE_RE = re.compile(r"^```(?:html)?\s*|\s*```$", re.I)
 
 
 def _missing_expected_tokens(html_text: str, expected_tokens: list[str]) -> list[str]:
+    low_html = (html_text or "").lower()
     present = set(tokenize(html_text))
     missing: list[str] = []
     for raw in expected_tokens:
-        for tok in tokenize(raw):
-            if tok and tok not in present and tok not in missing:
-                missing.append(tok)
+        clean_raw = raw.strip()
+        if not clean_raw:
+            continue
+        toks = tokenize(clean_raw)
+        # Check both exact symbol form (e.g. "42%", "$1,250") and word tokens
+        has_symbol = ("%" in clean_raw or "$" in clean_raw) and (clean_raw.lower() not in low_html)
+        if has_symbol or any(t not in present for t in toks):
+            if clean_raw not in missing:
+                missing.append(clean_raw)
     return missing
 
 
