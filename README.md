@@ -2,6 +2,8 @@
 
 Reads public UnitedHealthcare PDFs and turns them into data that can be checked.
 
+**The whole story, with results and mistakes:** [Reading half a million PDF pages](reading-450k-pages-short.md)
+
 ![The start page scrolling through the project's 13 sites and tools](start_page/start-page.gif)
 
 The full list, with addresses and start commands, is in [start_page/README.md](start_page/README.md).
