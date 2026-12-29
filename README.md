@@ -2,6 +2,26 @@
 
 Reads public UnitedHealthcare PDFs and turns them into data that can be checked.
 
+**The whole story, with results and mistakes:** [Reading half a million PDF pages](reading-450k-pages-short.md)
+
+![The start page scrolling through the project's 13 sites and tools](start_page/start-page.gif)
+
+The full list, with addresses and start commands, is in [start_page/README.md](start_page/README.md).
+
+## Provider search agent
+
+Ask for a provider and watch each step. Then the Evals and Hill climbing tabs. In the chat, fixed rules stand in for a model.
+
+![Two questions in the chat, then the Evals tab and the Hill climbing tab](start_page/provider-search-agent.gif)
+
+## Provider directories
+
+The pages read from the directories, next to the PDF, and a search over all entries.
+
+![The overview, one page next to its entries, then a search](start_page/provider-directories.gif)
+
+In both recordings, phone numbers and street addresses are replaced with dots and the PDF page is blurred. The agent's steps are slowed down.
+
 ## Reading speed: provider directories
 
 | Reader | Speed | 358,728 directory pages | Basis |
