@@ -104,11 +104,15 @@ The agent finds a provider and names the source PDF. The provider pdf is not chu
 
 ## What the numbers don't show
 
-- **Passing the checks is not the same as being correct.** A person has checked 102 directory pages: 100 correct, 2 wrong. The 60 pages set aside as a test were all correct in name, NPI, address and phone, which still allows up to about 5% wrong pages (95% confidence). The other 42 were not a random sample.
+- **Passing the checks is not the same as being correct. Post Processing Stats: ** If we focus on provider directory quality only then after post processing works. Sampled 102 directory pages have been reviewed: 100 correct, 2 wrong. The 60 pages set aside as a test were all correct in name, NPI, address and phone, which still allows up to about 5% wrong pages (95% confidence). The other 42 were not a random sample. The difficult or risky pages or pages with figures were not proccssed. Those have low value. 
 - For the hard pages, 40 correct out of 40 still allows up to about 7% wrong.
 - About 40,000 benefit pages were read by code. In a random sample of 40, compared by Claude, 2 were seriously wrong and 1 incomplete. Repairs followed, but no new sample was drawn.
 - 909 directory entries pass although the PDF itself misprints a phone or NPI. They are marked.
 - The PDF readers use the text stored in the file. If that differs from what is printed, they don't notice.
+
+# Lesson: Can reduce LLM cost to <$300 which is 2x 100 Claude and Google Ultra subscriptions and $100 in api calls. Provides coverage for 79.2% of data. 
+
+Not interested in spending 10k on Opus LLM calls. 
 
 
 
