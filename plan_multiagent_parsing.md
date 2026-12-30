@@ -36,7 +36,7 @@ flowchart TD
 
     subgraph Tier1["Tier 1: Zero-LLM Ingest & Triage ($0 CPU)"]
         Dedup["2. Ingest & Dedup Agent<br/>page_dedup.py + step1_united"]
-        Router["3. Geometry Triage Agent<br/>route_page.py + rsi/router.py"]
+        Router["3. Geometry Triage Agent<br/>route_page.py + src/dedup/router.py"]
     end
 
     subgraph Tier2["Tier 2: Zero-LLM Specialist Workers ($0 CPU / Ephemeral GPU)"]
@@ -102,7 +102,7 @@ flowchart TD
   - **Output:** Stream of `452,317` unique canonical pages (`is_canonical_page = 1`) with `page_occurrences` mapping every `(doc_id, page_num) → dedup_key`.
 
 ### Agent 3: Geometry Triage & Routing Agent (`$0`, 0 LLM Calls)
-- **Existing Code:** `united/pipelines/route_page.py`, `rsi/router.py`, `united/data.py::load_page_features`.
+- **Existing Code:** `united/pipelines/route_page.py`, `src/dedup/router.py`, `united/data.py::load_page_features`.
 - **Responsibilities:**
   - Extracts rotation-corrected PyMuPDF geometry features (`word_count`, `num_count`, `widget_count`, `img_count`, `img_ratio`, `geha_img_count`, `cdrawings`, `n_rect`, `n_hlines`, `n_curve`, `n_fills`, `draw_frac`, `aligned_table_rows`, `col_peaks`, `form_cue`, `caption_cue`).
   - Applies deterministic safety guards:

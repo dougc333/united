@@ -67,6 +67,5 @@ temporal-server/temporal
 temporal-server/*.db*
 
 # RSI SQLite corpus & local runtime artifacts
-rsi/data/corpus.db*
-rsi/data/chunks/
+rsi/data/
 .lm_cache/

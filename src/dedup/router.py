@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Step 1 (Phase R0) — Deduplicated Unique-Page Stream & Fast PyMuPDF Stage 1 Router.
 
-Self-contained inside /Users/dc/united/rsi/ (zero imports from ../src).
+Self-contained: no imports from the other scripts. Used by temporal/step1_united_activities.py.
 Reads:
   - /Users/dc/united/dedup/page_dedup.db
   - /Users/dc/united/dedup/exact_page_reviews.json
@@ -12,9 +12,9 @@ Writes:
   - /Users/dc/united/rsi/data/step1_united_summary.json
 
 CLI:
-  bin/py rsi/router.py run [--workers 8] [--limit 0] [--force]
-  bin/py rsi/router.py report
-  bin/py rsi/router.py selftest
+  bin/py src/dedup/router.py run [--workers 8] [--limit 0] [--force]
+  bin/py src/dedup/router.py report
+  bin/py src/dedup/router.py selftest
 """
 from __future__ import annotations
 
@@ -32,9 +32,8 @@ from typing import Callable
 
 import pymupdf
 
-HERE = Path(__file__).resolve().parent
-ROOT = HERE.parent
-DATA_DIR = HERE / "data"
+ROOT = Path(__file__).resolve().parents[2]
+DATA_DIR = ROOT / "rsi" / "data"  # not in git; the other scripts read corpus.db here
 CHUNKS_DIR = DATA_DIR / "chunks"
 CORPUS_DB = DATA_DIR / "corpus.db"
 SUMMARY_JSON = DATA_DIR / "step1_united_summary.json"

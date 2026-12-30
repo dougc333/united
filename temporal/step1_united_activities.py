@@ -8,9 +8,9 @@ from pathlib import Path
 from temporalio import activity
 
 ROOT = Path(__file__).resolve().parents[1]
-for _p in (str(ROOT / "src" / "dedup"), str(ROOT / "rsi")):
-    if _p not in sys.path:
-        sys.path.insert(0, _p)
+_p = str(ROOT / "src" / "dedup")  # page_dedup.py and router.py
+if _p not in sys.path:
+    sys.path.insert(0, _p)
 
 
 @activity.defn

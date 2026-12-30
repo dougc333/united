@@ -55,7 +55,7 @@ def routes():
     parts = sorted(({"id": k, "name": ROUTES.get(k, k), "pages": n, "pct": pct(n, total, 2), "pdfs": d, "with_copies": occ, "with_copies_pct": pct(occ, copies), "words_pct": pct(w or 0, words)} for k, n, d, occ, w in rows),
                    key=lambda r: order.index(r["id"]) if r["id"] in order else 99)
     p = next((r for r in parts if r["id"] == "provider_directory"), None) or {"pages": 0, "pct": 0, "pdfs": 0, "words_pct": 0, "with_copies_pct": 0}
-    # The route goes by the folder and name of the PDF (rsi/router.py), so it counts indexes and covers too. What is on a page comes from the reader.
+    # The route goes by the folder and name of the PDF (src/dedup/router.py), so it counts indexes and covers too. What is on a page comes from the reader.
     listed = index = outside = None
     read = [f for f in (ROOT / "providers/out/v3-all/providers.db", ROOT / "providers/out/extra-v3/providers.db") if f.is_file()]
     if len(read) == 2:
