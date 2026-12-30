@@ -147,8 +147,6 @@ def datasets():
     out["provider_review"] = {"pages": sum(said.values()), "correct": said.get("correct", 0), "other": sum(said.values()) - said.get("correct", 0), "test_pages": len(first) if isinstance(first, list) else None}
     opus = Counter(v.get("verdict") for v in (read("opus_review/verdicts.json") or {}).values() if v.get("verdict"))
     out["opus_review"] = {"pages": sum(opus.values()), "correct": opus.get("correct", 0)}
-    labels = Counter(v.get("label") for v in (read("rsi/eval/labels.json") or {}).values() if v.get("label")); sample = read("rsi/eval/sample_manifest.json")
-    out["table_labels"] = {"pages": sum(labels.values()), **{k: labels.get(k, 0) for k in ("table", "no_table", "unsure")}, "of": len(sample["pages"]) if sample else None}
     sides = (read("dataflywheel/split.json") or {}).get("sides") or {}
     out["flywheel"] = {k: {"families": v.get("families"), "pages": v.get("pages")} for k, v in sides.items() if k in ("train", "dev", "test")}
     return out

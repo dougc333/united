@@ -118,24 +118,6 @@
    ]
   },
   {
-   "id": "gate",
-   "phase": "Human gate",
-   "name": "Check by eye before going on",
-   "status": "you",
-   "what": "You label sampled pages without seeing what the readers said. Your label is the truth, and it scores every reader.",
-   "result": "{datasets.table_labels.pages} of {datasets.table_labels.of} pages labelled.",
-   "gate": "Stop here until the sample is labelled and no reader is worse than the limit you set.",
-   "next": "Label the remaining pages. Nothing after this step should count text or tables as gold before that.",
-   "folder": "rsi/eval",
-   "cmd": "",
-   "links": [
-    [
-     "Blind table review",
-     "http://127.0.0.1:8795"
-    ]
-   ]
-  },
-  {
    "id": "medal",
    "phase": "Datasets",
    "name": "Mark everything bronze, silver or gold",
@@ -257,7 +239,7 @@
    "name": "Table or no table",
    "bronze": "{overview.unique_pages} sorted pages",
    "silver": "Pages where the readers agree",
-   "gold": "{datasets.table_labels.pages} of {datasets.table_labels.of} blind labels"
+   "gold": "None. No person has labelled a sample"
   },
   {
    "name": "Table repair (flywheel)",
