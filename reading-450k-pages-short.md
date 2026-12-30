@@ -37,6 +37,7 @@ Harness Configuration:
 Prompt guardrails at input to LLM after reranker. 
 A formal verification LEAN model is created to act as a guardrail to prevent hallucinations. If a user asks a question not supported by the documentation, the request is blocked. Sending ambiguous or conflicting evidence to a LLM produces hallucinations. Example in dealroom of FileNotFound
 
+**Written by LLM**
 
 | Group | Unique pages | How it is read | Where it stands |
 |---|---|---|---|
@@ -67,7 +68,6 @@ No model was used in any of these steps. A LLM call is $.11 to $.50. Elected to 
 - **What is kept:** every entry keeps its PDF and page. The 832 entries that failed a check were left out and counted by reason.
 - **Checked:** 30 records, the largest included, were compared with their PDF pages through a second PDF reader. All 30 were right.
 
-**Written by LLM**
 **1. No model for 79% of the pages.** Three layouts cover 99.8% of the directory pages, and plain code reads them at no model cost. At the measured price for hard pages, Opus would have cost an estimated $19,000 to $38,000.
 
 **2. A reader, a judge and one correction for hard pages.** Opus reads the page. Code compares its words and numbers with the PDF. Sonnet, a different model, judges the result in a new conversation, and Opus gets one chance to correct it.
