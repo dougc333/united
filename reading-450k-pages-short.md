@@ -1,9 +1,21 @@
 # Ingesting ~500k PDF pages 
 
+## So poorly written. Mixing human written content w/LLM. 
 
-## The problem and the result
+## The problem: How to process 500k pages as a blueprint for 1M-5M 
 
-Health plans publish provider directories, benefit tables and policies as PDFs. I took a public collection from UnitedHealthcare and set out to turn it into data that can be searched and checked: **4,429 files with 544,590 pages, or 452,317 unique pages** after removing repeats.
+## Step 1:
+Organize the data into similar groups. We look at 3 groups.
+1) Health plan provider directories, lists of participating physicians
+2) benefit tables and policies. Policies are represented by a state machine not chunks 
+3) Drug lists
+
+## Harness Configuration: 
+Prompt guardrails at input to LLM after reranker. 
+A formal verification LEAN model is created to act as a guardrail to prevent hallucinations. If a user asks a question not supported by the documentation, the request is blocked. Sending ambiguous or conflicting evidence to a LLM produces hallucinations. Example in dealroom of FileNotFound
+
+The 4k pdfs and 500k pages represent a crawl of public pdf at uhg.com.  Remove duplicates and 
+**4,429 files with 544,590 pages, or 452,317 unique pages** 
 
 | Group | Unique pages | How it is read | Where it stands |
 |---|---|---|---|
@@ -13,11 +25,15 @@ Health plans publish provider directories, benefit tables and policies as PDFs. 
 | Handbooks and other text | 9,061 (2%) | Code and several models | Most pages pass automatic checks |
 | Not read | 16,682 (4%) | | Flyers, figures, forms, and the covers and indexes of drug lists |
 
-**How it was built.** The code was written with Claude, an AI model. I set the goals, made the decisions below, reviewed pages against the PDFs, and decided what to stop.
+There are 3 types of data exracted and chunked into BM25,  1) PDF text, 2) PDF text with tables, 3) PDF text with figures. Blank forms are not processed. 
+
+PDF Text with figures are processed in document_ingestion_workflow where we cover how to parse the layout with a prompt, how to turn the prompt into python code, how to send the layout with schema to the LLM go generate both layout lines and python code. How to send the schema, layout and image to the LLM to get a high quality result, how to use LLM as a judge to score 100% accuracy on non handwritten form content. Handwriting recognition is expensive and around 70% accuracy for this test corpus. Did not spend more time on handwriting data because of the enormous cost. 
+
+The LLM generated stats of the webpage detailing which pages were image only, the length of long pages which caused timeout exceptions. Timeout exceptions in an agent cause hallucinations. The exceptions were through harness code and spec files and is deterministic. NO LLM was involved. 
 
 ## From directory pages to a provider database
 
-No model was used in any of these steps. Everything ran on one Mac.
+No model was used in any of these steps. A LLM call is $.11 to $.50. Elected to reduce the LLM calls to zero since this data is of zero value. 
 
 | Step | Result | Time |
 |---|---|---|
@@ -31,8 +47,6 @@ No model was used in any of these steps. Everything ran on one Mac.
 - **Checked:** 30 records, the largest included, were compared with their PDF pages through a second PDF reader. All 30 were right.
 
 **Written by LLM**
-## The decisions that mattered
-
 **1. No model for 79% of the pages.** Three layouts cover 99.8% of the directory pages, and plain code reads them at no model cost. At the measured price for hard pages, Opus would have cost an estimated $19,000 to $38,000.
 
 **2. A reader, a judge and one correction for hard pages.** Opus reads the page. Code compares its words and numbers with the PDF. Sonnet, a different model, judges the result in a new conversation, and Opus gets one chance to correct it.
