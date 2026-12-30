@@ -1,21 +1,42 @@
 # Ingesting ~500k PDF pages 
 
-## So poorly written. Mixing human written content w/LLM. 
+So poorly written. Mixing human written content w/LLM. 
 
 ## The problem: How to process 500k pages as a blueprint for 1M-5M 
 
+What is the summary? 
+1) 79.2% of content is provider directory; addresses and contact info for physicians and healthcare providers. Assume 80% of the queries are for providers.
+2) dont process each page through a LLM, cost is ~10-20k @$.11 per page. Opus would have cost an estimated $19,000 to $38,000
+4) Create python harness code with docling/pymupdf/xxx and spec files to generate parses of all the PDfs. Docling can be run as a temporal job in a colab GPU for free. GPUs are impossible to get. This situation has gotten worse in the last 6m. An A100 was originally available in colab now most of the time you are lucky to get a L4 or T4 after requesting a A100. Setup multiple GPU processes and extract .md or .html from full page pdfs. IF error rates are too high convert to single page pdfs, create png of pdf, send to LLM(cheap one works because content simple) and get back HTML. Use reACT loop to loop errors to 0 and extract from HTML.
+5) After md files created, chunkify to fixed size chunks w overlap. We did not add the overlap to show the errors on the chunk boundaries as a demo.
+6) QC the chunks
+7) For insurance policy PDFs use state machines and LEAN. Covered in other repos.
+8) For Figures use LLM to produce equivalent HTML and convert to table. Covered in other repos.
+   
+
 ## Step 1:
+The 4k pdfs and 500k pages represent a crawl of public pdf at uhg.com.  Remove duplicates and 
+**4,429 files with 544,590 pages, or 452,317 unique pages** 
+
 Organize the data into similar groups. We look at 3 groups.
 1) Health plan provider directories, lists of participating physicians
 2) benefit tables and policies. Policies are represented by a state machine not chunks 
 3) Drug lists
 
-## Harness Configuration: 
+Determnistic code replaces LLM calls. Use pymupdf and docling to let the monthly plan LLM produce python code to recognize the pdf patterns. Start with the provider tables. 
+A LLM call cant be reproduced. At some point in time the weights change or the model is obsolete. Outputs from LLMs arent consistent. For debugging turn on thinking tokens and use a colab gpu to get the output.
+
+
+## Step 2: Python code to parse provider dirs. 
+Create a dev/test set. The good examples are created using human approval. Good examples for layout are created from blank forms using pymupdf and pyxxx(cant remember teh second name) where if the agree then that is a good example. A bad example can use the good example and introduce imprefections. This automated dataset creation is ok for a starting point. This dataset is so consistent we dont have outliers. The weakness of the above data strategy is the more difficult cases wont have the 2 python text extraction engines agree. Have to do those manually. Those are categorized as the risky pages in the UI. I didn't spend time there because 79.5% of the data is a big provider tabler. Focused on errors there which include how to attach footnotes. Footnotes are in the approval step where we put a bounding box around them using pymupdf or docling and we do post processing after the first pass after the schema has values. For example a footnote of 3 in the schema means you have to go to the 3 on that page and replace the 3 with text from the footnote.  Docling is the most accurate extractor/parser. The APIs like unstrucctured are useless because they dont help create deterministic code.
+
+## Step 3:
+ 
+
+Harness Configuration: 
 Prompt guardrails at input to LLM after reranker. 
 A formal verification LEAN model is created to act as a guardrail to prevent hallucinations. If a user asks a question not supported by the documentation, the request is blocked. Sending ambiguous or conflicting evidence to a LLM produces hallucinations. Example in dealroom of FileNotFound
 
-The 4k pdfs and 500k pages represent a crawl of public pdf at uhg.com.  Remove duplicates and 
-**4,429 files with 544,590 pages, or 452,317 unique pages** 
 
 | Group | Unique pages | How it is read | Where it stands |
 |---|---|---|---|
@@ -55,27 +76,23 @@ No model was used in any of these steps. A LLM call is $.11 to $.50. Elected to 
 - It cost about $0.11 a page at normal API prices, judging and corrections included.
 - The judge was tested too: with stricter instructions, it caught 60 of 60 table mistakes planted on purpose.
 
-**3. Choose the model by measuring.** On the same 12 hard pages, an open 27B model had a serious error on 10, Opus on none. That is a small sample, and the judge comes from the same family as Opus. Better instructions and checks cut the 27B's wrong pages by 24%. The minimum agreed before the run was a third, so that work stopped.
+**3. Test training with Data Flywheel.** Training a 9B model on 802 pages cut its wrong test pages by 73% (158 to 42, of 372). But those pages had been damaged by our own program. On 100 real hard pages, only 31 passed the code checks, up from 11. Too few hard pages were left to make it worthwhile. 
 
-**4. Test training before relying on it.** Training a 9B model on 802 pages cut its wrong test pages by 73% (158 to 42, of 372). But those pages had been damaged by our own program. On 100 real hard pages, only 31 passed the code checks, up from 11. Too few hard pages were left to make it worthwhile.
+**5. Left Unprocessed.** Opus read the benefit and drug pages, where a wrong value matters most. 2,824 pages stay as marked drafts, including most hard report pages and pages not in English. Not worth LLM processing cost.  
 
-**5. Leave work undone on purpose.** Opus read the benefit and drug pages, where a wrong value matters most. 2,824 pages stay as marked drafts, including most hard report pages and pages not in English.
-
-## What went wrong, and how it was found
+## What was fixed:
 
 | What happened | How it was found | What changed |
 |---|---|---|
-| **99.9% of directory rows passed, but the data was wrong.** In the first 26 documents, 154,987 of 181,584 web addresses had a stray space | A page review brought up one bad address, and a count followed | Missed providers count as wrong. A second PDF reader confirms the main fields, and that score had to notice 18 kinds of planted damage |
+| **99.9% of directory rows passed, but the data was wrong.** In the first 26 documents, 154,987 of 181,584 web addresses had a stray space. This was fixed | A page review brought up one bad address, and a count followed | Missed providers count as wrong. A second PDF reader confirms the main fields, and that score had to notice 18 kinds of planted damage |
 | **The first full read passed at 99.95% with wrong counties and specialties** | Claude compared 60 pages with the PDFs. Name, NPI, address and phone were right on all 60, another field was wrong on 21 | All pages were read again: 82,615 counties and 120,537 specialties changed. The pass rate only moved to 99.98% |
 | **138 enrollment pages were emptied by our own filter** | Claude compared 40 random pages. The checker used the same filter as the reader, so it couldn't see the mistake | Repaired. A new check uses every word in the PDF |
 | **The tuned search was worse than plain search.** With almost the same settings, it had found about 95% of the right providers on 273 practice questions. On new ones it found 26%, and plain keyword search 57% | 7,800 new questions, half of them from states kept apart for checking | Each change was tested alone. Only two stayed, and the score rose to about 80% |
 
-The pattern is the same each time: **a check only measures what it looks at.**
-
 ## A search agent over the database
 - **Comment from human**
+The agent finds a provider and names the source PDF. The provider pdf is not chunked. We run post processing steps like duplicate NPI or name too long using SQL queries over database tables.
 
-The agent finds a provider and names the PDF page that prints it. The test code is generated by a LLM. It is random sampled. We can demo the post processing steps like duplicate NPI or blank address since these are SQL queries. 
 - **Below written by LLM** 
 - **With Claude Opus,** it got 169 of 179 practice questions right. On the 149 questions asked in both rounds, it went from 128 to 141. The changes were made after reading the misses, so new questions may do worse.
 - **Test questions:** 150 are locked and have not been opened.
@@ -91,12 +108,7 @@ The agent finds a provider and names the PDF page that prints it. The test code 
 - 909 directory entries pass although the PDF itself misprints a phone or NPI. They are marked.
 - The PDF readers use the text stored in the file. If that differs from what is printed, they don't notice.
 
-## What the plan is
--**Written by a human**: 
-- **First Step**:
-  Sort pages before choosing tools. Use code where layouts repeat. Code creates a python harness with a spec file. 79.5% of the documents are 1 format, provider tables so there isn't enough variation to have different spec files.  Pay for a strong model only where code fails. We did this with Opus where figure recognition, the placement of the bounding boxes can be automated. The placement of the bounding box and description of the schema are critical to send with the PNG to the LLM for image recogition.  
 
-- **Second Step**:
-Create a dev/test set. The good examples are created using human approval. Good examples for layout are created from blank forms using pymupdf and pyxxx(cant remember teh second name) where if the agree then that is a good example. A bad example can use the good example and introduce imprefections. This automated dataset creation is ok for a starting point. This dataset is so consistent we dont have outliers. The weakness of the above data strategy is the more difficult cases wont have the 2 python text extraction engines agree. Have to do those manually. Those are categorized as the risky pages in the UI. I didn't spend time there because 79.5% of the data is a big provider tabler. Focused on errors there which include how to attach footnotes. Footnotes are in the approval step where we put a bounding box around them using pymupdf or docling and we do post processing after the first pass after the schema has values. For example a footnote of 3 in the schema means you have to go to the 3 on that page and replace the 3 with text from the footnote.  Docling is the most accurate extractor/parser. The APIs like unstrucctured are useless because they dont help create deterministic code.
 
--**Third Step**: Determnistic code is what replaces the LLM calls. A LLM call cant be reproduced. At some point in time the weights change or the model is obsolete. Outputs from LLMs arent consistent. For debugging turn on thinking tokens and use a colab gpu to get the output. 
+
+
