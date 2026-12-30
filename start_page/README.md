@@ -115,16 +115,6 @@ python3 /Users/dc/united/colab_ui/server.py
 python3 /Users/dc/united/tables_vs_figures/server.py
 ```
 
-### Table review (blind)
-
-- Address: http://127.0.0.1:8795
-- What it's for: Label tables without first seeing what the program found.
-- Folder: rsi/eval/review_ui
-
-```bash
-/Users/dc/geha/.venv/bin/python /Users/dc/united/rsi/eval/review_ui/server.py
-```
-
 ### Drug lists and other new pages to check
 
 - Address: http://127.0.0.1:8912

@@ -150,10 +150,9 @@ const ST={done:['✓ Done','ok'],working:['● Partly done','warn'],started:['�
 function plan(){
   if(!P)return;let h=`<div class="card"><h2>From a pile of PDFs to a chatbot that improves by hill climbing</h2><p>${P.steps.filter(s=>s.status==='done').length} of ${P.steps.length} steps are done. Each step has a gate: go on only when it holds.</p>
   <h3 style="margin-top:12px">What to do next</h3><ol class="now" style="list-style:decimal">
-  <li><b>Label the table sample.</b> ${fill('{datasets.table_labels.pages} of {datasets.table_labels.of} pages are done.')} It is the gate for text, tables and the flywheel, and only you can do it. <a href="http://127.0.0.1:8795">Open the blind table review</a></li>
   <li><b>Finish round 2 of the hill climbing.</b> It costs nothing, runs on this Mac and skips what is already measured.</li>
   <li><b>Check a new random sample of provider pages,</b> up to 300 to support a claim of about 1% wrong pages.</li></ol>
-  <p class="mute small" style="margin-top:8px">Provider directories and the chatbot are one track, text and figures the other. The chatbot can go on with providers alone while you label.</p></div>`;let ph='',open=false;
+  <p class="mute small" style="margin-top:8px">Provider directories and the chatbot are one track, text and figures the other.</p></div>`;let ph='',open=false;
   P.steps.forEach((s,i)=>{if(s.phase!==ph){if(open)h+='</ol>';open=true;h+=`<p class="phase">${s.phase}</p><ol>`;ph=s.phase}
     const st=ST[s.status];h+=`<li class="card step ${s.status}"><span class="n">${i+1}</span><div><div class="head"><h3>${esc(s.name)}</h3><span class="state ${st[1]}">${st[0]}</span></div><p>${fill(s.what)}</p><dl><dt>Now</dt><dd>${fill(s.result)}</dd><dt>Gate</dt><dd>${fill(s.gate)}</dd>${s.next?`<dt>Next</dt><dd>${fill(s.next)}</dd>`:''}${s.links.length?`<dt>Open</dt><dd>${s.links.map(l=>`<a href="${l[1]}" ${l[1][0]==='#'?'':'target="_blank" rel="noopener"'}>${l[0]}</a>`).join(', ')}</dd>`:''}${s.folder?`<dt>Folder</dt><dd>${s.folder}</dd>`:''}${s.cmd?`<dt>Command</dt><dd><code>${esc(s.cmd)}</code></dd>`:''}</dl>
     ${s.id==='medal'?`<div style="margin-top:12px">${table(['Set','Bronze: as read','Silver: passed the checks','Gold: confirmed'],P.sets.map(x=>[`<b>${x.name}</b>`,fill(x.bronze),fill(x.silver),fill(x.gold)]),'l')}</div>`:''}</div></li>`});
