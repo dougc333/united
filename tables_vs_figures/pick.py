@@ -37,7 +37,7 @@ def picture(x):
 
 if __name__ == "__main__":
     if (HERE / "labels.jsonl").exists(): sys.exit("labels.jsonl exists: choosing again would orphan those labels")
-    rnd = random.Random(7); db = sqlite3.connect("file:/Users/dc/united/rsi/data/corpus.db?mode=ro", uri=True); docs = collections.defaultdict(list)
+    rnd = random.Random(7); db = sqlite3.connect("file:/Users/dc/united/corpus.db?mode=ro", uri=True); docs = collections.defaultdict(list)
     for r, p in db.execute("select rel_path,page_num from canonical_pages c join documents d using(doc_id,rel_path) where is_canonical_doc=1 and d.error is null and route_category<>'provider_directory'"):
         docs[r].append(p)
     names = sorted(r for r in docs if not OTHER.search(r) and (UNITED / r).exists()); rnd.shuffle(names)

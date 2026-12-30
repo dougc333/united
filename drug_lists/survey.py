@@ -23,7 +23,7 @@ def look(rel):
     return {"path": rel, "pages": n, "es": sum(words[x] for x in ES), "en": sum(words[x] for x in EN), "sample": out}
 
 if __name__ == "__main__":
-    c = sqlite3.connect(f"file:{ROOT}/rsi/data/corpus.db?mode=ro", uri=True)
+    c = sqlite3.connect(f"file:{ROOT}/corpus.db?mode=ro", uri=True)
     q = "select rel_path from documents where (is_canonical_doc=1 or rel_path glob '*Medical_PDL*') and rel_path not in (select rel_path from canonical_pages where route_category='provider_directory')"
     rels = [r for r, in c.execute(q) if (ROOT / r).exists()]
     print(len(rels), flush=True)

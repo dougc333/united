@@ -6,7 +6,7 @@ from pathlib import Path
 
 HOME = Path(__file__).resolve().parent.parent
 PDFS = Path(os.environ.get("PLAN_PDFS", "/Users/dc/united/pdfs"))  # read only
-CORPUS_DB = Path("/Users/dc/united/rsi/data/corpus.db")    # read only: which pages are duplicates of others
+CORPUS_DB = Path("/Users/dc/united/corpus.db")    # read only: which pages are duplicates of others
 SCAN_DB = HOME / "planning/scan.db"                        # made by planning/scan_pages.py
 OUT = Path(os.environ.get("PLAN_OUT", HOME / "out"))
 RUN_DB = OUT / "run.db"

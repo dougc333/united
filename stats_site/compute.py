@@ -8,7 +8,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = Path(os.environ.get("UNITED_ROOT", HERE.parent))
-DB = ROOT / "rsi/data/corpus.db"
+DB = ROOT / "corpus.db"
 OUT = HERE / "data"
 STATS, HISTORY = OUT / "stats.json", OUT / "history.jsonl"
 ROUTES = {"provider_directory": "Provider directories", "native_tables": "Other tables", "prose_or_skip": "Text", "kff_ey_figures": "Figures", "raster_scans": "Scans"}

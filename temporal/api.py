@@ -190,7 +190,7 @@ async def start_step1_united(body: dict = Body(default={})):
 @app.get("/api/step1-united/summary")
 async def step1_united_summary():
     """Return latest step1_united summary JSON if available."""
-    summary_file = ROOT / "rsi" / "data" / "step1_united_summary.json"
+    summary_file = ROOT / "dedup" / "step1_united_summary.json"
     if not summary_file.is_file():
         return {"available": False}
     try:

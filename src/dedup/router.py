@@ -7,9 +7,9 @@ Reads:
   - /Users/dc/united/dedup/exact_page_reviews.json
   - /Users/dc/united/table-extraction/docling/*/*/{tables.json,layout.json}
 Writes:
-  - /Users/dc/united/rsi/data/corpus.db
-  - /Users/dc/united/rsi/data/chunks/manifest-*.json
-  - /Users/dc/united/rsi/data/step1_united_summary.json
+  - /Users/dc/united/corpus.db
+  - /Users/dc/united/dedup/corpus_chunks/manifest-*.json
+  - /Users/dc/united/dedup/step1_united_summary.json
 
 CLI:
   bin/py src/dedup/router.py run [--workers 8] [--limit 0] [--force]
@@ -33,9 +33,9 @@ from typing import Callable
 import pymupdf
 
 ROOT = Path(__file__).resolve().parents[2]
-DATA_DIR = ROOT / "rsi" / "data"  # not in git; the other scripts read corpus.db here
-CHUNKS_DIR = DATA_DIR / "chunks"
-CORPUS_DB = DATA_DIR / "corpus.db"
+DATA_DIR = ROOT / "dedup"
+CHUNKS_DIR = DATA_DIR / "corpus_chunks"
+CORPUS_DB = ROOT / "corpus.db"  # not in git; other scripts read it too
 SUMMARY_JSON = DATA_DIR / "step1_united_summary.json"
 
 PAGE_DEDUP_DB = ROOT / "dedup" / "page_dedup.db"
