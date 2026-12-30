@@ -7,10 +7,10 @@ So poorly written. Mixing human written content w/LLM.
 What is the summary? 
 1) 79.2% of content is provider directory; addresses and contact info for physicians and healthcare providers. Assume 80% of the queries are for providers.
 2) dont process each page through a LLM, cost is ~10-20k @$.11 per page. Opus would have cost an estimated $19,000 to $38,000
-4) Create python harness code with docling/pymupdf/xxx and spec files to generate parses of all the PDfs. Docling can be run as a temporal job in a colab GPU for free.
+4) Create deterministic python harness code with docling/pymupdf/xxx and spec files to generate parses of all the PDfs. Docling can be run as a temporal job in a colab GPU for monthly charge. Good enough on L4 for demo. 
 GPUs are impossible to get. This situation has gotten worse in the last 6m. An A100 was originally available in colab now most of the time you are lucky to get a L4 or T4 after requesting a A100. Setup multiple GPU processes and extract .md or .html from full page pdfs. Use a docling server and scale out. AWS, Azuer, GCP all fail to get more than 2-3 T4 for dev. 
-If error rates are too high convert to single page pdfs, create png of pdf, send to LLM(cheap one works because content simple) and get back HTML. Use reACT loop to loop errors to 0 and extract from HTML.
-7) After md files created, chunkify to fixed size chunks w overlap. We did not add the overlap to show the errors on the chunk boundaries as a demo.
+Complex Docs like figures: Submitting a dense/complex multipage pdf to a LLM is guaranteed to fail because of man in the middle context crowding. If error rates are too high convert multipage to single page pdfs, create png of pdf, send to LLM(cheap one works because content simple) and get back HTML. Use reACT loop to loop errors to 0 and extract from HTML. This is demonstrated in document_ingestion_workflow for image only pdfs. 
+7) Ingestion produces md files. Chunkify to fixed size chunks w overlap. We did not add the overlap to show the errors on the chunk boundaries as a demo.
 8) QC the chunks
 9) For insurance policy PDFs use state machines and LEAN. Covered in other repos.
 10) For Figures use LLM to produce equivalent HTML and convert to table. Covered in other repos.
@@ -29,11 +29,11 @@ Determnistic code replaces LLM calls. Use pymupdf and docling to let the monthly
 A LLM call cant be reproduced. At some point in time the weights change or the model is obsolete. Outputs from LLMs arent consistent. For debugging turn on thinking tokens and use a colab gpu to get the output.
 
 
-## Step 2: Python code to parse provider dirs. 
-Create a dev/test set. The good examples are created using human approval. Good examples for layout are created from blank forms using pymupdf and pyxxx(cant remember teh second name) where if the agree then that is a good example. A bad example can use the good example and introduce imprefections. This automated dataset creation is ok for a starting point. This dataset is so consistent we dont have outliers. The weakness of the above data strategy is the more difficult cases wont have the 2 python text extraction engines agree. Have to do those manually. Those are categorized as the risky pages in the UI. I didn't spend time there because 79.5% of the data is a big provider tabler. Focused on errors there which include how to attach footnotes. Footnotes are in the approval step where we put a bounding box around them using pymupdf or docling and we do post processing after the first pass after the schema has values. For example a footnote of 3 in the schema means you have to go to the 3 on that page and replace the 3 with text from the footnote.  Docling is the most accurate extractor/parser. The APIs like unstrucctured are useless because they dont help create deterministic code.
+## Step 2: Data Sets 
+Create a dev/test set. The good examples are created using human approval. Good examples for layout are created from blank forms using pymupdf and pyxxx(cant remember teh second name) where if the agree then that is a good example. A bad example can use the good example and introduce imprefections. This automated dataset creation is ok for a starting point. This dataset is so consistent for 79.2% of the corpus we don't have outliers. The weakness of the above data strategy is the more difficult cases wont have the 2 python text extraction engines agree. Have to do those manually. Those are categorized as the risky pages in the UI. I didn't spend time there because 79.5% of the data is a big provider tabler. Focused on errors there which include how to attach footnotes. Footnotes are in the approval step where we put a bounding box around them using pymupdf or docling and we do post processing after the first pass after the schema has values. For example a footnote of 3 in the schema means you have to go to the 3 on that page and replace the 3 with text from the footnote.  Docling is the most accurate extractor/parser. The APIs like unstrucctured are useless because they dont help create deterministic code.
 
 ## Step 3:
- 
+
 
 Harness Configuration: 
 Prompt guardrails at input to LLM after reranker. 
