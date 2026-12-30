@@ -1,0 +1,32 @@
+# Fails when a pull request is not linked to an issue. Write "Closes #12" in the description.
+name: Linked issue
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+permissions:
+  issues: read
+  pull-requests: read
+jobs:
+  linked-issue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+          REPO: ${{ github.event.repository.name }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          # GitHub needs a moment to connect a new pull request to its issue
+          for try in 1 2 3 4; do
+            found=$(gh api graphql -F owner="$OWNER" -F repo="$REPO" -F pr="$PR" -f query='
+              query($owner: String!, $repo: String!, $pr: Int!) {
+                repository(owner: $owner, name: $repo) {
+                  pullRequest(number: $pr) { closingIssuesReferences(first: 5) { nodes { number title } } }
+                }
+              }' --jq '.data.repository.pullRequest.closingIssuesReferences.nodes[] | "#\(.number) \(.title)"')
+            if [ -n "$found" ]; then echo "Linked to: $found"; exit 0; fi
+            sleep 5
+          done
+          echo "::error::No linked issue. Open an issue first, then write 'Closes #number' in the description."
+          exit 1
