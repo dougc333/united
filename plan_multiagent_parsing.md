@@ -1,6 +1,6 @@
 # Multi-Agent Architecture Plan: Parsing 4,429 UHC PDFs with Minimal LLM Calls
 
-**Target Corpus:** `/Users/dc/united/pdfs/` (`4,429` PDFs / `544,590` raw pages → `4,327` canonical PDFs / `452,317` unique canonical pages in `rsi/data/corpus.db`)  
+**Target Corpus:** `/Users/dc/united/pdfs/` (`4,429` PDFs / `544,590` raw pages → `4,327` canonical PDFs / `452,317` unique canonical pages in `corpus.db`)  
 **Design Goal:** Process the entire corpus into structured SQL tables, clean HTML/CSV/Markdown tables, and deduplicated RAG chunks using existing `pymupdf`, `docling`, `temporal`, and `united/pipelines/` components while **eliminating >99.4% of potential LLM/VLM API calls**.
 
 ---
@@ -16,7 +16,7 @@ This architecture flips the default: **every page starts on a `$0` deterministic
 | Stage / Filter | Pages Entering | Pages Resolved at `$0` | Pages Escalated to LLM/VLM | Mechanism in `/Users/dc/united` |
 | :--- | ---: | ---: | ---: | :--- |
 | **0. Raw Corpus** | 544,590 | — | — | `4,429` PDFs under `pdfs/` |
-| **1. D1 + D2 Dedup & Blank Filter** | 544,590 | 92,273 skipped (`16.94%`) | 0 | `src/dedup/page_dedup.py`, `step1_united` → `rsi/data/corpus.db` |
+| **1. D1 + D2 Dedup & Blank Filter** | 544,590 | 92,273 skipped (`16.94%`) | 0 | `src/dedup/page_dedup.py`, `step1_united` → `corpus.db` |
 | **2. Provider Directories** | 359,490 *(360,954 w/ dental/rx)* | 359,490 (`100%`) | 0 | `united/pipelines/providers.py` (PyMuPDF 1/2/3-col gutter parser → SQL) |
 | **3. Prose & Ignored Pages** | 16,376 | 16,376 (`100%`) | 0 | `united/pipelines/prose.py` + `route_page.py` (`747` blank forms & `446` vector bombs skipped) |
 | **4. Native Tables** | 66,462 | ~65,800 (`~99%`) | ~660 (`~1%` QA fail tail) | `table-extraction/docling/` (`13,869` cached) + GPU `docling-serve` + `tables.py` QA gate |
@@ -28,7 +28,7 @@ This architecture flips the default: **every page starts on a `$0` deterministic
 
 ## 2. Multi-Agent System Topology
 
-The system is organized into **four tiers** of specialized agents communicating exclusively through durable state (`rsi/data/corpus.db`, Temporal task queues, and content-addressed artifact caches). No agent calls another agent's internals directly; all extraction agents invoke the pure stateless functions behind `united/adapters.py`.
+The system is organized into **four tiers** of specialized agents communicating exclusively through durable state (`corpus.db`, Temporal task queues, and content-addressed artifact caches). No agent calls another agent's internals directly; all extraction agents invoke the pure stateless functions behind `united/adapters.py`.
 
 ```mermaid
 flowchart TD
@@ -36,7 +36,7 @@ flowchart TD
 
     subgraph Tier1["Tier 1: Zero-LLM Ingest & Triage ($0 CPU)"]
         Dedup["2. Ingest & Dedup Agent<br/>page_dedup.py + step1_united"]
-        Router["3. Geometry Triage Agent<br/>route_page.py + rsi/router.py"]
+        Router["3. Geometry Triage Agent<br/>route_page.py + src/dedup/router.py"]
     end
 
     subgraph Tier2["Tier 2: Zero-LLM Specialist Workers ($0 CPU / Ephemeral GPU)"]
@@ -82,7 +82,7 @@ flowchart TD
 ### Agent 1: Supervisor / Orchestrator Agent (Control Plane)
 - **Backing Infrastructure:** Local Temporal server (`temporal-server/start.sh`, gRPC `:7243`, UI `:8243`), extending `temporal/step1_united_workflow.py` and `temporal/gpu_workflow.py`, plus the dashboard API (`temporal/api.py` on `:8780`).
 - **Core Responsibilities:**
-  - Maintains the canonical page state machine in `rsi/data/corpus.db`:  
+  - Maintains the canonical page state machine in `corpus.db`:  
     `PENDING → DEDUPED → ROUTED → EXTRACTING → QA_CHECK → [ESCALATED_VLM] → VERIFIED → INDEXED | QUARANTINED`.
   - Dispatches work across isolated Temporal task queues so slow GPU or rate-limited VLM jobs never block fast PyMuPDF CPU workers:
     - `united-step1`: Dedup & geometry scan (`PARALLEL = 8`).
@@ -102,7 +102,7 @@ flowchart TD
   - **Output:** Stream of `452,317` unique canonical pages (`is_canonical_page = 1`) with `page_occurrences` mapping every `(doc_id, page_num) → dedup_key`.
 
 ### Agent 3: Geometry Triage & Routing Agent (`$0`, 0 LLM Calls)
-- **Existing Code:** `united/pipelines/route_page.py`, `rsi/router.py`, `united/data.py::load_page_features`.
+- **Existing Code:** `united/pipelines/route_page.py`, `src/dedup/router.py`, `united/data.py::load_page_features`.
 - **Responsibilities:**
   - Extracts rotation-corrected PyMuPDF geometry features (`word_count`, `num_count`, `widget_count`, `img_count`, `img_ratio`, `geha_img_count`, `cdrawings`, `n_rect`, `n_hlines`, `n_curve`, `n_fills`, `draw_frac`, `aligned_table_rows`, `col_peaks`, `form_cue`, `caption_cue`).
   - Applies deterministic safety guards:
@@ -248,7 +248,7 @@ Using current pricing in `united/llm.py` (`qwen2.5-vl-72b-instruct` at `$0.40/$0
 
 | Phase | Objective | Agents Active | Exit Gate / Verification |
 | :--- | :--- | :--- | :--- |
-| **Phase 1 (Complete)** | Corpus dedup & 5-category geometry routing | Agents 1, 2, 3 | `452,317` unique pages routed in `rsi/data/corpus.db` (`0` unscanned) |
+| **Phase 1 (Complete)** | Corpus dedup & 5-category geometry routing | Agents 1, 2, 3 | `452,317` unique pages routed in `corpus.db` (`0` unscanned) |
 | **Phase 2 (`$0` CPU Batch)** | Extract all Provider Directories (`~361K` pages) to SQL and all clean Prose (`~15.6K` pages) to chunks | Agents 1, 4a, 4b, 7 | SQL row counts & NPI/phone validity checks; `0` LLM calls; `8` quarantined mega-directories streamed cleanly |
 | **Phase 3 (`$0`-API Docling + QA)** | Run `docling-serve` on remaining `~52.6K` unique `native_tables` pages via `RunPodJobWorkflow`; run `merge.py` + Agent 5 QA gate | Agents 1, 4c, 5 | All `66,462` table pages audited; exact QA-failure manifest + family-level defect clusters generated |
 | **Phase 4 (Rule Patching)** | Inspect top recurring family defects from Phase 3 (e.g., same-size footnotes) and patch deterministic rules/templates | Human + Agent 5 | Re-run Agent 5 QA at `$0`; confirm QA-failure tail shrinks to `~1%` before unlocking any paid VLM budget |

@@ -1,6 +1,6 @@
 """Repeatable Temporal workflow `step1_united`:
 1. Ensures dedup/page_dedup.db covers all .pdf/.PDF files under pdfs/
-2. Emits deduplicated stream of canonical non-duplicate pages (is_canonical_page = 1) into rsi/data/corpus.db
+2. Emits deduplicated stream of canonical non-duplicate pages (is_canonical_page = 1) into corpus.db
 3. Scans ONLY unique canonical pages in parallel chunks for Stage 1 PyMuPDF geometry & 3-state prefilter
 4. Ingests precomputed Docling metadata, materializes document_routes rollups, and writes step1_united_summary.json
 """

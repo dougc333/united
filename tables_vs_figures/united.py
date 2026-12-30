@@ -15,7 +15,7 @@ def scan(job):
     except Exception as e: out.append(dict(rel=rel, page=0, label="error", why=repr(e)[:100]))
     return out
 if __name__ == "__main__":
-    db = sqlite3.connect("file:/Users/dc/united/rsi/data/corpus.db?mode=ro", uri=True); docs = collections.defaultdict(list)
+    db = sqlite3.connect("file:/Users/dc/united/corpus.db?mode=ro", uri=True); docs = collections.defaultdict(list)
     for r, p in db.execute("select rel_path,page_num from canonical_pages c join documents d using(doc_id,rel_path) where is_canonical_doc=1 and d.error is null and route_category<>'provider_directory' order by 1,2"): docs[r].append(p)
     done = {json.loads(l)["rel"] for l in OUT.read_text().splitlines()} if OUT.exists() else set()
     jobs = [(r, p if len(p) <= 10 else [p[round(i * (len(p) - 1) / 9)] for i in range(10)]) for r, p in docs.items() if r not in done and (UNITED / r).exists()]

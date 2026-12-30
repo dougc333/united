@@ -2,7 +2,7 @@
 
     python scan_pages.py            # resumes; writes scan.db beside this file
 
-The existing router (united/rsi/data/corpus.db) calls a page "native_tables" when it has two ruled lines, so
+The existing router (united/corpus.db) calls a page "native_tables" when it has two ruled lines, so
 flyers and newsletters land there. This scan asks PyMuPDF for actual grids and measures how much text they hold.
 Reads corpus.db and the PDFs; changes neither.
 """
@@ -13,7 +13,7 @@ from pathlib import Path
 import pymupdf
 
 UNITED = Path("/Users/dc/united")
-CORPUS = UNITED / "rsi/data/corpus.db"
+CORPUS = UNITED / "corpus.db"
 OUT = Path(__file__).with_name("scan.db")
 COLS = "rel_path,page_num,words,chars,bad_chars,script,img_frac,big_img_frac,widgets,drawings,grids,grid_words,grid_area,text_cols,font_sizes,error,secs"
 

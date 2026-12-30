@@ -189,7 +189,7 @@ export default function WorkflowsPage() {
             <p className="text-xs text-slate-500">
               Filters <code className="font-mono">dedup/page_dedup.db</code> to emit only unique non-duplicate pages (
               <code className="font-mono">is_canonical_page = 1</code>) and scans Stage 1 PyMuPDF geometry into{" "}
-              <code className="font-mono">rsi/data/corpus.db</code> ($0 API cost).
+              <code className="font-mono">corpus.db</code> ($0 API cost).
             </p>
           </div>
           <div className="flex items-center gap-3">

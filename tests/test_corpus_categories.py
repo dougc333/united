@@ -1,6 +1,6 @@
 """Real-corpus integration tests ($0) exercising all 5 categories + `ignore` through `data.py` -> `adapters.py`.
 
-Loads real PDFs, `rsi/data/corpus.db` features, and `table-extraction/docling/` outputs on disk.
+Loads real PDFs, `corpus.db` features, and `table-extraction/docling/` outputs on disk.
 Uses `ScriptedLM` for the gated VLM categories (`raster_scans`, `kff_ey_figures`, QA-failed table repair)
 so the entire suite runs deterministically at $0.0000 API spend.
 """
@@ -14,7 +14,7 @@ from united.llm import ScriptedLM
 _SKIP_NO_CORPUS = not data.CORPUS_DB.is_file()
 
 
-@unittest.skipIf(_SKIP_NO_CORPUS, "Requires local rsi/data/corpus.db and corpus PDFs")
+@unittest.skipIf(_SKIP_NO_CORPUS, "Requires local corpus.db and corpus PDFs")
 class TestCorpusFiveCategories(unittest.TestCase):
     def test_cat1_provider_directory_two_real_uhc_sources(self) -> None:
         id_pdf = "pdfs/www.uhc.com/communityplan/assets/plandocuments/providerdirectory/ID-IMPlus-Provider-Directory-EN.pdf"

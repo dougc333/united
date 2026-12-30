@@ -1,6 +1,6 @@
 """Disk & SQLite loaders for `united/show.py` and Temporal activities.
 
-All PyMuPDF, SQLite (`rsi/data/corpus.db`), and `table-extraction/docling/` file access
+All PyMuPDF, SQLite (`corpus.db`), and `table-extraction/docling/` file access
 lives here so `united/pipelines/*.py` remain 100% pure and stateless.
 """
 from __future__ import annotations
@@ -16,7 +16,7 @@ from united.tokenizer import content_hash
 from united.types import ChunkRecord, DoclingTable, PageData, PageFeatures, WordBox
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-CORPUS_DB = REPO_ROOT / "rsi" / "data" / "corpus.db"
+CORPUS_DB = REPO_ROOT / "corpus.db"
 DOCLING_DIR = REPO_ROOT / "table-extraction" / "docling"
 
 

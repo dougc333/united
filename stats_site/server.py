@@ -84,7 +84,7 @@ def picture(name: str):
 
 
 # Folders whose code and spec files the site may show. Nothing else on this Mac can be opened through it.
-SHOWN = ("table_harness", "dataflywheel/specs", "providers", "drug_lists", "tables_vs_figures", "stats_site", "rsi/router.py")
+SHOWN = ("table_harness", "dataflywheel/specs", "providers", "drug_lists", "tables_vs_figures", "stats_site", "src/dedup/router.py")
 HIDDEN = re.compile(r"(^|/)(\.|__pycache__|runs|out|data|img|score)|models\.json|(key|secret|token|credential)", re.I)
 
 

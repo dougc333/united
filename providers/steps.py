@@ -23,7 +23,7 @@ import reader
 import records
 
 ROOT = Path(__file__).resolve().parents[1]
-CORPUS = ROOT / "rsi/data/corpus.db"
+CORPUS = ROOT / "corpus.db"
 OUT = Path(__file__).resolve().parent / "out"
 SEED = 20261225
 

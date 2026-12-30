@@ -2,7 +2,7 @@
 import random, re, sqlite3, sys
 from collections import Counter
 import pymupdf, pypdfium2 as pdfium
-con=sqlite3.connect("file:/Users/dc/united/rsi/data/corpus.db?mode=ro",uri=True)
+con=sqlite3.connect("file:/Users/dc/united/corpus.db?mode=ro",uri=True)
 rows=con.execute("select rel_path,page_num from canonical_pages where route_category='prose_or_skip' and is_blank_form=0 and word_count>40").fetchall()
 random.seed(3); rows=random.sample(rows,400)
 tok=lambda s: Counter(re.findall(r"[^\W_]+", s.replace("\xad","").replace("\ufffe","").replace("\x02","")))
